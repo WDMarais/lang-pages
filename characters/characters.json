@@ -1,0 +1,747 @@
+{
+  "groups": [
+    {
+      "title": "",
+      "sub": "",
+      "cards": [
+        {
+          "glyph": "一",
+          "slug": "yi",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "一", "reading": "yī", "gloss": "one",
+            "extra": "一横 · 最简单的汉字 · 也是笔画「横」",
+            "appearsIn": { "char": "三", "reading": "sān", "gloss": "three" }
+          },
+          "jp": {
+            "name": "一", "reading": "いち", "gloss": "one",
+            "extra": "漢字「一」(ひと-つ) · 一画の字",
+            "appearsIn": { "char": "三", "reading": "サン", "gloss": "three" }
+          },
+          "wk": { "name": "Ground", "level": 1, "kind": "mnemonic", "icon": "ground" },
+          "kanji": { "name": "One", "readings": ["イチ", "イツ"], "on": true, "kun": ["ひと"], "level": 1 },
+          "pd": { "name": "one", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "八",
+          "slug": "ba",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "八", "reading": "bā", "gloss": "eight",
+            "extra": "撇 + 捺 · 作部件叫「八字头」",
+            "appearsIn": { "char": "分", "reading": "fēn", "gloss": "to divide" }
+          },
+          "jp": {
+            "name": "八", "reading": "ハチ", "gloss": "eight",
+            "extra": "部首「八」(はちがしら)",
+            "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" }
+          },
+          "wk": { "name": "Fins", "level": 1, "kind": "mnemonic", "glyph": "ハ", "icon": "fins" },
+          "kanji": { "name": "Eight", "readings": ["ハチ"], "on": true, "kun": ["や"], "level": 1 },
+          "pd": { "name": "eight", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "二",
+          "slug": "er",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "二", "reading": "èr", "gloss": "two",
+            "extra": "两个 横 · 也是数字「二」",
+            "appearsIn": { "char": "元", "reading": "yuán", "gloss": "first; origin" }
+          },
+          "jp": {
+            "name": "二", "reading": "ニ", "gloss": "two",
+            "extra": "漢字「二」(ふた-つ)",
+            "appearsIn": { "char": "元", "reading": "ゲン", "gloss": "origin" }
+          },
+          "wk": { "name": "Two", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Two", "readings": ["ニ"], "on": true, "kun": ["ふた"], "level": 1 },
+          "pd": { "name": "two", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "三",
+          "slug": "san",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "三", "reading": "sān", "gloss": "three",
+            "extra": "三横 · 一二三 同源，皆积横"
+          },
+          "jp": {
+            "name": "三", "reading": "みっつ", "gloss": "three",
+            "extra": "訓 み(っ)つ · 音 サン"
+          },
+          "wk": null,
+          "kanji": { "name": "Three", "readings": ["サン"], "on": true, "kun": ["み"], "level": 1 }
+        },
+        {
+          "glyph": "大",
+          "slug": "da",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "大", "reading": "dà", "gloss": "big",
+            "extra": "一 + 人 形 · 也是汉字「大」",
+            "appearsIn": { "char": "天", "reading": "tiān", "gloss": "sky" }
+          },
+          "jp": {
+            "name": "大", "reading": "ダイ", "gloss": "big",
+            "extra": "漢字「大」(おお-きい)",
+            "appearsIn": { "char": "天", "reading": "テン", "gloss": "heaven; sky" }
+          },
+          "wk": { "name": "Big", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Big", "readings": ["ダイ", "タイ"], "on": true, "level": 1 },
+          "pd": { "name": "big", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "人",
+          "slug": "ren",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "人", "reading": "rén", "gloss": "person",
+            "extra": "撇 + 捺 · 注意与「入」之别",
+            "appearsIn": { "char": "今", "reading": "jīn", "gloss": "now" }
+          },
+          "jp": {
+            "name": "人", "reading": "ひと", "gloss": "person",
+            "extra": "「人」と「入」は紛らわしい",
+            "appearsIn": { "char": "今", "reading": "いま", "gloss": "now" }
+          },
+          "wk": { "name": "Person", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Person", "readings": ["ニン", "ジン"], "on": true, "kun": ["ひと"], "level": 1 },
+          "pd": { "name": "man", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "入",
+          "slug": "ru",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "入", "reading": "rù", "gloss": "to enter",
+            "extra": "左撇短，捺在上方起笔 · 易与「人」混",
+            "appearsIn": { "char": "全", "reading": "quán", "gloss": "whole" }
+          },
+          "jp": {
+            "name": "入", "reading": "はいる", "gloss": "to enter",
+            "extra": "「入」は「人」と区別すること",
+            "appearsIn": { "char": "全", "reading": "ゼン", "gloss": "whole; all" }
+          },
+          "wk": { "name": "Enter", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Enter", "readings": ["ニュウ"], "on": true, "level": 1 }
+        },
+        {
+          "glyph": "力",
+          "slug": "li",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "力", "reading": "lì", "gloss": "power; strength",
+            "extra": "横折钩 + 撇 · 汉字「力」· 康熙部首 19",
+            "appearsIn": { "char": "男", "reading": "nán", "gloss": "male" }
+          },
+          "jp": {
+            "name": "力", "reading": "ちから", "gloss": "power",
+            "extra": "漢字「力」(ちから · リョク)",
+            "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" }
+          },
+          "wk": { "name": "Power", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Power", "readings": ["リョク", "リキ"], "on": true, "kun": ["ちから"], "level": 1 }
+        },
+        {
+          "glyph": "口",
+          "slug": "kou",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "口", "reading": "kǒu", "gloss": "mouth",
+            "extra": "竖 + 横折 + 横 · 汉字「口」· 康熙部首 30",
+            "appearsIn": { "char": "名", "reading": "míng", "gloss": "name" }
+          },
+          "jp": {
+            "name": "口", "reading": "くち", "gloss": "mouth",
+            "extra": "漢字「口」(くち · コウ)",
+            "appearsIn": { "char": "名", "reading": "メイ", "gloss": "name" }
+          },
+          "wk": { "name": "Mouth", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Mouth", "readings": ["コウ", "ク"], "on": true, "level": 1 },
+          "pd": { "name": "mouth", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "女",
+          "slug": "nv",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "女", "reading": "nǚ", "gloss": "woman",
+            "extra": "撇折 + 撇 + 横 · 汉字「女」· 康熙部首 38",
+            "appearsIn": { "char": "好", "reading": "hǎo", "gloss": "good" }
+          },
+          "jp": {
+            "name": "女", "reading": "おんな", "gloss": "woman",
+            "extra": "漢字「女」(おんな · ジョ)",
+            "appearsIn": { "char": "好", "reading": "すき", "gloss": "to like" }
+          },
+          "wk": { "name": "Woman", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Woman", "readings": ["ジョ", "ニョ"], "on": true, "level": 1 },
+          "pd": { "name": "woman", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "七",
+          "slug": "qi",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "七", "reading": "qī", "gloss": "seven",
+            "extra": "横 + 竖弯钩 · 数字「七」",
+            "appearsIn": { "char": "切", "reading": "qiē", "gloss": "to cut" }
+          },
+          "jp": {
+            "name": "七", "reading": "なな", "gloss": "seven",
+            "extra": "漢字「七」(なな · シチ)",
+            "appearsIn": { "char": "切", "reading": "きる", "gloss": "to cut" }
+          },
+          "wk": { "name": "Seven", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Seven", "readings": ["シチ"], "on": true, "kun": ["なな"], "level": 1 }
+        },
+        {
+          "glyph": "九",
+          "slug": "jiu",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "九", "reading": "jiǔ", "gloss": "nine",
+            "extra": "撇 + 横折弯钩 · 数字「九」",
+            "appearsIn": { "char": "丸", "reading": "wán", "gloss": "ball; pellet" }
+          },
+          "jp": {
+            "name": "九", "reading": "キュウ", "gloss": "nine",
+            "extra": "漢字「九」(ここの-つ · キュウ)",
+            "appearsIn": { "char": "丸", "reading": "まる", "gloss": "round; circle" }
+          },
+          "wk": { "name": "Nine", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Nine", "readings": ["ク", "キュウ"], "on": true, "level": 1 }
+        },
+        {
+          "glyph": "十",
+          "slug": "shi",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "十", "reading": "shí", "gloss": "ten",
+            "extra": "横 + 竖 · 数字「十」· 康熙部首 24",
+            "appearsIn": { "char": "古", "reading": "gǔ", "gloss": "ancient" }
+          },
+          "jp": {
+            "name": "十", "reading": "ジュウ", "gloss": "ten",
+            "extra": "漢字「十」(とお · ジュウ)",
+            "appearsIn": { "char": "古", "reading": "ふるい", "gloss": "old" }
+          },
+          "wk": { "name": "Cross", "level": 1, "kind": "mnemonic", "icon": "cross" },
+          "kanji": { "name": "Ten", "readings": ["ジュウ"], "on": true, "level": 1 }
+        },
+        {
+          "glyph": "川",
+          "slug": "chuan",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "川", "reading": "chuān", "gloss": "river",
+            "extra": "三竖 · 象形「河流」· 康熙部首 47",
+            "appearsIn": { "char": "州", "reading": "zhōu", "gloss": "province; state" }
+          },
+          "jp": {
+            "name": "川", "reading": "かわ", "gloss": "river",
+            "extra": "漢字「川」(かわ · セン)",
+            "appearsIn": { "char": "州", "reading": "シュウ", "gloss": "state" }
+          },
+          "wk": { "name": "River", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "River", "readings": ["かわ"], "on": false, "level": 1 }
+        },
+        {
+          "glyph": "工",
+          "slug": "gong",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "工", "reading": "gōng", "gloss": "work; labour",
+            "extra": "横 + 竖 + 横 · 工具/工作 · 康熙部首 48",
+            "appearsIn": { "char": "江", "reading": "jiāng", "gloss": "river" }
+          },
+          "jp": {
+            "name": "工", "reading": "コウ", "gloss": "construction; craft",
+            "extra": "漢字「工」(コウ · ク)",
+            "appearsIn": { "char": "江", "reading": "コウ", "gloss": "large river; inlet" }
+          },
+          "wk": { "name": "Construction", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Construction", "readings": ["コウ", "ク"], "on": true, "level": 1 }
+        },
+        {
+          "glyph": "山",
+          "slug": "shan",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "山", "reading": "shān", "gloss": "mountain",
+            "extra": "象形「三峰」· 康熙部首 46",
+            "appearsIn": { "char": "岩", "reading": "yán", "gloss": "rock; cliff" }
+          },
+          "jp": {
+            "name": "山", "reading": "やま", "gloss": "mountain",
+            "extra": "漢字「山」(やま · サン)",
+            "appearsIn": { "char": "岩", "reading": "いわ", "gloss": "rock" }
+          },
+          "wk": { "name": "Mountain", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Mountain", "readings": ["サン"], "on": true, "level": 1 },
+          "pd": { "name": "mountain", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "木",
+          "slug": "mu",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "木", "reading": "mù", "gloss": "tree; wood",
+            "extra": "横 + 竖 + 撇 + 捺 · 象形「树」· 康熙部首 75",
+            "appearsIn": { "char": "林", "reading": "lín", "gloss": "woods; forest" }
+          },
+          "jp": {
+            "name": "木", "reading": "き", "gloss": "tree; wood",
+            "extra": "漢字「木」(き · モク · ボク)",
+            "appearsIn": { "char": "林", "reading": "はやし", "gloss": "woods" }
+          },
+          "wk": { "name": "Tree", "level": 1, "kind": "meaning" },
+          "pd": { "name": "tree", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "日",
+          "slug": "ri",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "日", "reading": "rì", "gloss": "sun; day",
+            "extra": "象形「太阳」· 竖 横折 横 横 · 康熙部首 72",
+            "appearsIn": { "char": "明", "reading": "míng", "gloss": "bright" }
+          },
+          "jp": {
+            "name": "日", "reading": "ひ", "gloss": "sun; day",
+            "extra": "漢字「日」(ひ · ニチ · ジツ)",
+            "appearsIn": { "char": "明", "reading": "あかるい", "gloss": "bright" }
+          },
+          "wk": { "name": "Sun", "level": 1, "kind": "meaning" },
+          "pd": { "name": "sun", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "上",
+          "slug": "shang",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "上", "reading": "shàng", "gloss": "above; up; on top",
+            "extra": "指事字 · 基准线上方加标记 · 与「下」相对"
+          },
+          "jp": {
+            "name": "上", "reading": "うえ", "gloss": "above; up",
+            "extra": "漢字「上」(うえ · ジョウ)"
+          },
+          "wk": { "name": "Above", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Above", "readings": ["ジョウ"], "on": true, "kun": ["うえ"], "level": 1 }
+        },
+        {
+          "glyph": "下",
+          "slug": "xia",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "下", "reading": "xià", "gloss": "below; down; under",
+            "extra": "指事字 · 基准线下方加标记 · 与「上」相对"
+          },
+          "jp": {
+            "name": "下", "reading": "した", "gloss": "below; down",
+            "extra": "漢字「下」(した · カ · ゲ)"
+          },
+          "wk": { "name": "Below", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Below", "readings": ["カ", "ゲ"], "on": true, "level": 1 }
+        },
+        {
+          "glyph": "水",
+          "slug": "shui",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "水", "reading": "shuǐ", "gloss": "water",
+            "extra": "象形「水流」· 康熙部首 85 · 作偏旁写作 氵",
+            "appearsIn": { "char": "冰", "reading": "bīng", "gloss": "ice" }
+          },
+          "jp": {
+            "name": "水", "reading": "みず", "gloss": "water",
+            "extra": "漢字「水」(みず · スイ) · 偏旁「さんずい 氵」",
+            "appearsIn": { "char": "氷", "reading": "こおり", "gloss": "ice" }
+          },
+          "wk": { "name": "Water", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "土",
+          "slug": "tu",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "土", "reading": "tǔ", "gloss": "earth; soil",
+            "extra": "横 + 竖 + 横 · 象形「土」· 康熙部首 32",
+            "appearsIn": { "char": "地", "reading": "dì", "gloss": "ground; land" }
+          },
+          "jp": {
+            "name": "土", "reading": "つち", "gloss": "dirt; earth",
+            "extra": "漢字「土」(つち · ド · ト)",
+            "appearsIn": { "char": "地", "reading": "チ", "gloss": "ground" }
+          },
+          "wk": { "name": "Dirt", "level": 1, "kind": "meaning" },
+          "pd": { "name": "earth", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "刀",
+          "slug": "dao",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "刀", "reading": "dāo", "gloss": "knife; blade",
+            "extra": "横折钩 + 撇 · 象形「刀」· 康熙部首 18 · 作偏旁作 刂",
+            "appearsIn": { "char": "分", "reading": "fēn", "gloss": "to divide" }
+          },
+          "jp": {
+            "name": "刀", "reading": "かたな", "gloss": "sword; katana",
+            "extra": "漢字「刀」(かたな · トウ) · 偏旁「りっとう 刂」",
+            "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" }
+          },
+          "wk": { "name": "Sword", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "糸",
+          "slug": "si",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "糸", "reading": "mì", "gloss": "silk; thread",
+            "extra": "康熙部首 120 · 作偏旁写作 纟 (绞丝旁) · 幺 + 小"
+          },
+          "jp": {
+            "name": "糸", "reading": "いと", "gloss": "thread",
+            "extra": "漢字「糸」(いと · シ) · 偏旁「いとへん 糹」"
+          },
+          "wk": null
+        },
+        {
+          "glyph": "白",
+          "slug": "bai",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "白", "reading": "bái", "gloss": "white",
+            "extra": "撇 + 日 · 象形「白」· 康熙部首 106"
+          },
+          "jp": {
+            "name": "白", "reading": "しろ", "gloss": "white",
+            "extra": "漢字「白」(しろ · ハク · ビャク)"
+          },
+          "wk": null
+        },
+        {
+          "glyph": "泉",
+          "slug": "quan",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "泉", "reading": "quán", "gloss": "spring; fountain",
+            "extra": "会意 · 白 + 水 ·「泉水」从山石中流出"
+          },
+          "jp": {
+            "name": "泉", "reading": "いずみ", "gloss": "spring; fountain",
+            "extra": "漢字「泉」(いずみ · セン) · 白 + 水"
+          },
+          "wk": null
+        },
+        {
+          "glyph": "線",
+          "slug": "xian",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "線", "reading": "xiàn", "gloss": "line; thread; wire",
+            "extra": "糸 + 泉 · 简体作「线」(纟 + 戋，右部不同)"
+          },
+          "jp": {
+            "name": "線", "reading": "セン", "gloss": "line",
+            "extra": "漢字「線」(セン) · 糸 + 泉 · 水が 泉 として内に潜む"
+          },
+          "wk": null
+        },
+        {
+          "glyph": "火",
+          "slug": "huo",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "火", "reading": "huǒ", "gloss": "fire",
+            "extra": "象形「火焰」· 康熙部首 86 · 作偏旁作 灬 (四点底)",
+            "appearsIn": { "char": "炎", "reading": "yán", "gloss": "flame; blaze" }
+          },
+          "jp": {
+            "name": "火", "reading": "ひ", "gloss": "fire",
+            "extra": "漢字「火」(ひ · カ) · 偏旁「れっか 灬」",
+            "appearsIn": { "char": "炎", "reading": "ほのお", "gloss": "flame" }
+          },
+          "wk": null,
+          "pd": { "name": "fire", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "向",
+          "slug": "xiang",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "向", "reading": "xiàng", "gloss": "toward; facing; direction",
+            "extra": "「方向、朝向」· 冂 内含 口 · 潘达尼斯记作电视「TV」"
+          },
+          "jp": {
+            "name": "向", "reading": "むく", "gloss": "to face; turn toward",
+            "extra": "漢字「向」(む-く · コウ)"
+          },
+          "wk": null,
+          "pd": { "name": "TV", "level": 1, "kind": "mnemonic", "icon": "tv" }
+        },
+        {
+          "glyph": "先",
+          "slug": "xian1",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "先", "reading": "xiān", "gloss": "first; before; earlier",
+            "extra": "先后、先生 · 上部 𠂉/牛 + 下部 儿 · 潘达尼斯记作「战场 battleground」",
+            "appearsIn": { "char": "洗", "reading": "xǐ", "gloss": "to wash" }
+          },
+          "jp": {
+            "name": "先", "reading": "さき", "gloss": "ahead; previous; tip",
+            "extra": "漢字「先」(さき · セン)",
+            "appearsIn": { "char": "洗", "reading": "あらう", "gloss": "to wash" }
+          },
+          "wk": null,
+          "pd": { "name": "battleground", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "以",
+          "slug": "yi3",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "以", "reading": "yǐ", "gloss": "by means of; with; using",
+            "extra": "以为、可以、以及 · 潘达尼斯记作「渔夫 fisherman」",
+            "appearsIn": { "char": "似", "reading": "sì", "gloss": "similar; to resemble" }
+          },
+          "jp": {
+            "name": "以", "reading": "もって", "gloss": "by means of; with",
+            "extra": "漢字「以」(もっ-て · イ)",
+            "appearsIn": { "char": "似", "reading": "にる", "gloss": "to resemble" }
+          },
+          "wk": null,
+          "pd": { "name": "fisherman", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "之",
+          "slug": "zhi",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "之", "reading": "zhī", "gloss": "(classical) of; 's; it; to go",
+            "extra": "文言虚词「的」· 亦作动词「往」· 潘达尼斯记作「佐罗 Zorro」(形似 Z)"
+          },
+          "jp": {
+            "name": "之", "reading": "これ", "gloss": "(classical) of; this",
+            "extra": "漢文の「の」· 現代日本語では稀 · 人名等に残る"
+          },
+          "wk": null,
+          "pd": { "name": "Zorro", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "父",
+          "slug": "fu",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "父", "reading": "fù", "gloss": "father",
+            "extra": "父亲、父母 · 康熙部首 88 · 象形「持斧之手」",
+            "appearsIn": { "char": "斧", "reading": "fǔ", "gloss": "axe" }
+          },
+          "jp": {
+            "name": "父", "reading": "ちち", "gloss": "father",
+            "extra": "漢字「父」(ちち · フ)",
+            "appearsIn": { "char": "斧", "reading": "おの", "gloss": "axe" }
+          },
+          "wk": null,
+          "pd": { "name": "father", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "不",
+          "slug": "bu",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "不", "reading": "bù", "gloss": "not; no",
+            "extra": "否定副词「不」· 潘达尼斯记作「黄蜂 wasp」",
+            "appearsIn": { "char": "否", "reading": "fǒu", "gloss": "to negate; no" }
+          },
+          "jp": {
+            "name": "不", "reading": "フ", "gloss": "un-; not (prefix)",
+            "extra": "漢字「不」(フ · ブ) · 不安・不便",
+            "appearsIn": { "char": "否", "reading": "いな", "gloss": "nay; no" }
+          },
+          "wk": null,
+          "pd": { "name": "wasp", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "业",
+          "slug": "ye",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "业", "reading": "yè", "gloss": "industry; occupation; karma",
+            "extra": "职业、工业、毕业 · 潘达尼斯记作「绽放 bloom」· 繁: 業"
+          },
+          "jp": {
+            "name": "業", "reading": "わざ", "gloss": "deed; work; karma",
+            "extra": "漢字「業」(わざ · ギョウ · ゴウ) · 簡体作「业」"
+          },
+          "wk": null,
+          "pd": { "name": "bloom", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "与",
+          "slug": "yu",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "与", "reading": "yǔ", "gloss": "and; with; to give",
+            "extra": "连词/介词「和」· 亦「给予」· 潘达尼斯记作「睡袋 sleeping bag」· 繁: 與"
+          },
+          "jp": {
+            "name": "与", "reading": "あたえる", "gloss": "to give; grant",
+            "extra": "漢字「与」(あた-える · ヨ) · 旧字 與"
+          },
+          "wk": null,
+          "pd": { "name": "sleeping bag", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "手",
+          "slug": "shou",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "手", "reading": "shǒu", "gloss": "hand",
+            "extra": "象形「手」· 康熙部首 64 · 作偏旁作 扌",
+            "appearsIn": { "char": "拳", "reading": "quán", "gloss": "fist" }
+          },
+          "jp": {
+            "name": "手", "reading": "て", "gloss": "hand",
+            "extra": "漢字「手」(て · シュ) · 偏旁「てへん 扌」",
+            "appearsIn": { "char": "拳", "reading": "こぶし", "gloss": "fist" }
+          },
+          "wk": null,
+          "pd": { "name": "hand", "level": 1, "kind": "meaning" }
+        },
+        {
+          "glyph": "丸",
+          "slug": "wan",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "丸", "reading": "wán", "gloss": "ball; pellet; pill",
+            "extra": "九 + 丶 · 药丸、弹丸、丸子"
+          },
+          "jp": {
+            "name": "丸", "reading": "まる", "gloss": "circle; round",
+            "extra": "漢字「丸」(まる · ガン) · 丸い"
+          },
+          "wk": { "name": "Circle", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Circle", "readings": ["ガン"], "on": true, "kun": ["まる"], "level": 1 }
+        },
+        {
+          "glyph": "丁",
+          "slug": "ding",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "丁", "reading": "dīng", "gloss": "4th; nail; adult male",
+            "extra": "天干第四 · 园丁、丁目 · WK 记作 Street",
+            "appearsIn": { "char": "打", "reading": "dǎ", "gloss": "to hit" }
+          },
+          "jp": {
+            "name": "丁", "reading": "チョウ", "gloss": "block; counter; leaf",
+            "extra": "漢字「丁」(チョウ · テイ) · 丁目 (street block)",
+            "appearsIn": { "char": "打", "reading": "うつ", "gloss": "to hit" }
+          },
+          "wk": { "name": "Street", "level": 1, "kind": "mnemonic" }
+        },
+        {
+          "glyph": "才",
+          "slug": "cai",
+          "tag": "char",
+          "image": "",
+          "hw": true,
+          "cn": {
+            "name": "才", "reading": "cái", "gloss": "talent; ability; just now",
+            "extra": "才能、天才、刚才 · 象形",
+            "appearsIn": { "char": "材", "reading": "cái", "gloss": "material; timber" }
+          },
+          "jp": {
+            "name": "才", "reading": "サイ", "gloss": "talent; genius; years old",
+            "extra": "漢字「才」(サイ) · 才能 · 「歳」の代用",
+            "appearsIn": { "char": "材", "reading": "ザイ", "gloss": "material" }
+          },
+          "wk": { "name": "Talent", "level": 1, "kind": "meaning" },
+          "kanji": { "name": "Talent", "readings": ["サイ"], "on": true, "level": 1 }
+        }
+      ]
+    }
+  ]
+}
