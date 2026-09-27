@@ -3,9 +3,14 @@
   "cp": "U+3005",
   "class": "char",
   "form": {
-    "animated": false,
+    "animated": true,
     "image": ""
   },
+  "composes": [
+    "丿",
+    "㇇",
+    "丶"
+  ],
   "readings": {
     "cn": {
       "name": "々",

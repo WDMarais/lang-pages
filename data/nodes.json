@@ -1810,7 +1810,7 @@
       "tier": "char",
       "source": "radicals",
       "media": {
-        "animated": false,
+        "animated": true,
         "image": ""
       },
       "jpAudioKey": "noma"
@@ -8252,6 +8252,26 @@
       "id": "r:vertical-fold",
       "kind": "referent",
       "label": "vertical-fold"
+    },
+    {
+      "id": "g:㇞",
+      "kind": "glyph",
+      "glyph": "㇞",
+      "tier": "stroke",
+      "source": "strokes",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shuzhezhe",
+      "cnExAudioKey": "ding3",
+      "jpAudioKey": "juusetsusetsu",
+      "jpExAudioKey": "kanae"
+    },
+    {
+      "id": "r:vertical-fold-fold",
+      "kind": "referent",
+      "label": "vertical-fold-fold"
     },
     {
       "id": "g:㇌",
