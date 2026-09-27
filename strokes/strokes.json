@@ -5,6 +5,28 @@
       "sub": "",
       "cards": [
         {
+          "glyph": "乚",
+          "tag": "stroke",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "shuwangou",
+          "cnExAudioKey": "ye3",
+          "jpAudioKey": "juumagarikou",
+          "jpExAudioKey": "ya",
+          "cn": {
+            "name": "竖弯钩", "reading": "shùwāngōu", "gloss": "vertical-curve hook",
+            "extra": "先竖下行、底部弯向右、末端向上出钩 (如 也、电、毛、儿) · 潘达尼斯记作「蛇 snake」· 笔画区另有码位 ㇟ U+31DF，与「丨」同例合为一卡",
+            "appearsIn": { "char": "也", "reading": "yě", "gloss": "also; too" }
+          },
+          "jp": {
+            "name": "縦曲がり鉤", "reading": "じゅうまがりこう", "gloss": "vertical-curve hook",
+            "extra": "縦に下ろし、底で右へ曲がり、末尾で上へはねる一画 (也・毛・児) · 筆画ブロックの ㇟ U+31DF と同じ画、一枚にまとめる",
+            "appearsIn": { "char": "也", "reading": "ヤ", "gloss": "also; classical copula «nari»" }
+          },
+          "wk": { "name": "Umbrella", "level": 4, "kind": "mnemonic" },
+          "pd": { "name": "snake", "level": 1, "kind": "mnemonic" }
+        },
+        {
           "glyph": "㇐",
           "tag": "stroke",
           "image": "",
@@ -118,18 +140,18 @@
           "image": "",
           "animated": true,
           "cnAudioKey": "ti2",
-          "cnExAudioKey": "da3",
+          "cnExAudioKey": "xi2",
           "jpAudioKey": "hane",
-          "jpExAudioKey": "utsu",
+          "jpExAudioKey": "shuu",
           "cn": {
             "name": "提", "reading": "tí", "gloss": "rising stroke",
             "extra": "向右上挑 (如 扌 的末笔)",
-            "appearsIn": { "char": "打", "reading": "dǎ", "gloss": "to hit" }
+            "appearsIn": { "char": "习", "reading": "xí", "gloss": "practise; review" }
           },
           "jp": {
             "name": "はね", "reading": "はね", "gloss": "upward flick",
             "extra": "上向きの画・払い系",
-            "appearsIn": { "char": "打", "reading": "うつ", "gloss": "to hit" }
+            "appearsIn": { "char": "习", "reading": "シュウ", "gloss": "practise; learn" }
           },
           "wk": null
         },
@@ -139,18 +161,18 @@
           "image": "",
           "animated": true,
           "cnAudioKey": "zhe2",
-          "cnExAudioKey": "kou3",
+          "cnExAudioKey": "liao3",
           "jpAudioKey": "ore",
-          "jpExAudioKey": "kuchi",
+          "jpExAudioKey": "ryou",
           "cn": {
             "name": "折", "reading": "zhé", "gloss": "turning stroke",
             "extra": "一笔之中改变方向 (如 横折)",
-            "appearsIn": { "char": "口", "reading": "kǒu", "gloss": "mouth" }
+            "appearsIn": { "char": "了", "reading": "liǎo", "gloss": "to complete; to finish" }
           },
           "jp": {
             "name": "折れ", "reading": "おれ", "gloss": "bending stroke",
             "extra": "向きが変わる一画",
-            "appearsIn": { "char": "口", "reading": "くち", "gloss": "mouth" }
+            "appearsIn": { "char": "了", "reading": "リョウ", "gloss": "complete; finish" }
           },
           "wk": null,
           "pd": { "name": "spear", "level": 1, "kind": "mnemonic" }
@@ -205,18 +227,18 @@
           "image": "",
           "animated": true,
           "cnAudioKey": "shuzhezhegou",
-          "cnExAudioKey": "ma3",
+          "cnExAudioKey": "gong1",
           "jpAudioKey": "juusetsusetsukou",
-          "jpExAudioKey": "uma",
+          "jpExAudioKey": "yumi",
           "cn": {
             "name": "竖折折钩", "reading": "shùzhézhégōu", "gloss": "vertical-fold-fold hook",
-            "extra": "先竖、折向右、再折向左下、末端向左上出钩 (如 马、与、弓、号) · Unicode 码位名作 SZWG「竖折弯钩」——同一笔画，两套名称",
-            "appearsIn": { "char": "马", "reading": "mǎ", "gloss": "horse" }
+            "extra": "先竖、折向右、再折向左下、末端向左上出钩 (如 弓、号、与、马) · 仅简体「马」有此笔；繁体「馬」分写为横、竖等多笔 · Unicode 码位名作 SZWG「竖折弯钩」——同一笔画，两套名称",
+            "appearsIn": { "char": "弓", "reading": "gōng", "gloss": "bow" }
           },
           "jp": {
             "name": "縦折れ折れ鉤", "reading": "じゅうせつせつこう", "gloss": "vertical-fold-fold hook",
-            "extra": "縦に下ろし、右へ折れ、左下へ折れ、末尾で左上へはねる一画 (馬・弓)",
-            "appearsIn": { "char": "馬", "reading": "うま", "gloss": "horse" }
+            "extra": "縦に下ろし、右へ折れ、左下へ折れ、末尾で左上へはねる一画 (弓・号) · 繁体の「馬」には無い（縦・横に分けて書く）",
+            "appearsIn": { "char": "弓", "reading": "ゆみ", "gloss": "bow" }
           },
           "wk": null
         },
@@ -313,12 +335,12 @@
           "jpExAudioKey": "kokoro",
           "cn": {
             "name": "卧钩", "reading": "wògōu", "gloss": "lying hook",
-            "extra": "自左上向右下弯卧而行、末端向左上出钩 (如 心、必、忘) · Unicode 注为「心」的第二笔，且只见于楷体；宋体中写作 ㇟ 竖弯钩 · 本站笔画数据为楷体，故记作本笔画",
+            "extra": "自左上向右下弯卧而行、末端向左上出钩 (如 心、必、忘) · Unicode 注为「心」的第二笔，且只见于楷体；宋体中写作 乚 竖弯钩 · 本站笔画数据为楷体，故记作本笔画",
             "appearsIn": { "char": "心", "reading": "xīn", "gloss": "heart" }
           },
           "jp": {
             "name": "臥鉤", "reading": "がこう", "gloss": "lying hook",
-            "extra": "左上から右下へ寝かせて弧を描き、末尾で上へはねる一画 (心・必) · 楷書のみの形、明朝体では ㇟ にあたる",
+            "extra": "左上から右下へ寝かせて弧を描き、末尾で上へはねる一画 (心・必) · 楷書のみの形、明朝体では 乚 にあたる",
             "appearsIn": { "char": "心", "reading": "こころ", "gloss": "heart" }
           },
           "wk": null
@@ -362,6 +384,25 @@
             "name": "縦折れ", "reading": "じゅうせつ", "gloss": "vertical-fold",
             "extra": "縦に下ろし、末尾で右へ折れる一画・はねない (山・母・牙)",
             "appearsIn": { "char": "母", "reading": "はは", "gloss": "mother" }
+          },
+          "wk": null
+        },
+        {
+          "glyph": "㇌",
+          "tag": "stroke",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "hengpiewangou",
+          "cnExAudioKey": "yi4",
+          "jpAudioKey": "ouharaimagarikou",
+          "cn": {
+            "name": "横撇弯钩", "reading": "héngpiěwāngōu", "gloss": "horizontal-left-fall-curve hook",
+            "extra": "先短横、折向左下撇、再弯而下行、末端向左出钩 · Unicode 注为「阝」U+961D 的第一笔 · 双耳旁 阝（那、都、阳）皆以此笔起 · 勿与 ㇆ 横折钩（刀、力）混淆：此笔中途多一撇一弯",
+            "appearsIn": { "char": "阝", "reading": "yì", "gloss": "city; town (radical)" }
+          },
+          "jp": {
+            "name": "横払い曲がり鉤", "reading": "おうはらいまがりこう", "gloss": "horizontal-left-fall-curve hook",
+            "extra": "短く横に引き、左下へ払い、曲がって下り、末尾で左へはねる一画 (阝 の第一画) · ㇆ (刀・力) とは別の画"
           },
           "wk": null
         },
@@ -426,27 +467,6 @@
             "name": "横払い", "reading": "おうはらい", "gloss": "horizontal-then-left-falling",
             "extra": "短い横画から左下へ払う一画",
             "appearsIn": { "char": "水", "reading": "みず", "gloss": "water" }
-          },
-          "wk": null
-        },
-        {
-          "glyph": "㇟",
-          "tag": "stroke",
-          "image": "",
-          "animated": true,
-          "cnAudioKey": "shuwangou",
-          "cnExAudioKey": "ye3",
-          "jpAudioKey": "juumagarikou",
-          "jpExAudioKey": "ke",
-          "cn": {
-            "name": "竖弯钩", "reading": "shùwāngōu", "gloss": "vertical-curve hook",
-            "extra": "先竖下行、底部弯向右、末端向上出钩 (如 也、electricity 电、毛、儿) · 本笔画另有汉字码位「乚」U+4E5A，与「一/㇐」同例：字与笔画各成一卡",
-            "appearsIn": { "char": "也", "reading": "yě", "gloss": "also; too" }
-          },
-          "jp": {
-            "name": "縦曲がり鉤", "reading": "じゅうまがりこう", "gloss": "vertical-curve hook",
-            "extra": "縦に下ろし、底で右へ曲がり、末尾で上へはねる一画 (也・毛・児)",
-            "appearsIn": { "char": "毛", "reading": "け", "gloss": "hair; fur" }
           },
           "wk": null
         }

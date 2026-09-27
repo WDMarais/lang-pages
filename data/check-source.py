@@ -481,6 +481,31 @@ def check_cross(rep, syms):
         rep.warn("_spine.json", f"{g} listed but has no symbol file")
 
 
+def check_stroke_counts(rep, syms):
+    """A glyph's parts should account for all of its strokes.
+
+    Sums the stroke counts (shared/hanzi-data) of the authored `composes` and warns
+    when they come up SHORT of the glyph's own — the truncated-decomposition smell
+    (MMAH marks a part it can't name ？ and fetch-decomp drops it, so 馬 landed as
+    just 灬). Over is not flagged: parts may legitimately share a stroke (果 ← 田 木,
+    里 ← 田 土). A glyph with any part lacking stroke data is unmeasurable and skipped.
+    Warn, not fail: the fix is editorial (naming the missing strokes)."""
+    def count(g):
+        f = ROOT / "shared" / "hanzi-data" / f"{g}.json"
+        return len(json.loads(f.read_text(encoding="utf-8"))["strokes"]) if f.exists() else None
+
+    for g, s in syms.items():
+        parts = s.get("composes")
+        if not isinstance(parts, list) or not parts:
+            continue
+        own, got = count(g), [count(p) for p in parts]
+        if own is None or None in got:
+            continue
+        if sum(got) < own:
+            rep.warn(f"symbols/{g}.json", f"composes {' '.join(parts)} accounts for "
+                     f"{sum(got)} of {own} strokes — a part is missing")
+
+
 def main():
     syms, bad = {}, []
     for f in sorted(SYM.glob("*.json")):
@@ -500,6 +525,7 @@ def main():
         check_symbol(rep, g, s)
     check_words(rep, syms)
     check_cross(rep, syms)
+    check_stroke_counts(rep, syms)
     check_kangxi(rep, syms)
     check_sourcing_status(rep)
 
