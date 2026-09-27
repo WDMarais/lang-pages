@@ -79,6 +79,10 @@ def lesson_jobs(path):
 # Tone-demo syllables for /tones/: a representative hanzi per tone so ma1–5 always
 # exist even when no card reads them. Merged into the CN syllable jobs, keyed the same.
 TONE_DEMO = {"ma1": "妈", "ma2": "麻", "ma3": "马", "ma4": "骂", "ma5": "吗"}
+# Voices for a non-primary sense's OWN cn reading when no inventory glyph reads it.
+# The sense's glyph can't voice it: it is polyphonic by construction, and edge-tts
+# reads a bare 行 as its default xíng, never háng. So a monophonic homophone stands in.
+SENSE_VOICE = {"hang2": "杭", "huan2": "环"}
 
 
 def cn_bank_jobs():
@@ -113,13 +117,18 @@ def cn_bank_jobs():
         if r and audio_key(r) is None and (k := multi_key(r)):
             text.setdefault(k, cn.get("name") or s["glyph"])
         # a non-primary sense with its OWN cn reading (only ever a distinct sound —
-        # inherited readings resolve to the primary, already keyed) is a real clip,
-        # voiced by the glyph surface (docs/sense-model.md). setdefault keeps a shared
-        # syllable clip voiced by its existing representative.
+        # inherited readings resolve to the primary, already keyed) is a real clip.
+        # setdefault keeps a shared syllable clip voiced by its bank representative;
+        # otherwise a SENSE_VOICE homophone voices it — never the polyphonic glyph.
         for sense in resolve_senses(s):
-            for reading in sense["cn"]:
-                if k := audio_key(reading):
-                    text.setdefault(k, s["glyph"])
+            if sense["lang"] != "cn":
+                continue
+            for reading in sense["readings"]:
+                if (k := audio_key(reading)) and k not in text:
+                    if k not in SENSE_VOICE:
+                        sys.exit(f"gen-audio: {s['glyph']} sense reading «{reading}» "
+                                 f"({k}) has no voice — add a homophone to SENSE_VOICE")
+                    text[k] = SENSE_VOICE[k]
     # CN words (真相・工作) are real hanzi — directly speakable, so the whole-word clip
     # is voiced by the SURFACE, not a representative syllable. setdefault so a single-
     # hanzi word (犬 → quan3) shares the glyph's syllable clip rather than re-cutting it;
@@ -146,7 +155,9 @@ def jp_bank_jobs():
         # kana is directly speakable, so no representative glyph (docs/sense-model.md).
         # setdefault dedups an inherited reading already voiced by sense 0.
         for sense in resolve_senses(s):
-            for reading in sense["jp"]:
+            if sense["lang"] != "jp":
+                continue
+            for reading in sense["readings"]:
                 if k := kana_key(reading):
                     text.setdefault(k, reading)
     # JP words (これ・人々・リンゴ) are audience-tagged lexemes; their full kana reading

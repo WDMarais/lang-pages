@@ -117,63 +117,79 @@ def check_script(rep, where, script):
 
 
 def check_senses(rep, where, s):
-    """Validate the optional `senses[]` (docs/sense-model.md): the glyph's NON-PRIMARY
-    senses, each a bundle of (gloss, denotes, per-language reading). Sense 0 IS the
-    `readings.{cn,jp}` block and is not repeated here — so `senses[]` starts at sense 1.
+    """Validate the optional `senses` (docs/sense-model.md): the glyph's NON-PRIMARY
+    senses, authored PER LANGUAGE — `{cn: [...], jp: [...]}`. Sense 0 of each language
+    IS its `readings.<lang>` block and is not repeated here. CN and JP are independent:
+    a meaning one language lacks (信 "letter" is CN-only) simply isn't listed there, and
+    the two align only by sharing a `denotes` referent.
 
     Two invariants:
-      · SHAPE — each sense carries a non-empty gloss + denotes; a declared cn/jp block
-        is an object whose `reading` is a non-empty string or a non-empty list of
-        non-empty strings (a list = polyphony within the one sense).
-      · COUPLING (gated inheritance) — a sense may OMIT language L only when the glyph
-        is monophonic in L. If L carries >1 distinct reading across sense 0 + the
-        explicit sense readings, every non-primary sense MUST declare its own L reading:
-        omitting it would silently inherit sense 0's sound onto a sense that sounds
-        different — the exact 多音字 slip the sense model exists to catch."""
+      · SHAPE — each sense is {gloss, denotes, reading?}: non-empty gloss + denotes; a
+        declared `reading` is a non-empty string or a non-empty list of non-empty
+        strings (a list = polyphony within the one sense).
+      · COUPLING (gated inheritance, within ONE language) — a sense may omit its
+        reading only when the glyph is monophonic in that language. If the language
+        carries >1 distinct reading across its sense 0 + explicit sense readings, every
+        sense in that language MUST declare its own: omitting it would silently
+        inherit sense 0's sound onto a sense that sounds different — the exact 多音字
+        slip the sense model exists to catch."""
     senses = s.get("senses")
     if senses is None:
         return
-    if not isinstance(senses, list) or not senses:
-        rep.err(where, "senses must be a non-empty list when present")
+    if isinstance(senses, list):
+        rep.err(where, "senses is per-language now — {\"cn\": [...], \"jp\": [...]} "
+                       "(docs/sense-model.md), not one shared list")
+        return
+    if not isinstance(senses, dict) or not senses or set(senses) - {"cn", "jp"}:
+        rep.err(where, "senses must be a non-empty object keyed by cn / jp")
         return
 
     base = s.get("readings") or {}
-    distinct = {"cn": set(), "jp": set()}   # every reading seen for L, sense 0 + explicit
-    omitted = {"cn": False, "jp": False}    # did SOME sense inherit L (omit it)?
-    for lang in ("cn", "jp"):
-        for x in _as_list((base.get(lang) or {}).get("reading")):
-            if _str(x):
-                distinct[lang].add(x)
-
-    for j, sense in enumerate(senses):
-        sw = f"{where} sense[{j + 1}]"
-        if not isinstance(sense, dict):
-            rep.err(sw, "sense must be an object")
+    for lang, lst in senses.items():
+        if not isinstance(lst, list) or not lst:
+            rep.err(where, f"senses.{lang} must be a non-empty list")
             continue
-        if not _str(sense.get("gloss")):
-            rep.err(sw, "gloss missing or empty")
-        if not _str(sense.get("denotes")):
-            rep.err(sw, "denotes missing or empty")
-        for lang in ("cn", "jp"):
-            block = sense.get(lang)
-            if block is None:
-                omitted[lang] = True
+        distinct = {x for x in _as_list((base.get(lang) or {}).get("reading")) if _str(x)}
+        omitted = False
+        for j, sense in enumerate(lst):
+            sw = f"{where} senses.{lang}[{j}]"
+            if not isinstance(sense, dict):
+                rep.err(sw, "sense must be an object")
                 continue
-            if not isinstance(block, dict):
-                rep.err(sw, f"{lang} must be an object")
+            if not _str(sense.get("gloss")):
+                rep.err(sw, "gloss missing or empty")
+            if not _str(sense.get("denotes")):
+                rep.err(sw, "denotes missing or empty")
+            if "reading" not in sense:
+                omitted = True
                 continue
-            vals = _as_list(block.get("reading"))
+            vals = _as_list(sense["reading"])
             if not vals or not all(_str(x) for x in vals):
-                rep.err(sw, f"{lang}.reading must be a non-empty string or list of strings")
+                rep.err(sw, "reading must be a non-empty string or list of strings")
                 continue
-            distinct[lang].update(vals)
+            distinct.update(vals)
+        if omitted and len(distinct) > 1:
+            rep.err(where, f"a {lang} sense omits its reading but the glyph is polyphonic "
+                           f"in {lang} ({len(distinct)} readings: "
+                           f"{' '.join(sorted(distinct))}) — every {lang} sense must "
+                           f"declare its own reading")
 
-    for lang in ("cn", "jp"):
-        if omitted[lang] and len(distinct[lang]) > 1:
-            rep.err(where, f"a sense omits {lang} but the glyph is polyphonic in {lang} "
-                           f"({len(distinct[lang])} readings: "
-                           f"{' '.join(sorted(distinct[lang]))}) — every non-primary "
-                           f"sense must declare its own {lang} reading")
+
+def check_denotes(rep, where, s):
+    """Validate the optional `denotes` override (docs/sense-model.md): `{"jp": slug}`
+    points JP's sense 0 at its own referent when the JP word means something else
+    (這 crawl, not 这 this). JP only — the CN primary IS its gloss (every referent
+    lookup keys on that), so a CN override would fork the identity; re-gloss instead.
+    The slug must already be canonical (referent_slug of itself)."""
+    d = s.get("denotes")
+    if d is None:
+        return
+    if not isinstance(d, dict) or set(d) != {"jp"}:
+        rep.err(where, 'denotes must be {"jp": "<referent-slug>"} — only JP\'s sense 0 '
+                       "can be split off; the CN primary is its gloss")
+        return
+    if not _str(d["jp"]) or d["jp"] != referent_slug(d["jp"]):
+        rep.err(where, f"denotes.jp {d['jp']!r} is not a canonical referent slug")
 
 
 def check_symbol(rep, g, s):
@@ -269,6 +285,7 @@ def check_symbol(rep, g, s):
 
     # non-primary senses (docs/sense-model.md) — shape + the polyphony coupling rule
     check_senses(rep, where, s)
+    check_denotes(rep, where, s)
 
     # audio: a reading the phonetics normaliser cannot key gets no voice clip.
     cn = (readings or {}).get("cn") or {}
@@ -318,10 +335,15 @@ def check_words(rep, syms):
                      or head["readings"]["jp"].get("gloss", ""))
             # A polysemous head denotes ANY of its senses (docs/sense-model.md): the
             # bare-glyph word may rejoin the primary gloss OR a non-primary sense's
-            # referent (生 → r:life or r:raw), so hold it to the union, not just sense 0.
+            # referent (生 → r:life or r:raw), so hold it to the union, not just sense 0 —
+            # the senses of the word's OWN language (a JP word can't mean a CN-only sense).
             want = {referent_slug(gloss)}
-            want |= {sense["denotes"] for sense in head.get("senses") or []
-                     if _str(sense.get("denotes"))}
+            if w.get("audience") == "jp" and isinstance(head.get("denotes"), dict):
+                want.add(head["denotes"].get("jp"))
+            senses = head.get("senses")
+            senses = senses if isinstance(senses, dict) else {}
+            want |= {sense["denotes"] for sense in senses.get(w.get("audience"), [])
+                     if isinstance(sense, dict) and _str(sense.get("denotes"))}
             if _str(w.get("denotes")) and w["denotes"] not in want:
                 rep.warn(where, f"denotes {w['denotes']!r} != head {parts[0]} "
                                 f"referent(s) {' '.join(sorted(want))}")

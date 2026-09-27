@@ -1,7 +1,8 @@
 # The sense model — polysemy & polyphony as one mechanism
 
-**Status: design, not implemented.** This is the spec to review before code lands. It
-**supersedes `docs/polyphonic-readings.md`** (the reading→list idea): that axis is a
+**Status: implemented** (生, 行, 还, 信, 这). Revised 2026-09-27: senses are authored
+**per language** — CN and JP no longer share one sense list (see *Why per-language*).
+It **supersedes `docs/polyphonic-readings.md`** (the reading→list idea): that axis is a
 special case of what follows, and its still-live details — the representative-voicing
 bug and per-reading audio derivation — are carried in here.
 
@@ -25,93 +26,124 @@ deferred (see the `polysemy-ground-up-design` note) pending this model.
 
 ## The model: a **sense** between glyph and referent
 
-The primitive that captures both axes is a **sense** — a bundle of *(reading(s) per
-language, gloss, referent)*. A glyph owns an ordered **list of senses**; each sense
-denotes one referent and carries its own reading-list per language (→ its own audio).
+The primitive that captures both axes is a **sense** — a bundle of *(reading(s), gloss,
+referent)* **in one language**. Each language owns an ordered **list of senses** for the
+glyph; each sense denotes one referent and carries its own reading-list (→ its own audio).
+The two languages' lists are independent and meet **only at the referent**:
 
 ```
-glyph 生
- ├─ sense 0 (primary)  cn shēng   jp [せい, しょう]   gloss "life"        → r:life
- ├─ sense 1            cn ―        jp [なま]           gloss "raw; fresh"  → r:raw
- └─ sense 2            cn ―        jp [は, う, い]     gloss "to grow"     → r:grow
+glyph 行            CN                                JP
+ r:go         sense 0  xíng  "to go; to walk"     sense 0  いく     "to go; to carry out"
+ r:capable            xíng  "capable; OK"                ―
+ r:row                háng  "row; line"                  ぎょう   "line (of text)"
+ r:profession         háng  "profession; trade"          ―
+ r:carry-out          ―                                  おこなう "to carry out"
 ```
 
-Today's mono-sense glyph is **a list of one** — which is the entire migration story:
-the existing `readings.{cn,jp}` block *is* sense 0. A sense sits on the **core** side of
+A mono-sense glyph is **a list of one** per language — which is the entire migration
+story: the existing `readings.<lang>` block *is* that language's sense 0. A sense sits on the **core** side of
 the core/interface seam for its referent (language-neutral meaning), while its readings
 and gloss are **interface** (per-language) — consistent with `glossary.md`.
 
 ## The four settled decisions
 
 1. **Bundle, not matrix.** A sense = *(readings + gloss + referent)*. One sound may
-   recur across senses (生 shēng in all three); we do **not** model an orthogonal
-   reading×sense matrix. Bundle holds every case we have; the matrix (one sound fanning
-   into several sub-senses, e.g. 行 háng → row/profession/business) is deferred until a
-   real case demands it, and would then split into multiple senses that share a reading.
-2. **Keep primary + optional `senses[]`.** `readings.{cn,jp}` stays as sense 0; extra
-   senses live in an optional `senses[]`. Back-compatible — the vast majority of the 349
-   symbols are untouched.
+   recur across senses (生 shēng; 行 háng → row *and* profession, two senses sharing a
+   reading); we do **not** model an orthogonal reading×sense matrix.
+2. **Keep primary + optional per-language `senses`.** `readings.<lang>` stays as that
+   language's sense 0; extra senses live in an optional `senses: {cn: [...], jp: [...]}`.
+   Back-compatible — the vast majority of symbols are untouched.
 3. **On-demand enumeration.** Add a sense when a word or lesson needs it (monotonic
    enrichment). 生 gets *raw* now; *grow* arrives with 生える. No exhaustive dictionary
    pass.
 4. **Per-language, override-else-inherit, gated** (see next section).
+5. **CN and JP are decoupled; they align by referent.** (Revised 2026-09-27.)
+
+## Why per-language
+
+The first cut shared one sense list across both languages, each sense carrying an
+optional `cn` and `jp` reading. That force-aligned two lexicons that don't align: a
+meaning one language has and the other lacks had no honest encoding. 行 "profession"
+(háng) has no JP reading, and "omit JP" meant *inherit いく* — false — while the gate
+(rightly) refused an empty one. The ingest that forced it was full of such cases:
+
+- 这 "this" vs JP 這 "to crawl"; 还 hái "still" vs JP 還 "to return";
+- 信 "letter" and 行 "profession" exist in CN only.
+
+The fix is to stop aligning by position. Each language lists its own senses; a CN sense
+and a JP sense that **share a `denotes`** are the same referent block in the dossier
+(生 raw: shēng + なま; 行 row: háng + ぎょう). The referent was always the cross-lingual
+join key — words already rejoin through it — so senses now use it too.
+
+**JP's sense 0 can split off.** Normally JP's sense 0 shares the glyph's primary
+referent (the CN gloss's slug). When the JP word means something else, the symbol says
+so with `"denotes": {"jp": "<slug>"}` — 这 → `{"jp": "crawl"}`, 还 → `{"jp": "return"}`
+(which rejoins CN 还's huán sense *and* 回). JP only: the CN primary **is** its gloss,
+and every referent lookup (Kangxi spine, referent images, grounding) keys on that, so a
+CN override would fork the glyph's identity — re-gloss instead.
 
 ## Reading ↔ sense coupling
 
-A non-primary sense states a reading **only for the language where it differs**; an
-omitted language inherits the **primary sense's** reading for that language.
+A non-primary sense may **omit its reading**; it then inherits its own language's
+sense 0 reading. A sense never inherits from, or has to say anything about, the other
+language.
 
 The default is safe only where inheritance is unambiguous, and the gate draws that line
 mechanically:
 
-> A non-primary sense may omit language *L*'s reading **iff the glyph resolves to a
-> single distinct sound in *L***. If the glyph carries >1 reading in *L* across its
-> senses, every non-primary sense **must** state its own *L* reading — omission is a
-> `check-source` **error**, not a silent default.
+> A sense in language *L* may omit its reading **iff the glyph resolves to a single
+> distinct sound in *L*** (sense 0 + every explicit *L* sense reading). Otherwise every
+> *L* sense **must** state its own — omission is a `check-source` **error**, not a
+> silent default.
 
-| glyph | CN | JP | behaviour |
-|-------|----|----|-----------|
-| 生 | monophonic (shēng) | per-sense | CN inherits shēng freely; JP explicit (なま/せい/は… all differ) |
-| 只 | polyphonic (zhǐ/zhī) | — | the zhī sense **must** declare `cn: {reading:"zhī"}` — gate enforces |
-| 行 | polyphonic (xíng/háng) | — | any háng sense **must** declare it — no silent xíng |
-| 外 | two readings, one sense | — | not a `senses[]` case at all — a reading-list *within* sense 0 |
+| glyph | CN senses | JP senses | behaviour |
+|-------|-----------|-----------|-----------|
+| 生 | raw (inherits shēng) | raw なま | CN monophonic → omits freely; JP states なま |
+| 信 | letter (inherits xìn) | — | CN-only meaning; JP simply lists nothing |
+| 行 | capable xíng · row háng · profession háng | row ぎょう · carry-out おこなう | polyphonic in both → every sense explicit, even xíng |
+| 只 | the zhī sense **must** declare `"reading": "zhī"` | — | gate enforces |
+| 外 | — | — | two readings, one sense: a reading-list *within* sense 0 |
 
-This is decision-3-from-the-chat (override-when-provided) made **per-language**
-(decision 2), demanding the **explicit** of decision 1 *exactly and only* where
-inheritance would be a guess. DRY in the common case (secondary sense, same sound,
-meaning-only split — the bulk of CN polysemy); enforced-explicit where it would rot.
-
-Inheritance always targets **sense 0**, a well-defined anchor thanks to keep-primary.
+DRY in the common case (secondary sense, same sound — the bulk of CN polysemy);
+enforced-explicit where inheritance would be a guess. Inheritance always targets the
+language's own **sense 0**.
 
 ## Schema
 
-`senses[]` is a sibling of `readings`/`programs`/`composes` on the symbol. Each entry:
+`senses` and `denotes` are siblings of `readings`/`programs`/`composes` on the symbol
+(deliberately **not** inside `readings.<lang>`, which is projected wholesale into cards
+and bindings):
 
 ```jsonc
-// data/symbols/生.json (illustrative)
+// data/symbols/还.json
 "readings": {
-  "cn": { "name": "生", "reading": "shēng", "gloss": "life" },      // sense 0 (primary)
-  "jp": { "name": "生", "reading": ["せい","しょう"], "gloss": "life" }
+  "cn": { "name": "还", "reading": "hái", "gloss": "still; yet; also; even more" },  // CN sense 0
+  "jp": { "name": "還", "reading": "カン", "gloss": "to return; to send back" }       // JP sense 0
 },
-"senses": [
-  { "gloss": "raw; fresh; uncooked", "denotes": "raw",
-    "jp": { "reading": ["なま"] } },                                 // cn omitted → inherit shēng
-  { "gloss": "to grow; to be born", "denotes": "grow",
-    "jp": { "reading": ["は","う","い"] } }
-]
+"denotes": { "jp": "return" },            // JP sense 0 → r:return, not the CN primary r:still
+"senses": {
+  "cn": [ { "gloss": "to return; to give back", "denotes": "return", "reading": "huán" } ]
+}
 ```
 
-- A sense entry is `{ gloss, denotes, cn?: { reading }, jp?: { reading } }`.
-- `cn`/`jp` are optional; absence = inherit-or-error per the coupling rule.
-- `reading` is a **string or list** (list = polyphony within that sense; bare string =
-  list of one). First element = that language's primary reading for the sense.
-- `denotes` is the referent slug the sense points at (same field words already use), so
-  a sense and a word can rejoin the same referent.
-- **Primary marker** = position (sense 0 = the `readings` block). `senses[]` are the
-  non-primary senses, in teaching order.
+- `senses` is `{ cn?: [sense...], jp?: [sense...] }`; a sense is `{ gloss, denotes, reading? }`.
+- `reading` is a **string or list** (list = polyphony within that sense); omitted =
+  inherit-or-error per the coupling rule.
+- `denotes` (on a sense) is the referent slug it points at — the same field words use,
+  so a sense, a word, and the other language's sense can all rejoin one referent.
+- `denotes` (on the symbol) is `{ "jp": slug }` only, splitting JP's sense 0 off the
+  primary referent. It must be a canonical slug.
+- **Primary marker** = position (sense 0 = the `readings.<lang>` block); listed senses are
+  the non-primary ones, in teaching order.
 
-Back-compat: a file with no `senses[]` is a one-sense glyph; `readings.<lang>.reading` as
-a bare string is a one-reading sense. Nothing to migrate until a glyph needs a 2nd sense.
+**Graph projection.** `build-graph` groups every (language, sense) — each sense 0 first —
+by referent: one `denotes` edge per referent, and, when the glyph has more than one, the
+node carries them as `senses: [{gloss, denotes, cn?: {readings, audioKeys}, jp?: {...}}]`,
+sense 0 first. The 义 bay renders that list as-is (one block per referent, a chip per
+language that has a reading there); a mono-referent node carries no `senses`.
+
+Back-compat: a file with no `senses` is a one-sense glyph. The old shared-list shape
+(`senses: [...]`) is a gate error pointing here.
 
 ## What it buys
 
@@ -142,6 +174,12 @@ reading in that language — so a polyphonic char like 只 never re-voices a sha
 with the wrong reading. With senses, "monophonic" is well-defined: the glyph's senses
 resolve to one sound in *L*.
 
+A sense's **own** CN reading is the sharp case: its glyph is polyphonic by construction,
+so edge-tts would read 行 as xíng, never háng. When no inventory glyph already voices the
+sound, `gen-audio.SENSE_VOICE` names a monophonic homophone (hang2 → 杭, huan2 → 环).
+A sense reading with neither stops the build instead of being voiced wrong. JP needs no
+table: its clips are voiced from the kana.
+
 ## Interaction with `script.traditional`
 
 `traditional-script.md` already sense-conditions forms via a free-text `when`
@@ -150,33 +188,25 @@ gestures at: a form entry's `when` should reference a **sense** (by its `denotes
 so 只's zhī/measure-word sense and its 隻 traditional form point at each other instead of
 matching on prose. Out of scope for the first cut; noted so the two don't drift.
 
-## Touchpoints (supersedes the polyphony memo's list)
+## Touchpoints (as built)
 
-- **Schema** `data/symbols/*.json`: optional `senses[]`; `reading` string-or-list.
-- **`symbols_io`** (`card_audio_keys`, `PROGRAM_TIERS` neighbours): resolve each sense's
-  readings (own or inherited), emit a key per reading; keep the primary key where a
-  scalar is still expected during migration.
-- **`build-graph.py`**: mint a referent + `denotes` edge **per sense** (not just the
-  gloss-derived primary); carry per-sense readings/keys onto the binding.
-- **`build-pages.py` / dossier**: render N senses, each reading with its own play button
-  and the sense's gloss + referent.
-- **`gen-audio.py`**: (a) a clip per resolved reading; (b) prefer a single-reading glyph
-  as each shared syllable's representative (the tone-safety fix).
-- **`check-source.py`**: (a) bare-glyph word valid if `denotes` ∈ glyph's sense
-  referents; (b) the coupling-rule guard (omitted reading legal iff monophonic in *L*);
-  (c) validate each sense (non-empty gloss, present `denotes`, valid single-syllable CN
-  readings).
-- **`cards3.js` / glyph dossier**: N readings × senses, each its own audio.
+- **`symbols_io.resolve_senses`**: flat `{lang, gloss, denotes, readings}` per listed
+  sense, readings resolved (own, else the language's sense 0).
+- **`build-graph.py`**: groups sense 0s + listed senses by referent → `denotes` edges and
+  the node's `senses` blocks; `denotes.jp` splits JP's sense 0.
+- **`gen-audio.py`**: a clip per resolved reading, per language bank.
+- **`check-source.py`**: `check_senses` (shape + per-language coupling; old list shape is
+  an error), `check_denotes` (JP-only, canonical slug); a bare-glyph word may denote any
+  referent of its **own language's** senses (or JP's split-off sense 0).
+- **`cards3.js` 义 bay**: renders `node.senses` when present, else the single primary.
 
-## First citizen & rollout
+## Rollout
 
-1. Land the schema + build/gate/audio changes above, mono-sense files unchanged.
-2. **Re-ingest 生**: add sense 1 `{ gloss:"raw; fresh", denotes:"raw", jp:{reading:["なま"]} }`;
-   restore the 生 (なま) word (it now rejoins r:raw via the sense); `nama.mp3` regenerates.
-   Un-defer the `polysemy-ground-up-design` item.
-3. Backfill opportunistically: audit `gen-audio`'s chosen syllable representatives
+1. Done: schema + build/gate/audio; 生 migrated (raw in both CN and JP — CN 生 is raw
+   too, 生肉); 行 / 还 / 信 / 这 authored (2026-09-27).
+2. Backfill opportunistically: audit `gen-audio`'s chosen syllable representatives
    against multi-reading glyphs (只 first), and add senses where a shipped word already
-   strains the head-referent rule.
+   strains the head-referent rule. 生's *grow* sense arrives with 生える.
 
 ## Open questions
 

@@ -238,7 +238,7 @@ srs-tool's type-based slots (see Projection).
       distinction from 二, so it became `pair`.
     - Known exception, left alone: 里 keeps `village` (its Kangxi-166 identity) even
       though simplified CN merged 裏 "inside" into it. That is a second *sense*, and
-      belongs in `senses[]` per `docs/sense-model.md`, not in a re-gloss.
+      belongs in `senses.cn` per `docs/sense-model.md`, not in a re-gloss.
 
 ## Worked cluster: 木
 

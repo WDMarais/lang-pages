@@ -27,6 +27,7 @@ from symbols_io import (
     referent_label,
     referent_slug,
     resolve_senses,
+    _as_list,
     bind_programs,
     unbind_programs,
 )
@@ -222,30 +223,47 @@ def build():
             ref_label_cands.setdefault(rid, []).append(gloss)
             edges.append({"from": f"g:{g}", "to": rid, "kind": "denotes"})
 
-            # A polysemous glyph denotes MORE than its primary gloss: each non-primary
-            # sense (docs/sense-model.md) mints/rejoins its own referent + `denotes`
-            # edge, and rides onto the node as a resolved `senses` list (readings per
-            # language → content-keyed audio) for the dossier. sense 0 is the block
-            # above; `senses[]` are the rest. Mono-sense glyphs (the vast majority) add
-            # nothing here. Not in `to_card`, so the round-trip proof is untouched.
-            senses = []
-            for sense in resolve_senses(symbols[g]):
+            # A glyph can denote MORE than its primary gloss (docs/sense-model.md). CN and
+            # JP senses are authored independently and align only by referent, so every
+            # (language, sense) pair — each language's sense 0 first, then its authored
+            # senses — is grouped by `denotes` into one dossier block per referent, one
+            # `denotes` edge each (生 raw: CN shēng + JP なま = one block). JP's sense 0
+            # normally shares the primary referent above; `denotes.jp` splits it off
+            # when the JP word means something else (這 crawl ≠ 这 this). The node
+            # carries the blocks as `senses` — sense 0 first — only when there is more
+            # than one referent; mono-sense glyphs (the vast majority) add nothing.
+            # Not in `to_card`, so the round-trip proof is untouched.
+            sym = symbols[g]
+            jp_primary = (sym.get("denotes") or {}).get("jp") or rid[2:]
+            entries = [
+                {"lang": "cn", "gloss": gloss, "denotes": rid[2:],
+                 "readings": _as_list(c["cn"].get("reading"))},
+                {"lang": "jp", "gloss": c["jp"].get("gloss") or gloss, "denotes": jp_primary,
+                 "readings": _as_list(c["jp"].get("reading"))},
+                *resolve_senses(sym),
+            ]
+            views = {}
+            for sense in entries:
                 if not sense["denotes"]:
                     continue
                 srid = f"r:{sense['denotes']}"
-                nodes.setdefault(srid, {"id": srid, "kind": "referent", "label": ""})
-                ref_label_cands.setdefault(srid, []).append(sense["gloss"])
-                edges.append({"from": f"g:{g}", "to": srid, "kind": "denotes"})
-                view = {"gloss": sense["gloss"], "denotes": sense["denotes"]}
-                for lang, keyf in (("cn", cn_key), ("jp", kana_key)):
-                    if sense[lang]:
-                        view[lang] = {
-                            "readings": sense[lang],
-                            "audioKeys": [k for r in sense[lang] if (k := keyf(r))],
-                        }
-                senses.append(view)
-            if senses:
-                nodes[f"g:{g}"]["senses"] = senses
+                if srid not in views:
+                    if srid != rid:          # the primary's edge is already out
+                        nodes.setdefault(srid, {"id": srid, "kind": "referent", "label": ""})
+                        ref_label_cands.setdefault(srid, []).append(sense["gloss"])
+                        edges.append({"from": f"g:{g}", "to": srid, "kind": "denotes"})
+                    views[srid] = {"gloss": sense["gloss"], "denotes": sense["denotes"]}
+                keyf = cn_key if sense["lang"] == "cn" else kana_key
+                if sense["readings"] and sense["lang"] not in views[srid]:
+                    views[srid][sense["lang"]] = {
+                        "readings": sense["readings"],
+                        "audioKeys": [k for r in sense["readings"] if (k := keyf(r))],
+                    }
+            if len(views) > 1:
+                # emit cn before jp inside each view, whatever order the langs arrived in
+                nodes[f"g:{g}"]["senses"] = [
+                    {k: v[k] for k in ("gloss", "denotes", "cn", "jp") if k in v}
+                    for v in views.values()]
 
             # composes ← example chars (union CN+JP, dedup); seed frontier stubs.
             # The part (this glyph) folds onto its canonical twin, if any.
