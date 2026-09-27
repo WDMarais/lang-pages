@@ -262,10 +262,6 @@ function scriptChip(s) {
   return html`<span class="sc-trad">${segs}</span>`;
 }
 
-// ── senses dossier (polysemy / polyphony) ──
-// A glyph's EXTRA senses ride on the graph node as `senses` (build-graph stamps
-// them from the authored senses[] via the coupling rule; see docs/sense-model.md).
-// Sense 0 is the primary card above — so when the glyph carries more, this panel
 // ── 义 bay: the concrete-referent anchor, shared by /graph/ and /glyph/ ──────────
 // One block per SENSE — the referent the glyph POINTS AT (image + label), plus the
 // sound(s) that sense takes per language. This is the "a picture-and-sound of an
@@ -297,6 +293,22 @@ function refSenses(G, node) {
     const label = (rid && G.refLabel[rid]) || node.gloss || '';
     return label ? [{ label, img: senseImg(rid), readings: [{ cls, tag, reading: node.reading || '', src }] }] : [];
   }
+  // A glyph with more than one referent carries them all as `senses` — sense 0 first,
+  // CN and JP readings grouped under whichever referent each language's sense points
+  // at (build-graph; docs/sense-model.md), so 这 shows 中 zhè under "this" and 日 はう
+  // under "to crawl" rather than はう under "this".
+  if (node.senses) {
+    const chip = (s, lang, cls, tag, bank) => {
+      const v = s[lang] || {};
+      const key = (v.audioKeys || [])[0];
+      return { cls, tag, reading: (v.readings || [])[0] || '', src: key ? `${bank}${key}.mp3` : '' };
+    };
+    return node.senses.map(s => ({
+      label: (s.denotes && G.refLabel[`r:${s.denotes}`]) || s.gloss || '',
+      img: senseImg(s.denotes ? `r:${s.denotes}` : ''),
+      readings: [chip(s, 'cn', 'ref-cn', '中', CN_BANK), chip(s, 'jp', 'ref-jp', '日', JP_BANK)],
+    }));
+  }
   const cn = G.bindById[`b:${node.glyph}@cn`], jp = G.bindById[`b:${node.glyph}@jp`];
   // sense 0 — the readings block; label handle is the referent, falling back to gloss.
   const prid = G.denotesOf[node.glyph];
@@ -308,15 +320,7 @@ function refSenses(G, node) {
       { cls: 'ref-jp', tag: '日', reading: (jp && jp.readings[0]) || '', src: node.jpAudioKey ? `${JP_BANK}${node.jpAudioKey}.mp3` : '' },
     ],
   };
-  const extras = (node.senses || []).map(s => ({
-    label: (s.denotes && G.refLabel[`r:${s.denotes}`]) || s.gloss || '',
-    img: senseImg(s.denotes ? `r:${s.denotes}` : ''),
-    readings: [
-      { cls: 'ref-cn', tag: '中', reading: ((s.cn || {}).readings || [])[0] || '', src: ((s.cn || {}).audioKeys || [])[0] ? `${CN_BANK}${s.cn.audioKeys[0]}.mp3` : '' },
-      { cls: 'ref-jp', tag: '日', reading: ((s.jp || {}).readings || [])[0] || '', src: ((s.jp || {}).audioKeys || [])[0] ? `${JP_BANK}${s.jp.audioKeys[0]}.mp3` : '' },
-    ],
-  }));
-  return [primary, ...extras];
+  return [primary];
 }
 function renderRefBay(G, node) {
   const senses = refSenses(G, node).filter(s => s.label);
@@ -324,12 +328,14 @@ function renderRefBay(G, node) {
   const many = senses.length > 1;
   // The referent leads each block — its label now, its image when one lands — so the
   // eye catches the MEANING (life vs raw), not the glyph (already huge in the card).
+  // The label is NOT `.en`: hide-English must not strip it, or the blocks collapse
+  // to bare readings with nothing saying which referent each one is.
   const blocks = senses.map((s, i) => html`
         <div class="ref-sense">
           ${many ? html`<span class="ref-num">${i + 1}</span>` : ''}
           ${s.img ? html`<img class="ref-img" src="${s.img}" alt="">` : ''}
           <div class="ref-info">
-            <div class="ref-label en">${s.label}</div>
+            <div class="ref-label">${s.label}</div>
             ${refReadingChips(s.readings)}
           </div>
         </div>`);

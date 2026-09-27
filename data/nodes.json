@@ -2493,12 +2493,51 @@
       "jpAudioKey": "shin",
       "script": {
         "same": true
-      }
+      },
+      "senses": [
+        {
+          "gloss": "to believe; to trust",
+          "denotes": "believe",
+          "cn": {
+            "readings": [
+              "xìn"
+            ],
+            "audioKeys": [
+              "xin4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "シン"
+            ],
+            "audioKeys": [
+              "shin"
+            ]
+          }
+        },
+        {
+          "gloss": "letter; message",
+          "denotes": "letter",
+          "cn": {
+            "readings": [
+              "xìn"
+            ],
+            "audioKeys": [
+              "xin4"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:believe",
       "kind": "referent",
       "label": "to believe"
+    },
+    {
+      "id": "r:letter",
+      "kind": "referent",
+      "label": "letter"
     },
     {
       "id": "g:億",
@@ -3069,7 +3108,7 @@
     {
       "id": "r:go",
       "kind": "referent",
-      "label": "go"
+      "label": "to go"
     },
     {
       "id": "g:又",
@@ -5339,6 +5378,26 @@
       "jpAudioKey": "sei",
       "senses": [
         {
+          "gloss": "life",
+          "denotes": "life",
+          "cn": {
+            "readings": [
+              "shēng"
+            ],
+            "audioKeys": [
+              "sheng1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "せい"
+            ],
+            "audioKeys": [
+              "sei"
+            ]
+          }
+        },
+        {
           "gloss": "raw; fresh; uncooked",
           "denotes": "raw",
           "cn": {
@@ -6406,12 +6465,105 @@
         "image": ""
       },
       "cnAudioKey": "xing2",
-      "jpAudioKey": "iku"
+      "jpAudioKey": "iku",
+      "senses": [
+        {
+          "gloss": "to go; to walk",
+          "denotes": "go",
+          "cn": {
+            "readings": [
+              "xíng"
+            ],
+            "audioKeys": [
+              "xing2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "いく"
+            ],
+            "audioKeys": [
+              "iku"
+            ]
+          }
+        },
+        {
+          "gloss": "capable; competent; OK",
+          "denotes": "capable",
+          "cn": {
+            "readings": [
+              "xíng"
+            ],
+            "audioKeys": [
+              "xing2"
+            ]
+          }
+        },
+        {
+          "gloss": "row; line",
+          "denotes": "row",
+          "cn": {
+            "readings": [
+              "háng"
+            ],
+            "audioKeys": [
+              "hang2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ぎょう"
+            ],
+            "audioKeys": [
+              "gyou"
+            ]
+          }
+        },
+        {
+          "gloss": "profession; trade; line of business",
+          "denotes": "profession",
+          "cn": {
+            "readings": [
+              "háng"
+            ],
+            "audioKeys": [
+              "hang2"
+            ]
+          }
+        },
+        {
+          "gloss": "to carry out; to conduct",
+          "denotes": "carry-out",
+          "jp": {
+            "readings": [
+              "おこなう"
+            ],
+            "audioKeys": [
+              "okonau"
+            ]
+          }
+        }
+      ]
     },
     {
-      "id": "r:crossroads",
+      "id": "r:capable",
       "kind": "referent",
-      "label": "crossroads"
+      "label": "capable"
+    },
+    {
+      "id": "r:row",
+      "kind": "referent",
+      "label": "row"
+    },
+    {
+      "id": "r:profession",
+      "kind": "referent",
+      "label": "profession"
+    },
+    {
+      "id": "r:carry-out",
+      "kind": "referent",
+      "label": "to carry out"
     },
     {
       "id": "g:衣",
@@ -6948,7 +7100,41 @@
             "glyph": "還"
           }
         ]
-      }
+      },
+      "senses": [
+        {
+          "gloss": "still; yet; also; even more",
+          "denotes": "still",
+          "cn": {
+            "readings": [
+              "hái"
+            ],
+            "audioKeys": [
+              "hai2"
+            ]
+          }
+        },
+        {
+          "gloss": "to return; to send back",
+          "denotes": "return",
+          "cn": {
+            "readings": [
+              "huán"
+            ],
+            "audioKeys": [
+              "huan2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "カン"
+            ],
+            "audioKeys": [
+              "kan"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:still",
@@ -6973,7 +7159,38 @@
             "glyph": "這"
           }
         ]
-      }
+      },
+      "senses": [
+        {
+          "gloss": "this; these",
+          "denotes": "this",
+          "cn": {
+            "readings": [
+              "zhè"
+            ],
+            "audioKeys": [
+              "zhe4"
+            ]
+          }
+        },
+        {
+          "gloss": "to crawl; (archaic) this",
+          "denotes": "crawl",
+          "jp": {
+            "readings": [
+              "はう"
+            ],
+            "audioKeys": [
+              "hau"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:crawl",
+      "kind": "referent",
+      "label": "to crawl"
     },
     {
       "id": "g:进",

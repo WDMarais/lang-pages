@@ -55,24 +55,27 @@ def _as_list(reading):
 
 
 def resolve_senses(sym):
-    """The glyph's NON-PRIMARY senses (`sym['senses']`) with per-language readings
-    resolved by the coupling rule: a sense that omits language L inherits sense 0's
-    (the `readings.{cn,jp}` block) L reading — see docs/sense-model.md. Sense 0 itself
-    is excluded (it *is* that block). Returns a list of
-        {gloss, denotes, cn: [reading...], jp: [reading...]}
+    """The glyph's NON-PRIMARY senses, per language (`sym['senses'] = {cn: [...],
+    jp: [...]}`), with each sense's reading resolved: a sense that omits its reading
+    inherits THAT LANGUAGE's sense 0 (the `readings.<lang>` block) — see
+    docs/sense-model.md. CN and JP senses are independent; they align only by sharing
+    a `denotes` referent. Sense 0 itself is excluded (it *is* the readings block).
+    Returns a flat list, CN senses then JP, of
+        {lang, gloss, denotes, readings: [reading...]}
     with readings always a list (possibly empty when L has no primary to inherit).
     Purely projective — the gate validates the raw shape; build/audio consume this."""
     base = sym.get("readings") or {}
     out = []
-    for sense in sym.get("senses") or []:
-        entry = {"gloss": sense.get("gloss", ""), "denotes": sense.get("denotes", "")}
-        for lang in ("cn", "jp"):
-            block = sense.get(lang) or {}
-            if block.get("reading") is not None:
-                entry[lang] = _as_list(block["reading"])          # own reading (override)
-            else:
-                entry[lang] = _as_list((base.get(lang) or {}).get("reading"))  # inherit sense 0
-        out.append(entry)
+    for lang in ("cn", "jp"):
+        for sense in (sym.get("senses") or {}).get(lang) or []:
+            own = sense.get("reading")
+            out.append({
+                "lang": lang,
+                "gloss": sense.get("gloss", ""),
+                "denotes": sense.get("denotes", ""),
+                "readings": _as_list(own if own is not None
+                                     else (base.get(lang) or {}).get("reading")),
+            })
     return out
 
 
