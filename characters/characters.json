@@ -1580,6 +1580,25 @@
           "wk": null
         },
         {
+          "glyph": "井",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jing3",
+          "jpAudioKey": "i",
+          "script": {"same": true},
+          "cn": {
+            "name": "井", "reading": "jǐng", "gloss": "well (for water)",
+            "extra": "水井、井水 · 进 的声旁"
+          },
+          "jp": {
+            "name": "井", "reading": "い", "gloss": "well (for water)",
+            "extra": "漢字「井」(い · セイ・ショウ) · 井戸(いど)、天井(てんじょう)"
+          },
+          "wk": null,
+          "kanji": { "name": "Well", "readings": ["い"], "on": false, "level": 14 }
+        },
+        {
           "glyph": "些",
           "tag": "char",
           "image": "",
@@ -1798,6 +1817,25 @@
           },
           "wk": null,
           "pdc": { "name": "use", "kind": "meaning", "level": 2 }
+        },
+        {
+          "glyph": "信",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xin4",
+          "jpAudioKey": "shin",
+          "script": {"same": true},
+          "cn": {
+            "name": "信", "reading": "xìn", "gloss": "to believe; to trust; letter, message",
+            "extra": "相信、信任、写信、信息 · 亻 + 言（人言为信）"
+          },
+          "jp": {
+            "name": "信", "reading": "シン", "gloss": "to believe; trust, faith",
+            "extra": "漢字「信」(シン) · 信じる(しんじる)、信用(しんよう)、自信(じしん) · 「手紙」の意は日本語にはない"
+          },
+          "wk": null,
+          "pdc": { "name": "letter", "kind": "meaning", "level": 5 }
         },
         {
           "glyph": "億",
@@ -2717,6 +2755,25 @@
           },
           "wk": null,
           "pdc": { "name": "real", "kind": "meaning", "level": 2 }
+        },
+        {
+          "glyph": "家",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jia1",
+          "jpAudioKey": "ie",
+          "script": {"same": true},
+          "cn": {
+            "name": "家", "reading": "jiā", "gloss": "home; family, household; house; (suffix) specialist",
+            "extra": "家里、回家、国家、大家、作家 · 宀（屋）+ 豕（猪）"
+          },
+          "jp": {
+            "name": "家", "reading": "いえ", "gloss": "house; home; family",
+            "extra": "漢字「家」(いえ · や · カ・ケ) · 家(いえ)、家族(かぞく)、作家(さっか)"
+          },
+          "wk": null,
+          "pdc": { "name": "home", "kind": "meaning", "level": 5 }
         },
         {
           "glyph": "寸",
@@ -4034,6 +4091,25 @@
           "pd": { "name": "insect", "level": 4, "kind": "meaning" }
         },
         {
+          "glyph": "行",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xing2",
+          "jpAudioKey": "iku",
+          "cn": {
+            "name": "行", "reading": "xíng", "gloss": "crossroads; go, walk; capable, OK",
+            "extra": "康熙部首 144 · 行走、不行、行李 · 另读 háng：行（排、列）、行业、银行 · 彳 + 亍"
+          },
+          "jp": {
+            "name": "行", "reading": "いく", "gloss": "go; carry out; line (of text)",
+            "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)"
+          },
+          "wk": null,
+          "pd": { "name": "cane", "level": 5, "kind": "mnemonic" },
+          "pdc": { "name": "capable", "kind": "meaning", "level": 5 }
+        },
+        {
           "glyph": "西",
           "tag": "char",
           "image": "",
@@ -4267,6 +4343,63 @@
           "wk": { "name": "Car", "level": 4, "kind": "meaning" },
           "pd": { "name": "cart", "level": 1, "kind": "meaning" },
           "pdc": { "name": "cart", "kind": "meaning", "level": 1 }
+        },
+        {
+          "glyph": "还",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "hai2",
+          "jpAudioKey": "kan",
+          "script": {"traditional": [{"glyph": "還"}]},
+          "cn": {
+            "name": "还", "reading": "hái", "gloss": "still; yet; also; even more",
+            "extra": "还是、还有、还要 · 另读 huán：归还、还钱（归还）· 不 + 辶 · 繁体作還"
+          },
+          "jp": {
+            "name": "還", "reading": "カン", "gloss": "to return; to send back",
+            "extra": "漢字「還」(カン · かえ.る) · 返還(へんかん)、生還(せいかん) · 中文簡体作「还」、中国語 hái は「まだ」の意"
+          },
+          "wk": null,
+          "pdc": { "name": "still", "kind": "meaning", "level": 5 }
+        },
+        {
+          "glyph": "这",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zhe4",
+          "jpAudioKey": "hau",
+          "script": {"traditional": [{"glyph": "這"}]},
+          "cn": {
+            "name": "这", "reading": "zhè", "gloss": "this; these",
+            "extra": "这个、这里、这些、这样 · 文 + 辶 · 口语亦读 zhèi · 繁体作這"
+          },
+          "jp": {
+            "name": "這", "reading": "はう", "gloss": "to crawl; (archaic) this",
+            "extra": "漢字「這」(は.う · シャ) · 這う(はう)、這い這い(はいはい) · 中文簡体作「这」、中国語では「これ」の意"
+          },
+          "wk": null,
+          "pdc": { "name": "this", "kind": "meaning", "level": 5 }
+        },
+        {
+          "glyph": "进",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jin4",
+          "jpAudioKey": "susumu",
+          "script": {"traditional": [{"glyph": "進"}]},
+          "cn": {
+            "name": "进", "reading": "jìn", "gloss": "to enter; to advance, go forward",
+            "extra": "进来、进去、进步、进行 · 井 + 辶（井为声旁）· 繁体作進"
+          },
+          "jp": {
+            "name": "進", "reading": "すすむ", "gloss": "to advance; to proceed",
+            "extra": "漢字「進」(すす.む · シン) · 進む(すすむ)、進歩(しんぽ)、前進(ぜんしん) · 中文簡体作「进」"
+          },
+          "wk": null,
+          "pdc": { "name": "enter", "kind": "meaning", "level": 5 }
         },
         {
           "glyph": "那",

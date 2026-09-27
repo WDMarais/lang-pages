@@ -1,0 +1,44 @@
+{
+  "glyph": "这",
+  "cp": "U+8FD9",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "文",
+    "辶"
+  ],
+  "readings": {
+    "cn": {
+      "name": "这",
+      "reading": "zhè",
+      "gloss": "this; these",
+      "extra": "这个、这里、这些、这样 · 文 + 辶 · 口语亦读 zhèi · 繁体作這"
+    },
+    "jp": {
+      "name": "這",
+      "reading": "はう",
+      "gloss": "to crawl; (archaic) this",
+      "extra": "漢字「這」(は.う · シャ) · 這う(はう)、這い這い(はいはい) · 中文簡体作「这」、中国語では「これ」の意"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "這"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "this",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "glyph": "还",
+  "cp": "U+8FD8",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "不",
+    "辶"
+  ],
+  "readings": {
+    "cn": {
+      "name": "还",
+      "reading": "hái",
+      "gloss": "still; yet; also; even more",
+      "extra": "还是、还有、还要 · 另读 huán：归还、还钱（归还）· 不 + 辶 · 繁体作還"
+    },
+    "jp": {
+      "name": "還",
+      "reading": "カン",
+      "gloss": "to return; to send back",
+      "extra": "漢字「還」(カン · かえ.る) · 返還(へんかん)、生還(せいかん) · 中文簡体作「还」、中国語 hái は「まだ」の意"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "還"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "still",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}

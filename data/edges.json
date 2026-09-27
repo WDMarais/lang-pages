@@ -835,6 +835,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:井",
+      "to": "r:well",
+      "kind": "denotes"
+    },
+    {
       "from": "g:些",
       "to": "r:some",
       "kind": "denotes"
@@ -892,6 +897,11 @@
     {
       "from": "g:使",
       "to": "r:use",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:信",
+      "to": "r:believe",
       "kind": "denotes"
     },
     {
@@ -1222,6 +1232,11 @@
     {
       "from": "g:实",
       "to": "r:real",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:家",
+      "to": "r:home",
       "kind": "denotes"
     },
     {
@@ -2174,6 +2189,21 @@
     {
       "from": "g:辶",
       "to": "r:walk",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:还",
+      "to": "r:still",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "r:this",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:进",
+      "to": "r:enter",
       "kind": "denotes"
     },
     {
@@ -3528,6 +3558,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:二",
+      "to": "g:井",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:井",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丨",
+      "to": "g:井",
+      "kind": "composes"
+    },
+    {
       "from": "g:此",
       "to": "g:些",
       "kind": "composes"
@@ -3625,6 +3670,16 @@
     {
       "from": "g:吏",
       "to": "g:使",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亻",
+      "to": "g:信",
+      "kind": "composes"
+    },
+    {
+      "from": "g:言",
+      "to": "g:信",
       "kind": "composes"
     },
     {
@@ -4157,6 +4212,11 @@
     {
       "from": "g:头",
       "to": "g:实",
+      "kind": "composes"
+    },
+    {
+      "from": "g:豕",
+      "to": "g:家",
       "kind": "composes"
     },
     {
@@ -5939,6 +5999,36 @@
     {
       "from": "g:止",
       "to": "g:辵",
+      "kind": "composes"
+    },
+    {
+      "from": "g:不",
+      "to": "g:还",
+      "kind": "composes"
+    },
+    {
+      "from": "g:辵",
+      "to": "g:还",
+      "kind": "composes"
+    },
+    {
+      "from": "g:文",
+      "to": "g:这",
+      "kind": "composes"
+    },
+    {
+      "from": "g:辵",
+      "to": "g:这",
+      "kind": "composes"
+    },
+    {
+      "from": "g:井",
+      "to": "g:进",
+      "kind": "composes"
+    },
+    {
+      "from": "g:辵",
+      "to": "g:进",
       "kind": "composes"
     },
     {
@@ -11539,6 +11629,51 @@
     {
       "from": "w:他人@jp",
       "to": "r:others",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:以",
+      "to": "w:以及@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:及",
+      "to": "w:以及@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:以及@cn",
+      "to": "r:and",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:实",
+      "to": "w:实话@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:话",
+      "to": "w:实话@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:实话@cn",
+      "to": "r:truth",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:加",
+      "to": "w:加入@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:入",
+      "to": "w:加入@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:加入@cn",
+      "to": "r:join",
       "kind": "denotes"
     },
     {
