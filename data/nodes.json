@@ -525,9 +525,9 @@
       "jpExAudioKey": "bun"
     },
     {
-      "id": "r:govern",
+      "id": "r:mow",
       "kind": "referent",
-      "label": "to govern"
+      "label": "mow"
     },
     {
       "id": "g:川",
@@ -1631,23 +1631,6 @@
       "label": "private"
     },
     {
-      "id": "g:乚",
-      "kind": "glyph",
-      "glyph": "乚",
-      "tier": "component",
-      "source": "radicals",
-      "media": {
-        "animated": true,
-        "image": ""
-      },
-      "cnExAudioKey": "ye3"
-    },
-    {
-      "id": "r:hook-stroke",
-      "kind": "referent",
-      "label": "hook stroke"
-    },
-    {
       "id": "g:丆",
       "kind": "glyph",
       "glyph": "丆",
@@ -2036,12 +2019,10 @@
       },
       "cnAudioKey": "yi4",
       "cnExAudioKey": "fu4",
-      "jpExAudioKey": "chichi"
-    },
-    {
-      "id": "r:mow",
-      "kind": "referent",
-      "label": "mow"
+      "jpExAudioKey": "chichi",
+      "variants": [
+        "メ"
+      ]
     },
     {
       "id": "g:么",
@@ -3000,7 +2981,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "bu3"
+      "cnAudioKey": "bu3",
+      "variants": [
+        "ト"
+      ]
     },
     {
       "id": "g:卩",
@@ -4205,8 +4189,7 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "hen3",
-      "cnExAudioKey": "gen4"
+      "cnAudioKey": "hen3"
     },
     {
       "id": "r:very",
@@ -7912,6 +7895,26 @@
       "label": "hat-shape component"
     },
     {
+      "id": "g:乚",
+      "kind": "glyph",
+      "glyph": "乚",
+      "tier": "stroke",
+      "source": "strokes",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shuwangou",
+      "cnExAudioKey": "ye3",
+      "jpAudioKey": "juumagarikou",
+      "jpExAudioKey": "ya"
+    },
+    {
+      "id": "r:vertical-curve-hook",
+      "kind": "referent",
+      "label": "vertical-curve hook"
+    },
+    {
       "id": "g:㇐",
       "kind": "glyph",
       "glyph": "㇐",
@@ -8022,9 +8025,9 @@
         "image": ""
       },
       "cnAudioKey": "ti2",
-      "cnExAudioKey": "da3",
+      "cnExAudioKey": "xi2",
       "jpAudioKey": "hane",
-      "jpExAudioKey": "utsu"
+      "jpExAudioKey": "shuu"
     },
     {
       "id": "r:rising-stroke",
@@ -8042,9 +8045,9 @@
         "image": ""
       },
       "cnAudioKey": "zhe2",
-      "cnExAudioKey": "kou3",
+      "cnExAudioKey": "liao3",
       "jpAudioKey": "ore",
-      "jpExAudioKey": "kuchi"
+      "jpExAudioKey": "ryou"
     },
     {
       "id": "r:turning-stroke",
@@ -8102,21 +8105,14 @@
         "image": ""
       },
       "cnAudioKey": "shuzhezhegou",
-      "cnExAudioKey": "ma3",
+      "cnExAudioKey": "gong1",
       "jpAudioKey": "juusetsusetsukou",
-      "jpExAudioKey": "uma"
+      "jpExAudioKey": "yumi"
     },
     {
       "id": "r:vertical-fold-fold-hook",
       "kind": "referent",
       "label": "vertical-fold-fold hook"
-    },
-    {
-      "id": "g:马",
-      "kind": "glyph",
-      "glyph": "马",
-      "tier": null,
-      "frontier": true
     },
     {
       "id": "g:㇕",
@@ -8258,6 +8254,25 @@
       "label": "vertical-fold"
     },
     {
+      "id": "g:㇌",
+      "kind": "glyph",
+      "glyph": "㇌",
+      "tier": "stroke",
+      "source": "strokes",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hengpiewangou",
+      "cnExAudioKey": "yi4",
+      "jpAudioKey": "ouharaimagarikou"
+    },
+    {
+      "id": "r:horizontal-left-fall-curve-hook",
+      "kind": "referent",
+      "label": "horizontal-left-fall-curve hook"
+    },
+    {
       "id": "g:㇛",
       "kind": "glyph",
       "glyph": "㇛",
@@ -8323,26 +8338,6 @@
       "id": "r:horizontal-then-left-falling",
       "kind": "referent",
       "label": "horizontal-then-left-falling"
-    },
-    {
-      "id": "g:㇟",
-      "kind": "glyph",
-      "glyph": "㇟",
-      "tier": "stroke",
-      "source": "strokes",
-      "media": {
-        "animated": true,
-        "image": ""
-      },
-      "cnAudioKey": "shuwangou",
-      "cnExAudioKey": "ye3",
-      "jpAudioKey": "juumagarikou",
-      "jpExAudioKey": "ke"
-    },
-    {
-      "id": "r:vertical-curve-hook",
-      "kind": "referent",
-      "label": "vertical-curve hook"
     },
     {
       "id": "g:旦",
