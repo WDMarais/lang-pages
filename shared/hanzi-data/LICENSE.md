@@ -17,6 +17,12 @@ the tile, for glyphs absent from the dataset (CJK-Strokes block, katakana). Thes
 remain APL derivatives of the same Arphic data. Both downloading and lifting are
 handled by `./fetch.py` — see its docstring for the exact per-glyph commands.
 
+`々.json` is cut directly from the Arphic font **AR PL KaitiM GB** (`gkai00mp.ttf`,
+APL): the glyph's single outline contour, split by hand into its three strokes
+(丿 ㇇ 丶) at the two joints, with hand-placed medians. The font shares the dataset's
+em box exactly (夕's bounds agree to ±2 units), so no transform was applied. Same
+APL terms as the rest.
+
 The **HanziWriter** library in `../vendor/hanzi-writer.min.js` is separate and
 licensed **MIT** (https://github.com/chanind/hanzi-writer).
 
