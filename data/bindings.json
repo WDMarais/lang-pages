@@ -4207,6 +4207,39 @@
       "extra": "漢字「雲」(ウン · くも) · 雲(くも)、雨雲(あまぐも)、星雲(せいうん) · 「云」(ウン · い.う)は「言う」の古字 · 中文簡体作「云」"
     },
     {
+      "id": "b:井@cn",
+      "glyph_id": "g:井",
+      "lang": "cn",
+      "name": "井",
+      "readings": [
+        "jǐng"
+      ],
+      "gloss": "well (for water)",
+      "extra": "水井、井水 · 进 的声旁"
+    },
+    {
+      "id": "b:井@jp",
+      "glyph_id": "g:井",
+      "lang": "jp",
+      "name": "井",
+      "readings": [
+        "い"
+      ],
+      "gloss": "well (for water)",
+      "extra": "漢字「井」(い · セイ・ショウ) · 井戸(いど)、天井(てんじょう)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Well",
+          "readings": [
+            "い"
+          ],
+          "on": false,
+          "level": 14
+        }
+      }
+    },
+    {
       "id": "b:些@cn",
       "glyph_id": "g:些",
       "lang": "cn",
@@ -4589,6 +4622,36 @@
       ],
       "gloss": "to use; messenger",
       "extra": "漢字「使」(つか-う · シ) · 使う、大使(たいし)"
+    },
+    {
+      "id": "b:信@cn",
+      "glyph_id": "g:信",
+      "lang": "cn",
+      "name": "信",
+      "readings": [
+        "xìn"
+      ],
+      "gloss": "to believe; to trust; letter, message",
+      "extra": "相信、信任、写信、信息 · 亻 + 言（人言为信）",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "letter",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:信@jp",
+      "glyph_id": "g:信",
+      "lang": "jp",
+      "name": "信",
+      "readings": [
+        "シン"
+      ],
+      "gloss": "to believe; trust, faith",
+      "extra": "漢字「信」(シン) · 信じる(しんじる)、信用(しんよう)、自信(じしん) · 「手紙」の意は日本語にはない"
     },
     {
       "id": "b:億@cn",
@@ -6579,6 +6642,36 @@
       ],
       "gloss": "fruit; reality; truth",
       "extra": "漢字「実」(み · みの-る · ジツ) · 実る、事実(じじつ)、果実(かじつ) · 中文簡体作「实」"
+    },
+    {
+      "id": "b:家@cn",
+      "glyph_id": "g:家",
+      "lang": "cn",
+      "name": "家",
+      "readings": [
+        "jiā"
+      ],
+      "gloss": "home; family, household; house; (suffix) specialist",
+      "extra": "家里、回家、国家、大家、作家 · 宀（屋）+ 豕（猪）",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "home",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:家@jp",
+      "glyph_id": "g:家",
+      "lang": "jp",
+      "name": "家",
+      "readings": [
+        "いえ"
+      ],
+      "gloss": "house; home; family",
+      "extra": "漢字「家」(いえ · や · カ・ケ) · 家(いえ)、家族(かぞく)、作家(さっか)"
     },
     {
       "id": "b:寸@cn",
@@ -10765,13 +10858,18 @@
       "readings": [
         "xíng"
       ],
-      "gloss": "crossroads; go",
-      "extra": "康熙部首 144",
+      "gloss": "crossroads; go, walk; capable, OK",
+      "extra": "康熙部首 144 · 行走、不行、行李 · 另读 háng：行（排、列）、行业、银行 · 彳 + 亍",
       "program": {
         "source": "pandanese",
         "name": "cane",
         "level": 5,
-        "kind": "mnemonic"
+        "kind": "mnemonic",
+        "character": {
+          "name": "capable",
+          "kind": "meaning",
+          "level": 5
+        }
       }
     },
     {
@@ -10779,9 +10877,11 @@
       "glyph_id": "g:行",
       "lang": "jp",
       "name": "行",
-      "readings": [],
-      "gloss": "crossroads; go",
-      "extra": ""
+      "readings": [
+        "いく"
+      ],
+      "gloss": "go; carry out; line (of text)",
+      "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)"
     },
     {
       "id": "b:衣@cn",
@@ -11528,6 +11628,96 @@
       "readings": [],
       "gloss": "walk (radical form)",
       "extra": "しんにょう · 辵(162)の旁形 · 通・道・進・返 の左下"
+    },
+    {
+      "id": "b:还@cn",
+      "glyph_id": "g:还",
+      "lang": "cn",
+      "name": "还",
+      "readings": [
+        "hái"
+      ],
+      "gloss": "still; yet; also; even more",
+      "extra": "还是、还有、还要 · 另读 huán：归还、还钱（归还）· 不 + 辶 · 繁体作還",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "still",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:还@jp",
+      "glyph_id": "g:还",
+      "lang": "jp",
+      "name": "還",
+      "readings": [
+        "カン"
+      ],
+      "gloss": "to return; to send back",
+      "extra": "漢字「還」(カン · かえ.る) · 返還(へんかん)、生還(せいかん) · 中文簡体作「还」、中国語 hái は「まだ」の意"
+    },
+    {
+      "id": "b:这@cn",
+      "glyph_id": "g:这",
+      "lang": "cn",
+      "name": "这",
+      "readings": [
+        "zhè"
+      ],
+      "gloss": "this; these",
+      "extra": "这个、这里、这些、这样 · 文 + 辶 · 口语亦读 zhèi · 繁体作這",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "this",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:这@jp",
+      "glyph_id": "g:这",
+      "lang": "jp",
+      "name": "這",
+      "readings": [
+        "はう"
+      ],
+      "gloss": "to crawl; (archaic) this",
+      "extra": "漢字「這」(は.う · シャ) · 這う(はう)、這い這い(はいはい) · 中文簡体作「这」、中国語では「これ」の意"
+    },
+    {
+      "id": "b:进@cn",
+      "glyph_id": "g:进",
+      "lang": "cn",
+      "name": "进",
+      "readings": [
+        "jìn"
+      ],
+      "gloss": "to enter; to advance, go forward",
+      "extra": "进来、进去、进步、进行 · 井 + 辶（井为声旁）· 繁体作進",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "enter",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:进@jp",
+      "glyph_id": "g:进",
+      "lang": "jp",
+      "name": "進",
+      "readings": [
+        "すすむ"
+      ],
+      "gloss": "to advance; to proceed",
+      "extra": "漢字「進」(すす.む · シン) · 進む(すすむ)、進歩(しんぽ)、前進(ぜんしん) · 中文簡体作「进」"
     },
     {
       "id": "b:邑@cn",

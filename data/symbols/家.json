@@ -1,0 +1,40 @@
+{
+  "glyph": "家",
+  "cp": "U+5BB6",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "宀",
+    "豕"
+  ],
+  "readings": {
+    "cn": {
+      "name": "家",
+      "reading": "jiā",
+      "gloss": "home; family, household; house; (suffix) specialist",
+      "extra": "家里、回家、国家、大家、作家 · 宀（屋）+ 豕（猪）"
+    },
+    "jp": {
+      "name": "家",
+      "reading": "いえ",
+      "gloss": "house; home; family",
+      "extra": "漢字「家」(いえ · や · カ・ケ) · 家(いえ)、家族(かぞく)、作家(さっか)"
+    }
+  },
+  "script": {
+    "same": true
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "home",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}

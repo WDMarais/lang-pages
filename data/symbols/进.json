@@ -1,0 +1,44 @@
+{
+  "glyph": "进",
+  "cp": "U+8FDB",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "井",
+    "辶"
+  ],
+  "readings": {
+    "cn": {
+      "name": "进",
+      "reading": "jìn",
+      "gloss": "to enter; to advance, go forward",
+      "extra": "进来、进去、进步、进行 · 井 + 辶（井为声旁）· 繁体作進"
+    },
+    "jp": {
+      "name": "進",
+      "reading": "すすむ",
+      "gloss": "to advance; to proceed",
+      "extra": "漢字「進」(すす.む · シン) · 進む(すすむ)、進歩(しんぽ)、前進(ぜんしん) · 中文簡体作「进」"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "進"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "enter",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}

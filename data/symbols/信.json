@@ -1,0 +1,40 @@
+{
+  "glyph": "信",
+  "cp": "U+4FE1",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "亻",
+    "言"
+  ],
+  "readings": {
+    "cn": {
+      "name": "信",
+      "reading": "xìn",
+      "gloss": "to believe; to trust; letter, message",
+      "extra": "相信、信任、写信、信息 · 亻 + 言（人言为信）"
+    },
+    "jp": {
+      "name": "信",
+      "reading": "シン",
+      "gloss": "to believe; trust, faith",
+      "extra": "漢字「信」(シン) · 信じる(しんじる)、信用(しんよう)、自信(じしん) · 「手紙」の意は日本語にはない"
+    }
+  },
+  "script": {
+    "same": true
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "letter",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}

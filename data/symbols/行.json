@@ -3,7 +3,6 @@
   "cp": "U+884C",
   "class": "char",
   "kangxi": 144,
-  "form_only": true,
   "form": {
     "animated": true,
     "image": ""
@@ -16,13 +15,14 @@
     "cn": {
       "name": "行",
       "reading": "xíng",
-      "gloss": "crossroads; go",
-      "extra": "康熙部首 144"
+      "gloss": "crossroads; go, walk; capable, OK",
+      "extra": "康熙部首 144 · 行走、不行、行李 · 另读 háng：行（排、列）、行业、银行 · 彳 + 亍"
     },
     "jp": {
       "name": "行",
-      "reading": "",
-      "gloss": "crossroads; go"
+      "reading": "いく",
+      "gloss": "go; carry out; line (of text)",
+      "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)"
     }
   },
   "programs": [
@@ -32,6 +32,14 @@
       "role": "radical",
       "name": "cane",
       "kind": "mnemonic",
+      "level": 5
+    },
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "capable",
+      "kind": "meaning",
       "level": 5
     }
   ]

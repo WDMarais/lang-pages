@@ -1431,13 +1431,6 @@
       "label": "roof"
     },
     {
-      "id": "g:家",
-      "kind": "glyph",
-      "glyph": "家",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:不",
       "kind": "glyph",
       "glyph": "不",
@@ -2226,6 +2219,27 @@
       "label": "cloud"
     },
     {
+      "id": "g:井",
+      "kind": "glyph",
+      "glyph": "井",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jing3",
+      "jpAudioKey": "i",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:well",
+      "kind": "referent",
+      "label": "well"
+    },
+    {
       "id": "g:些",
       "kind": "glyph",
       "glyph": "些",
@@ -2464,6 +2478,27 @@
       "id": "r:use",
       "kind": "referent",
       "label": "to use"
+    },
+    {
+      "id": "g:信",
+      "kind": "glyph",
+      "glyph": "信",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xin4",
+      "jpAudioKey": "shin",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:believe",
+      "kind": "referent",
+      "label": "to believe"
     },
     {
       "id": "g:億",
@@ -3718,6 +3753,27 @@
       "id": "r:real",
       "kind": "referent",
       "label": "real"
+    },
+    {
+      "id": "g:家",
+      "kind": "glyph",
+      "glyph": "家",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jia1",
+      "jpAudioKey": "ie",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:home",
+      "kind": "referent",
+      "label": "home"
     },
     {
       "id": "g:寸",
@@ -6349,7 +6405,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "xing2"
+      "cnAudioKey": "xing2",
+      "jpAudioKey": "iku"
     },
     {
       "id": "r:crossroads",
@@ -6871,6 +6928,71 @@
       "media": {
         "animated": true,
         "image": ""
+      }
+    },
+    {
+      "id": "g:还",
+      "kind": "glyph",
+      "glyph": "还",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hai2",
+      "jpAudioKey": "kan",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "還"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:still",
+      "kind": "referent",
+      "label": "still"
+    },
+    {
+      "id": "g:这",
+      "kind": "glyph",
+      "glyph": "这",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhe4",
+      "jpAudioKey": "hau",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "這"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g:进",
+      "kind": "glyph",
+      "glyph": "进",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jin4",
+      "jpAudioKey": "susumu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "進"
+          }
+        ]
       }
     },
     {
@@ -14784,11 +14906,6 @@
       "cnAudioKey": "ren4wei2"
     },
     {
-      "id": "r:believe",
-      "kind": "referent",
-      "label": "to believe"
-    },
-    {
       "id": "w:身体@cn",
       "kind": "word",
       "tier": "word",
@@ -15012,6 +15129,56 @@
         "level": 4
       },
       "jpAudioKey": "tanin"
+    },
+    {
+      "id": "w:以及@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "以及",
+      "reading": "yǐjí",
+      "gloss": "as well as; and; along with",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "yi3ji2"
+    },
+    {
+      "id": "w:实话@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "实话",
+      "reading": "shíhuà",
+      "gloss": "the truth; honest words",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "shi2hua4"
+    },
+    {
+      "id": "w:加入@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "加入",
+      "reading": "jiārù",
+      "gloss": "to join; to become a member; to add in",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "jia1ru4"
+    },
+    {
+      "id": "r:join",
+      "kind": "referent",
+      "label": "to join"
     }
   ]
 }
