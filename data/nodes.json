@@ -2337,6 +2337,31 @@
       "label": "he"
     },
     {
+      "id": "g:们",
+      "kind": "glyph",
+      "glyph": "们",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "men5",
+      "jpAudioKey": "mon",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "們"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:plural-suffix",
+      "kind": "referent",
+      "label": "plural suffix"
+    },
+    {
       "id": "g:休",
       "kind": "glyph",
       "glyph": "休",
@@ -7351,6 +7376,7 @@
         "image": ""
       },
       "cnAudioKey": "men2",
+      "jpAudioKey": "mon",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -7358,12 +7384,99 @@
             "glyph": "门"
           }
         ]
-      }
+      },
+      "senses": [
+        {
+          "gloss": "gate; door",
+          "denotes": "gate",
+          "cn": {
+            "readings": [
+              "mén"
+            ],
+            "audioKeys": [
+              "men2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "もん"
+            ],
+            "audioKeys": [
+              "mon"
+            ]
+          }
+        },
+        {
+          "gloss": "door",
+          "denotes": "door",
+          "cn": {
+            "readings": [
+              "mén"
+            ],
+            "audioKeys": [
+              "men2"
+            ]
+          }
+        }
+      ],
+      "variants": [
+        "门"
+      ]
     },
     {
       "id": "r:gate",
       "kind": "referent",
       "label": "gate"
+    },
+    {
+      "id": "g:问",
+      "kind": "glyph",
+      "glyph": "问",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wen4",
+      "jpAudioKey": "tou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "問"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:ask",
+      "kind": "referent",
+      "label": "to ask"
+    },
+    {
+      "id": "g:间",
+      "kind": "glyph",
+      "glyph": "间",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jian1",
+      "jpAudioKey": "aida",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "間"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:between",
+      "kind": "referent",
+      "label": "between"
     },
     {
       "id": "g:阜",
@@ -15396,6 +15509,271 @@
       "id": "r:join",
       "kind": "referent",
       "label": "to join"
+    },
+    {
+      "id": "w:全力@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "全力",
+      "reading": "quánlì",
+      "gloss": "with all one's strength; all-out",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "quan2li4"
+    },
+    {
+      "id": "w:全都@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "全都",
+      "reading": "quándōu",
+      "gloss": "all; without exception",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "quan2dou1"
+    },
+    {
+      "id": "w:好多@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "好多",
+      "reading": "hǎoduō",
+      "gloss": "a lot of; many; a good deal",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "hao3duo1"
+    },
+    {
+      "id": "w:那种@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "那种",
+      "reading": "nàzhǒng",
+      "gloss": "that kind; that sort of",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "na4zhong3"
+    },
+    {
+      "id": "r:that-kind",
+      "kind": "referent",
+      "label": "that kind"
+    },
+    {
+      "id": "w:之外@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "之外",
+      "reading": "zhīwài",
+      "gloss": "besides; apart from; outside of",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "zhi1wai4"
+    },
+    {
+      "id": "r:apart-from",
+      "kind": "referent",
+      "label": "besides"
+    },
+    {
+      "id": "w:多么@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "多么",
+      "reading": "duōme",
+      "gloss": "how (very); what a (exclamatory)",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "duo1me5"
+    },
+    {
+      "id": "r:how-very",
+      "kind": "referent",
+      "label": "how"
+    },
+    {
+      "id": "w:发出@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "发出",
+      "reading": "fāchū",
+      "gloss": "to emit; to send out; to issue",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "fa1chu1"
+    },
+    {
+      "id": "r:emit",
+      "kind": "referent",
+      "label": "to emit"
+    },
+    {
+      "id": "w:制作@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "制作",
+      "reading": "zhìzuò",
+      "gloss": "to manufacture; to make; to produce",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "zhi4zuo4"
+    },
+    {
+      "id": "w:出发@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "出发",
+      "reading": "chūfā",
+      "gloss": "to set out; to start off; to depart",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "chu1fa1"
+    },
+    {
+      "id": "r:depart",
+      "kind": "referent",
+      "label": "to set out"
+    },
+    {
+      "id": "w:主人@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "主人",
+      "reading": "zhǔrén",
+      "gloss": "host; master; owner",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "zhu3ren2"
+    },
+    {
+      "id": "r:host",
+      "kind": "referent",
+      "label": "host"
+    },
+    {
+      "id": "w:公主@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "公主",
+      "reading": "gōngzhǔ",
+      "gloss": "princess",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "gong1zhu3"
+    },
+    {
+      "id": "w:出口@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "出口",
+      "reading": "chūkǒu",
+      "gloss": "exit; way out; (also) to export",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "chu1kou3"
+    },
+    {
+      "id": "w:去年@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "去年",
+      "reading": "qùnián",
+      "gloss": "last year",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "qu4nian2"
+    },
+    {
+      "id": "w:回去@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "回去",
+      "reading": "huíqù",
+      "gloss": "to go back (there); to return (to where one came from)",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "hui2qu4"
+    },
+    {
+      "id": "r:go-back",
+      "kind": "referent",
+      "label": "to go back"
+    },
+    {
+      "id": "w:下去@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "下去",
+      "reading": "xiàqù",
+      "gloss": "to go down; to descend; (after a verb) to keep on",
+      "program": {
+        "source": "pandanese",
+        "kind": "vocab",
+        "level": 5
+      },
+      "cnAudioKey": "xia4qu4"
+    },
+    {
+      "id": "r:go-down",
+      "kind": "referent",
+      "label": "to go down"
     }
   ]
 }

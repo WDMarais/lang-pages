@@ -1,0 +1,44 @@
+{
+  "glyph": "们",
+  "cp": "U+4EEC",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "亻",
+    "门"
+  ],
+  "readings": {
+    "cn": {
+      "name": "们",
+      "reading": "men",
+      "gloss": "plural suffix (for pronouns and people)",
+      "extra": "我们、你们、他们、人们 · 亻 + 门（门表声）· 繁体作們"
+    },
+    "jp": {
+      "name": "們",
+      "reading": "モン",
+      "gloss": "plural suffix (rare in Japanese)",
+      "extra": "漢字「們」(モン) · 表外字 · 日本語では複数に「たち・ら」を使う"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "們"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "plural",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}

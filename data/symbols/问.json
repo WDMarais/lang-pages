@@ -1,0 +1,44 @@
+{
+  "glyph": "问",
+  "cp": "U+95EE",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "门",
+    "口"
+  ],
+  "readings": {
+    "cn": {
+      "name": "问",
+      "reading": "wèn",
+      "gloss": "to ask",
+      "extra": "问题、请问、问好 · 门 + 口（门表声）· 繁体作問"
+    },
+    "jp": {
+      "name": "問",
+      "reading": "とう",
+      "gloss": "to ask; question",
+      "extra": "漢字「問」(と.う · モン) · 問題(もんだい)、質問(しつもん)"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "問"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "ask",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}
