@@ -5750,13 +5750,14 @@
           "cn": {
             "name": "門",
             "reading": "mén",
-            "gloss": "gate",
-            "extra": "康熙部首 169"
+            "gloss": "gate; door",
+            "extra": "康熙部首 169 · 象形（两扇门）· 简体 门 · 门口、大门、开门"
           },
           "jp": {
             "name": "門",
-            "reading": "",
-            "gloss": "gate"
+            "reading": "もん",
+            "gloss": "gate",
+            "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)"
           },
           "script": {
             "keyed": "traditional",
@@ -5772,8 +5773,14 @@
             "level": 5,
             "kind": "meaning"
           },
+          "pdc": {
+            "name": "door",
+            "kind": "meaning",
+            "level": 5
+          },
           "kx": 169,
-          "cnAudioKey": "men2"
+          "cnAudioKey": "men2",
+          "jpAudioKey": "mon"
         },
         {
           "glyph": "阜",

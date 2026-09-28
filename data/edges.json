@@ -865,6 +865,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:们",
+      "to": "r:plural-suffix",
+      "kind": "denotes"
+    },
+    {
       "from": "g:休",
       "to": "r:rest",
       "kind": "denotes"
@@ -2287,6 +2292,21 @@
       "kind": "denotes"
     },
     {
+      "from": "g:門",
+      "to": "r:door",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:问",
+      "to": "r:ask",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:间",
+      "to": "r:between",
+      "kind": "denotes"
+    },
+    {
       "from": "g:阜",
       "to": "r:mound",
       "kind": "denotes"
@@ -3645,6 +3665,16 @@
     {
       "from": "g:亻",
       "to": "g:他",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亻",
+      "to": "g:们",
+      "kind": "composes"
+    },
+    {
+      "from": "g:門",
+      "to": "g:们",
       "kind": "composes"
     },
     {
@@ -6194,6 +6224,26 @@
     {
       "from": "g:㇆",
       "to": "g:門",
+      "kind": "composes"
+    },
+    {
+      "from": "g:門",
+      "to": "g:问",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "g:问",
+      "kind": "composes"
+    },
+    {
+      "from": "g:門",
+      "to": "g:间",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "g:间",
       "kind": "composes"
     },
     {
@@ -11709,6 +11759,231 @@
     {
       "from": "w:加入@cn",
       "to": "r:join",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:全",
+      "to": "w:全力@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:力",
+      "to": "w:全力@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:全力@cn",
+      "to": "r:full-power",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:全",
+      "to": "w:全都@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:都",
+      "to": "w:全都@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:全都@cn",
+      "to": "r:all",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:好",
+      "to": "w:好多@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:多",
+      "to": "w:好多@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:好多@cn",
+      "to": "r:many",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:那",
+      "to": "w:那种@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:种",
+      "to": "w:那种@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:那种@cn",
+      "to": "r:that-kind",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:之",
+      "to": "w:之外@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:外",
+      "to": "w:之外@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:之外@cn",
+      "to": "r:apart-from",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:多",
+      "to": "w:多么@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:么",
+      "to": "w:多么@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:多么@cn",
+      "to": "r:how-very",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:发",
+      "to": "w:发出@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:出",
+      "to": "w:发出@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:发出@cn",
+      "to": "r:emit",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:制",
+      "to": "w:制作@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:作",
+      "to": "w:制作@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:制作@cn",
+      "to": "r:manufacture",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:出",
+      "to": "w:出发@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:发",
+      "to": "w:出发@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:出发@cn",
+      "to": "r:depart",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:主",
+      "to": "w:主人@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:主人@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:主人@cn",
+      "to": "r:host",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:公",
+      "to": "w:公主@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:主",
+      "to": "w:公主@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:公主@cn",
+      "to": "r:princess",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:出",
+      "to": "w:出口@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "w:出口@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:出口@cn",
+      "to": "r:way-out",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:去",
+      "to": "w:去年@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:年",
+      "to": "w:去年@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:去年@cn",
+      "to": "r:last-year",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:回",
+      "to": "w:回去@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:去",
+      "to": "w:回去@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:回去@cn",
+      "to": "r:go-back",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:下",
+      "to": "w:下去@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:去",
+      "to": "w:下去@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:下去@cn",
+      "to": "r:go-down",
       "kind": "denotes"
     },
     {

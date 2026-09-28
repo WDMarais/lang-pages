@@ -4405,6 +4405,36 @@
       }
     },
     {
+      "id": "b:们@cn",
+      "glyph_id": "g:们",
+      "lang": "cn",
+      "name": "们",
+      "readings": [
+        "men"
+      ],
+      "gloss": "plural suffix (for pronouns and people)",
+      "extra": "我们、你们、他们、人们 · 亻 + 门（门表声）· 繁体作們",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "plural",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:们@jp",
+      "glyph_id": "g:们",
+      "lang": "jp",
+      "name": "們",
+      "readings": [
+        "モン"
+      ],
+      "gloss": "plural suffix (rare in Japanese)",
+      "extra": "漢字「們」(モン) · 表外字 · 日本語では複数に「たち・ら」を使う"
+    },
+    {
       "id": "b:休@cn",
       "glyph_id": "g:休",
       "lang": "cn",
@@ -11917,13 +11947,18 @@
       "readings": [
         "mén"
       ],
-      "gloss": "gate",
-      "extra": "康熙部首 169",
+      "gloss": "gate; door",
+      "extra": "康熙部首 169 · 象形（两扇门）· 简体 门 · 门口、大门、开门",
       "program": {
         "source": "pandanese",
         "name": "gate",
         "level": 5,
-        "kind": "meaning"
+        "kind": "meaning",
+        "character": {
+          "name": "door",
+          "kind": "meaning",
+          "level": 5
+        }
       }
     },
     {
@@ -11931,9 +11966,71 @@
       "glyph_id": "g:門",
       "lang": "jp",
       "name": "門",
-      "readings": [],
+      "readings": [
+        "もん"
+      ],
       "gloss": "gate",
-      "extra": ""
+      "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)"
+    },
+    {
+      "id": "b:问@cn",
+      "glyph_id": "g:问",
+      "lang": "cn",
+      "name": "问",
+      "readings": [
+        "wèn"
+      ],
+      "gloss": "to ask",
+      "extra": "问题、请问、问好 · 门 + 口（门表声）· 繁体作問",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "ask",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:问@jp",
+      "glyph_id": "g:问",
+      "lang": "jp",
+      "name": "問",
+      "readings": [
+        "とう"
+      ],
+      "gloss": "to ask; question",
+      "extra": "漢字「問」(と.う · モン) · 問題(もんだい)、質問(しつもん)"
+    },
+    {
+      "id": "b:间@cn",
+      "glyph_id": "g:间",
+      "lang": "cn",
+      "name": "间",
+      "readings": [
+        "jiān"
+      ],
+      "gloss": "between; among; room",
+      "extra": "中间、时间、房间 · 门 + 日（古作閒，门中见月）· 又音 jiàn（间断）· 繁体作間",
+      "program": {
+        "source": "pandanese",
+        "character": {
+          "name": "between",
+          "kind": "meaning",
+          "level": 5
+        }
+      }
+    },
+    {
+      "id": "b:间@jp",
+      "glyph_id": "g:间",
+      "lang": "jp",
+      "name": "間",
+      "readings": [
+        "あいだ"
+      ],
+      "gloss": "between; interval",
+      "extra": "漢字「間」(あいだ · ま · カン · ケン) · 時間(じかん)、人間(にんげん)、間(ま)"
     },
     {
       "id": "b:阜@cn",

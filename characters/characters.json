@@ -1690,6 +1690,25 @@
           "pdc": { "name": "he", "kind": "meaning", "level": 2 }
         },
         {
+          "glyph": "们",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "men5",
+          "jpAudioKey": "mon",
+          "script": {"traditional": [{"glyph": "們"}]},
+          "cn": {
+            "name": "们", "reading": "men", "gloss": "plural suffix (for pronouns and people)",
+            "extra": "我们、你们、他们、人们 · 亻 + 门（门表声）· 繁体作們"
+          },
+          "jp": {
+            "name": "們", "reading": "モン", "gloss": "plural suffix (rare in Japanese)",
+            "extra": "漢字「們」(モン) · 表外字 · 日本語では複数に「たち・ら」を使う"
+          },
+          "wk": null,
+          "pdc": { "name": "plural", "kind": "meaning", "level": 5 }
+        },
+        {
           "glyph": "休",
           "tag": "char",
           "image": "",
@@ -4436,6 +4455,64 @@
           },
           "wk": null,
           "pdc": { "name": "all", "kind": "meaning", "level": 2 }
+        },
+        {
+          "glyph": "門",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "men2",
+          "jpAudioKey": "mon",
+          "script": {"keyed": "traditional", "simplified": [{"glyph": "门"}]},
+          "cn": {
+            "name": "門", "reading": "mén", "gloss": "gate; door",
+            "extra": "康熙部首 169 · 象形（两扇门）· 简体 门 · 门口、大门、开门"
+          },
+          "jp": {
+            "name": "門", "reading": "もん", "gloss": "gate",
+            "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)"
+          },
+          "wk": null,
+          "pd": { "name": "gate", "level": 5, "kind": "meaning" },
+          "pdc": { "name": "door", "kind": "meaning", "level": 5 }
+        },
+        {
+          "glyph": "问",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "wen4",
+          "jpAudioKey": "tou",
+          "script": {"traditional": [{"glyph": "問"}]},
+          "cn": {
+            "name": "问", "reading": "wèn", "gloss": "to ask",
+            "extra": "问题、请问、问好 · 门 + 口（门表声）· 繁体作問"
+          },
+          "jp": {
+            "name": "問", "reading": "とう", "gloss": "to ask; question",
+            "extra": "漢字「問」(と.う · モン) · 問題(もんだい)、質問(しつもん)"
+          },
+          "wk": null,
+          "pdc": { "name": "ask", "kind": "meaning", "level": 5 }
+        },
+        {
+          "glyph": "间",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jian1",
+          "jpAudioKey": "aida",
+          "script": {"traditional": [{"glyph": "間"}]},
+          "cn": {
+            "name": "间", "reading": "jiān", "gloss": "between; among; room",
+            "extra": "中间、时间、房间 · 门 + 日（古作閒，门中见月）· 又音 jiàn（间断）· 繁体作間"
+          },
+          "jp": {
+            "name": "間", "reading": "あいだ", "gloss": "between; interval",
+            "extra": "漢字「間」(あいだ · ま · カン · ケン) · 時間(じかん)、人間(にんげん)、間(ま)"
+          },
+          "wk": null,
+          "pdc": { "name": "between", "kind": "meaning", "level": 5 }
         },
         {
           "glyph": "零",

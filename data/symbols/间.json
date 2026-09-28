@@ -1,0 +1,44 @@
+{
+  "glyph": "间",
+  "cp": "U+95F4",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "门",
+    "日"
+  ],
+  "readings": {
+    "cn": {
+      "name": "间",
+      "reading": "jiān",
+      "gloss": "between; among; room",
+      "extra": "中间、时间、房间 · 门 + 日（古作閒，门中见月）· 又音 jiàn（间断）· 繁体作間"
+    },
+    "jp": {
+      "name": "間",
+      "reading": "あいだ",
+      "gloss": "between; interval",
+      "extra": "漢字「間」(あいだ · ま · カン · ケン) · 時間(じかん)、人間(にんげん)、間(ま)"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "間"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "source": "pandanese",
+      "lang": "cn",
+      "role": "character",
+      "name": "between",
+      "kind": "meaning",
+      "level": 5
+    }
+  ]
+}
