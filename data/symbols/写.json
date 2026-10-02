@@ -1,0 +1,53 @@
+{
+  "glyph": "写",
+  "cp": "U+5199",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "冖",
+    "与"
+  ],
+  "readings": {
+    "cn": {
+      "name": "写",
+      "reading": "xiě",
+      "gloss": "to write",
+      "extra": "写字、写作、听写 · 冖 + 与 · 繁体作寫 · 日本新字体同形"
+    },
+    "jp": {
+      "name": "写",
+      "reading": "うつす",
+      "gloss": "to copy; to photograph",
+      "extra": "漢字「写」(うつ.す · シャ) · 写真(しゃしん)、写す(うつす)、描写(びょうしゃ) · 旧字体「寫」 · 中国語では「書く」の意"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "寫"
+      }
+    ]
+  },
+  "denotes": {
+    "jp": "copy"
+  },
+  "programs": [
+    {
+      "source": "wanikani",
+      "lang": "jp",
+      "role": "kanji",
+      "name": "Copy",
+      "readings": [
+        "シャ"
+      ],
+      "on": true,
+      "kun": [
+        "うつ"
+      ],
+      "level": 4
+    }
+  ]
+}

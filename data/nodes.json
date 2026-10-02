@@ -2707,6 +2707,62 @@
       "label": "cover"
     },
     {
+      "id": "g:写",
+      "kind": "glyph",
+      "glyph": "写",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xie3",
+      "jpAudioKey": "utsusu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "寫"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "to write",
+          "denotes": "write",
+          "cn": {
+            "readings": [
+              "xiě"
+            ],
+            "audioKeys": [
+              "xie3"
+            ]
+          }
+        },
+        {
+          "gloss": "to copy; to photograph",
+          "denotes": "copy",
+          "jp": {
+            "readings": [
+              "うつす"
+            ],
+            "audioKeys": [
+              "utsusu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:write",
+      "kind": "referent",
+      "label": "to write"
+    },
+    {
+      "id": "r:copy",
+      "kind": "referent",
+      "label": "to copy"
+    },
+    {
       "id": "g:军",
       "kind": "glyph",
       "glyph": "军",
@@ -6426,6 +6482,27 @@
         "animated": true,
         "image": ""
       }
+    },
+    {
+      "id": "g:花",
+      "kind": "glyph",
+      "glyph": "花",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hua1",
+      "jpAudioKey": "hana",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:flower",
+      "kind": "referent",
+      "label": "flower"
     },
     {
       "id": "g:虍",
@@ -15774,6 +15851,196 @@
       "id": "r:go-down",
       "kind": "referent",
       "label": "to go down"
+    },
+    {
+      "id": "w:休み@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "休み",
+      "reading": "やすみ",
+      "gloss": "rest; break; holiday; day off",
+      "okurigana": "み",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "yasumi"
+    },
+    {
+      "id": "r:break",
+      "kind": "referent",
+      "label": "rest"
+    },
+    {
+      "id": "w:休む@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "休む",
+      "reading": "やすむ",
+      "gloss": "to rest; to take a day off",
+      "okurigana": "む",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "yasumu"
+    },
+    {
+      "id": "w:休止@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "休止",
+      "reading": "きゅうし",
+      "gloss": "pause; suspension; halt",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "kyuushi"
+    },
+    {
+      "id": "r:pause",
+      "kind": "referent",
+      "label": "pause"
+    },
+    {
+      "id": "w:休日@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "休日",
+      "reading": "きゅうじつ",
+      "gloss": "holiday; day off",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "kyuujitsu"
+    },
+    {
+      "id": "r:day-off",
+      "kind": "referent",
+      "label": "holiday"
+    },
+    {
+      "id": "w:年内@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "年内",
+      "reading": "ねんない",
+      "gloss": "within the year; before the year is out",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "nennai"
+    },
+    {
+      "id": "r:within-the-year",
+      "kind": "referent",
+      "label": "within the year"
+    },
+    {
+      "id": "w:早い@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "早い",
+      "reading": "はやい",
+      "gloss": "early; (colloq.) fast",
+      "okurigana": "い",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "hayai"
+    },
+    {
+      "id": "w:気に入る@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "気に入る",
+      "reading": "きにいる",
+      "gloss": "to take a liking to; to like; to be pleased with",
+      "okurigana": "る",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "kiniiru"
+    },
+    {
+      "id": "r:take-a-liking",
+      "kind": "referent",
+      "label": "to take a liking to"
+    },
+    {
+      "id": "w:一気に@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "一気に",
+      "reading": "いっきに",
+      "gloss": "in one go; all at once",
+      "okurigana": "に",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "ikkini"
+    },
+    {
+      "id": "w:気分@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "気分",
+      "reading": "きぶん",
+      "gloss": "mood; feeling",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "kibun"
+    },
+    {
+      "id": "r:mood",
+      "kind": "referent",
+      "label": "mood"
+    },
+    {
+      "id": "w:人気@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "人気",
+      "reading": "にんき",
+      "gloss": "popularity",
+      "program": {
+        "source": "wanikani",
+        "kind": "vocab",
+        "level": 4
+      },
+      "jpAudioKey": "ninki"
+    },
+    {
+      "id": "r:popularity",
+      "kind": "referent",
+      "label": "popularity"
     }
   ]
 }

@@ -950,6 +950,16 @@
       "kind": "denotes"
     },
     {
+      "from": "g:写",
+      "to": "r:write",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:写",
+      "to": "r:copy",
+      "kind": "denotes"
+    },
+    {
       "from": "g:军",
       "to": "r:army",
       "kind": "denotes"
@@ -2024,6 +2034,11 @@
     {
       "from": "g:艹",
       "to": "r:grass",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:花",
+      "to": "r:flower",
       "kind": "denotes"
     },
     {
@@ -3790,6 +3805,16 @@
     {
       "from": "g:人",
       "to": "g:内",
+      "kind": "composes"
+    },
+    {
+      "from": "g:冖",
+      "to": "g:写",
+      "kind": "composes"
+    },
+    {
+      "from": "g:与",
+      "to": "g:写",
       "kind": "composes"
     },
     {
@@ -5724,6 +5749,16 @@
     {
       "from": "g:屮",
       "to": "g:艸",
+      "kind": "composes"
+    },
+    {
+      "from": "g:艸",
+      "to": "g:花",
+      "kind": "composes"
+    },
+    {
+      "from": "g:化",
+      "to": "g:花",
       "kind": "composes"
     },
     {
@@ -11984,6 +12019,141 @@
     {
       "from": "w:下去@cn",
       "to": "r:go-down",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:休",
+      "to": "w:休み@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:休み@jp",
+      "to": "r:break",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:休",
+      "to": "w:休む@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:休む@jp",
+      "to": "r:rest",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:休",
+      "to": "w:休止@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:止",
+      "to": "w:休止@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:休止@jp",
+      "to": "r:pause",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:休",
+      "to": "w:休日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:休日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:休日@jp",
+      "to": "r:day-off",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:年",
+      "to": "w:年内@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:内",
+      "to": "w:年内@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:年内@jp",
+      "to": "r:within-the-year",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:早",
+      "to": "w:早い@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:早い@jp",
+      "to": "r:early",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:気",
+      "to": "w:気に入る@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:入",
+      "to": "w:気に入る@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:気に入る@jp",
+      "to": "r:take-a-liking",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:一",
+      "to": "w:一気に@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:気",
+      "to": "w:一気に@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:一気に@jp",
+      "to": "r:all-at-once",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:気",
+      "to": "w:気分@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:分",
+      "to": "w:気分@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:気分@jp",
+      "to": "r:mood",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:人気@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:気",
+      "to": "w:人気@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:人気@jp",
+      "to": "r:popularity",
       "kind": "denotes"
     },
     {
