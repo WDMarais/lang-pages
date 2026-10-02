@@ -1,0 +1,46 @@
+{
+  "glyph": "花",
+  "cp": "U+82B1",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "艹",
+    "化"
+  ],
+  "readings": {
+    "cn": {
+      "name": "花",
+      "reading": "huā",
+      "gloss": "flower",
+      "extra": "花儿、开花、花园 · 艹 + 化（化表声）"
+    },
+    "jp": {
+      "name": "花",
+      "reading": "はな",
+      "gloss": "flower",
+      "extra": "漢字「花」(はな · カ) · 花火(はなび)、花見(はなみ)、生け花(いけばな)"
+    }
+  },
+  "script": {
+    "same": true
+  },
+  "programs": [
+    {
+      "source": "wanikani",
+      "lang": "jp",
+      "role": "kanji",
+      "name": "Flower",
+      "readings": [
+        "カ"
+      ],
+      "on": true,
+      "kun": [
+        "はな"
+      ],
+      "level": 4
+    }
+  ]
+}

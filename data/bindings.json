@@ -3857,6 +3857,12 @@
         "glyph": "半",
         "reading": "ハン",
         "gloss": "half"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Horns",
+        "level": 4,
+        "kind": "mnemonic"
       }
     },
     {
@@ -4903,6 +4909,42 @@
         "name": "Forehead",
         "level": 4,
         "kind": "mnemonic"
+      }
+    },
+    {
+      "id": "b:写@cn",
+      "glyph_id": "g:写",
+      "lang": "cn",
+      "name": "写",
+      "readings": [
+        "xiě"
+      ],
+      "gloss": "to write",
+      "extra": "写字、写作、听写 · 冖 + 与 · 繁体作寫 · 日本新字体同形"
+    },
+    {
+      "id": "b:写@jp",
+      "glyph_id": "g:写",
+      "lang": "jp",
+      "name": "写",
+      "readings": [
+        "うつす"
+      ],
+      "gloss": "to copy; to photograph",
+      "extra": "漢字「写」(うつ.す · シャ) · 写真(しゃしん)、写す(うつす)、描写(びょうしゃ) · 旧字体「寫」 · 中国語では「書く」の意",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Copy",
+          "readings": [
+            "シャ"
+          ],
+          "on": true,
+          "kun": [
+            "うつ"
+          ],
+          "level": 4
+        }
       }
     },
     {
@@ -10793,6 +10835,42 @@
         "name": "Flowers",
         "level": 4,
         "kind": "mnemonic"
+      }
+    },
+    {
+      "id": "b:花@cn",
+      "glyph_id": "g:花",
+      "lang": "cn",
+      "name": "花",
+      "readings": [
+        "huā"
+      ],
+      "gloss": "flower",
+      "extra": "花儿、开花、花园 · 艹 + 化（化表声）"
+    },
+    {
+      "id": "b:花@jp",
+      "glyph_id": "g:花",
+      "lang": "jp",
+      "name": "花",
+      "readings": [
+        "はな"
+      ],
+      "gloss": "flower",
+      "extra": "漢字「花」(はな · カ) · 花火(はなび)、花見(はなみ)、生け花(いけばな)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Flower",
+          "readings": [
+            "カ"
+          ],
+          "on": true,
+          "kun": [
+            "はな"
+          ],
+          "level": 4
+        }
       }
     },
     {

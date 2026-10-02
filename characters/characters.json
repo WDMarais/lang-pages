@@ -1949,6 +1949,25 @@
           "pdc": { "name": "inside", "kind": "meaning", "level": 5 }
         },
         {
+          "glyph": "写",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xie3",
+          "jpAudioKey": "utsusu",
+          "script": {"traditional": [{"glyph": "寫"}]},
+          "cn": {
+            "name": "写", "reading": "xiě", "gloss": "to write",
+            "extra": "写字、写作、听写 · 冖 + 与 · 繁体作寫 · 日本新字体同形"
+          },
+          "jp": {
+            "name": "写", "reading": "うつす", "gloss": "to copy; to photograph",
+            "extra": "漢字「写」(うつ.す · シャ) · 写真(しゃしん)、写す(うつす)、描写(びょうしゃ) · 旧字体「寫」 · 中国語では「書く」の意"
+          },
+          "wk": null,
+          "kanji": { "name": "Copy", "readings": ["シャ"], "on": true, "kun": ["うつ"], "level": 4 }
+        },
+        {
           "glyph": "军",
           "tag": "char",
           "image": "",
@@ -4089,6 +4108,25 @@
           "wk": null,
           "pd": { "name": "self", "level": 4, "kind": "meaning" },
           "pdc": { "name": "self", "kind": "meaning", "level": 4 }
+        },
+        {
+          "glyph": "花",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "hua1",
+          "jpAudioKey": "hana",
+          "script": {"same": true},
+          "cn": {
+            "name": "花", "reading": "huā", "gloss": "flower",
+            "extra": "花儿、开花、花园 · 艹 + 化（化表声）"
+          },
+          "jp": {
+            "name": "花", "reading": "はな", "gloss": "flower",
+            "extra": "漢字「花」(はな · カ) · 花火(はなび)、花見(はなみ)、生け花(いけばな)"
+          },
+          "wk": null,
+          "kanji": { "name": "Flower", "readings": ["カ"], "on": true, "kun": ["はな"], "level": 4 }
         },
         {
           "glyph": "虫",
