@@ -108,7 +108,8 @@
           ],
           "on": true,
           "kun": [
-            "や"
+            "や",
+            "よう"
           ],
           "level": 1
         }
@@ -197,6 +198,9 @@
       "extra": "訓 み(っ)つ · 音 サン",
       "program": {
         "source": "wanikani",
+        "name": "Three",
+        "level": 39,
+        "kind": "meaning",
         "kanji": {
           "name": "Three",
           "readings": [
@@ -241,7 +245,7 @@
           "on": true,
           "kun": [
             "よん",
-            "よっ"
+            "よ"
           ],
           "level": 2
         }
@@ -341,10 +345,13 @@
         "kanji": {
           "name": "Big",
           "readings": [
-            "ダイ",
-            "タイ"
+            "タイ",
+            "ダイ"
           ],
           "on": true,
+          "kun": [
+            "おお"
+          ],
           "level": 1
         }
       }
@@ -382,7 +389,6 @@
           ],
           "on": true,
           "kun": [
-            "あめ",
             "あま"
           ],
           "level": 2
@@ -438,7 +444,9 @@
           ],
           "on": true,
           "kun": [
-            "ちい"
+            "ちい",
+            "こ",
+            "お"
           ],
           "level": 2
         }
@@ -494,7 +502,8 @@
           ],
           "on": true,
           "kun": [
-            "ひと"
+            "ひと",
+            "と"
           ],
           "level": 1
         }
@@ -583,6 +592,10 @@
             "ニュウ"
           ],
           "on": true,
+          "kun": [
+            "はい",
+            "い"
+          ],
           "level": 1
         }
       }
@@ -787,11 +800,13 @@
           "name": "Woman",
           "readings": [
             "ジョ",
-            "ニョ"
+            "ニョ",
+            "ニョウ"
           ],
           "on": true,
           "kun": [
-            "おんな"
+            "おんな",
+            "め"
           ],
           "level": 1
         }
@@ -876,18 +891,12 @@
       "extra": "漢字「字」(ジ · あざ) · 漢字(かんじ)、文字(もじ)、数字(すうじ)、名字(みょうじ)",
       "program": {
         "source": "wanikani",
-        "name": "Letter",
-        "level": 3,
-        "kind": "meaning",
         "kanji": {
           "name": "Letter",
           "readings": [
             "ジ"
           ],
           "on": true,
-          "kun": [
-            "あざ"
-          ],
           "level": 3
         }
       }
@@ -935,7 +944,8 @@
           ],
           "on": true,
           "kun": [
-            "なな"
+            "なな",
+            "なの"
           ],
           "level": 1
         }
@@ -984,6 +994,9 @@
             "キュウ"
           ],
           "on": true,
+          "kun": [
+            "ここの"
+          ],
           "level": 1
         }
       }
@@ -1042,6 +1055,9 @@
             "ジュウ"
           ],
           "on": true,
+          "kun": [
+            "とお"
+          ],
           "level": 1
         }
       }
@@ -1088,6 +1104,9 @@
             "セン"
           ],
           "on": true,
+          "kun": [
+            "ち"
+          ],
           "level": 2
         }
       }
@@ -1324,9 +1343,12 @@
         "kanji": {
           "name": "River",
           "readings": [
+            "セン"
+          ],
+          "on": true,
+          "kun": [
             "かわ"
           ],
-          "on": false,
           "level": 1
         }
       }
@@ -1437,6 +1459,9 @@
             "サン"
           ],
           "on": true,
+          "kun": [
+            "やま"
+          ],
           "level": 1
         }
       }
@@ -1490,10 +1515,10 @@
           ],
           "on": true,
           "kun": [
-            "とまる",
-            "とめる"
+            "と",
+            "や"
           ],
-          "level": 2
+          "level": 3
         }
       }
     },
@@ -1610,7 +1635,8 @@
           "on": true,
           "kun": [
             "ひ",
-            "か"
+            "か",
+            "び"
           ],
           "level": 2
         }
@@ -1756,6 +1782,9 @@
       "extra": "漢字「出」(で-る · シュツ) · 出口、外出",
       "program": {
         "source": "wanikani",
+        "name": "Exit",
+        "level": 27,
+        "kind": "meaning",
         "kanji": {
           "name": "Exit",
           "readings": [
@@ -1763,7 +1792,8 @@
           ],
           "on": true,
           "kun": [
-            "で"
+            "で",
+            "だ"
           ],
           "level": 2
         }
@@ -1792,9 +1822,13 @@
       "extra": "漢字「右」(みぎ · ウ・ユウ) · 右手、左右",
       "program": {
         "source": "wanikani",
+        "name": "Right",
+        "level": 19,
+        "kind": "meaning",
         "kanji": {
           "name": "Right",
           "readings": [
+            "ユウ",
             "ウ"
           ],
           "on": true,
@@ -2027,12 +2061,9 @@
         "kanji": {
           "name": "Evening",
           "readings": [
-            "セキ"
-          ],
-          "on": true,
-          "kun": [
             "ゆう"
           ],
+          "on": false,
           "level": 2
         }
       }
@@ -2061,7 +2092,7 @@
       "program": {
         "source": "wanikani",
         "name": "Above",
-        "level": 1,
+        "level": 29,
         "kind": "meaning",
         "kanji": {
           "name": "Above",
@@ -2070,7 +2101,11 @@
           ],
           "on": true,
           "kun": [
-            "うえ"
+            "うえ",
+            "あ",
+            "のぼ",
+            "うわ",
+            "かみ"
           ],
           "level": 1
         }
@@ -2108,7 +2143,7 @@
       "program": {
         "source": "wanikani",
         "name": "Below",
-        "level": 1,
+        "level": 59,
         "kind": "meaning",
         "kanji": {
           "name": "Below",
@@ -2118,7 +2153,12 @@
           ],
           "on": true,
           "kun": [
-            "した"
+            "した",
+            "さ",
+            "くだ",
+            "お",
+            "しも",
+            "もと"
           ],
           "level": 1
         }
@@ -2345,7 +2385,7 @@
           "kun": [
             "ゆみ"
           ],
-          "level": 2
+          "level": 18
         }
       }
     },
@@ -2378,9 +2418,12 @@
         "kanji": {
           "name": "Thread",
           "readings": [
+            "シ"
+          ],
+          "on": true,
+          "kun": [
             "いと"
           ],
-          "on": false,
           "level": 4
         }
       }
@@ -2420,19 +2463,19 @@
       "program": {
         "source": "wanikani",
         "name": "White",
-        "level": 3,
+        "level": 2,
         "kind": "meaning",
         "kanji": {
           "name": "White",
           "readings": [
-            "ハク",
-            "ビャク"
+            "ハク"
           ],
           "on": true,
           "kun": [
-            "しろ"
+            "しろ",
+            "しら"
           ],
-          "level": 3
+          "level": 2
         }
       }
     },
@@ -2456,7 +2499,21 @@
         "いずみ"
       ],
       "gloss": "spring; fountain",
-      "extra": "漢字「泉」(いずみ · セン) · 白 + 水"
+      "extra": "漢字「泉」(いずみ · セン) · 白 + 水",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Spring",
+          "readings": [
+            "セン"
+          ],
+          "on": true,
+          "kun": [
+            "いずみ"
+          ],
+          "level": 12
+        }
+      }
     },
     {
       "id": "b:線@cn",
@@ -2478,7 +2535,18 @@
         "セン"
       ],
       "gloss": "line",
-      "extra": "漢字「線」(セン) · 糸 + 泉 · 水が 泉 として内に潜む"
+      "extra": "漢字「線」(セン) · 糸 + 泉 · 水が 泉 として内に潜む",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Line",
+          "readings": [
+            "セン"
+          ],
+          "on": true,
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:火@cn",
@@ -2529,7 +2597,8 @@
           ],
           "on": true,
           "kun": [
-            "ひ"
+            "ひ",
+            "ほ"
           ],
           "level": 2
         }
@@ -2616,7 +2685,21 @@
         "むく"
       ],
       "gloss": "to face; turn toward",
-      "extra": "漢字「向」(む-く · コウ)"
+      "extra": "漢字「向」(む-く · コウ)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Yonder",
+          "readings": [
+            "コウ"
+          ],
+          "on": true,
+          "kun": [
+            "む"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:儿@cn",
@@ -2793,6 +2876,9 @@
       },
       "program": {
         "source": "wanikani",
+        "name": "Previous",
+        "level": 18,
+        "kind": "meaning",
         "kanji": {
           "name": "Previous",
           "readings": [
@@ -2800,7 +2886,8 @@
           ],
           "on": true,
           "kun": [
-            "さき"
+            "さき",
+            "ま"
           ],
           "level": 4
         }
@@ -2847,6 +2934,17 @@
         "glyph": "似",
         "reading": "にる",
         "gloss": "to resemble"
+      },
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "From",
+          "readings": [
+            "イ"
+          ],
+          "on": true,
+          "level": 7
+        }
       }
     },
     {
@@ -2880,7 +2978,22 @@
         "これ"
       ],
       "gloss": "(classical) of; this",
-      "extra": "漢文の「の」· 現代日本語では稀 · 人名等に残る"
+      "extra": "漢文の「の」· 現代日本語では稀 · 人名等に残る",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "This",
+          "readings": [
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "これ",
+            "の"
+          ],
+          "level": 55
+        }
+      }
     },
     {
       "id": "b:合@cn",
@@ -2920,6 +3033,25 @@
         "glyph": "答",
         "reading": "トウ",
         "gloss": "answer"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Suit",
+        "level": 8,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Suit",
+          "readings": [
+            "ゴウ",
+            "ガッ"
+          ],
+          "on": true,
+          "kun": [
+            "あ",
+            "あい"
+          ],
+          "level": 12
+        }
       }
     },
     {
@@ -2971,7 +3103,8 @@
           ],
           "on": true,
           "kun": [
-            "ちち"
+            "ちち",
+            "とう"
           ],
           "level": 3
         }
@@ -3058,6 +3191,9 @@
       },
       "program": {
         "source": "wanikani",
+        "name": "Not",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Not",
           "readings": [
@@ -3134,7 +3270,18 @@
         "source": "wanikani",
         "name": "Beggar",
         "level": 4,
-        "kind": "mnemonic"
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Give",
+          "readings": [
+            "ヨ"
+          ],
+          "on": true,
+          "kun": [
+            "あた"
+          ],
+          "level": 25
+        }
       }
     },
     {
@@ -3182,7 +3329,8 @@
         "kanji": {
           "name": "Hand",
           "readings": [
-            "シュ"
+            "シュ",
+            "ズ"
           ],
           "on": true,
           "kun": [
@@ -3439,7 +3587,7 @@
       "program": {
         "source": "wanikani",
         "name": "Talent",
-        "level": 2,
+        "level": 14,
         "kind": "meaning",
         "kanji": {
           "name": "Talent",
@@ -3677,7 +3825,18 @@
         "ノマ"
       ],
       "gloss": "iteration mark",
-      "extra": "踊り字・同の字点 · 前の漢字を繰り返す（人々・時々・日々）· 俗称「ノマ」(ノ+マ の形に由来) · 語中では繰り返す字の読みを借りる"
+      "extra": "踊り字・同の字点 · 前の漢字を繰り返す（人々・時々・日々）· 俗称「ノマ」(ノ+マ の形に由来) · 語中では繰り返す字の読みを借りる",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Repeater",
+          "readings": [
+            "のま"
+          ],
+          "on": false,
+          "level": 2
+        }
+      }
     },
     {
       "id": "b:丄@cn",
@@ -3730,10 +3889,14 @@
       "extra": "漢字「万」(マン · バン) · 一万、万年筆 · 旧字: 萬",
       "program": {
         "source": "wanikani",
+        "name": "Ten Thousand",
+        "level": 26,
+        "kind": "meaning",
         "kanji": {
           "name": "Ten Thousand",
           "readings": [
-            "マン"
+            "マン",
+            "バン"
           ],
           "on": true,
           "level": 3
@@ -3771,11 +3934,14 @@
       "extra": "漢字「世」(セ・セイ · よ) · 世界(せかい)、世紀(せいき)、世の中(よのなか)",
       "program": {
         "source": "wanikani",
+        "name": "World",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "World",
           "readings": [
-            "セ",
-            "セイ"
+            "セイ",
+            "セ"
           ],
           "on": true,
           "kun": [
@@ -3937,12 +4103,20 @@
       "extra": "漢字「主」(ぬし・シュ) · 主人(しゅじん)、持ち主(もちぬし)、主に(おもに)",
       "program": {
         "source": "wanikani",
+        "name": "Master",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Master",
           "readings": [
             "シュ"
           ],
           "on": true,
+          "kun": [
+            "おも",
+            "ぬし",
+            "あるじ"
+          ],
           "level": 4
         }
       }
@@ -4066,7 +4240,26 @@
       "name": "乙",
       "readings": [],
       "gloss": "second",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Nose",
+        "level": 29,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Latter",
+          "readings": [
+            "オツ",
+            "イツ"
+          ],
+          "on": true,
+          "kun": [
+            "おと",
+            "きのと"
+          ],
+          "level": 57
+        }
+      }
     },
     {
       "id": "b:也@cn",
@@ -4114,7 +4307,18 @@
         "source": "wanikani",
         "name": "Alligator",
         "level": 4,
-        "kind": "mnemonic"
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Considerably",
+          "readings": [
+            "ヤ"
+          ],
+          "on": true,
+          "kun": [
+            "なり"
+          ],
+          "level": 45
+        }
       }
     },
     {
@@ -4167,7 +4371,18 @@
         "リョウ"
       ],
       "gloss": "complete; finish",
-      "extra": "漢字「了」(リョウ) · 完了(かんりょう)、終了(しゅうりょう)"
+      "extra": "漢字「了」(リョウ) · 完了(かんりょう)、終了(しゅうりょう)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Finish",
+          "readings": [
+            "リョウ"
+          ],
+          "on": true,
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:于@cn",
@@ -4216,7 +4431,13 @@
         "くも"
       ],
       "gloss": "cloud",
-      "extra": "漢字「雲」(ウン · くも) · 雲(くも)、雨雲(あまぐも)、星雲(せいうん) · 「云」(ウン · い.う)は「言う」の古字 · 中文簡体作「云」"
+      "extra": "漢字「雲」(ウン · くも) · 雲(くも)、雨雲(あまぐも)、星雲(せいうん) · 「云」(ウン · い.う)は「言う」の古字 · 中文簡体作「云」",
+      "program": {
+        "source": "wanikani",
+        "name": "Cloud",
+        "level": 8,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:井@cn",
@@ -4241,12 +4462,19 @@
       "extra": "漢字「井」(い · セイ・ショウ) · 井戸(いど)、天井(てんじょう)",
       "program": {
         "source": "wanikani",
+        "name": "Well",
+        "level": 14,
+        "kind": "meaning",
         "kanji": {
           "name": "Well",
           "readings": [
+            "ショウ",
+            "セイ"
+          ],
+          "on": true,
+          "kun": [
             "い"
           ],
-          "on": false,
           "level": 14
         }
       }
@@ -4469,9 +4697,6 @@
       "extra": "漢字「休」(やす・む · キュウ) · 休む(やすむ)、休日(きゅうじつ)、夏休み(なつやすみ)",
       "program": {
         "source": "wanikani",
-        "name": "Rest",
-        "level": 4,
-        "kind": "meaning",
         "kanji": {
           "name": "Rest",
           "readings": [
@@ -4513,7 +4738,24 @@
         "カイ"
       ],
       "gloss": "meet; meeting; association",
-      "extra": "漢字「会」(カイ・エ · あ.う) · 会う(あう)、会社(かいしゃ)、会議(かいぎ) · 旧字: 會"
+      "extra": "漢字「会」(カイ・エ · あ.う) · 会う(あう)、会社(かいしゃ)、会議(かいぎ) · 旧字: 會",
+      "program": {
+        "source": "wanikani",
+        "name": "Meet",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Meet",
+          "readings": [
+            "カイ"
+          ],
+          "on": true,
+          "kun": [
+            "あ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:但@cn",
@@ -4573,7 +4815,22 @@
         "からだ"
       ],
       "gloss": "body",
-      "extra": "漢字「体」(からだ · タイ・テイ) · 体、身体(しんたい) · 旧字: 體"
+      "extra": "漢字「体」(からだ · タイ・テイ) · 体、身体(しんたい) · 旧字: 體",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Body",
+          "readings": [
+            "タイ",
+            "テイ"
+          ],
+          "on": true,
+          "kun": [
+            "からだ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:作@cn",
@@ -4603,7 +4860,22 @@
         "つくる"
       ],
       "gloss": "to make",
-      "extra": "漢字「作」(つく-る · サク・サ) · 作る、作品、作家"
+      "extra": "漢字「作」(つく-る · サク・サ) · 作る、作品、作家",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Make",
+          "readings": [
+            "サク",
+            "サ"
+          ],
+          "on": true,
+          "kun": [
+            "つく"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:你@cn",
@@ -4663,7 +4935,21 @@
         "つかう"
       ],
       "gloss": "to use; messenger",
-      "extra": "漢字「使」(つか-う · シ) · 使う、大使(たいし)"
+      "extra": "漢字「使」(つか-う · シ) · 使う、大使(たいし)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Use",
+          "readings": [
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "つか"
+          ],
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:信@cn",
@@ -4693,7 +4979,18 @@
         "シン"
       ],
       "gloss": "to believe; trust, faith",
-      "extra": "漢字「信」(シン) · 信じる(しんじる)、信用(しんよう)、自信(じしん) · 「手紙」の意は日本語にはない"
+      "extra": "漢字「信」(シン) · 信じる(しんじる)、信用(しんよう)、自信(じしん) · 「手紙」の意は日本語にはない",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Believe",
+          "readings": [
+            "シン"
+          ],
+          "on": true,
+          "level": 15
+        }
+      }
     },
     {
       "id": "b:億@cn",
@@ -4715,7 +5012,18 @@
         "オク"
       ],
       "gloss": "hundred million",
-      "extra": "漢字「億」(オク) · 一億、億万長者"
+      "extra": "漢字「億」(オク) · 一億、億万長者",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Hundred Million",
+          "readings": [
+            "オク"
+          ],
+          "on": true,
+          "level": 13
+        }
+      }
     },
     {
       "id": "b:兀@cn",
@@ -4766,6 +5074,9 @@
       "extra": "漢字「元」(もと · ゲン・ガン) · 元気(げんき)、元日(がんじつ)、地元(じもと)",
       "program": {
         "source": "wanikani",
+        "name": "Origin",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Origin",
           "readings": [
@@ -4808,7 +5119,22 @@
         "ゼン"
       ],
       "gloss": "whole; all",
-      "extra": "漢字「全」(まった-く · ゼン) · 全部(ぜんぶ)、安全(あんぜん)、全然(ぜんぜん)"
+      "extra": "漢字「全」(まった-く · ゼン) · 全部(ぜんぶ)、安全(あんぜん)、全然(ぜんぜん)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "All",
+          "readings": [
+            "ゼン"
+          ],
+          "on": true,
+          "kun": [
+            "すべ",
+            "まった"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:公@cn",
@@ -4838,7 +5164,25 @@
         "コウ"
       ],
       "gloss": "public; official",
-      "extra": "漢字「公」(コウ · おおやけ) · 公園(こうえん)、公開(こうかい)、公平(こうへい)"
+      "extra": "漢字「公」(コウ · おおやけ) · 公園(こうえん)、公開(こうかい)、公平(こうへい)",
+      "program": {
+        "source": "wanikani",
+        "name": "Public",
+        "level": 14,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Public",
+          "readings": [
+            "コウ",
+            "ク"
+          ],
+          "on": true,
+          "kun": [
+            "おおやけ"
+          ],
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:内@cn",
@@ -4871,17 +5215,19 @@
       "extra": "漢字「内」(うち · ナイ・ダイ) · 内(うち)、内側(うちがわ)、国内(こくない) · 旧字: 內",
       "program": {
         "source": "wanikani",
+        "name": "Inside",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Inside",
           "readings": [
-            "ナイ",
-            "ダイ"
+            "ナイ"
           ],
           "on": true,
           "kun": [
             "うち"
           ],
-          "level": 3
+          "level": 4
         }
       }
     },
@@ -5069,7 +5415,13 @@
       "name": "几",
       "readings": [],
       "gloss": "table",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Table",
+        "level": 7,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:凵@cn",
@@ -5095,7 +5447,13 @@
       "name": "凵",
       "readings": [],
       "gloss": "open box",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Box",
+        "level": 7,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:刂@cn",
@@ -5119,7 +5477,13 @@
       "name": "刂",
       "readings": [],
       "gloss": "knife radical (side form of 刀)",
-      "extra": "りっとう · 刀 の偏旁形 · 到・利・別・前 の右"
+      "extra": "りっとう · 刀 の偏旁形 · 到・利・別・前 の右",
+      "program": {
+        "source": "wanikani",
+        "name": "Knife",
+        "level": 6,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:分@cn",
@@ -5162,6 +5526,9 @@
       },
       "program": {
         "source": "wanikani",
+        "name": "Part",
+        "level": 14,
+        "kind": "meaning",
         "kanji": {
           "name": "Part",
           "readings": [
@@ -5241,7 +5608,21 @@
         "リ"
       ],
       "gloss": "profit; advantage",
-      "extra": "漢字「利」(き-く · リ) · 利益(りえき)、便利(べんり)、利用(りよう)"
+      "extra": "漢字「利」(き-く · リ) · 利益(りえき)、便利(べんり)、利用(りよう)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Profit",
+          "readings": [
+            "リ"
+          ],
+          "on": true,
+          "kun": [
+            "き"
+          ],
+          "level": 11
+        }
+      }
     },
     {
       "id": "b:制@cn",
@@ -5271,7 +5652,21 @@
         "セイ"
       ],
       "gloss": "system; control",
-      "extra": "漢字「制」(セイ) · 制度(せいど)、制服(せいふく)、規制(きせい)"
+      "extra": "漢字「制」(セイ) · 制度(せいど)、制服(せいふく)、規制(きせい)",
+      "program": {
+        "source": "wanikani",
+        "name": "Control",
+        "level": 24,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Control",
+          "readings": [
+            "セイ"
+          ],
+          "on": true,
+          "level": 21
+        }
+      }
     },
     {
       "id": "b:加@cn",
@@ -5301,7 +5696,21 @@
         "くわえる"
       ],
       "gloss": "add",
-      "extra": "漢字「加」(くわ-える · カ) · 加える、追加(ついか)、加藤(かとう)"
+      "extra": "漢字「加」(くわ-える · カ) · 加える、追加(ついか)、加藤(かとう)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Add",
+          "readings": [
+            "カ"
+          ],
+          "on": true,
+          "kun": [
+            "くわ"
+          ],
+          "level": 19
+        }
+      }
     },
     {
       "id": "b:动@cn",
@@ -5364,7 +5773,13 @@
         "ヒ"
       ],
       "gloss": "spoon; dagger",
-      "extra": "漢字「匕」(ヒ · さじ) · 匕首(あいくち・ひしゅ) · 部首名「さじのひ」"
+      "extra": "漢字「匕」(ヒ · さじ) · 匕首(あいくち・ひしゅ) · 部首名「さじのひ」",
+      "program": {
+        "source": "wanikani",
+        "name": "Spoon",
+        "level": 3,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:化@cn",
@@ -5394,7 +5809,25 @@
         "ばける"
       ],
       "gloss": "change; transform",
-      "extra": "漢字「化」(ば・ける · カ・ケ) · 化ける(ばける)、文化(ぶんか)、変化(へんか)"
+      "extra": "漢字「化」(ば・ける · カ・ケ) · 化ける(ばける)、文化(ぶんか)、変化(へんか)",
+      "program": {
+        "source": "wanikani",
+        "name": "Change",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Change",
+          "readings": [
+            "カ",
+            "ケ"
+          ],
+          "on": true,
+          "kun": [
+            "ば"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:北@cn",
@@ -5453,7 +5886,13 @@
       "name": "匚",
       "readings": [],
       "gloss": "box",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Cage",
+        "level": 8,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:匸@cn",
@@ -5498,6 +5937,9 @@
       "extra": "漢字「午」(ゴ) · 午前、午後、正午",
       "program": {
         "source": "wanikani",
+        "name": "Noon",
+        "level": 18,
+        "kind": "meaning",
         "kanji": {
           "name": "Noon",
           "readings": [
@@ -5532,7 +5974,7 @@
       "program": {
         "source": "wanikani",
         "name": "Half",
-        "level": 3,
+        "level": 21,
         "kind": "meaning",
         "kanji": {
           "name": "Half",
@@ -5541,7 +5983,7 @@
           ],
           "on": true,
           "kun": [
-            "なかば"
+            "なか"
           ],
           "level": 3
         }
@@ -5591,7 +6033,13 @@
       "name": "卩",
       "readings": [],
       "gloss": "seal",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Stamp",
+        "level": 7,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:厶@cn",
@@ -5650,6 +6098,9 @@
       "extra": "漢字「去」(キョ・コ · さ.る) · 去年(きょねん)、過去(かこ)、去る(さる)",
       "program": {
         "source": "wanikani",
+        "name": "Past",
+        "level": 15,
+        "kind": "meaning",
         "kanji": {
           "name": "Past",
           "readings": [
@@ -5700,7 +6151,15 @@
         "source": "wanikani",
         "name": "Stool",
         "level": 3,
-        "kind": "mnemonic"
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Again",
+          "readings": [
+            "また"
+          ],
+          "on": false,
+          "level": 51
+        }
       }
     },
     {
@@ -5731,7 +6190,24 @@
         "およぶ"
       ],
       "gloss": "to reach; to extend to",
-      "extra": "漢字「及」(およ-ぶ · キュウ) · 及ぶ(およぶ)、普及(ふきゅう)"
+      "extra": "漢字「及」(およ-ぶ · キュウ) · 及ぶ(およぶ)、普及(ふきゅう)",
+      "program": {
+        "source": "wanikani",
+        "name": "Escalator",
+        "level": 11,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Reach",
+          "readings": [
+            "キュウ"
+          ],
+          "on": true,
+          "kun": [
+            "およ"
+          ],
+          "level": 36
+        }
+      }
     },
     {
       "id": "b:友@cn",
@@ -5756,6 +6232,9 @@
       "extra": "漢字「友」(とも · ユウ) · 友人(ゆうじん)、友達(ともだち) · まず音読み「ユウ」で導入",
       "program": {
         "source": "wanikani",
+        "name": "Friend",
+        "level": 25,
+        "kind": "meaning",
         "kanji": {
           "name": "Friend",
           "readings": [
@@ -5819,7 +6298,21 @@
         "シュ"
       ],
       "gloss": "take",
-      "extra": "漢字「取」(シュ · と.る) · 取る(とる)、取材(しゅざい)、受け取る(うけとる)"
+      "extra": "漢字「取」(シュ · と.る) · 取る(とる)、取材(しゅざい)、受け取る(うけとる)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Take",
+          "readings": [
+            "シュ"
+          ],
+          "on": true,
+          "kun": [
+            "と"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:古@cn",
@@ -5902,7 +6395,21 @@
         "カ"
       ],
       "gloss": "possible; acceptable; can",
-      "extra": "漢字「可」(カ) · 可能(かのう)、許可(きょか)、可決(かけつ)"
+      "extra": "漢字「可」(カ) · 可能(かのう)、許可(きょか)、可決(かけつ)",
+      "program": {
+        "source": "wanikani",
+        "name": "Lip Ring",
+        "level": 5,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Possible",
+          "readings": [
+            "カ"
+          ],
+          "on": true,
+          "level": 18
+        }
+      }
     },
     {
       "id": "b:台@cn",
@@ -5927,6 +6434,9 @@
       "extra": "漢字「台」(ダイ・タイ) · 一台(いちだい)、台所(だいどころ)、舞台(ぶたい)",
       "program": {
         "source": "wanikani",
+        "name": "Machine",
+        "level": 9,
+        "kind": "meaning",
         "kanji": {
           "name": "Machine",
           "readings": [
@@ -5999,7 +6509,24 @@
         "おのおの"
       ],
       "gloss": "each; every",
-      "extra": "漢字「各」(おのおの · カク) · 各々(おのおの)、各国(かっこく)"
+      "extra": "漢字「各」(おのおの · カク) · 各々(おのおの)、各国(かっこく)",
+      "program": {
+        "source": "wanikani",
+        "name": "Kiss",
+        "level": 10,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Each",
+          "readings": [
+            "カク"
+          ],
+          "on": true,
+          "kun": [
+            "おの"
+          ],
+          "level": 22
+        }
+      }
     },
     {
       "id": "b:同@cn",
@@ -6029,7 +6556,24 @@
         "ドウ"
       ],
       "gloss": "same",
-      "extra": "漢字「同」(ドウ · おな.じ) · 同じ(おなじ)、同時(どうじ)、同意(どうい)"
+      "extra": "漢字「同」(ドウ · おな.じ) · 同じ(おなじ)、同時(どうじ)、同意(どうい)",
+      "program": {
+        "source": "wanikani",
+        "name": "Same",
+        "level": 32,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Same",
+          "readings": [
+            "ドウ"
+          ],
+          "on": true,
+          "kun": [
+            "おな"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:名@cn",
@@ -6062,6 +6606,9 @@
       "extra": "漢字「名」(な · メイ・ミョウ) · 名前(なまえ)、有名(ゆうめい)、名字(みょうじ)",
       "program": {
         "source": "wanikani",
+        "name": "Name",
+        "level": 50,
+        "kind": "meaning",
         "kanji": {
           "name": "Name",
           "readings": [
@@ -6096,7 +6643,22 @@
         "ゴ"
       ],
       "gloss": "behind; after; back",
-      "extra": "漢字「後」(ゴ・コウ · のち・うし-ろ・あと) · 午後(ごご)、後ろ · 中文簡体作「后」· 別字「后」(コウ = きさき, queen)"
+      "extra": "漢字「後」(ゴ・コウ · のち・うし-ろ・あと) · 午後(ごご)、後ろ · 中文簡体作「后」· 別字「后」(コウ = きさき, queen)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Empress",
+          "readings": [
+            "コウ",
+            "ゴ"
+          ],
+          "on": true,
+          "kun": [
+            "きさき"
+          ],
+          "level": 50
+        }
+      }
     },
     {
       "id": "b:员@cn",
@@ -6156,7 +6718,23 @@
         "わ"
       ],
       "gloss": "harmony; Japanese-style",
-      "extra": "漢字「和」(やわ-らぐ · ワ・オ) · 平和(へいわ)、和食(わしょく)、和やか(なごやか)"
+      "extra": "漢字「和」(やわ-らぐ · ワ・オ) · 平和(へいわ)、和食(わしょく)、和やか(なごやか)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Peace",
+          "readings": [
+            "ワ",
+            "オ"
+          ],
+          "on": true,
+          "kun": [
+            "なご",
+            "やわ"
+          ],
+          "level": 9
+        }
+      }
     },
     {
       "id": "b:囗@cn",
@@ -6206,7 +6784,24 @@
         "まわる"
       ],
       "gloss": "to turn; times (counter)",
-      "extra": "漢字「回」(まわ-る · カイ・エ) · 回る、一回、今回"
+      "extra": "漢字「回」(まわ-る · カイ・エ) · 回る、一回、今回",
+      "program": {
+        "source": "wanikani",
+        "name": "Times",
+        "level": 49,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Times",
+          "readings": [
+            "カイ"
+          ],
+          "on": true,
+          "kun": [
+            "まわ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:因@cn",
@@ -6226,7 +6821,21 @@
       "name": "因",
       "readings": [],
       "gloss": "cause; factor",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Cause",
+          "readings": [
+            "イン"
+          ],
+          "on": true,
+          "kun": [
+            "よ"
+          ],
+          "level": 17
+        }
+      }
     },
     {
       "id": "b:在@cn",
@@ -6256,7 +6865,18 @@
         "ザイ"
       ],
       "gloss": "existence; presence",
-      "extra": "漢字「在」(ザイ · あ-る) · 存在(そんざい)、現在(げんざい)"
+      "extra": "漢字「在」(ザイ · あ-る) · 存在(そんざい)、現在(げんざい)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Exist",
+          "readings": [
+            "ザイ"
+          ],
+          "on": true,
+          "level": 20
+        }
+      }
     },
     {
       "id": "b:地@cn",
@@ -6286,7 +6906,19 @@
         "チ"
       ],
       "gloss": "ground; earth",
-      "extra": "漢字「地」(チ · ジ) · 地面(じめん)、土地(とち)"
+      "extra": "漢字「地」(チ · ジ) · 地面(じめん)、土地(とち)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Earth",
+          "readings": [
+            "チ",
+            "ジ"
+          ],
+          "on": true,
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:士@cn",
@@ -6311,7 +6943,18 @@
         "source": "wanikani",
         "name": "Samurai",
         "level": 4,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Samurai",
+          "readings": [
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "さむらい"
+          ],
+          "level": 13
+        }
       }
     },
     {
@@ -6430,11 +7073,15 @@
         "kanji": {
           "name": "Outside",
           "readings": [
-            "ガイ"
+            "ガイ",
+            "ゲ"
           ],
           "on": true,
           "kun": [
-            "そと"
+            "そと",
+            "はず",
+            "ほか",
+            "と"
           ],
           "level": 3
         }
@@ -6468,7 +7115,21 @@
         "おおい"
       ],
       "gloss": "many; much",
-      "extra": "漢字「多」(おお-い · タ) · 多い(おおい)、多分(たぶん)、多数(たすう)"
+      "extra": "漢字「多」(おお-い · タ) · 多い(おおい)、多分(たぶん)、多数(たすう)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Many",
+          "readings": [
+            "タ"
+          ],
+          "on": true,
+          "kun": [
+            "おお"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:太@cn",
@@ -6541,6 +7202,9 @@
       "extra": "漢字「央」(オウ) · 中央(ちゅうおう)",
       "program": {
         "source": "wanikani",
+        "name": "Center",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Center",
           "readings": [
@@ -6637,7 +7301,22 @@
         "このむ"
       ],
       "gloss": "like; favorable",
-      "extra": "漢字「好」(この-む · す-く · コウ) · 好む、好き、好意(こうい)"
+      "extra": "漢字「好」(この-む · す-く · コウ) · 好む、好き、好意(こうい)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Like",
+          "readings": [
+            "コウ"
+          ],
+          "on": true,
+          "kun": [
+            "す",
+            "この"
+          ],
+          "level": 11
+        }
+      }
     },
     {
       "id": "b:如@cn",
@@ -6659,7 +7338,21 @@
         "ジョ"
       ],
       "gloss": "like; as if",
-      "extra": "漢字「如」(ジョ・ニョ · ごと-し) · 如実(にょじつ)、欠如(けつじょ)"
+      "extra": "漢字「如」(ジョ・ニョ · ごと-し) · 如実(にょじつ)、欠如(けつじょ)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Likeness",
+          "readings": [
+            "ジョ"
+          ],
+          "on": true,
+          "kun": [
+            "ごと"
+          ],
+          "level": 47
+        }
+      }
     },
     {
       "id": "b:它@cn",
@@ -6749,7 +7442,27 @@
         "いえ"
       ],
       "gloss": "house; home; family",
-      "extra": "漢字「家」(いえ · や · カ・ケ) · 家(いえ)、家族(かぞく)、作家(さっか)"
+      "extra": "漢字「家」(いえ · や · カ・ケ) · 家(いえ)、家族(かぞく)、作家(さっか)",
+      "program": {
+        "source": "wanikani",
+        "name": "House",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "House",
+          "readings": [
+            "カ",
+            "ケ"
+          ],
+          "on": true,
+          "kun": [
+            "いえ",
+            "や",
+            "うち"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:寸@cn",
@@ -6776,7 +7489,15 @@
         "source": "wanikani",
         "name": "Measurement",
         "level": 4,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Measurement",
+          "readings": [
+            "スン"
+          ],
+          "on": true,
+          "level": 44
+        }
       }
     },
     {
@@ -6802,6 +7523,9 @@
       "extra": "漢字「少」(すく-ない · すこ-し · ショウ) · 少ない、少し、少年(しょうねん)",
       "program": {
         "source": "wanikani",
+        "name": "Few",
+        "level": 11,
+        "kind": "meaning",
         "kanji": {
           "name": "Few",
           "readings": [
@@ -6809,8 +7533,8 @@
           ],
           "on": true,
           "kun": [
-            "すく",
-            "すこ"
+            "すこ",
+            "すく"
           ],
           "level": 3
         }
@@ -6886,6 +7610,24 @@
         "glyph": "記",
         "reading": "キ",
         "gloss": "to record; note"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Oneself",
+        "level": 7,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Oneself",
+          "readings": [
+            "コ",
+            "キ"
+          ],
+          "on": true,
+          "kun": [
+            "おのれ"
+          ],
+          "level": 35
+        }
       }
     },
     {
@@ -6940,6 +7682,12 @@
         "glyph": "包",
         "reading": "ホウ",
         "gloss": "to wrap"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Snake",
+        "level": 8,
+        "kind": "mnemonic"
       }
     },
     {
@@ -6997,7 +7745,15 @@
         "source": "wanikani",
         "name": "Towel",
         "level": 3,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Towel",
+          "readings": [
+            "キン"
+          ],
+          "on": true,
+          "level": 47
+        }
       }
     },
     {
@@ -7023,6 +7779,9 @@
       "extra": "漢字「市」(シ · いち) · 都市(とし)、市場(いちば)、市長(しちょう)",
       "program": {
         "source": "wanikani",
+        "name": "City",
+        "level": 6,
+        "kind": "meaning",
         "kanji": {
           "name": "City",
           "readings": [
@@ -7065,7 +7824,19 @@
         "source": "wanikani",
         "name": "Dry",
         "level": 3,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Dry",
+          "readings": [
+            "カン"
+          ],
+          "on": true,
+          "kun": [
+            "ほ",
+            "ひ"
+          ],
+          "level": 17
+        }
       }
     },
     {
@@ -7099,9 +7870,17 @@
       "extra": "漢字「年」(とし · ネン) · 今年(ことし)、一年(いちねん)",
       "program": {
         "source": "wanikani",
-        "name": "Year",
-        "level": 4,
-        "kind": "meaning"
+        "kanji": {
+          "name": "Year",
+          "readings": [
+            "ネン"
+          ],
+          "on": true,
+          "kun": [
+            "とし"
+          ],
+          "level": 4
+        }
       }
     },
     {
@@ -7185,6 +7964,9 @@
       "extra": "漢字「広」(ひろ-い · コウ) · 広い、広場(ひろば)、広告(こうこく) · 旧字「廣」",
       "program": {
         "source": "wanikani",
+        "name": "Wide",
+        "level": 33,
+        "kind": "meaning",
         "kanji": {
           "name": "Wide",
           "readings": [
@@ -7216,7 +7998,13 @@
       "name": "廴",
       "readings": [],
       "gloss": "stride",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Yoga",
+        "level": 12,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:廾@cn",
@@ -7236,7 +8024,13 @@
       "name": "廾",
       "readings": [],
       "gloss": "two hands",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Twenty",
+        "level": 5,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:廿@cn",
@@ -7362,7 +8156,21 @@
         "あたる"
       ],
       "gloss": "to hit; to be apt",
-      "extra": "漢字「当」(あ-たる · トウ) · 当たる、本当(ほんとう)、当日(とうじつ) · 旧字「當」"
+      "extra": "漢字「当」(あ-たる · トウ) · 当たる、本当(ほんとう)、当日(とうじつ) · 旧字「當」",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Correct",
+          "readings": [
+            "トウ"
+          ],
+          "on": true,
+          "kun": [
+            "あ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:彡@cn",
@@ -7534,7 +8342,22 @@
         "ソウ"
       ],
       "gloss": "idea; thought; imagine",
-      "extra": "漢字「想」(ソウ・ソ) · 想像(そうぞう)、感想(かんそう)、予想(よそう)"
+      "extra": "漢字「想」(ソウ・ソ) · 想像(そうぞう)、感想(かんそう)、予想(よそう)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Imagine",
+          "readings": [
+            "ソウ",
+            "ソ"
+          ],
+          "on": true,
+          "kun": [
+            "おも"
+          ],
+          "level": 13
+        }
+      }
     },
     {
       "id": "b:戈@cn",
@@ -7554,7 +8377,13 @@
       "name": "戈",
       "readings": [],
       "gloss": "halberd",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Drunkard",
+        "level": 11,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:戶@cn",
@@ -7665,7 +8494,8 @@
           ],
           "on": true,
           "kun": [
-            "う"
+            "う",
+            "ぶ"
           ],
           "level": 4
         }
@@ -7698,7 +8528,7 @@
         "level": 4,
         "kind": "meaning",
         "kanji": {
-          "name": "Branch",
+          "name": "Support",
           "readings": [
             "シ"
           ],
@@ -7706,7 +8536,7 @@
           "kun": [
             "ささ"
           ],
-          "level": 4
+          "level": 8
         }
       }
     },
@@ -7769,7 +8599,18 @@
         "セイ"
       ],
       "gloss": "government; politics",
-      "extra": "漢字「政」(セイ・ショウ · まつりごと) · 政治(せいじ)、政府(せいふ)"
+      "extra": "漢字「政」(セイ・ショウ · まつりごと) · 政治(せいじ)、政府(せいふ)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Politics",
+          "readings": [
+            "セイ"
+          ],
+          "on": true,
+          "level": 16
+        }
+      }
     },
     {
       "id": "b:教@cn",
@@ -7799,7 +8640,22 @@
         "キョウ"
       ],
       "gloss": "teach; religion",
-      "extra": "漢字「教」(キョウ · おし-える) · 教える(おしえる)、教室(きょうしつ)"
+      "extra": "漢字「教」(キョウ · おし-える) · 教える(おしえる)、教室(きょうしつ)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Teach",
+          "readings": [
+            "キョウ"
+          ],
+          "on": true,
+          "kun": [
+            "おし",
+            "おそ"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:文@cn",
@@ -7870,7 +8726,21 @@
       "name": "斗",
       "readings": [],
       "gloss": "dipper",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Ladle",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Ladle",
+          "readings": [
+            "ト"
+          ],
+          "on": true,
+          "level": 44
+        }
+      }
     },
     {
       "id": "b:斤@cn",
@@ -7890,7 +8760,21 @@
       "name": "斤",
       "readings": [],
       "gloss": "axe",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Axe",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Axe",
+          "readings": [
+            "キン"
+          ],
+          "on": true,
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:方@cn",
@@ -7975,17 +8859,17 @@
       "program": {
         "source": "wanikani",
         "name": "Early",
-        "level": 4,
+        "level": 12,
         "kind": "meaning",
         "kanji": {
           "name": "Early",
           "readings": [
-            "ソウ",
-            "サ"
+            "ソウ"
           ],
           "on": true,
           "kun": [
-            "はや"
+            "はや",
+            "さ"
           ],
           "level": 4
         }
@@ -8028,11 +8912,14 @@
         "kanji": {
           "name": "Bright",
           "readings": [
-            "メイ"
+            "メイ",
+            "ミョウ"
           ],
           "on": true,
           "kun": [
-            "あか"
+            "あ",
+            "あか",
+            "あき"
           ],
           "level": 3
         }
@@ -8086,7 +8973,21 @@
         "サイ"
       ],
       "gloss": "most; utmost",
-      "extra": "漢字「最」(サイ · もっと.も) · 最高(さいこう)、最近(さいきん)、最初(さいしょ)"
+      "extra": "漢字「最」(サイ · もっと.も) · 最高(さいこう)、最近(さいきん)、最初(さいしょ)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Most",
+          "readings": [
+            "サイ"
+          ],
+          "on": true,
+          "kun": [
+            "もっと"
+          ],
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:月@cn",
@@ -8133,7 +9034,7 @@
       "program": {
         "source": "wanikani",
         "name": "Moon",
-        "level": 3,
+        "level": 2,
         "kind": "meaning",
         "kanji": {
           "name": "Moon",
@@ -8145,7 +9046,7 @@
           "kun": [
             "つき"
           ],
-          "level": 3
+          "level": 2
         }
       }
     },
@@ -8177,7 +9078,25 @@
         "ある"
       ],
       "gloss": "to exist; to have",
-      "extra": "漢字「有」(あ-る · ユウ・ウ) · 有る、有名(ゆうめい)"
+      "extra": "漢字「有」(あ-る · ユウ・ウ) · 有る、有名(ゆうめい)",
+      "program": {
+        "source": "wanikani",
+        "name": "Have",
+        "level": 38,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Have",
+          "readings": [
+            "ユウ",
+            "ウ"
+          ],
+          "on": true,
+          "kun": [
+            "あ"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:村@cn",
@@ -8204,6 +9123,13 @@
         "source": "wanikani",
         "kanji": {
           "name": "Village",
+          "readings": [
+            "ソン"
+          ],
+          "on": true,
+          "kun": [
+            "むら"
+          ],
           "level": 4
         }
       }
@@ -8236,7 +9162,18 @@
         "ジョウ"
       ],
       "gloss": "article; clause; stripe",
-      "extra": "漢字「条」(ジョウ) · 条件(じょうけん)、第一条(だいいちじょう) · 旧字「條」"
+      "extra": "漢字「条」(ジョウ) · 条件(じょうけん)、第一条(だいいちじょう) · 旧字「條」",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Clause",
+          "readings": [
+            "ジョウ"
+          ],
+          "on": true,
+          "level": 21
+        }
+      }
     },
     {
       "id": "b:果@cn",
@@ -8276,6 +9213,24 @@
         "glyph": "課",
         "reading": "カ",
         "gloss": "section; lesson"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Fruit",
+        "level": 13,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Fruit",
+          "readings": [
+            "カ"
+          ],
+          "on": true,
+          "kun": [
+            "くだ",
+            "は"
+          ],
+          "level": 17
+        }
       }
     },
     {
@@ -8332,7 +9287,24 @@
       "name": "欠",
       "readings": [],
       "gloss": "yawn",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Lack",
+        "level": 7,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Lack",
+          "readings": [
+            "ケツ"
+          ],
+          "on": true,
+          "kun": [
+            "か"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:次@cn",
@@ -8362,7 +9334,26 @@
         "つぎ"
       ],
       "gloss": "next; order",
-      "extra": "漢字「次」(つぎ · ジ・シ) · 次(つぎ)、次回(じかい)、目次(もくじ)"
+      "extra": "漢字「次」(つぎ · ジ・シ) · 次(つぎ)、次回(じかい)、目次(もくじ)",
+      "program": {
+        "source": "wanikani",
+        "name": "Next",
+        "level": 21,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Next",
+          "readings": [
+            "ジ",
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "つぎ",
+            "つ"
+          ],
+          "level": 8
+        }
+      }
     },
     {
       "id": "b:正@cn",
@@ -8405,12 +9396,20 @@
       },
       "program": {
         "source": "wanikani",
+        "name": "Correct",
+        "level": 9,
+        "kind": "meaning",
         "kanji": {
           "name": "Correct",
           "readings": [
-            "セイ"
+            "セイ",
+            "ショウ"
           ],
           "on": true,
+          "kun": [
+            "ただ",
+            "まさ"
+          ],
           "level": 2
         }
       }
@@ -8469,7 +9468,13 @@
       "name": "歹",
       "readings": [],
       "gloss": "death",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Yakuza",
+        "level": 6,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:殳@cn",
@@ -8489,7 +9494,13 @@
       "name": "殳",
       "readings": [],
       "gloss": "weapon",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Weapon",
+        "level": 8,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:毋@cn",
@@ -8588,7 +9599,8 @@
           ],
           "on": true,
           "kun": [
-            "はは"
+            "はは",
+            "かあ"
           ],
           "level": 3
         }
@@ -8612,7 +9624,24 @@
       "name": "比",
       "readings": [],
       "gloss": "compare",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Compare",
+        "level": 8,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Compare",
+          "readings": [
+            "ヒ"
+          ],
+          "on": true,
+          "kun": [
+            "くら"
+          ],
+          "level": 9
+        }
+      }
     },
     {
       "id": "b:毛@cn",
@@ -8683,7 +9712,24 @@
       "name": "氏",
       "readings": [],
       "gloss": "clan",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Clan",
+        "level": 7,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Family Name",
+          "readings": [
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "うじ"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:气@cn",
@@ -8737,7 +9783,8 @@
         "kanji": {
           "name": "Energy",
           "readings": [
-            "キ"
+            "キ",
+            "ケ"
           ],
           "on": true,
           "level": 4
@@ -8774,8 +9821,7 @@
           ],
           "on": true,
           "kun": [
-            "こおり",
-            "ひ"
+            "こおり"
           ],
           "level": 4
         }
@@ -8831,7 +9877,13 @@
       "name": "灬",
       "readings": [],
       "gloss": "fire radical (bottom form of 火)",
-      "extra": "れっか · 火 の底形 · 点・熱・然・照 の下"
+      "extra": "れっか · 火 の底形 · 点・熱・然・照 の下",
+      "program": {
+        "source": "wanikani",
+        "name": "Boil",
+        "level": 6,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:然@cn",
@@ -8861,7 +9913,26 @@
         "ゼン"
       ],
       "gloss": "so; like that; natural (in 自然)",
-      "extra": "漢字「然」(ゼン・ネン) · 自然(しぜん)、天然(てんねん)、全然(ぜんぜん)"
+      "extra": "漢字「然」(ゼン・ネン) · 自然(しぜん)、天然(てんねん)、全然(ぜんぜん)",
+      "program": {
+        "source": "wanikani",
+        "name": "Nature",
+        "level": 24,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Nature",
+          "readings": [
+            "ゼン",
+            "ネン"
+          ],
+          "on": true,
+          "kun": [
+            "しか",
+            "さ"
+          ],
+          "level": 13
+        }
+      }
     },
     {
       "id": "b:爪@cn",
@@ -8881,7 +9952,25 @@
       "name": "爪",
       "readings": [],
       "gloss": "claw",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Claw",
+        "level": 34,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Claw",
+          "readings": [
+            "ソウ"
+          ],
+          "on": true,
+          "kun": [
+            "つめ",
+            "つま"
+          ],
+          "level": 34
+        }
+      }
     },
     {
       "id": "b:爻@cn",
@@ -8941,7 +10030,24 @@
       "name": "片",
       "readings": [],
       "gloss": "slice",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "One Sided",
+        "level": 30,
+        "kind": "meaning",
+        "kanji": {
+          "name": "One Sided",
+          "readings": [
+            "ヘン"
+          ],
+          "on": true,
+          "kun": [
+            "かた"
+          ],
+          "level": 39
+        }
+      }
     },
     {
       "id": "b:牙@cn",
@@ -8961,7 +10067,25 @@
       "name": "牙",
       "readings": [],
       "gloss": "fang",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Fang",
+        "level": 31,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Fang",
+          "readings": [
+            "ゲ",
+            "ガ"
+          ],
+          "on": true,
+          "kun": [
+            "きば"
+          ],
+          "level": 36
+        }
+      }
     },
     {
       "id": "b:牛@cn",
@@ -9040,7 +10164,13 @@
       "name": "犭",
       "readings": [],
       "gloss": "dog radical (けものへん)",
-      "extra": "犬(94)の偏旁·けものへん · 狗・猫・狼 の左"
+      "extra": "犬(94)の偏旁·けものへん · 狗・猫・狼 の左",
+      "program": {
+        "source": "wanikani",
+        "name": "Animal",
+        "level": 14,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:玄@cn",
@@ -9060,7 +10190,24 @@
       "name": "玄",
       "readings": [],
       "gloss": "profound",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Mysterious",
+        "level": 29,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Mysterious",
+          "readings": [
+            "ゲン"
+          ],
+          "on": true,
+          "kun": [
+            "くろ"
+          ],
+          "level": 29
+        }
+      }
     },
     {
       "id": "b:玉@cn",
@@ -9085,9 +10232,6 @@
       "extra": "漢字「玉」(ギョク · たま) · 玉(たま)、玉ねぎ、水玉",
       "program": {
         "source": "wanikani",
-        "name": "Ball",
-        "level": 2,
-        "kind": "meaning",
         "kanji": {
           "name": "Ball",
           "readings": [
@@ -9149,7 +10293,25 @@
       "name": "瓜",
       "readings": [],
       "gloss": "melon",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Melon",
+        "level": 42,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Melon",
+          "readings": [
+            "カ",
+            "ケ"
+          ],
+          "on": true,
+          "kun": [
+            "うり"
+          ],
+          "level": 53
+        }
+      }
     },
     {
       "id": "b:瓦@cn",
@@ -9189,7 +10351,24 @@
       "name": "甘",
       "readings": [],
       "gloss": "sweet",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Sweet",
+        "level": 36,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Sweet",
+          "readings": [
+            "カン"
+          ],
+          "on": true,
+          "kun": [
+            "あま"
+          ],
+          "level": 36
+        }
+      }
     },
     {
       "id": "b:生@cn",
@@ -9220,13 +10399,16 @@
         "kanji": {
           "name": "Life",
           "readings": [
-            "セイ"
+            "セイ",
+            "ショウ"
           ],
           "on": true,
           "kun": [
             "い",
+            "なま",
             "う",
-            "なま"
+            "は",
+            "き"
           ],
           "level": 3
         }
@@ -9255,11 +10437,11 @@
       "extra": "漢字「用」(もち·いる · ヨウ) · 用いる、用事(ようじ)、使用",
       "program": {
         "source": "wanikani",
-        "name": "Use",
+        "name": "Task",
         "level": 3,
         "kind": "meaning",
         "kanji": {
-          "name": "Use",
+          "name": "Task",
           "readings": [
             "ヨウ"
           ],
@@ -9309,6 +10491,26 @@
         "glyph": "油",
         "reading": "ユ",
         "gloss": "oil"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Reason",
+        "level": 19,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Reason",
+          "readings": [
+            "ユウ",
+            "ユ",
+            "ユイ"
+          ],
+          "on": true,
+          "kun": [
+            "よし",
+            "よ"
+          ],
+          "level": 7
+        }
       }
     },
     {
@@ -9334,6 +10536,9 @@
       "extra": "漢字「申」(シン · もう-す) · 申す(もうす)、申し込む(もうしこむ)、申請(しんせい)",
       "program": {
         "source": "wanikani",
+        "name": "Humble",
+        "level": 11,
+        "kind": "mnemonic",
         "kanji": {
           "name": "Say Humbly",
           "readings": [
@@ -9370,6 +10575,9 @@
       "extra": "漢字「男」(おとこ · ダン・ナン) · 男(おとこ)、男の子(おとこのこ)、長男(ちょうなん)",
       "program": {
         "source": "wanikani",
+        "name": "Man",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Man",
           "readings": [
@@ -9409,6 +10617,13 @@
         "source": "wanikani",
         "kanji": {
           "name": "Town",
+          "readings": [
+            "チョウ"
+          ],
+          "on": true,
+          "kun": [
+            "まち"
+          ],
           "level": 4
         }
       }
@@ -9431,7 +10646,13 @@
       "name": "疋",
       "readings": [],
       "gloss": "bolt of cloth",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Coat Rack",
+        "level": 9,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:疒@cn",
@@ -9457,7 +10678,13 @@
       "name": "疒",
       "readings": [],
       "gloss": "sickness",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Sick",
+        "level": 10,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:癶@cn",
@@ -9477,7 +10704,13 @@
       "name": "癶",
       "readings": [],
       "gloss": "footsteps",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Tent",
+        "level": 9,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:百@cn",
@@ -9513,7 +10746,7 @@
       "program": {
         "source": "wanikani",
         "name": "Hundred",
-        "level": 4,
+        "level": 13,
         "kind": "meaning",
         "kanji": {
           "name": "Hundred",
@@ -9521,6 +10754,9 @@
             "ヒャク"
           ],
           "on": true,
+          "kun": [
+            "もも"
+          ],
           "level": 4
         }
       }
@@ -9543,7 +10779,24 @@
       "name": "皮",
       "readings": [],
       "gloss": "skin",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Skin",
+        "level": 11,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Skin",
+          "readings": [
+            "ヒ"
+          ],
+          "on": true,
+          "kun": [
+            "かわ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:皿@cn",
@@ -9622,19 +10875,18 @@
       "program": {
         "source": "wanikani",
         "name": "Eye",
-        "level": 3,
+        "level": 2,
         "kind": "meaning",
         "kanji": {
           "name": "Eye",
           "readings": [
-            "モク",
-            "ボク"
+            "モク"
           ],
           "on": true,
           "kun": [
             "め"
           ],
-          "level": 3
+          "level": 2
         }
       }
     },
@@ -9676,6 +10928,21 @@
         "glyph": "想",
         "reading": "ソウ",
         "gloss": "idea; thought"
+      },
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Mutual",
+          "readings": [
+            "ソウ",
+            "ショウ"
+          ],
+          "on": true,
+          "kun": [
+            "あい"
+          ],
+          "level": 9
+        }
       }
     },
     {
@@ -9706,7 +10973,21 @@
         "カン"
       ],
       "gloss": "to watch; to look after",
-      "extra": "漢字「看」(カン) · 看護(かんご)、看板(かんばん)"
+      "extra": "漢字「看」(カン) · 看護(かんご)、看板(かんばん)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Watch Over",
+          "readings": [
+            "カン"
+          ],
+          "on": true,
+          "kun": [
+            "み"
+          ],
+          "level": 23
+        }
+      }
     },
     {
       "id": "b:真@cn",
@@ -9736,7 +11017,24 @@
         "ま"
       ],
       "gloss": "true; real",
-      "extra": "漢字「真」(ま · シン) · 真実(しんじつ)、真面目(まじめ)"
+      "extra": "漢字「真」(ま · シン) · 真実(しんじつ)、真面目(まじめ)",
+      "program": {
+        "source": "wanikani",
+        "name": "Reality",
+        "level": 39,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Reality",
+          "readings": [
+            "シン"
+          ],
+          "on": true,
+          "kun": [
+            "ま"
+          ],
+          "level": 16
+        }
+      }
     },
     {
       "id": "b:着@cn",
@@ -9766,7 +11064,22 @@
         "きる"
       ],
       "gloss": "wear; arrive",
-      "extra": "漢字「着」(き-る · チャク・ジャク) · 着る、到着(とうちゃく)、着席(ちゃくせき)"
+      "extra": "漢字「着」(き-る · チャク・ジャク) · 着る、到着(とうちゃく)、着席(ちゃくせき)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Wear",
+          "readings": [
+            "チャク"
+          ],
+          "on": true,
+          "kun": [
+            "き",
+            "つ"
+          ],
+          "level": 12
+        }
+      }
     },
     {
       "id": "b:矛@cn",
@@ -9786,7 +11099,24 @@
       "name": "矛",
       "readings": [],
       "gloss": "spear",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Spear",
+        "level": 21,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Spear",
+          "readings": [
+            "ム"
+          ],
+          "on": true,
+          "kun": [
+            "ほこ"
+          ],
+          "level": 45
+        }
+      }
     },
     {
       "id": "b:矢@cn",
@@ -9858,7 +11188,18 @@
         "source": "wanikani",
         "name": "Stone",
         "level": 3,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Stone",
+          "readings": [
+            "セキ"
+          ],
+          "on": true,
+          "kun": [
+            "いし"
+          ],
+          "level": 4
+        }
       }
     },
     {
@@ -9879,7 +11220,25 @@
       "name": "示",
       "readings": [],
       "gloss": "altar",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Jackhammer",
+        "level": 12,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Indicate",
+          "readings": [
+            "ジ",
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "しめ"
+          ],
+          "level": 22
+        }
+      }
     },
     {
       "id": "b:礻@cn",
@@ -9943,7 +11302,22 @@
         "かみ"
       ],
       "gloss": "god; deity",
-      "extra": "漢字「神」(かみ · シン · ジン) · 神様(かみさま)、精神(せいしん)"
+      "extra": "漢字「神」(かみ · シン · ジン) · 神様(かみさま)、精神(せいしん)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "God",
+          "readings": [
+            "シン",
+            "ジン"
+          ],
+          "on": true,
+          "kun": [
+            "かみ"
+          ],
+          "level": 11
+        }
+      }
     },
     {
       "id": "b:禸@cn",
@@ -9989,7 +11363,13 @@
       "name": "禾",
       "readings": [],
       "gloss": "grain",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Grain",
+        "level": 6,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:种@cn",
@@ -10100,18 +11480,19 @@
       "program": {
         "source": "wanikani",
         "name": "Stand",
-        "level": 3,
+        "level": 2,
         "kind": "meaning",
         "kanji": {
           "name": "Stand",
           "readings": [
-            "リツ"
+            "リツ",
+            "リュウ"
           ],
           "on": true,
           "kun": [
-            "たつ"
+            "た"
           ],
-          "level": 3
+          "level": 2
         }
       }
     },
@@ -10155,9 +11536,12 @@
         "kanji": {
           "name": "Bamboo",
           "readings": [
+            "チク"
+          ],
+          "on": true,
+          "kun": [
             "たけ"
           ],
-          "on": false,
           "level": 4
         }
       }
@@ -10204,7 +11588,7 @@
           "kun": [
             "こめ"
           ],
-          "level": 4
+          "level": 5
         }
       }
     },
@@ -10226,7 +11610,21 @@
       "name": "缶",
       "readings": [],
       "gloss": "jar",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Can",
+        "level": 13,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Can",
+          "readings": [
+            "カン"
+          ],
+          "on": true,
+          "level": 13
+        }
+      }
     },
     {
       "id": "b:网@cn",
@@ -10272,7 +11670,24 @@
       "name": "羊",
       "readings": [],
       "gloss": "sheep",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Sheep",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Sheep",
+          "readings": [
+            "ヨウ"
+          ],
+          "on": true,
+          "kun": [
+            "ひつじ"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:美@cn",
@@ -10302,7 +11717,22 @@
         "うつくしい"
       ],
       "gloss": "beauty; beautiful",
-      "extra": "漢字「美」(うつく-しい · ビ・ミ) · 美しい、美人(びじん)、美術(びじゅつ)"
+      "extra": "漢字「美」(うつく-しい · ビ・ミ) · 美しい、美人(びじん)、美術(びじゅつ)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Beauty",
+          "readings": [
+            "ビ",
+            "ミ"
+          ],
+          "on": true,
+          "kun": [
+            "うつく"
+          ],
+          "level": 9
+        }
+      }
     },
     {
       "id": "b:羽@cn",
@@ -10328,7 +11758,26 @@
       "name": "羽",
       "readings": [],
       "gloss": "feather",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Feathers",
+        "level": 5,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Feather",
+          "readings": [
+            "ウ"
+          ],
+          "on": true,
+          "kun": [
+            "はね",
+            "は",
+            "わ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:老@cn",
@@ -10348,7 +11797,18 @@
       "name": "老",
       "readings": [],
       "gloss": "old",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Elderly",
+          "readings": [
+            "ロウ"
+          ],
+          "on": true,
+          "level": 11
+        }
+      }
     },
     {
       "id": "b:耂@cn",
@@ -10376,6 +11836,12 @@
         "glyph": "老",
         "reading": "お.いる",
         "gloss": "old"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Coffin",
+        "level": 5,
+        "kind": "mnemonic"
       }
     },
     {
@@ -10398,7 +11864,24 @@
         "もの"
       ],
       "gloss": "person; one who",
-      "extra": "漢字「者」(もの · シャ) · 作者(さくしゃ)、若者(わかもの)"
+      "extra": "漢字「者」(もの · シャ) · 作者(さくしゃ)、若者(わかもの)",
+      "program": {
+        "source": "wanikani",
+        "name": "Someone",
+        "level": 8,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Someone",
+          "readings": [
+            "シャ"
+          ],
+          "on": true,
+          "kun": [
+            "もの"
+          ],
+          "level": 8
+        }
+      }
     },
     {
       "id": "b:而@cn",
@@ -10418,7 +11901,13 @@
       "name": "而",
       "readings": [],
       "gloss": "and then; and yet",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Rake",
+        "level": 27,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:耒@cn",
@@ -10438,7 +11927,13 @@
       "name": "耒",
       "readings": [],
       "gloss": "plow",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Plow",
+        "level": 43,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:耳@cn",
@@ -10489,6 +11984,13 @@
         "kind": "meaning",
         "kanji": {
           "name": "Ear",
+          "readings": [
+            "ジ"
+          ],
+          "on": true,
+          "kun": [
+            "みみ"
+          ],
           "level": 4
         }
       }
@@ -10517,7 +12019,13 @@
       "name": "聿",
       "readings": [],
       "gloss": "brush",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Brush",
+        "level": 9,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:肉@cn",
@@ -10550,7 +12058,21 @@
         "ニク"
       ],
       "gloss": "meat; flesh",
-      "extra": "漢字「肉」(ニク) · 偏旁「にくづき 月」· 筋肉、肉屋"
+      "extra": "漢字「肉」(ニク) · 偏旁「にくづき 月」· 筋肉、肉屋",
+      "program": {
+        "source": "wanikani",
+        "name": "Meat",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Meat",
+          "readings": [
+            "ニク"
+          ],
+          "on": true,
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:能@cn",
@@ -10580,7 +12102,21 @@
         "ノウ"
       ],
       "gloss": "ability; talent; Noh (theatre)",
-      "extra": "漢字「能」(ノウ) · 能力(のうりょく)、可能(かのう)、能(のう)"
+      "extra": "漢字「能」(ノウ) · 能力(のうりょく)、可能(かのう)、能(のう)",
+      "program": {
+        "source": "wanikani",
+        "name": "Ability",
+        "level": 22,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Ability",
+          "readings": [
+            "ノウ"
+          ],
+          "on": true,
+          "level": 14
+        }
+      }
     },
     {
       "id": "b:臣@cn",
@@ -10600,7 +12136,22 @@
       "name": "臣",
       "readings": [],
       "gloss": "minister",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Servant",
+        "level": 29,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Servant",
+          "readings": [
+            "シン",
+            "ジン"
+          ],
+          "on": true,
+          "level": 29
+        }
+      }
     },
     {
       "id": "b:自@cn",
@@ -10633,7 +12184,25 @@
         "ジ"
       ],
       "gloss": "self; oneself",
-      "extra": "漢字「自」(ジ・シ · みずか.ら) · 自分(じぶん)、自然(しぜん)、自由(じゆう)"
+      "extra": "漢字「自」(ジ・シ · みずか.ら) · 自分(じぶん)、自然(しぜん)、自由(じゆう)",
+      "program": {
+        "source": "wanikani",
+        "name": "Self",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Self",
+          "readings": [
+            "ジ",
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "みずか"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:至@cn",
@@ -10653,7 +12222,24 @@
       "name": "至",
       "readings": [],
       "gloss": "arrive",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Mole",
+        "level": 20,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Attain",
+          "readings": [
+            "シ"
+          ],
+          "on": true,
+          "kun": [
+            "いた"
+          ],
+          "level": 41
+        }
+      }
     },
     {
       "id": "b:臼@cn",
@@ -10699,7 +12285,24 @@
       "name": "舌",
       "readings": [],
       "gloss": "tongue",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Tongue",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Tongue",
+          "readings": [
+            "ゼツ"
+          ],
+          "on": true,
+          "kun": [
+            "した"
+          ],
+          "level": 19
+        }
+      }
     },
     {
       "id": "b:舛@cn",
@@ -10719,7 +12322,13 @@
       "name": "舛",
       "readings": [],
       "gloss": "oppose",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Dance",
+        "level": 36,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:舟@cn",
@@ -10739,7 +12348,25 @@
       "name": "舟",
       "readings": [],
       "gloss": "boat",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Boat",
+        "level": 7,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Boat",
+          "readings": [
+            "シュウ"
+          ],
+          "on": true,
+          "kun": [
+            "ふね",
+            "ふな"
+          ],
+          "level": 45
+        }
+      }
     },
     {
       "id": "b:艮@cn",
@@ -10765,7 +12392,13 @@
       "name": "艮",
       "readings": [],
       "gloss": "stopping",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Root",
+        "level": 11,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:色@cn",
@@ -10791,7 +12424,25 @@
       "name": "色",
       "readings": [],
       "gloss": "color",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Color",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Color",
+          "readings": [
+            "シキ",
+            "ショク"
+          ],
+          "on": true,
+          "kun": [
+            "いろ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:艸@cn",
@@ -10869,7 +12520,8 @@
         "kanji": {
           "name": "Flower",
           "readings": [
-            "カ"
+            "カ",
+            "ケ"
           ],
           "on": true,
           "kun": [
@@ -10897,7 +12549,13 @@
       "name": "虍",
       "readings": [],
       "gloss": "tiger",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Tiger",
+        "level": 17,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:虫@cn",
@@ -10934,7 +12592,8 @@
         "kanji": {
           "name": "Insect",
           "readings": [
-            "チュウ"
+            "チュウ",
+            "キ"
           ],
           "on": true,
           "kun": [
@@ -10962,7 +12621,24 @@
       "name": "血",
       "readings": [],
       "gloss": "blood",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Blood",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Blood",
+          "readings": [
+            "ケツ"
+          ],
+          "on": true,
+          "kun": [
+            "ち"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:行@cn",
@@ -10995,7 +12671,27 @@
         "いく"
       ],
       "gloss": "to go; to carry out",
-      "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)"
+      "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)",
+      "program": {
+        "source": "wanikani",
+        "name": "Go",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Go",
+          "readings": [
+            "コウ",
+            "ギョウ"
+          ],
+          "on": true,
+          "kun": [
+            "い",
+            "おこな",
+            "ゆ"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:衣@cn",
@@ -11015,7 +12711,26 @@
       "name": "衣",
       "readings": [],
       "gloss": "clothes",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Clothes",
+        "level": 22,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Clothes",
+          "readings": [
+            "イ",
+            "エ"
+          ],
+          "on": true,
+          "kun": [
+            "ころも",
+            "きぬ"
+          ],
+          "level": 22
+        }
+      }
     },
     {
       "id": "b:襾@cn",
@@ -11068,7 +12783,25 @@
         "にし"
       ],
       "gloss": "west",
-      "extra": "漢字「西」(にし · セイ・サイ) · 西口、関西、北西"
+      "extra": "漢字「西」(にし · セイ・サイ) · 西口、関西、北西",
+      "program": {
+        "source": "wanikani",
+        "name": "West",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "West",
+          "readings": [
+            "セイ",
+            "サイ"
+          ],
+          "on": true,
+          "kun": [
+            "にし"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:覀@cn",
@@ -11096,6 +12829,12 @@
         "glyph": "要",
         "reading": "かなめ",
         "gloss": "pivot; essence"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Helicopter",
+        "level": 9,
+        "kind": "mnemonic"
       }
     },
     {
@@ -11127,6 +12866,9 @@
       "extra": "漢字「見」(み-る · ケン) · 見る(みる)、意見(いけん)",
       "program": {
         "source": "wanikani",
+        "name": "See",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "See",
           "readings": [
@@ -11181,6 +12923,24 @@
         "glyph": "解",
         "reading": "カイ",
         "gloss": "untie; solve"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Angle",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Angle",
+          "readings": [
+            "カク"
+          ],
+          "on": true,
+          "kun": [
+            "かど",
+            "つの"
+          ],
+          "level": 5
+        }
       }
     },
     {
@@ -11211,7 +12971,21 @@
         "とく"
       ],
       "gloss": "unravel; solve; explain",
-      "extra": "漢字「解」(と-く · カイ・ゲ) · 解く、解決(かいけつ)、理解(りかい)"
+      "extra": "漢字「解」(と-く · カイ・ゲ) · 解く、解決(かいけつ)、理解(りかい)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Solve",
+          "readings": [
+            "カイ"
+          ],
+          "on": true,
+          "kun": [
+            "と"
+          ],
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:言@cn",
@@ -11237,7 +13011,26 @@
       "name": "言",
       "readings": [],
       "gloss": "speech",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Say",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Say",
+          "readings": [
+            "ゲン",
+            "ゴン"
+          ],
+          "on": true,
+          "kun": [
+            "い",
+            "こと"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:讠@cn",
@@ -11371,7 +13164,25 @@
       "name": "谷",
       "readings": [],
       "gloss": "valley",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Valley",
+        "level": 16,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Valley",
+          "readings": [
+            "コク"
+          ],
+          "on": true,
+          "kun": [
+            "たに",
+            "や"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:豆@cn",
@@ -11391,7 +13202,24 @@
       "name": "豆",
       "readings": [],
       "gloss": "bean",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Beans",
+        "level": 10,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Beans",
+          "readings": [
+            "トウ"
+          ],
+          "on": true,
+          "kun": [
+            "まめ"
+          ],
+          "level": 34
+        }
+      }
     },
     {
       "id": "b:豕@cn",
@@ -11417,7 +13245,13 @@
       "name": "豕",
       "readings": [],
       "gloss": "pig",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Pig",
+        "level": 5,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:豸@cn",
@@ -11437,7 +13271,13 @@
       "name": "豸",
       "readings": [],
       "gloss": "badger",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Badger",
+        "level": 43,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:貝@cn",
@@ -11468,6 +13308,9 @@
       "extra": "漢字「貝」(かい) · 貝(かい)、貝殻(かいがら)",
       "program": {
         "source": "wanikani",
+        "name": "Shellfish",
+        "level": 4,
+        "kind": "meaning",
         "kanji": {
           "name": "Shellfish",
           "readings": [
@@ -11504,7 +13347,18 @@
         "source": "wanikani",
         "name": "Red",
         "level": 4,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Red",
+          "readings": [
+            "セキ"
+          ],
+          "on": true,
+          "kun": [
+            "あか"
+          ],
+          "level": 4
+        }
       }
     },
     {
@@ -11533,7 +13387,24 @@
       "name": "走",
       "readings": [],
       "gloss": "run",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Run",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Run",
+          "readings": [
+            "ソウ"
+          ],
+          "on": true,
+          "kun": [
+            "はし"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:足@cn",
@@ -11581,7 +13452,19 @@
         "source": "wanikani",
         "name": "Foot",
         "level": 4,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Foot",
+          "readings": [
+            "ソク"
+          ],
+          "on": true,
+          "kun": [
+            "あし",
+            "た"
+          ],
+          "level": 4
+        }
       }
     },
     {
@@ -11613,7 +13496,24 @@
       "name": "身",
       "readings": [],
       "gloss": "body",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Body",
+        "level": 13,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Body",
+          "readings": [
+            "シン"
+          ],
+          "on": true,
+          "kun": [
+            "み"
+          ],
+          "level": 8
+        }
+      }
     },
     {
       "id": "b:車@cn",
@@ -11656,7 +13556,18 @@
         "source": "wanikani",
         "name": "Car",
         "level": 4,
-        "kind": "meaning"
+        "kind": "meaning",
+        "kanji": {
+          "name": "Car",
+          "readings": [
+            "シャ"
+          ],
+          "on": true,
+          "kun": [
+            "くるま"
+          ],
+          "level": 4
+        }
       }
     },
     {
@@ -11677,7 +13588,25 @@
       "name": "辛",
       "readings": [],
       "gloss": "bitter",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Spicy",
+        "level": 9,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Spicy",
+          "readings": [
+            "シン"
+          ],
+          "on": true,
+          "kun": [
+            "から",
+            "つら"
+          ],
+          "level": 9
+        }
+      }
     },
     {
       "id": "b:辰@cn",
@@ -11697,7 +13626,13 @@
       "name": "辰",
       "readings": [],
       "gloss": "morning",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Landslide",
+        "level": 10,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:辵@cn",
@@ -11879,7 +13814,24 @@
         "ナ"
       ],
       "gloss": "that; which",
-      "extra": "音「ナ」· 刹那(せつな)、旦那(だんな)"
+      "extra": "音「ナ」· 刹那(せつな)、旦那(だんな)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "What",
+          "readings": [
+            "ナ",
+            "ダ"
+          ],
+          "on": true,
+          "kun": [
+            "いかん",
+            "なに",
+            "なんぞ"
+          ],
+          "level": 55
+        }
+      }
     },
     {
       "id": "b:都@cn",
@@ -11909,7 +13861,22 @@
         "みやこ"
       ],
       "gloss": "capital; metropolis",
-      "extra": "漢字「都」(みやこ · ト・ツ) · 都市(とし)、東京都、首都(しゅと)"
+      "extra": "漢字「都」(みやこ · ト・ツ) · 都市(とし)、東京都、首都(しゅと)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Metropolis",
+          "readings": [
+            "ト",
+            "ツ"
+          ],
+          "on": true,
+          "kun": [
+            "みやこ"
+          ],
+          "level": 12
+        }
+      }
     },
     {
       "id": "b:酉@cn",
@@ -11935,7 +13902,13 @@
       "name": "酉",
       "readings": [],
       "gloss": "wine",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Alcohol",
+        "level": 10,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:釆@cn",
@@ -11955,7 +13928,13 @@
       "name": "釆",
       "readings": [],
       "gloss": "distinguish",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Sickle",
+        "level": 8,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:里@cn",
@@ -11975,7 +13954,24 @@
       "name": "里",
       "readings": [],
       "gloss": "village",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Village",
+        "level": 5,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Hometown",
+          "readings": [
+            "リ"
+          ],
+          "on": true,
+          "kun": [
+            "さと"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:金@cn",
@@ -12001,7 +13997,26 @@
       "name": "金",
       "readings": [],
       "gloss": "gold",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Gold",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Gold",
+          "readings": [
+            "キン",
+            "コン"
+          ],
+          "on": true,
+          "kun": [
+            "かね",
+            "かな"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:長@cn",
@@ -12021,7 +14036,24 @@
       "name": "長",
       "readings": [],
       "gloss": "long",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Long",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Long",
+          "readings": [
+            "チョウ"
+          ],
+          "on": true,
+          "kun": [
+            "なが"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:門@cn",
@@ -12054,7 +14086,25 @@
         "もん"
       ],
       "gloss": "gate",
-      "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)"
+      "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)",
+      "program": {
+        "source": "wanikani",
+        "name": "Gate",
+        "level": 7,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Gates",
+          "readings": [
+            "モン"
+          ],
+          "on": true,
+          "kun": [
+            "と",
+            "かど"
+          ],
+          "level": 16
+        }
+      }
     },
     {
       "id": "b:问@cn",
@@ -12140,7 +14190,18 @@
       "name": "阜",
       "readings": [],
       "gloss": "mound",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Mound",
+          "readings": [
+            "フ"
+          ],
+          "on": true,
+          "level": 39
+        }
+      }
     },
     {
       "id": "b:阝@cn",
@@ -12166,7 +14227,13 @@
       "name": "阝",
       "readings": [],
       "gloss": "city; town (radical)",
-      "extra": "部首「邑」の変形（右）· 左は「阜」(こざとへん)"
+      "extra": "部首「邑」の変形（右）· 左は「阜」(こざとへん)",
+      "program": {
+        "source": "wanikani",
+        "name": "Building",
+        "level": 9,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:隶@cn",
@@ -12206,7 +14273,13 @@
       "name": "隹",
       "readings": [],
       "gloss": "short-tailed bird",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Turkey",
+        "level": 10,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:雨@cn",
@@ -12226,7 +14299,25 @@
       "name": "雨",
       "readings": [],
       "gloss": "rain",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Rain",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Rain",
+          "readings": [
+            "ウ"
+          ],
+          "on": true,
+          "kun": [
+            "あめ",
+            "あま"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:零@cn",
@@ -12248,7 +14339,21 @@
         "れい"
       ],
       "gloss": "zero",
-      "extra": "漢字「零」(レイ · ゼロ) · 零度(れいど)、零点(れいてん)"
+      "extra": "漢字「零」(レイ · ゼロ) · 零度(れいど)、零点(れいてん)",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Zero",
+          "readings": [
+            "レイ"
+          ],
+          "on": true,
+          "kun": [
+            "こぼ"
+          ],
+          "level": 46
+        }
+      }
     },
     {
       "id": "b:青@cn",
@@ -12268,7 +14373,25 @@
       "name": "青",
       "readings": [],
       "gloss": "blue-green",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Blue",
+        "level": 5,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Blue",
+          "readings": [
+            "セイ",
+            "ショウ"
+          ],
+          "on": true,
+          "kun": [
+            "あお"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:非@cn",
@@ -12288,7 +14411,21 @@
       "name": "非",
       "readings": [],
       "gloss": "wrong",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Criminal",
+        "level": 17,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Injustice",
+          "readings": [
+            "ヒ"
+          ],
+          "on": true,
+          "level": 17
+        }
+      }
     },
     {
       "id": "b:面@cn",
@@ -12308,7 +14445,26 @@
       "name": "面",
       "readings": [],
       "gloss": "face",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Face",
+        "level": 16,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Face",
+          "readings": [
+            "メン"
+          ],
+          "on": true,
+          "kun": [
+            "おも",
+            "おもて",
+            "つら"
+          ],
+          "level": 16
+        }
+      }
     },
     {
       "id": "b:革@cn",
@@ -12334,7 +14490,24 @@
       "name": "革",
       "readings": [],
       "gloss": "leather",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Leather",
+        "level": 23,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Leather",
+          "readings": [
+            "カク"
+          ],
+          "on": true,
+          "kun": [
+            "かわ"
+          ],
+          "level": 23
+        }
+      }
     },
     {
       "id": "b:韋@cn",
@@ -12354,7 +14527,13 @@
       "name": "韋",
       "readings": [],
       "gloss": "tanned leather",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Korea",
+        "level": 24,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:韭@cn",
@@ -12394,7 +14573,25 @@
       "name": "音",
       "readings": [],
       "gloss": "sound",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Sound",
+        "level": 11,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Sound",
+          "readings": [
+            "オン"
+          ],
+          "on": true,
+          "kun": [
+            "おと",
+            "ね"
+          ],
+          "level": 5
+        }
+      }
     },
     {
       "id": "b:頁@cn",
@@ -12420,7 +14617,27 @@
       "name": "頁",
       "readings": [],
       "gloss": "page; head",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Geoduck",
+        "level": 10,
+        "kind": "mnemonic",
+        "kanji": {
+          "name": "Page",
+          "readings": [
+            "ケツ",
+            "ヨウ"
+          ],
+          "on": true,
+          "kun": [
+            "ページ",
+            "ぺーじ",
+            "かしら"
+          ],
+          "level": 10
+        }
+      }
     },
     {
       "id": "b:風@cn",
@@ -12440,7 +14657,25 @@
       "name": "風",
       "readings": [],
       "gloss": "wind",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Wind",
+        "level": 44,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Wind",
+          "readings": [
+            "フウ",
+            "フ"
+          ],
+          "on": true,
+          "kun": [
+            "かぜ"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:飛@cn",
@@ -12460,7 +14695,24 @@
       "name": "飛",
       "readings": [],
       "gloss": "fly",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Fly",
+        "level": 20,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Fly",
+          "readings": [
+            "ヒ"
+          ],
+          "on": true,
+          "kun": [
+            "と"
+          ],
+          "level": 20
+        }
+      }
     },
     {
       "id": "b:飞@cn",
@@ -12508,7 +14760,25 @@
       "name": "食",
       "readings": [],
       "gloss": "eat",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Eat",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Eat",
+          "readings": [
+            "ショク"
+          ],
+          "on": true,
+          "kun": [
+            "た",
+            "く"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:首@cn",
@@ -12528,7 +14798,24 @@
       "name": "首",
       "readings": [],
       "gloss": "head",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Neck",
+        "level": 6,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Neck",
+          "readings": [
+            "シュ"
+          ],
+          "on": true,
+          "kun": [
+            "くび"
+          ],
+          "level": 6
+        }
+      }
     },
     {
       "id": "b:香@cn",
@@ -12548,7 +14835,23 @@
       "name": "香",
       "readings": [],
       "gloss": "fragrant",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Fragrance",
+          "readings": [
+            "コウ",
+            "キョウ"
+          ],
+          "on": true,
+          "kun": [
+            "かお",
+            "か"
+          ],
+          "level": 37
+        }
+      }
     },
     {
       "id": "b:馬@cn",
@@ -12568,7 +14871,26 @@
       "name": "馬",
       "readings": [],
       "gloss": "horse",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Horse",
+        "level": 8,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Horse",
+          "readings": [
+            "バ",
+            "メ"
+          ],
+          "on": true,
+          "kun": [
+            "うま",
+            "ま"
+          ],
+          "level": 8
+        }
+      }
     },
     {
       "id": "b:骨@cn",
@@ -12588,7 +14910,24 @@
       "name": "骨",
       "readings": [],
       "gloss": "bone",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Bone",
+        "level": 42,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Bone",
+          "readings": [
+            "コツ"
+          ],
+          "on": true,
+          "kun": [
+            "ほね"
+          ],
+          "level": 14
+        }
+      }
     },
     {
       "id": "b:高@cn",
@@ -12608,7 +14947,24 @@
       "name": "高",
       "readings": [],
       "gloss": "tall",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Tall",
+        "level": 53,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Tall",
+          "readings": [
+            "コウ"
+          ],
+          "on": true,
+          "kun": [
+            "たか"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:髟@cn",
@@ -12688,7 +15044,13 @@
       "name": "鬲",
       "readings": [],
       "gloss": "cauldron",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Bully",
+        "level": 31,
+        "kind": "mnemonic"
+      }
     },
     {
       "id": "b:鬼@cn",
@@ -12708,7 +15070,24 @@
       "name": "鬼",
       "readings": [],
       "gloss": "ghost",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Demon",
+        "level": 23,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Demon",
+          "readings": [
+            "キ"
+          ],
+          "on": true,
+          "kun": [
+            "おに"
+          ],
+          "level": 23
+        }
+      }
     },
     {
       "id": "b:魚@cn",
@@ -12741,7 +15120,25 @@
         "さかな"
       ],
       "gloss": "fish",
-      "extra": "漢字「魚」(さかな · うお · ギョ)"
+      "extra": "漢字「魚」(さかな · うお · ギョ)",
+      "program": {
+        "source": "wanikani",
+        "name": "Fish",
+        "level": 7,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Fish",
+          "readings": [
+            "ギョ"
+          ],
+          "on": true,
+          "kun": [
+            "さかな",
+            "うお"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:鳥@cn",
@@ -12769,7 +15166,24 @@
         "とり"
       ],
       "gloss": "bird",
-      "extra": "漢字「鳥」(とり · チョウ) · 鳥(とり)、小鳥(ことり)"
+      "extra": "漢字「鳥」(とり · チョウ) · 鳥(とり)、小鳥(ことり)",
+      "program": {
+        "source": "wanikani",
+        "name": "Bird",
+        "level": 7,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Bird",
+          "readings": [
+            "チョウ"
+          ],
+          "on": true,
+          "kun": [
+            "とり"
+          ],
+          "level": 7
+        }
+      }
     },
     {
       "id": "b:鹵@cn",
@@ -12809,7 +15223,22 @@
       "name": "鹿",
       "readings": [],
       "gloss": "deer",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Deer",
+          "readings": [
+            "ロク"
+          ],
+          "on": true,
+          "kun": [
+            "か",
+            "しか"
+          ],
+          "level": 36
+        }
+      }
     },
     {
       "id": "b:麥@cn",
@@ -12849,7 +15278,21 @@
       "name": "麻",
       "readings": [],
       "gloss": "hemp",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Hemp",
+          "readings": [
+            "マ"
+          ],
+          "on": true,
+          "kun": [
+            "あさ"
+          ],
+          "level": 48
+        }
+      }
     },
     {
       "id": "b:黃@cn",
@@ -12989,7 +15432,21 @@
       "name": "鼓",
       "readings": [],
       "gloss": "drum",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Drum",
+          "readings": [
+            "コ"
+          ],
+          "on": true,
+          "kun": [
+            "つづみ"
+          ],
+          "level": 57
+        }
+      }
     },
     {
       "id": "b:鼠@cn",
@@ -13029,7 +15486,21 @@
       "name": "鼻",
       "readings": [],
       "gloss": "nose",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "kanji": {
+          "name": "Nose",
+          "readings": [
+            "ビ"
+          ],
+          "on": true,
+          "kun": [
+            "はな"
+          ],
+          "level": 17
+        }
+      }
     },
     {
       "id": "b:齊@cn",
@@ -13089,7 +15560,26 @@
       "name": "龍",
       "readings": [],
       "gloss": "dragon",
-      "extra": ""
+      "extra": "",
+      "program": {
+        "source": "wanikani",
+        "name": "Imperial",
+        "level": 43,
+        "kind": "meaning",
+        "kanji": {
+          "name": "Imperial",
+          "readings": [
+            "リュウ",
+            "リョウ",
+            "ロウ"
+          ],
+          "on": true,
+          "kun": [
+            "たつ"
+          ],
+          "level": 55
+        }
+      }
     },
     {
       "id": "b:龜@cn",
@@ -13267,6 +15757,12 @@
         "glyph": "十",
         "reading": "ジュウ",
         "gloss": "ten"
+      },
+      "program": {
+        "source": "wanikani",
+        "name": "Stick",
+        "level": 1,
+        "kind": "mnemonic"
       }
     },
     {

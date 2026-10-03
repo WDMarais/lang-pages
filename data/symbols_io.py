@@ -96,12 +96,68 @@ def load_symbols():
 #   {"program": <source>, "glyphs": {glyph: [tier entry…]}, "words": {"surface@aud": {…}}}
 # Entries omit `source` — the file says it once; the merge restores it, first.
 PROGRAMS = DATA / "programs"
-PROGRAM_OVERLAYS = ["wanikani-tags.json", "pandanese.json"]
+PROGRAM_OVERLAYS = ["pandanese.json"]          # hand-authored (PD has no API)
+WK_MANIFEST = PROGRAMS / "wanikani.json"       # WK's facts, pulled by fetch-wanikani.py
+WK_LINKS = PROGRAMS / "wanikani-links.json"    # our judgments about them
+
+
+def _kata(s):
+    return "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)
+
+
+def derive_wanikani(manifest=None, links=None):
+    """The WK overlay, derived rather than authored: every WK radical/kanji/vocab in
+    the manifest becomes a tag on the glyph/word of the same characters, at WK's own
+    per-role level (a glyph is its radical at one level, its kanji at another).
+    wanikani-links.json supplies only what WK can't: which of OUR glyphs a WK item
+    stands for when the characters differ (八 → radical ハ, 亻 → ｲ, 与 → #beggar,
+    戶 → 戸), and per-radical `kind` (meaning|mnemonic — overrides the default of
+    "meaning iff the radical's name is its kanji's meaning"), `icon`, `altglyph`.
+    Entries cover all of WK; apply_programs / load_words keep only ours."""
+    m = manifest if manifest is not None else read_json(WK_MANIFEST)
+    lk = (links if links is not None else read_json(WK_LINKS))["glyphs"]
+    items = {"radical": {}, "kanji": {}, "word": {}}
+    for level, tiers in m["levels"].items():
+        for tier, its in tiers.items():
+            role = "word" if tier in ("vocabulary", "kana_vocabulary") else tier
+            for it in its:
+                items[role].setdefault(it["c"], {**it, "level": int(level)})
+    # glyph → WK item key per role: identity, except where a link claims an item
+    # (the claimed key then stops matching by identity — ネ isn't 礻's radical twice)
+    owner = {r: {} for r in ("radical", "kanji")}
+    for g, ln in lk.items():
+        for r in owner:
+            if r in ln:
+                owner[r][ln[r]] = g
+    glyphs = {}
+    for c, it in items["radical"].items():
+        g = owner["radical"].get(c, c)
+        ln = lk.get(g, {})
+        kanji = items["kanji"].get(c)
+        kind = ln.get("kind") or ("meaning" if kanji and kanji["meaning"] == it["meaning"]
+                                  else "mnemonic")
+        e = {"lang": "jp", "role": "radical", "name": it["meaning"], "kind": kind,
+             "level": it["level"]}
+        e.update({f: ln[f] for f in ("icon", "altglyph") if f in ln})
+        glyphs.setdefault(g, []).append(e)
+    for c, it in items["kanji"].items():
+        g = owner["kanji"].get(c, c)
+        # the card shape: on'yomi (katakana) in `readings` + `on`, kun'yomi in `kun`;
+        # a kanji with no on'yomi carries its kun'yomi in `readings` instead
+        on, kun = [_kata(r) for r in it.get("on", [])], it.get("kun", [])
+        e = {"lang": "jp", "role": "kanji", "name": it["meaning"],
+             "readings": on or kun, "on": bool(on), "level": it["level"]}
+        if on and kun:
+            e["kun"] = kun
+        glyphs.setdefault(g, []).append(e)
+    words = {f"{c}@jp": {"kind": "vocab", "level": it["level"]}
+             for c, it in items["word"].items()}
+    return {"program": "wanikani", "derived": True, "glyphs": glyphs, "words": words}
 
 
 def load_program_overlays():
-    """[(source, overlay)] for each overlay file present (absent file → skipped)."""
-    out = []
+    """[(source, overlay)]: the derived WK overlay, then each hand overlay present."""
+    out = [("wanikani", derive_wanikani())] if WK_MANIFEST.exists() else []
     for name in PROGRAM_OVERLAYS:
         if (p := PROGRAMS / name).exists():
             ov = read_json(p)

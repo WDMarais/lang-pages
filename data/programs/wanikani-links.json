@@ -1,0 +1,28 @@
+{
+  "program": "wanikani",
+  "_note": "Our judgments about WaniKani's items, which the API can't supply. symbols_io.derive_wanikani derives every WK tag from wanikani.json; this file only says which of OUR glyphs a WK item stands for when the characters differ (radical/kanji: WK character or #slug for an image-only radical), and per radical: kind (meaning|mnemonic, overriding the default 'meaning iff the radical name is its kanji meaning'), icon, altglyph.",
+  "glyphs": {
+    "八": {"radical": "ハ", "icon": "fins", "altglyph": "ハ"},
+    "亻": {"radical": "ｲ"},
+    "礻": {"radical": "ネ", "kind": "meaning"},
+    "与": {"radical": "#beggar"},
+    "戶": {"radical": "戸", "kanji": "戸"},
+    "一": {"icon": "ground"},
+    "亠": {"icon": "lid"},
+    "勹": {"icon": "prison"},
+    "十": {"icon": "cross"},
+    "𠂉": {"icon": "gun"},
+    "ト": {"icon": "toe"},
+    "丿": {"icon": "slide"},
+    "丶": {"icon": "drop"},
+    "亅": {"icon": "barb"},
+    "厂": {"kind": "meaning"},
+    "宀": {"kind": "meaning"},
+    "丁": {"kind": "mnemonic"},
+    "ム": {"kind": "meaning"},
+    "冫": {"kind": "meaning"},
+    "彡": {"kind": "meaning"},
+    "支": {"kind": "meaning"},
+    "气": {"kind": "meaning"}
+  }
+}
