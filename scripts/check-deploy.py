@@ -29,7 +29,8 @@ file — the actual cost of a 1000-file check against a small instance.
 
 Env: HOST (default cn.wdmarais.dev), REF (default origin/main), JOBS (default 24).
 Exit: 0 all match (or only auth-gated paths, reported but unverifiable) · 1 drift
-found · 2 no tracked file matched the patterns.
+found, or a PRIVATE path (course data) served instead of 404'd · 2 no tracked file
+matched the patterns.
 
 Ported from the original bash version, whose two bugs were both shell footguns:
 ls-tree does not accept glob pathspecs (so patterns are matched in-process), and
@@ -55,6 +56,9 @@ ROOT = Path(__file__).resolve().parents[1]
 # audio banks + page data + the app code/shell — the code globs are cheap to sweep
 # and are what exercises the cache-policy invariant (a mutable asset served immutable).
 DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html"]
+# Tracked but deliberately NOT served (nginx 404s them: course data, build input only).
+# Inverted check: these must 404 — a 200 is a leak, not a pass.
+PRIVATE = ["data/programs/*"]
 UA = "lang-pages-check-deploy (+https://github.com/WDMarais/lang-pages)"
 
 # One keep-alive connection per worker thread, reused across the files that
@@ -137,6 +141,8 @@ def probe(scheme, host, ref, item):
                 time.sleep(0.25)
                 continue
             return [f"MISSING    {path}  (HTTP 000)"]
+    if any(fnmatch.fnmatchcase(path, p) for p in PRIVATE):
+        return [] if code == 404 else [f"EXPOSED    {path}  (HTTP {code}, must be 404)"]
     # Auth-gated paths (the /author/ tool) challenge before nginx serves the file,
     # so an unauthenticated fetch gets 401/403 whether the file is present or not.
     # That is not drift: report it, but don't verify content and don't fail on it.
@@ -183,6 +189,7 @@ def main(argv):
     protected = [p for p in problems if p.startswith("PROTECTED")]
     drift = [p for p in problems if p.startswith("MISSING") or p.startswith("STALE")]
     cache = [p for p in problems if p.startswith("IMMUTABLE")]
+    exposed = [p for p in problems if p.startswith("EXPOSED")]
     if protected:
         print(f"==> {len(protected)} file(s) auth-gated -- content not verified (not drift)")
     if drift:
@@ -191,7 +198,10 @@ def main(argv):
     if cache:
         print(f"==> {len(cache)} mutable asset(s) served `immutable` -- the box needs:")
         print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
-    return 1 if (drift or cache) else 0
+    if exposed:
+        print(f"==> {len(exposed)} private file(s) served -- re-apply the nginx config "
+              "(scripts/nginx.conf: location ^~ /data/programs/)")
+    return 1 if (drift or cache or exposed) else 0
 
 
 if __name__ == "__main__":
