@@ -22,6 +22,7 @@ from phonetics import cn_key, sentence_key, word_key
 from phonetics_jp import kana_key
 from symbols_io import (
     load_symbols,
+    load_words,
     to_card,
     card_audio_keys,
     referent_label,
@@ -303,9 +304,8 @@ def build():
     # bindings — word nodes are audience-tagged and fork per language (七つ is JP;
     # a CN counterpart is a different node), rejoining only at the shared referent.
     # Surface/reading therefore live ON the node, not in a binding.
-    words_path = DATA / "words.json"
-    if words_path.exists():
-        for w in read_json(words_path).get("words", []):
+    if (DATA / "words.json").exists():
+        for w in load_words():
             # audience is part of the id (like a binding's b:<glyph>@<lang>) so a
             # JP and CN word sharing a surface — 大人 おとな vs dàrén — are the two
             # distinct nodes the fork intends, not one silently overwriting the other.

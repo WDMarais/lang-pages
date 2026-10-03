@@ -86,7 +86,57 @@ def load_symbols():
     spine = read_json(SYM / "_spine.json")["order"]
     files = {f.stem: f for f in SYM.glob("*.json") if not f.name.startswith("_")}
     order = [g for g in spine if g in files] + sorted(set(files) - set(spine))
-    return {g: read_json(files[g]) for g in order}
+    return apply_programs({g: read_json(files[g]) for g in order})
+
+
+# ── program overlays: WK/PD tags live OUTSIDE the symbol/word files ─────────
+# Each course's tags sit in their own file under data/programs/, never in the core
+# symbol or word source (docs: program separation). Loaders merge them back so every
+# consumer sees `sym["programs"]` / `word["program"]` exactly as before. Overlay shape:
+#   {"program": <source>, "glyphs": {glyph: [tier entry…]}, "words": {"surface@aud": {…}}}
+# Entries omit `source` — the file says it once; the merge restores it, first.
+PROGRAMS = DATA / "programs"
+PROGRAM_OVERLAYS = ["wanikani-tags.json", "pandanese.json"]
+
+
+def load_program_overlays():
+    """[(source, overlay)] for each overlay file present (absent file → skipped)."""
+    out = []
+    for name in PROGRAM_OVERLAYS:
+        if (p := PROGRAMS / name).exists():
+            ov = read_json(p)
+            out.append((ov["program"], ov))
+    return out
+
+
+def word_tag(w):
+    """A word's overlay key — surface + audience, unique per word (大人 cn ≠ 大人 jp)."""
+    return f"{w['surface']}@{w['audience']}"
+
+
+def apply_programs(syms, overlays=None):
+    """Merge overlay tier entries onto each symbol's `programs` list (in place)."""
+    for source, ov in overlays if overlays is not None else load_program_overlays():
+        for g, entries in ov.get("glyphs", {}).items():
+            if g in syms:
+                syms[g].setdefault("programs", []).extend(
+                    {"source": source, **e} for e in entries)
+    for s in syms.values():
+        s.setdefault("programs", [])
+    return syms
+
+
+def load_words(overlays=None):
+    """data/words.json's word list, each with its overlay `program` merged back."""
+    words = read_json(DATA / "words.json").get("words", [])
+    tags = {}
+    for source, ov in overlays if overlays is not None else load_program_overlays():
+        for k, e in ov.get("words", {}).items():
+            tags[k] = {"source": source, **e}
+    for w in words:
+        if (t := tags.get(word_tag(w))) is not None:
+            w["program"] = t
+    return words
 
 
 # ── page-membership rules — one axis per rule ────────────────────────────────

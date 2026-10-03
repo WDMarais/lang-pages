@@ -82,7 +82,6 @@ def scaffold(glyph, fetch=False):
         **({"kangxi": kangxi} if kangxi else {}),
         "form": {"animated": has_strokes(glyph), "image": ""},
         "readings": {"cn": reading_stub(glyph), "jp": reading_stub(glyph)},
-        "programs": [],
     }
     write_json(SYM / f"{glyph}.json", sym)
     return sym

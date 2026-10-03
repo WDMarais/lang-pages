@@ -33,39 +33,5 @@
         "gloss": "three"
       }
     }
-  },
-  "programs": [
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "radical",
-      "name": "Ground",
-      "kind": "mnemonic",
-      "level": 1,
-      "icon": "ground"
-    },
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "kanji",
-      "name": "One",
-      "readings": [
-        "イチ",
-        "イツ"
-      ],
-      "on": true,
-      "level": 1,
-      "kun": [
-        "ひと"
-      ]
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "radical",
-      "name": "one",
-      "kind": "meaning",
-      "level": 1
-    }
-  ]
+  }
 }
