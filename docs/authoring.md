@@ -54,9 +54,17 @@ the projection.
 | `form_only` | – | CN-first stub (glyph + reading + strokes, no JP yet). Shows only on `/kangxi/`. |
 
 **Course tags (WK/PD) are not in the symbol file.** They live in per-course overlays
-under `data/programs/` — `pandanese.json` (the authored PD source; PD has no API) and
-`wanikani-tags.json` (today's hand WK tags, due to be derived from the API manifest
-`wanikani.json`). Overlay shape:
+under `data/programs/`:
+
+- **WaniKani is derived, not authored.** `wanikani.json` is WK's own subject list
+  (pulled by `python3 data/fetch-wanikani.py --refresh`); `symbols_io.derive_wanikani`
+  tags every glyph/word whose characters match a WK radical/kanji/vocab, at WK's
+  per-role level. **Don't hand-tag a WK ingest** — if WK teaches it, the tag appears.
+  `wanikani-links.json` holds only our judgments: which glyph a WK item stands for when
+  the characters differ (`"八": {"radical": "ハ"}`, `"与": {"radical": "#beggar"}` for an
+  image-only radical), and a radical's `kind` override, `icon`, `altglyph`. `kind`
+  defaults to `meaning` iff the radical's WK name equals its kanji's WK meaning.
+- **Pandanese is authored** in `pandanese.json` (PD has no API). Overlay shape:
 
 ```jsonc
 { "program": "pandanese",
@@ -66,10 +74,10 @@ under `data/programs/` — `pandanese.json` (the authored PD source; PD has no A
 
 Entries omit `source` (the file says it); `symbols_io.load_symbols` / `load_words`
 merge them back, so every consumer still sees `sym["programs"]` / `word["program"]`.
-`check-source` rejects a `programs`/`program` field left in a symbol or word, and an
-overlay key that names no glyph or word. The tier registry is `PROGRAM_TIERS` in
-`symbols_io.py` (single source of truth for how entries flatten onto cards and nest
-into the graph). Current tiers:
+`check-source` rejects a `programs`/`program` field left in a symbol or word, a PD
+overlay key that names no glyph or word, and a WK link to a missing glyph or WK item.
+The tier registry is `PROGRAM_TIERS` in `symbols_io.py` (single source of truth for
+how entries flatten onto cards and nest into the graph). Current tiers:
 
 | source | role | lang | card field | fields |
 |---|---|---|---|---|
@@ -136,8 +144,10 @@ Then, per routed item:
 
 2. **Curate side-inputs as needed:**
    - new **words** → `data/words.json`
-   - **course tags** (WK/PD tiers, word `program`) → the `data/programs/` overlay for
-     that course, never the symbol or word file
+   - **PD tags** (tiers, word `program`) → `data/programs/pandanese.json`, never the
+     symbol or word file. **WK tags need nothing** — they derive from the manifest; only
+     a mismatched character, image-only radical, or radical `kind`/`icon` goes in
+     `wanikani-links.json`
    - **component roles** (semantic/phonetic/form) → `data/composition-roles.json`
      (keyed `char → comp → role`; incremental — untyped is fine)
    - new Kangxi radicals must exist in `data/kangxi.json`'s 214 spine (usually already there)

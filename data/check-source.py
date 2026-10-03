@@ -28,7 +28,8 @@ import sys
 from paths import DATA, ROOT, SYM
 from phonetics import cn_key
 from phonetics_jp import kana_key
-from symbols_io import PROGRAM_TIERS, load_program_overlays, referent_slug, word_tag, _as_list
+from symbols_io import (PROGRAM_TIERS, WK_LINKS, WK_MANIFEST, load_program_overlays,
+                        read_json, referent_slug, word_tag, _as_list)
 
 TIER_BY_KEY = {(t["source"], t["role"]): t for t in PROGRAM_TIERS}
 CLASSES = {"char", "comp", "stroke"}
@@ -284,14 +285,18 @@ def check_symbol(rep, g, s):
 
 
 def check_program_overlays(rep, syms, words):
-    """WK/PD tags live in data/programs/ overlays (symbols_io.PROGRAM_OVERLAYS): every
-    entry must be a known tier with a name, and must key an existing glyph or word."""
+    """WK/PD tags live in data/programs/ overlays (symbols_io.PROGRAM_OVERLAYS, plus the
+    WK overlay derived from the manifest): every entry must be a known tier with a name,
+    and a hand overlay's entries must key an existing glyph or word. (The derived WK
+    overlay covers all of WK; the loaders keep only the glyphs/words we have.)"""
     known_words = {word_tag(w) for w in words if _str(w.get("surface"))}
+    check_wanikani_links(rep, syms)
     for source, ov in load_program_overlays():
         name = f"programs/{source}"
+        hand = not ov.get("derived")
         for g, entries in ov.get("glyphs", {}).items():
             where = f"{name} glyph {g}"
-            if g not in syms:
+            if hand and g not in syms:
                 rep.err(where, "no such symbol (dangling overlay entry)")
             for p in entries:
                 key = (source, p.get("role"))
@@ -306,8 +311,34 @@ def check_program_overlays(rep, syms, words):
                 if "kind" in p and p["kind"] not in KINDS:
                     rep.err(where, f"program {key} kind {p['kind']!r} not in {sorted(KINDS)}")
         for k in ov.get("words", {}):
-            if k not in known_words:
+            if hand and k not in known_words:
                 rep.err(f"{name} word {k}", "no such word (dangling overlay entry)")
+
+
+def check_wanikani_links(rep, syms):
+    """wanikani-links.json: each key an existing glyph; each radical/kanji link a real
+    item in the manifest's matching tier, claimed by one glyph only; kind valid."""
+    if not WK_LINKS.exists() or not WK_MANIFEST.exists():
+        return
+    have = {"radical": set(), "kanji": set()}
+    for tiers in read_json(WK_MANIFEST)["levels"].values():
+        for r in have:
+            have[r] |= {it["c"] for it in tiers.get(r, [])}
+    claimed = {}
+    for g, ln in read_json(WK_LINKS)["glyphs"].items():
+        where = f"programs/wanikani-links glyph {g}"
+        if g not in syms:
+            rep.err(where, "no such symbol (dangling link)")
+        for r in have:
+            if r in ln:
+                if ln[r] not in have[r]:
+                    rep.err(where, f"{r} {ln[r]!r} is not a WK {r} in wanikani.json")
+                if (prev := claimed.setdefault((r, ln[r]), g)) != g:
+                    rep.err(where, f"{r} {ln[r]!r} already linked from {prev}")
+        if "kind" in ln and ln["kind"] not in KINDS:
+            rep.err(where, f"kind {ln['kind']!r} not in {sorted(KINDS)}")
+        if extra := set(ln) - {"radical", "kanji", "kind", "icon", "altglyph"}:
+            rep.err(where, f"unknown link field(s) {sorted(extra)}")
 
 
 def check_words(rep, syms):
