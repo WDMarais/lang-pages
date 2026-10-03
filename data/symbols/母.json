@@ -36,37 +36,5 @@
         "gloss": "sea"
       }
     }
-  },
-  "programs": [
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "kanji",
-      "name": "Mother",
-      "readings": [
-        "ボ"
-      ],
-      "on": true,
-      "kun": [
-        "はは"
-      ],
-      "level": 3
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "radical",
-      "name": "mother",
-      "kind": "meaning",
-      "level": 1
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "character",
-      "name": "mother",
-      "kind": "meaning",
-      "level": 1
-    }
-  ]
+  }
 }

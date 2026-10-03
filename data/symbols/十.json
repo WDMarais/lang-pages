@@ -34,43 +34,5 @@
         "gloss": "old"
       }
     }
-  },
-  "programs": [
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "radical",
-      "name": "Cross",
-      "kind": "mnemonic",
-      "level": 1,
-      "icon": "cross"
-    },
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "kanji",
-      "name": "Ten",
-      "readings": [
-        "ジュウ"
-      ],
-      "on": true,
-      "level": 1
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "radical",
-      "name": "ten",
-      "kind": "meaning",
-      "level": 1
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "character",
-      "name": "ten",
-      "kind": "meaning",
-      "level": 1
-    }
-  ]
+  }
 }

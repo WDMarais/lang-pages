@@ -28,7 +28,7 @@ import sys
 from paths import DATA, ROOT, SYM
 from phonetics import cn_key
 from phonetics_jp import kana_key
-from symbols_io import PROGRAM_TIERS, referent_slug, _as_list
+from symbols_io import PROGRAM_TIERS, load_program_overlays, referent_slug, word_tag, _as_list
 
 TIER_BY_KEY = {(t["source"], t["role"]): t for t in PROGRAM_TIERS}
 CLASSES = {"char", "comp", "stroke"}
@@ -239,22 +239,9 @@ def check_symbol(rep, g, s):
             rep.err(where, f"gloss {gloss!r} slugs to an empty referent — its first "
                            "';' segment is all parenthetical; lead with a plain word")
 
-    progs = s.get("programs")
-    if not isinstance(progs, list):
-        rep.err(where, "programs missing or not a list")
-    else:
-        for p in progs:
-            key = (p.get("source"), p.get("role"))
-            if key not in TIER_BY_KEY:
-                rep.err(where, f"program {key} not a known (source, role) tier")
-                continue
-            if not _str(p.get("name")):
-                rep.err(where, f"program {key} has no name")
-            want_lang = TIER_BY_KEY[key]["lang"]
-            if p.get("lang") != want_lang:
-                rep.err(where, f"program {key} lang {p.get('lang')!r} != tier lang {want_lang!r}")
-            if "kind" in p and p["kind"] not in KINDS:
-                rep.err(where, f"program {key} kind {p['kind']!r} not in {sorted(KINDS)}")
+    if "programs" in s:
+        rep.err(where, "programs belong in the data/programs/ overlays, not the symbol "
+                       "file (program separation) — move the entries there")
 
     kx = s.get("kangxi")
     if kx is not None and not (isinstance(kx, int) and 1 <= kx <= KANGXI_MAX):
@@ -296,6 +283,33 @@ def check_symbol(rep, g, s):
         rep.warn(where, f"jp reading {jp['reading']!r} yields no audio key")
 
 
+def check_program_overlays(rep, syms, words):
+    """WK/PD tags live in data/programs/ overlays (symbols_io.PROGRAM_OVERLAYS): every
+    entry must be a known tier with a name, and must key an existing glyph or word."""
+    known_words = {word_tag(w) for w in words if _str(w.get("surface"))}
+    for source, ov in load_program_overlays():
+        name = f"programs/{source}"
+        for g, entries in ov.get("glyphs", {}).items():
+            where = f"{name} glyph {g}"
+            if g not in syms:
+                rep.err(where, "no such symbol (dangling overlay entry)")
+            for p in entries:
+                key = (source, p.get("role"))
+                if key not in TIER_BY_KEY:
+                    rep.err(where, f"program {key} not a known (source, role) tier")
+                    continue
+                if not _str(p.get("name")):
+                    rep.err(where, f"program {key} has no name")
+                want_lang = TIER_BY_KEY[key]["lang"]
+                if p.get("lang") != want_lang:
+                    rep.err(where, f"program {key} lang {p.get('lang')!r} != tier lang {want_lang!r}")
+                if "kind" in p and p["kind"] not in KINDS:
+                    rep.err(where, f"program {key} kind {p['kind']!r} not in {sorted(KINDS)}")
+        for k in ov.get("words", {}):
+            if k not in known_words:
+                rep.err(f"{name} word {k}", "no such word (dangling overlay entry)")
+
+
 def check_words(rep, syms):
     path = DATA / "words.json"
     if not path.exists():
@@ -308,6 +322,9 @@ def check_words(rep, syms):
         for k in ("surface", "audience", "denotes", "reading", "gloss"):
             if not _str(w.get(k)):
                 rep.err(where, f"{k} missing or empty")
+        if "program" in w:
+            rep.err(where, "program belongs in the data/programs/ overlays (keyed "
+                           "surface@audience), not words.json — move it there")
         if w.get("audience") not in AUDIENCES:
             rep.err(where, f"audience {w.get('audience')!r} not in {sorted(AUDIENCES)}")
         parts = w.get("parts")
@@ -546,6 +563,9 @@ def main():
     for g, s in syms.items():
         check_symbol(rep, g, s)
     check_words(rep, syms)
+    wpath = DATA / "words.json"
+    words = json.loads(wpath.read_text(encoding="utf-8")).get("words", []) if wpath.exists() else []
+    check_program_overlays(rep, syms, words)
     check_cross(rep, syms)
     check_stroke_counts(rep, syms)
     check_kangxi(rep, syms)

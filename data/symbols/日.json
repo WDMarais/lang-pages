@@ -34,47 +34,5 @@
         "gloss": "bright"
       }
     }
-  },
-  "programs": [
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "radical",
-      "name": "Sun",
-      "kind": "meaning",
-      "level": 1
-    },
-    {
-      "source": "wanikani",
-      "lang": "jp",
-      "role": "kanji",
-      "name": "Sun",
-      "readings": [
-        "ニチ",
-        "ジツ"
-      ],
-      "on": true,
-      "kun": [
-        "ひ",
-        "か"
-      ],
-      "level": 2
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "radical",
-      "name": "sun",
-      "kind": "meaning",
-      "level": 1
-    },
-    {
-      "source": "pandanese",
-      "lang": "cn",
-      "role": "character",
-      "name": "sun; day",
-      "kind": "meaning",
-      "level": 1
-    }
-  ]
+  }
 }

@@ -27,7 +27,7 @@ import urllib.parse
 import urllib.request
 
 from paths import DATA, ROOT, read_json
-from symbols_io import load_symbols, referent_slug
+from symbols_io import load_symbols, load_words, referent_slug
 
 CDN = "https://cdn.jsdelivr.net/npm/hanzi-writer-data@2/{}.json"
 HANZI = ROOT / "shared" / "hanzi-data"
@@ -75,8 +75,7 @@ class Graph:
         nodes = read_json(DATA / "nodes.json")["nodes"]
         self.frontier = {n["glyph"] for n in nodes if n["kind"] == "glyph" and n.get("frontier")}
         self.referents = {n["id"] for n in nodes if n["kind"] == "referent"}
-        words = read_json(DATA / "words.json")
-        self.words = words["words"] if isinstance(words, dict) else words
+        self.words = load_words()
         self.used_by = {}
         for g, sym in self.symbols.items():
             for part in sym.get("composes") or []:

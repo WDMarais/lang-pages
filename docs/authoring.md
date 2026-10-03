@@ -51,12 +51,25 @@ the projection.
 | `composes` | – | the glyph's parts — **the source of truth** for `composes` edges, read straight by `build-graph.py` (合 ← 𠆢 一 口). A part with no symbol becomes a frontier node. Omit for atomic glyphs. `python3 data/fetch-decomp.py <glyph>` suggests parts from MMAH to seed it. |
 | `readings` | ✓ | `{ cn: {...}, jp: {...} }`, each `{ name, reading, gloss, extra?, appearsIn? }` |
 | `readings.*.appearsIn` | – | `{ char, reading, gloss }` — the "example" link; becomes a reverse `composes` edge |
-| `programs` | – | list of course tiers; see below |
-| `form_only` | – | CN-first stub (glyph + reading + strokes, no JP/programs yet). Shows only on `/kangxi/`. |
+| `form_only` | – | CN-first stub (glyph + reading + strokes, no JP yet). Shows only on `/kangxi/`. |
 
-**`programs[]`** — each entry is `{ source, lang, role, …fields }`. The tier registry
-is `PROGRAM_TIERS` in `symbols_io.py` (single source of truth for how these flatten
-onto cards and nest into the graph). Current tiers:
+**Course tags (WK/PD) are not in the symbol file.** They live in per-course overlays
+under `data/programs/` — `pandanese.json` (the authored PD source; PD has no API) and
+`wanikani-tags.json` (today's hand WK tags, due to be derived from the API manifest
+`wanikani.json`). Overlay shape:
+
+```jsonc
+{ "program": "pandanese",
+  "glyphs": { "八": [ { "lang": "cn", "role": "radical", "name": "eight", "kind": "meaning", "level": 1 } ] },
+  "words":  { "全力@cn": { "kind": "vocab", "level": 5 } } }   // key = surface@audience
+```
+
+Entries omit `source` (the file says it); `symbols_io.load_symbols` / `load_words`
+merge them back, so every consumer still sees `sym["programs"]` / `word["program"]`.
+`check-source` rejects a `programs`/`program` field left in a symbol or word, and an
+overlay key that names no glyph or word. The tier registry is `PROGRAM_TIERS` in
+`symbols_io.py` (single source of truth for how entries flatten onto cards and nest
+into the graph). Current tiers:
 
 | source | role | lang | card field | fields |
 |---|---|---|---|---|
@@ -123,6 +136,8 @@ Then, per routed item:
 
 2. **Curate side-inputs as needed:**
    - new **words** → `data/words.json`
+   - **course tags** (WK/PD tiers, word `program`) → the `data/programs/` overlay for
+     that course, never the symbol or word file
    - **component roles** (semantic/phonetic/form) → `data/composition-roles.json`
      (keyed `char → comp → role`; incremental — untyped is fine)
    - new Kangxi radicals must exist in `data/kangxi.json`'s 214 spine (usually already there)
