@@ -35,6 +35,9 @@ is the short list of things that are easy to get wrong.
 
 - **Stage explicit paths only — never `git add -A`.** Commit generated outputs *together
   with* the source that produced them (deploy is build-free).
+- **`addons/` is a second repo** (private `WDMarais/lang-pages-addons`, gitignored here).
+  A build rewrites its `*/web/deck.json` — check `git -C addons status` too, and commit
+  there alongside the core commit. Deploy pulls both checkouts.
 - **Commits and pushes are the user's explicit call, every time.** Force-push only when
   asked, and prefer `--force-with-lease`.
 

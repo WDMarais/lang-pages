@@ -2,9 +2,9 @@
 """Add-on discovery: the core build's one door to course-specific layers.
 
 An add-on is a directory addons/<name>/ holding an addon.py. The core imports
-nothing from it by name; it finds whatever is checked out there, so an add-on can
-live in its own repo and simply be cloned into addons/ (or left out — the core
-then builds without it). Contract, all module-level:
+nothing from it by name; it finds whatever is checked out there. addons/ is its own
+private repo (WDMarais/lang-pages-addons), cloned in and gitignored by the core —
+left out, the core builds the same public site without it. Contract, all module-level:
 
   ORDER    int — registry order (tier rows, overlays, emitted card fields)
   PROGRAM  the program's source name ("wanikani")

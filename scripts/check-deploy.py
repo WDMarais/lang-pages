@@ -57,9 +57,11 @@ ROOT = Path(__file__).resolve().parents[1]
 # audio banks + page data + the app code/shell — the code globs are cheap to sweep
 # and are what exercises the cache-policy invariant (a mutable asset served immutable).
 DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html"]
-# Tracked but deliberately NOT served (nginx 404s them: course data, build input only).
-# Inverted check: these must 404 — a 200 is a leak, not a pass.
-PRIVATE = ["addons/*", "data/programs/*"]
+# Deliberately NOT served (nginx 404s them: course data, build input only). The add-ons
+# are their own repo cloned at addons/ (gitignored here), so their paths come from that
+# checkout — see private_items. Inverted check: these must 404 — a 200 is a leak.
+PRIVATE = ["addons/*"]
+ADDONS = ROOT / "addons"
 # Served, but only behind the owner-only login (the add-on pages, scripts/nginx.conf):
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
 GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json"]
@@ -80,23 +82,30 @@ def git_blob_sha1(data):
     return h.hexdigest()
 
 
-def expected(ref, patterns):
-    """(objectname, path) for every tracked path in `ref` matching a pattern.
+def tracked(ref, cwd=ROOT):
+    """(objectname, path) for every tracked path in `ref` of the repo at cwd.
     core.quotePath=false so non-ASCII paths arrive as literal UTF-8, not C-quoted
-    octal — otherwise every CJK-named file silently misses the globs. `*` in a
-    pattern spans '/' (fnmatch, like the original bash [[ == ]])."""
+    octal — otherwise every CJK-named file silently misses the globs."""
     proc = subprocess.run(
         ["git", "-c", "core.quotePath=false", "ls-tree", "-r",
          "--format=%(objectname) %(path)", ref],
-        cwd=ROOT, capture_output=True, text=True, check=True)
-    items = []
-    for line in proc.stdout.splitlines():
-        if not line:
-            continue
-        obj, path = line.split(" ", 1)
-        if any(fnmatch.fnmatchcase(path, p) for p in patterns):
-            items.append((obj, path))
-    return items
+        cwd=cwd, capture_output=True, text=True, check=True)
+    return [tuple(line.split(" ", 1)) for line in proc.stdout.splitlines() if line]
+
+
+def expected(ref, patterns):
+    """Tracked paths in `ref` matching a pattern. `*` in a pattern spans '/'
+    (fnmatch, like the original bash [[ == ]])."""
+    return [(obj, path) for obj, path in tracked(ref)
+            if any(fnmatch.fnmatchcase(path, p) for p in patterns)]
+
+
+def private_items():
+    """Every file of the add-ons checkout (its HEAD), as addons/<path> — each must 404.
+    Empty when no add-ons are checked out here: then there is nothing to leak-test."""
+    if not (ADDONS / ".git").exists():
+        return []
+    return [(obj, f"addons/{path}") for obj, path in tracked("HEAD", ADDONS)]
 
 
 def _connection(scheme, host):
@@ -190,6 +199,7 @@ def main(argv):
     if not items:
         print(f"no tracked files match: {' '.join(patterns)}", file=sys.stderr)
         return 2
+    items += private_items()
 
     print(f"==> checking {len(items)} files on {host} against {ref}"
           f" (+{len(GATED)} gated routes)")

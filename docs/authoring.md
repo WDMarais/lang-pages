@@ -56,7 +56,10 @@ the projection.
 **Course tags (WK/PD) are not in the symbol file.** Each course is an **add-on**,
 `addons/<name>/`, found by `data/addons.py` (contract in its docstring: `ORDER`,
 `PROGRAM`, `TIERS`, `overlay()`, optional `check()`). The core imports no add-on by
-name, so an add-on can later move to its own repo and be cloned back into `addons/`.
+name: `addons/` is its own **private repo** (`WDMarais/lang-pages-addons`), cloned
+into the core checkout and gitignored by it. Without it the core builds the same public
+site. A build that changes a deck (or an overlay edit) is committed **in that repo**,
+next to whatever core commit caused it; deploy pulls both checkouts.
 **The public pages and graph never carry course fields**, add-ons present or not:
 `to_card` overlays tiers only when handed them. nginx 404s `/addons/`.
 An add-on that sets `DECK` gets a level-grouped deck (its glyph cards + each level's
