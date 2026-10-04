@@ -140,7 +140,6 @@ function renderEgo(glyph) {
   const nodes = [html`<div class="${center}" data-key="center">
       <span class="ec-glyph">${glyph}</span>
       ${(f.py || f.kana) ? html`<span class="ec-facts">${[f.py, f.kana].filter(Boolean).join(' · ')}</span>` : ''}
-      ${f.wk ? html`<span class="ec-wk ${f.mean ? 'mean' : 'mnem'}">${f.wk}</span>` : ''}
       ${partStrip}
     </div>`];
   Ashow.forEach((g, i) => { const p = R.pos[i]; nodes.push(nb(g, p.x, p.y, `whole ring${p.ring}`)); });

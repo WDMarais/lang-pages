@@ -82,27 +82,9 @@ function jpReferent(ref) {
         </div>`;
 }
 
-// WK progression — radical (mnemonic-cautioned) + kanji, demoted to a small strip.
-function jpWk(prog) {
-  if (!prog) { return ''; }
-  let rad = '';
-  if (prog.name) {
-    const meaning = prog.kind === 'meaning';
-    rad = html`<span class="jp-wk-item ${meaning ? 'wk-meaning' : 'wk-mnemonic'}">${
-      meaning ? '' : mnemonic(prog.icon)}<span class="jp-wk-tag">部首</span> ${prog.name}
-        <span class="jp-lvl">Lv.${prog.level}</span></span>`;
-  }
-  const k = prog.kanji;
-  const kan = k ? html`<span class="jp-wk-item wk-meaning"><span class="jp-wk-tag">漢字</span> ${k.name}
-        <span class="jp-lvl">Lv.${k.level}</span></span>` : '';
-  if (!rad && !kan) { return ''; }
-  return html`<div class="jp-wk">${rad}${kan}</div>`;
-}
-
 function jpFocusCard(state, id) {
   const n = state.byId[id];
   const b = state.jpBind[id];
-  const prog = b && b.program;
   const { on, kun } = jpReadings(b);
   const kana = (!on.length && !kun.length && b && b.readings[0]) ? b.readings[0] : '';
   return html`
@@ -116,7 +98,6 @@ function jpFocusCard(state, id) {
             ${kana ? html`<div class="jp-yomi"><span class="jp-yomi-tag">仮</span>${kana}</div>` : ''}
           </div>
           ${jpReferent(state.refOf[id])}
-          ${jpWk(prog)}
         </div>
       </div>
       ${jpVocab(state.vocabOf[id] || [])}

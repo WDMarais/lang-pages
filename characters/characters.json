@@ -22,10 +22,7 @@
             "name": "一", "reading": "いち", "gloss": "one",
             "extra": "漢字「一」(ひと-つ) · 一画の字",
             "appearsIn": { "char": "三", "reading": "サン", "gloss": "three" }
-          },
-          "wk": { "name": "Ground", "level": 1, "kind": "mnemonic", "icon": "ground" },
-          "kanji": { "name": "One", "readings": ["イチ", "イツ"], "on": true, "kun": ["ひと"], "level": 1 },
-          "pd": { "name": "one", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "八",
@@ -45,10 +42,7 @@
             "name": "八", "reading": "ハチ", "gloss": "eight",
             "extra": "部首「八」(はちがしら)",
             "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" }
-          },
-          "wk": { "name": "Fins", "level": 1, "kind": "mnemonic", "glyph": "ハ", "icon": "fins" },
-          "kanji": { "name": "Eight", "readings": ["ハチ"], "on": true, "kun": ["や", "よう"], "level": 1 },
-          "pd": { "name": "eight", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "二",
@@ -68,11 +62,7 @@
             "name": "二", "reading": "ニ", "gloss": "two",
             "extra": "漢字「二」(ふた-つ)",
             "appearsIn": { "char": "元", "reading": "ゲン", "gloss": "origin" }
-          },
-          "wk": { "name": "Two", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Two", "readings": ["ニ"], "on": true, "kun": ["ふた"], "level": 1 },
-          "pd": { "name": "two", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "two", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "三",
@@ -88,9 +78,7 @@
           "jp": {
             "name": "三", "reading": "みっつ", "gloss": "three",
             "extra": "訓 み(っ)つ · 音 サン"
-          },
-          "wk": { "name": "Three", "level": 39, "kind": "meaning" },
-          "kanji": { "name": "Three", "readings": ["サン"], "on": true, "kun": ["み"], "level": 1 }
+          }
         },
         {
           "glyph": "四",
@@ -106,9 +94,7 @@
           "jp": {
             "name": "四", "reading": "シ", "gloss": "four",
             "extra": "漢字「四」(シ · よん・よっ-つ) · 四月 · 日常は よん が普通"
-          },
-          "wk": null,
-          "kanji": { "name": "Four", "readings": ["シ"], "on": true, "kun": ["よん", "よ"], "level": 2 }
+          }
         },
         {
           "glyph": "大",
@@ -128,11 +114,7 @@
             "name": "大", "reading": "ダイ", "gloss": "big",
             "extra": "漢字「大」(おお-きい)",
             "appearsIn": { "char": "天", "reading": "テン", "gloss": "heaven; sky" }
-          },
-          "wk": { "name": "Big", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Big", "readings": ["タイ", "ダイ"], "on": true, "kun": ["おお"], "level": 1 },
-          "pd": { "name": "big", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "big; huge; large", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "天",
@@ -148,9 +130,7 @@
           "jp": {
             "name": "天", "reading": "テン", "gloss": "heaven; sky",
             "extra": "漢字「天」(あめ · あま · テン)"
-          },
-          "wk": { "name": "Heaven", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Heaven", "readings": ["テン"], "on": true, "kun": ["あま"], "level": 2 }
+          }
         },
         {
           "glyph": "小",
@@ -170,10 +150,7 @@
             "name": "小", "reading": "ちいさい", "gloss": "small",
             "extra": "漢字「小」(ちい-さい · ショウ) · 小さい",
             "appearsIn": { "char": "少", "reading": "ショウ", "gloss": "few" }
-          },
-          "wk": { "name": "Small", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Small", "readings": ["ショウ"], "on": true, "kun": ["ちい", "こ", "お"], "level": 2 },
-          "pd": { "name": "small", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "人",
@@ -193,10 +170,7 @@
             "name": "人", "reading": "ひと", "gloss": "person",
             "extra": "「人」と「入」は紛らわしい",
             "appearsIn": { "char": "从", "reading": "ジュウ", "gloss": "obey; follow (two people)" }
-          },
-          "wk": { "name": "Person", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Person", "readings": ["ニン", "ジン"], "on": true, "kun": ["ひと", "と"], "level": 1 },
-          "pd": { "name": "man", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "入",
@@ -212,11 +186,7 @@
           "jp": {
             "name": "入", "reading": "はいる", "gloss": "to enter",
             "extra": "「入」は「人」と区別すること · 「全」は入部だが、字形の上部は「𠆢」"
-          },
-          "wk": { "name": "Enter", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Enter", "readings": ["ニュウ"], "on": true, "kun": ["はい", "い"], "level": 1 },
-          "pd": { "name": "enter", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "enter", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "力",
@@ -236,10 +206,7 @@
             "name": "力", "reading": "ちから", "gloss": "power",
             "extra": "漢字「力」(ちから · リョク)",
             "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" }
-          },
-          "wk": { "name": "Power", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Power", "readings": ["リョク", "リキ"], "on": true, "kun": ["ちから"], "level": 1 },
-          "pd": { "name": "power", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "口",
@@ -259,11 +226,7 @@
             "name": "口", "reading": "くち", "gloss": "mouth",
             "extra": "漢字「口」(くち · コウ)",
             "appearsIn": { "char": "名", "reading": "メイ", "gloss": "name" }
-          },
-          "wk": { "name": "Mouth", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Mouth", "readings": ["コウ", "ク"], "on": true, "kun": ["くち"], "level": 1 },
-          "pd": { "name": "mouth", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "mouth", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "女",
@@ -283,10 +246,7 @@
             "name": "女", "reading": "おんな", "gloss": "woman",
             "extra": "漢字「女」(おんな · ジョ)",
             "appearsIn": { "char": "好", "reading": "すき", "gloss": "to like" }
-          },
-          "wk": { "name": "Woman", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Woman", "readings": ["ジョ", "ニョ", "ニョウ"], "on": true, "kun": ["おんな", "め"], "level": 1 },
-          "pd": { "name": "woman", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "子",
@@ -306,10 +266,7 @@
             "name": "子", "reading": "こ", "gloss": "child",
             "extra": "漢字「子」(こ · シ) · 子供、様子",
             "appearsIn": { "char": "字", "reading": "ジ", "gloss": "character" }
-          },
-          "wk": { "name": "Child", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Child", "readings": ["シ", "ス"], "on": true, "kun": ["こ"], "level": 2 },
-          "pd": { "name": "child", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "字",
@@ -325,9 +282,7 @@
           "jp": {
             "name": "字", "reading": "じ", "gloss": "letter; character",
             "extra": "漢字「字」(ジ · あざ) · 漢字(かんじ)、文字(もじ)、数字(すうじ)、名字(みょうじ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Letter", "readings": ["ジ"], "on": true, "level": 3 }
+          }
         },
         {
           "glyph": "七",
@@ -347,9 +302,7 @@
             "name": "七", "reading": "なな", "gloss": "seven",
             "extra": "漢字「七」(なな · シチ)",
             "appearsIn": { "char": "切", "reading": "きる", "gloss": "to cut" }
-          },
-          "wk": { "name": "Seven", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Seven", "readings": ["シチ"], "on": true, "kun": ["なな", "なの"], "level": 1 }
+          }
         },
         {
           "glyph": "九",
@@ -369,9 +322,7 @@
             "name": "九", "reading": "キュウ", "gloss": "nine",
             "extra": "漢字「九」(ここの-つ · キュウ)",
             "appearsIn": { "char": "丸", "reading": "まる", "gloss": "round; circle" }
-          },
-          "wk": { "name": "Nine", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Nine", "readings": ["ク", "キュウ"], "on": true, "kun": ["ここの"], "level": 1 }
+          }
         },
         {
           "glyph": "十",
@@ -391,11 +342,7 @@
             "name": "十", "reading": "ジュウ", "gloss": "ten",
             "extra": "漢字「十」(とお · ジュウ)",
             "appearsIn": { "char": "古", "reading": "ふるい", "gloss": "old" }
-          },
-          "wk": { "name": "Cross", "level": 1, "kind": "mnemonic", "icon": "cross" },
-          "kanji": { "name": "Ten", "readings": ["ジュウ"], "on": true, "kun": ["とお"], "level": 1 },
-          "pd": { "name": "ten", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "ten", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "千",
@@ -415,9 +362,7 @@
             "name": "千", "reading": "セン", "gloss": "thousand",
             "extra": "漢字「千」(セン · ち) · 千円",
             "appearsIn": { "char": "舌", "reading": "した", "gloss": "tongue" }
-          },
-          "wk": { "name": "Thousand", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Thousand", "readings": ["セン"], "on": true, "kun": ["ち"], "level": 2 }
+          }
         },
         {
           "glyph": "五",
@@ -437,9 +382,7 @@
             "name": "五", "reading": "ご", "gloss": "five",
             "extra": "漢字「五」(いつ-つ · ゴ) · 例:吾(ゴ)・語(ゴ)",
             "appearsIn": { "char": "吾", "reading": "われ", "gloss": "I; me" }
-          },
-          "wk": { "name": "Five", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Five", "readings": ["ゴ"], "on": true, "kun": ["いつ"], "level": 2 }
+          }
         },
         {
           "glyph": "六",
@@ -455,9 +398,7 @@
           "jp": {
             "name": "六", "reading": "ロク", "gloss": "six",
             "extra": "漢字「六」(ロク · む・むっ-つ) · 六月"
-          },
-          "wk": null,
-          "kanji": { "name": "Six", "readings": ["ロク"], "on": true, "kun": ["む"], "level": 2 }
+          }
         },
         {
           "glyph": "川",
@@ -477,9 +418,7 @@
             "name": "川", "reading": "かわ", "gloss": "river",
             "extra": "漢字「川」(かわ · セン)",
             "appearsIn": { "char": "州", "reading": "シュウ", "gloss": "state" }
-          },
-          "wk": { "name": "River", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "River", "readings": ["セン"], "on": true, "kun": ["かわ"], "level": 1 }
+          }
         },
         {
           "glyph": "工",
@@ -499,11 +438,7 @@
             "name": "工", "reading": "コウ", "gloss": "construction; craft",
             "extra": "漢字「工」(コウ · ク)",
             "appearsIn": { "char": "江", "reading": "コウ", "gloss": "large river; inlet" }
-          },
-          "wk": { "name": "Construction", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Construction", "readings": ["コウ", "ク"], "on": true, "level": 1 },
-          "pd": { "name": "work", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "work", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "山",
@@ -523,10 +458,7 @@
             "name": "山", "reading": "やま", "gloss": "mountain",
             "extra": "漢字「山」(やま · サン)",
             "appearsIn": { "char": "岩", "reading": "いわ", "gloss": "rock" }
-          },
-          "wk": { "name": "Mountain", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Mountain", "readings": ["サン"], "on": true, "kun": ["やま"], "level": 1 },
-          "pd": { "name": "mountain", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "止",
@@ -546,10 +478,7 @@
             "name": "止", "reading": "シ", "gloss": "stop",
             "extra": "漢字「止」(シ · と-まる/と-める) · 中止・禁止・止まる",
             "appearsIn": { "char": "正", "reading": "セイ", "gloss": "correct; justice" }
-          },
-          "wk": { "name": "Stop", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Stop", "readings": ["シ"], "on": true, "kun": ["と", "や"], "level": 3 },
-          "pd": { "name": "stop", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "木",
@@ -569,10 +498,7 @@
             "name": "木", "reading": "き", "gloss": "tree; wood",
             "extra": "漢字「木」(き · モク · ボク)",
             "appearsIn": { "char": "林", "reading": "はやし", "gloss": "woods" }
-          },
-          "wk": { "name": "Tree", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Tree", "readings": ["モク", "ボク"], "on": true, "kun": ["き", "こ"], "level": 2 },
-          "pd": { "name": "tree", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "日",
@@ -592,11 +518,7 @@
             "name": "日", "reading": "ひ", "gloss": "sun; day",
             "extra": "漢字「日」(ひ · ニチ · ジツ)",
             "appearsIn": { "char": "明", "reading": "あかるい", "gloss": "bright" }
-          },
-          "wk": { "name": "Sun", "level": 1, "kind": "meaning" },
-          "kanji": { "name": "Sun", "readings": ["ニチ", "ジツ"], "on": true, "kun": ["ひ", "か", "び"], "level": 2 },
-          "pd": { "name": "sun", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "sun; day", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "田",
@@ -616,11 +538,7 @@
             "name": "田", "reading": "た", "gloss": "rice paddy",
             "extra": "漢字「田」(た · デン) · 田んぼ、水田",
             "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" }
-          },
-          "wk": { "name": "Rice Paddy", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Rice Paddy", "readings": ["デン"], "on": true, "kun": ["た"], "level": 2 },
-          "pd": { "name": "field", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "field", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "中",
@@ -640,9 +558,7 @@
             "name": "中", "reading": "なか", "gloss": "middle; inside",
             "extra": "漢字「中」(なか · チュウ) · 中に、中国",
             "appearsIn": { "char": "忠", "reading": "チュウ", "gloss": "loyalty" }
-          },
-          "wk": { "name": "Middle", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Middle", "readings": ["チュウ"], "on": true, "kun": ["なか"], "level": 2 }
+          }
         },
         {
           "glyph": "出",
@@ -658,10 +574,7 @@
           "jp": {
             "name": "出", "reading": "シュツ", "gloss": "exit; go out",
             "extra": "漢字「出」(で-る · シュツ) · 出口、外出"
-          },
-          "wk": { "name": "Exit", "level": 27, "kind": "meaning" },
-          "kanji": { "name": "Exit", "readings": ["シュツ"], "on": true, "kun": ["で", "だ"], "level": 2 },
-          "pdc": { "name": "to exit", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "右",
@@ -677,9 +590,7 @@
           "jp": {
             "name": "右", "reading": "みぎ", "gloss": "right (side)",
             "extra": "漢字「右」(みぎ · ウ・ユウ) · 右手、左右"
-          },
-          "wk": { "name": "Right", "level": 19, "kind": "meaning" },
-          "kanji": { "name": "Right", "readings": ["ユウ", "ウ"], "on": true, "kun": ["みぎ"], "level": 2 }
+          }
         },
         {
           "glyph": "左",
@@ -695,9 +606,7 @@
           "jp": {
             "name": "左", "reading": "ひだり", "gloss": "left (side)",
             "extra": "漢字「左」(ひだり · サ) · 右 (𠂇 + 口) と対 · 左手、左右"
-          },
-          "wk": null,
-          "kanji": { "name": "Left", "readings": ["サ"], "on": true, "kun": ["ひだり"], "level": 2 }
+          }
         },
         {
           "glyph": "王",
@@ -717,10 +626,7 @@
             "name": "王", "reading": "オウ", "gloss": "king",
             "extra": "漢字「王」(オウ) · 部首「おうへん 王」は「玉」の変形",
             "appearsIn": { "char": "主", "reading": "ぬし", "gloss": "master; owner" }
-          },
-          "wk": { "name": "King", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "King", "readings": ["オウ"], "on": true, "level": 2 },
-          "pdc": { "name": "king", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "本",
@@ -740,9 +646,7 @@
             "name": "本", "reading": "ホン", "gloss": "book; origin",
             "extra": "漢字「本」(ホン · もと) · 本を読む、日本",
             "appearsIn": { "char": "体", "reading": "からだ", "gloss": "body" }
-          },
-          "wk": { "name": "Book", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Book", "readings": ["ホン"], "on": true, "kun": ["もと"], "level": 2 }
+          }
         },
         {
           "glyph": "円",
@@ -759,9 +663,7 @@
           "jp": {
             "name": "円", "reading": "エン", "gloss": "yen; circle",
             "extra": "漢字「円」(エン · まる) · 旧字体「圓」· 百円"
-          },
-          "wk": null,
-          "kanji": { "name": "Yen", "readings": ["エン"], "on": true, "kun": ["まる"], "level": 2 }
+          }
         },
         {
           "glyph": "夕",
@@ -781,10 +683,7 @@
             "name": "夕", "reading": "ゆう", "gloss": "evening",
             "extra": "漢字「夕」(ゆう · セキ) · 夕べ、七夕",
             "appearsIn": { "char": "外", "reading": "そと", "gloss": "outside" }
-          },
-          "wk": { "name": "Evening", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Evening", "readings": ["ゆう"], "on": false, "level": 2 },
-          "pdc": { "name": "evening", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "上",
@@ -800,9 +699,7 @@
           "jp": {
             "name": "上", "reading": "うえ", "gloss": "above; up",
             "extra": "漢字「上」(うえ · ジョウ)"
-          },
-          "wk": { "name": "Above", "level": 29, "kind": "meaning" },
-          "kanji": { "name": "Above", "readings": ["ジョウ"], "on": true, "kun": ["うえ", "あ", "のぼ", "うわ", "かみ"], "level": 1 }
+          }
         },
         {
           "glyph": "下",
@@ -818,10 +715,7 @@
           "jp": {
             "name": "下", "reading": "した", "gloss": "below; down",
             "extra": "漢字「下」(した · カ · ゲ)"
-          },
-          "wk": { "name": "Below", "level": 59, "kind": "meaning" },
-          "kanji": { "name": "Below", "readings": ["カ", "ゲ"], "on": true, "kun": ["した", "さ", "くだ", "お", "しも", "もと"], "level": 1 },
-          "pdc": { "name": "under", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "水",
@@ -841,11 +735,7 @@
             "name": "水", "reading": "みず", "gloss": "water",
             "extra": "漢字「水」(みず · スイ) · 偏旁「さんずい 氵」",
             "appearsIn": { "char": "氷", "reading": "こおり", "gloss": "ice" }
-          },
-          "wk": { "name": "Water", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Water", "readings": ["スイ"], "on": true, "kun": ["みず"], "level": 2 },
-          "pd": { "name": "water", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "water", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "土",
@@ -865,10 +755,7 @@
             "name": "土", "reading": "つち", "gloss": "dirt; earth",
             "extra": "漢字「土」(つち · ド · ト)",
             "appearsIn": { "char": "地", "reading": "チ", "gloss": "ground" }
-          },
-          "wk": { "name": "Dirt", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Dirt", "readings": ["ド", "ト"], "on": true, "kun": ["つち"], "level": 2 },
-          "pd": { "name": "earth", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "刀",
@@ -888,11 +775,7 @@
             "name": "刀", "reading": "かたな", "gloss": "sword; katana",
             "extra": "漢字「刀」(かたな · トウ) · 偏旁「りっとう 刂」",
             "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" }
-          },
-          "wk": { "name": "Sword", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Sword", "readings": ["トウ"], "on": true, "kun": ["かたな"], "level": 2 },
-          "pd": { "name": "knife", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "knife", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "弓",
@@ -912,9 +795,7 @@
             "name": "弓", "reading": "ゆみ", "gloss": "bow",
             "extra": "漢字「弓」(ゆみ · キュウ) · 弓道",
             "appearsIn": { "char": "引", "reading": "ひく", "gloss": "to pull" }
-          },
-          "wk": { "name": "Bow", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Bow", "readings": ["キュウ"], "on": true, "kun": ["ゆみ"], "level": 18 }
+          }
         },
         {
           "glyph": "糸",
@@ -930,9 +811,7 @@
           "jp": {
             "name": "糸", "reading": "いと", "gloss": "thread",
             "extra": "漢字「糸」(いと · シ) · 偏旁「いとへん 糹」"
-          },
-          "wk": { "name": "Thread", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Thread", "readings": ["シ"], "on": true, "kun": ["いと"], "level": 4 }
+          }
         },
         {
           "glyph": "白",
@@ -948,11 +827,7 @@
           "jp": {
             "name": "白", "reading": "しろ", "gloss": "white",
             "extra": "漢字「白」(しろ · ハク · ビャク)"
-          },
-          "wk": { "name": "White", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "White", "readings": ["ハク"], "on": true, "kun": ["しろ", "しら"], "level": 2 },
-          "pd": { "name": "white", "level": 2, "kind": "meaning" },
-          "pdc": { "name": "white", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "泉",
@@ -968,9 +843,7 @@
           "jp": {
             "name": "泉", "reading": "いずみ", "gloss": "spring; fountain",
             "extra": "漢字「泉」(いずみ · セン) · 白 + 水"
-          },
-          "wk": null,
-          "kanji": { "name": "Spring", "readings": ["セン"], "on": true, "kun": ["いずみ"], "level": 12 }
+          }
         },
         {
           "glyph": "線",
@@ -986,9 +859,7 @@
           "jp": {
             "name": "線", "reading": "セン", "gloss": "line",
             "extra": "漢字「線」(セン) · 糸 + 泉 · 水が 泉 として内に潜む"
-          },
-          "wk": null,
-          "kanji": { "name": "Line", "readings": ["セン"], "on": true, "level": 10 }
+          }
         },
         {
           "glyph": "火",
@@ -1008,10 +879,7 @@
             "name": "火", "reading": "ひ", "gloss": "fire",
             "extra": "漢字「火」(ひ · カ) · 偏旁「れっか 灬」",
             "appearsIn": { "char": "炎", "reading": "ほのお", "gloss": "flame" }
-          },
-          "wk": { "name": "Fire", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Fire", "readings": ["カ"], "on": true, "kun": ["ひ", "ほ"], "level": 2 },
-          "pd": { "name": "fire", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "犬",
@@ -1031,9 +899,7 @@
             "name": "犬", "reading": "いぬ", "gloss": "dog",
             "extra": "漢字「犬」(いぬ · ケン) · 偏旁「けものへん 犭」",
             "appearsIn": { "char": "伏", "reading": "ふせる", "gloss": "to lie face down" }
-          },
-          "wk": { "name": "Dog", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Dog", "readings": ["ケン"], "on": true, "kun": ["いぬ"], "level": 2 }
+          }
         },
         {
           "glyph": "向",
@@ -1049,11 +915,7 @@
           "jp": {
             "name": "向", "reading": "むく", "gloss": "to face; turn toward",
             "extra": "漢字「向」(む-く · コウ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Yonder", "readings": ["コウ"], "on": true, "kun": ["む"], "level": 6 },
-          "pd": { "name": "TV", "level": 1, "kind": "mnemonic", "icon": "tv" },
-          "pdc": { "name": "direction", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "先",
@@ -1073,11 +935,7 @@
             "name": "先", "reading": "さき", "gloss": "ahead; previous; tip",
             "extra": "漢字「先」(さき · セン)",
             "appearsIn": { "char": "洗", "reading": "あらう", "gloss": "to wash" }
-          },
-          "wk": { "name": "Previous", "level": 18, "kind": "meaning" },
-          "kanji": { "name": "Previous", "readings": ["セン"], "on": true, "kun": ["さき", "ま"], "level": 4 },
-          "pd": { "name": "battleground", "level": 1, "kind": "mnemonic" },
-          "pdc": { "name": "first; early", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "以",
@@ -1097,11 +955,7 @@
             "name": "以", "reading": "もって", "gloss": "by means of; with",
             "extra": "漢字「以」(もっ-て · イ)",
             "appearsIn": { "char": "似", "reading": "にる", "gloss": "to resemble" }
-          },
-          "wk": null,
-          "kanji": { "name": "From", "readings": ["イ"], "on": true, "level": 7 },
-          "pd": { "name": "fisherman", "level": 1, "kind": "mnemonic" },
-          "pdc": { "name": "by means of; according to", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "之",
@@ -1117,11 +971,7 @@
           "jp": {
             "name": "之", "reading": "これ", "gloss": "(classical) of; this",
             "extra": "漢文の「の」· 現代日本語では稀 · 人名等に残る"
-          },
-          "wk": null,
-          "kanji": { "name": "This", "readings": ["シ"], "on": true, "kun": ["これ", "の"], "level": 55 },
-          "pd": { "name": "Zorro", "level": 1, "kind": "mnemonic" },
-          "pdc": { "name": "of", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "合",
@@ -1141,10 +991,7 @@
             "name": "合", "reading": "あう", "gloss": "to fit; to combine; to match",
             "extra": "漢字「合」(あう · ゴウ・ガッ) · 合う、合計",
             "appearsIn": { "char": "答", "reading": "トウ", "gloss": "answer" }
-          },
-          "wk": { "name": "Suit", "level": 8, "kind": "meaning" },
-          "kanji": { "name": "Suit", "readings": ["ゴウ", "ガッ"], "on": true, "kun": ["あ", "あい"], "level": 12 },
-          "pdc": { "name": "combine", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "父",
@@ -1164,10 +1011,7 @@
             "name": "父", "reading": "ちち", "gloss": "father",
             "extra": "漢字「父」(ちち · フ)",
             "appearsIn": { "char": "斧", "reading": "おの", "gloss": "axe" }
-          },
-          "wk": { "name": "Father", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Father", "readings": ["フ"], "on": true, "kun": ["ちち", "とう"], "level": 3 },
-          "pd": { "name": "father", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "不",
@@ -1187,10 +1031,7 @@
             "name": "不", "reading": "フ", "gloss": "un-; not (prefix)",
             "extra": "漢字「不」(フ · ブ) · 不安・不便",
             "appearsIn": { "char": "否", "reading": "いな", "gloss": "nay; no" }
-          },
-          "wk": { "name": "Not", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Not", "readings": ["フ", "ブ"], "on": true, "level": 4 },
-          "pd": { "name": "wasp", "level": 1, "kind": "mnemonic" }
+          }
         },
         {
           "glyph": "业",
@@ -1207,9 +1048,7 @@
           "jp": {
             "name": "業", "reading": "わざ", "gloss": "deed; work; karma",
             "extra": "漢字「業」(わざ · ギョウ · ゴウ) · 簡体作「业」"
-          },
-          "wk": { "name": "Spikes", "level": 4, "kind": "mnemonic" },
-          "pd": { "name": "bloom", "level": 1, "kind": "mnemonic" }
+          }
         },
         {
           "glyph": "与",
@@ -1226,10 +1065,7 @@
           "jp": {
             "name": "与", "reading": "あたえる", "gloss": "to give; grant",
             "extra": "漢字「与」(あた-える · ヨ) · 旧字 與 · プログラムの部首は下の横画を除いた二画の形（一＋㇉）で、各画には符号位置があるが合わせた形にはないため本字に記す"
-          },
-          "wk": { "name": "Beggar", "level": 4, "kind": "mnemonic" },
-          "kanji": { "name": "Give", "readings": ["ヨ"], "on": true, "kun": ["あた"], "level": 25 },
-          "pd": { "name": "sleeping bag", "level": 1, "kind": "mnemonic" }
+          }
         },
         {
           "glyph": "手",
@@ -1249,10 +1085,7 @@
             "name": "手", "reading": "て", "gloss": "hand",
             "extra": "漢字「手」(て · シュ) · 偏旁「てへん 扌」",
             "appearsIn": { "char": "拳", "reading": "こぶし", "gloss": "fist" }
-          },
-          "wk": { "name": "Hand", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Hand", "readings": ["シュ", "ズ"], "on": true, "kun": ["て"], "level": 2 },
-          "pd": { "name": "hand", "level": 1, "kind": "meaning" }
+          }
         },
         {
           "glyph": "丸",
@@ -1268,9 +1101,7 @@
           "jp": {
             "name": "丸", "reading": "まる", "gloss": "circle; round",
             "extra": "漢字「丸」(まる · ガン) · 丸い"
-          },
-          "wk": { "name": "Circle", "level": 13, "kind": "meaning" },
-          "kanji": { "name": "Circle", "readings": ["ガン"], "on": true, "kun": ["まる"], "level": 2 }
+          }
         },
         {
           "glyph": "丁",
@@ -1290,9 +1121,7 @@
             "name": "丁", "reading": "チョウ", "gloss": "block; counter; leaf",
             "extra": "漢字「丁」(チョウ · テイ) · 丁目 (street block)",
             "appearsIn": { "char": "打", "reading": "うつ", "gloss": "to hit" }
-          },
-          "wk": { "name": "Street", "level": 2, "kind": "mnemonic" },
-          "kanji": { "name": "Street", "readings": ["チョウ", "テイ"], "on": true, "level": 2 }
+          }
         },
         {
           "glyph": "才",
@@ -1312,10 +1141,7 @@
             "name": "才", "reading": "サイ", "gloss": "talent; genius; years old",
             "extra": "漢字「才」(サイ) · 才能 · 「歳」の代用",
             "appearsIn": { "char": "材", "reading": "ザイ", "gloss": "material" }
-          },
-          "wk": { "name": "Talent", "level": 14, "kind": "meaning" },
-          "kanji": { "name": "Talent", "readings": ["サイ"], "on": true, "level": 2 },
-          "pd": { "name": "talent", "level": 4, "kind": "meaning" }
+          }
         },
         {
           "glyph": "々",
@@ -1330,9 +1156,7 @@
           "jp": {
             "name": "々", "reading": "ノマ", "gloss": "iteration mark",
             "extra": "踊り字・同の字点 · 前の漢字を繰り返す（人々・時々・日々）· 俗称「ノマ」(ノ+マ の形に由来) · 語中では繰り返す字の読みを借りる"
-          },
-          "wk": null,
-          "kanji": { "name": "Repeater", "readings": ["のま"], "on": false, "level": 2 }
+          }
         },
         {
           "glyph": "万",
@@ -1349,9 +1173,7 @@
           "jp": {
             "name": "万", "reading": "マン", "gloss": "ten thousand",
             "extra": "漢字「万」(マン · バン) · 一万、万年筆 · 旧字: 萬"
-          },
-          "wk": { "name": "Ten Thousand", "level": 26, "kind": "meaning" },
-          "kanji": { "name": "Ten Thousand", "readings": ["マン", "バン"], "on": true, "level": 3 }
+          }
         },
         {
           "glyph": "世",
@@ -1368,10 +1190,7 @@
           "jp": {
             "name": "世", "reading": "セ", "gloss": "world; generation",
             "extra": "漢字「世」(セ・セイ · よ) · 世界(せかい)、世紀(せいき)、世の中(よのなか)"
-          },
-          "wk": { "name": "World", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "World", "readings": ["セイ", "セ"], "on": true, "kun": ["よ"], "level": 4 },
-          "pdc": { "name": "world", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "两",
@@ -1388,9 +1207,7 @@
           "jp": {
             "name": "両", "reading": "リョウ", "gloss": "both; two; (old coin)",
             "extra": "漢字「両」(リョウ) · 両方(りょうほう)、両親(りょうしん)、車両 · 中文簡体作「两」"
-          },
-          "wk": null,
-          "pdc": { "name": "two", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "个",
@@ -1407,8 +1224,7 @@
           "jp": {
             "name": "個", "reading": "コ", "gloss": "individual; counter for objects",
             "extra": "漢字「個」(コ) · 一個(いっこ)、個人(こじん) · 中文簡体作「个」"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "为",
@@ -1425,9 +1241,7 @@
           "jp": {
             "name": "為", "reading": "ため", "gloss": "do; for the sake of",
             "extra": "漢字「為」(ため · イ) · 為す、行為(こうい)、為替(かわせ) · 中文簡体作「为」"
-          },
-          "wk": null,
-          "pdc": { "name": "to do", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "主",
@@ -1445,10 +1259,7 @@
           "jp": {
             "name": "主", "reading": "ぬし", "gloss": "master; owner",
             "extra": "漢字「主」(ぬし・シュ) · 主人(しゅじん)、持ち主(もちぬし)、主に(おもに)"
-          },
-          "wk": { "name": "Master", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Master", "readings": ["シュ"], "on": true, "kun": ["おも", "ぬし", "あるじ"], "level": 4 },
-          "pdc": { "name": "master", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "么",
@@ -1465,9 +1276,7 @@
           "jp": {
             "name": "麼", "reading": "マ", "gloss": "(Chinese question suffix, as in 什麼)",
             "extra": "漢字「麼」(マ・モ) · 中国語「什麼」の麼 · 日本語ではほぼ使わない · 中文簡体作「么」"
-          },
-          "wk": null,
-          "pdc": { "name": "what", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "义",
@@ -1486,9 +1295,7 @@
           "jp": {
             "name": "義", "reading": "ギ", "gloss": "righteousness; justice; meaning",
             "extra": "漢字「義」(ギ) · 正義(せいぎ)、意義(いぎ) · 簡体作「义」"
-          },
-          "wk": null,
-          "pdc": { "name": "meaning", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "也",
@@ -1508,11 +1315,7 @@
             "name": "也", "reading": "ヤ", "gloss": "also; classical copula «nari»",
             "extra": "漢字「也」(ヤ) · 古語・人名用",
             "appearsIn": { "char": "地", "reading": "チ", "gloss": "ground; earth" }
-          },
-          "wk": { "name": "Alligator", "level": 4, "kind": "mnemonic" },
-          "kanji": { "name": "Considerably", "readings": ["ヤ"], "on": true, "kun": ["なり"], "level": 45 },
-          "pd": { "name": "also", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "also", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "习",
@@ -1529,8 +1332,7 @@
           "jp": {
             "name": "習", "reading": "シュウ", "gloss": "practise; learn",
             "extra": "漢字「習」(シュウ · なら.う) · 学習・練習 · 中文簡体作「习」"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "了",
@@ -1546,10 +1348,7 @@
           "jp": {
             "name": "了", "reading": "リョウ", "gloss": "complete; finish",
             "extra": "漢字「了」(リョウ) · 完了(かんりょう)、終了(しゅうりょう)"
-          },
-          "wk": null,
-          "kanji": { "name": "Finish", "readings": ["リョウ"], "on": true, "level": 10 },
-          "pdc": { "name": "complete", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "于",
@@ -1568,8 +1367,7 @@
           "jp": {
             "name": "於", "reading": "ウ", "gloss": "at; in; on",
             "extra": "漢字「於」(ウ · お-いて) · 中文簡体多作「于」"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "云",
@@ -1586,8 +1384,7 @@
           "jp": {
             "name": "雲", "reading": "くも", "gloss": "cloud",
             "extra": "漢字「雲」(ウン · くも) · 雲(くも)、雨雲(あまぐも)、星雲(せいうん) · 「云」(ウン · い.う)は「言う」の古字 · 中文簡体作「云」"
-          },
-          "wk": { "name": "Cloud", "level": 8, "kind": "mnemonic" }
+          }
         },
         {
           "glyph": "井",
@@ -1604,9 +1401,7 @@
           "jp": {
             "name": "井", "reading": "い", "gloss": "well (for water)",
             "extra": "漢字「井」(い · セイ・ショウ) · 井戸(いど)、天井(てんじょう)"
-          },
-          "wk": { "name": "Well", "level": 14, "kind": "meaning" },
-          "kanji": { "name": "Well", "readings": ["ショウ", "セイ"], "on": true, "kun": ["い"], "level": 14 }
+          }
         },
         {
           "glyph": "些",
@@ -1622,9 +1417,7 @@
           "jp": {
             "name": "些", "reading": "サ", "gloss": "a little; trifling",
             "extra": "漢字「些」(サ · いささ.か) · 些細(ささい)、些か(いささか)"
-          },
-          "wk": null,
-          "pdc": { "name": "some", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "什",
@@ -1640,9 +1433,7 @@
           "jp": {
             "name": "什", "reading": "ジュウ", "gloss": "assorted; miscellany",
             "extra": "漢字「什」(ジュウ・シュウ) · 什器(じゅうき) = household goods（日本語では「何」の意味では使わない）"
-          },
-          "wk": null,
-          "pdc": { "name": "what", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "今",
@@ -1658,9 +1449,7 @@
           "jp": {
             "name": "今", "reading": "いま", "gloss": "now",
             "extra": "漢字「今」(いま · コン・キン) · 今(いま)、今日(きょう)、今週(こんしゅう)"
-          },
-          "wk": { "name": "Now", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Now", "readings": ["コン"], "on": true, "kun": ["いま"], "level": 3 }
+          }
         },
         {
           "glyph": "从",
@@ -1677,8 +1466,7 @@
           "jp": {
             "name": "従", "reading": "ジュウ", "gloss": "obey; follow; subordinate",
             "extra": "漢字「従」(ジュウ・ショウ · したが-う) · 従う、服従(ふくじゅう) · 中文簡体作「从」"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "他",
@@ -1694,10 +1482,7 @@
           "jp": {
             "name": "他", "reading": "ほか", "gloss": "other",
             "extra": "漢字「他」(ほか · タ) · 他(ほか)、他人(たにん)、その他"
-          },
-          "wk": null,
-          "kanji": { "name": "Other", "readings": ["タ"], "on": true, "kun": ["ほか"], "level": 4 },
-          "pdc": { "name": "he", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "们",
@@ -1714,9 +1499,7 @@
           "jp": {
             "name": "們", "reading": "モン", "gloss": "plural suffix (rare in Japanese)",
             "extra": "漢字「們」(モン) · 表外字 · 日本語では複数に「たち・ら」を使う"
-          },
-          "wk": null,
-          "pdc": { "name": "plural", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "休",
@@ -1733,9 +1516,7 @@
           "jp": {
             "name": "休", "reading": "やすむ", "gloss": "rest; day off",
             "extra": "漢字「休」(やす・む · キュウ) · 休む(やすむ)、休日(きゅうじつ)、夏休み(なつやすみ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Rest", "readings": ["キュウ"], "on": true, "kun": ["やす"], "level": 4 }
+          }
         },
         {
           "glyph": "会",
@@ -1752,10 +1533,7 @@
           "jp": {
             "name": "会", "reading": "カイ", "gloss": "meet; meeting; association",
             "extra": "漢字「会」(カイ・エ · あ.う) · 会う(あう)、会社(かいしゃ)、会議(かいぎ) · 旧字: 會"
-          },
-          "wk": { "name": "Meet", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "Meet", "readings": ["カイ"], "on": true, "kun": ["あ"], "level": 5 },
-          "pdc": { "name": "can", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "但",
@@ -1771,9 +1549,7 @@
           "jp": {
             "name": "但", "reading": "ただし", "gloss": "but; however",
             "extra": "漢字「但」(ただ-し · タン) · 但し(ただし)、但し書き"
-          },
-          "wk": null,
-          "pdc": { "name": "but", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "体",
@@ -1790,10 +1566,7 @@
           "jp": {
             "name": "体", "reading": "からだ", "gloss": "body",
             "extra": "漢字「体」(からだ · タイ・テイ) · 体、身体(しんたい) · 旧字: 體"
-          },
-          "wk": null,
-          "kanji": { "name": "Body", "readings": ["タイ", "テイ"], "on": true, "kun": ["からだ"], "level": 5 },
-          "pdc": { "name": "body", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "作",
@@ -1809,10 +1582,7 @@
           "jp": {
             "name": "作", "reading": "つくる", "gloss": "to make",
             "extra": "漢字「作」(つく-る · サク・サ) · 作る、作品、作家"
-          },
-          "wk": null,
-          "kanji": { "name": "Make", "readings": ["サク", "サ"], "on": true, "kun": ["つく"], "level": 5 },
-          "pdc": { "name": "make", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "你",
@@ -1828,9 +1598,7 @@
           "jp": {
             "name": "你", "reading": "ジ", "gloss": "you (2nd person)",
             "extra": "漢字「你」(ジ · なんじ) · 中国語の二人称「you」· 日本語では非常用漢字"
-          },
-          "wk": null,
-          "pdc": { "name": "you", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "使",
@@ -1846,10 +1614,7 @@
           "jp": {
             "name": "使", "reading": "つかう", "gloss": "to use; messenger",
             "extra": "漢字「使」(つか-う · シ) · 使う、大使(たいし)"
-          },
-          "wk": null,
-          "kanji": { "name": "Use", "readings": ["シ"], "on": true, "kun": ["つか"], "level": 10 },
-          "pdc": { "name": "use", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "信",
@@ -1866,10 +1631,7 @@
           "jp": {
             "name": "信", "reading": "シン", "gloss": "to believe; trust, faith",
             "extra": "漢字「信」(シン) · 信じる(しんじる)、信用(しんよう)、自信(じしん) · 「手紙」の意は日本語にはない"
-          },
-          "wk": null,
-          "kanji": { "name": "Believe", "readings": ["シン"], "on": true, "level": 15 },
-          "pdc": { "name": "letter", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "億",
@@ -1886,9 +1648,7 @@
           "jp": {
             "name": "億", "reading": "オク", "gloss": "hundred million",
             "extra": "漢字「億」(オク) · 一億、億万長者"
-          },
-          "wk": null,
-          "kanji": { "name": "Hundred Million", "readings": ["オク"], "on": true, "level": 13 }
+          }
         },
         {
           "glyph": "元",
@@ -1904,9 +1664,7 @@
           "jp": {
             "name": "元", "reading": "もと", "gloss": "origin; beginning; source",
             "extra": "漢字「元」(もと · ゲン・ガン) · 元気(げんき)、元日(がんじつ)、地元(じもと)"
-          },
-          "wk": { "name": "Origin", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Origin", "readings": ["ゲン", "ガン"], "on": true, "kun": ["もと"], "level": 4 }
+          }
         },
         {
           "glyph": "全",
@@ -1922,10 +1680,7 @@
           "jp": {
             "name": "全", "reading": "ゼン", "gloss": "whole; all",
             "extra": "漢字「全」(まった-く · ゼン) · 全部(ぜんぶ)、安全(あんぜん)、全然(ぜんぜん)"
-          },
-          "wk": null,
-          "kanji": { "name": "All", "readings": ["ゼン"], "on": true, "kun": ["すべ", "まった"], "level": 6 },
-          "pdc": { "name": "whole", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "公",
@@ -1941,10 +1696,7 @@
           "jp": {
             "name": "公", "reading": "コウ", "gloss": "public; official",
             "extra": "漢字「公」(コウ · おおやけ) · 公園(こうえん)、公開(こうかい)、公平(こうへい)"
-          },
-          "wk": { "name": "Public", "level": 14, "kind": "meaning" },
-          "kanji": { "name": "Public", "readings": ["コウ", "ク"], "on": true, "kun": ["おおやけ"], "level": 10 },
-          "pdc": { "name": "public", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "内",
@@ -1961,10 +1713,7 @@
           "jp": {
             "name": "内", "reading": "うち", "gloss": "inside; within",
             "extra": "漢字「内」(うち · ナイ・ダイ) · 内(うち)、内側(うちがわ)、国内(こくない) · 旧字: 內"
-          },
-          "wk": { "name": "Inside", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Inside", "readings": ["ナイ"], "on": true, "kun": ["うち"], "level": 4 },
-          "pdc": { "name": "inside", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "写",
@@ -1981,9 +1730,7 @@
           "jp": {
             "name": "写", "reading": "うつす", "gloss": "to copy; to photograph",
             "extra": "漢字「写」(うつ.す · シャ) · 写真(しゃしん)、写す(うつす)、描写(びょうしゃ) · 旧字体「寫」 · 中国語では「書く」の意"
-          },
-          "wk": null,
-          "kanji": { "name": "Copy", "readings": ["シャ"], "on": true, "kun": ["うつ"], "level": 4 }
+          }
         },
         {
           "glyph": "军",
@@ -2000,9 +1747,7 @@
           "jp": {
             "name": "軍", "reading": "グン", "gloss": "army",
             "extra": "漢字「軍」(グン) · 軍隊(ぐんたい)、軍人(ぐんじん)、空軍(くうぐん)"
-          },
-          "wk": null,
-          "pdc": { "name": "army", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "冬",
@@ -2018,9 +1763,7 @@
           "jp": {
             "name": "冬", "reading": "ふゆ", "gloss": "winter",
             "extra": "漢字「冬」(ふゆ · トウ) · 冬(ふゆ)、冬眠(とうみん) · 下は「冫」(こおり)"
-          },
-          "wk": null,
-          "kanji": { "name": "Winter", "readings": ["トウ"], "on": true, "kun": ["ふゆ"], "level": 3 }
+          }
         },
         {
           "glyph": "分",
@@ -2040,10 +1783,7 @@
             "name": "分", "reading": "わける", "gloss": "to divide; part; minute",
             "extra": "漢字「分」(わ-ける · ブン・フン・ブ) · 分ける、半分(はんぶん)、五分(ごふん)",
             "appearsIn": { "char": "粉", "reading": "コ", "gloss": "powder; flour" }
-          },
-          "wk": { "name": "Part", "level": 14, "kind": "meaning" },
-          "kanji": { "name": "Part", "readings": ["ブン", "フン", "ブ"], "on": true, "kun": ["わ"], "level": 3 },
-          "pdc": { "name": "divide", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "切",
@@ -2059,9 +1799,7 @@
           "jp": {
             "name": "切", "reading": "きる", "gloss": "to cut",
             "extra": "漢字「切」(き-る · セツ・サイ) · 切る、大切(たいせつ)、切手(きって)"
-          },
-          "wk": null,
-          "kanji": { "name": "Cut", "readings": ["セツ"], "on": true, "kun": ["き"], "level": 3 }
+          }
         },
         {
           "glyph": "利",
@@ -2077,10 +1815,7 @@
           "jp": {
             "name": "利", "reading": "リ", "gloss": "profit; advantage",
             "extra": "漢字「利」(き-く · リ) · 利益(りえき)、便利(べんり)、利用(りよう)"
-          },
-          "wk": null,
-          "kanji": { "name": "Profit", "readings": ["リ"], "on": true, "kun": ["き"], "level": 11 },
-          "pdc": { "name": "sharp", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "制",
@@ -2096,10 +1831,7 @@
           "jp": {
             "name": "制", "reading": "セイ", "gloss": "system; control",
             "extra": "漢字「制」(セイ) · 制度(せいど)、制服(せいふく)、規制(きせい)"
-          },
-          "wk": { "name": "Control", "level": 24, "kind": "meaning" },
-          "kanji": { "name": "Control", "readings": ["セイ"], "on": true, "level": 21 },
-          "pdc": { "name": "manufacture", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "加",
@@ -2115,10 +1847,7 @@
           "jp": {
             "name": "加", "reading": "くわえる", "gloss": "add",
             "extra": "漢字「加」(くわ-える · カ) · 加える、追加(ついか)、加藤(かとう)"
-          },
-          "wk": null,
-          "kanji": { "name": "Add", "readings": ["カ"], "on": true, "kun": ["くわ"], "level": 19 },
-          "pdc": { "name": "add", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "动",
@@ -2135,9 +1864,7 @@
           "jp": {
             "name": "動", "reading": "ドウ", "gloss": "move; motion",
             "extra": "漢字「動」(ドウ · うご.く) · 動く(うごく)、動物(どうぶつ)、運動(うんどう) · 中文簡体作「动」"
-          },
-          "wk": null,
-          "pdc": { "name": "move", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "匕",
@@ -2153,10 +1880,7 @@
           "jp": {
             "name": "匕", "reading": "ヒ", "gloss": "spoon; dagger",
             "extra": "漢字「匕」(ヒ · さじ) · 匕首(あいくち・ひしゅ) · 部首名「さじのひ」"
-          },
-          "wk": { "name": "Spoon", "level": 3, "kind": "mnemonic" },
-          "pd": { "name": "spoon", "level": 2, "kind": "meaning" },
-          "pdc": { "name": "spoon", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "化",
@@ -2173,10 +1897,7 @@
           "jp": {
             "name": "化", "reading": "ばける", "gloss": "change; transform",
             "extra": "漢字「化」(ば・ける · カ・ケ) · 化ける(ばける)、文化(ぶんか)、変化(へんか)"
-          },
-          "wk": { "name": "Change", "level": 6, "kind": "meaning" },
-          "kanji": { "name": "Change", "readings": ["カ", "ケ"], "on": true, "kun": ["ば"], "level": 6 },
-          "pdc": { "name": "change", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "北",
@@ -2192,9 +1913,7 @@
           "jp": {
             "name": "北", "reading": "きた", "gloss": "north",
             "extra": "漢字「北」(きた · ホク) · 北(きた)、東北(とうほく)、北海道(ほっかいどう)"
-          },
-          "wk": { "name": "North", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "North", "readings": ["ホク"], "on": true, "kun": ["きた"], "level": 3 }
+          }
         },
         {
           "glyph": "午",
@@ -2210,9 +1929,7 @@
           "jp": {
             "name": "午", "reading": "ご", "gloss": "noon",
             "extra": "漢字「午」(ゴ) · 午前、午後、正午"
-          },
-          "wk": { "name": "Noon", "level": 18, "kind": "meaning" },
-          "kanji": { "name": "Noon", "readings": ["ゴ"], "on": true, "level": 3 }
+          }
         },
         {
           "glyph": "半",
@@ -2228,9 +1945,7 @@
           "jp": {
             "name": "半", "reading": "ハン", "gloss": "half",
             "extra": "漢字「半」(ハン · なか-ば) · 半分(はんぶん)、半日(はんにち)"
-          },
-          "wk": { "name": "Half", "level": 21, "kind": "meaning" },
-          "kanji": { "name": "Half", "readings": ["ハン"], "on": true, "kun": ["なか"], "level": 3 }
+          }
         },
         {
           "glyph": "去",
@@ -2246,10 +1961,7 @@
           "jp": {
             "name": "去", "reading": "キョ", "gloss": "leave; past",
             "extra": "漢字「去」(キョ・コ · さ.る) · 去年(きょねん)、過去(かこ)、去る(さる)"
-          },
-          "wk": { "name": "Past", "level": 15, "kind": "meaning" },
-          "kanji": { "name": "Past", "readings": ["キョ", "コ"], "on": true, "kun": ["さ"], "level": 4 },
-          "pdc": { "name": "go", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "又",
@@ -2265,11 +1977,7 @@
           "jp": {
             "name": "又", "reading": "また", "gloss": "again; also",
             "extra": "漢字「又」(ユウ · また) · 又(また)、又は(または) · 現代では「また」と仮名書きが多い"
-          },
-          "wk": { "name": "Stool", "level": 3, "kind": "mnemonic" },
-          "kanji": { "name": "Again", "readings": ["また"], "on": false, "level": 51 },
-          "pd": { "name": "again", "level": 4, "kind": "meaning" },
-          "pdc": { "name": "again", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "及",
@@ -2286,10 +1994,7 @@
           "jp": {
             "name": "及", "reading": "およぶ", "gloss": "to reach; to extend to",
             "extra": "漢字「及」(およ-ぶ · キュウ) · 及ぶ(およぶ)、普及(ふきゅう)"
-          },
-          "wk": { "name": "Escalator", "level": 11, "kind": "mnemonic" },
-          "kanji": { "name": "Reach", "readings": ["キュウ"], "on": true, "kun": ["およ"], "level": 36 },
-          "pdc": { "name": "and", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "友",
@@ -2305,9 +2010,7 @@
           "jp": {
             "name": "友", "reading": "ゆう", "gloss": "friend",
             "extra": "漢字「友」(とも · ユウ) · 友人(ゆうじん)、友達(ともだち) · まず音読み「ユウ」で導入"
-          },
-          "wk": { "name": "Friend", "level": 25, "kind": "meaning" },
-          "kanji": { "name": "Friend", "readings": ["ユウ"], "on": true, "kun": ["とも"], "level": 3 }
+          }
         },
         {
           "glyph": "发",
@@ -2324,9 +2027,7 @@
           "jp": {
             "name": "発", "reading": "ハツ", "gloss": "discharge; departure; emit",
             "extra": "漢字「発」(ハツ・ホツ) · 出発(しゅっぱつ)、発見(はっけん)、発音(はつおん) · 中文簡体作「发」（「髪」も「发」）"
-          },
-          "wk": null,
-          "pdc": { "name": "send", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "取",
@@ -2342,9 +2043,7 @@
           "jp": {
             "name": "取", "reading": "シュ", "gloss": "take",
             "extra": "漢字「取」(シュ · と.る) · 取る(とる)、取材(しゅざい)、受け取る(うけとる)"
-          },
-          "wk": null,
-          "kanji": { "name": "Take", "readings": ["シュ"], "on": true, "kun": ["と"], "level": 6 }
+          }
         },
         {
           "glyph": "古",
@@ -2360,9 +2059,7 @@
           "jp": {
             "name": "古", "reading": "ふる", "gloss": "old",
             "extra": "漢字「古」(ふる·い · コ) · 古い、中古、古典"
-          },
-          "wk": { "name": "Old", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Old", "readings": ["コ"], "on": true, "kun": ["ふる"], "level": 3 }
+          }
         },
         {
           "glyph": "只",
@@ -2378,8 +2075,7 @@
           "jp": {
             "name": "只", "reading": "ただ", "gloss": "only; mere; free of charge",
             "extra": "漢字「只」(ただ) · 只今(ただいま)、只者(ただもの)"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "可",
@@ -2396,9 +2092,7 @@
           "jp": {
             "name": "可", "reading": "カ", "gloss": "possible; acceptable; can",
             "extra": "漢字「可」(カ) · 可能(かのう)、許可(きょか)、可決(かけつ)"
-          },
-          "wk": { "name": "Lip Ring", "level": 5, "kind": "mnemonic" },
-          "kanji": { "name": "Possible", "readings": ["カ"], "on": true, "level": 18 }
+          }
         },
         {
           "glyph": "台",
@@ -2414,9 +2108,7 @@
           "jp": {
             "name": "台", "reading": "だい", "gloss": "machine; stand; counter for machines/vehicles",
             "extra": "漢字「台」(ダイ・タイ) · 一台(いちだい)、台所(だいどころ)、舞台(ぶたい)"
-          },
-          "wk": { "name": "Machine", "level": 9, "kind": "meaning" },
-          "kanji": { "name": "Machine", "readings": ["ダイ", "タイ"], "on": true, "level": 3 }
+          }
         },
         {
           "glyph": "号",
@@ -2433,9 +2125,7 @@
           "jp": {
             "name": "号", "reading": "ゴウ", "gloss": "number; issue; sign",
             "extra": "漢字「号」(ゴウ) · 番号(ばんごう)、記号(きごう)、信号(しんごう) · 旧字: 號"
-          },
-          "wk": null,
-          "kanji": { "name": "Number", "readings": ["ゴウ"], "on": true, "level": 4 }
+          }
         },
         {
           "glyph": "各",
@@ -2452,10 +2142,7 @@
           "jp": {
             "name": "各", "reading": "おのおの", "gloss": "each; every",
             "extra": "漢字「各」(おのおの · カク) · 各々(おのおの)、各国(かっこく)"
-          },
-          "wk": { "name": "Kiss", "level": 10, "kind": "mnemonic" },
-          "kanji": { "name": "Each", "readings": ["カク"], "on": true, "kun": ["おの"], "level": 22 },
-          "pdc": { "name": "each", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "同",
@@ -2471,10 +2158,7 @@
           "jp": {
             "name": "同", "reading": "ドウ", "gloss": "same",
             "extra": "漢字「同」(ドウ · おな.じ) · 同じ(おなじ)、同時(どうじ)、同意(どうい)"
-          },
-          "wk": { "name": "Same", "level": 32, "kind": "meaning" },
-          "kanji": { "name": "Same", "readings": ["ドウ"], "on": true, "kun": ["おな"], "level": 5 },
-          "pdc": { "name": "same", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "名",
@@ -2491,10 +2175,7 @@
           "jp": {
             "name": "名", "reading": "な", "gloss": "name; fame",
             "extra": "漢字「名」(な · メイ・ミョウ) · 名前(なまえ)、有名(ゆうめい)、名字(みょうじ)"
-          },
-          "wk": { "name": "Name", "level": 50, "kind": "meaning" },
-          "kanji": { "name": "Name", "readings": ["メイ", "ミョウ"], "on": true, "kun": ["な"], "level": 4 },
-          "pdc": { "name": "name", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "后",
@@ -2511,9 +2192,7 @@
           "jp": {
             "name": "後", "reading": "ゴ", "gloss": "behind; after; back",
             "extra": "漢字「後」(ゴ・コウ · のち・うし-ろ・あと) · 午後(ごご)、後ろ · 中文簡体作「后」· 別字「后」(コウ = きさき, queen)"
-          },
-          "wk": null,
-          "kanji": { "name": "Empress", "readings": ["コウ", "ゴ"], "on": true, "kun": ["きさき"], "level": 50 }
+          }
         },
         {
           "glyph": "员",
@@ -2530,9 +2209,7 @@
           "jp": {
             "name": "員", "reading": "イン", "gloss": "member; employee",
             "extra": "漢字「員」(イン) · 会員(かいいん)、社員(しゃいん)、店員(てんいん)"
-          },
-          "wk": null,
-          "pdc": { "name": "employee", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "和",
@@ -2548,10 +2225,7 @@
           "jp": {
             "name": "和", "reading": "わ", "gloss": "harmony; Japanese-style",
             "extra": "漢字「和」(やわ-らぐ · ワ・オ) · 平和(へいわ)、和食(わしょく)、和やか(なごやか)"
-          },
-          "wk": null,
-          "kanji": { "name": "Peace", "readings": ["ワ", "オ"], "on": true, "kun": ["なご", "やわ"], "level": 9 },
-          "pdc": { "name": "and", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "回",
@@ -2567,10 +2241,7 @@
           "jp": {
             "name": "回", "reading": "まわる", "gloss": "to turn; times (counter)",
             "extra": "漢字「回」(まわ-る · カイ・エ) · 回る、一回、今回"
-          },
-          "wk": { "name": "Times", "level": 49, "kind": "meaning" },
-          "kanji": { "name": "Times", "readings": ["カイ"], "on": true, "kun": ["まわ"], "level": 5 },
-          "pdc": { "name": "return", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "因",
@@ -2584,9 +2255,7 @@
           },
           "jp": {
             "name": "因", "reading": "", "gloss": "cause; factor"
-          },
-          "wk": null,
-          "kanji": { "name": "Cause", "readings": ["イン"], "on": true, "kun": ["よ"], "level": 17 }
+          }
         },
         {
           "glyph": "在",
@@ -2602,10 +2271,7 @@
           "jp": {
             "name": "在", "reading": "ザイ", "gloss": "existence; presence",
             "extra": "漢字「在」(ザイ · あ-る) · 存在(そんざい)、現在(げんざい)"
-          },
-          "wk": null,
-          "kanji": { "name": "Exist", "readings": ["ザイ"], "on": true, "level": 20 },
-          "pdc": { "name": "exist", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "地",
@@ -2621,10 +2287,7 @@
           "jp": {
             "name": "地", "reading": "チ", "gloss": "ground; earth",
             "extra": "漢字「地」(チ · ジ) · 地面(じめん)、土地(とち)"
-          },
-          "wk": null,
-          "kanji": { "name": "Earth", "readings": ["チ", "ジ"], "on": true, "level": 6 },
-          "pdc": { "name": "land", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "处",
@@ -2641,9 +2304,7 @@
           "jp": {
             "name": "処", "reading": "ショ", "gloss": "dispose; deal with; place",
             "extra": "漢字「処」(ショ) · 処理(しょり)、対処(たいしょ) · 中文簡体作「处」"
-          },
-          "wk": null,
-          "pdc": { "name": "bureau", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "外",
@@ -2659,10 +2320,7 @@
           "jp": {
             "name": "外", "reading": "そと", "gloss": "outside",
             "extra": "漢字「外」(そと・ほか · ガイ・ゲ) · 外(そと)、外国(がいこく)、以外(いがい)"
-          },
-          "wk": null,
-          "kanji": { "name": "Outside", "readings": ["ガイ", "ゲ"], "on": true, "kun": ["そと", "はず", "ほか", "と"], "level": 3 },
-          "pdc": { "name": "outside", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "多",
@@ -2678,10 +2336,7 @@
           "jp": {
             "name": "多", "reading": "おおい", "gloss": "many; much",
             "extra": "漢字「多」(おお-い · タ) · 多い(おおい)、多分(たぶん)、多数(たすう)"
-          },
-          "wk": null,
-          "kanji": { "name": "Many", "readings": ["タ"], "on": true, "kun": ["おお"], "level": 5 },
-          "pdc": { "name": "many", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "太",
@@ -2697,10 +2352,7 @@
           "jp": {
             "name": "太", "reading": "ふとい", "gloss": "thick; plump",
             "extra": "漢字「太」(ふと-い · タイ・タ) · 太い、太陽(たいよう)、丸太(まるた)"
-          },
-          "wk": { "name": "Fat", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Fat", "readings": ["タイ", "タ"], "on": true, "kun": ["ふと"], "level": 3 },
-          "pdc": { "name": "fat", "kind": "mnemonic", "level": 2 }
+          }
         },
         {
           "glyph": "央",
@@ -2716,9 +2368,7 @@
           "jp": {
             "name": "央", "reading": "オウ", "gloss": "centre; central",
             "extra": "漢字「央」(オウ) · 中央(ちゅうおう)"
-          },
-          "wk": { "name": "Center", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Center", "readings": ["オウ"], "on": true, "level": 4 }
+          }
         },
         {
           "glyph": "头",
@@ -2735,9 +2385,7 @@
           "jp": {
             "name": "頭", "reading": "あたま", "gloss": "head",
             "extra": "漢字「頭」(あたま · かしら · トウ・ズ) · 頭痛(ずつう)、先頭(せんとう) · 中文簡体作「头」"
-          },
-          "wk": null,
-          "pdc": { "name": "head", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "她",
@@ -2752,9 +2400,7 @@
           "jp": {
             "name": "她", "reading": "", "gloss": "she (modern Chinese; not a Japanese kanji)",
             "extra": "日本語では用いない（中国語の新造字）"
-          },
-          "wk": null,
-          "pdc": { "name": "she", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "好",
@@ -2770,10 +2416,7 @@
           "jp": {
             "name": "好", "reading": "このむ", "gloss": "like; favorable",
             "extra": "漢字「好」(この-む · す-く · コウ) · 好む、好き、好意(こうい)"
-          },
-          "wk": null,
-          "kanji": { "name": "Like", "readings": ["コウ"], "on": true, "kun": ["す", "この"], "level": 11 },
-          "pdc": { "name": "good", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "如",
@@ -2790,9 +2433,7 @@
           "jp": {
             "name": "如", "reading": "ジョ", "gloss": "like; as if",
             "extra": "漢字「如」(ジョ・ニョ · ごと-し) · 如実(にょじつ)、欠如(けつじょ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Likeness", "readings": ["ジョ"], "on": true, "kun": ["ごと"], "level": 47 }
+          }
         },
         {
           "glyph": "它",
@@ -2808,9 +2449,7 @@
           "jp": {
             "name": "它", "reading": "タ", "gloss": "other (rare; Chinese 'it')",
             "extra": "漢字「它」(タ · ほか) · 日本語ではほぼ使わない · 中国語「它」= it"
-          },
-          "wk": null,
-          "pdc": { "name": "it", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "实",
@@ -2827,9 +2466,7 @@
           "jp": {
             "name": "実", "reading": "み", "gloss": "fruit; reality; truth",
             "extra": "漢字「実」(み · みの-る · ジツ) · 実る、事実(じじつ)、果実(かじつ) · 中文簡体作「实」"
-          },
-          "wk": null,
-          "pdc": { "name": "real", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "家",
@@ -2846,10 +2483,7 @@
           "jp": {
             "name": "家", "reading": "いえ", "gloss": "house; home; family",
             "extra": "漢字「家」(いえ · や · カ・ケ) · 家(いえ)、家族(かぞく)、作家(さっか)"
-          },
-          "wk": { "name": "House", "level": 6, "kind": "meaning" },
-          "kanji": { "name": "House", "readings": ["カ", "ケ"], "on": true, "kun": ["いえ", "や", "うち"], "level": 6 },
-          "pdc": { "name": "home", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "寸",
@@ -2865,9 +2499,7 @@
           "jp": {
             "name": "寸", "reading": "すん", "gloss": "inch; a little",
             "extra": "漢字「寸」(スン) · 一寸(いっすん)、寸法(すんぽう) · 部首「寸」(すん)"
-          },
-          "wk": { "name": "Measurement", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Measurement", "readings": ["スン"], "on": true, "level": 44 }
+          }
         },
         {
           "glyph": "少",
@@ -2883,9 +2515,7 @@
           "jp": {
             "name": "少", "reading": "すくない", "gloss": "few",
             "extra": "漢字「少」(すく-ない · すこ-し · ショウ) · 少ない、少し、少年(しょうねん)"
-          },
-          "wk": { "name": "Few", "level": 11, "kind": "meaning" },
-          "kanji": { "name": "Few", "readings": ["ショウ"], "on": true, "kun": ["すこ", "すく"], "level": 3 }
+          }
         },
         {
           "glyph": "己",
@@ -2905,9 +2535,7 @@
             "name": "己", "reading": "おのれ", "gloss": "oneself; self",
             "extra": "漢字「己」(おのれ · コ・キ) · 自己、知己 · 上の筆画が開く（已 は半開き、巳 は閉じる）",
             "appearsIn": { "char": "記", "reading": "キ", "gloss": "to record; note" }
-          },
-          "wk": { "name": "Oneself", "level": 7, "kind": "meaning" },
-          "kanji": { "name": "Oneself", "readings": ["コ", "キ"], "on": true, "kun": ["おのれ"], "level": 35 }
+          }
         },
         {
           "glyph": "已",
@@ -2923,8 +2551,7 @@
           "jp": {
             "name": "已", "reading": "すでに", "gloss": "already",
             "extra": "漢字「已」(すでに · イ) · 現代日本語ではまれ（已に・已む）· 上の筆画が半開き（己 は開く、巳 は閉じる）"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "巳",
@@ -2944,8 +2571,7 @@
             "name": "巳", "reading": "み", "gloss": "the 6th earthly branch (snake)",
             "extra": "漢字「巳」(み · シ) · 十二支の六番目「巳（へび）」· 上の筆画が閉じる（己 は開く、已 は半開き）",
             "appearsIn": { "char": "包", "reading": "ホウ", "gloss": "to wrap" }
-          },
-          "wk": { "name": "Snake", "level": 8, "kind": "mnemonic" }
+          }
         },
         {
           "glyph": "市",
@@ -2961,9 +2587,7 @@
           "jp": {
             "name": "市", "reading": "シ", "gloss": "city",
             "extra": "漢字「市」(シ · いち) · 都市(とし)、市場(いちば)、市長(しちょう)"
-          },
-          "wk": { "name": "City", "level": 6, "kind": "meaning" },
-          "kanji": { "name": "City", "readings": ["シ"], "on": true, "kun": ["いち"], "level": 3 }
+          }
         },
         {
           "glyph": "年",
@@ -2979,10 +2603,7 @@
           "jp": {
             "name": "年", "reading": "とし", "gloss": "year",
             "extra": "漢字「年」(とし · ネン) · 今年(ことし)、一年(いちねん)"
-          },
-          "wk": null,
-          "kanji": { "name": "Year", "readings": ["ネン"], "on": true, "kun": ["とし"], "level": 4 },
-          "pdc": { "name": "year", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "広",
@@ -2999,9 +2620,7 @@
           "jp": {
             "name": "広", "reading": "ひろい", "gloss": "wide; spacious",
             "extra": "漢字「広」(ひろ-い · コウ) · 広い、広場(ひろば)、広告(こうこく) · 旧字「廣」"
-          },
-          "wk": { "name": "Wide", "level": 33, "kind": "meaning" },
-          "kanji": { "name": "Wide", "readings": ["コウ"], "on": true, "kun": ["ひろ"], "level": 3 }
+          }
         },
         {
           "glyph": "廿",
@@ -3017,8 +2636,7 @@
           "jp": {
             "name": "廿", "reading": "ニジュウ", "gloss": "twenty",
             "extra": "漢字「廿」(ジュウ · にじゅう) · 十 を二つ合わせた形 · 世・革 の上部"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "引",
@@ -3034,9 +2652,7 @@
           "jp": {
             "name": "引", "reading": "ひ", "gloss": "pull; draw",
             "extra": "漢字「引」(ひ・く · イン) · 引く、引力、字引"
-          },
-          "wk": null,
-          "kanji": { "name": "Pull", "readings": ["イン"], "on": true, "kun": ["ひ"], "level": 3 }
+          }
         },
         {
           "glyph": "当",
@@ -3053,9 +2669,7 @@
           "jp": {
             "name": "当", "reading": "あたる", "gloss": "to hit; to be apt",
             "extra": "漢字「当」(あ-たる · トウ) · 当たる、本当(ほんとう)、当日(とうじつ) · 旧字「當」"
-          },
-          "wk": null,
-          "kanji": { "name": "Correct", "readings": ["トウ"], "on": true, "kun": ["あ"], "level": 5 }
+          }
         },
         {
           "glyph": "很",
@@ -3070,9 +2684,7 @@
           "jp": {
             "name": "很", "reading": "", "gloss": "very (modern Chinese; not a Japanese kanji)",
             "extra": "中国語の程度副詞 · 日本語では「とても」「非常に」に当たる"
-          },
-          "wk": null,
-          "pdc": { "name": "very", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "心",
@@ -3087,11 +2699,7 @@
           },
           "jp": {
             "name": "心", "reading": "こころ", "gloss": "heart"
-          },
-          "wk": { "name": "Heart", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Heart", "readings": ["シン"], "on": true, "kun": ["こころ"], "level": 3 },
-          "pd": { "name": "heart", "level": 4, "kind": "meaning" },
-          "pdc": { "name": "heart", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "想",
@@ -3107,10 +2715,7 @@
           "jp": {
             "name": "想", "reading": "ソウ", "gloss": "idea; thought; imagine",
             "extra": "漢字「想」(ソウ・ソ) · 想像(そうぞう)、感想(かんそう)、予想(よそう)"
-          },
-          "wk": null,
-          "kanji": { "name": "Imagine", "readings": ["ソウ", "ソ"], "on": true, "kun": ["おも"], "level": 13 },
-          "pdc": { "name": "think", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "戶",
@@ -3127,9 +2732,7 @@
           "jp": {
             "name": "戸", "reading": "と", "gloss": "door",
             "extra": "漢字「戸」(と · コ) · 戸(と)、戸口(とぐち)、雨戸(あまど) · 新字体（旧字体 戶）"
-          },
-          "wk": { "name": "Door", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Door", "readings": ["コ"], "on": true, "kun": ["と"], "level": 3 }
+          }
         },
         {
           "glyph": "打",
@@ -3145,9 +2748,7 @@
           "jp": {
             "name": "打", "reading": "うつ", "gloss": "to hit; to strike",
             "extra": "漢字「打」(う-つ · ダ) · 打つ(うつ)、打者(だしゃ)、打楽器(だがっき)"
-          },
-          "wk": null,
-          "kanji": { "name": "Hit", "readings": ["ダ"], "on": true, "kun": ["う", "ぶ"], "level": 4 }
+          }
         },
         {
           "glyph": "支",
@@ -3163,9 +2764,7 @@
           "jp": {
             "name": "支", "reading": "シ", "gloss": "branch; support",
             "extra": "漢字「支」(シ · ささ-える) · 支える(ささえる)、支店(してん)、支度(したく) · 部首「しにょう」"
-          },
-          "wk": { "name": "Branch", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Support", "readings": ["シ"], "on": true, "kun": ["ささ"], "level": 8 }
+          }
         },
         {
           "glyph": "政",
@@ -3181,10 +2780,7 @@
           "jp": {
             "name": "政", "reading": "セイ", "gloss": "government; politics",
             "extra": "漢字「政」(セイ・ショウ · まつりごと) · 政治(せいじ)、政府(せいふ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Politics", "readings": ["セイ"], "on": true, "level": 16 },
-          "pdc": { "name": "government", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "教",
@@ -3200,10 +2796,7 @@
           "jp": {
             "name": "教", "reading": "キョウ", "gloss": "teach; religion",
             "extra": "漢字「教」(キョウ · おし-える) · 教える(おしえる)、教室(きょうしつ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Teach", "readings": ["キョウ"], "on": true, "kun": ["おし", "おそ"], "level": 7 },
-          "pdc": { "name": "teach", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "文",
@@ -3219,11 +2812,7 @@
           "jp": {
             "name": "文", "reading": "ブン", "gloss": "writing; sentence; text",
             "extra": "漢字「文」(ブン・モン · ふみ) · 文章、作文、注文"
-          },
-          "wk": { "name": "Writing", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Writing", "readings": ["ブン", "モン"], "on": true, "kun": ["ふみ"], "level": 2 },
-          "pd": { "name": "script", "level": 4, "kind": "meaning" },
-          "pdc": { "name": "culture", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "方",
@@ -3238,9 +2827,7 @@
           },
           "jp": {
             "name": "方", "reading": "ホウ", "gloss": "direction; way; person (polite)"
-          },
-          "wk": { "name": "Direction", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Direction", "readings": ["ホウ"], "on": true, "kun": ["かた"], "level": 3 }
+          }
         },
         {
           "glyph": "早",
@@ -3257,9 +2844,7 @@
           "jp": {
             "name": "早", "reading": "はやい", "gloss": "early; fast",
             "extra": "漢字「早」(はや・い · ソウ・サ) · 早い(はやい)、早朝(そうちょう)、早速(さっそく)"
-          },
-          "wk": { "name": "Early", "level": 12, "kind": "meaning" },
-          "kanji": { "name": "Early", "readings": ["ソウ"], "on": true, "kun": ["はや", "さ"], "level": 4 }
+          }
         },
         {
           "glyph": "明",
@@ -3275,10 +2860,7 @@
           "jp": {
             "name": "明", "reading": "あかるい", "gloss": "bright",
             "extra": "漢字「明」(あか-るい · メイ・ミョウ) · 明るい、明日(あした)、説明(せつめい)"
-          },
-          "wk": { "name": "Bright", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Bright", "readings": ["メイ", "ミョウ"], "on": true, "kun": ["あ", "あか", "あき"], "level": 3 },
-          "pdc": { "name": "bright", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "最",
@@ -3294,10 +2876,7 @@
           "jp": {
             "name": "最", "reading": "サイ", "gloss": "most; utmost",
             "extra": "漢字「最」(サイ · もっと.も) · 最高(さいこう)、最近(さいきん)、最初(さいしょ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Most", "readings": ["サイ"], "on": true, "kun": ["もっと"], "level": 10 },
-          "pdc": { "name": "most", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "月",
@@ -3317,11 +2896,7 @@
             "name": "月", "reading": "つき", "gloss": "moon; month",
             "extra": "漢字「月」(つき · ゲツ・ガツ) · 月曜日、一月",
             "appearsIn": { "char": "明", "reading": "メイ", "gloss": "bright" }
-          },
-          "wk": { "name": "Moon", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Moon", "readings": ["ゲツ", "ガツ"], "on": true, "kun": ["つき"], "level": 2 },
-          "pd": { "name": "moon", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "month", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "有",
@@ -3337,10 +2912,7 @@
           "jp": {
             "name": "有", "reading": "ある", "gloss": "to exist; to have",
             "extra": "漢字「有」(あ-る · ユウ・ウ) · 有る、有名(ゆうめい)"
-          },
-          "wk": { "name": "Have", "level": 38, "kind": "meaning" },
-          "kanji": { "name": "Have", "readings": ["ユウ", "ウ"], "on": true, "kun": ["あ"], "level": 6 },
-          "pdc": { "name": "have", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "村",
@@ -3356,9 +2928,7 @@
           "jp": {
             "name": "村", "reading": "むら", "gloss": "village",
             "extra": "漢字「村」(むら · ソン) · 村人(むらびと)、農村(のうそん)、村長(そんちょう)"
-          },
-          "wk": null,
-          "kanji": { "name": "Village", "readings": ["ソン"], "on": true, "kun": ["むら"], "level": 4 }
+          }
         },
         {
           "glyph": "条",
@@ -3375,10 +2945,7 @@
           "jp": {
             "name": "条", "reading": "ジョウ", "gloss": "article; clause; stripe",
             "extra": "漢字「条」(ジョウ) · 条件(じょうけん)、第一条(だいいちじょう) · 旧字「條」"
-          },
-          "wk": null,
-          "kanji": { "name": "Clause", "readings": ["ジョウ"], "on": true, "level": 21 },
-          "pdc": { "name": "strip", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "果",
@@ -3398,10 +2965,7 @@
             "name": "果", "reading": "はたす", "gloss": "to fulfill; fruit",
             "extra": "漢字「果」(は-たす · カ) · 果物(くだもの)、結果(けっか)",
             "appearsIn": { "char": "課", "reading": "カ", "gloss": "section; lesson" }
-          },
-          "wk": { "name": "Fruit", "level": 13, "kind": "meaning" },
-          "kanji": { "name": "Fruit", "readings": ["カ"], "on": true, "kun": ["くだ", "は"], "level": 17 },
-          "pdc": { "name": "fruit", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "样",
@@ -3418,9 +2982,7 @@
           "jp": {
             "name": "様", "reading": "さま", "gloss": "appearance; manner; Mr./Ms.",
             "extra": "漢字「様」(さま · ヨウ) · 様子(ようす)、模様(もよう)、皆様 · 中文簡体作「样」"
-          },
-          "wk": null,
-          "pdc": { "name": "way", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "次",
@@ -3437,10 +2999,7 @@
           "jp": {
             "name": "次", "reading": "つぎ", "gloss": "next; order",
             "extra": "漢字「次」(つぎ · ジ・シ) · 次(つぎ)、次回(じかい)、目次(もくじ)"
-          },
-          "wk": { "name": "Next", "level": 21, "kind": "meaning" },
-          "kanji": { "name": "Next", "readings": ["ジ", "シ"], "on": true, "kun": ["つぎ", "つ"], "level": 8 },
-          "pdc": { "name": "next", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "正",
@@ -3460,10 +3019,7 @@
             "name": "正", "reading": "セイ", "gloss": "correct",
             "extra": "漢字「正」(セイ・ショウ · ただ-しい・まさ) · 正しい・正月(しょうがつ)",
             "appearsIn": { "char": "政", "reading": "セイ", "gloss": "politics; government" }
-          },
-          "wk": { "name": "Correct", "level": 9, "kind": "meaning" },
-          "kanji": { "name": "Correct", "readings": ["セイ", "ショウ"], "on": true, "kun": ["ただ", "まさ"], "level": 2 },
-          "pdc": { "name": "straight", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "此",
@@ -3479,9 +3035,7 @@
           "jp": {
             "name": "此", "reading": "シ", "gloss": "this; here",
             "extra": "漢字「此」(シ · これ・この・ここ) · 此処(ここ)、彼此(ひし) · 常用外、ふつうは仮名書き"
-          },
-          "wk": null,
-          "pdc": { "name": "this", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "母",
@@ -3501,11 +3055,7 @@
             "name": "母", "reading": "はは", "gloss": "mother",
             "extra": "漢字「母」(はは · ボ) · お母さん、母国",
             "appearsIn": { "char": "海", "reading": "うみ", "gloss": "sea" }
-          },
-          "wk": null,
-          "kanji": { "name": "Mother", "readings": ["ボ"], "on": true, "kun": ["はは", "かあ"], "level": 3 },
-          "pd": { "name": "mother", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "mother", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "毛",
@@ -3520,10 +3070,7 @@
           },
           "jp": {
             "name": "毛", "reading": "け", "gloss": "hair; fur"
-          },
-          "wk": { "name": "Fur", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Fur", "readings": ["モウ"], "on": true, "kun": ["け"], "level": 3 },
-          "pd": { "name": "fur", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "気",
@@ -3540,9 +3087,7 @@
           "jp": {
             "name": "気", "reading": "キ", "gloss": "spirit; energy; mood",
             "extra": "漢字「気」(キ・ケ) · 元気(げんき)、天気(てんき)、気持ち(きもち) · 旧字「氣」"
-          },
-          "wk": null,
-          "kanji": { "name": "Energy", "readings": ["キ", "ケ"], "on": true, "level": 4 }
+          }
         },
         {
           "glyph": "氷",
@@ -3559,9 +3104,7 @@
           "jp": {
             "name": "氷", "reading": "こおり", "gloss": "ice",
             "extra": "漢字「氷」(こおり · ひ · ヒョウ) · 氷(こおり)、氷山(ひょうざん)、かき氷(かきごおり)"
-          },
-          "wk": null,
-          "kanji": { "name": "Ice", "readings": ["ヒョウ"], "on": true, "kun": ["こおり"], "level": 4 }
+          }
         },
         {
           "glyph": "然",
@@ -3577,10 +3120,7 @@
           "jp": {
             "name": "然", "reading": "ゼン", "gloss": "so; like that; natural (in 自然)",
             "extra": "漢字「然」(ゼン・ネン) · 自然(しぜん)、天然(てんねん)、全然(ぜんぜん)"
-          },
-          "wk": { "name": "Nature", "level": 24, "kind": "meaning" },
-          "kanji": { "name": "Nature", "readings": ["ゼン", "ネン"], "on": true, "kun": ["しか", "さ"], "level": 13 },
-          "pdc": { "name": "however", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "牛",
@@ -3600,10 +3140,7 @@
             "name": "牛", "reading": "うし", "gloss": "cow; ox; cattle",
             "extra": "漢字「牛」(うし · ギュウ) · 牛、牛肉 · 偏旁「うしへん 牜」",
             "appearsIn": { "char": "物", "reading": "ブツ", "gloss": "thing" }
-          },
-          "wk": { "name": "Cow", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Cow", "readings": ["ギュウ"], "on": true, "kun": ["うし"], "level": 3 },
-          "pd": { "name": "cow", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "玉",
@@ -3619,9 +3156,7 @@
           "jp": {
             "name": "玉", "reading": "ギョク", "gloss": "jade; ball",
             "extra": "漢字「玉」(ギョク · たま) · 玉(たま)、玉ねぎ、水玉"
-          },
-          "wk": null,
-          "kanji": { "name": "Ball", "readings": ["ギョク"], "on": true, "kun": ["たま"], "level": 2 }
+          }
         },
         {
           "glyph": "现",
@@ -3638,9 +3173,7 @@
           "jp": {
             "name": "現", "reading": "ゲン", "gloss": "appear; present",
             "extra": "漢字「現」(あらわ-れる · ゲン) · 現れる(あらわれる)、現在(げんざい)"
-          },
-          "wk": null,
-          "pdc": { "name": "appear", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "生",
@@ -3656,9 +3189,7 @@
           "jp": {
             "name": "生", "reading": "せい", "gloss": "life",
             "extra": "漢字「生」(い-きる · う-まれる · なま · セイ・ショウ) · 生活(せいかつ)、学生(がくせい)、生(なま)"
-          },
-          "wk": { "name": "Life", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Life", "readings": ["セイ", "ショウ"], "on": true, "kun": ["い", "なま", "う", "は", "き"], "level": 3 }
+          }
         },
         {
           "glyph": "用",
@@ -3674,9 +3205,7 @@
           "jp": {
             "name": "用", "reading": "よう", "gloss": "use",
             "extra": "漢字「用」(もち·いる · ヨウ) · 用いる、用事(ようじ)、使用"
-          },
-          "wk": { "name": "Task", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Task", "readings": ["ヨウ"], "on": true, "kun": ["もち"], "level": 3 }
+          }
         },
         {
           "glyph": "由",
@@ -3696,10 +3225,7 @@
             "name": "由", "reading": "ユウ", "gloss": "reason; cause",
             "extra": "漢字「由」(ユ・ユウ・ユイ · よし) · 理由(りゆう)、自由(じゆう)",
             "appearsIn": { "char": "油", "reading": "ユ", "gloss": "oil" }
-          },
-          "wk": { "name": "Reason", "level": 19, "kind": "meaning" },
-          "kanji": { "name": "Reason", "readings": ["ユウ", "ユ", "ユイ"], "on": true, "kun": ["よし", "よ"], "level": 7 },
-          "pdc": { "name": "from", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "申",
@@ -3716,9 +3242,7 @@
           "jp": {
             "name": "申", "reading": "シン", "gloss": "say humbly; report",
             "extra": "漢字「申」(シン · もう-す) · 申す(もうす)、申し込む(もうしこむ)、申請(しんせい)"
-          },
-          "wk": { "name": "Humble", "level": 11, "kind": "mnemonic" },
-          "kanji": { "name": "Say Humbly", "readings": ["シン"], "on": true, "kun": ["もう"], "level": 4 }
+          }
         },
         {
           "glyph": "男",
@@ -3734,9 +3258,7 @@
           "jp": {
             "name": "男", "reading": "おとこ", "gloss": "man; male",
             "extra": "漢字「男」(おとこ · ダン・ナン) · 男(おとこ)、男の子(おとこのこ)、長男(ちょうなん)"
-          },
-          "wk": { "name": "Man", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Man", "readings": ["ダン", "ナン"], "on": true, "kun": ["おとこ"], "level": 4 }
+          }
         },
         {
           "glyph": "町",
@@ -3752,9 +3274,7 @@
           "jp": {
             "name": "町", "reading": "まち", "gloss": "town; town block",
             "extra": "漢字「町」(まち · チョウ) · 下町(したまち)、町内(ちょうない) · 住所の単位（〜町）"
-          },
-          "wk": null,
-          "kanji": { "name": "Town", "readings": ["チョウ"], "on": true, "kun": ["まち"], "level": 4 }
+          }
         },
         {
           "glyph": "百",
@@ -3774,9 +3294,7 @@
             "name": "百", "reading": "ヒャク", "gloss": "hundred",
             "extra": "漢字「百」(ヒャク) · 百円、三百 · 音便: 三百(さんびゃく)・六百(ろっぴゃく)・八百(はっぴゃく)",
             "appearsIn": { "char": "宿", "reading": "やど", "gloss": "inn" }
-          },
-          "wk": { "name": "Hundred", "level": 13, "kind": "meaning" },
-          "kanji": { "name": "Hundred", "readings": ["ヒャク"], "on": true, "kun": ["もも"], "level": 4 }
+          }
         },
         {
           "glyph": "皿",
@@ -3792,10 +3310,7 @@
           "jp": {
             "name": "皿", "reading": "さら", "gloss": "plate; dish",
             "extra": "漢字「皿」(さら) · 皿(さら)、お皿(おさら)、灰皿(はいざら) · 部首「さら」"
-          },
-          "wk": { "name": "Plate", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Plate", "readings": ["さら"], "on": false, "level": 4 },
-          "pd": { "name": "dish", "level": 4, "kind": "meaning" }
+          }
         },
         {
           "glyph": "目",
@@ -3811,11 +3326,7 @@
           "jp": {
             "name": "目", "reading": "め", "gloss": "eye",
             "extra": "漢字「目」(め · モク・ボク) · 目、目的、注目"
-          },
-          "wk": { "name": "Eye", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Eye", "readings": ["モク"], "on": true, "kun": ["め"], "level": 2 },
-          "pd": { "name": "eye", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "eye", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "相",
@@ -3835,10 +3346,7 @@
             "name": "相", "reading": "あい", "gloss": "phase; aspect; each other",
             "extra": "漢字「相」(あい · ソウ・ショウ) · 相手(あいて)、相談(そうだん)",
             "appearsIn": { "char": "想", "reading": "ソウ", "gloss": "idea; thought" }
-          },
-          "wk": null,
-          "kanji": { "name": "Mutual", "readings": ["ソウ", "ショウ"], "on": true, "kun": ["あい"], "level": 9 },
-          "pdc": { "name": "appearance", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "看",
@@ -3854,10 +3362,7 @@
           "jp": {
             "name": "看", "reading": "カン", "gloss": "to watch; to look after",
             "extra": "漢字「看」(カン) · 看護(かんご)、看板(かんばん)"
-          },
-          "wk": null,
-          "kanji": { "name": "Watch Over", "readings": ["カン"], "on": true, "kun": ["み"], "level": 23 },
-          "pdc": { "name": "look", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "真",
@@ -3873,10 +3378,7 @@
           "jp": {
             "name": "真", "reading": "ま", "gloss": "true; real",
             "extra": "漢字「真」(ま · シン) · 真実(しんじつ)、真面目(まじめ)"
-          },
-          "wk": { "name": "Reality", "level": 39, "kind": "meaning" },
-          "kanji": { "name": "Reality", "readings": ["シン"], "on": true, "kun": ["ま"], "level": 16 },
-          "pdc": { "name": "true", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "着",
@@ -3892,10 +3394,7 @@
           "jp": {
             "name": "着", "reading": "きる", "gloss": "wear; arrive",
             "extra": "漢字「着」(き-る · チャク・ジャク) · 着る、到着(とうちゃく)、着席(ちゃくせき)"
-          },
-          "wk": null,
-          "kanji": { "name": "Wear", "readings": ["チャク"], "on": true, "kun": ["き", "つ"], "level": 12 },
-          "pdc": { "name": "to wear", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "矢",
@@ -3911,9 +3410,7 @@
           "jp": {
             "name": "矢", "reading": "や", "gloss": "arrow",
             "extra": "漢字「矢」(や · シ) · 矢、弓矢(ゆみや)、矢印(やじるし)"
-          },
-          "wk": { "name": "Arrow", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Arrow", "readings": ["シ"], "on": true, "kun": ["や"], "level": 3 }
+          }
         },
         {
           "glyph": "石",
@@ -3929,10 +3426,7 @@
           "jp": {
             "name": "石", "reading": "いし", "gloss": "stone",
             "extra": "漢字「石」(いし · セキ・コク・シャク) · 石(いし)、宝石(ほうせき)"
-          },
-          "wk": { "name": "Stone", "level": 3, "kind": "meaning" },
-          "kanji": { "name": "Stone", "readings": ["セキ"], "on": true, "kun": ["いし"], "level": 4 },
-          "pd": { "name": "stone", "level": 4, "kind": "meaning" }
+          }
         },
         {
           "glyph": "神",
@@ -3948,10 +3442,7 @@
           "jp": {
             "name": "神", "reading": "かみ", "gloss": "god; deity",
             "extra": "漢字「神」(かみ · シン · ジン) · 神様(かみさま)、精神(せいしん)"
-          },
-          "wk": null,
-          "kanji": { "name": "God", "readings": ["シン", "ジン"], "on": true, "kun": ["かみ"], "level": 11 },
-          "pdc": { "name": "god", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "种",
@@ -3968,9 +3459,7 @@
           "jp": {
             "name": "種", "reading": "シュ", "gloss": "seed; kind",
             "extra": "漢字「種」(たね · シュ) · 種類(しゅるい)、品種(ひんしゅ)、種(たね)"
-          },
-          "wk": null,
-          "pdc": { "name": "seed", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "穴",
@@ -3986,10 +3475,7 @@
           "jp": {
             "name": "穴", "reading": "あな", "gloss": "hole; cave",
             "extra": "漢字「穴」(あな · ケツ) · 穴(あな)、落とし穴(おとしあな) · 部首「あなかんむり」"
-          },
-          "wk": { "name": "Hole", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Hole", "readings": ["ケツ"], "on": true, "kun": ["あな"], "level": 4 },
-          "pd": { "name": "cave", "level": 4, "kind": "meaning" }
+          }
         },
         {
           "glyph": "立",
@@ -4009,9 +3495,7 @@
             "name": "立", "reading": "たつ", "gloss": "to stand",
             "extra": "漢字「立」(た-つ · リツ) · 立つ、独立",
             "appearsIn": { "char": "音", "reading": "オン", "gloss": "sound" }
-          },
-          "wk": { "name": "Stand", "level": 2, "kind": "meaning" },
-          "kanji": { "name": "Stand", "readings": ["リツ", "リュウ"], "on": true, "kun": ["た"], "level": 2 }
+          }
         },
         {
           "glyph": "竹",
@@ -4027,11 +3511,7 @@
           "jp": {
             "name": "竹", "reading": "たけ", "gloss": "bamboo",
             "extra": "漢字「竹」(チク · たけ) · 竹(たけ)、竹林(ちくりん) · 部首「⺮」(たけかんむり)"
-          },
-          "wk": { "name": "Bamboo", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Bamboo", "readings": ["チク"], "on": true, "kun": ["たけ"], "level": 4 },
-          "pd": { "name": "bamboo", "level": 2, "kind": "meaning" },
-          "pdc": { "name": "chopsticks", "kind": "mnemonic", "level": 4 }
+          }
         },
         {
           "glyph": "米",
@@ -4047,10 +3527,7 @@
           "jp": {
             "name": "米", "reading": "こめ", "gloss": "rice",
             "extra": "漢字「米」(こめ · ベイ・マイ) · 米(こめ)、米国(べいこく)、新米(しんまい)"
-          },
-          "wk": { "name": "Rice", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Rice", "readings": ["ベイ", "マイ"], "on": true, "kun": ["こめ"], "level": 5 },
-          "pd": { "name": "rice", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "美",
@@ -4066,10 +3543,7 @@
           "jp": {
             "name": "美", "reading": "うつくしい", "gloss": "beauty; beautiful",
             "extra": "漢字「美」(うつく-しい · ビ・ミ) · 美しい、美人(びじん)、美術(びじゅつ)"
-          },
-          "wk": null,
-          "kanji": { "name": "Beauty", "readings": ["ビ", "ミ"], "on": true, "kun": ["うつく"], "level": 9 },
-          "pdc": { "name": "beautiful", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "者",
@@ -4085,9 +3559,7 @@
           "jp": {
             "name": "者", "reading": "もの", "gloss": "person; one who",
             "extra": "漢字「者」(もの · シャ) · 作者(さくしゃ)、若者(わかもの)"
-          },
-          "wk": { "name": "Someone", "level": 8, "kind": "meaning" },
-          "kanji": { "name": "Someone", "readings": ["シャ"], "on": true, "kun": ["もの"], "level": 8 }
+          }
         },
         {
           "glyph": "耳",
@@ -4107,11 +3579,7 @@
             "name": "耳", "reading": "みみ", "gloss": "ear",
             "extra": "漢字「耳」(みみ · ジ) · 耳、中耳",
             "appearsIn": { "char": "取", "reading": "シュ", "gloss": "take" }
-          },
-          "wk": { "name": "Ear", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Ear", "readings": ["ジ"], "on": true, "kun": ["みみ"], "level": 4 },
-          "pd": { "name": "ear", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "ear", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "肉",
@@ -4127,11 +3595,7 @@
           "jp": {
             "name": "肉", "reading": "ニク", "gloss": "meat; flesh",
             "extra": "漢字「肉」(ニク) · 偏旁「にくづき 月」· 筋肉、肉屋"
-          },
-          "wk": { "name": "Meat", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "Meat", "readings": ["ニク"], "on": true, "level": 5 },
-          "pd": { "name": "meat", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "meat", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "能",
@@ -4147,10 +3611,7 @@
           "jp": {
             "name": "能", "reading": "ノウ", "gloss": "ability; talent; Noh (theatre)",
             "extra": "漢字「能」(ノウ) · 能力(のうりょく)、可能(かのう)、能(のう)"
-          },
-          "wk": { "name": "Ability", "level": 22, "kind": "meaning" },
-          "kanji": { "name": "Ability", "readings": ["ノウ"], "on": true, "level": 14 },
-          "pdc": { "name": "skill", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "自",
@@ -4166,11 +3627,7 @@
           "jp": {
             "name": "自", "reading": "ジ", "gloss": "self; oneself",
             "extra": "漢字「自」(ジ・シ · みずか.ら) · 自分(じぶん)、自然(しぜん)、自由(じゆう)"
-          },
-          "wk": { "name": "Self", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "Self", "readings": ["ジ", "シ"], "on": true, "kun": ["みずか"], "level": 5 },
-          "pd": { "name": "self", "level": 4, "kind": "meaning" },
-          "pdc": { "name": "self", "kind": "meaning", "level": 4 }
+          }
         },
         {
           "glyph": "花",
@@ -4187,9 +3644,7 @@
           "jp": {
             "name": "花", "reading": "はな", "gloss": "flower",
             "extra": "漢字「花」(はな · カ) · 花火(はなび)、花見(はなみ)、生け花(いけばな)"
-          },
-          "wk": null,
-          "kanji": { "name": "Flower", "readings": ["カ", "ケ"], "on": true, "kun": ["はな"], "level": 4 }
+          }
         },
         {
           "glyph": "虫",
@@ -4205,10 +3660,7 @@
           "jp": {
             "name": "虫", "reading": "むし", "gloss": "insect",
             "extra": "漢字「虫」(むし · チュウ) · 虫(むし)、毛虫(けむし)、昆虫(こんちゅう)"
-          },
-          "wk": { "name": "Insect", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Insect", "readings": ["チュウ", "キ"], "on": true, "kun": ["むし"], "level": 4 },
-          "pd": { "name": "insect", "level": 4, "kind": "meaning" }
+          }
         },
         {
           "glyph": "行",
@@ -4224,11 +3676,7 @@
           "jp": {
             "name": "行", "reading": "いく", "gloss": "to go; to carry out",
             "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)"
-          },
-          "wk": { "name": "Go", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "Go", "readings": ["コウ", "ギョウ"], "on": true, "kun": ["い", "おこな", "ゆ"], "level": 5 },
-          "pd": { "name": "cane", "level": 5, "kind": "mnemonic" },
-          "pdc": { "name": "capable", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "西",
@@ -4244,11 +3692,7 @@
           "jp": {
             "name": "西", "reading": "にし", "gloss": "west",
             "extra": "漢字「西」(にし · セイ・サイ) · 西口、関西、北西"
-          },
-          "wk": { "name": "West", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "West", "readings": ["セイ", "サイ"], "on": true, "kun": ["にし"], "level": 5 },
-          "pd": { "name": "west", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "west", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "見",
@@ -4265,10 +3709,7 @@
           "jp": {
             "name": "見", "reading": "みる", "gloss": "see",
             "extra": "漢字「見」(み-る · ケン) · 見る(みる)、意見(いけん)"
-          },
-          "wk": { "name": "See", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "See", "readings": ["ケン"], "on": true, "kun": ["み"], "level": 4 },
-          "pd": { "name": "see", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "角",
@@ -4288,11 +3729,7 @@
             "name": "角", "reading": "つの", "gloss": "horn; corner",
             "extra": "漢字「角」(つの・かど · カク) · 角、三角、街角",
             "appearsIn": { "char": "解", "reading": "カイ", "gloss": "untie; solve" }
-          },
-          "wk": { "name": "Angle", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "Angle", "readings": ["カク"], "on": true, "kun": ["かど", "つの"], "level": 5 },
-          "pd": { "name": "horn", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "horn", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "解",
@@ -4308,10 +3745,7 @@
           "jp": {
             "name": "解", "reading": "とく", "gloss": "unravel; solve; explain",
             "extra": "漢字「解」(と-く · カイ・ゲ) · 解く、解決(かいけつ)、理解(りかい)"
-          },
-          "wk": null,
-          "kanji": { "name": "Solve", "readings": ["カイ"], "on": true, "kun": ["と"], "level": 10 },
-          "pdc": { "name": "to separate", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "认",
@@ -4328,9 +3762,7 @@
           "jp": {
             "name": "認", "reading": "ニン", "gloss": "recognize; approve",
             "extra": "漢字「認」(みと-める · ニン) · 認める(みとめる)、確認(かくにん)"
-          },
-          "wk": null,
-          "pdc": { "name": "recognize", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "论",
@@ -4347,9 +3779,7 @@
           "jp": {
             "name": "論", "reading": "ロン", "gloss": "argument; theory; discourse",
             "extra": "漢字「論」(ロン) · 論じる(ろんじる)、議論(ぎろん)、理論(りろん)"
-          },
-          "wk": null,
-          "pdc": { "name": "discuss", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "话",
@@ -4366,9 +3796,7 @@
           "jp": {
             "name": "話", "reading": "はなし", "gloss": "talk; story; speech",
             "extra": "漢字「話」(はなし · ワ) · 話す(はなす)、電話(でんわ)、会話(かいわ)"
-          },
-          "wk": null,
-          "pdc": { "name": "speech", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "貝",
@@ -4385,10 +3813,7 @@
           "jp": {
             "name": "貝", "reading": "かい", "gloss": "shell",
             "extra": "漢字「貝」(かい) · 貝(かい)、貝殻(かいがら)"
-          },
-          "wk": { "name": "Shellfish", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Shellfish", "readings": ["バイ"], "on": true, "kun": ["かい"], "level": 4 },
-          "pd": { "name": "shell", "level": 2, "kind": "meaning" }
+          }
         },
         {
           "glyph": "走",
@@ -4402,10 +3827,7 @@
           },
           "jp": {
             "name": "走", "reading": "", "gloss": "run"
-          },
-          "wk": { "name": "Run", "level": 5, "kind": "meaning" },
-          "kanji": { "name": "Run", "readings": ["ソウ"], "on": true, "kun": ["はし"], "level": 5 },
-          "pdc": { "name": "run", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "足",
@@ -4425,11 +3847,7 @@
             "name": "足", "reading": "あし", "gloss": "foot; leg",
             "extra": "漢字「足」(あし · ソク) · 足りる（た-りる）",
             "appearsIn": { "char": "促", "reading": "ソク", "gloss": "urge; prompt" }
-          },
-          "wk": { "name": "Foot", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Foot", "readings": ["ソク"], "on": true, "kun": ["あし", "た"], "level": 4 },
-          "pd": { "name": "foot", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "foot", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "身",
@@ -4443,11 +3861,7 @@
           },
           "jp": {
             "name": "身", "reading": "", "gloss": "body"
-          },
-          "wk": { "name": "Body", "level": 13, "kind": "meaning" },
-          "kanji": { "name": "Body", "readings": ["シン"], "on": true, "kun": ["み"], "level": 8 },
-          "pd": { "name": "body", "level": 4, "kind": "meaning" },
-          "pdc": { "name": "body", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "車",
@@ -4466,11 +3880,7 @@
             "name": "車", "reading": "くるま", "gloss": "car; vehicle",
             "extra": "漢字「車」(くるま · シャ) · 車、電車、自動車",
             "appearsIn": { "char": "軍", "reading": "グン", "gloss": "army" }
-          },
-          "wk": { "name": "Car", "level": 4, "kind": "meaning" },
-          "kanji": { "name": "Car", "readings": ["シャ"], "on": true, "kun": ["くるま"], "level": 4 },
-          "pd": { "name": "cart", "level": 1, "kind": "meaning" },
-          "pdc": { "name": "cart", "kind": "meaning", "level": 1 }
+          }
         },
         {
           "glyph": "还",
@@ -4487,9 +3897,7 @@
           "jp": {
             "name": "還", "reading": "カン", "gloss": "to return; to send back",
             "extra": "漢字「還」(カン · かえ.る) · 返還(へんかん)、生還(せいかん) · 中文簡体作「还」、中国語 hái は「まだ」の意"
-          },
-          "wk": null,
-          "pdc": { "name": "still", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "这",
@@ -4506,9 +3914,7 @@
           "jp": {
             "name": "這", "reading": "はう", "gloss": "to crawl; (archaic) this",
             "extra": "漢字「這」(は.う · シャ) · 這う(はう)、這い這い(はいはい) · 中文簡体作「这」、中国語では「これ」の意"
-          },
-          "wk": null,
-          "pdc": { "name": "this", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "进",
@@ -4525,9 +3931,7 @@
           "jp": {
             "name": "進", "reading": "すすむ", "gloss": "to advance; to proceed",
             "extra": "漢字「進」(すす.む · シン) · 進む(すすむ)、進歩(しんぽ)、前進(ぜんしん) · 中文簡体作「进」"
-          },
-          "wk": null,
-          "pdc": { "name": "enter", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "那",
@@ -4543,10 +3947,7 @@
           "jp": {
             "name": "那", "reading": "ナ", "gloss": "that; which",
             "extra": "音「ナ」· 刹那(せつな)、旦那(だんな)"
-          },
-          "wk": null,
-          "kanji": { "name": "What", "readings": ["ナ", "ダ"], "on": true, "kun": ["いかん", "なに", "なんぞ"], "level": 55 },
-          "pd": { "name": "how", "level": 2, "kind": "mnemonic" }
+          }
         },
         {
           "glyph": "都",
@@ -4562,10 +3963,7 @@
           "jp": {
             "name": "都", "reading": "みやこ", "gloss": "capital; metropolis",
             "extra": "漢字「都」(みやこ · ト・ツ) · 都市(とし)、東京都、首都(しゅと)"
-          },
-          "wk": null,
-          "kanji": { "name": "Metropolis", "readings": ["ト", "ツ"], "on": true, "kun": ["みやこ"], "level": 12 },
-          "pdc": { "name": "all", "kind": "meaning", "level": 2 }
+          }
         },
         {
           "glyph": "門",
@@ -4582,11 +3980,7 @@
           "jp": {
             "name": "門", "reading": "もん", "gloss": "gate",
             "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)"
-          },
-          "wk": { "name": "Gate", "level": 7, "kind": "mnemonic" },
-          "kanji": { "name": "Gates", "readings": ["モン"], "on": true, "kun": ["と", "かど"], "level": 16 },
-          "pd": { "name": "gate", "level": 5, "kind": "meaning" },
-          "pdc": { "name": "door", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "问",
@@ -4603,9 +3997,7 @@
           "jp": {
             "name": "問", "reading": "とう", "gloss": "to ask; question",
             "extra": "漢字「問」(と.う · モン) · 問題(もんだい)、質問(しつもん)"
-          },
-          "wk": null,
-          "pdc": { "name": "ask", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "间",
@@ -4622,9 +4014,7 @@
           "jp": {
             "name": "間", "reading": "あいだ", "gloss": "between; interval",
             "extra": "漢字「間」(あいだ · ま · カン · ケン) · 時間(じかん)、人間(にんげん)、間(ま)"
-          },
-          "wk": null,
-          "pdc": { "name": "between", "kind": "meaning", "level": 5 }
+          }
         },
         {
           "glyph": "零",
@@ -4640,9 +4030,7 @@
           "jp": {
             "name": "零", "reading": "れい", "gloss": "zero",
             "extra": "漢字「零」(レイ · ゼロ) · 零度(れいど)、零点(れいてん)"
-          },
-          "wk": null,
-          "kanji": { "name": "Zero", "readings": ["レイ"], "on": true, "kun": ["こぼ"], "level": 46 }
+          }
         },
         {
           "glyph": "飞",
@@ -4659,8 +4047,7 @@
           "jp": {
             "name": "飛", "reading": "ヒ", "gloss": "fly",
             "extra": "漢字「飛」(ヒ · と.ぶ) · 中文簡体作「飞」"
-          },
-          "wk": null
+          }
         },
         {
           "glyph": "魚",
@@ -4677,11 +4064,7 @@
           "jp": {
             "name": "魚", "reading": "さかな", "gloss": "fish",
             "extra": "漢字「魚」(さかな · うお · ギョ)"
-          },
-          "wk": { "name": "Fish", "level": 7, "kind": "meaning" },
-          "kanji": { "name": "Fish", "readings": ["ギョ"], "on": true, "kun": ["さかな", "うお"], "level": 7 },
-          "pd": { "name": "fish", "level": 2, "kind": "meaning" },
-          "pdc": { "name": "fish", "kind": "meaning", "level": 2 }
+          }
         }
       ]
     }

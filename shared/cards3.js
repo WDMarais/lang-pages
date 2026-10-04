@@ -1,13 +1,12 @@
-// Shared four-view (Pandanese · 中文 · 日本語 · Wanikani) card renderer.
-// Programs bookend the two real-language views: Pandanese (CN-side) left,
-// Wanikani (JP-side) right, with 中文 · 日本語 centered for direct comparison.
+// Shared comparison-card renderer: 中文 · 日本語 side by side (a course add-on's
+// private page may add its own column either side — registerColumn below).
 // A page supplies its data file via <div id="cards" data-src="...json">.
 // JSON shape: { groups: [ { title?, sub?, cards: [...] } ] }
 // A card animates its stroke order via HanziWriter when it sets `animated: true`;
 // otherwise the diagram is just the crisp Kai glyph — for deferred / un-tuned cards.
 
 // Page-level layout mode, set from <div id="cards" data-layout="…">. Default ''
-// = the four-column comparison card; 'radical' = the lighter /kangxi/ card.
+// = the comparison card; 'radical' = the lighter /kangxi/ card.
 let LAYOUT = '';
 
 // Audio resolves to the shared, content-keyed banks that build-pages stamped onto
@@ -36,24 +35,6 @@ function diagram(c) {
         </svg>`;
 }
 
-// ── Mnemonic line-icons for shape-mnemonic Wanikani names ──
-const ICONS = {
-  ground: '<path d="M5 28 H35"/><path d="M13 28 Q20 18 27 28"/><path d="M9 28 v-3"/><path d="M31 28 v-3"/>',
-  slide:  '<path d="M11 33 V13 H15"/><path d="M15 13 C24 13 22 33 31 33"/><path d="M8 33 H34"/><path d="M7 19 H11"/><path d="M7 24 H11"/>',
-  drop:   '<path d="M20 6 C20 6 9 21 9 28 a11 11 0 0 0 22 0 C31 21 20 6 20 6 Z"/>',
-  barb:   '<circle cx="25" cy="7.3" r="2.3"/><path d="M25 9.6 V20.5 A6.5 6.5 0 1 1 12 20.5 L13.5 13"/><path d="M13.5 13 L8.5 15.5"/>',
-  fins:   '<path d="M6 20 C13 12 27 12 33 20 C27 28 13 28 6 20 Z"/><path d="M6 20 L1 15 L3 20 L1 25 Z"/><circle cx="27" cy="18" r="1.3"/><path d="M17 12 l3 -5 l3 5"/>',
-  lid:    '<path d="M6 27 a14 9 0 0 1 28 0 Z"/><path d="M5 27 H35"/><path d="M20 14 v-4"/>',
-  prison: '<path d="M9 9 H31 V33 H9 Z"/><path d="M16 9 V33"/><path d="M23 9 V33"/>',
-  cross:  '<path d="M16 7 H24 V16 H33 V24 H24 V33 H16 V24 H7 V16 H16 Z"/>',
-  gun:    '<path d="M7 13 H32 V19 H21 L18 31 H12 L15 19 H7 Z"/><path d="M16 19 q2 4 5 1"/><path d="M26 13 V10 H30 V13"/>',
-  toe:    '<ellipse cx="18" cy="27" rx="8" ry="5"/><circle cx="13" cy="15" r="3"/><circle cx="20" cy="12" r="2.6"/><circle cx="26" cy="15" r="2.1"/>',
-  tv:     '<path d="M6 15 H30 V31 H6 Z"/><path d="M10 19 H26 V28 H10 Z"/><path d="M14 15 L9 6"/><path d="M22 15 L27 6"/><path d="M13 31 v3"/><path d="M23 31 v3"/>',
-};
-function mnemonic(name) {
-  return html`<svg class="sc-mnemonic" viewBox="0 0 40 40" aria-hidden="true">${raw(ICONS[name] || '')}</svg>`;
-}
-
 function play(src) {
   return html`<button class="vplay sc-play" data-src="${src}" aria-label="play">▶</button>`;
 }
@@ -79,165 +60,17 @@ function langView(cls, label, v, audioName, audioEx) {
       </div>`;
 }
 
-// Wanikani column. meaning → green/solid (transfers); mnemonic → red/dashed + icon.
-// WaniKani ships radical and kanji as separate items on one glyph; when a kanji
-// has unlocked we collapse both into this column (radical above, kanji below)
-// rather than spawning a second near-duplicate card. on'yomi shows in katakana,
-// kun'yomi in hiragana — the script itself carries the reading-class cue.
-function wkView(wk, kanji) {
-  if (!wk && !kanji) {
-    return html`
-      <div class="sc-view v-wk empty">
-        <div class="sc-vlabel">Wanikani</div>
-        <div class="sc-empty">—</div>
-      </div>`;
-  }
-  // single radical, no kanji yet → original full-bleed layout (unchanged).
-  if (wk && !kanji) {
-    const glyph = wk.glyph ? html` <span class="sc-altglyph">${wk.glyph}</span>` : '';
-    const meaning = wk.kind === 'meaning';
-    const visual = meaning ? html`<div class="sc-check">✓</div>` : mnemonic(wk.icon);
-    const flag = meaning
-      ? html`<div class="sc-only sc-true">实义 · 通用</div>`
-      : html`<div class="sc-only">仅助记</div>`;
-    return html`
-      <div class="sc-view v-wk ${meaning ? 'wk-meaning' : 'wk-mnemonic'}">
-        <div class="sc-vlabel">Wanikani <span class="sc-lvl">Lv.${wk.level}</span></div>
-        ${visual}
-        <div class="sc-nameline"><span class="sc-name">${wk.name}</span>${glyph}</div>
-        ${flag}
-      </div>`;
-  }
-  // radical + kanji → stacked items, each carrying its own meaning/mnemonic cue.
-  return html`
-      <div class="sc-view v-wk v-wk-stack">
-        <div class="sc-vlabel">Wanikani</div>
-        ${wk ? wkItem('部首', wk) : ''}
-        ${kanji ? kanjiItem(kanji) : ''}
-      </div>`;
-}
-
-// Pandanese column — CN-side mirror of Wanikani, same meaning(green ✓) /
-// mnemonic(red-dashed) coding. Pandanese ships two tiers like WK does: a radical
-// plus a CHARACTER item (the CN analog of kanji — real meaning, always green), so
-// it takes the same radical+item stacked variant. A mnemonic with no matching
-// line-icon (e.g. 向 "TV") drops the visual rather than rendering an empty box.
-// Kept in its own tagged block so a release build can strip proprietary mnemonics
-// (see memory: strippability).
-function pdView(pd, pdc) {
-  if (!pd && !pdc) {
-    return html`
-      <div class="sc-view v-pd empty">
-        <div class="sc-vlabel">Pandanese</div>
-        <div class="sc-empty">—</div>
-      </div>`;
-  }
-  // single radical, no character yet → original full-bleed layout (unchanged).
-  if (pd && !pdc) {
-    const meaning = pd.kind === 'meaning';
-    const visual = meaning
-      ? html`<div class="sc-check">✓</div>`
-      : (pd.icon && ICONS[pd.icon] ? mnemonic(pd.icon) : '');
-    const flag = meaning
-      ? html`<div class="sc-only sc-true">实义 · 通用</div>`
-      : html`<div class="sc-only">仅助记</div>`;
-    return html`
-      <div class="sc-view v-pd ${meaning ? 'pd-meaning' : 'pd-mnemonic'}">
-        <div class="sc-vlabel">Pandanese <span class="sc-lvl">Lv.${pd.level}</span></div>
-        ${visual}
-        <div class="sc-nameline"><span class="sc-name">${pd.name}</span></div>
-        ${flag}
-      </div>`;
-  }
-  // radical + character → stacked items, each carrying its own meaning/mnemonic cue.
-  return html`
-      <div class="sc-view v-pd v-pd-stack">
-        <div class="sc-vlabel">Pandanese</div>
-        ${pd ? pdItem('部首', pd) : ''}
-        ${pdc ? pdCharItem(pdc) : ''}
-      </div>`;
-}
-
-// radical sub-item: keeps the mnemonic line-icon (the shape-only warning cue).
-function pdItem(tag, pd) {
-  const meaning = pd.kind === 'meaning';
-  const icon = meaning ? '' : (pd.icon && ICONS[pd.icon] ? mnemonic(pd.icon) : '');
-  const flag = meaning ? html`<span class="sc-only sc-true">实义</span>` : html`<span class="sc-only">仅助记</span>`;
-  return html`
-        <div class="sc-pd-item ${meaning ? 'pd-meaning' : 'pd-mnemonic'}">
-          ${icon}
-          <div class="sc-wk-head"><span class="sc-wk-tag">${tag}</span>
-            <span class="sc-name">${pd.name}</span>
-            <span class="sc-lvl">Lv.${pd.level}</span></div>
-          ${flag}
-        </div>`;
-}
-
-// character sub-item: real meaning (always → green), the CN analog of kanjiItem.
-function pdCharItem(pdc) {
-  return html`
-        <div class="sc-pd-item pd-meaning">
-          <div class="sc-wk-head"><span class="sc-wk-tag">字</span>
-            <span class="sc-name">${pdc.name}</span>
-            <span class="sc-lvl">Lv.${pdc.level}</span></div>
-          <span class="sc-only sc-true">实义 · 通用</span>
-        </div>`;
-}
-
-// radical sub-item: keeps the mnemonic line-icon (the shape-only warning cue).
-function wkItem(tag, wk) {
-  const meaning = wk.kind === 'meaning';
-  const icon = meaning ? '' : mnemonic(wk.icon);
-  const glyph = wk.glyph ? html` <span class="sc-altglyph">${wk.glyph}</span>` : '';
-  const flag = meaning ? html`<span class="sc-only sc-true">实义</span>` : html`<span class="sc-only">仅助记</span>`;
-  return html`
-        <div class="sc-wk-item ${meaning ? 'wk-meaning' : 'wk-mnemonic'}">
-          ${icon}
-          <div class="sc-wk-head"><span class="sc-wk-tag">${tag}</span>
-            <span class="sc-name">${wk.name}</span>${glyph}
-            <span class="sc-lvl">Lv.${wk.level}</span></div>
-          ${flag}
-        </div>`;
-}
-
-// kanji sub-item: real meaning (always maps → green) + on/kun reading.
-function kanjiItem(k) {
-  const on = k.readings || [];
-  const kun = k.kun || [];
-  const rd = [...on, ...kun].join('・');
-  const reading = rd ? html` <span class="sc-reading">${rd}</span>` : '';
-  // Script itself cues the class (katakana on'yomi / hiragana kun'yomi); the
-  // label just names which classes are present.
-  const labels = [];
-  if (on.length) { labels.push(k.on ? '音読み' : '訓読み'); }
-  if (kun.length) { labels.push('訓読み'); }
-  const yomi = labels.join(' · ');
-  return html`
-        <div class="sc-wk-item wk-meaning">
-          <div class="sc-wk-head"><span class="sc-wk-tag">漢字</span>
-            <span class="sc-name">${k.name}</span>${reading}
-            <span class="sc-lvl">Lv.${k.level}</span></div>
-          <span class="sc-only sc-true">${yomi}</span>
-        </div>`;
-}
-
-// ── Program columns: the hook course add-ons render through ──
-// The comparison card is 中文 · 日本語 in the middle; a program's column sits on its
-// language's side (CN-side left, JP-side right). registerColumn(name, side, render)
-// adds one; a page narrows the set with <div id="cards" data-columns="wk"> (default:
-// every registered column). WK and PD are registered here for now — they move into
-// their add-ons' own page scripts once the public pages stop carrying them.
+// ── Extra columns: the hook a course add-on's private page renders through ──
+// The comparison card is 中文 · 日本語; a page's own script may add a column on
+// either side (CN-side left, JP-side right) with registerColumn(name, side, render)
+// — after this file loads, before the deck fetch resolves. Public pages add none.
 const COLUMNS = [];
-let SHOW_COLUMNS = null;  // null = all; else the names from data-columns
 function registerColumn(name, side, render) {
   COLUMNS.push({ name, side, render });
 }
 function cardColumns(side) {
-  return COLUMNS.filter(col => col.side === side
-    && (!SHOW_COLUMNS || SHOW_COLUMNS.includes(col.name)));
+  return COLUMNS.filter(col => col.side === side);
 }
-registerColumn('pd', 'left', c => pdView(c.pd, c.pdc));
-registerColumn('wk', 'right', c => wkView(c.wk, c.kanji));
 
 const TAG_LABEL = { stroke: '笔画', comp: '部件', char: '字' };
 
@@ -553,7 +386,6 @@ function initHanzi() {
 const host = document.getElementById('cards');
 if (host) {
   LAYOUT = host.dataset.layout || '';
-  if (host.dataset.columns !== undefined) { SHOW_COLUMNS = host.dataset.columns.split(/\s+/).filter(Boolean); }
   if (LAYOUT === 'radical') { host.classList.add('rk-host'); }  // break the tile grid out wider
   fetch(host.dataset.src)
     .then(r => r.json())

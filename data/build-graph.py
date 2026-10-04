@@ -29,8 +29,6 @@ from symbols_io import (
     referent_slug,
     resolve_senses,
     _as_list,
-    bind_programs,
-    unbind_programs,
 )
 TIER = {"stroke": "stroke", "comp": "component", "char": "char"}
 TAG = {v: k for k, v in TIER.items()}
@@ -101,13 +99,6 @@ def make_binding(glyph, lang, v, card):
         b["appearsIn"] = {"glyph": ai["char"],
                           "reading": ai.get("reading", ""),
                           "gloss": ai.get("gloss", "")}
-    # source-program metadata (WK on jp, Pandanese on cn) rides on the language
-    # binding it belongs to; the per-tier flatten/nest rules live in symbols_io's
-    # PROGRAM_TIERS registry so cards and graph agree on one shape. Kept in its own
-    # tagged block so a release build can strip proprietary mnemonics wholesale.
-    prog = bind_programs(lang, card)
-    if prog:
-        b["program"] = prog
     return b
 
 
@@ -329,8 +320,6 @@ def build():
                     "gloss": w.get("gloss", "")}
             if w.get("okurigana"):
                 node["okurigana"] = w["okurigana"]
-            if w.get("program"):
-                node["program"] = w["program"]
             # A word carries its own audio key so the dossier can play the shared
             # whole-word clip: JP romaji → /audio/jp/<key>.mp3, CN pinyin base →
             # /audio/cn/<key>.mp3 (a single-hanzi CN word reuses its glyph's syllable
@@ -520,10 +509,6 @@ def project_cards(source, nodes, bindings):
         }
         if "script" in n:                     # inverse of to_card's passthrough
             card["script"] = n["script"]
-        # recover the flat card tiers from each binding's `program` (inverse of the
-        # bind_programs projection above) — one registry, both directions.
-        card.update(unbind_programs(cn.get("program"), "cn"))
-        card.update(unbind_programs(jp.get("program"), "jp"))
         cards.append(card)
     return cards
 

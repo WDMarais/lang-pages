@@ -36,7 +36,6 @@ from symbols_io import (
     on_kangxi,
     on_components,
     on_characters,
-    PROGRAM_TIERS,
 )
 
 
@@ -99,16 +98,6 @@ def emit_card(c):
     if "script" in c:  # simplified↔traditional block (docs/traditional-script.md), compact
         L.append(f'          {s("script")}: {json.dumps(c["script"], ensure_ascii=False)},')
     fields = [f'"cn": {lang_block(c["cn"])}', f'"jp": {lang_block(c["jp"])}']
-    # program tiers — order + per-tier field lists come from the PROGRAM_TIERS
-    # registry (symbols_io, filled by the add-ons; none present → no tier fields).
-    # An always-present tier (WK radical) leads and may be null; the rest follow
-    # only when the card carries them.
-    for t in [t for t in PROGRAM_TIERS if t.get("always")] + \
-             [t for t in PROGRAM_TIERS if not t.get("always")]:
-        if t["card"] in c:
-            v = c[t["card"]]
-            fields.append(f'{s(t["card"])}: '
-                          + ("null" if v is None else inline_obj(v, t["fields"])))
     L += [f'          {f}' + ("," if i < len(fields) - 1 else "") for i, f in enumerate(fields)]
     L.append("        }")
     return "\n".join(L)
@@ -171,21 +160,18 @@ def build_addon_decks(syms):
     """One level-grouped deck per add-on that declares a DECK path (served only behind
     the private login — scripts/nginx.conf): every symbol the add-on tags, under the
     earliest level it reaches on any of its tiers, plus that level's tagged words.
-    A deck carries only its own add-on's tier fields — the courses stay decoupled."""
+    A deck carries only its own add-on's tier fields — the courses stay decoupled, and
+    the public pages carry none."""
     words = load_words()
     for a in discover():
         if not hasattr(a, "DECK"):
             continue
-        mine = {t["card"] for t in a.TIERS}
-        others = {t["card"] for t in PROGRAM_TIERS} - mine
         levels = defaultdict(lambda: {"cards": [], "words": []})
         for sym in syms.values():
-            c = to_card(sym)
-            lv = [c[k]["level"] for k in mine if c.get(k)]
+            c = to_card(sym, a.TIERS)
+            lv = [c[t["card"]]["level"] for t in a.TIERS if c.get(t["card"])]
             if not lv:
                 continue
-            for k in others:
-                c.pop(k, None)
             stamp_audio(c)
             levels[min(lv)]["cards"].append(c)
         for w in words:
