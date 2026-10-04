@@ -112,7 +112,6 @@ def main(argv):
     print("\nreview in each stub:")
     print("  class     — 'char' assumed; set 'comp' for a building-block shape")
     print("  readings  — every TODO (name/reading/gloss/extra, cn + jp)")
-    print("  programs  — add tiers; `kind` is meaning-vs-mnemonic, per the name")
     print("  _spine.json — add the glyph in editorial position (else appended sorted)")
 
 
