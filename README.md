@@ -26,10 +26,11 @@ Four goals it serves at once — two outcomes, two about the craft:
 
 Foundational:
 
-- **笔画 · strokes/** — the basic strokes, three views (中文 · 日本語 · Wanikani),
-  with stroke-order animation and audio.
-- **部件 · 单字 · radicals/** — components and single characters that double as
-  radicals; Wanikani names split into real-meaning vs shape-mnemonic.
+- **笔画 · strokes/** — the basic strokes, Chinese and Japanese side by side, with
+  stroke-order animation and audio.
+- **部首 · kangxi/** — the 214 Kangxi radicals (real cards where we have the glyph,
+  grey stubs where we don't) plus a small annex of non-Kangxi components.
+- **单字 · characters/** — standalone and composite characters, same comparison card.
 - **字形图 · graph/** — a current-glyph-centered local-graph view over the data
   layer (a compact tier ladder + a radial ego graph). The browse/lookup consumer
   of the content graph.
@@ -53,11 +54,13 @@ The canonical layer is a small content graph under `data/`:
 - `nodes.json` — glyph / referent / frontier nodes (neutral Han script + meanings).
 - `edges.json` — `composes` (part → whole) and `denotes` (glyph → meaning) edges.
 - `bindings.json` — per-language surface data (`@cn`, `@jp`): name, readings, gloss,
-  `appearsIn`, program (e.g. Wanikani/kanji facts).
+  `appearsIn`, and (JP) the KANJIDIC2 on/kun `yomi`.
 
-The hand-authored card files (`radicals/radicals.json`, `strokes/strokes.json`) are
-**projections** of this graph. `data/build-graph.py` builds the graph from the cards
-and round-trips back to prove the two stay in sync. This graph is designed to be
+All of it is **generated** from the authored source — one file per glyph in
+`data/symbols/` plus `data/words.json`. The card files (`kangxi/kangxi.json`,
+`characters/characters.json`, `strokes/strokes.json`) are projections of the same
+symbols; `data/build-graph.py` round-trips the graph back to them to prove the two
+stay in sync. This graph is designed to be
 consumed directly by external SRS/graph tooling, not just this site's UI.
 
 ## Rendering
@@ -66,18 +69,28 @@ Shared, dependency-light front end under `shared/`:
 
 - `base.js` — page chrome, audio playback, and a small escaping `html`` `` tagged
   template (the whole templating layer; escapes interpolated data by default).
-- `cards3.js` / `cards3.css` — the three-view (中文 · 日本語 · Wanikani) card renderer.
+- `cards3.js` / `cards3.css` — the 中文 · 日本語 comparison-card renderer, with a
+  `registerColumn` hook for extra columns.
 - `hanzi-data/` — self-hosted per-character stroke data (outlines + medians);
   `vendor/hanzi-writer.min.js` animates it via clip-path + `stroke-dashoffset`.
 
 ## Data tooling (`data/`)
 
-- `build-graph.py` — cards → content graph (+ round-trip check).
-- `fetch-decomp.py` — pulls character decomposition from a locally cached
-  Make-Me-a-Hanzi dictionary.
-- `gen-audio.py` — derives TTS text from the card JSON and generates audio via
-  edge-tts (`radicals` / `strokes` / `xi-zhuang` / `all`, `--dry-run` supported).
+- `build.py` — the one-command build: graph → pages → phonetics → audio →
+  `check-source.py` (the gate). Run it after any edit to the authored source.
+- `fetch-decomp.py` — suggests a glyph's parts from a locally cached
+  Make-Me-a-Hanzi dictionary (an authoring aid; the authored `composes` wins).
+- `fetch-kanjidic.py` — extracts our characters' JP on/kun readings from KANJIDIC2.
 - `shared/hanzi-data/fetch.py` — lifts stroke data into `shared/hanzi-data/`.
+
+The full runbook is `docs/authoring.md`.
+
+## Private course add-ons
+
+Course material (WaniKani, Pandanese) is kept out of the public site entirely. Each
+course is an optional add-on under `addons/<name>/` that the build discovers; its
+tags reach only its own deck, served behind an owner-only login at `/wk/` and
+`/pd/`. Without the add-ons the core builds the same public site.
 
 ## Running
 
@@ -96,3 +109,5 @@ Then visit `http://localhost:8000/`.
   the Arphic PL UKai font via Make-Me-a-Hanzi. The APL notice travels with the data
   and its copyleft covers the glyph data only — see `shared/hanzi-data/LICENSE.md`.
 - HanziWriter (`shared/vendor/hanzi-writer.min.js`): **MIT**.
+- JP on/kun readings (`data/kanjidic.json`): extracted from **KANJIDIC2**, © EDRDG,
+  **CC BY-SA 4.0**.

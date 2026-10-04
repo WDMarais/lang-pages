@@ -110,7 +110,7 @@ language's own **sense 0**.
 
 ## Schema
 
-`senses` and `denotes` are siblings of `readings`/`programs`/`composes` on the symbol
+`senses` and `denotes` are siblings of `readings`/`composes` on the symbol
 (deliberately **not** inside `readings.<lang>`, which is projected wholesale into cards
 and bindings):
 
@@ -153,7 +153,7 @@ Back-compat: a file with no `senses` is a one-sense glyph. The old shared-list s
    suppression.
 2. **Polyphony falls out.** A sense owns a reading-list; each resolved reading derives
    one content-keyed audio clip (`nama.mp3` returns as the legit audio of 生's raw
-   sense). CN and JP unify under one mechanism instead of CN-single / JP-via-program.
+   sense). CN and JP unify under one mechanism instead of CN-single / JP-via-a-separate-list.
 3. **The 所指/referent panel gets richer, not redesigned.** A glyph denotes *N*
    referents, one per sense — 生's dossier shows the life-referent **and** the
    raw-referent, each with its reading(s) + audio + gloss.

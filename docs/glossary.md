@@ -44,7 +44,7 @@ The data layer already splits a glyph into a **language-neutral core** and a
 - **core** (a `node`) — the shared facts: `glyph`, `tier`, `animated`/`image`/`kx`, and the
   `referent`s it denotes (the *meaning*, language-neutral).
 - **interface** (a `binding`, one per `cn`/`jp`) — that language's rendering: `name`,
-  `reading`, `gloss`, `extra`, program annotations, vocabulary, audio keys (content-keyed
+  `reading`, `gloss`, `extra`, vocabulary, audio keys (content-keyed
   by *sound*, hence per-language).
 
 The general schema carries only the core; a language's fields never enter it. The
@@ -109,7 +109,7 @@ The single most confusable corner of the vocabulary itself:
 | **`association`/`confusable`** | no | two, linked | 己/已/巳 |
 
 - A **`variant`** is same-shape **and** same-meaning — the twin *is* the canonical, kept
-  as a badge to preserve a program binding. **Invariant (gated by `check-source.py`):** a
+  as a badge (the form a learner meets it in). **Invariant (gated by `check-source.py`):** a
   variant twin must denote the *same referent* as its canonical; if it diverges, it is a
   cognate/confusable, not a variant. (This is what caught the 西/覀/襾 mis-fold.)
   A card's unconditioned **script forms** (车 on 車) fold the same way when they have
@@ -118,13 +118,15 @@ The single most confusable corner of the vocabulary itself:
   and 子). `association` edges are soft — they inform *sequencing* and *contrast rendering*
   (co-teach a confusable set; note a cognate), never a prerequisite lock.
 
-## Program vocabulary (bindings)
+## Course vocabulary (private add-ons)
 
-A glyph's `programs[]` (WaniKani, Pandanese) project onto per-language bindings. Not a
-graph relation — see `symbols_io.PROGRAM_TIERS`. Relevant terms:
+Course tags (WaniKani, Pandanese) live in the add-ons under `addons/<name>/`, never on
+symbols, nodes, bindings or public cards; they surface only on the gated `/wk/` `/pd/`
+decks. Not a graph relation — see `data/addons.py` and `symbols_io.PROGRAM_TIERS` (the
+concatenation of every add-on's `TIERS`). Relevant terms:
 
-- **`kind`** on a program item (distinct from node/edge kind): `meaning` (the name is the
+- **`kind`** on a course item (distinct from node/edge kind): `meaning` (the name is the
   real meaning — render green) vs `mnemonic` (a memory-hook name, not the meaning — render
   red, cautioned).
-- **`role`** on a program item (distinct from `composes.role`): `radical` / `kanji` /
-  `character` — the tier the program teaches the glyph as.
+- **`role`** on a course item (distinct from `composes.role`): `radical` / `kanji` /
+  `character` — the tier the course teaches the glyph as.

@@ -26,41 +26,38 @@ audio, image) stays here. See memory `srs-tool-data-model`.
 
 The Han script is **language-neutral**: a glyph's shape, strokes, and composition
 (木 = 一丨丿㇏; 林 = 木+木) are facts about the writing system, not about Chinese
-or Japanese. Language-particular stuff (readings, meaning drift, usage, source
-program) is a thin **binding** layer on top.
+or Japanese. Language-particular stuff (readings, meaning drift, usage) is a thin
+**binding** layer on top.
 
 ```
 GLYPH NODE        neutral form (shape, strokes, composition)
    ▲  binds
-   ├── CN binding   readings + gloss + Pandanese metadata
-   └── JP binding   readings + gloss + WaniKani metadata
+   ├── CN binding   readings + gloss
+   └── JP binding   readings + gloss
 ```
 
-→ CN and JP are authored **independently**, sharing the script structure. "Build
-up from WaniKani + Pandanese over time" = filling in each language's binding.
-Where the *form itself* forks (学/學, 国/國) there are separate glyph nodes joined
+→ CN and JP are authored **independently**, sharing the script structure.
+Courses (WaniKani, Pandanese) are **not** part of this graph: they are private
+add-ons that overlay their tags onto the cards of their own gated pages (see
+§ Course add-ons below). Where the *form itself* forks (学/學, 国/國) there are separate glyph nodes joined
 by a `variant-of` edge, and each binding attaches to the variant it uses.
 
 ## Physical source of truth: `data/symbols/<glyph>.json`
 
 The substrate is authored as **one file per glyph** — bare form + composition,
-adopted wholesale from Unicode + Make-Me-a-Hanzi (custom only at the edges), plus
-a **uniform `programs[]` instantiation list**. `role` / `source` / `lang` are
-*fields on a uniform record*, never nesting keys, so the (role × program × lang)
-cross-product never tangles and every projection is one linear pass. Native
-CN/JP readings stay a fixed two-key `readings` map (the binding, not part of the
-cross-product). `kangxi` tags radical-hood; `_spine.json` holds the editorial
-order.
+adopted wholesale from Unicode + Make-Me-a-Hanzi (custom only at the edges).
+Native CN/JP readings are a fixed two-key `readings` map (the binding). `kangxi`
+tags radical-hood; `_spine.json` holds the editorial order. A symbol file carries
+**no course tags** — `check-source.py` errors on a `programs` field.
 
 ```
-data/symbols/*.json ──┬─ build-pages.py ─▶ radicals.json · strokes.json · characters.json
+data/symbols/*.json ──┬─ build-pages.py ─▶ kangxi.json · strokes.json · characters.json
                       └─ build-graph.py ─▶ nodes · bindings · edges  (round-trip proven)
 ```
 
 Nothing about a glyph's *page* is stored on the atom — membership is a rule
-(`symbols_io.on_radicals` / `on_characters` / `on_strokes`), so 泉/線 (composite
-chars no program teaches as radicals, not Kangxi) fall off `/radicals/` and
-surface on `/characters/` without being re-filed. The card files stay committed
+(`symbols_io.on_kangxi` / `on_characters` / `on_strokes`), so 泉/線 (composite
+chars, not Kangxi) surface on `/characters/` without being re-filed. The card files stay committed
 (build-free deploy) but are generated; edit the symbols, never the cards.
 
 ## Edges vs facets
@@ -86,39 +83,42 @@ are facets. Keeping them apart is what stops the schema exploding.
 ## Binding (per language)
 
 ```jsonc
-{ "id": "b:木@cn", "glyph_id": "g:木", "lang": "cn",
+{ "id": "b:木@cn", "glyph_id": "g:木", "lang": "cn", "name": "木",
   "readings": ["mù"], "gloss": "tree; wood",
-  "program": { "source": "pandanese" } }                 // filled as we add Pandanese
+  "appearsIn": { "glyph": "林", "reading": "lín", "gloss": "woods; forest" } }
 
-{ "id": "b:木@jp", "glyph_id": "g:木", "lang": "jp",
-  "readings": { "on": ["モク","ボク"], "kun": ["き"] }, "gloss": "tree; wood",
-  "program": { "source": "wanikani", "name": "Tree", "kind": "meaning", "level": 1 } }
+{ "id": "b:木@jp", "glyph_id": "g:木", "lang": "jp", "name": "木",
+  "readings": ["き"], "gloss": "tree; wood",
+  "yomi": { "on": ["ボク","モク"], "kun": ["き","こ-"] } }   // from KANJIDIC2
 ```
 
-`program.kind` = `meaning | mnemonic` (the transfers-vs-shape-only distinction) now
-lives where it belongs: on the language binding that asserts it.
+`readings` is the binding's own (authored) reading. The JP binding's `yomi` is the
+full 音/訓 set for a character, stamped by build-graph from `data/kanjidic.json`
+(KANJIDIC2, CC BY-SA 4.0 — `data/fetch-kanjidic.py`). It isn't in `to_card`, so it
+plays no part in the round-trip.
 
-WaniKani ships **radical and kanji as separate items** on the same glyph. The
-program's top-level fields describe the *radical*; `program.kanji` (added when the
-kanji unlocks) describes the *kanji* — its real meaning plus on/kun reading:
+## Course add-ons (private, outside the graph)
+
+WaniKani and Pandanese tags are **not** on nodes, bindings or the public cards.
+Each course is an add-on under `addons/<name>/` (contract in `data/addons.py`):
+its `overlay()` maps glyphs/words to the course's items, and its `TIERS` rows say
+which card field each tier fills. Only the add-on's own deck build hands those
+tiers to `to_card(sym, a.TIERS)`; the public pages and graph call `to_card(sym)`
+and get none. The decks are served only behind the owner-only login at `/wk/`
+and `/pd/`. Authoring detail: `docs/authoring.md`.
+
+What such a card carries (WK deck, 八):
 
 ```jsonc
-"program": { "source": "wanikani",
-  "name": "Big", "kind": "meaning", "level": 1,                    // radical item
-  "kanji": { "name": "Big", "readings": ["ダイ","タイ"], "on": true, "level": 1 } }  // kanji item
+"wk":    { "name": "Fins",  "kind": "mnemonic", "level": 1, "glyph": "ハ", "icon": "fins" },  // radical item
+"kanji": { "name": "Eight", "readings": ["ハチ"], "on": true, "kun": ["や","よう"], "level": 1 } // kanji item
 ```
 
-`kanji.readings` is a **list** (mirrors the binding's `readings`) — a kanji often
-has two on'yomi (大 → ダイ・タイ, 力 → リョク・リキ). They diverge from the radical
-exactly at shape-mnemonic radicals: 八 is radical **Fins** (`mnemonic`, no reading)
-but kanji **Eight** (real meaning, ハチ). Two items, never merged — so the
-non-mapping radical mnemonic and the real kanji meaning coexist instead of one
-overwriting the other. `kanji.on` = true → on'yomi (rendered katakana), else kun.
-A glyph can carry a kanji with **no** radical (三 = kanji Three, no WK radical):
-`program` then holds only `source` + `kanji`.
-The lang-pages projection **collapses both onto one card** (radical + kanji stacked
-in the WaniKani column); srs-tool keeps them as two concepts joined by an unlock
-edge (radical → kanji). Vocabulary will land the same way later (`program.vocab`).
+`kind` = `meaning | mnemonic` (does the course's name transfer as the real
+meaning, or is it a shape-only hook). WK ships radical and kanji as **separate
+items**, never merged, so 八's mnemonic radical name and its real kanji meaning
+coexist; the `/wk/` page stacks both in one column. Pandanese fills `pd` / `pdc`
+the same way on the CN side.
 
 ## Facets (= schedulable concepts)
 
@@ -254,9 +254,8 @@ srs-tool's type-based slots (see Projection).
 
 // bindings
 { "id":"b:木@cn","glyph_id":"g:木","lang":"cn","readings":["mù"],"gloss":"tree; wood" }
-{ "id":"b:木@jp","glyph_id":"g:木","lang":"jp",
-  "readings":{"on":["モク","ボク"],"kun":["き"]},"gloss":"tree; wood",
-  "program":{"source":"wanikani","name":"Tree","kind":"meaning","level":1} }
+{ "id":"b:木@jp","glyph_id":"g:木","lang":"jp","readings":["き"],"gloss":"tree; wood",
+  "yomi":{"on":["ボク","モク"],"kun":["き","こ-"]} }
 
 // edges
 { "from":"g:一","to":"g:木","kind":"composes" }

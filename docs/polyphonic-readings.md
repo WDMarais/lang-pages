@@ -64,9 +64,9 @@ one, so the vast majority of glyphs are untouched.
 ### JP already has this shape
 
 Japanese kanji are inherently multi-reading (音読み/訓読み). Today the primary rides in
-`readings.jp.reading` and the rest in the `program.kanji.on/kun` arrays — a parallel,
-program-tier place. Promoting `reading → list` unifies CN and JP under one mechanism
-(`kana_key` per reading), rather than CN-single / JP-via-program.
+`readings.jp.reading` and the full set in the JP binding's `yomi` (stamped from
+KANJIDIC2) — a parallel, derived place. Promoting `reading → list` unifies CN and JP
+under one mechanism (`kana_key` per reading), rather than CN-single / JP-via-`yomi`.
 
 ## Touchpoints (for whoever implements it)
 
