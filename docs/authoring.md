@@ -58,6 +58,11 @@ the projection.
 `PROGRAM`, `TIERS`, `overlay()`, optional `check()`). The core imports no add-on by
 name and builds fine without any (no tier fields at all) — so an add-on can later
 move to its own repo and be cloned back into `addons/`. nginx 404s `/addons/`.
+An add-on that sets `DECK` gets a level-grouped deck (its glyph cards + each level's
+vocab, its own tier fields only) written there by `build-pages`; its `web/index.html`
+renders it through `cards3.js` with `data-columns` narrowed to its column. Those pages
+are served at `/wk/` and `/pd/` behind the owner-only login (`/etc/nginx/.htpasswd-private`,
+separate from `/author/`'s) — local preview: `/addons/wanikani/web/` on the dev server.
 
 - **WaniKani is derived, not authored.** `addons/wanikani/manifest.json` is WK's own
   subject list (pulled by `python3 addons/wanikani/fetch.py --refresh`); `addon.overlay`

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Pandanese · by level</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/shared/cards3.css">
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover">
+  <div class="cover-masthead">Pandanese · 私用</div>
+  <div class="cover-title">熊猫</div>
+  <div class="cover-py">pandanese</div>
+  <div class="cover-sub"><span class="en">Our glyphs and words, in Pandanese's level order</span><span class="zh-alt">按 Pandanese 等级排列的字与词</span></div>
+  <div class="cover-meta">Private · add-on</div>
+</header>
+
+<section class="bg-white">
+  <div class="wrap">
+    <p class="intro">
+      <span class="en">Every glyph Pandanese teaches that we have a card for, under the
+      first level it reaches (as a radical or a character), then that level's vocabulary.
+      Green: PD's name <strong>is</strong> the real meaning; red-dashed: a shape mnemonic
+      only. Private — PD's ordering and names are theirs, not ours to publish.</span>
+      <span class="zh-alt">按 PD 等级：绿 = 名即字义；红虚线 = 仅形状助记。私用页面。</span>
+    </p>
+
+    <div class="legend">
+      <span><i class="lg-cn"></i> 中文 · 拼音</span>
+      <span><i class="lg-jp"></i> 日本語 · 仮名</span>
+      <span><i class="lg-wk-m"></i> 实义 · <span class="en">real meaning</span></span>
+      <span><i class="lg-wk"></i> 仅助记 ⚠ <span class="en">mnemonic</span></span>
+    </div>
+
+    <div id="cards" data-src="deck.json" data-columns="pd"></div>
+  </div>
+</section>
+
+<footer>
+  <div>Pandanese add-on · private</div>
+</footer>
+
+<script src="/shared/base.js"></script>
+<script src="/shared/vendor/hanzi-writer.min.js"></script>
+<script src="/shared/cards3.js"></script>
+</body>
+</html>
