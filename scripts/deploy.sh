@@ -29,5 +29,5 @@ if [[ -n "${DRY_RUN:-}" ]]; then
   exit 0
 fi
 
-$SSH "$HOST" "cd $DEST && git pull --ff-only && git -C addons pull --ff-only"
+$SSH "$HOST" "cd $DEST && git pull -q --ff-only && git -C addons pull -q --ff-only"
 "${RSYNC[@]}" --stats "$ROOT/audio/" "$HOST:$DEST/audio/" | grep -E 'transferred|deleted' || true

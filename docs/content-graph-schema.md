@@ -89,13 +89,16 @@ are facets. Keeping them apart is what stops the schema exploding.
 
 { "id": "b:木@jp", "glyph_id": "g:木", "lang": "jp", "name": "木",
   "readings": ["き"], "gloss": "tree; wood",
-  "yomi": { "on": ["ボク","モク"], "kun": ["き","こ-"] } }   // from KANJIDIC2
+  "yomi": { "on": ["ボク","モク"], "kun": ["き","こ-"] },   // from KANJIDIC2
+  "yomiAudioKeys": { "on": ["boku","moku"], "kun": ["ki","ko"] } }
 ```
 
 `readings` is the binding's own (authored) reading. The JP binding's `yomi` is the
 full 音/訓 set for a character, stamped by build-graph from `data/kanjidic.json`
-(KANJIDIC2, CC BY-SA 4.0 — `data/fetch-kanjidic.py`). It isn't in `to_card`, so it
-plays no part in the round-trip. Neither does `form` — `{"glyph":"両","animated":false}`
+(KANJIDIC2, CC BY-SA 4.0 — `data/fetch-kanjidic.py`), with `yomiAudioKeys` parallel
+to it: each reading's `audio/jp/` clip (`phonetics_jp.yomi_key` — okurigana dot and
+affix hyphen dropped), `null` where a reading can't be said alone (カッ). It isn't in
+`to_card`, so it plays no part in the round-trip. Neither does `form` — `{"glyph":"両","animated":false}`
 on 两's JP binding — stamped when the JP name is a different single ideograph (两 → 両,
 个 → 個), so /jp/ draws the kanji as Japanese writes it; `animated` says whether its
 stroke data is self-hosted in `shared/hanzi-data/`.

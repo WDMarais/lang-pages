@@ -17,22 +17,20 @@ function kanaFold(r) {
 }
 
 // 音読み / 訓読み from the JP binding's `yomi` — the kanji's KANJIDIC2 readings
-// (data/kanjidic.json, CC BY-SA), stamped by build-graph. The one clip we have is the
-// binding's reading (jpAudioKey), so its ▶ sits on the yomi that reading matches. With
-// no match — and for strokes/components, which have no yomi — the binding's own kana
-// gets a row of its own.
+// (data/kanjidic.json, CC BY-SA), stamped by build-graph with a parallel jp-bank clip
+// per reading (`yomiAudioKeys`). When the binding's own reading is none of them — and
+// for strokes/components, which have no yomi — it gets a row of its own, with its clip.
 function jpRows(b, n) {
   if (!b) { return []; }
-  const y = b.yomi || {}, voiced = b.readings[0] || '';
-  const src = n.jpAudioKey ? `${JP_BANK}${n.jpAudioKey}.mp3` : '';
+  const y = b.yomi || {}, keys = b.yomiAudioKeys || {}, voiced = b.readings[0] || '';
+  const clip = k => (k ? `${JP_BANK}${k}.mp3` : '');
   let placed = false;
-  const items = list => (list || []).map(r => {
-    const hit = !placed && voiced && kanaFold(r) === kanaFold(voiced);
-    placed = placed || hit;
-    return { r, src: hit ? src : '' };
+  const items = cls => (y[cls] || []).map((r, i) => {
+    placed = placed || Boolean(voiced && kanaFold(r) === kanaFold(voiced));
+    return { r, src: clip((keys[cls] || [])[i]) };
   });
-  const rows = [{ cls: 'on', tag: '音', items: items(y.on) }, { cls: 'kun', tag: '訓', items: items(y.kun) }];
-  if (!placed && voiced) { rows.push({ cls: '', tag: '仮', items: [{ r: voiced, src }] }); }
+  const rows = [{ cls: 'on', tag: '音', items: items('on') }, { cls: 'kun', tag: '訓', items: items('kun') }];
+  if (!placed && voiced) { rows.push({ cls: '', tag: '仮', items: [{ r: voiced, src: clip(n.jpAudioKey) }] }); }
   return rows;
 }
 

@@ -103,6 +103,19 @@ def kana_key(reading):
     return key if key and key.isascii() and key.isalpha() else None
 
 
+def yomi_text(yomi):
+    """A KANJIDIC on/kun reading as speakable kana: drop the okurigana dot and the
+    affix hyphen (ひと.つ → ひとつ, ふる- → ふる, -ぶり → ぶり)."""
+    return yomi.replace(".", "").replace("-", "")
+
+
+def yomi_key(yomi):
+    """Bank key of a KANJIDIC reading — one definition for the clip gen-audio cuts
+    and the key build-graph stamps. None when it isn't speakable alone (カッ: a
+    dangling っ that only exists before another mora)."""
+    return kana_key(yomi_text(yomi))
+
+
 def _selftest():
     """Romanize every live JP reading (glyph + example) and report keys, homophone
     merges, and any reading that fails to romanize (would signal a table gap)."""

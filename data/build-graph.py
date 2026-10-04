@@ -20,7 +20,7 @@ from itertools import combinations
 
 from paths import DATA, ROOT, read_json, write_json
 from phonetics import cn_key, sentence_key, word_key
-from phonetics_jp import kana_key
+from phonetics_jp import kana_key, yomi_key
 from symbols_io import (
     load_symbols,
     load_words,
@@ -227,6 +227,9 @@ def build():
             # `yomi` — the reading CLASSES /jp/ shows. Not in `to_card`: no round-trip.
             if yomi := kanjidic.get(g):
                 bindings[-1]["yomi"] = yomi
+                # each reading's jp-bank clip, parallel to it (None: unspeakable alone)
+                bindings[-1]["yomiAudioKeys"] = {cls: [yomi_key(r) for r in rs]
+                                                 for cls, rs in yomi.items()}
             # the JP kanji is its own written form when it isn't ours (两 → 両, 个 → 個):
             # /jp/ draws that instead, animated when its stroke data is self-hosted.
             # A kana or multi-character name (なべぶた), or a stroke's (丶 点), is a label.
