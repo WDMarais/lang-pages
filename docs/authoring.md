@@ -85,7 +85,9 @@ separate from `/author/`'s) — local preview: `/addons/wanikani/web/` on the de
 Entries omit `source` (the file says it); `symbols_io.load_symbols` / `load_words`
 merge them back, so every consumer still sees `sym["programs"]` / `word["program"]`.
 `check-source` rejects a `programs`/`program` field left in a symbol or word, a PD
-overlay key that names no glyph or word, and a WK link to a missing glyph or WK item.
+overlay key that names no glyph or word, a WK link to a missing glyph or WK item, and
+any symbol/word text (an `extra` note, say) matching an add-on's `MENTIONS` pattern —
+a course's name for a glyph goes in its overlay, never in the public prose.
 Each add-on's `TIERS` rows say how its entries flatten onto its own deck's cards
 (`symbols_io.PROGRAM_TIERS` is just their concatenation, for the gate). Current tiers:
 

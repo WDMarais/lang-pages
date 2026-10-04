@@ -11,6 +11,8 @@ then builds without it). Contract, all module-level:
   TIERS    tier rows for symbols_io.PROGRAM_TIERS
   overlay()                 → {"glyphs": {…}, "words": {…}[, "derived": True]}
   check(rep, syms, words)   optional — the add-on's own source checks, for check-source
+  MENTIONS optional regex — the course's names; check-source errors if any authored
+           symbol/word text matches (the public core never names a course)
   DECK     optional path — build-pages writes the add-on's level-grouped card deck
            there (its web/ page, served only behind the private login)
 """
