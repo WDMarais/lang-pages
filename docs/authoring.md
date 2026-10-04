@@ -56,11 +56,13 @@ the projection.
 **Course tags (WK/PD) are not in the symbol file.** Each course is an **add-on**,
 `addons/<name>/`, found by `data/addons.py` (contract in its docstring: `ORDER`,
 `PROGRAM`, `TIERS`, `overlay()`, optional `check()`). The core imports no add-on by
-name and builds fine without any (no tier fields at all) — so an add-on can later
-move to its own repo and be cloned back into `addons/`. nginx 404s `/addons/`.
+name, so an add-on can later move to its own repo and be cloned back into `addons/`.
+**The public pages and graph never carry course fields**, add-ons present or not:
+`to_card` overlays tiers only when handed them. nginx 404s `/addons/`.
 An add-on that sets `DECK` gets a level-grouped deck (its glyph cards + each level's
 vocab, its own tier fields only) written there by `build-pages`; its `web/index.html`
-renders it through `cards3.js` with `data-columns` narrowed to its column. Those pages
+renders it through `cards3.js`, adding its column from `web/column.js` via
+`registerColumn` (icons + meaning/mnemonic coding: `shared/course.{js,css}`). Those pages
 are served at `/wk/` and `/pd/` behind the owner-only login (`/etc/nginx/.htpasswd-private`,
 separate from `/author/`'s) — local preview: `/addons/wanikani/web/` on the dev server.
 
@@ -94,8 +96,8 @@ how entries flatten onto cards and nest into the graph). Current tiers:
 | pandanese | radical | cn | `pd` | name, level, kind, icon |
 | pandanese | character | cn | `pdc` | name, kind, level |
 
-Adding a new tier (e.g. WK vocab) is **one row** in `PROGRAM_TIERS`, not a parallel
-edit across `to_card` / `bind_programs` / `emit_card`.
+Adding a new tier (e.g. WK vocab) is **one row** in the add-on's `TIERS`, plus its
+rendering in that add-on's `web/column.js`.
 
 **Editorial order** lives in `data/symbols/_spine.json` (`{"order": [...]}`). Files
 missing from the spine are appended sorted (nothing is silently dropped), but add

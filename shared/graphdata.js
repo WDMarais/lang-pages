@@ -85,18 +85,6 @@ function gdView(b) {
   if (b.appearsIn) { v.appearsIn = { char: b.appearsIn.glyph, reading: b.appearsIn.reading, gloss: b.appearsIn.gloss }; }
   return v;
 }
-function gdWk(jp) {
-  const p = jp && jp.program;
-  if (!p || p.source !== 'wanikani' || !p.name) { return null; }
-  const wk = { name: p.name, level: p.level, kind: p.kind };
-  if (p.altglyph) { wk.glyph = p.altglyph; }
-  if (p.icon) { wk.icon = p.icon; }
-  return wk;
-}
-function gdKanji(jp) {
-  const k = jp && jp.program && jp.program.kanji;
-  return k ? { name: k.name, readings: k.readings, on: k.on, level: k.level } : null;
-}
 function cardFromNode(G, node) {
   const cn = G.bindById[`b:${node.glyph}@cn`], jp = G.bindById[`b:${node.glyph}@jp`];
   return {
@@ -105,7 +93,7 @@ function cardFromNode(G, node) {
     // content-keyed bank keys stamped on the node by build-graph (cnSrc/jpSrc)
     cnAudioKey: node.cnAudioKey, cnExAudioKey: node.cnExAudioKey,
     jpAudioKey: node.jpAudioKey, jpExAudioKey: node.jpExAudioKey,
-    cn: gdView(cn), jp: gdView(jp), wk: gdWk(jp), kanji: gdKanji(jp),
+    cn: gdView(cn), jp: gdView(jp),
   };
 }
 
@@ -114,11 +102,8 @@ function gdFacts(G, glyph) {
   const cn = G.bindById[`b:${glyph}@cn`], jp = G.bindById[`b:${glyph}@jp`];
   const py = (cn && cn.readings[0]) || '';
   const kana = (jp && jp.readings[0]) || '';
-  const p = jp && jp.program;
   return {
     py, kana,
     gloss: (cn && cn.gloss) || (jp && jp.gloss) || '',
-    wk: p && p.source === 'wanikani' ? p.name : '',
-    mean: p && p.kind === 'meaning',
   };
 }

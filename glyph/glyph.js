@@ -166,7 +166,7 @@ function render(r) {
     ${isWord ? wordBody(n) : glyphBody(n, surface)}
     ${assets(n, r, isWord)}`;
 
-  // the full four-view card, for a real glyph only (cards3 needs both bindings)
+  // the full comparison card, for a real glyph only (cards3 needs both bindings)
   if (!isWord && r.state === 'real') {
     document.getElementById('examples').innerHTML = renderCard(cardFromNode(G, n));
   } else {

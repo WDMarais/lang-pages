@@ -48,10 +48,6 @@ function renderCoverage() {
   const P = partition();
   const tier = k => P.real.filter(n => n.tier === k).length;
   const charN = tier('char');
-  const withKanji = P.real.filter(n => {
-    const jp = CON.bindings.find(b => b.id === `b:${n.glyph}@jp`);
-    return jp && jp.program && jp.program.kanji;
-  }).length;
   const withHw = P.real.filter(n => n.media && n.media.animated).length;
 
   const tiles = [
@@ -85,7 +81,6 @@ function renderCoverage() {
         </div>`)}
     </div>
     <div class="cov-bars">
-      ${bar('kanji meaning authored', withKanji, charN)}
       ${bar('stroke animation', withHw, P.real.length)}
     </div>`;
 }

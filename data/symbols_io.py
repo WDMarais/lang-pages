@@ -136,7 +136,7 @@ def load_words(overlays=None):
 # teaches it as a radical") into one muddle. Untangled: each axis is its own rule,
 # and program-radical NO LONGER drives membership — that a course happens to teach
 # 七/上/メ as a "radical" is an accident of the course, not a fact about the glyph,
-# so it stays only as a per-card annotation (to_card still surfaces the WK item).
+# so it stays only as an annotation in that course's own private deck.
 def on_strokes(sym):
     return sym["class"] == "stroke"
 
@@ -165,34 +165,32 @@ def on_characters(sym):
     return sym["class"] == "char" and not sym.get("form_only")
 
 
-# ── source-program tiers: single source of truth ────────────────────────────
-# A glyph's programs[] entries (keyed by source+role) project onto flat card
-# fields and, in the graph, nest back onto a per-language `program` object. Each
-# tier is described ONCE here; to_card + bind_programs/unbind_programs (below) and
-# build-pages.emit_card all derive from it, so adding a tier (e.g. a WK/PD vocab
-# item) is a single row rather than a parallel edit at four hand-rolled sites.
+# ── source-program tiers: rows live in each add-on ──────────────────────────
+# A glyph's programs[] entries (keyed by source+role) project onto flat card fields
+# — but only in an add-on's own private deck (build-pages.build_addon_decks). The
+# public projection (pages + graph) is the core with no course on it: to_card's
+# default is no tiers. Columns of a tier row:
 #   card    flat card-field name (wk/kanji/pd/pdc)
-#   lang    which language binding the tier rides on (WK=jp, Pandanese=cn)
-#   nest    None → the tier's fields flatten onto `program`; else nested under
-#           program[nest] (WK ships radical+kanji, Pandanese radical+character —
-#           the primary/radical tier flattens, the single-glyph tier nests)
+#   lang    which language the tier rides on (WK=jp, Pandanese=cn)
+#   nest    None → the course's primary (radical) tier; else the single-glyph tier
+#           (WK ships radical+kanji, Pandanese radical+character)
 #   fields  card-side field names, in canonical emit order; absent ones are skipped
-#   rename  card-field → symbol/graph-field, for the lone altglyph↔glyph mismatch
+#   rename  card-field → symbol-field, for the lone altglyph↔glyph mismatch
 #   always  card always carries this key (None when absent) — only the WK radical
-PROGRAM_TIERS = [t for a in discover() for t in a.TIERS]  # rows live in each add-on
-TIER_BY_CARD = {t["card"]: t for t in PROGRAM_TIERS}
+PROGRAM_TIERS = [t for a in discover() for t in a.TIERS]  # every add-on's rows
 
 
 def _pick(entry, src):
-    """Copy `entry`'s fields out of dict `src`, applying the card↔store rename and
-    skipping absent (optional) fields. Same mapping both directions — the store key
-    for card-field f is rename[f], whether `src` is a symbol program or a graph one."""
+    """Copy `entry`'s fields out of the symbol program `src`, applying the card↔store
+    rename (the store key for card-field f is rename[f]) and skipping absent ones."""
     rn = entry.get("rename", {})
     return {f: src[rn.get(f, f)] for f in entry["fields"] if rn.get(f, f) in src}
 
 
 # ── symbol → card (the lang-pages presentation shape) ───────────────────────
-def to_card(sym):
+def to_card(sym, tiers=()):
+    """The card shape. `tiers` = the course tier rows to overlay (an add-on deck
+    passes its own TIERS); the public pages and graph pass none."""
     prog = {(p["source"], p["role"]): p for p in sym.get("programs", [])}
     card = {
         "glyph": sym["glyph"],
@@ -206,7 +204,7 @@ def to_card(sym):
     # see docs/traditional-script.md. Passed through so both projections carry it.
     if "script" in sym:
         card["script"] = sym["script"]
-    for t in PROGRAM_TIERS:
+    for t in tiers:
         p = prog.get((t["source"], t["role"]))
         if p:
             card[t["card"]] = _pick(t, p)
@@ -232,49 +230,4 @@ def card_audio_keys(cn, jp):
         out["jpAudioKey"] = k
     if k := kana_key((jp.get("appearsIn") or {}).get("reading")):
         out["jpExAudioKey"] = k
-    return out
-
-
-# ── card ⇄ graph `program` object (the two inverse graph projections) ────────
-def bind_programs(lang, card):
-    """Assemble the per-language `program` object for a binding from card fields:
-    the radical tier flattens onto it, the single-glyph tier nests under its key."""
-    prog, source = {}, None
-    for t in PROGRAM_TIERS:
-        if t["lang"] != lang:
-            continue
-        val = card.get(t["card"])
-        if not val:
-            continue
-        source = t["source"]
-        if t["nest"] is None:
-            rn = t.get("rename", {})
-            for f in t["fields"]:
-                if f in val:
-                    prog[rn.get(f, f)] = val[f]
-        else:
-            prog[t["nest"]] = {f: val[f] for f in t["fields"] if f in val}
-    return {"source": source, **prog} if source else None
-
-
-def unbind_programs(program, lang):
-    """Inverse of bind_programs: recover the flat card fields from a binding's
-    `program`. Presence of a top-level `name` marks the radical tier as present
-    (a program carrying only the nested tier has none)."""
-    out = {}
-    for t in PROGRAM_TIERS:
-        if t["lang"] != lang:
-            continue
-        val = None
-        if program and program.get("source") == t["source"]:
-            if t["nest"] is None:
-                if "name" in program:
-                    val = _pick(t, program)
-            elif program.get(t["nest"]):
-                val = {f: program[t["nest"]][f] for f in t["fields"]
-                       if f in program[t["nest"]]}
-        if val is not None:
-            out[t["card"]] = val
-        elif t.get("always"):
-            out[t["card"]] = None
     return out
