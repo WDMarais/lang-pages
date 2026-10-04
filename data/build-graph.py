@@ -15,9 +15,10 @@ Run: python3 data/build-graph.py
 Schema: docs/content-graph-schema.md
 """
 import sys
+import unicodedata
 from itertools import combinations
 
-from paths import DATA, read_json, write_json
+from paths import DATA, ROOT, read_json, write_json
 from phonetics import cn_key, sentence_key, word_key
 from phonetics_jp import kana_key
 from symbols_io import (
@@ -33,6 +34,7 @@ from symbols_io import (
 TIER = {"stroke": "stroke", "comp": "component", "char": "char"}
 TAG = {v: k for k, v in TIER.items()}
 ROLE_VALUES = {"semantic", "phonetic", "form"}  # functional role of a part in a whole
+HANZI_DATA = ROOT / "shared/hanzi-data"               # self-hosted stroke data, one <glyph>.json each
 AUDIO_LANGS = {"cn", "jp"}                        # languages the sentence bank can voice
 # Authored enrichment edges all share ONE graph kind, `association` (soft, symmetric,
 # non-gating — docs/authored-edges.md), discriminated by `type` (the relation) and
@@ -75,6 +77,13 @@ def load_kanjidic():
     source of a kanji's readings, so no page needs a course for them."""
     p = DATA / "kanjidic.json"
     return read_json(p)["glyphs"] if p.exists() else {}
+
+
+def jp_form(glyph, name):
+    """{"glyph", "animated"} when the JP name is a different single ideograph."""
+    if len(name) != 1 or name == glyph or not unicodedata.name(name, "").startswith("CJK"):
+        return None
+    return {"glyph": name, "animated": (HANZI_DATA / f"{name}.json").exists()}
 
 
 def source_of(sym):
@@ -218,6 +227,11 @@ def build():
             # `yomi` — the reading CLASSES /jp/ shows. Not in `to_card`: no round-trip.
             if yomi := kanjidic.get(g):
                 bindings[-1]["yomi"] = yomi
+            # the JP kanji is its own written form when it isn't ours (两 → 両, 个 → 個):
+            # /jp/ draws that instead, animated when its stroke data is self-hosted.
+            # A kana or multi-character name (なべぶた), or a stroke's (丶 点), is a label.
+            if c["tag"] != "stroke" and (form := jp_form(g, c["jp"]["name"])):
+                bindings[-1]["form"] = form
 
             # denotes → bare referent stub, keyed by the ASCII meaning-slug so the
             # concept spine carries no CN/JP bias. The label is resolved later, once

@@ -102,7 +102,7 @@ an unordered `between` set of ≥2; build-graph splits that into two output piec
 - `cluster` — every clique link points back at the one cluster record.
 - `source: "authored"` — provenance tag (see below).
 - `"clusters"` is a **sibling key** of `"edges"`. Existing consumers (`graph.js`,
-  `cardsJP.js`, `console.js`) read `.edges` as an array and are unaffected.
+  `focus.js`, `console.js`) read `.edges` as an array and are unaffected.
 
 **Clique, not a star.** The alternative — reify the cluster as a node and emit
 `member-of` edges — is arguably the more correct model for an n-ary relation, but it

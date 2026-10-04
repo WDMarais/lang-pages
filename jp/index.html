@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="../shared/base.css">
 <link rel="stylesheet" href="../shared/cards3.css">
-<link rel="stylesheet" href="../shared/cardsJP.css">
+<link rel="stylesheet" href="../shared/focus.css">
 </head>
 <body>
 
@@ -33,14 +33,15 @@
     </p>
   </div>
 
-  <div id="jp-app" class="jp-layout">
-    <nav class="jp-rail"></nav>
-    <main class="jp-focus"></main>
+  <div id="focus-app" class="fc-layout" data-lang="jp">
+    <nav class="fc-rail"></nav>
+    <main class="fc-focus"></main>
   </div>
 
   <div class="wrap">
     <p class="intro" style="margin-top:1rem">
-      → <a href="/kangxi/">康熙部首</a> — the same glyphs side by side (中文 · 日本語).
+      → <a href="/cn/">中文</a> — the same glyphs, Chinese-first ·
+      <a href="/kangxi/">康熙部首</a> — side by side (中文 · 日本語).
     </p>
   </div>
 </section>
@@ -56,6 +57,6 @@
 <script src="../shared/vendor/hanzi-writer.min.js"></script>
 <script src="../shared/cards3.js"></script>
 <script src="../shared/graphdata.js"></script>
-<script src="../shared/cardsJP.js"></script>
+<script src="../shared/focus.js"></script>
 </body>
 </html>

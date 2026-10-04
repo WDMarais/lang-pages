@@ -95,7 +95,10 @@ are facets. Keeping them apart is what stops the schema exploding.
 `readings` is the binding's own (authored) reading. The JP binding's `yomi` is the
 full 音/訓 set for a character, stamped by build-graph from `data/kanjidic.json`
 (KANJIDIC2, CC BY-SA 4.0 — `data/fetch-kanjidic.py`). It isn't in `to_card`, so it
-plays no part in the round-trip.
+plays no part in the round-trip. Neither does `form` — `{"glyph":"両","animated":false}`
+on 两's JP binding — stamped when the JP name is a different single ideograph (两 → 両,
+个 → 個), so /jp/ draws the kanji as Japanese writes it; `animated` says whether its
+stroke data is self-hosted in `shared/hanzi-data/`.
 
 ## Course add-ons (private, outside the graph)
 

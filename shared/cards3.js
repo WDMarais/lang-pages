@@ -323,7 +323,7 @@ function wordStrip(words) {
 
 // The one HanziWriter.create call for the site: colours, speed, and the self-hosted
 // APL data loader in ONE place, so the grid lifecycle (initHanzi) and the JP focus
-// pane (cardsJP.jpFocusHanzi) can't drift on options — they were copy-pasted into two
+// pane (focus.fcHanzi) can't drift on options — they were copy-pasted into two
 // files, which is where the /jp/ writer leak was born. `sz` sizes the SVG; `opts`
 // overrides per-caller (the focus pane pins its own padding). Callers own the loop and
 // (for the grid) the IntersectionObserver; this owns only the create contract.

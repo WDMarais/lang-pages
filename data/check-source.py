@@ -212,7 +212,7 @@ def check_symbol(rep, g, s):
         if not isinstance(form.get("animated"), bool):
             rep.err(where, "form.animated must be a bool")
         elif form["animated"] and not (ROOT / "shared" / "hanzi-data" / f"{g}.json").exists():
-            # animated promises a local stroke-data file — cards3/cardsJP fetch it to
+            # animated promises a local stroke-data file — cards3/focus fetch it to
             # animate the tile, so animated=True with no file is a 404 (a silent,
             # blank animation). The file may be native (fetch.py <glyph>) or lifted
             # from a parent (fetch.py --lift) — either way it must exist here.
