@@ -238,7 +238,7 @@ function collect() {
 function readingOf(host) {
   const q = s => host.querySelector(s);
   const r = { name: q('.rd-name').value.trim() };
-  if (isStr(q('.rd-reading').value)) r.reading = q('.rd-reading').value.trim();
+  r.reading = q('.rd-reading').value.trim();   // always present; "" = no reading yet (the corpus convention)
   r.gloss = q('.rd-gloss').value.trim();
   if (isStr(q('.rd-extra').value)) r.extra = q('.rd-extra').value.trim();
   const ai = { char:q('.ai-char').value.trim(), reading:q('.ai-reading').value.trim(), gloss:q('.ai-gloss').value.trim() };
@@ -248,7 +248,8 @@ function readingOf(host) {
 
 function collectScript() {
   if (!$('scriptOn').checked) return null;
-  const s = { keyed: $('scriptKeyed').value };
+  const s = {};
+  if ($('scriptKeyed').value !== 'simplified') s.keyed = $('scriptKeyed').value;  // simplified = the default, omitted
   if ($('scriptSame').checked) { s.same = true; return s; }
   for (const which of ['simplified','traditional']) {
     const host = which==='simplified' ? $('scriptSimp') : $('scriptTrad');
