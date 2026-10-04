@@ -1,6 +1,6 @@
 {
   "program": "pandanese",
-  "_note": "Pandanese tags, moved verbatim out of data/symbols + data/words.json (program separation, 2026-10-03). PD has no API, so this is the authored PD source: new PD ingests add here. Merged back by symbols_io.load_symbols / load_words.",
+  "_note": "Pandanese tags, moved verbatim out of data/symbols + data/words.json (program separation, 2026-10-03). PD has no API, so this is the authored PD source: new PD ingests add here. Loaded by addon.overlay; merged back by symbols_io.load_symbols / load_words.",
   "glyphs": {
     "一": [
       {

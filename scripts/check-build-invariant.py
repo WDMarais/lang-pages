@@ -7,7 +7,7 @@ data), and those are committed — so "rebuild changes nothing vs HEAD" is the w
 invariant, with no output list to keep in sync.
 
     python3 scripts/check-build-invariant.py                  # authored = symbols + words
-    python3 scripts/check-build-invariant.py data/programs/   # also allow these to differ
+    python3 scripts/check-build-invariant.py addons/         # also allow these to differ
 
 A path fails if, after the build, it differs from HEAD (or is new) and is neither
 authored nor something you had already edited before the build that the build then

@@ -58,7 +58,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html"]
 # Tracked but deliberately NOT served (nginx 404s them: course data, build input only).
 # Inverted check: these must 404 — a 200 is a leak, not a pass.
-PRIVATE = ["data/programs/*"]
+PRIVATE = ["addons/*", "data/programs/*"]
 UA = "lang-pages-check-deploy (+https://github.com/WDMarais/lang-pages)"
 
 # One keep-alive connection per worker thread, reused across the files that
@@ -200,7 +200,7 @@ def main(argv):
         print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
     if exposed:
         print(f"==> {len(exposed)} private file(s) served -- re-apply the nginx config "
-              "(scripts/nginx.conf: location ^~ /data/programs/)")
+              "(scripts/nginx.conf: location ^~ /addons/)")
     return 1 if (drift or cache or exposed) else 0
 
 
