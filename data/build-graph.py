@@ -71,6 +71,14 @@ def load_authored():
     return {"edges": d.get("edges", []), "nodes": d.get("nodes", [])}
 
 
+def load_kanjidic():
+    """Our characters' on/kun readings from KANJIDIC2 (data/kanjidic.json, written by
+    fetch-kanjidic.py) — {glyph: {"on": […], "kun": […]} | None}. The open-dictionary
+    source of a kanji's readings, so no page needs a course for them."""
+    p = DATA / "kanjidic.json"
+    return read_json(p)["glyphs"] if p.exists() else {}
+
+
 def source_of(sym):
     """Graph provenance (which authoring bucket) — derived from structural class
     now that page membership lives in the symbols_io projection rules."""
@@ -194,6 +202,7 @@ def build():
         if role:
             e["role"] = role
         return e
+    kanjidic = load_kanjidic()
     cards_by_source = {"radicals": [], "strokes": []}
     for sym in symbols.values():
         cards_by_source[source_of(sym)].append(to_card(sym))
@@ -214,6 +223,10 @@ def build():
                 nodes[f"g:{g}"]["script"] = c["script"]
             bindings.append(make_binding(g, "cn", c["cn"], c))
             bindings.append(make_binding(g, "jp", c["jp"], c))
+            # the kanji's dictionary readings (KANJIDIC2) ride on the JP binding as
+            # `yomi` — the reading CLASSES /jp/ shows. Not in `to_card`: no round-trip.
+            if yomi := kanjidic.get(g):
+                bindings[-1]["yomi"] = yomi
 
             # denotes → bare referent stub, keyed by the ASCII meaning-slug so the
             # concept spine carries no CN/JP bias. The label is resolved later, once

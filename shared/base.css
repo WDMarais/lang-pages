@@ -172,6 +172,8 @@ body.hide-en details.vnote[open] > summary::before { content: '− 文化注释'
 
 /* ── Footer ────────────────────────────────────── */
 footer { background: var(--ink); color: rgba(255,255,255,0.3); text-align: center; padding: 2rem 1rem; font-size: calc(0.7rem * var(--scale)); letter-spacing: 0.12em; }
+footer .credit { margin-top: 0.4rem; letter-spacing: 0.04em; }
+footer .credit a { color: rgba(255,255,255,0.5); }
 
 /* ── Responsive ────────────────────────────────── */
 @media (max-width: 620px) {
