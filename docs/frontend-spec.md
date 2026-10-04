@@ -71,9 +71,9 @@ The oldest pages, predating cards3; own vcard schema, hand-authored.
 **The problem.** "A glyph card" is projected in **three** places from three inputs:
 - `cards3.renderCard(c)` ← the built page JSON (`symbols_io.to_card`, Python)
 - `graphdata.gdView(b)` ← a binding, for /graph/ + /glyph/ (JS reimplementation)
-- `cardsJP.jpFocusCard(…)` ← graph node + binding, JP view (JS reimplementation)
+- `focus.fcCard(…)` ← graph node + one binding, /jp/ or /cn/ view (JS reimplementation; was `cardsJP`)
 
-…plus **two** HanziWriter lifecycles (`cards3.initHanzi` + `cardsJP.jpFocusHanzi`). Adding
+…plus **two** HanziWriter lifecycles (`cards3.initHanzi` + `focus.fcHanzi`). Adding
 a field to "a card" means threading it through three renderers; the `/jp/` writer leak
 happened precisely because cardsJP reimplemented cards3's init.
 
@@ -101,8 +101,8 @@ binding[lang] = {            // ONE per language — the interface OVER the core
   *that language's* rendering of it — which is exactly why `gloss` is per-language while
   `referents` are core.
 - **Renderers select interfaces over one core.** The comparison card (cards3) renders
-  core + *both* bindings side by side; the JP focus card (cardsJP) renders core + the *JP*
-  binding, JP-forward. Neither widens a shared schema; each asks for the interfaces it draws.
+  core + *both* bindings side by side; the focus card (focus.js) renders core + *one*
+  binding (JP or CN), language-forward. Neither widens a shared schema; each asks for the interfaces it draws.
 - **Strict at ingest, tolerant at render.** A binding may carry a field a given renderer
   doesn't handle yet (a future JP pitch-accent); the renderer quietly ignores it and
   nothing breaks (additive / monotonic enrichment). The guard against that hiding *typos*
@@ -138,7 +138,7 @@ fragmented. The gap is a **component layer** between tokens and page CSS:
 tokens (base.css)  →  components (card / tile / panel / vcard / bank)  →  page css
 ```
 
-Today `cards3.css`, `cardsJP.css`, `confusable.css` are de-facto component CSS, but the
+Today `cards3.css`, `focus.css`, `confusable.css` are de-facto component CSS, but the
 bespoke lessons re-author their own vcard styling. Target: extract shared component
 classes so `xi-zhuang`/`yan-se` (and future lessons) style from the same vocabulary.
 
