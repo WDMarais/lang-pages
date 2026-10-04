@@ -5,6 +5,7 @@
         strokes/strokes.json       on_strokes
         characters/characters.json on_characters
         kangxi/kangxi.json         on_kangxi ⋈ data/kangxi.json (the 214 spine)
+        addons/<name>/web/deck.json  each add-on's tagged glyphs + words, by level
 
 The card files are GENERATED (kept committed so deploy stays build-free). Which
 page a glyph lands on is a projection rule, not a stored 'source'. The radical
@@ -21,10 +22,13 @@ Run: python3 data/build-pages.py
 """
 import json, sys
 from collections import defaultdict
+from pathlib import Path
 
+from addons import discover
 from paths import ROOT, DATA, read_json
 from symbols_io import (
     load_symbols,
+    load_words,
     to_card,
     card_audio_keys,
     referent_slug,
@@ -163,6 +167,42 @@ def build_kangxi_page(syms):
           f"{len(annex)} annex)")
 
 
+def build_addon_decks(syms):
+    """One level-grouped deck per add-on that declares a DECK path (served only behind
+    the private login — scripts/nginx.conf): every symbol the add-on tags, under the
+    earliest level it reaches on any of its tiers, plus that level's tagged words.
+    A deck carries only its own add-on's tier fields — the courses stay decoupled."""
+    words = load_words()
+    for a in discover():
+        if not hasattr(a, "DECK"):
+            continue
+        mine = {t["card"] for t in a.TIERS}
+        others = {t["card"] for t in PROGRAM_TIERS} - mine
+        levels = defaultdict(lambda: {"cards": [], "words": []})
+        for sym in syms.values():
+            c = to_card(sym)
+            lv = [c[k]["level"] for k in mine if c.get(k)]
+            if not lv:
+                continue
+            for k in others:
+                c.pop(k, None)
+            stamp_audio(c)
+            levels[min(lv)]["cards"].append(c)
+        for w in words:
+            p = w.get("program")
+            if p and p["source"] == a.PROGRAM:
+                levels[p["level"]]["words"].append(
+                    {k: w[k] for k in ("surface", "reading", "gloss") if k in w})
+        groups = [{"title": f"Lv.{lv}", "sub": f"level {lv}", **levels[lv]}
+                  for lv in sorted(levels)]
+        path = Path(a.DECK)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"groups": groups}, ensure_ascii=False, indent=2) + "\n")
+        n = sum(len(g["cards"]) for g in groups)
+        print(f"{a.PROGRAM + ' deck':24} {n:3} cards, "
+              f"{sum(len(g['words']) for g in groups)} words, {len(groups)} levels")
+
+
 def main():
     syms = load_symbols()
     pages = [
@@ -182,6 +222,7 @@ def main():
         print(f"{name+'.json':24} {len(cards):3} cards")
 
     build_kangxi_page(syms)
+    build_addon_decks(syms)
 
     char_only = [g for g, sym in syms.items()
                  if sym["class"] == "char" and not on_kangxi(sym)]

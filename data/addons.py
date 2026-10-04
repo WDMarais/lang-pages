@@ -11,6 +11,8 @@ then builds without it). Contract, all module-level:
   TIERS    tier rows for symbols_io.PROGRAM_TIERS
   overlay()                 → {"glyphs": {…}, "words": {…}[, "derived": True]}
   check(rep, syms, words)   optional — the add-on's own source checks, for check-source
+  DECK     optional path — build-pages writes the add-on's level-grouped card deck
+           there (its web/ page, served only behind the private login)
 """
 import importlib.util
 

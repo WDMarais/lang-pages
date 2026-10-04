@@ -221,6 +221,24 @@ function kanjiItem(k) {
         </div>`;
 }
 
+// ── Program columns: the hook course add-ons render through ──
+// The comparison card is 中文 · 日本語 in the middle; a program's column sits on its
+// language's side (CN-side left, JP-side right). registerColumn(name, side, render)
+// adds one; a page narrows the set with <div id="cards" data-columns="wk"> (default:
+// every registered column). WK and PD are registered here for now — they move into
+// their add-ons' own page scripts once the public pages stop carrying them.
+const COLUMNS = [];
+let SHOW_COLUMNS = null;  // null = all; else the names from data-columns
+function registerColumn(name, side, render) {
+  COLUMNS.push({ name, side, render });
+}
+function cardColumns(side) {
+  return COLUMNS.filter(col => col.side === side
+    && (!SHOW_COLUMNS || SHOW_COLUMNS.includes(col.name)));
+}
+registerColumn('pd', 'left', c => pdView(c.pd, c.pdc));
+registerColumn('wk', 'right', c => wkView(c.wk, c.kanji));
+
 const TAG_LABEL = { stroke: '笔画', comp: '部件', char: '字' };
 
 // Kangxi-spine stub: a radical we haven't built a full card for yet. Compact,
@@ -352,6 +370,7 @@ function renderCard(c) {
   const tagCls = c.tag === 'char' ? 'tag-char' : (c.tag === 'comp' ? 'tag-comp' : '');
   const tag = html`<span class="sc-tag ${tagCls}">${TAG_LABEL[c.tag] || '笔画'}</span>`;
   const kx = c.kx ? html`<span class="sc-kx">${c.kx}</span>` : '';
+  const left = cardColumns('left'), right = cardColumns('right');
   return html`
     <div class="scard">
       <div class="sc-glyph">
@@ -361,11 +380,11 @@ function renderCard(c) {
         ${scriptChip(c.script)}
         ${img}
       </div>
-      <div class="sc-views">
-        ${pdView(c.pd, c.pdc)}
+      <div class="sc-views sc-n${left.length + right.length + 2}">
+        ${left.map(col => col.render(c))}
         ${langView('v-cn', '中文', c.cn, cnSrc(c, false), cnSrc(c, true))}
         ${langView('v-jp', '日本語', c.jp, jpSrc(c, false), jpSrc(c, true))}
-        ${wkView(c.wk, c.kanji)}
+        ${right.map(col => col.render(c))}
       </div>
     </div>`;
 }
@@ -456,7 +475,17 @@ function renderGroup(g) {
   if (LAYOUT === 'radical') {
     return html`<div class="sc-group">${head}<div class="rk-grid">${g.cards.map(renderKangxiCard)}</div></div>`;
   }
-  return html`<div class="sc-group">${head}${g.cards.map(renderCard)}</div>`;
+  return html`<div class="sc-group">${head}${g.cards.map(renderCard)}${wordStrip(g.words)}</div>`;
+}
+
+// A group's words (an add-on deck lists each level's vocab under its glyph cards).
+function wordStrip(words) {
+  if (!words || !words.length) { return ''; }
+  return html`
+    <div class="sc-words">${words.map(w => html`
+      <span class="sc-word" title="${w.gloss || ''}"><span class="sc-word-s">${w.surface}</span>${
+        w.reading && w.reading !== w.surface ? html`<span class="sc-reading">${w.reading}</span>` : ''}<span class="sc-word-g en">${w.gloss || ''}</span></span>`)}
+    </div>`;
 }
 
 // The one HanziWriter.create call for the site: colours, speed, and the self-hosted
@@ -473,14 +502,14 @@ function hzCreate(el, char, sz, opts) {
     strokeColor: navy, outlineColor: '#D8D2C4', showOutline: true,
     strokeAnimationSpeed: 1, delayBetweenStrokes: 240,
     charDataLoader: (c, onComplete) =>
-      fetch(`../shared/hanzi-data/${c}.json`).then(r => r.json()).then(onComplete),
+      fetch(`/shared/hanzi-data/${c}.json`).then(r => r.json()).then(onComplete),
     ...(opts || {}),
   });
 }
 
 // Data-driven stroke-order animation for character cards (`animated: true`).
 // Self-hosted: lib in shared/vendor, per-char data in shared/hanzi-data (APL).
-// Module pages live one level deep, so ../shared/ resolves for all of them.
+// Root-absolute, so it resolves from any page depth (the add-on pages included).
 function initHanzi() {
   if (typeof HanziWriter === 'undefined') { return; }
   const nodes = document.querySelectorAll('.sc-hw');
@@ -524,6 +553,7 @@ function initHanzi() {
 const host = document.getElementById('cards');
 if (host) {
   LAYOUT = host.dataset.layout || '';
+  if (host.dataset.columns !== undefined) { SHOW_COLUMNS = host.dataset.columns.split(/\s+/).filter(Boolean); }
   if (LAYOUT === 'radical') { host.classList.add('rk-host'); }  // break the tile grid out wider
   fetch(host.dataset.src)
     .then(r => r.json())

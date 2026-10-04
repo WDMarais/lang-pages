@@ -29,7 +29,8 @@ file — the actual cost of a 1000-file check against a small instance.
 
 Env: HOST (default cn.wdmarais.dev), REF (default origin/main), JOBS (default 24).
 Exit: 0 all match (or only auth-gated paths, reported but unverifiable) · 1 drift
-found, or a PRIVATE path (course data) served instead of 404'd · 2 no tracked file
+found, a PRIVATE path (course data) served instead of 404'd, or a GATED route
+(the add-on pages) answering without a login · 2 no tracked file
 matched the patterns.
 
 Ported from the original bash version, whose two bugs were both shell footguns:
@@ -59,6 +60,9 @@ DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html"]
 # Tracked but deliberately NOT served (nginx 404s them: course data, build input only).
 # Inverted check: these must 404 — a 200 is a leak, not a pass.
 PRIVATE = ["addons/*", "data/programs/*"]
+# Served, but only behind the owner-only login (the add-on pages, scripts/nginx.conf):
+# without credentials each must answer 401. Probed as extra routes, not tracked paths.
+GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json"]
 UA = "lang-pages-check-deploy (+https://github.com/WDMarais/lang-pages)"
 
 # One keep-alive connection per worker thread, reused across the files that
@@ -160,6 +164,21 @@ def probe(scheme, host, ref, item):
     return problems
 
 
+def probe_gated(scheme, host, route):
+    """A GATED route must challenge (401) an unauthenticated fetch; anything else —
+    200 above all — means the private login isn't guarding it."""
+    try:
+        conn = _connection(scheme, host)
+        conn.request("GET", "/" + route, headers={"User-Agent": UA})
+        resp = conn.getresponse()
+        resp.read()
+        code = resp.status
+    except (OSError, http.client.HTTPException):
+        _drop()
+        code = "000"
+    return [] if code == 401 else [f"UNGATED    /{route}  (HTTP {code}, must be 401)"]
+
+
 def main(argv):
     host = os.environ.get("HOST", "cn.wdmarais.dev")
     ref = os.environ.get("REF", "origin/main")
@@ -172,9 +191,11 @@ def main(argv):
         print(f"no tracked files match: {' '.join(patterns)}", file=sys.stderr)
         return 2
 
-    print(f"==> checking {len(items)} files on {host} against {ref}")
+    print(f"==> checking {len(items)} files on {host} against {ref}"
+          f" (+{len(GATED)} gated routes)")
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         problems = [p for res in pool.map(lambda it: probe(scheme, host, ref, it), items) for p in res]
+        problems += [p for res in pool.map(lambda r: probe_gated(scheme, host, r), GATED) for p in res]
 
     if not problems:
         print(f"==> ok: all {len(items)} files match {ref}, cache policy sane")
@@ -189,7 +210,7 @@ def main(argv):
     protected = [p for p in problems if p.startswith("PROTECTED")]
     drift = [p for p in problems if p.startswith("MISSING") or p.startswith("STALE")]
     cache = [p for p in problems if p.startswith("IMMUTABLE")]
-    exposed = [p for p in problems if p.startswith("EXPOSED")]
+    exposed = [p for p in problems if p.startswith(("EXPOSED", "UNGATED"))]
     if protected:
         print(f"==> {len(protected)} file(s) auth-gated -- content not verified (not drift)")
     if drift:
@@ -199,8 +220,8 @@ def main(argv):
         print(f"==> {len(cache)} mutable asset(s) served `immutable` -- the box needs:")
         print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
     if exposed:
-        print(f"==> {len(exposed)} private file(s) served -- re-apply the nginx config "
-              "(scripts/nginx.conf: location ^~ /addons/)")
+        print(f"==> {len(exposed)} private path(s) served -- re-apply the nginx config "
+              "(scripts/nginx.conf: location ^~ /addons/, /wk/, /pd/)")
     return 1 if (drift or cache or exposed) else 0
 
 

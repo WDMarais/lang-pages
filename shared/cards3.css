@@ -54,6 +54,16 @@
 .sc-group { margin-bottom: 1.5rem; }
 .sc-grouphead { display: flex; align-items: baseline; gap: 0.7rem; flex-wrap: wrap; margin: 2rem 0 0.9rem; padding-bottom: 0.45rem; border-bottom: 2px solid var(--border); }
 .sc-group:first-child .sc-grouphead { margin-top: 0; }
+
+/* a group's word strip (add-on decks: the level's vocab under its glyph cards) */
+.sc-words { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.2rem 0 1rem; }
+.sc-word {
+  display: inline-flex; align-items: baseline; gap: 0.4rem;
+  background: var(--white); border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+}
+.sc-word-s { font-family: var(--kai); font-size: 1.25rem; }
+.sc-word-g { color: var(--muted); font-size: 0.8rem; }
 .sc-gtitle { font-size: 1.35rem; font-weight: 700; color: var(--navy); }
 .sc-gsub { font-size: 0.8rem; color: var(--muted); }
 .sc-img { display: block; width: 100%; margin-top: 0.6rem; border-radius: 6px; }
@@ -61,6 +71,8 @@
 
 /* three columns */
 .sc-views { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; }
+.sc-views.sc-n3 { grid-template-columns: repeat(3, 1fr); }  /* one program column (an add-on page) */
+.sc-views.sc-n2 { grid-template-columns: repeat(2, 1fr); }
 .sc-view {
   padding: 0.75rem 0.85rem; border-radius: 8px;
   background: var(--cream); border-left: 3px solid var(--border);
@@ -158,7 +170,7 @@
   .scard { grid-template-columns: 1fr; }
   .sc-glyph { display: flex; align-items: center; gap: 1rem; text-align: left; }
   .sc-hero, .sc-hw { margin: 0; flex: 0 0 auto; }
-  .sc-views { grid-template-columns: 1fr; }
+  .sc-views, .sc-views.sc-n3, .sc-views.sc-n2 { grid-template-columns: 1fr; }
 }
 
 /* ── Kangxi number badge (on real cards + stubs) ── */

@@ -5,6 +5,10 @@
 #   sudo bash scripts/setup-author-auth.sh alice     # add / update contributor 'alice'
 #   sudo bash scripts/setup-author-auth.sh           # prompt for the username
 #
+# Same script, other credential file: the OWNER-ONLY login for the private add-on
+# pages (/wk/ /pd/) — kept separate so a contributor can never reach them:
+#   sudo HTPASSWD=/etc/nginx/.htpasswd-private bash scripts/setup-author-auth.sh <name>
+#
 # The credential file is a SECRET: it lives OUTSIDE the web root and is never
 # committed. Recreating it on a fresh box is the cold-repro step for author auth
 # (the rest of the box is reproduced by setup.sh; this holds passwords, so it can't
@@ -15,7 +19,7 @@
 #   list contributors:      cut -d: -f1 /etc/nginx/.htpasswd-author
 set -euo pipefail
 
-FILE=/etc/nginx/.htpasswd-author
+FILE=${HTPASSWD:-/etc/nginx/.htpasswd-author}
 USER_NAME="${1:-}"
 
 if ! command -v htpasswd >/dev/null 2>&1; then
@@ -38,7 +42,7 @@ else
 fi
 
 echo ""
-echo "done — '$USER_NAME' can now reach https://cn.wdmarais.dev/author/"
+echo "done — '$USER_NAME' is in $FILE"
 echo "(no nginx reload needed: auth_basic_user_file is read per request)"
-echo "contributors now provisioned:"
+echo "logins now provisioned:"
 cut -d: -f1 "$FILE" | sed 's/^/  /'
