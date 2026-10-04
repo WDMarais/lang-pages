@@ -38,7 +38,7 @@ from collections import namedtuple
 from paths import ROOT, DATA, read_json, write_json
 from symbols_io import load_symbols, resolve_senses
 from phonetics import bank as cn_bank, audio_key, multi_key, sentence_key, word_key
-from phonetics_jp import kana_key
+from phonetics_jp import kana_key, yomi_key, yomi_text
 
 CN_VOICE = "zh-CN-XiaoxiaoNeural"
 JP_VOICE = "ja-JP-NanamiNeural"
@@ -166,6 +166,14 @@ def jp_bank_jobs():
     for w in read_json(DATA / "words.json").get("words", []):
         if w.get("audience") == "jp" and (k := kana_key(w.get("reading"))):
             text.setdefault(k, w["reading"])
+    # every KANJIDIC on/kun reading /jp/ lists (the binding's `yomi`) gets its own ▶ —
+    # same glyph scope as build-graph's stamp (our symbols), same key (yomi_key).
+    ours = load_symbols().keys()
+    for g, yomi in read_json(DATA / "kanjidic.json")["glyphs"].items():
+        if g in ours and yomi:
+            for r in yomi.get("on", []) + yomi.get("kun", []):
+                if k := yomi_key(r):
+                    text.setdefault(k, yomi_text(r))
     return [Job(JP_VOICE, t, AUDIO / "jp" / f"{k}.mp3") for k, t in sorted(text.items())]
 
 
