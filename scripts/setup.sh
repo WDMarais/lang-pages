@@ -5,7 +5,8 @@
 #
 # After this runs, two things manage the server automatically:
 #   - certbot.timer (systemd): renews TLS certs before expiry — installed by certbot, no action needed
-#   - deploy updates: git pull --ff-only && bash scripts/apply-repo.sh
+#   - deploy updates: bash scripts/deploy.sh from the authoring machine (pull + audio rsync);
+#     git pull --ff-only && bash scripts/apply-repo.sh here when nginx.conf changed
 
 set -euo pipefail
 
@@ -38,5 +39,6 @@ sudo systemctl reload nginx
 
 echo ""
 echo "done -- https://$DOMAIN/ should be live"
-echo "deploy future updates: git pull --ff-only && bash scripts/apply-repo.sh"
+echo "audio banks aren't in git: run bash scripts/deploy.sh from the authoring machine now"
+echo "deploy future updates: bash scripts/deploy.sh (authoring machine)"
 echo "author-tool logins (one per contributor): sudo bash scripts/setup-author-auth.sh <name>"

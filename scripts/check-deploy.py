@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Verify the live site serves exactly what the given git ref contains.
+"""Verify the live site serves exactly what the given git ref contains — plus the
+audio banks, which aren't in git and are checked against the local disk instead.
 
-nginx serves /var/www/lang-pages — a plain git clone — so a deploy is just a
-pull. When that pull is skipped, drift is not always loud: a file added since
+nginx serves /var/www/lang-pages — a git clone — so a deploy is a pull plus an
+rsync of the audio banks (scripts/deploy.sh). When either is skipped, drift is
+not always loud: a file added since
 the last pull 404s, but a file *modified* since then still returns 200 with
 stale bytes. The silent case is the one this catches.
 
@@ -57,6 +59,11 @@ ROOT = Path(__file__).resolve().parents[1]
 # audio banks + page data + the app code/shell — the code globs are cheap to sweep
 # and are what exercises the cache-policy invariant (a mutable asset served immutable).
 DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html"]
+# The site audio banks (audio/{cn,jp,kana,sent}/) are gitignored generated clips, so
+# they're checked against the local disk instead of the ref (bank_clips). Lesson-dir
+# audio (xi-zhuang/audio/…) is still tracked and matches neither.
+BANK = "audio/*.mp3"
+BANK_GLOB = "audio/*/*.mp3"
 # Deliberately NOT served (nginx 404s them: course data, build input only). The add-ons
 # are their own repo cloned at addons/ (gitignored here), so their paths come from that
 # checkout — see private_items. Inverted check: these must 404 — a 200 is a leak.
@@ -93,10 +100,19 @@ def tracked(ref, cwd=ROOT):
     return [tuple(line.split(" ", 1)) for line in proc.stdout.splitlines() if line]
 
 
+def bank_clips():
+    """(objectname, path) for every audio-bank clip on THIS disk. The banks are not in
+    git (gen-audio's local cache, shipped by deploy.sh's rsync), so the reference is
+    the local file, hashed the way git would — the box must serve these bytes."""
+    return [(git_blob_sha1(f.read_bytes()), f.relative_to(ROOT).as_posix())
+            for f in sorted(ROOT.glob(BANK_GLOB))]
+
+
 def expected(ref, patterns):
-    """Tracked paths in `ref` matching a pattern. `*` in a pattern spans '/'
-    (fnmatch, like the original bash [[ == ]])."""
-    return [(obj, path) for obj, path in tracked(ref)
+    """Paths matching a pattern: bank clips from local disk, everything else tracked
+    in `ref`. `*` in a pattern spans '/' (fnmatch, like the original bash [[ == ]])."""
+    items = [it for it in tracked(ref) if not fnmatch.fnmatchcase(it[1], BANK)]
+    return [(obj, path) for obj, path in items + bank_clips()
             if any(fnmatch.fnmatchcase(path, p) for p in patterns)]
 
 
@@ -165,7 +181,8 @@ def probe(scheme, host, ref, item):
         return [f"MISSING    {path}  (HTTP {code})"]
     problems = []
     if git_blob_sha1(body) != obj:
-        problems.append(f"STALE      {path}  (200, but content differs from {ref})")
+        src = "the local bank" if fnmatch.fnmatchcase(path, BANK) else ref
+        problems.append(f"STALE      {path}  (200, but content differs from {src})")
     # Cache invariant: only the audio banks may be pinned; a mutable app asset served
     # `immutable` never revalidates, so a returning browser runs stale bytes forever.
     if not path.startswith("audio/") and "immutable" in cache_control.lower():
@@ -224,8 +241,8 @@ def main(argv):
     if protected:
         print(f"==> {len(protected)} file(s) auth-gated -- content not verified (not drift)")
     if drift:
-        print(f"==> {len(drift)} file(s) drifted -- the box needs:")
-        print("    cd /var/www/lang-pages && git pull --ff-only")
+        print(f"==> {len(drift)} file(s) drifted -- run:")
+        print("    bash scripts/deploy.sh")
     if cache:
         print(f"==> {len(cache)} mutable asset(s) served `immutable` -- the box needs:")
         print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
