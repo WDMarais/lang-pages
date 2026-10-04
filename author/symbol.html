@@ -123,11 +123,6 @@
   <div id="readingCN" class="card"></div>
   <div id="readingJP" class="card"></div>
 
-  <h2>programs — tier membership</h2>
-  <p class="hint">Only the four known tiers are accepted (WaniKani / Pandanese × radical / character-kanji).</p>
-  <div id="programs"></div>
-  <button class="btn sm" onclick="addProgram()">+ program tier</button>
-
   <details class="imp">
     <summary>▸ advanced: variants · script (简/繁/新字体)</summary>
     <h2>variants — folded twin shapes</h2>
@@ -177,15 +172,7 @@
 </div>
 
 <script>
-// ---- known program tiers (mirrors data/symbols_io.py PROGRAM_TIERS) ----
-const TIERS = [
-  {source:'wanikani',  role:'radical',   lang:'jp', label:'WaniKani · radical (JP)'},
-  {source:'wanikani',  role:'kanji',     lang:'jp', label:'WaniKani · kanji (JP)'},
-  {source:'pandanese', role:'radical',   lang:'cn', label:'Pandanese · radical (CN)'},
-  {source:'pandanese', role:'character', lang:'cn', label:'Pandanese · character (CN)'},
-];
 const CLASSES = ['char','comp','stroke'];
-const KINDS = ['meaning','mnemonic'];
 const glyphLen = s => [...(s||'')].length;         // codepoint-aware (handles 𠆢 surrogate pairs)
 const isStr = v => typeof v === 'string' && v.trim() !== '';
 
@@ -211,36 +198,6 @@ function addScriptForm(which, glyph='', when='') {
      <div><input type="text" class="sf-w" value="${esc(when)}" placeholder="when (optional context)"></div>
      <button class="btn sm danger grow0" onclick="this.closest('.card').remove();render()">✕</button></div>`);
   d.dataset.which = which; wire(d); }
-
-function addProgram(p={}) {
-  const opts = TIERS.map((t,i)=>`<option value="${i}">${t.label}</option>`).join('');
-  const d = chip($('programs'), `
-    <div class="card-head"><select class="pg-tier">${opts}</select>
-      <button class="btn sm danger" onclick="this.closest('.card').remove();render()">✕ remove</button></div>
-    <div class="pg-fields"></div>`);
-  const sel = d.querySelector('.pg-tier');
-  if (p.source) { const idx = TIERS.findIndex(t=>t.source===p.source&&t.role===p.role); if(idx>=0) sel.value=idx; }
-  sel.onchange = () => { renderProgFields(d, {}); render(); };
-  renderProgFields(d, p); wire(d);
-}
-function renderProgFields(card, p) {
-  const t = TIERS[+card.querySelector('.pg-tier').value];
-  const f = card.querySelector('.pg-fields');
-  let html = `
-    <label>name <span class="req">*</span> <span class="hint">(the program's label for this glyph)</span></label>
-    <input type="text" class="pg-name" value="${esc(p.name||'')}">
-    <div class="row"><div class="grow0"><label>level</label><input type="number" class="pg-level" style="width:5rem" value="${p.level??''}"></div>
-    <div><label>kind (meaning vs mnemonic)</label><select class="pg-kind">
-      <option value="">— none —</option>${KINDS.map(k=>`<option value="${k}" ${p.kind===k?'selected':''}>${k}</option>`).join('')}
-    </select></div></div>`;
-  if (t.role==='kanji') html += `
-    <div class="row"><div><label>on-readings (comma-sep → readings[])</label><input type="text" class="pg-on" value="${esc((p.readings||[]).join(', '))}"></div>
-    <div class="grow0 inline" style="padding-bottom:.5rem"><input type="checkbox" class="pg-onflag" ${p.on?'checked':''}><label style="margin:0">on:true</label></div></div>
-    <label>kun-readings (comma-sep → kun[])</label><input type="text" class="pg-kun" value="${esc((p.kun||[]).join(', '))}">`;
-  if (t.role==='radical') html += `
-    <label>icon (referent icon name, optional)</label><input type="text" class="pg-icon" value="${esc(p.icon||'')}">`;
-  f.innerHTML = html; wire(card);
-}
 
 function readingCard(host, lang, v={}) {
   host.innerHTML = `
@@ -274,7 +231,6 @@ function collect() {
   if (comps.length) o.composes = comps;
   o.readings = { cn: readingOf($('readingCN')), jp: readingOf($('readingJP')) };
   const sc = collectScript(); if (sc) o.script = sc;
-  o.programs = [...document.querySelectorAll('#programs .card')].map(progOf);
   const vars = [...document.querySelectorAll('#variants .vx')].map(i=>i.value.trim()).filter(Boolean);
   if (vars.length) o.variants = vars;
   return o;
@@ -289,22 +245,7 @@ function readingOf(host) {
   if (ai.char || ai.reading || ai.gloss) r.appearsIn = ai;
   return r;
 }
-function progOf(card) {
-  const t = TIERS[+card.querySelector('.pg-tier').value];
-  const q = s => card.querySelector(s);
-  const p = { source:t.source, lang:t.lang, role:t.role, name:q('.pg-name').value.trim() };
-  if (t.role==='kanji') {
-    const on = q('.pg-on').value.split(',').map(s=>s.trim()).filter(Boolean);
-    if (on.length) p.readings = on;
-    if (q('.pg-onflag').checked) p.on = true;
-    const kun = q('.pg-kun').value.split(',').map(s=>s.trim()).filter(Boolean);
-    if (kun.length) p.kun = kun;
-  }
-  if (t.role==='radical' && isStr(q('.pg-icon')?.value)) p.icon = q('.pg-icon').value.trim();
-  if (isStr(q('.pg-kind').value)) p.kind = q('.pg-kind').value;
-  const lv = q('.pg-level').value.trim(); if (lv!=='') p.level = parseInt(lv,10);
-  return p;
-}
+
 function collectScript() {
   if (!$('scriptOn').checked) return null;
   const s = { keyed: $('scriptKeyed').value };
@@ -336,14 +277,6 @@ function validate(s) {
     if (v.appearsIn) for (const k of ['char','reading','gloss'])
       if (!isStr(v.appearsIn[k])) err(`readings.${lang}.appearsIn.${k} missing or empty`);
   }
-  if (!Array.isArray(s.programs)) err('programs missing or not a list');
-  else s.programs.forEach((p,i)=>{
-    const t = TIERS.find(t=>t.source===p.source&&t.role===p.role);
-    if (!t) { err(`program[${i}] (${p.source},${p.role}) not a known tier`); return; }
-    if (!isStr(p.name)) err(`program[${i}] has no name`);
-    if (p.lang !== t.lang) err(`program[${i}] lang ${JSON.stringify(p.lang)} != tier lang ${JSON.stringify(t.lang)}`);
-    if (p.kind!==undefined && !KINDS.includes(p.kind)) err(`program[${i}] kind ${JSON.stringify(p.kind)} not meaning/mnemonic`);
-  });
   if (s.kangxi!==undefined && !(Number.isInteger(s.kangxi) && s.kangxi>=1 && s.kangxi<=214))
     err(`kangxi ${JSON.stringify(s.kangxi)} not an int in 1..214`);
   if (s.variants!==undefined && (!Array.isArray(s.variants) || !s.variants.every(isStr)))
@@ -415,7 +348,9 @@ function flash(btn,txt){ const o=btn.textContent; btn.textContent=txt; setTimeou
 // ---- import an existing blob back into the form ----
 function importJSON() {
   let s; try { s = JSON.parse($('importBox').value); } catch(e){ $('importMsg').textContent='✗ not valid JSON'; return; }
-  loadInto(s); $('importMsg').textContent='✓ loaded'; render();
+  loadInto(s); render();
+  // course tags live in the maintainer's private add-ons, never in a symbol file
+  $('importMsg').textContent = s.programs?.length ? '✓ loaded (its programs list was dropped)' : '✓ loaded';
 }
 function loadInto(s) {
   if (s._contributor) $('contributor').value = s._contributor;
@@ -423,7 +358,6 @@ function loadInto(s) {
   $('kangxi').value = s.kangxi??''; $('animated').checked = !!s.form?.animated; $('image').value = s.form?.image||'';
   $('composes').innerHTML=''; (s.composes||[]).forEach(addCompose);
   readingCard($('readingCN'),'cn',s.readings?.cn||{}); readingCard($('readingJP'),'jp',s.readings?.jp||{});
-  $('programs').innerHTML=''; (s.programs||[]).forEach(addProgram);
   $('variants').innerHTML=''; (s.variants||[]).forEach(addVariant);
   $('scriptOn').checked = !!s.script;
   if (s.script) {
