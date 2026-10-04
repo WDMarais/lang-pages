@@ -41,6 +41,7 @@
 /* readings — the JP-forward hero (big) */
 .jp-focus-head .jp-readings { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.3rem; }
 .jp-focus-head .jp-yomi { font-size: 1.7rem; color: var(--ink); font-weight: 500; }
+.jp-focus-head .jp-yomi.jp-yomi-long { font-size: 1.15rem; line-height: 1.6; }
 .jp-focus-head .jp-yomi-tag {
   display: inline-block; min-width: 1.5em; margin-right: 0.6rem;
   font-size: 0.85rem; font-weight: 700; text-align: center; vertical-align: 0.18em;
@@ -80,5 +81,6 @@
 .jp-word + .jp-word { border-top: 1px solid var(--cream); }
 .jp-word-surface { font-family: var(--kai); font-size: 1.7rem; color: var(--navy); }
 .jp-oku { color: var(--red); }
+.jp-yomi .jp-oku { color: var(--muted); }  /* KANJIDIC okurigana: the tail, not the reading */
 .jp-word-reading { color: var(--navy2); font-size: 1.05rem; font-weight: 500; }
 .jp-word-gloss { color: var(--muted); font-size: 0.9rem; }

@@ -18,18 +18,25 @@ const JP_TIER = [
 const JP_NUM = { one: 1, two: 2, three: 3, four: 4, five: 5,
                  six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
 
-// Split kanji readings into 音読み / 訓読み. `readings` are on'yomi when on=true,
-// else kun'yomi; `kun` is always kun. (Same reading-class logic as cards3.js.)
-function jpReadings(kanji) {
-  if (!kanji) { return { on: [], kun: [] }; }
-  const on = kanji.on ? (kanji.readings || []) : [];
-  const kun = [...(kanji.on ? [] : (kanji.readings || [])), ...(kanji.kun || [])];
-  return { on, kun };
+// 音読み / 訓読み from the JP binding's `yomi` — the kanji's KANJIDIC2 readings
+// (data/kanjidic.json, CC BY-SA), stamped by build-graph. Strokes/components have none.
+function jpReadings(b) {
+  const y = (b && b.yomi) || {};
+  return { on: y.on || [], kun: y.kun || [] };
+}
+
+// KANJIDIC marks okurigana after "." (ひと.つ) — render the tail like a word's (七[つ]).
+function jpYomi(r) {
+  const i = r.indexOf('.');
+  return i < 0 ? r : html`${r.slice(0, i)}<span class="jp-oku">${r.slice(i + 1)}</span>`;
 }
 
 function jpReadingRow(cls, tag, list) {
   if (!list.length) { return ''; }
-  return html`<div class="jp-yomi ${cls}"><span class="jp-yomi-tag">${tag}</span>${list.join('・')}</div>`;
+  const items = list.map((r, i) => html`${i ? '・' : ''}${jpYomi(r)}`);
+  // a dictionary lists every reading (生: 18 kun) — a long row steps down a size
+  const long = list.length > 6 ? ' jp-yomi-long' : '';
+  return html`<div class="jp-yomi ${cls}${long}"><span class="jp-yomi-tag">${tag}</span>${items}</div>`;
 }
 
 // Mark the okurigana tail (七[つ], 入[る]); compounds (二人) render plain.
@@ -96,7 +103,7 @@ function jpFocusCard(state, id) {
   const n = state.byId[id];
   const b = state.jpBind[id];
   const prog = b && b.program;
-  const { on, kun } = jpReadings(prog && prog.kanji);
+  const { on, kun } = jpReadings(b);
   const kana = (!on.length && !kun.length && b && b.readings[0]) ? b.readings[0] : '';
   return html`
     <article class="jp-focus-card">

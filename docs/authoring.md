@@ -149,6 +149,10 @@ Then, per routed item:
      char gives you both: `python3 shared/hanzi-data/fetch.py --lift 午:0,1 --as 𠂉`.
      A component with no available source stays `animated:false` (a valid stub) until a
      char using it is carded.
+   - **JP readings for a new character** come from KANJIDIC2, not from you: run
+     `python3 data/fetch-kanjidic.py` (it re-extracts every char into
+     `data/kanjidic.json`; the gate warns about a char with no entry). Those 音/訓 are
+     what `/jp/` shows; the symbol's own `jp.reading` stays the one reading the card voices.
 
 2. **Curate side-inputs as needed:**
    - new **words** → `data/words.json`
@@ -223,6 +227,9 @@ These are the self-checks that make a batch safe to trust:
 - **`fetch-decomp.py`** — MMAH decomposition *suggester* (authoring aid, not a build
   step): prints parts to seed a new glyph's `composes`. The authored `composes` is the
   source of truth, so it overrides MMAH's stroke-floor blind spots (八 ← 丿 ㇏).
+- **`fetch-kanjidic.py`** — extracts our characters' on/kun from KANJIDIC2 (EDRDG,
+  CC BY-SA 4.0; full file cached in `data/.cache/`) into the committed
+  `data/kanjidic.json`, which build-graph stamps onto JP bindings as `yomi`.
 - **`triage.py`** — read-only batch triage: where each pasted item already stands
   (card/frontier/new glyph, existing word) before anything is written.
 

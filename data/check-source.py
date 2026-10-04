@@ -489,6 +489,22 @@ def check_sourcing_status(rep):
             rep.err(where, "note must be a string")
 
 
+def check_kanjidic(rep, syms):
+    """data/kanjidic.json (fetch-kanjidic.py) must cover every character: a char
+    with no entry was added since the last fetch, so /jp/ shows it without 音/訓.
+    A warning — re-run the fetch, not an authoring error. Stale keys (a glyph gone)
+    are errors: the extract is generated and should never name a missing symbol."""
+    path = DATA / "kanjidic.json"
+    if not path.exists():
+        rep.warn("kanjidic.json", "missing — run python3 data/fetch-kanjidic.py")
+        return
+    have = json.loads(path.read_text(encoding="utf-8"))["glyphs"]
+    if gone := sorted(set(have) - set(syms)):
+        rep.err("kanjidic.json", f"names no symbol: {' '.join(gone)} — re-run fetch-kanjidic.py")
+    if new := [g for g, s in syms.items() if s["class"] == "char" and g not in have]:
+        rep.warn("kanjidic.json", f"no entry for {' '.join(new)} — run python3 data/fetch-kanjidic.py")
+
+
 def check_cross(rep, syms):
     """Invariants across the whole set, not any single file."""
     by_kangxi = {}
@@ -577,6 +593,7 @@ def main():
     check_stroke_counts(rep, syms)
     check_kangxi(rep, syms)
     check_sourcing_status(rep)
+    check_kanjidic(rep, syms)
 
     for where, msg in rep.warns:
         print(f"⚠  {where}: {msg}")
