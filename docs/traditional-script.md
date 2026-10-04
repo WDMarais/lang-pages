@@ -26,7 +26,7 @@ inline in `cn.extra`" convention (see memory *cn-traditional-handling*).
 
 ## Schema
 
-`script` — sibling of `readings`/`programs`/`composes` on the symbol:
+`script` — sibling of `readings`/`composes` on the symbol:
 
 ```jsonc
 script: {
@@ -127,5 +127,5 @@ stripping the now-redundant fragment from `cn.extra`:
 - **shinjitai-keyed:** 円 → simplified 圆 + traditional 圓
 
 Remaining trad-keyed Kangxi radicals (貝→贝, 見→见, 門→门) take a
-`{ "keyed": "traditional", "simplified": [ { "glyph": "…" } ] }` block as they gain
-PD bindings — no more inline `简:` prose.
+`{ "keyed": "traditional", "simplified": [ { "glyph": "…" } ] }` block as they are
+authored — no more inline `简:` prose.

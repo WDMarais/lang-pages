@@ -25,7 +25,7 @@ Two orthogonal families of view:
 
 | View | File(s) | Notes |
 |---|---|---|
-| Han-comparative | `radicals/`, `strokes/` via `shared/cards3.js` | Triptych card-list, 中文·日本語·Wanikani side by side. Pure card-list, no graph traversal. Rough draft of the eventual script/etymology page. |
+| Han-comparative | `kangxi/`, `characters/`, `strokes/` via `shared/cards3.js` | Comparison card-list, 中文·日本語 side by side (course columns only on the private `/wk/` `/pd/` decks). Pure card-list, no graph traversal. Rough draft of the eventual script/etymology page. |
 | JP-centered | `jp/` via `shared/cardsJP.js` | Master-detail focus-study. **First consumer to read the generated graph directly** (edge queries for the vocab tier and the denoted referent). Ten-frame referent illustration for numbers. |
 | Graph / ego | `graph/` via `graph/graph.js` | Ego-graph with frontier stubs shown. The browse component of the author page. |
 | Author console | `graph/` via `graph/console.js` | Seams-showing dashboard above the ego view: coverage tiles, live integrity invariants, frontier worklist ranked by ready context. English chrome (it's tooling, not a study surface). Clicking any glyph drives the ego view. |

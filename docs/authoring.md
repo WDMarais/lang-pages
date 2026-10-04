@@ -86,8 +86,8 @@ Entries omit `source` (the file says it); `symbols_io.load_symbols` / `load_word
 merge them back, so every consumer still sees `sym["programs"]` / `word["program"]`.
 `check-source` rejects a `programs`/`program` field left in a symbol or word, a PD
 overlay key that names no glyph or word, and a WK link to a missing glyph or WK item.
-The tier registry is `PROGRAM_TIERS` in `symbols_io.py` (single source of truth for
-how entries flatten onto cards and nest into the graph). Current tiers:
+Each add-on's `TIERS` rows say how its entries flatten onto its own deck's cards
+(`symbols_io.PROGRAM_TIERS` is just their concatenation, for the gate). Current tiers:
 
 | source | role | lang | card field | fields |
 |---|---|---|---|---|
