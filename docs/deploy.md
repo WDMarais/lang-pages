@@ -6,11 +6,14 @@ separate is what makes the story simple:
 
 - **The server** (`cn.wdmarais.dev`, an EC2 Ubuntu box) is a *dumb static host*. It
   runs nginx and nothing else — **zero Python, no Node, no build step**. It serves the
-  committed files in `/var/www/lang-pages` byte-for-byte. A deploy is a `git pull`.
+  committed files in `/var/www/lang-pages` byte-for-byte, plus the audio banks rsynced
+  in beside them. A deploy is `bash scripts/deploy.sh`: a `git pull` and that rsync.
 - **The authoring machine** (a developer laptop) runs the build. It turns
-  `data/symbols/*.json` + `data/words.json` into the generated pages/graph/audio, which
-  are committed *alongside* their source. Because the outputs are in git, the server
-  never needs the toolchain that produced them.
+  `data/symbols/*.json` + `data/words.json` into the generated pages/graph/audio. Pages
+  and graph are committed *alongside* their source; the audio banks' clips
+  (`audio/{cn,jp,kana,sent}/*.mp3`) are not — they're a local cache, gitignored, with
+  only each bank's `manifest.json` in git, and the deploy rsyncs them up. Either way the
+  server never needs the toolchain that produced them.
 
 This split is the reproducibility lever: the thing that's hard to reproduce (a build
 toolchain) never touches production, and the thing in production (static files + nginx)
@@ -42,29 +45,36 @@ sudo bash lang-pages/scripts/setup.sh
    the `listen 443 ssl` block. Certbot also installs `certbot.timer`, which renews
    automatically thereafter — no cron of ours, no action needed.
 
-After it finishes, `https://cn.wdmarais.dev/` is live.
+After it finishes, `https://cn.wdmarais.dev/` is live — minus its audio, which git no
+longer carries: run `bash scripts/deploy.sh` once from the authoring machine to rsync
+the banks up.
 
 ### Deploying an update
 
-The server build-step is a pull:
+From the authoring machine, after pushing:
 
 ```bash
-cd /var/www/lang-pages
-git pull --ff-only
-bash scripts/apply-repo.sh          # re-copies nginx.conf, re-runs certbot (no-op if valid), reloads
+bash scripts/deploy.sh              # box: pull both checkouts; then rsync audio banks up
 python3 scripts/check-deploy.py     # byte-hash + cache-policy verification
 ```
 
-`apply-repo.sh` is the lightweight counterpart to `setup.sh`: it assumes apt + clone
-already happened and only re-applies config. `check-deploy.py` is the gate — it confirms
-the served bytes match the committed bytes and the cache headers are what nginx.conf
-declares.
+`deploy.sh` pulls first, then rsyncs only the `*.mp3` clips (with `--delete`, so a clip
+`gen-audio --prune` dropped goes from the box too); the manifests come from git, never
+rsync. `DRY_RUN=1` shows what the rsync would change. When `scripts/nginx.conf` changed,
+also run `bash scripts/apply-repo.sh` on the box — the lightweight counterpart to
+`setup.sh`: it assumes apt + clone already happened and only re-applies config (re-copies
+nginx.conf, re-runs certbot — a no-op if valid — and reloads). `check-deploy.py` is the
+gate — it confirms the served bytes match the committed bytes (the audio banks: the local
+clips) and the cache headers are what nginx.conf declares.
+
+On a fresh authoring checkout the banks are empty: `python3 data/gen-audio.py`
+regenerates them (edge-tts, a few minutes).
 
 ### What is deliberately NOT on the server
 
 No Python build dependencies, no `edge-tts`, no Node. If you find yourself installing
-those on the box, something has gone wrong — the generated outputs are committed
-precisely so the server never runs the build.
+those on the box, something has gone wrong — the generated outputs are committed (or,
+for audio, rsynced) precisely so the server never runs the build.
 
 ### The one dev page that ships (inert): `tools/preview/`
 

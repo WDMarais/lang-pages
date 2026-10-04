@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Deploy to the box: pull both checkouts, then rsync the audio banks.
+#
+# The site audio banks (audio/{cn,jp,kana,sent}/*.mp3) are gen-audio's local cache,
+# gitignored — git carries only each bank's manifest.json. So a pull alone leaves the
+# box without new clips; this ships them from the local disk. Pull runs FIRST: the
+# manifests come from git, and rsync never touches them (a hand-synced manifest would
+# block the next --ff-only pull).
+#
+#   bash scripts/deploy.sh              # pull + rsync
+#   DRY_RUN=1 bash scripts/deploy.sh    # show what rsync would change; pulls nothing
+#
+# Push first — the box pulls origin, not this checkout. Verify afterwards with
+# python3 scripts/check-deploy.py.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+HOST="${HOST:-ubuntu@cn.wdmarais.dev}"
+KEY="${KEY:-$HOME/.ssh/wdmarais-dev.pem}"
+DEST=/var/www/lang-pages
+SSH="ssh -i $KEY"
+
+# --delete: a clip gen-audio --prune dropped locally goes from the box too. The filter
+# confines rsync (and so --delete) to the clips: manifests and anything else stay git's.
+RSYNC=(rsync -rtz --delete -e "$SSH" --include='*/' --include='*.mp3' --exclude='*')
+
+if [[ -n "${DRY_RUN:-}" ]]; then
+  "${RSYNC[@]}" --dry-run --itemize-changes "$ROOT/audio/" "$HOST:$DEST/audio/"
+  exit 0
+fi
+
+$SSH "$HOST" "cd $DEST && git pull --ff-only && git -C addons pull --ff-only"
+"${RSYNC[@]}" --stats "$ROOT/audio/" "$HOST:$DEST/audio/" | grep -E 'transferred|deleted' || true

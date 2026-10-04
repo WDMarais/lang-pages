@@ -24,3 +24,8 @@ tools/preview/assets/*
 
 # Claude Code agent worktrees (local git worktrees, never content)
 .claude/worktrees/
+
+# site audio banks: gen-audio's local cache (regenerable from each bank's committed
+# manifest.json), shipped to the box by scripts/deploy.sh's rsync — not git.
+# Lesson-dir audio (xi-zhuang/audio/…) stays tracked: it may hold human 录音.
+/audio/*/*.mp3

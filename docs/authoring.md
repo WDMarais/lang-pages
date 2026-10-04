@@ -15,7 +15,8 @@ this doc is the *process*.
 
 `data/symbols/<glyph>.json` is the **single source of truth**. Everything else —
 the page card files, the content graph, the audio — is a **projection** of it, and
-is *generated* (but kept committed, so deploy stays build-free). You never
+is *generated* (but kept committed, so deploy stays build-free — except the audio
+banks' clips, a gitignored local cache that `scripts/deploy.sh` rsyncs). You never
 hand-edit a generated file; you edit a symbol (or a curated side-input) and re-run
 the projection.
 
@@ -208,7 +209,9 @@ Then, per routed item:
    affected pages + `/graph/`.
 
 9. **Commit** the symbol files, side-inputs, *and* the regenerated outputs together
-   (generated files are committed so deploy is build-free).
+   (generated files are committed so deploy is build-free). Audio bank clips are the
+   exception — commit their `manifest.json`, not the `.mp3`s; `scripts/deploy.sh`
+   ships those.
 
 **Ordering (resolved by an ingest run).** Every step is strictly downstream of the
 symbols — `build-graph` reads `load_symbols()` directly (parts included, via each
