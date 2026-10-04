@@ -7,6 +7,8 @@ Thumbs.db
 
 # fetch-decomp local cache of the Make-Me-a-Hanzi dictionary
 data/.cache/
+# add-on caches (e.g. the raw WaniKani API dump, with WK's proprietary mnemonics)
+addons/*/.cache/
 
 # local venv for headless page-verification tooling (playwright)
 .venv/

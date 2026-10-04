@@ -94,18 +94,18 @@ def emit_card(c):
             L.append(f'          {s(k)}: {s(c[k])},')
     if "script" in c:  # simplified↔traditional block (docs/traditional-script.md), compact
         L.append(f'          {s("script")}: {json.dumps(c["script"], ensure_ascii=False)},')
-    L.append(f'          "cn": {lang_block(c["cn"])},')
-    L.append(f'          "jp": {lang_block(c["jp"])},')
+    fields = [f'"cn": {lang_block(c["cn"])}', f'"jp": {lang_block(c["jp"])}']
     # program tiers — order + per-tier field lists come from the PROGRAM_TIERS
-    # registry (symbols_io). The always-present tier (WK radical) leads and may be
-    # null; the rest form a trailing block only when the card carries them.
-    tail = [(t["card"], inline_obj(c[t["card"]], t["fields"]))
-            for t in PROGRAM_TIERS if not t.get("always") and t["card"] in c]
-    lead = next(t for t in PROGRAM_TIERS if t.get("always"))
-    lv = "null" if c[lead["card"]] is None else inline_obj(c[lead["card"]], lead["fields"])
-    L.append(f'          {s(lead["card"])}: {lv}' + ("," if tail else ""))
-    for i, (k, v) in enumerate(tail):
-        L.append(f'          {s(k)}: {v}' + ("," if i < len(tail) - 1 else ""))
+    # registry (symbols_io, filled by the add-ons; none present → no tier fields).
+    # An always-present tier (WK radical) leads and may be null; the rest follow
+    # only when the card carries them.
+    for t in [t for t in PROGRAM_TIERS if t.get("always")] + \
+             [t for t in PROGRAM_TIERS if not t.get("always")]:
+        if t["card"] in c:
+            v = c[t["card"]]
+            fields.append(f'{s(t["card"])}: '
+                          + ("null" if v is None else inline_obj(v, t["fields"])))
+    L += [f'          {f}' + ("," if i < len(fields) - 1 else "") for i, f in enumerate(fields)]
     L.append("        }")
     return "\n".join(L)
 

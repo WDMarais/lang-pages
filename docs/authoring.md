@@ -53,18 +53,21 @@ the projection.
 | `readings.*.appearsIn` | – | `{ char, reading, gloss }` — the "example" link; becomes a reverse `composes` edge |
 | `form_only` | – | CN-first stub (glyph + reading + strokes, no JP yet). Shows only on `/kangxi/`. |
 
-**Course tags (WK/PD) are not in the symbol file.** They live in per-course overlays
-under `data/programs/`:
+**Course tags (WK/PD) are not in the symbol file.** Each course is an **add-on**,
+`addons/<name>/`, found by `data/addons.py` (contract in its docstring: `ORDER`,
+`PROGRAM`, `TIERS`, `overlay()`, optional `check()`). The core imports no add-on by
+name and builds fine without any (no tier fields at all) — so an add-on can later
+move to its own repo and be cloned back into `addons/`. nginx 404s `/addons/`.
 
-- **WaniKani is derived, not authored.** `wanikani.json` is WK's own subject list
-  (pulled by `python3 data/fetch-wanikani.py --refresh`); `symbols_io.derive_wanikani`
+- **WaniKani is derived, not authored.** `addons/wanikani/manifest.json` is WK's own
+  subject list (pulled by `python3 addons/wanikani/fetch.py --refresh`); `addon.overlay`
   tags every glyph/word whose characters match a WK radical/kanji/vocab, at WK's
   per-role level. **Don't hand-tag a WK ingest** — if WK teaches it, the tag appears.
-  `wanikani-links.json` holds only our judgments: which glyph a WK item stands for when
+  `addons/wanikani/links.json` holds only our judgments: which glyph a WK item stands for when
   the characters differ (`"八": {"radical": "ハ"}`, `"与": {"radical": "#beggar"}` for an
   image-only radical), and a radical's `kind` override, `icon`, `altglyph`. `kind`
   defaults to `meaning` iff the radical's WK name equals its kanji's WK meaning.
-- **Pandanese is authored** in `pandanese.json` (PD has no API). Overlay shape:
+- **Pandanese is authored** in `addons/pandanese/tags.json` (PD has no API). Overlay shape:
 
 ```jsonc
 { "program": "pandanese",
@@ -144,10 +147,10 @@ Then, per routed item:
 
 2. **Curate side-inputs as needed:**
    - new **words** → `data/words.json`
-   - **PD tags** (tiers, word `program`) → `data/programs/pandanese.json`, never the
+   - **PD tags** (tiers, word `program`) → `addons/pandanese/tags.json`, never the
      symbol or word file. **WK tags need nothing** — they derive from the manifest; only
      a mismatched character, image-only radical, or radical `kind`/`icon` goes in
-     `wanikani-links.json`
+     `addons/wanikani/links.json`
    - **component roles** (semantic/phonetic/form) → `data/composition-roles.json`
      (keyed `char → comp → role`; incremental — untyped is fine)
    - new Kangxi radicals must exist in `data/kangxi.json`'s 214 spine (usually already there)
