@@ -24,6 +24,7 @@ usually mistakes worth seeing.
 """
 import json
 import sys
+import re
 
 from paths import DATA, ROOT, SYM
 from phonetics import cn_key
@@ -284,6 +285,32 @@ def check_symbol(rep, g, s):
         rep.warn(where, f"jp reading {jp['reading']!r} yields no audio key")
 
 
+def _strings(o, path=""):
+    """(path, text) for every string under o — skipping the merged-in course tags."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k not in ("programs", "program"):
+                yield from _strings(v, f"{path}.{k}" if path else k)
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            yield from _strings(v, f"{path}[{i}]")
+    elif isinstance(o, str):
+        yield path, o
+
+
+def check_mentions(rep, addon, syms, words):
+    """The public core never names a course: an add-on's MENTIONS pattern (its names,
+    e.g. "WaniKani|WK") must match no authored symbol or word text. The course's own
+    names for a glyph belong in its overlay, shown only on its private page."""
+    pat = re.compile(addon.MENTIONS)
+    items = [(f"symbol {g}", s) for g, s in syms.items()]
+    items += [(f"word {word_tag(w)}", w) for w in words]
+    for where, obj in items:
+        for path, text in _strings(obj):
+            if pat.search(text):
+                rep.err(where, f"{path} names the {addon.PROGRAM} course: {text!r}")
+
+
 def check_program_overlays(rep, syms, words):
     """WK/PD tags come from the add-ons (addons/<name>/, data/addons.py): every overlay
     entry must be a known tier with a name, and a hand overlay's entries must key an
@@ -293,6 +320,8 @@ def check_program_overlays(rep, syms, words):
     for addon in discover():
         if hasattr(addon, "check"):
             addon.check(rep, syms, words)
+        if hasattr(addon, "MENTIONS"):
+            check_mentions(rep, addon, syms, words)
     for source, ov in load_program_overlays():
         name = f"addons/{source}"
         hand = not ov.get("derived")
