@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Print the box's nginx site config: scripts/nginx.conf with ${DOMAIN} filled in from
-# scripts/site.conf. setup.sh / apply-repo.sh pipe it into sites-available; run it
-# anywhere to see exactly what the box will get.
+# scripts/site.conf — plus, when OLD_DOMAINS is set, scripts/nginx-legacy.conf (the
+# former names: redirect + the localStorage migrate page). setup.sh / apply-repo.sh
+# pipe it into sites-available; run it anywhere to see exactly what the box will get.
 #
 #   bash scripts/render-nginx.sh
 #
@@ -11,5 +12,10 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 source "$HERE/site.conf"
+OLD_DOMAINS="${OLD_DOMAINS:-}"
 
-DOMAIN="$DOMAIN" envsubst '${DOMAIN}' < "$HERE/nginx.conf"
+export DOMAIN OLD_DOMAINS
+envsubst '${DOMAIN} ${OLD_DOMAINS}' < "$HERE/nginx.conf"
+if [[ -n "$OLD_DOMAINS" ]]; then
+    envsubst '${DOMAIN} ${OLD_DOMAINS}' < "$HERE/nginx-legacy.conf"
+fi

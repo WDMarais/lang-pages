@@ -17,7 +17,12 @@ sudo ln -sf "/etc/nginx/sites-available/$DOMAIN" "/etc/nginx/sites-enabled/$DOMA
 sudo find /etc/nginx/sites-enabled -mindepth 1 ! -name "$DOMAIN" -delete
 
 echo "==> TLS (certbot re-applies to current config; no-op if cert still valid)"
-sudo certbot --nginx -d "$DOMAIN" --non-interactive --agree-tos -m "$EMAIL"
+# One certificate (named after DOMAIN) covering DOMAIN + every OLD_DOMAINS name;
+# --expand grows/shrinks the existing one when that list changes.
+CERT_ARGS=(-d "$DOMAIN")
+for d in ${OLD_DOMAINS:-}; do CERT_ARGS+=(-d "$d"); done
+sudo certbot --nginx --cert-name "$DOMAIN" "${CERT_ARGS[@]}" --expand \
+    --non-interactive --agree-tos -m "$EMAIL"
 
 echo "==> permissions"
 sudo chmod -R o+rX "$REPO_ROOT"

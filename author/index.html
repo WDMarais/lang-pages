@@ -38,6 +38,7 @@
   .card-head .n { font-weight:600; color:var(--accent); }
   .btn { background:var(--panel2); color:var(--ink); border:1px solid var(--line);
     border-radius:6px; padding:.32rem .7rem; cursor:pointer; font:inherit; }
+  a.btn { text-decoration:none; display:inline-block; }
   .btn:hover { border-color:var(--accent); }
   .btn.sm { padding:.16rem .5rem; font-size:12px; }
   .btn.primary { background:var(--accent); color:#08121c; border-color:var(--accent); font-weight:600; }
@@ -225,6 +226,8 @@
   <p class="hint">Moving to another browser, or restoring a backup? <button class="btn sm" onclick="$('importFile').click()">⬆ import a file</button>
     merges an exported file into your saved work — images you already have are skipped.
     <input type="file" id="importFile" accept=".json,application/json" multiple hidden></p>
+  <p class="hint">Saved work at the site's old address? <a class="btn sm" href="/migrate.html">bring it over</a>
+    — it stays in that address's storage until fetched.</p>
   <p class="hint" id="importNote" hidden></p>
   <details class="subset">
     <summary class="hint" style="cursor:pointer">export a selection <span id="subsetSummary"></span></summary>
