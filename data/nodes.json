@@ -1060,12 +1060,43 @@
         "image": ""
       },
       "cnAudioKey": "mi4",
-      "jpAudioKey": "ito"
+      "jpAudioKey": "ito",
+      "senses": [
+        {
+          "gloss": "silk; thread",
+          "denotes": "silk",
+          "cn": {
+            "readings": [
+              "mì"
+            ],
+            "audioKeys": [
+              "mi4"
+            ]
+          }
+        },
+        {
+          "gloss": "thread",
+          "denotes": "thread",
+          "jp": {
+            "readings": [
+              "いと"
+            ],
+            "audioKeys": [
+              "ito"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:silk",
       "kind": "referent",
       "label": "silk"
+    },
+    {
+      "id": "r:thread",
+      "kind": "referent",
+      "label": "thread"
     },
     {
       "id": "g:白",
@@ -4110,6 +4141,24 @@
       "label": "dry"
     },
     {
+      "id": "g:平",
+      "kind": "glyph",
+      "glyph": "平",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ping2",
+      "jpAudioKey": "hei"
+    },
+    {
+      "id": "r:flat",
+      "kind": "referent",
+      "label": "flat"
+    },
+    {
       "id": "g:年",
       "kind": "glyph",
       "glyph": "年",
@@ -5595,12 +5644,43 @@
         "image": ""
       },
       "cnAudioKey": "ting1",
-      "jpAudioKey": "machi"
+      "jpAudioKey": "machi",
+      "senses": [
+        {
+          "gloss": "field path; boundary between fields",
+          "denotes": "field-path",
+          "cn": {
+            "readings": [
+              "tīng"
+            ],
+            "audioKeys": [
+              "ting1"
+            ]
+          }
+        },
+        {
+          "gloss": "town; town block",
+          "denotes": "town",
+          "jp": {
+            "readings": [
+              "まち"
+            ],
+            "audioKeys": [
+              "machi"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:field-path",
       "kind": "referent",
       "label": "field path"
+    },
+    {
+      "id": "r:town",
+      "kind": "referent",
+      "label": "town"
     },
     {
       "id": "g:疋",
@@ -5892,6 +5972,31 @@
       },
       "cnExAudioKey": "shen2",
       "jpExAudioKey": "kami"
+    },
+    {
+      "id": "g:礼",
+      "kind": "glyph",
+      "glyph": "礼",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "li3",
+      "jpAudioKey": "rei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "禮"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:courtesy",
+      "kind": "referent",
+      "label": "courtesy"
     },
     {
       "id": "g:神",
@@ -7019,7 +7124,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chi4"
+      "cnAudioKey": "chi4",
+      "jpAudioKey": "aka"
     },
     {
       "id": "r:red",
@@ -14540,6 +14646,162 @@
       "reading": "jìnrù",
       "gloss": "to enter; to go into",
       "cnAudioKey": "jin4ru4"
+    },
+    {
+      "id": "w:糸@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "糸",
+      "reading": "いと",
+      "gloss": "thread",
+      "jpAudioKey": "ito"
+    },
+    {
+      "id": "w:耳@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "耳",
+      "reading": "みみ",
+      "gloss": "ear",
+      "jpAudioKey": "mimi"
+    },
+    {
+      "id": "w:虫@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "虫",
+      "reading": "むし",
+      "gloss": "bug; insect",
+      "jpAudioKey": "mushi"
+    },
+    {
+      "id": "w:村@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "村",
+      "reading": "むら",
+      "gloss": "village",
+      "jpAudioKey": "mura"
+    },
+    {
+      "id": "w:村人@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "村人",
+      "reading": "むらびと",
+      "gloss": "villager",
+      "jpAudioKey": "murabito"
+    },
+    {
+      "id": "r:villager",
+      "kind": "referent",
+      "label": "villager"
+    },
+    {
+      "id": "w:男@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "男",
+      "reading": "おとこ",
+      "gloss": "man",
+      "jpAudioKey": "otoko"
+    },
+    {
+      "id": "w:町@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "町",
+      "reading": "まち",
+      "gloss": "town",
+      "jpAudioKey": "machi"
+    },
+    {
+      "id": "w:早々@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "早々",
+      "reading": "そうそう",
+      "gloss": "as soon as; right after; early (also read はやばや)",
+      "jpAudioKey": "sousou"
+    },
+    {
+      "id": "r:as-soon-as",
+      "kind": "referent",
+      "label": "as soon as"
+    },
+    {
+      "id": "w:二世@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "二世",
+      "reading": "にせい",
+      "gloss": "second generation; (a monarch) the Second",
+      "jpAudioKey": "nisei"
+    },
+    {
+      "id": "r:second-generation",
+      "kind": "referent",
+      "label": "second generation"
+    },
+    {
+      "id": "w:三世@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "三世",
+      "reading": "さんせい",
+      "gloss": "third generation; (a monarch) the Third",
+      "jpAudioKey": "sansei"
+    },
+    {
+      "id": "r:third-generation",
+      "kind": "referent",
+      "label": "third generation"
+    },
+    {
+      "id": "w:赤@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "赤",
+      "reading": "あか",
+      "gloss": "red",
+      "jpAudioKey": "aka"
+    },
+    {
+      "id": "w:主に@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "主に",
+      "reading": "おもに",
+      "gloss": "mainly; chiefly",
+      "okurigana": "に",
+      "jpAudioKey": "omoni"
+    },
+    {
+      "id": "r:mainly",
+      "kind": "referent",
+      "label": "mainly"
+    },
+    {
+      "id": "w:主人@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "主人",
+      "reading": "しゅじん",
+      "gloss": "head of household; husband; master; host",
+      "jpAudioKey": "shujin"
     }
   ]
 }
