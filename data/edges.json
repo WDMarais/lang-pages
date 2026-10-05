@@ -684,6 +684,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:⺗",
+      "to": "r:heart",
+      "kind": "denotes"
+    },
+    {
       "from": "g:⺼",
       "to": "r:meat",
       "kind": "denotes"
@@ -1287,6 +1292,11 @@
     {
       "from": "g:少",
       "to": "r:few",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:尔",
+      "to": "r:thus",
       "kind": "denotes"
     },
     {
@@ -4417,6 +4427,16 @@
     {
       "from": "g:丿",
       "to": "g:少",
+      "kind": "composes"
+    },
+    {
+      "from": "g:⺈",
+      "to": "g:尔",
+      "kind": "composes"
+    },
+    {
+      "from": "g:小",
+      "to": "g:尔",
       "kind": "composes"
     },
     {
@@ -12857,6 +12877,66 @@
       "kind": "denotes"
     },
     {
+      "from": "g:人",
+      "to": "w:人们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:们",
+      "to": "w:人们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:人们@cn",
+      "to": "r:people",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:不行@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:行",
+      "to": "w:不行@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:不行@cn",
+      "to": "r:not-ok",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:中",
+      "to": "w:中间@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:间",
+      "to": "w:中间@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:中间@cn",
+      "to": "r:middle",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:进",
+      "to": "w:进行@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:行",
+      "to": "w:进行@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:进行@cn",
+      "to": "r:carry-out",
+      "kind": "denotes"
+    },
+    {
       "from": "g:纟",
       "to": "g:糸",
       "kind": "variant"
@@ -12879,6 +12959,11 @@
     {
       "from": "g:ム",
       "to": "g:厶",
+      "kind": "variant"
+    },
+    {
+      "from": "g:⺗",
+      "to": "g:心",
       "kind": "variant"
     },
     {

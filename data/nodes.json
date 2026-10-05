@@ -1786,6 +1786,22 @@
       "label": "\"small\" top-variant component"
     },
     {
+      "id": "g:⺗",
+      "kind": "glyph",
+      "glyph": "⺗",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      }
+    },
+    {
+      "id": "r:heart",
+      "kind": "referent",
+      "label": "heart"
+    },
+    {
       "id": "g:⺼",
       "kind": "glyph",
       "glyph": "⺼",
@@ -4020,6 +4036,31 @@
       "label": "few"
     },
     {
+      "id": "g:尔",
+      "kind": "glyph",
+      "glyph": "尔",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "er3",
+      "jpAudioKey": "nanji",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "爾"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:thus",
+      "kind": "referent",
+      "label": "thus"
+    },
+    {
       "id": "g:尢",
       "kind": "glyph",
       "glyph": "尢",
@@ -4489,12 +4530,10 @@
         "image": ""
       },
       "cnAudioKey": "xin1",
-      "jpAudioKey": "kokoro"
-    },
-    {
-      "id": "r:heart",
-      "kind": "referent",
-      "label": "heart"
+      "jpAudioKey": "kokoro",
+      "variants": [
+        "⺗"
+      ]
     },
     {
       "id": "g:想",
@@ -5382,11 +5421,6 @@
       },
       "cnAudioKey": "ran2",
       "jpAudioKey": "zen"
-    },
-    {
-      "id": "r:thus",
-      "kind": "referent",
-      "label": "thus"
     },
     {
       "id": "g:爪",
@@ -9149,13 +9183,6 @@
       "id": "g:乍",
       "kind": "glyph",
       "glyph": "乍",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:尔",
-      "kind": "glyph",
-      "glyph": "尔",
       "tier": null,
       "frontier": true
     },
@@ -15006,6 +15033,51 @@
       "reading": "shén",
       "gloss": "God; god; spirit",
       "cnAudioKey": "shen2"
+    },
+    {
+      "id": "w:人们@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "人们",
+      "reading": "rénmen",
+      "gloss": "people; the public",
+      "cnAudioKey": "ren2men5"
+    },
+    {
+      "id": "w:不行@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不行",
+      "reading": "bùxíng",
+      "gloss": "not OK; won't do; no way",
+      "cnAudioKey": "bu4xing2"
+    },
+    {
+      "id": "r:not-ok",
+      "kind": "referent",
+      "label": "not OK"
+    },
+    {
+      "id": "w:中间@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "中间",
+      "reading": "zhōngjiān",
+      "gloss": "middle; between; among",
+      "cnAudioKey": "zhong1jian1"
+    },
+    {
+      "id": "w:进行@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "进行",
+      "reading": "jìnxíng",
+      "gloss": "to carry out; to conduct; to be in progress",
+      "cnAudioKey": "jin4xing2"
     }
   ]
 }
