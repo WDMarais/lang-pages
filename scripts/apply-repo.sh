@@ -7,13 +7,14 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-DOMAIN="cn.wdmarais.dev"
-EMAIL="marais.wynand@gmail.com"
+source "$REPO_ROOT/scripts/site.conf"   # DOMAIN, EMAIL
 
 echo "==> nginx config"
-sudo cp "$REPO_ROOT/scripts/nginx.conf" "/etc/nginx/sites-available/$DOMAIN"
+bash "$REPO_ROOT/scripts/render-nginx.sh" | sudo tee "/etc/nginx/sites-available/$DOMAIN" > /dev/null
 sudo ln -sf "/etc/nginx/sites-available/$DOMAIN" "/etc/nginx/sites-enabled/$DOMAIN"
-sudo rm -f /etc/nginx/sites-enabled/default
+# The box serves this one site: drop every other enabled vhost — the default, and the
+# previous name's after a rename (it would still claim that server_name).
+sudo find /etc/nginx/sites-enabled -mindepth 1 ! -name "$DOMAIN" -delete
 
 echo "==> TLS (certbot re-applies to current config; no-op if cert still valid)"
 sudo certbot --nginx -d "$DOMAIN" --non-interactive --agree-tos -m "$EMAIL"
@@ -22,6 +23,7 @@ echo "==> permissions"
 sudo chmod -R o+rX "$REPO_ROOT"
 
 echo "==> reload nginx"
+sudo nginx -t
 sudo systemctl reload nginx
 
 echo ""

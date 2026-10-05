@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One-time provisioning for a fresh Ubuntu box.
 # Run as ubuntu (passwordless sudo assumed, as on EC2 default AMIs).
-# Requires DNS A record for cn.wdmarais.dev → this instance's IP before running.
+# Requires a DNS A record for $DOMAIN (scripts/site.conf) → this instance's IP before running.
 #
 # After this runs, two things manage the server automatically:
 #   - certbot.timer (systemd): renews TLS certs before expiry — installed by certbot, no action needed
@@ -10,15 +10,16 @@
 
 set -euo pipefail
 
-DOMAIN="cn.wdmarais.dev"
 REPO_URL="https://github.com/WDMarais/lang-pages.git"
 REPO_DIR="/var/www/lang-pages"
-EMAIL="marais.wynand@gmail.com"
+# The clone doesn't exist yet on a fresh box, so read the config from beside this script.
+source "$(cd "$(dirname "$0")" && pwd)/site.conf"   # DOMAIN, EMAIL
 
 echo "==> packages"
 sudo apt-get update -qq
-# apache2-utils supplies `htpasswd` for the /author/ Basic-Auth credential file.
-sudo apt-get install -y nginx certbot python3-certbot-nginx git apache2-utils
+# apache2-utils supplies `htpasswd` for the /author/ Basic-Auth credential file;
+# gettext-base supplies `envsubst` for render-nginx.sh (preinstalled on Ubuntu anyway).
+sudo apt-get install -y nginx certbot python3-certbot-nginx git apache2-utils gettext-base
 
 echo "==> repo"
 if [[ ! -d "$REPO_DIR/.git" ]]; then
@@ -28,7 +29,7 @@ sudo chown -R ubuntu:ubuntu "$REPO_DIR"
 sudo chmod -R o+rX "$REPO_DIR"
 
 echo "==> nginx"
-sudo cp "$REPO_DIR/scripts/nginx.conf" "/etc/nginx/sites-available/$DOMAIN"
+bash "$REPO_DIR/scripts/render-nginx.sh" | sudo tee "/etc/nginx/sites-available/$DOMAIN" > /dev/null
 sudo ln -sf "/etc/nginx/sites-available/$DOMAIN" "/etc/nginx/sites-enabled/$DOMAIN"
 sudo rm -f /etc/nginx/sites-enabled/default
 sudo nginx -t && sudo systemctl enable --now nginx
