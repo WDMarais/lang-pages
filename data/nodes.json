@@ -1086,6 +1086,9 @@
             ]
           }
         }
+      ],
+      "variants": [
+        "纟"
       ]
     },
     {
@@ -2482,6 +2485,24 @@
       "label": "body"
     },
     {
+      "id": "g:何",
+      "kind": "glyph",
+      "glyph": "何",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "he2",
+      "jpAudioKey": "nani"
+    },
+    {
+      "id": "r:what",
+      "kind": "referent",
+      "label": "what"
+    },
+    {
       "id": "g:作",
       "kind": "glyph",
       "glyph": "作",
@@ -2968,6 +2989,24 @@
       "id": "r:sharp",
       "kind": "referent",
       "label": "sharp"
+    },
+    {
+      "id": "g:别",
+      "kind": "glyph",
+      "glyph": "别",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bie2",
+      "jpAudioKey": "betsu"
+    },
+    {
+      "id": "r:other",
+      "kind": "referent",
+      "label": "other"
     },
     {
       "id": "g:制",
@@ -3881,6 +3920,24 @@
       "label": "it"
     },
     {
+      "id": "g:安",
+      "kind": "glyph",
+      "glyph": "安",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "an1",
+      "jpAudioKey": "an"
+    },
+    {
+      "id": "r:peace",
+      "kind": "referent",
+      "label": "peace"
+    },
+    {
       "id": "g:实",
       "kind": "glyph",
       "glyph": "实",
@@ -4604,6 +4661,82 @@
       "id": "r:teach",
       "kind": "referent",
       "label": "teach"
+    },
+    {
+      "id": "g:数",
+      "kind": "glyph",
+      "glyph": "数",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shu3",
+      "jpAudioKey": "kazu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "數"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "to count",
+          "denotes": "count",
+          "cn": {
+            "readings": [
+              "shǔ"
+            ],
+            "audioKeys": [
+              "shu3"
+            ]
+          }
+        },
+        {
+          "gloss": "number; amount",
+          "denotes": "number",
+          "cn": {
+            "readings": [
+              "shù"
+            ],
+            "audioKeys": [
+              "shu4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "かず"
+            ],
+            "audioKeys": [
+              "kazu"
+            ]
+          }
+        },
+        {
+          "gloss": "to count",
+          "denotes": "to-count",
+          "jp": {
+            "readings": [
+              "かぞえる"
+            ],
+            "audioKeys": [
+              "kazoeru"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:count",
+      "kind": "referent",
+      "label": "to count"
+    },
+    {
+      "id": "r:to-count",
+      "kind": "referent",
+      "label": "to count"
     },
     {
       "id": "g:文",
@@ -6014,7 +6147,7 @@
     {
       "id": "r:god",
       "kind": "referent",
-      "label": "god"
+      "label": "God"
     },
     {
       "id": "g:禸",
@@ -6159,6 +6292,17 @@
       "id": "r:rice",
       "kind": "referent",
       "label": "rice"
+    },
+    {
+      "id": "g:纟",
+      "kind": "glyph",
+      "glyph": "纟",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      }
     },
     {
       "id": "g:缶",
@@ -13045,11 +13189,6 @@
       "cnAudioKey": "shen2me5"
     },
     {
-      "id": "r:what",
-      "kind": "referent",
-      "label": "what"
-    },
-    {
       "id": "w:こんばんは@jp",
       "kind": "word",
       "tier": "word",
@@ -14802,6 +14941,71 @@
       "reading": "しゅじん",
       "gloss": "head of household; husband; master; host",
       "jpAudioKey": "shujin"
+    },
+    {
+      "id": "w:之间@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "之间",
+      "reading": "zhījiān",
+      "gloss": "between; among",
+      "cnAudioKey": "zhi1jian1"
+    },
+    {
+      "id": "w:行动@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "行动",
+      "reading": "xíngdòng",
+      "gloss": "action; to act; to take action",
+      "cnAudioKey": "xing2dong4"
+    },
+    {
+      "id": "r:action",
+      "kind": "referent",
+      "label": "action"
+    },
+    {
+      "id": "w:她们@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "她们",
+      "reading": "tāmen",
+      "gloss": "they; them (female)",
+      "cnAudioKey": "ta1men5"
+    },
+    {
+      "id": "r:they-female",
+      "kind": "referent",
+      "label": "they"
+    },
+    {
+      "id": "w:行为@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "行为",
+      "reading": "xíngwéi",
+      "gloss": "behaviour; conduct",
+      "cnAudioKey": "xing2wei2"
+    },
+    {
+      "id": "r:behaviour",
+      "kind": "referent",
+      "label": "behaviour"
+    },
+    {
+      "id": "w:神@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "神",
+      "reading": "shén",
+      "gloss": "God; god; spirit",
+      "cnAudioKey": "shen2"
     }
   ]
 }

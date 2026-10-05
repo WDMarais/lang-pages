@@ -4809,6 +4809,50 @@
       }
     },
     {
+      "id": "b:何@cn",
+      "glyph_id": "g:何",
+      "lang": "cn",
+      "name": "何",
+      "readings": [
+        "hé"
+      ],
+      "gloss": "what; how (literary)",
+      "extra": "如何、为何、任何、何时 · 亻 + 可"
+    },
+    {
+      "id": "b:何@jp",
+      "glyph_id": "g:何",
+      "lang": "jp",
+      "name": "何",
+      "readings": [
+        "なに"
+      ],
+      "gloss": "what",
+      "extra": "漢字「何」(なに · なん · カ) · 何人(なんにん)、何時(なんじ)、何か(なにか)",
+      "yomi": {
+        "on": [
+          "カ"
+        ],
+        "kun": [
+          "なに",
+          "なん",
+          "なに-",
+          "なん-"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ka"
+        ],
+        "kun": [
+          "nani",
+          "nan",
+          "nani",
+          "nan"
+        ]
+      }
+    },
+    {
       "id": "b:作@cn",
       "glyph_id": "g:作",
       "lang": "cn",
@@ -5596,6 +5640,50 @@
         "kun": [
           "kiku"
         ]
+      }
+    },
+    {
+      "id": "b:别@cn",
+      "glyph_id": "g:别",
+      "lang": "cn",
+      "name": "别",
+      "readings": [
+        "bié"
+      ],
+      "gloss": "other; another; don't",
+      "extra": "别人、别的、特别、别走！· 口 + 力 + 刂（左「另」）"
+    },
+    {
+      "id": "b:别@jp",
+      "glyph_id": "g:别",
+      "lang": "jp",
+      "name": "別",
+      "readings": [
+        "べつ"
+      ],
+      "gloss": "other; separate; different",
+      "extra": "漢字「別」(ベツ · わか.れる) · 別の(べつの)、特別(とくべつ)、別れる(わかれる) · 中文簡体作「别」",
+      "yomi": {
+        "on": [
+          "ベツ"
+        ],
+        "kun": [
+          "わか.れる",
+          "わ.ける"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "betsu"
+        ],
+        "kun": [
+          "wakareru",
+          "wakeru"
+        ]
+      },
+      "form": {
+        "glyph": "別",
+        "animated": true
       }
     },
     {
@@ -7469,6 +7557,50 @@
       }
     },
     {
+      "id": "b:安@cn",
+      "glyph_id": "g:安",
+      "lang": "cn",
+      "name": "安",
+      "readings": [
+        "ān"
+      ],
+      "gloss": "peace; content; safe",
+      "extra": "平安、安全、安心、安静 · 宀 + 女"
+    },
+    {
+      "id": "b:安@jp",
+      "glyph_id": "g:安",
+      "lang": "jp",
+      "name": "安",
+      "readings": [
+        "あん"
+      ],
+      "gloss": "peace; ease; cheap",
+      "extra": "漢字「安」(アン · やす.い) · 安心(あんしん)、安全(あんぜん)、安い(やすい)",
+      "yomi": {
+        "on": [
+          "アン"
+        ],
+        "kun": [
+          "やす.い",
+          "やす.まる",
+          "やす",
+          "やす.らか"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "an"
+        ],
+        "kun": [
+          "yasui",
+          "yasumaru",
+          "yasu",
+          "yasuraka"
+        ]
+      }
+    },
+    {
       "id": "b:实@cn",
       "glyph_id": "g:实",
       "lang": "cn",
@@ -8885,6 +9017,60 @@
         "kun": [
           "oshieru",
           "osowaru"
+        ]
+      }
+    },
+    {
+      "id": "b:数@cn",
+      "glyph_id": "g:数",
+      "lang": "cn",
+      "name": "数",
+      "readings": [
+        "shǔ"
+      ],
+      "gloss": "to count",
+      "extra": "数一数、数不清 · shù：数字、数学、人数 · 米 + 女 + 攵（左上「娄」）· 繁体作數"
+    },
+    {
+      "id": "b:数@jp",
+      "glyph_id": "g:数",
+      "lang": "jp",
+      "name": "数",
+      "readings": [
+        "かず"
+      ],
+      "gloss": "number; amount",
+      "extra": "漢字「数」(かず · かぞ.える · スウ) · 数字(すうじ)、人数(にんずう)、数える(かぞえる)",
+      "yomi": {
+        "on": [
+          "スウ",
+          "ス",
+          "サク",
+          "ソク",
+          "シュ"
+        ],
+        "kun": [
+          "かず",
+          "かぞ.える",
+          "しばしば",
+          "せ.める",
+          "わずらわ.しい"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "suu",
+          "su",
+          "saku",
+          "soku",
+          "shu"
+        ],
+        "kun": [
+          "kazu",
+          "kazoeru",
+          "shibashiba",
+          "semeru",
+          "wazurawashii"
         ]
       }
     },
@@ -12011,6 +12197,24 @@
           "yone"
         ]
       }
+    },
+    {
+      "id": "b:纟@cn",
+      "glyph_id": "g:纟",
+      "lang": "cn",
+      "name": "纟",
+      "readings": [],
+      "gloss": "silk (radical form)",
+      "extra": "糸(康熙 120)的简化偏旁·绞丝旁 · 见于 红 线 给 经"
+    },
+    {
+      "id": "b:纟@jp",
+      "glyph_id": "g:纟",
+      "lang": "jp",
+      "name": "纟",
+      "readings": [],
+      "gloss": "silk (radical form)",
+      "extra": "中国の簡体字の偏旁(いとへん 糹 の簡略形)"
     },
     {
       "id": "b:缶@cn",
