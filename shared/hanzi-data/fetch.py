@@ -13,7 +13,11 @@ provenance). Two modes:
       python3 fetch.py --lift 午:0,1 --as 𠂉
       python3 fetch.py --lift 卜:0,1 --as ト
 
-Source data is pulled from the hanzi-writer-data CDN. Output goes to the
+  Japanese forms the CDN lacks (shinjitai 様 発 戸 …) come from AnimCJK, which
+  ships the same format and coordinates; glyphs after the flag use it:
+      python3 fetch.py --animcjk 様 発 戸
+
+Source data is pulled from the hanzi-writer-data CDN (or AnimCJK, as above). Output goes to the
 directory this script lives in, one <glyph>.json per character.
 """
 import json, re, sys, urllib.parse, urllib.request
@@ -24,6 +28,8 @@ BOX = 1024          # Make-Me-a-Hanzi coordinate box
 CENTER = BOX // 2   # 512
 HERE = Path(__file__).resolve().parent
 NUM = re.compile(r"-?\d+(?:\.\d+)?")
+ANIMCJK = "https://raw.githubusercontent.com/parsimonhi/animCJK/master/graphicsJa.txt"
+ANIMCJK_CACHE = HERE.parents[1] / "data" / ".cache" / "animcjk-graphicsJa.txt"
 
 
 def fetch(char):
@@ -31,6 +37,21 @@ def fetch(char):
     url = CDN.format(urllib.parse.quote(char))
     with urllib.request.urlopen(url) as r:
         return json.load(r)
+
+
+def fetch_animcjk(char):
+    """{strokes, medians} for a Japanese form from AnimCJK's graphicsJa.txt
+    (MMAH format and coordinates, Arphic PL — see LICENSE.md). The ~21 MB file
+    is cached under data/.cache, never committed."""
+    if not ANIMCJK_CACHE.exists():
+        ANIMCJK_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(ANIMCJK, ANIMCJK_CACHE)
+    with ANIMCJK_CACHE.open(encoding="utf-8") as f:
+        for line in f:
+            d = json.loads(line)
+            if d["character"] == char:
+                return {"strokes": d["strokes"], "medians": d["medians"]}
+    raise KeyError(f"{char} not in AnimCJK graphicsJa.txt")
 
 
 def coords(path):
@@ -80,16 +101,20 @@ def main(argv):
         print(__doc__)
         return 1
     i = 0
+    source = fetch
     while i < len(argv):
         a = argv[i]
-        if a == "--lift":
+        if a == "--animcjk":
+            source = fetch_animcjk
+            i += 1
+        elif a == "--lift":
             src, _, idxspec = argv[i + 1].partition(":")
             idxs = [int(x) for x in idxspec.split(",")]
             assert argv[i + 2] == "--as", "expected --as <glyph> after --lift"
             write(argv[i + 3], lift(src, idxs))
             i += 4
         else:
-            write(a, fetch(a))
+            write(a, source(a))
             i += 1
     return 0
 

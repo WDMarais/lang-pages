@@ -23,10 +23,17 @@ APL): the glyph's single outline contour, split by hand into its three strokes
 em box exactly (夕's bounds agree to ±2 units), so no transform was applied. Same
 APL terms as the rest.
 
+Japanese forms the CDN lacks (両 従 発 変 実 戸 様) come from **AnimCJK**
+(`graphicsJa.txt`, same format and coordinate box as Make-Me-a-Hanzi), whose
+kanji graphics are likewise **Arphic Public License** — built from the same Arphic
+fonts, with missing Japanese shapes composed from parts of other characters.
+Fetched with `./fetch.py --animcjk <glyph>…`. Same APL terms as the rest.
+
 The **HanziWriter** library in `../vendor/hanzi-writer.min.js` is separate and
 licensed **MIT** (https://github.com/chanind/hanzi-writer).
 
 Sources:
 - https://github.com/skishore/makemeahanzi
 - https://github.com/chanind/hanzi-writer
+- https://github.com/parsimonhi/animCJK
 - Arphic Public License: https://www.freedesktop.org/wiki/Arphic_Public_License/
