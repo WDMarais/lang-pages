@@ -433,6 +433,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:糸",
+      "to": "r:thread",
+      "kind": "denotes"
+    },
+    {
       "from": "g:白",
       "to": "r:white",
       "kind": "denotes"
@@ -1330,6 +1335,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:平",
+      "to": "r:flat",
+      "kind": "denotes"
+    },
+    {
       "from": "g:年",
       "to": "r:year",
       "kind": "denotes"
@@ -1762,6 +1772,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:町",
+      "to": "r:town",
+      "kind": "denotes"
+    },
+    {
       "from": "g:疋",
       "to": "r:bolt-of-cloth",
       "kind": "denotes"
@@ -1855,6 +1870,11 @@
       "from": "g:礻",
       "to": "g:神",
       "kind": "composes"
+    },
+    {
+      "from": "g:礼",
+      "to": "r:courtesy",
+      "kind": "denotes"
     },
     {
       "from": "g:神",
@@ -4440,6 +4460,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:干",
+      "to": "g:平",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丷",
+      "to": "g:平",
+      "kind": "composes"
+    },
+    {
       "from": "g:禾",
       "to": "g:年",
       "kind": "composes"
@@ -5364,6 +5394,16 @@
     {
       "from": "g:小",
       "to": "g:示",
+      "kind": "composes"
+    },
+    {
+      "from": "g:礻",
+      "to": "g:礼",
+      "kind": "composes"
+    },
+    {
+      "from": "g:乚",
+      "to": "g:礼",
       "kind": "composes"
     },
     {
@@ -12504,6 +12544,161 @@
     {
       "from": "w:进入@cn",
       "to": "r:enter",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:糸",
+      "to": "w:糸@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:糸@jp",
+      "to": "r:thread",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:耳",
+      "to": "w:耳@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:耳@jp",
+      "to": "r:ear",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:虫@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:虫@jp",
+      "to": "r:insect",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:村",
+      "to": "w:村@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:村@jp",
+      "to": "r:village",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:村",
+      "to": "w:村人@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:村人@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:村人@jp",
+      "to": "r:villager",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:男",
+      "to": "w:男@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:男@jp",
+      "to": "r:man",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:町",
+      "to": "w:町@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:町@jp",
+      "to": "r:town",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:早",
+      "to": "w:早々@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:々",
+      "to": "w:早々@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:早々@jp",
+      "to": "r:as-soon-as",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:二",
+      "to": "w:二世@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:世",
+      "to": "w:二世@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:二世@jp",
+      "to": "r:second-generation",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:三",
+      "to": "w:三世@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:世",
+      "to": "w:三世@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:三世@jp",
+      "to": "r:third-generation",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:赤",
+      "to": "w:赤@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:赤@jp",
+      "to": "r:red",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:主",
+      "to": "w:主に@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:主に@jp",
+      "to": "r:mainly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:主",
+      "to": "w:主人@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:主人@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:主人@jp",
+      "to": "r:host",
       "kind": "denotes"
     },
     {
