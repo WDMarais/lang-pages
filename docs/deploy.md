@@ -88,6 +88,18 @@ it, and no page names the host. To rename:
 The old name's certificate lineage lingers and would fail renewal once its DNS is gone:
 `sudo certbot delete --cert-name <old>` on the box.
 
+**Keep the old name alive (recommended).** Browser storage (`localStorage`) is
+per-origin, so a rename strands whatever visitors saved under the old name — notably
+unexported `/author/` batches. List the old name in `OLD_DOMAINS` in `site.conf` and
+keep its DNS A record pointing at the box. `render-nginx.sh` then adds a server block
+for it (`scripts/nginx-legacy.conf`) that 301s every path to the same path on `DOMAIN`
+(old links keep working) — except `/migrate.html`, which reads that browser's storage
+on the old origin and carries it, in the URL fragment (never sent to a server), to
+`DOMAIN/migrate.html`, which merges it in without overwriting anything. `/author/` links
+there ("bring it over"). `apply-repo.sh` issues one certificate, named after `DOMAIN`,
+covering every name. So for a rename, move the current `DOMAIN` into `OLD_DOMAINS`
+rather than dropping it, and skip the `certbot delete` above.
+
 ### What is deliberately NOT on the server
 
 No Python build dependencies, no `edge-tts`, no Node. If you find yourself installing

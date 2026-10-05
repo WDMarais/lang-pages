@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Move saved work</title>
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  .wrap { padding-top: 2.5rem; padding-bottom: 3rem; }
+  .card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 1.2rem 1.4rem; margin-top: 1.2rem; }
+  .card p + p { margin-top: .6rem; }
+  ul.found { margin: .6rem 0 0 1.2rem; }
+  ul.found li { margin: .15rem 0; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  .btn { display: inline-block; margin-top: 1rem; padding: .55rem 1.1rem; border-radius: 6px; border: 0;
+         background: var(--navy); color: white; font: inherit; cursor: pointer; text-decoration: none; }
+  .btn:hover { background: var(--navy2); }
+  .btn + .btn { margin-left: .5rem; }
+  .ok  { color: var(--green); font-weight: 600; }
+  .err { color: var(--red); font-weight: 600; }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="sec-label">Saved work</div>
+  <h2>Move to the new address</h2>
+  <div class="sec-rule"></div>
+  <div class="card" id="out"><p class="muted">Checking…</p></div>
+</div>
+
+<script>
+// Carries a browser's localStorage from a former name of the site to the current one.
+// localStorage is per-ORIGIN, so the old name's data is readable only by a page served
+// from the old name — nginx keeps serving exactly this page there (scripts/nginx-legacy.conf)
+// and 301s everything else. The hop:
+//
+//   old/migrate.html  reads every key, gzips, base64url  →  site/migrate.html#d=<blob>
+//   site/migrate.html shows what arrived, and on "Import" merges it in (never clobbers)
+//
+// The data rides in the URL FRAGMENT, which browsers never send to a server — it stays
+// out of every log. (A hidden cross-site iframe can't do this: browsers now partition
+// third-party storage, so the old name would read as empty.) The old copy is left as is.
+//
+// /migrate.json (nginx, both sides) = {"site": current name, "old": "space-separated former names"}.
+const $ = id => document.getElementById(id);
+const WORK_KEY = 'lp_author_work';   // author/index.html's batch blob
+const out = $('out');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+async function siteConf() {
+  try { const r = await fetch('/migrate.json', { cache: 'no-store' }); return r.ok ? await r.json() : null; }
+  catch (e) { return null; }
+}
+function readAll() {
+  const o = {};
+  try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); o[k] = localStorage.getItem(k); } }
+  catch (e) {}
+  return o;
+}
+function b64url(bytes) {
+  let s = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function unb64url(s) {
+  const bin = atob(s.replace(/-/g, '+').replace(/_/g, '/'));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return bytes;
+}
+async function pack(obj) {
+  const gz = new Blob([JSON.stringify(obj)]).stream().pipeThrough(new CompressionStream('gzip'));
+  return b64url(new Uint8Array(await new Response(gz).arrayBuffer()));
+}
+async function unpack(s) {
+  const raw = new Blob([unb64url(s)]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return JSON.parse(await new Response(raw).text());
+}
+function parseWork(s) { try { const b = JSON.parse(s || 'null'); return b && b.stash ? b : null; } catch (e) { return null; } }
+
+// What a set of keys means to a person, not a dump of key names.
+const NAMES = { lp_contributor: 'your contributor name', lp_hide_dim: 'the "hide done" setting', 'cn-voice': 'your chosen Chinese voice' };
+function describe(store) {
+  const items = [];
+  const work = parseWork(store[WORK_KEY]);
+  if (work) {
+    const n = Object.keys(work.stash).length;
+    items.push(`<b>authoring batch: ${n} referent${n === 1 ? '' : 's'}</b>` +
+               (n ? ` <span class="muted">(${Object.keys(work.stash).slice(0, 8).map(esc).join(', ')}${n > 8 ? ', …' : ''})</span>` : ''));
+  }
+  for (const k of Object.keys(store)) if (k !== WORK_KEY) {
+    items.push(NAMES[k] ? `${NAMES[k]}${k === 'lp_contributor' && store[k] ? ` (${esc(store[k])})` : ''}` : `<code>${esc(k)}</code>`);
+  }
+  return items;
+}
+
+// Lossless merge of two authoring batches: every referent from both, each one's cards
+// unioned (an identical card is kept once), dates take the later of the two. This
+// site's open referent stays open. The version is the OLDER of the two, so the author
+// page's own load-time key migration still runs over anything saved before it.
+function mergeWork(here, inc) {
+  if (!here) return inc;
+  const m = {
+    ...here, v: Math.min(here.v || 0, inc.v || 0),
+    stash: { ...here.stash }, labels: { ...(inc.labels || {}), ...(here.labels || {}) },
+    touched: { ...(here.touched || {}) }, exported: { ...(here.exported || {}) },
+  };
+  for (const [slug, cards] of Object.entries(inc.stash)) {
+    const mine = m.stash[slug] || [], seen = new Set(mine.map(c => JSON.stringify(c)));
+    m.stash[slug] = [...mine, ...cards.filter(c => !seen.has(JSON.stringify(c)))];
+  }
+  for (const f of ['touched', 'exported'])
+    for (const [slug, t] of Object.entries(inc[f] || {})) m[f][slug] = Math.max(m[f][slug] || 0, t);
+  if (!m.current) { m.current = inc.current; m.label = inc.label; }
+  return m;
+}
+// → lines describing what happened. Plain settings already set here are kept.
+function importAll(inc) {
+  const done = [], here = readAll();
+  for (const [k, v] of Object.entries(inc)) {
+    if (k === WORK_KEY) {
+      const w = parseWork(v); if (!w) continue;
+      localStorage.setItem(k, JSON.stringify(mergeWork(parseWork(here[k]), w)));
+      done.push(here[k] ? 'authoring batch merged with the one already here' : 'authoring batch copied');
+    } else if (!(k in here)) { localStorage.setItem(k, v); done.push(`${NAMES[k] || k} copied`); }
+    else if (here[k] !== v)  done.push(`${NAMES[k] || k}: kept this site's`);
+  }
+  return done;
+}
+
+// ── the three situations ─────────────────────────────────────────────────────
+function onOldName(conf) {   // the former name: hand everything to the current one
+  const store = readAll(), items = describe(store);
+  if (!items.length) {
+    out.innerHTML = `<p>This browser has nothing saved at <b>${esc(location.host)}</b>.</p>
+      <a class="btn" href="https://${esc(conf.site)}/">Go to ${esc(conf.site)}</a>`;
+    return;
+  }
+  out.innerHTML = `<p>This browser saved the following at the old address, <b>${esc(location.host)}</b>:</p>
+    <ul class="found">${items.map(i => `<li>${i}</li>`).join('')}</ul>
+    <p class="muted">Nothing is uploaded: it travels in the link itself, straight to the new address, where you confirm before anything is written. The copy here stays as it is.</p>
+    <button class="btn" id="go">Take it to ${esc(conf.site)}</button>`;
+  $('go').onclick = async () => {
+    $('go').disabled = true;
+    try { location.href = `https://${conf.site}/migrate.html#d=${await pack(store)}`; }
+    catch (e) { out.insertAdjacentHTML('beforeend', `<p class="err">Couldn't package it (${esc(e.message)}). Try a current Chrome, Firefox or Safari.</p>`); }
+  };
+}
+async function onArrival(blob) {   // the current name, data in the fragment
+  let inc;
+  try { inc = await unpack(blob); }
+  catch (e) { out.innerHTML = `<p class="err">That link's data is damaged or cut short — go back and try again.</p>`; return; }
+  const items = describe(inc);
+  out.innerHTML = `<p>Arrived from the old address:</p>
+    <ul class="found">${items.map(i => `<li>${i}</li>`).join('')}</ul>
+    <p class="muted">Importing merges with anything already saved here — no work is overwritten.</p>
+    <button class="btn" id="imp">Import</button>`;
+  $('imp').onclick = () => {
+    let done;
+    try { done = importAll(inc); }
+    catch (e) { out.insertAdjacentHTML('beforeend', `<p class="err">Couldn't save (${esc(e.message)}) — this browser's storage may be full.</p>`); return; }
+    history.replaceState(null, '', location.pathname);   // drop the payload from the address bar
+    out.innerHTML = `<p class="ok">Done.</p><ul class="found">${done.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+      <a class="btn" href="/author/">Open the authoring tool</a> <a class="btn" href="/">Home</a>`;
+  };
+}
+function onSite(conf) {   // the current name, no data: point at the former names
+  const olds = (conf.old || '').split(/\s+/).filter(Boolean);
+  out.innerHTML = olds.length
+    ? `<p>If you saved work in this browser while the site lived at an older address, fetch it from there:</p>
+       ${olds.map(o => `<a class="btn" href="https://${esc(o)}/migrate.html">From ${esc(o)}</a>`).join(' ')}
+       <p class="muted">It opens the old address, shows you what it found, and brings it back here.</p>`
+    : `<p>The site has no former addresses to bring work over from.</p>`;
+}
+
+(async () => {
+  const conf = await siteConf();
+  if (!conf) { out.innerHTML = `<p class="muted">This only works on the live site (it needs <code>/migrate.json</code> from nginx).</p>`; return; }
+  const m = location.hash.match(/^#d=([\w-]+)$/);
+  if (location.hostname !== conf.site) onOldName(conf);
+  else if (m) onArrival(m[1]);
+  else onSite(conf);
+})();
+</script>
+</body>
+</html>

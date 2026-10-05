@@ -35,7 +35,9 @@ sudo rm -f /etc/nginx/sites-enabled/default
 sudo nginx -t && sudo systemctl enable --now nginx
 
 echo "==> TLS (certbot installs certbot.timer for automatic renewal)"
-sudo certbot --nginx -d "$DOMAIN" --non-interactive --agree-tos -m "$EMAIL"
+CERT_ARGS=(-d "$DOMAIN")
+for d in ${OLD_DOMAINS:-}; do CERT_ARGS+=(-d "$d"); done   # one cert for all names
+sudo certbot --nginx --cert-name "$DOMAIN" "${CERT_ARGS[@]}" --non-interactive --agree-tos -m "$EMAIL"
 sudo systemctl reload nginx
 
 echo ""
