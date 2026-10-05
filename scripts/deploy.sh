@@ -15,7 +15,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-HOST="${HOST:-ubuntu@cn.wdmarais.dev}"
+source "$ROOT/scripts/site.conf"
+HOST="${HOST:-ubuntu@$DOMAIN}"
 KEY="${KEY:-$HOME/.ssh/wdmarais-dev.pem}"
 DEST=/var/www/lang-pages
 SSH="ssh -i $KEY"

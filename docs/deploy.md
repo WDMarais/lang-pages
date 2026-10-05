@@ -4,7 +4,7 @@ How this site is provisioned, deployed, and — the point of this doc — how to
 up again from nothing on a fresh box. Two machines are involved, and keeping them
 separate is what makes the story simple:
 
-- **The server** (`cn.wdmarais.dev`, an EC2 Ubuntu box) is a *dumb static host*. It
+- **The server** (`DOMAIN` in `scripts/site.conf` — currently `lang.wdmarais.dev`; an EC2 Ubuntu box) is a *dumb static host*. It
   runs nginx and nothing else — **zero Python, no Node, no build step**. It serves the
   committed files in `/var/www/lang-pages` byte-for-byte, plus the audio banks rsynced
   in beside them. A deploy is `bash scripts/deploy.sh`: a `git pull` and that rsync.
@@ -23,7 +23,7 @@ is trivial to reproduce.
 
 ## 1. The server — cold repro on a fresh EC2 box
 
-**Prerequisite:** a DNS A record for `cn.wdmarais.dev` pointing at the instance's IP
+**Prerequisite:** a DNS A record for the site's `DOMAIN` (`scripts/site.conf`) pointing at the instance's IP
 *before* you run setup (certbot needs it to resolve for the ACME challenge).
 
 Everything else is one script:
@@ -39,13 +39,14 @@ sudo bash lang-pages/scripts/setup.sh
    (`apache2-utils` is only there for `htpasswd`; see §3. `python3-certbot-nginx` is
    certbot's plugin, not part of the site build.)
 2. **clone** the repo into `/var/www/lang-pages`, `chown` to `ubuntu`, world-readable.
-3. **nginx** — copy `scripts/nginx.conf` to `sites-available/cn.wdmarais.dev`, symlink
+3. **nginx** — render `scripts/nginx.conf` (`scripts/render-nginx.sh` fills in `${DOMAIN}`)
+   into `sites-available/$DOMAIN`, symlink
    it enabled, drop the default vhost, `nginx -t`, enable+start.
 4. **TLS** — `certbot --nginx` obtains the cert and *rewrites the vhost in place* to add
    the `listen 443 ssl` block. Certbot also installs `certbot.timer`, which renews
    automatically thereafter — no cron of ours, no action needed.
 
-After it finishes, `https://cn.wdmarais.dev/` is live — minus its audio, which git no
+After it finishes, `https://$DOMAIN/` is live — minus its audio, which git no
 longer carries: run `bash scripts/deploy.sh` once from the authoring machine to rsync
 the banks up.
 
@@ -62,13 +63,30 @@ python3 scripts/check-deploy.py     # byte-hash + cache-policy verification
 `gen-audio --prune` dropped goes from the box too); the manifests come from git, never
 rsync. `DRY_RUN=1` shows what the rsync would change. When `scripts/nginx.conf` changed,
 also run `bash scripts/apply-repo.sh` on the box — the lightweight counterpart to
-`setup.sh`: it assumes apt + clone already happened and only re-applies config (re-copies
+`setup.sh`: it assumes apt + clone already happened and only re-applies config (re-renders
 nginx.conf, re-runs certbot — a no-op if valid — and reloads). `check-deploy.py` is the
 gate — it confirms the served bytes match the committed bytes (the audio banks: the local
 clips) and the cache headers are what nginx.conf declares.
 
 On a fresh authoring checkout the banks are empty: `python3 data/gen-audio.py`
 regenerates them (edge-tts, a few minutes).
+
+### Renaming the site
+
+The hostname lives in one place, `scripts/site.conf` (`DOMAIN`); `deploy.sh`,
+`check-deploy.py`, `setup.sh`, `apply-repo.sh` and the rendered nginx config all read
+it, and no page names the host. To rename:
+
+1. Add the DNS A record for the new name → the box's IP (Porkbun).
+2. Edit `DOMAIN` in `scripts/site.conf`; commit and push.
+3. On the box: `git pull --ff-only && bash scripts/apply-repo.sh` — it renders the
+   vhost under the new name, drops the old name's enabled vhost, and has certbot issue
+   the new certificate. (The first SSH to the new name will ask to trust its host key:
+   compare it against the old name's with `ssh-keygen -F <old> -l`.)
+4. `python3 scripts/check-deploy.py` against the new name.
+
+The old name's certificate lineage lingers and would fail renewal once its DNS is gone:
+`sudo certbot delete --cert-name <old>` on the box.
 
 ### What is deliberately NOT on the server
 

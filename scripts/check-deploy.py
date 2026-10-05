@@ -29,7 +29,7 @@ file — the actual cost of a 1000-file check against a small instance.
   python3 scripts/check-deploy.py 'audio/cn/*.mp3'       # any glob (matched vs the ref's paths)
   HOST=localhost:8765 python3 scripts/check-deploy.py    # point at the dev server
 
-Env: HOST (default cn.wdmarais.dev), REF (default origin/main), JOBS (default 24).
+Env: HOST (default: DOMAIN in scripts/site.conf), REF (default origin/main), JOBS (default 24).
 Exit: 0 all match (or only auth-gated paths, reported but unverifiable) · 1 drift
 found, a PRIVATE path (course data) served instead of 404'd, or a GATED route
 (the add-on pages) answering without a login · 2 no tracked file
@@ -205,8 +205,19 @@ def probe_gated(scheme, host, route):
     return [] if code == 401 else [f"UNGATED    /{route}  (HTTP {code}, must be 401)"]
 
 
+def site_domain():
+    """DOMAIN from scripts/site.conf — the one place the hostname lives."""
+    conf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site.conf")
+    with open(conf, encoding="utf-8") as f:
+        for line in f:
+            key, sep, value = line.strip().partition("=")
+            if sep and key == "DOMAIN":
+                return value.strip().strip("\"'")
+    raise SystemExit(f"no DOMAIN in {conf}")
+
+
 def main(argv):
-    host = os.environ.get("HOST", "cn.wdmarais.dev")
+    host = os.environ.get("HOST") or site_domain()
     ref = os.environ.get("REF", "origin/main")
     jobs = int(os.environ.get("JOBS", "24"))
     patterns = argv or DEFAULT_PATTERNS
