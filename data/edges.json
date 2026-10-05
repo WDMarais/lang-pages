@@ -1115,6 +1115,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:反",
+      "to": "r:reverse",
+      "kind": "denotes"
+    },
+    {
       "from": "g:发",
       "to": "r:send",
       "kind": "denotes"
@@ -1122,6 +1127,11 @@
     {
       "from": "g:取",
       "to": "r:take",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:变",
+      "to": "r:change",
       "kind": "denotes"
     },
     {
@@ -1440,6 +1450,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:忄",
+      "to": "r:heart",
+      "kind": "denotes"
+    },
+    {
       "from": "g:想",
       "to": "r:think",
       "kind": "denotes"
@@ -1543,6 +1558,16 @@
     {
       "from": "g:曰",
       "to": "r:say",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:更",
+      "to": "r:more",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:更",
+      "to": "r:change",
       "kind": "denotes"
     },
     {
@@ -1669,6 +1694,11 @@
     {
       "from": "g:気",
       "to": "r:steam",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:氵",
+      "to": "r:water",
       "kind": "denotes"
     },
     {
@@ -4119,6 +4149,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:厂",
+      "to": "g:反",
+      "kind": "composes"
+    },
+    {
+      "from": "g:又",
+      "to": "g:反",
+      "kind": "composes"
+    },
+    {
       "from": "g:𠂇",
       "to": "g:发",
       "kind": "composes"
@@ -4136,6 +4176,31 @@
     {
       "from": "g:又",
       "to": "g:取",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亠",
+      "to": "g:变",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丨",
+      "to": "g:变",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:变",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丶",
+      "to": "g:变",
+      "kind": "composes"
+    },
+    {
+      "from": "g:又",
+      "to": "g:变",
       "kind": "composes"
     },
     {
@@ -4822,6 +4887,21 @@
     {
       "from": "g:一",
       "to": "g:曰",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:更",
+      "kind": "composes"
+    },
+    {
+      "from": "g:曰",
+      "to": "g:更",
+      "kind": "composes"
+    },
+    {
+      "from": "g:乂",
+      "to": "g:更",
       "kind": "composes"
     },
     {
@@ -12937,6 +13017,66 @@
       "kind": "denotes"
     },
     {
+      "from": "g:你",
+      "to": "w:你们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:们",
+      "to": "w:你们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:你们@cn",
+      "to": "r:you-plural",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:他",
+      "to": "w:他们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:们",
+      "to": "w:他们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:他们@cn",
+      "to": "r:they",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:它",
+      "to": "w:它们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:们",
+      "to": "w:它们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:它们@cn",
+      "to": "r:they-nonhuman",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:目",
+      "to": "w:目@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:目@cn",
+      "to": "r:eye",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:氵",
+      "to": "g:水",
+      "kind": "variant"
+    },
+    {
       "from": "g:纟",
       "to": "g:糸",
       "kind": "variant"
@@ -12963,6 +13103,11 @@
     },
     {
       "from": "g:⺗",
+      "to": "g:心",
+      "kind": "variant"
+    },
+    {
+      "from": "g:忄",
       "to": "g:心",
       "kind": "variant"
     },

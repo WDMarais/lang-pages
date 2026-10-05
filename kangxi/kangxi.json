@@ -5604,6 +5604,24 @@
           }
         },
         {
+          "glyph": "忄",
+          "tag": "comp",
+          "image": "",
+          "animated": true,
+          "cn": {
+            "name": "忄",
+            "reading": "",
+            "gloss": "heart (radical form)",
+            "extra": "心(康熙 61)作左旁时的变形·竖心旁 · 见于 快 情 怕 忙"
+          },
+          "jp": {
+            "name": "りっしんべん",
+            "reading": "",
+            "gloss": "heart (radical form)",
+            "extra": "りっしんべん · 心(61)の偏形 · 性・情・快 の左"
+          }
+        },
+        {
           "glyph": "扌",
           "tag": "comp",
           "image": "",
@@ -5632,6 +5650,41 @@
           },
           "cnExAudioKey": "da3",
           "jpExAudioKey": "utsu"
+        },
+        {
+          "glyph": "氵",
+          "tag": "comp",
+          "image": "",
+          "animated": true,
+          "cn": {
+            "name": "氵",
+            "reading": "",
+            "gloss": "water (radical form)",
+            "extra": "水(康熙 85)作左旁时的变形·三点水 · 见于 河 没 法 汉"
+          },
+          "jp": {
+            "name": "さんずい",
+            "reading": "",
+            "gloss": "water (radical form)",
+            "extra": "さんずい · 水(85)の偏形 · 海・池・漢 の左"
+          },
+          "referents": [
+            {
+              "label": "water (radical form)",
+              "images": [
+                {
+                  "src": "../shared/referents/water-clip.svg",
+                  "credit": "lang-pages",
+                  "license": "CC0"
+                },
+                {
+                  "src": "../shared/referents/water-01.jpg",
+                  "credit": "Radomianin",
+                  "license": "CC BY-SA 4.0"
+                }
+              ]
+            }
+          ]
         },
         {
           "glyph": "氺",

@@ -82,7 +82,7 @@ TONE_DEMO = {"ma1": "妈", "ma2": "麻", "ma3": "马", "ma4": "骂", "ma5": "吗
 # Voices for a non-primary sense's OWN cn reading when no inventory glyph reads it.
 # The sense's glyph can't voice it: it is polyphonic by construction, and edge-tts
 # reads a bare 行 as its default xíng, never háng. So a monophonic homophone stands in.
-SENSE_VOICE = {"hang2": "杭", "huan2": "环"}
+SENSE_VOICE = {"hang2": "杭", "huan2": "环", "geng1": "耕"}
 
 
 def cn_bank_jobs():
