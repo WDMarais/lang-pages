@@ -6305,6 +6305,58 @@
       }
     },
     {
+      "id": "b:反@cn",
+      "glyph_id": "g:反",
+      "lang": "cn",
+      "name": "反",
+      "readings": [
+        "fǎn"
+      ],
+      "gloss": "reverse; opposite; anti-",
+      "extra": "反对、相反、反应 · 厂 + 又"
+    },
+    {
+      "id": "b:反@jp",
+      "glyph_id": "g:反",
+      "lang": "jp",
+      "name": "反",
+      "readings": [
+        "はん"
+      ],
+      "gloss": "reverse; opposite; anti-",
+      "extra": "漢字「反」(ハン・ホン・タン · そ.る) · 反対(はんたい)、反する(はんする)",
+      "yomi": {
+        "on": [
+          "ハン",
+          "ホン",
+          "タン",
+          "ホ"
+        ],
+        "kun": [
+          "そ.る",
+          "そ.らす",
+          "かえ.す",
+          "かえ.る",
+          "-かえ.る"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "han",
+          "hon",
+          "tan",
+          "ho"
+        ],
+        "kun": [
+          "soru",
+          "sorasu",
+          "kaesu",
+          "kaeru",
+          "kaeru"
+        ]
+      }
+    },
+    {
       "id": "b:发@cn",
       "glyph_id": "g:发",
       "lang": "cn",
@@ -6400,6 +6452,52 @@
           "tori",
           "dori"
         ]
+      }
+    },
+    {
+      "id": "b:变@cn",
+      "glyph_id": "g:变",
+      "lang": "cn",
+      "name": "变",
+      "readings": [
+        "biàn"
+      ],
+      "gloss": "change; to become",
+      "extra": "变化、改变、变成 · 上「亦」+ 又 · 繁体作變"
+    },
+    {
+      "id": "b:变@jp",
+      "glyph_id": "g:变",
+      "lang": "jp",
+      "name": "変",
+      "readings": [
+        "へん"
+      ],
+      "gloss": "change; strange",
+      "extra": "漢字「変」(ヘン · か.わる) · 変化(へんか)、大変(たいへん)、変な(へんな) · 中文簡体作「变」",
+      "yomi": {
+        "on": [
+          "ヘン"
+        ],
+        "kun": [
+          "か.わる",
+          "か.わり",
+          "か.える"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "hen"
+        ],
+        "kun": [
+          "kawaru",
+          "kawari",
+          "kaeru"
+        ]
+      },
+      "form": {
+        "glyph": "変",
+        "animated": false
       }
     },
     {
@@ -8745,6 +8843,24 @@
       }
     },
     {
+      "id": "b:忄@cn",
+      "glyph_id": "g:忄",
+      "lang": "cn",
+      "name": "忄",
+      "readings": [],
+      "gloss": "heart (radical form)",
+      "extra": "心(康熙 61)作左旁时的变形·竖心旁 · 见于 快 情 怕 忙"
+    },
+    {
+      "id": "b:忄@jp",
+      "glyph_id": "g:忄",
+      "lang": "jp",
+      "name": "りっしんべん",
+      "readings": [],
+      "gloss": "heart (radical form)",
+      "extra": "りっしんべん · 心(61)の偏形 · 性・情・快 の左"
+    },
+    {
       "id": "b:想@cn",
       "glyph_id": "g:想",
       "lang": "cn",
@@ -9485,6 +9601,50 @@
           "notamau",
           "notamawaku",
           "kokoni"
+        ]
+      }
+    },
+    {
+      "id": "b:更@cn",
+      "glyph_id": "g:更",
+      "lang": "cn",
+      "name": "更",
+      "readings": [
+        "gèng"
+      ],
+      "gloss": "more; even more; further",
+      "extra": "更多、更好、更加 · gēng：更改、变更 · 一 + 曰 + 乂"
+    },
+    {
+      "id": "b:更@jp",
+      "glyph_id": "g:更",
+      "lang": "jp",
+      "name": "更",
+      "readings": [
+        "さら"
+      ],
+      "gloss": "anew; further; to renew",
+      "extra": "漢字「更」(コウ · さら · ふ.ける) · 更新(こうしん)、変更(へんこう)、更に(さらに)",
+      "yomi": {
+        "on": [
+          "コウ"
+        ],
+        "kun": [
+          "さら",
+          "さら.に",
+          "ふ.ける",
+          "ふ.かす"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kou"
+        ],
+        "kun": [
+          "sara",
+          "sarani",
+          "fukeru",
+          "fukasu"
         ]
       }
     },
@@ -10381,6 +10541,24 @@
           "ki"
         ]
       }
+    },
+    {
+      "id": "b:氵@cn",
+      "glyph_id": "g:氵",
+      "lang": "cn",
+      "name": "氵",
+      "readings": [],
+      "gloss": "water (radical form)",
+      "extra": "水(康熙 85)作左旁时的变形·三点水 · 见于 河 没 法 汉"
+    },
+    {
+      "id": "b:氵@jp",
+      "glyph_id": "g:氵",
+      "lang": "jp",
+      "name": "さんずい",
+      "readings": [],
+      "gloss": "water (radical form)",
+      "extra": "さんずい · 水(85)の偏形 · 海・池・漢 の左"
     },
     {
       "id": "b:氷@cn",

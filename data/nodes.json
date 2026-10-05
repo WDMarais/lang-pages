@@ -968,7 +968,10 @@
       "cnAudioKey": "shui3",
       "cnExAudioKey": "bing1",
       "jpAudioKey": "mizu",
-      "jpExAudioKey": "koori"
+      "jpExAudioKey": "koori",
+      "variants": [
+        "氵"
+      ]
     },
     {
       "id": "r:water",
@@ -3122,7 +3125,7 @@
     {
       "id": "r:change",
       "kind": "referent",
-      "label": "change"
+      "label": "to change"
     },
     {
       "id": "g:北",
@@ -3330,6 +3333,24 @@
       "label": "friend"
     },
     {
+      "id": "g:反",
+      "kind": "glyph",
+      "glyph": "反",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fan3",
+      "jpAudioKey": "han"
+    },
+    {
+      "id": "r:reverse",
+      "kind": "referent",
+      "label": "reverse"
+    },
+    {
       "id": "g:发",
       "kind": "glyph",
       "glyph": "发",
@@ -3376,6 +3397,26 @@
       "id": "r:take",
       "kind": "referent",
       "label": "take"
+    },
+    {
+      "id": "g:变",
+      "kind": "glyph",
+      "glyph": "变",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bian4",
+      "jpAudioKey": "hen",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "變"
+          }
+        ]
+      }
     },
     {
       "id": "g:古",
@@ -4532,8 +4573,20 @@
       "cnAudioKey": "xin1",
       "jpAudioKey": "kokoro",
       "variants": [
-        "⺗"
+        "⺗",
+        "忄"
       ]
+    },
+    {
+      "id": "g:忄",
+      "kind": "glyph",
+      "glyph": "忄",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      }
     },
     {
       "id": "g:想",
@@ -4914,6 +4967,58 @@
       "id": "r:say",
       "kind": "referent",
       "label": "say"
+    },
+    {
+      "id": "g:更",
+      "kind": "glyph",
+      "glyph": "更",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "geng4",
+      "jpAudioKey": "sara",
+      "senses": [
+        {
+          "gloss": "more; even more; further",
+          "denotes": "more",
+          "cn": {
+            "readings": [
+              "gèng"
+            ],
+            "audioKeys": [
+              "geng4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "さら"
+            ],
+            "audioKeys": [
+              "sara"
+            ]
+          }
+        },
+        {
+          "gloss": "to change; to replace",
+          "denotes": "change",
+          "cn": {
+            "readings": [
+              "gēng"
+            ],
+            "audioKeys": [
+              "geng1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:more",
+      "kind": "referent",
+      "label": "more"
     },
     {
       "id": "g:最",
@@ -5344,6 +5449,17 @@
             "glyph": "氣"
           }
         ]
+      }
+    },
+    {
+      "id": "g:氵",
+      "kind": "glyph",
+      "glyph": "氵",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
       }
     },
     {
@@ -15051,13 +15167,13 @@
       "audience": "cn",
       "glyph": "不行",
       "reading": "bùxíng",
-      "gloss": "not OK; won't do; no way",
+      "gloss": "won't do; will not; not OK; no way",
       "cnAudioKey": "bu4xing2"
     },
     {
       "id": "r:not-ok",
       "kind": "referent",
-      "label": "not OK"
+      "label": "won't do"
     },
     {
       "id": "w:中间@cn",
@@ -15078,6 +15194,61 @@
       "reading": "jìnxíng",
       "gloss": "to carry out; to conduct; to be in progress",
       "cnAudioKey": "jin4xing2"
+    },
+    {
+      "id": "w:你们@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "你们",
+      "reading": "nǐmen",
+      "gloss": "you (plural)",
+      "cnAudioKey": "ni3men5"
+    },
+    {
+      "id": "r:you-plural",
+      "kind": "referent",
+      "label": "you"
+    },
+    {
+      "id": "w:他们@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "他们",
+      "reading": "tāmen",
+      "gloss": "they; them",
+      "cnAudioKey": "ta1men5"
+    },
+    {
+      "id": "r:they",
+      "kind": "referent",
+      "label": "they"
+    },
+    {
+      "id": "w:它们@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "它们",
+      "reading": "tāmen",
+      "gloss": "they; them (things, animals)",
+      "cnAudioKey": "ta1men5"
+    },
+    {
+      "id": "r:they-nonhuman",
+      "kind": "referent",
+      "label": "they"
+    },
+    {
+      "id": "w:目@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "目",
+      "reading": "mù",
+      "gloss": "eye; item",
+      "cnAudioKey": "mu4"
     }
   ]
 }
