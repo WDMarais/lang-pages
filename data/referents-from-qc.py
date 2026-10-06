@@ -3,7 +3,8 @@
 
 The maintainer curates a bulk image pack in `data/qc-viewer.py` (Keep/Reject per
 candidate) and exports `qc-decisions.json`. This folds the KEPT, free-licensed
-images into `data/referents.json` and copies their bytes into `shared/referents/`
+images into `data/referents.json` and writes their bytes into `shared/referents/` —
+rasters re-encoded as WebP, short edge ≤ 800px (data/imaging.py)
 — the same store the human sourcing pipeline (referents-inbox.toml) writes to.
 
     python3 data/referents-from-qc.py ~/Downloads/qc-decisions.json            # dry-run: plan only
@@ -25,9 +26,9 @@ Exit: 0 clean · 1 something needed attention (unresolved / rejected license).
 import argparse
 import json
 import os
-import shutil
 import sys
 
+import imaging
 import paths
 
 DATA = paths.DATA
@@ -130,7 +131,7 @@ def main():
         if not os.path.exists(srcfile):
             skipped.append((d, f"byte source not found: {rel}"))
             continue
-        ext = os.path.splitext(d.get("file", ""))[1] or os.path.splitext(srcfile)[1]
+        ext = imaging.shipped_ext(srcfile)   # rasters ship as .webp (800px short edge)
         entries = referents.get(refslug, {}).get("images", [])
         idx = reserved.get(refslug, next_index(refslug, entries))
         reserved[refslug] = idx + 1
@@ -169,7 +170,7 @@ def main():
     # ── apply ──
     REFDIR.mkdir(parents=True, exist_ok=True)
     for p in planned:
-        shutil.copyfile(p["srcfile"], REFDIR / p["dest"])
+        imaging.to_shipped(p["srcfile"], REFDIR / p["dest"])
         entry = referents.setdefault(p["refslug"], {"label": p["refslug"], "images": []})
         entry.setdefault("images", []).append({
             "file": p["dest"], "credit": p["credit"], "license": p["license"], "source": p["source"],
@@ -178,7 +179,7 @@ def main():
     with open(refpath, "w", encoding="utf-8") as f:
         json.dump(referents, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"\napplied: copied {len(planned)} files → {REFDIR}, updated {refpath}")
+    print(f"\napplied: wrote {len(planned)} files → {REFDIR}, updated {refpath}")
     print("next: python3 data/build.py")
     return 0 if not (rejected or unresolved) else 1
 
