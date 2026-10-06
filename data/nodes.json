@@ -2372,6 +2372,27 @@
       "label": "from"
     },
     {
+      "id": "g:仕",
+      "kind": "glyph",
+      "glyph": "仕",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi4",
+      "jpAudioKey": "tsukaeru",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:serve",
+      "kind": "referent",
+      "label": "to serve"
+    },
+    {
       "id": "g:他",
       "kind": "glyph",
       "glyph": "他",
@@ -3993,6 +4014,31 @@
       "id": "r:peace",
       "kind": "referent",
       "label": "peace"
+    },
+    {
+      "id": "g:宝",
+      "kind": "glyph",
+      "glyph": "宝",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bao3",
+      "jpAudioKey": "takara",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "寶"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:treasure",
+      "kind": "referent",
+      "label": "treasure"
     },
     {
       "id": "g:实",
@@ -15448,6 +15494,260 @@
       "id": "r:20th",
       "kind": "referent",
       "label": "the 20th"
+    },
+    {
+      "id": "w:这儿@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "这儿",
+      "reading": "zhèr",
+      "gloss": "here; this place",
+      "cnAudioKey": "zher4"
+    },
+    {
+      "id": "r:here",
+      "kind": "referent",
+      "label": "here"
+    },
+    {
+      "id": "w:这种@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "这种",
+      "reading": "zhèzhǒng",
+      "gloss": "this kind; this sort of",
+      "cnAudioKey": "zhe4zhong3"
+    },
+    {
+      "id": "r:this-kind",
+      "kind": "referent",
+      "label": "this kind"
+    },
+    {
+      "id": "w:这样@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "这样",
+      "reading": "zhèyàng",
+      "gloss": "this kind; like this; this way; such",
+      "cnAudioKey": "zhe4yang4"
+    },
+    {
+      "id": "r:like-this",
+      "kind": "referent",
+      "label": "like this"
+    },
+    {
+      "id": "w:这么@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "这么",
+      "reading": "zhème",
+      "gloss": "like this; so; this way",
+      "cnAudioKey": "zhe4me5"
+    },
+    {
+      "id": "w:这些@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "这些",
+      "reading": "zhèxiē",
+      "gloss": "these; these ones",
+      "cnAudioKey": "zhe4xie1"
+    },
+    {
+      "id": "r:these",
+      "kind": "referent",
+      "label": "these"
+    },
+    {
+      "id": "w:这个@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "这个",
+      "reading": "zhège",
+      "gloss": "this one; this; (colloq.) er… (hesitation filler)",
+      "cnAudioKey": "zhe4ge5"
+    },
+    {
+      "id": "r:this-one",
+      "kind": "referent",
+      "label": "this one"
+    },
+    {
+      "id": "w:丸ごと@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "丸ごと",
+      "reading": "まるごと",
+      "gloss": "in its entirety; whole (e.g. eat it whole)",
+      "okurigana": "ごと",
+      "jpAudioKey": "marugoto"
+    },
+    {
+      "id": "w:出かける@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "出かける",
+      "reading": "でかける",
+      "gloss": "to go out (on an errand or outing)",
+      "okurigana": "かける",
+      "jpAudioKey": "dekakeru"
+    },
+    {
+      "id": "w:明るい@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "明るい",
+      "reading": "あかるい",
+      "gloss": "bright; cheerful",
+      "okurigana": "るい",
+      "jpAudioKey": "akarui"
+    },
+    {
+      "id": "w:大気@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "大気",
+      "reading": "たいき",
+      "gloss": "atmosphere; the air",
+      "jpAudioKey": "taiki"
+    },
+    {
+      "id": "r:atmosphere",
+      "kind": "referent",
+      "label": "atmosphere"
+    },
+    {
+      "id": "w:口にする@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "口にする",
+      "reading": "くちにする",
+      "gloss": "to mention; to taste, to eat",
+      "jpAudioKey": "kuchinisuru"
+    },
+    {
+      "id": "r:mention",
+      "kind": "referent",
+      "label": "to mention"
+    },
+    {
+      "id": "w:五百@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "五百",
+      "reading": "ごひゃく",
+      "gloss": "five hundred; 500",
+      "jpAudioKey": "gohyaku"
+    },
+    {
+      "id": "r:five-hundred",
+      "kind": "referent",
+      "label": "five hundred"
+    },
+    {
+      "id": "w:宝@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "宝",
+      "reading": "たから",
+      "gloss": "treasure",
+      "jpAudioKey": "takara"
+    },
+    {
+      "id": "w:百万@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "百万",
+      "reading": "ひゃくまん",
+      "gloss": "million; 1,000,000",
+      "jpAudioKey": "hyakuman"
+    },
+    {
+      "id": "r:million",
+      "kind": "referent",
+      "label": "million"
+    },
+    {
+      "id": "w:生きる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "生きる",
+      "reading": "いきる",
+      "gloss": "to live; to be alive",
+      "okurigana": "きる",
+      "jpAudioKey": "ikiru"
+    },
+    {
+      "id": "r:live",
+      "kind": "referent",
+      "label": "to live"
+    },
+    {
+      "id": "w:右手@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "右手",
+      "reading": "みぎて",
+      "gloss": "right hand",
+      "jpAudioKey": "migite"
+    },
+    {
+      "id": "r:right-hand",
+      "kind": "referent",
+      "label": "right hand"
+    },
+    {
+      "id": "w:四日@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "四日",
+      "reading": "よっか",
+      "gloss": "the 4th (of the month); four days",
+      "jpAudioKey": "yokka"
+    },
+    {
+      "id": "w:石@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "石",
+      "reading": "いし",
+      "gloss": "stone",
+      "jpAudioKey": "ishi"
+    },
+    {
+      "id": "w:四千@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "四千",
+      "reading": "よんせん",
+      "gloss": "four thousand; 4,000",
+      "jpAudioKey": "yonsen"
+    },
+    {
+      "id": "r:four-thousand",
+      "kind": "referent",
+      "label": "four thousand"
     }
   ]
 }

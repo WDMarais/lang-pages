@@ -870,6 +870,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:仕",
+      "to": "r:serve",
+      "kind": "denotes"
+    },
+    {
       "from": "g:他",
       "to": "r:he",
       "kind": "denotes"
@@ -1282,6 +1287,11 @@
     {
       "from": "g:安",
       "to": "r:peace",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:宝",
+      "to": "r:treasure",
       "kind": "denotes"
     },
     {
@@ -3779,6 +3789,16 @@
     },
     {
       "from": "g:亻",
+      "to": "g:仕",
+      "kind": "composes"
+    },
+    {
+      "from": "g:士",
+      "to": "g:仕",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亻",
       "to": "g:他",
       "kind": "composes"
     },
@@ -4462,6 +4482,16 @@
     {
       "from": "g:女",
       "to": "g:安",
+      "kind": "composes"
+    },
+    {
+      "from": "g:宀",
+      "to": "g:宝",
+      "kind": "composes"
+    },
+    {
+      "from": "g:玉",
+      "to": "g:宝",
       "kind": "composes"
     },
     {
@@ -13249,6 +13279,256 @@
     {
       "from": "w:二十日@jp",
       "to": "r:20th",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "w:这儿@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:儿",
+      "to": "w:这儿@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:这儿@cn",
+      "to": "r:here",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "w:这种@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:种",
+      "to": "w:这种@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:这种@cn",
+      "to": "r:this-kind",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "w:这样@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:样",
+      "to": "w:这样@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:这样@cn",
+      "to": "r:like-this",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "w:这么@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:么",
+      "to": "w:这么@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:这么@cn",
+      "to": "r:like-this",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "w:这些@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:些",
+      "to": "w:这些@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:这些@cn",
+      "to": "r:these",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:这",
+      "to": "w:这个@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:个",
+      "to": "w:这个@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:这个@cn",
+      "to": "r:this-one",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:丸",
+      "to": "w:丸ごと@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:丸ごと@jp",
+      "to": "r:whole",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:出",
+      "to": "w:出かける@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:出かける@jp",
+      "to": "r:go-out",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:明",
+      "to": "w:明るい@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:明るい@jp",
+      "to": "r:bright",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:大",
+      "to": "w:大気@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:気",
+      "to": "w:大気@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:大気@jp",
+      "to": "r:atmosphere",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:口",
+      "to": "w:口にする@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:口にする@jp",
+      "to": "r:mention",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:五",
+      "to": "w:五百@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:百",
+      "to": "w:五百@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:五百@jp",
+      "to": "r:five-hundred",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:宝",
+      "to": "w:宝@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:宝@jp",
+      "to": "r:treasure",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:百",
+      "to": "w:百万@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:万",
+      "to": "w:百万@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:百万@jp",
+      "to": "r:million",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:生",
+      "to": "w:生きる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:生きる@jp",
+      "to": "r:live",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:右",
+      "to": "w:右手@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:手",
+      "to": "w:右手@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:右手@jp",
+      "to": "r:right-hand",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:四",
+      "to": "w:四日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:四日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:四日@jp",
+      "to": "r:4th",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:石",
+      "to": "w:石@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:石@jp",
+      "to": "r:stone",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:四",
+      "to": "w:四千@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:千",
+      "to": "w:四千@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:四千@jp",
+      "to": "r:four-thousand",
       "kind": "denotes"
     },
     {
