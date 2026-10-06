@@ -50,6 +50,7 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -102,6 +103,26 @@ def entry_key(data):
     return next((k for k in data if not k.startswith("_")), None)
 
 
+def image_key(im):
+    """What makes two submissions' image entries the SAME image: its source URL (a
+    contributor re-exporting may retitle or re-note an image, but not re-source it).
+    Title is the fallback for the odd entry with no source."""
+    return im.get("source") or f"title:{im.get('title', '')}"
+
+
+def prior_names(folder, fslug, contributor):
+    """image_key → pack filename for this contributor's EXISTING submission in a folder,
+    so a newer batch from the same person keeps every unchanged image's name. Names are
+    what the viewer keys Keep/Reject on and what the fetched bytes are saved under —
+    renumbering by position would shift both the moment one image is dropped."""
+    jf = os.path.join(folder, f"{fslug}-{contributor}.json")
+    if not os.path.exists(jf):
+        return {}
+    data = json.load(open(jf, encoding="utf-8"))
+    key = entry_key(data)
+    return {image_key(im): im["file"] for im in data[key].get("images", [])} if key else {}
+
+
 def resolve_num(slug, ref, folders_by_slug, by_referent, overrides):
     """(num, how) for a submission entry. An explicit --map wins, then the entry's own
     `kangxi` field, then a pack folder of that name, then kangxi.json's referent. The
@@ -122,11 +143,124 @@ def resolve_num(slug, ref, folders_by_slug, by_referent, overrides):
     return None, "unresolved"
 
 
+def lenient_json(text):
+    """Parse a HAND-EDITED submission JSON → (data, [repairs made]). Contributors
+    who send folders rather than an /author/ export type the JSON themselves; the
+    slips seen in practice are all mechanical, so they're repaired and REPORTED
+    rather than bounced back:
+      · a bare-word prefix before a string — `"notes": original "URL"` → "original: URL"
+      · a missing comma between two objects — `} {`
+      · a trailing comma before a closer — `, ]`
+      · a file that stops short — the unclosed `]` / `}` are appended
+    Anything else still raises, with json's own line/column."""
+    try:
+        return json.loads(text), []
+    except ValueError:
+        pass
+    fixes = []
+    def sub(pattern, repl, s, what):
+        s2, n = re.subn(pattern, repl, s)
+        if n:
+            fixes.append(f"{n}× {what}")
+        return s2
+    text = sub(r'("\w+":\s*)([A-Za-z][A-Za-z ]*?)\s+"', r'\1"\2: ', text, "bare words before a string")
+    text = sub(r'\}(\s*)\{', r'},\1{', text, "missing comma between objects")
+    text = sub(r',(\s*[\]}])', r'\1', text, "trailing comma")
+    closers, in_str, esc = [], False, False
+    for ch in text:
+        if in_str:
+            esc, in_str = (False, in_str) if esc else (ch == "\\", ch != '"')
+        elif ch == '"':
+            in_str = True
+        elif ch in "[{":
+            closers.append("]" if ch == "[" else "}")
+        elif ch in "]}" and closers:
+            closers.pop()
+    if closers:
+        fixes.append(f"{len(closers)} missing closing bracket(s) appended")
+        text = text.rstrip().rstrip(",") + "".join(reversed(closers))
+    return json.loads(text), fixes
+
+
+def copy_if_changed(src, dest):
+    """Copy src → dest unless dest already holds the same bytes. → 1 if copied."""
+    if os.path.exists(dest) and os.path.getsize(dest) == os.path.getsize(src):
+        with open(src, "rb") as a, open(dest, "rb") as b:
+            if a.read() == b.read():
+                return 0
+    shutil.copyfile(src, dest)
+    return 1
+
+
+def _loose_name(name):
+    """A filename reduced for matching: no `NN ` order prefix, no extension(s) a
+    format conversion appended (`x.svg.webp`), `_` ≡ space, case- and punctuation-free."""
+    name = re.sub(r"^\d+\s+", "", os.path.basename(name))
+    name = re.sub(r"(\.[A-Za-z0-9]{2,4})+$", "", name)
+    return re.sub(r"[^a-z0-9]", "", name.replace("_", " ").lower())
+
+
+def folder_batch(src):
+    """A FOLDER-format batch (one `<num> <name>/` dir per radical, a submission JSON —
+    `.json` or a hand-typed `.txt` — beside its images, or with them under `images/`)
+    → (flat submission, notes). Each entry gets `kangxi` from its folder number (the
+    one thing the folder layout says reliably — a folder's JSON may be misnamed or
+    describe another radical's slug) and each image a `_local` path to its bytes, so
+    `add` copies them in instead of fetching. Images are matched to entries by exact
+    name, then by loose name, then by the `NN ` order prefix."""
+    sub, notes = {}, []
+    for num, (folder, _name) in sorted(pack_folders(src).items()):
+        docs = sorted(p for p in glob.glob(os.path.join(folder, "*.json")) + glob.glob(os.path.join(folder, "*.txt"))
+                      if not p.endswith("-meta.json"))
+        imgdir = os.path.join(folder, "images") if os.path.isdir(os.path.join(folder, "images")) else folder
+        files = sorted(f for f in os.listdir(imgdir)
+                       if os.path.isfile(os.path.join(imgdir, f)) and not f.endswith((".json", ".txt")))
+        if not docs:
+            notes.append(f"{num}: no submission JSON — skipped ({len(files)} files)")
+            continue
+        # One folder = one radical: every doc in it (re-saved copies like `hand(1).json`,
+        # a .txt twin of the .json) merges into ONE entry, images deduped by source.
+        key0, entry, seen, dupes = None, None, set(), 0
+        for doc in docs:
+            data, fixes = lenient_json(open(doc, encoding="utf-8-sig").read())
+            if fixes:
+                notes.append(f"{num}: repaired {os.path.basename(doc)!r}: {', '.join(fixes)}")
+            for key, ref in data.items():
+                if key.startswith("_") or not isinstance(ref, dict):
+                    continue
+                if entry is None:
+                    key0, entry = key, {**ref, "kangxi": num, "images": []}
+                for i, im in enumerate(ref.get("images", []), 1):
+                    if image_key(im) in seen:
+                        dupes += 1
+                        continue
+                    seen.add(image_key(im))
+                    want = im.get("file", "")
+                    hit = ([f for f in files if f == want]
+                           or [f for f in files if _loose_name(f) == _loose_name(want)]
+                           or [f for f in files if f.startswith(f"{i:02d} ")])
+                    if hit:
+                        im = {**im, "file": hit[0], "_local": os.path.join(imgdir, hit[0])}
+                    else:
+                        notes.append(f"{num}: no bytes found for {want!r}")
+                    entry["images"].append(im)
+        if dupes:
+            notes.append(f"{num}: {dupes} duplicate image record(s) across {len(docs)} docs — merged")
+        if entry is not None:
+            sub[key0 if key0 not in sub else f"{key0}-{num}"] = entry
+    return sub, notes
+
+
 def cmd_add(args):
     root = os.path.abspath(args.pack)
     if not os.path.isdir(root):
         raise SystemExit(f"pack dir not found: {root}")
-    sub = paths.read_json(args.submission)
+    if os.path.isdir(args.submission):
+        sub, notes = folder_batch(args.submission)
+        for n in notes:
+            print(f"  note  {n}")
+    else:
+        sub = paths.read_json(args.submission)
     contributor = args.contributor or sub.get("_contributor", "")
     if not contributor:
         raise SystemExit("submission carries no `_contributor` — pass --contributor NAME")
@@ -154,22 +288,45 @@ def cmd_add(args):
         else:
             fslug = slugify(slug)
             folder, fresh = os.path.join(root, f"{num} {fslug}"), True
-        images = []
-        for i, im in enumerate(ref.get("images", []), 1):
-            ext = os.path.splitext(im.get("file", ""))[1] or ".jpg"
-            name = im.get("file", "") if args.keep_names else f"{fslug}-{contributor}-{i:02d}{ext}"
+        prior = prior_names(folder, fslug, contributor)
+        taken = set(prior.values()) | set(os.listdir(os.path.join(folder, "images"))
+                                          if os.path.isdir(os.path.join(folder, "images")) else [])
+        images, seq, reused = [], 0, set()
+        for im in ref.get("images", []):
+            ext = os.path.splitext(im.get("file", ""))[1].lower() or ".jpg"
+            ext = {".jpeg": ".jpg", ".jfif": ".jpg"}.get(ext, ext)   # one spelling per format
+            if args.keep_names:
+                name = im.get("file", "")
+            elif image_key(im) in prior:   # same image as last time: same name, so its
+                name = prior[image_key(im)]   # bytes and Keep/Reject mark still line up
+                reused.add(image_key(im))
+            else:
+                while True:
+                    seq += 1
+                    name = f"{fslug}-{contributor}-{seq:02d}{ext}"
+                    stem = os.path.splitext(name)[0]
+                    if not any(os.path.splitext(t)[0] == stem for t in taken):
+                        break
+                taken.add(name)
             images.append({**im, "file": name})
+        dropped = sorted(n for k, n in prior.items() if k not in reused)
         planned.append({"num": num, "slug": slug, "fslug": fslug, "folder": folder,
                         "fresh": fresh, "how": how, "label": ref.get("label", slug),
-                        "images": images})
+                        "images": images, "update": bool(prior), "dropped": dropped,
+                        "added": len(images) - len(reused)})
 
     planned.sort(key=lambda p: p["num"])
     print(f"contributor {contributor!r} → {root}")
     for p in planned:
         mark = "NEW folder" if p["fresh"] else f"merge into {os.path.basename(p['folder'])}"
+        if p["update"]:
+            mark = (f"UPDATE {contributor}'s: {len(p['images']) - p['added']} kept, "
+                    f"{p['added']} new, {len(p['dropped'])} dropped")
         rename = "" if p["slug"] == p["fslug"] else f"  ({p['slug']} → {p['fslug']})"
         print(f"  {p['num']:>3} {p['fslug']:<16} {len(p['images']):>2} images  "
               f"[{mark}]{rename}  ·{p['how']}")
+        for name in p["dropped"]:
+            print(f"        dropped by {contributor}: {name}  (its file stays in images/)")
     print(f"==> {len(planned)} radicals, {sum(len(p['images']) for p in planned)} images")
     guessed = [p for p in planned if p["how"] == "referent guess"]
     if guessed:
@@ -186,8 +343,15 @@ def cmd_add(args):
         print("\n(dry-run — re-run without --dry-run to write the pack)")
         return 1 if unresolved else 0
 
+    copied = 0
     for p in planned:
         os.makedirs(os.path.join(p["folder"], "images"), exist_ok=True)
+        # a folder batch carries its bytes: copy them in (replacing a stale copy of the
+        # same image — the newer batch wins), and keep the local path out of the JSON
+        for im in p["images"]:
+            local = im.pop("_local", None)
+            if local:
+                copied += copy_if_changed(local, os.path.join(p["folder"], "images", im["file"]))
         dest = os.path.join(p["folder"], f"{p['fslug']}-{contributor}.json")
         with open(dest, "w", encoding="utf-8") as f:
             json.dump({"_contributor": contributor,
@@ -195,7 +359,8 @@ def cmd_add(args):
                                     "images": p["images"]}},
                       f, ensure_ascii=False, indent=2)
             f.write("\n")
-    print(f"\nwrote {len(planned)} submission JSON(s) into the pack")
+    print(f"\nwrote {len(planned)} submission JSON(s) into the pack"
+          + (f", copied {copied} image file(s)" if copied else ""))
 
     if args.fetch:
         failed = 0
