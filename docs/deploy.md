@@ -137,6 +137,7 @@ which the build imports as a library:
 |------|------|-----------|---------|
 | **Python 3.12** | runs the build | everything | system / `uv python install 3.12` |
 | **edge-tts** | TTS CLI, invoked as a subprocess by `data/gen-audio.py` | audio banks only — `build.py --no-audio` skips it and the data build is still complete | `uv tool install edge-tts` |
+| **ImageMagick** | `convert` CLI, invoked by `data/imaging.py` | folding referent images (`referents-from-qc.py` re-encodes rasters to WebP, short edge ≤ 800px) | `sudo apt install imagemagick` |
 | **ruff** | Python linter | `scripts/hooks/pre-commit` | `uv tool install ruff` |
 | **Node + eslint** | JS linter | pre-commit (JS side) | `npm install` (eslint is a devDependency) |
 | **uv** | installs the above cleanly | convenience | [astral.sh/uv](https://astral.sh/uv) |
