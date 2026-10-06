@@ -1469,6 +1469,23 @@
           }
         },
         {
+          "glyph": "仕",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "shi4",
+          "jpAudioKey": "tsukaeru",
+          "script": {"same": true},
+          "cn": {
+            "name": "仕", "reading": "shì", "gloss": "to serve (as an official); to hold office",
+            "extra": "出仕、仕途 · ⿰亻士"
+          },
+          "jp": {
+            "name": "仕", "reading": "つかえる", "gloss": "serve; do",
+            "extra": "漢字「仕」(つか・える · シ) · 仕事(しごと)、仕方(しかた)"
+          }
+        },
+        {
           "glyph": "他",
           "tag": "char",
           "image": "",
@@ -2530,6 +2547,23 @@
           "jp": {
             "name": "安", "reading": "あん", "gloss": "peace; ease; cheap",
             "extra": "漢字「安」(アン · やす.い) · 安心(あんしん)、安全(あんぜん)、安い(やすい)"
+          }
+        },
+        {
+          "glyph": "宝",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "bao3",
+          "jpAudioKey": "takara",
+          "script": {"traditional": [{"glyph": "寶"}]},
+          "cn": {
+            "name": "宝", "reading": "bǎo", "gloss": "treasure; precious",
+            "extra": "宝贝、宝石 · ⿱宀玉 · 繁: 寶"
+          },
+          "jp": {
+            "name": "宝", "reading": "たから", "gloss": "treasure",
+            "extra": "漢字「宝」(たから · ホウ) · 宝石(ほうせき)、宝物(たからもの) · 旧字: 寶"
           }
         },
         {
