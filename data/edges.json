@@ -2308,6 +2308,11 @@
     },
     {
       "from": "g:車",
+      "to": "r:car",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:車",
       "to": "g:军",
       "kind": "composes"
     },
@@ -13069,6 +13074,181 @@
     {
       "from": "w:目@cn",
       "to": "r:eye",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:写",
+      "to": "w:写す@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:写す@jp",
+      "to": "r:copy",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:中",
+      "to": "w:中央@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:央",
+      "to": "w:中央@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:中央@jp",
+      "to": "r:centre",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:足",
+      "to": "w:足@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:足@jp",
+      "to": "r:foot",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:二",
+      "to": "w:二百@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:百",
+      "to": "w:二百@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:二百@jp",
+      "to": "r:two-hundred",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:四",
+      "to": "w:四百@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:百",
+      "to": "w:四百@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:四百@jp",
+      "to": "r:four-hundred",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:申",
+      "to": "w:申す@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:申す@jp",
+      "to": "r:say",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:皿",
+      "to": "w:皿@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:皿@jp",
+      "to": "r:dish",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:車",
+      "to": "w:車@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:車@jp",
+      "to": "r:car",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:小",
+      "to": "w:小皿@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:皿",
+      "to": "w:小皿@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:小皿@jp",
+      "to": "r:small-plate",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:切",
+      "to": "w:切手@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:手",
+      "to": "w:切手@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:切手@jp",
+      "to": "r:postage-stamp",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:年",
+      "to": "w:年@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:年@jp",
+      "to": "r:year",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:名",
+      "to": "w:名@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:名@jp",
+      "to": "r:name",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:白",
+      "to": "w:白い@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:白い@jp",
+      "to": "r:white",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:二",
+      "to": "w:二十日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:十",
+      "to": "w:二十日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:二十日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:二十日@jp",
+      "to": "r:20th",
       "kind": "denotes"
     },
     {

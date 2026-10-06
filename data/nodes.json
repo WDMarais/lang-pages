@@ -4966,7 +4966,7 @@
     {
       "id": "r:say",
       "kind": "referent",
-      "label": "say"
+      "label": "to say"
     },
     {
       "id": "g:更",
@@ -7510,6 +7510,32 @@
           }
         ]
       },
+      "senses": [
+        {
+          "gloss": "cart; vehicle",
+          "denotes": "cart",
+          "cn": {
+            "readings": [
+              "chē"
+            ],
+            "audioKeys": [
+              "che1"
+            ]
+          }
+        },
+        {
+          "gloss": "car; vehicle",
+          "denotes": "car",
+          "jp": {
+            "readings": [
+              "くるま"
+            ],
+            "audioKeys": [
+              "kuruma"
+            ]
+          }
+        }
+      ],
       "variants": [
         "车"
       ]
@@ -7518,6 +7544,11 @@
       "id": "r:cart",
       "kind": "referent",
       "label": "cart"
+    },
+    {
+      "id": "r:car",
+      "kind": "referent",
+      "label": "car"
     },
     {
       "id": "g:辛",
@@ -15249,6 +15280,174 @@
       "reading": "mù",
       "gloss": "eye; item",
       "cnAudioKey": "mu4"
+    },
+    {
+      "id": "w:写す@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "写す",
+      "reading": "うつす",
+      "gloss": "to copy; to transcribe; to photograph",
+      "okurigana": "す",
+      "jpAudioKey": "utsusu"
+    },
+    {
+      "id": "w:中央@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "中央",
+      "reading": "ちゅうおう",
+      "gloss": "centre; central",
+      "jpAudioKey": "chuuou"
+    },
+    {
+      "id": "w:足@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "足",
+      "reading": "あし",
+      "gloss": "foot; leg",
+      "jpAudioKey": "ashi"
+    },
+    {
+      "id": "w:二百@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "二百",
+      "reading": "にひゃく",
+      "gloss": "two hundred; 200",
+      "jpAudioKey": "nihyaku"
+    },
+    {
+      "id": "r:two-hundred",
+      "kind": "referent",
+      "label": "two hundred"
+    },
+    {
+      "id": "w:四百@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "四百",
+      "reading": "よんひゃく",
+      "gloss": "four hundred; 400",
+      "jpAudioKey": "yonhyaku"
+    },
+    {
+      "id": "r:four-hundred",
+      "kind": "referent",
+      "label": "four hundred"
+    },
+    {
+      "id": "w:申す@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "申す",
+      "reading": "もうす",
+      "gloss": "to say (humble); to be called",
+      "okurigana": "す",
+      "jpAudioKey": "mousu"
+    },
+    {
+      "id": "w:皿@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "皿",
+      "reading": "さら",
+      "gloss": "plate; dish",
+      "jpAudioKey": "sara"
+    },
+    {
+      "id": "w:車@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "車",
+      "reading": "くるま",
+      "gloss": "car; vehicle",
+      "jpAudioKey": "kuruma"
+    },
+    {
+      "id": "w:小皿@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "小皿",
+      "reading": "こざら",
+      "gloss": "small plate; saucer",
+      "jpAudioKey": "kozara"
+    },
+    {
+      "id": "r:small-plate",
+      "kind": "referent",
+      "label": "small plate"
+    },
+    {
+      "id": "w:切手@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "切手",
+      "reading": "きって",
+      "gloss": "postage stamp",
+      "jpAudioKey": "kitte"
+    },
+    {
+      "id": "r:postage-stamp",
+      "kind": "referent",
+      "label": "postage stamp"
+    },
+    {
+      "id": "w:年@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "年",
+      "reading": "とし",
+      "gloss": "year; age",
+      "jpAudioKey": "toshi"
+    },
+    {
+      "id": "w:名@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "名",
+      "reading": "な",
+      "gloss": "name",
+      "jpAudioKey": "na"
+    },
+    {
+      "id": "w:白い@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "白い",
+      "reading": "しろい",
+      "gloss": "white",
+      "okurigana": "い",
+      "jpAudioKey": "shiroi"
+    },
+    {
+      "id": "w:二十日@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "二十日",
+      "reading": "はつか",
+      "gloss": "the 20th (of the month); twenty days",
+      "jpAudioKey": "hatsuka"
+    },
+    {
+      "id": "r:20th",
+      "kind": "referent",
+      "label": "the 20th"
     }
   ]
 }
