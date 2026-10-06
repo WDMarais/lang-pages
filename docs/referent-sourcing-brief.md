@@ -198,6 +198,9 @@ honestly find 2 or 3 good ones, that's fine — quality beats hitting the number
 - **Exported** — hit **export all** (or **export a selection**) and send back the file it
   produces. Re-sending a referent you've already handed in is fine — the editor's fold
   skips images it already has.
+- **Send that one `.json` file and nothing else, exactly as exported.** No zips, no
+  downloaded images, no folders, and don't retype or hand-edit it — the editor fetches
+  every image from the links you recorded, and a hand-edited file usually breaks.
 
 **Don't:** invent or guess a credit; use a non-free image "just this once"; add text
 overlays or edit images; paraphrase a license string; force a picture onto a referent
