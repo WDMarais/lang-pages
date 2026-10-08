@@ -13677,6 +13677,56 @@
       "kind": "denotes"
     },
     {
+      "from": "g:平",
+      "to": "w:平気@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:気",
+      "to": "w:平気@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:平気@jp",
+      "to": "r:unbothered",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:赤",
+      "to": "w:赤ちゃん@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:赤ちゃん@jp",
+      "to": "r:baby",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:平",
+      "to": "w:平ら@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:平ら@jp",
+      "to": "r:flat",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:平",
+      "to": "w:平日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:平日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:平日@jp",
+      "to": "r:weekday",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
