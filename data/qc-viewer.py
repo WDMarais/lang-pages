@@ -7,6 +7,8 @@ shape) and an `images/` dir of candidates. This tool renders the whole pack as a
 single self-contained HTML page so the maintainer can Keep/Reject each candidate,
 then export the decisions as `qc-decisions.json` (folded into referents.json by a
 separate ingest step). Keep/Reject state persists in the browser's localStorage.
+A third call, Sentence, sets aside an image that's wrong for the referent itself but
+memorable enough for a sample sentence; the fold takes only Keep, so it never ships.
 
     python3 data/qc-viewer.py                 # default pack in data/.cache/qc/
     python3 data/qc-viewer.py --pack PATH      # a specific pack dir
@@ -255,6 +257,8 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 .acts button{flex:1;background:#1e242f;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:6px;cursor:pointer;font-size:12px}
 .acts button.on-keep{background:var(--good);border-color:var(--good);color:#04140a}
 .acts button.on-rej{background:var(--bad);border-color:var(--bad);color:#1a0505}
+.acts button.on-sent{background:var(--acc);border-color:var(--acc);color:#04101a}
+.card.sent{border-color:var(--acc)}
 #bar{position:fixed;bottom:0;left:230px;right:0;background:var(--panel);border-top:1px solid var(--line);padding:8px 16px;display:flex;gap:14px;align-items:center;font-size:13px}
 #bar b{color:var(--good)}#bar .r{color:var(--bad)}
 #bar button{margin-left:auto;background:var(--acc);border:0;color:#fff;border-radius:6px;padding:7px 14px;cursor:pointer}
@@ -285,7 +289,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
   <div id="navlist"></div>
 </div>
 <div id="main"></div>
-<div id="bar"><span>Kept <b id="nk">0</b> · Rejected <span class="r" id="nrj">0</span> · Undecided <span id="nu">0</span> <span class="hint" id="scope"></span></span>
+<div id="bar"><span>Kept <b id="nk">0</b> · Sentence <span id="nsent">0</span> · Rejected <span class="r" id="nrj">0</span> · Undecided <span id="nu">0</span> <span class="hint" id="scope"></span></span>
 <span class="hint">j/k move · / filter</span>
 <span id="storage" class="storage" title="Browser local-storage used by your Keep/Reject decisions."><span id="sLabel">storage: —</span><span class="sbar"><span class="sfill" id="sFill"></span></span></span>
 <button onclick="exportQC()">Export decisions</button></div>
@@ -363,9 +367,9 @@ function go(){                      // one way to navigate: set the hash, let it
 }
 // ── rendering ──────────────────────────────────────────────────────────────
 function counts(){
-  let k=0,r=0,u=0;
-  DATA.forEach(rad=>imagesOf(rad).forEach(im=>{const s=dec[im.path];if(s==='keep')k++;else if(s==='rej')r++;else u++;}));
-  nk.textContent=k;nrj.textContent=r;nu.textContent=u;
+  let k=0,r=0,u=0,s=0;
+  DATA.forEach(rad=>imagesOf(rad).forEach(im=>{const d=dec[im.path];if(d==='keep')k++;else if(d==='rej')r++;else if(d==='sentence')s++;else u++;}));
+  nk.textContent=k;nrj.textContent=r;nu.textContent=u;nsent.textContent=s;
   document.getElementById('scope').textContent=who?`(${who} only)`:'';
   document.querySelectorAll('.navitem').forEach(el=>{
     const rad=DATA[+el.dataset.i];const ims=imagesOf(rad);
@@ -402,7 +406,7 @@ function step(d){                   // j/k and arrows walk the FILTERED list
 }
 function card(im){
   const ok=licOk(im.license);const state=dec[im.path]||'';
-  const c=document.createElement('div');c.className='card'+(state==='rej'?' rej':'');
+  const c=document.createElement('div');c.className='card'+(state==='rej'?' rej':state==='sentence'?' sent':'');
   c.innerHTML=`<div class="imgwrap"><span class="badge ${ok?'ok':'no'}">${ok?'✓ '+im.license:'✗ '+(im.license||'no license')}</span>${im.missing?'<div class="miss">FILE MISSING</div>':`<img loading="lazy" src="${im.path}" onerror="this.closest('.imgwrap').classList.add('broken');this.alt='failed: '+this.src">`}</div>
   <div class="body">
     <div class="title-row"><span class="title">${im.title||im.file}</span><span class="by" title="contributed by">${im.by||'—'}</span></div>
@@ -413,6 +417,7 @@ function card(im){
     ${im.notes?`<div class="notes">${im.notes}</div>`:''}
     <div class="acts">
       <button class="${state==='keep'?'on-keep':''}" onclick="setD('${im.path}','keep')">Keep</button>
+      <button class="${state==='sentence'?'on-sent':''}" onclick="setD('${im.path}','sentence')" title="not for the radical itself — keep for sample sentences (the fold skips it)">Sentence</button>
       <button class="${state==='rej'?'on-rej':''}" onclick="setD('${im.path}','rej')">Reject</button>
     </div>
   </div>`;
