@@ -380,7 +380,10 @@ function counts(){
     const rad=DATA[+el.dataset.i];const ims=imagesOf(rad);
     const bad=ims.some(im=>!licOk(im.license)||im.missing);
     const done=ims.length&&ims.every(im=>dec[im.path]);
-    el.querySelector('.dot').style.background=bad?'var(--bad)':done?'var(--good)':'var(--line)';
+    // done wins the fill; a flagged image in a finished radical keeps a red ring
+    const dot=el.querySelector('.dot');
+    dot.style.background=done?'var(--good)':bad?'var(--bad)':'var(--line)';
+    dot.style.boxShadow=done&&bad?'0 0 0 2px var(--bad)':'';
   });
   updateStorage();
 }
