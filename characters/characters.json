@@ -1420,6 +1420,23 @@
           }
         },
         {
+          "glyph": "交",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jiao1",
+          "jpAudioKey": "majiwaru",
+          "script": {"same": true},
+          "cn": {
+            "name": "交", "reading": "jiāo", "gloss": "to cross; to exchange; to hand over",
+            "extra": "交通、交流、交换、交给 · 亠 + 父（古字象人交腿）"
+          },
+          "jp": {
+            "name": "交", "reading": "まじわる", "gloss": "cross; mix; exchange",
+            "extra": "漢字「交」(まじ.わる、ま.ぜる、か.わす · コウ) · 交通(こうつう)、交番(こうばん)、交差点(こうさてん)"
+          }
+        },
+        {
           "glyph": "什",
           "tag": "char",
           "image": "",
@@ -1697,6 +1714,40 @@
           "jp": {
             "name": "元", "reading": "もと", "gloss": "origin; beginning; source",
             "extra": "漢字「元」(もと · ゲン・ガン) · 元気(げんき)、元日(がんじつ)、地元(じもと)"
+          }
+        },
+        {
+          "glyph": "兄",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xiong1",
+          "jpAudioKey": "ani",
+          "script": {"same": true},
+          "cn": {
+            "name": "兄", "reading": "xiōng", "gloss": "older brother",
+            "extra": "兄弟、兄长、师兄 · ⿱口儿"
+          },
+          "jp": {
+            "name": "兄", "reading": "あに", "gloss": "older brother",
+            "extra": "漢字「兄」(あに · キョウ・ケイ) · 兄(あに)、お兄さん(おにいさん)、兄弟(きょうだい)"
+          }
+        },
+        {
+          "glyph": "光",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "guang1",
+          "jpAudioKey": "hikari",
+          "script": {"same": true},
+          "cn": {
+            "name": "光", "reading": "guāng", "gloss": "light; ray; bright",
+            "extra": "光明、阳光、月光 · ⺌ + 兀（古字象人顶火）"
+          },
+          "jp": {
+            "name": "光", "reading": "ひかり", "gloss": "light",
+            "extra": "漢字「光」(ひかり、ひか.る · コウ) · 光(ひかり)、光る(ひかる)、日光(にっこう)"
           }
         },
         {
@@ -3475,6 +3526,22 @@
             "name": "百", "reading": "ヒャク", "gloss": "hundred",
             "extra": "漢字「百」(ヒャク) · 百円、三百 · 音便: 三百(さんびゃく)・六百(ろっぴゃく)・八百(はっぴゃく)",
             "appearsIn": { "char": "宿", "reading": "やど", "gloss": "inn" }
+          }
+        },
+        {
+          "glyph": "皮",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "pi2",
+          "jpAudioKey": "kawa",
+          "cn": {
+            "name": "皮", "reading": "pí", "gloss": "skin",
+            "extra": "康熙部首 107 · 皮肤、皮鞋、皮包 · 古字象手剥兽皮"
+          },
+          "jp": {
+            "name": "皮", "reading": "かわ", "gloss": "skin",
+            "extra": "漢字「皮」(かわ · ヒ) · 皮(かわ)、毛皮(けがわ)、皮肉(ひにく)"
           }
         },
         {

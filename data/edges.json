@@ -855,6 +855,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:交",
+      "to": "r:cross",
+      "kind": "denotes"
+    },
+    {
       "from": "g:什",
       "to": "r:assorted",
       "kind": "denotes"
@@ -947,6 +952,16 @@
     {
       "from": "g:元",
       "to": "r:origin",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:兄",
+      "to": "r:older-brother",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:光",
+      "to": "r:light",
       "kind": "denotes"
     },
     {
@@ -2672,6 +2687,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:龶",
+      "to": "r:growth-top-component",
+      "kind": "denotes"
+    },
+    {
       "from": "g:𠆢",
       "to": "r:hat-shape-component",
       "kind": "denotes"
@@ -3763,6 +3783,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:亠",
+      "to": "g:交",
+      "kind": "composes"
+    },
+    {
+      "from": "g:父",
+      "to": "g:交",
+      "kind": "composes"
+    },
+    {
       "from": "g:亻",
       "to": "g:什",
       "kind": "composes"
@@ -3910,6 +3940,26 @@
     {
       "from": "g:儿",
       "to": "g:兀",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "g:兄",
+      "kind": "composes"
+    },
+    {
+      "from": "g:儿",
+      "to": "g:兄",
+      "kind": "composes"
+    },
+    {
+      "from": "g:⺌",
+      "to": "g:光",
+      "kind": "composes"
+    },
+    {
+      "from": "g:兀",
+      "to": "g:光",
       "kind": "composes"
     },
     {
@@ -7334,6 +7384,16 @@
     {
       "from": "g:亼",
       "to": "g:龠",
+      "kind": "composes"
+    },
+    {
+      "from": "g:三",
+      "to": "g:龶",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丨",
+      "to": "g:龶",
       "kind": "composes"
     },
     {
@@ -13734,6 +13794,61 @@
     {
       "from": "w:赤い@jp",
       "to": "r:red",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:足",
+      "to": "w:足りる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:足りる@jp",
+      "to": "r:enough",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:不足@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:足",
+      "to": "w:不足@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:不足@jp",
+      "to": "r:shortage",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:車",
+      "to": "w:車内@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:内",
+      "to": "w:車内@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:車内@jp",
+      "to": "r:car-interior",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:仕",
+      "to": "w:仕方@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:方",
+      "to": "w:仕方@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:仕方@jp",
+      "to": "r:method",
       "kind": "denotes"
     },
     {
