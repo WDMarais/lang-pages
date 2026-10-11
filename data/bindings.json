@@ -7367,6 +7367,44 @@
       }
     },
     {
+      "id": "b:国@cn",
+      "glyph_id": "g:国",
+      "lang": "cn",
+      "name": "国",
+      "readings": [
+        "guó"
+      ],
+      "gloss": "country; nation",
+      "extra": "中国、国家、外国 · 繁: 國"
+    },
+    {
+      "id": "b:国@jp",
+      "glyph_id": "g:国",
+      "lang": "jp",
+      "name": "国",
+      "readings": [
+        "くに"
+      ],
+      "gloss": "country; nation",
+      "extra": "漢字「国」(くに · コク) · 国(くに)、外国(がいこく)、中国(ちゅうごく) · 旧字「國」",
+      "yomi": {
+        "on": [
+          "コク"
+        ],
+        "kun": [
+          "くに"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "koku"
+        ],
+        "kun": [
+          "kuni"
+        ]
+      }
+    },
+    {
       "id": "b:在@cn",
       "glyph_id": "g:在",
       "lang": "cn",
@@ -8276,6 +8314,146 @@
           "sun"
         ],
         "kun": []
+      }
+    },
+    {
+      "id": "b:对@cn",
+      "glyph_id": "g:对",
+      "lang": "cn",
+      "name": "对",
+      "readings": [
+        "duì"
+      ],
+      "gloss": "correct; towards; pair",
+      "extra": "对不起、对面、一对 · 繁: 對"
+    },
+    {
+      "id": "b:对@jp",
+      "glyph_id": "g:对",
+      "lang": "jp",
+      "name": "対",
+      "readings": [
+        "たい"
+      ],
+      "gloss": "versus; opposite; pair",
+      "extra": "漢字「対」(タイ・ツイ) · 反対(はんたい)、対(たい)、一対(いっつい) · 中文簡体作「对」",
+      "yomi": {
+        "on": [
+          "タイ",
+          "ツイ"
+        ],
+        "kun": [
+          "あいて",
+          "こた.える",
+          "そろ.い",
+          "つれあ.い",
+          "なら.ぶ",
+          "むか.う"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "tai",
+          "tsui"
+        ],
+        "kun": [
+          "aite",
+          "kotaeru",
+          "soroi",
+          "tsureai",
+          "narabu",
+          "mukau"
+        ]
+      },
+      "form": {
+        "glyph": "対",
+        "animated": false
+      }
+    },
+    {
+      "id": "b:寺@cn",
+      "glyph_id": "g:寺",
+      "lang": "cn",
+      "name": "寺",
+      "readings": [
+        "sì"
+      ],
+      "gloss": "temple",
+      "extra": "寺庙、清真寺 · 土 + 寸 · 见于 等 特 时(時) 持"
+    },
+    {
+      "id": "b:寺@jp",
+      "glyph_id": "g:寺",
+      "lang": "jp",
+      "name": "寺",
+      "readings": [
+        "てら"
+      ],
+      "gloss": "temple",
+      "extra": "漢字「寺」(てら · ジ) · 寺(てら)、お寺(おてら)、東大寺(とうだいじ)",
+      "yomi": {
+        "on": [
+          "ジ"
+        ],
+        "kun": [
+          "てら"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ji"
+        ],
+        "kun": [
+          "tera"
+        ]
+      }
+    },
+    {
+      "id": "b:将@cn",
+      "glyph_id": "g:将",
+      "lang": "cn",
+      "name": "将",
+      "readings": [
+        "jiāng"
+      ],
+      "gloss": "about to; (military) general",
+      "extra": "将来、将要、即将 · 将军 读 jiàng · 繁: 將"
+    },
+    {
+      "id": "b:将@jp",
+      "glyph_id": "g:将",
+      "lang": "jp",
+      "name": "将",
+      "readings": [
+        "しょう"
+      ],
+      "gloss": "general; commander; about to",
+      "extra": "漢字「将」(ショウ) · 将来(しょうらい)、将軍(しょうぐん)、主将(しゅしょう) · 旧字「將」",
+      "yomi": {
+        "on": [
+          "ショウ",
+          "ソウ"
+        ],
+        "kun": [
+          "まさ.に",
+          "はた",
+          "まさ",
+          "ひきい.る",
+          "もって"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "shou",
+          "sou"
+        ],
+        "kun": [
+          "masani",
+          "hata",
+          "masa",
+          "hikiiru",
+          "motte"
+        ]
       }
     },
     {
@@ -9351,6 +9529,46 @@
       }
     },
     {
+      "id": "b:得@cn",
+      "glyph_id": "g:得",
+      "lang": "cn",
+      "name": "得",
+      "readings": [
+        "dé"
+      ],
+      "gloss": "to obtain; to get",
+      "extra": "得到、觉得、获得 · 助词读 de（跑得快）· 必须读 děi"
+    },
+    {
+      "id": "b:得@jp",
+      "glyph_id": "g:得",
+      "lang": "jp",
+      "name": "得",
+      "readings": [
+        "える"
+      ],
+      "gloss": "to obtain; to gain",
+      "extra": "漢字「得」(え-る・う-る · トク) · 得(とく)、得る(える)、納得(なっとく)",
+      "yomi": {
+        "on": [
+          "トク"
+        ],
+        "kun": [
+          "え.る",
+          "う.る"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "toku"
+        ],
+        "kun": [
+          "eru",
+          "uru"
+        ]
+      }
+    },
+    {
       "id": "b:心@cn",
       "glyph_id": "g:心",
       "lang": "cn",
@@ -9483,6 +9701,140 @@
         "kun": [
           "hoko",
           "hokozukuri"
+        ]
+      }
+    },
+    {
+      "id": "b:成@cn",
+      "glyph_id": "g:成",
+      "lang": "cn",
+      "name": "成",
+      "readings": [
+        "chéng"
+      ],
+      "gloss": "to become; to succeed",
+      "extra": "成为、完成、成功"
+    },
+    {
+      "id": "b:成@jp",
+      "glyph_id": "g:成",
+      "lang": "jp",
+      "name": "成",
+      "readings": [
+        "なる"
+      ],
+      "gloss": "to become; to succeed",
+      "extra": "漢字「成」(な-る・な-す · セイ・ジョウ) · 成長(せいちょう)、完成(かんせい)、成人(せいじん)",
+      "yomi": {
+        "on": [
+          "セイ",
+          "ジョウ"
+        ],
+        "kun": [
+          "な.る",
+          "な.す",
+          "-な.す"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sei",
+          "jou"
+        ],
+        "kun": [
+          "naru",
+          "nasu",
+          "nasu"
+        ]
+      }
+    },
+    {
+      "id": "b:我@cn",
+      "glyph_id": "g:我",
+      "lang": "cn",
+      "name": "我",
+      "readings": [
+        "wǒ"
+      ],
+      "gloss": "I; me",
+      "extra": "我们、我的、自我"
+    },
+    {
+      "id": "b:我@jp",
+      "glyph_id": "g:我",
+      "lang": "jp",
+      "name": "我",
+      "readings": [
+        "われ"
+      ],
+      "gloss": "I; oneself (literary)",
+      "extra": "漢字「我」(われ・わ · ガ) · 我々(われわれ)、自我(じが)、我慢(がまん)",
+      "yomi": {
+        "on": [
+          "ガ"
+        ],
+        "kun": [
+          "われ",
+          "わ",
+          "わ.が-",
+          "わが-"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ga"
+        ],
+        "kun": [
+          "ware",
+          "wa",
+          "waga",
+          "waga"
+        ]
+      }
+    },
+    {
+      "id": "b:或@cn",
+      "glyph_id": "g:或",
+      "lang": "cn",
+      "name": "或",
+      "readings": [
+        "huò"
+      ],
+      "gloss": "or; perhaps",
+      "extra": "或者、或许 · 「國/域」的本字"
+    },
+    {
+      "id": "b:或@jp",
+      "glyph_id": "g:或",
+      "lang": "jp",
+      "name": "或",
+      "readings": [
+        "ある"
+      ],
+      "gloss": "a certain; or",
+      "extra": "漢字「或」(あ-る・あるい-は · ワク) · 或る(ある)、或いは(あるいは) · 多くは仮名書き",
+      "yomi": {
+        "on": [
+          "ワク",
+          "コク",
+          "イキ"
+        ],
+        "kun": [
+          "あ.る",
+          "あるい",
+          "あるいは"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "waku",
+          "koku",
+          "iki"
+        ],
+        "kun": [
+          "aru",
+          "arui",
+          "aruiha"
         ]
       }
     },
@@ -10048,6 +10400,50 @@
           "hayameru",
           "sa"
         ]
+      }
+    },
+    {
+      "id": "b:时@cn",
+      "glyph_id": "g:时",
+      "lang": "cn",
+      "name": "时",
+      "readings": [
+        "shí"
+      ],
+      "gloss": "time; hour",
+      "extra": "时间、时候、小时 · 繁: 時"
+    },
+    {
+      "id": "b:时@jp",
+      "glyph_id": "g:时",
+      "lang": "jp",
+      "name": "時",
+      "readings": [
+        "とき"
+      ],
+      "gloss": "time; hour",
+      "extra": "漢字「時」(とき · ジ) · 時(とき)、時間(じかん)、〜時(じ) · 中文簡体作「时」",
+      "yomi": {
+        "on": [
+          "ジ"
+        ],
+        "kun": [
+          "とき",
+          "-どき"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ji"
+        ],
+        "kun": [
+          "toki",
+          "doki"
+        ]
+      },
+      "form": {
+        "glyph": "時",
+        "animated": false
       }
     },
     {
@@ -11309,6 +11705,130 @@
       }
     },
     {
+      "id": "b:法@cn",
+      "glyph_id": "g:法",
+      "lang": "cn",
+      "name": "法",
+      "readings": [
+        "fǎ"
+      ],
+      "gloss": "law; method",
+      "extra": "法律、方法、办法、法国"
+    },
+    {
+      "id": "b:法@jp",
+      "glyph_id": "g:法",
+      "lang": "jp",
+      "name": "法",
+      "readings": [
+        "ほう"
+      ],
+      "gloss": "law; method",
+      "extra": "漢字「法」(ホウ・ハッ・ホッ) · 法律(ほうりつ)、方法(ほうほう)、文法(ぶんぽう)",
+      "yomi": {
+        "on": [
+          "ホウ",
+          "ハッ",
+          "ホッ",
+          "フラン"
+        ],
+        "kun": [
+          "のり"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "hou",
+          null,
+          null,
+          "furan"
+        ],
+        "kun": [
+          "nori"
+        ]
+      }
+    },
+    {
+      "id": "b:活@cn",
+      "glyph_id": "g:活",
+      "lang": "cn",
+      "name": "活",
+      "readings": [
+        "huó"
+      ],
+      "gloss": "to live; alive",
+      "extra": "生活、活动、活泼"
+    },
+    {
+      "id": "b:活@jp",
+      "glyph_id": "g:活",
+      "lang": "jp",
+      "name": "活",
+      "readings": [
+        "かつ"
+      ],
+      "gloss": "activity; lively; living",
+      "extra": "漢字「活」(い-きる · カツ) · 生活(せいかつ)、活動(かつどう)、活字(かつじ)",
+      "yomi": {
+        "on": [
+          "カツ"
+        ],
+        "kun": [
+          "い.きる",
+          "い.かす",
+          "い.ける"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "katsu"
+        ],
+        "kun": [
+          "ikiru",
+          "ikasu",
+          "ikeru"
+        ]
+      }
+    },
+    {
+      "id": "b:海@cn",
+      "glyph_id": "g:海",
+      "lang": "cn",
+      "name": "海",
+      "readings": [
+        "hǎi"
+      ],
+      "gloss": "sea",
+      "extra": "大海、海边、上海"
+    },
+    {
+      "id": "b:海@jp",
+      "glyph_id": "g:海",
+      "lang": "jp",
+      "name": "海",
+      "readings": [
+        "うみ"
+      ],
+      "gloss": "sea",
+      "extra": "漢字「海」(うみ · カイ) · 海(うみ)、海外(かいがい)、日本海(にほんかい)",
+      "yomi": {
+        "on": [
+          "カイ"
+        ],
+        "kun": [
+          "うみ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kai"
+        ],
+        "kun": [
+          "umi"
+        ]
+      }
+    },
+    {
       "id": "b:灬@cn",
       "glyph_id": "g:灬",
       "lang": "cn",
@@ -11592,6 +12112,82 @@
         "kun": [
           "ushi"
         ]
+      }
+    },
+    {
+      "id": "b:物@cn",
+      "glyph_id": "g:物",
+      "lang": "cn",
+      "name": "物",
+      "readings": [
+        "wù"
+      ],
+      "gloss": "thing; object",
+      "extra": "东西 vs 物：动物、礼物、物理"
+    },
+    {
+      "id": "b:物@jp",
+      "glyph_id": "g:物",
+      "lang": "jp",
+      "name": "物",
+      "readings": [
+        "もの"
+      ],
+      "gloss": "thing; object",
+      "extra": "漢字「物」(もの · ブツ・モツ) · 物(もの)、動物(どうぶつ)、荷物(にもつ)",
+      "yomi": {
+        "on": [
+          "ブツ",
+          "モツ"
+        ],
+        "kun": [
+          "もの",
+          "もの-"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "butsu",
+          "motsu"
+        ],
+        "kun": [
+          "mono",
+          "mono"
+        ]
+      }
+    },
+    {
+      "id": "b:特@cn",
+      "glyph_id": "g:特",
+      "lang": "cn",
+      "name": "特",
+      "readings": [
+        "tè"
+      ],
+      "gloss": "special",
+      "extra": "特别、特色、特点"
+    },
+    {
+      "id": "b:特@jp",
+      "glyph_id": "g:特",
+      "lang": "jp",
+      "name": "特",
+      "readings": [
+        "とく"
+      ],
+      "gloss": "special",
+      "extra": "漢字「特」(トク) · 特別(とくべつ)、特に(とくに)、特色(とくしょく)",
+      "yomi": {
+        "on": [
+          "トク"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "toku"
+        ],
+        "kun": []
       }
     },
     {
@@ -13175,6 +13771,48 @@
       }
     },
     {
+      "id": "b:等@cn",
+      "glyph_id": "g:等",
+      "lang": "cn",
+      "name": "等",
+      "readings": [
+        "děng"
+      ],
+      "gloss": "to wait; class; etc.",
+      "extra": "等待、等等、平等、一等"
+    },
+    {
+      "id": "b:等@jp",
+      "glyph_id": "g:等",
+      "lang": "jp",
+      "name": "等",
+      "readings": [
+        "など"
+      ],
+      "gloss": "etc.; class; equal",
+      "extra": "漢字「等」(ひと-しい・など · トウ) · 平等(びょうどう)、等しい(ひとしい)、一等(いっとう)",
+      "yomi": {
+        "on": [
+          "トウ"
+        ],
+        "kun": [
+          "ひと.しい",
+          "など",
+          "-ら"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "tou"
+        ],
+        "kun": [
+          "hitoshii",
+          "nado",
+          "ra"
+        ]
+      }
+    },
+    {
       "id": "b:米@cn",
       "glyph_id": "g:米",
       "lang": "cn",
@@ -13219,6 +13857,40 @@
       }
     },
     {
+      "id": "b:系@cn",
+      "glyph_id": "g:系",
+      "lang": "cn",
+      "name": "系",
+      "readings": [
+        "xì"
+      ],
+      "gloss": "to tie; system; department",
+      "extra": "系统、关系、中文系 · 「係」「繫」简化后并入「系」(联系、关系); 系鞋带 读 jì"
+    },
+    {
+      "id": "b:系@jp",
+      "glyph_id": "g:系",
+      "lang": "jp",
+      "name": "系",
+      "readings": [
+        "けい"
+      ],
+      "gloss": "lineage; system",
+      "extra": "漢字「系」(ケイ) · 系統(けいとう)、体系(たいけい)、太陽系(たいようけい)",
+      "yomi": {
+        "on": [
+          "ケイ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kei"
+        ],
+        "kun": []
+      }
+    },
+    {
       "id": "b:纟@cn",
       "glyph_id": "g:纟",
       "lang": "cn",
@@ -13235,6 +13907,106 @@
       "readings": [],
       "gloss": "silk (radical form)",
       "extra": "中国の簡体字の偏旁(いとへん 糹 の簡略形)"
+    },
+    {
+      "id": "b:经@cn",
+      "glyph_id": "g:经",
+      "lang": "cn",
+      "name": "经",
+      "readings": [
+        "jīng"
+      ],
+      "gloss": "to pass through; scripture; longitude",
+      "extra": "经过、已经、经济、佛经 · 繁: 經"
+    },
+    {
+      "id": "b:经@jp",
+      "glyph_id": "g:经",
+      "lang": "jp",
+      "name": "経",
+      "readings": [
+        "けい"
+      ],
+      "gloss": "to pass through; sutra; longitude",
+      "extra": "漢字「経」(へ-る · ケイ・キョウ) · 経済(けいざい)、お経(おきょう)、経験(けいけん) · 中文簡体作「经」",
+      "yomi": {
+        "on": [
+          "ケイ",
+          "キョウ",
+          "キン"
+        ],
+        "kun": [
+          "へ.る",
+          "た.つ",
+          "たていと",
+          "はか.る",
+          "のり"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kei",
+          "kyou",
+          "kin"
+        ],
+        "kun": [
+          "heru",
+          "tatsu",
+          "tateito",
+          "hakaru",
+          "nori"
+        ]
+      },
+      "form": {
+        "glyph": "経",
+        "animated": false
+      }
+    },
+    {
+      "id": "b:给@cn",
+      "glyph_id": "g:给",
+      "lang": "cn",
+      "name": "给",
+      "readings": [
+        "gěi"
+      ],
+      "gloss": "to give; for, to (someone)",
+      "extra": "给你、送给、给我看看 · 书面读 jǐ（供给）· 繁: 給"
+    },
+    {
+      "id": "b:给@jp",
+      "glyph_id": "g:给",
+      "lang": "jp",
+      "name": "給",
+      "readings": [
+        "きゅう"
+      ],
+      "gloss": "to supply; salary",
+      "extra": "漢字「給」(キュウ) · 給料(きゅうりょう)、供給(きょうきゅう) · 中文簡体作「给」",
+      "yomi": {
+        "on": [
+          "キュウ"
+        ],
+        "kun": [
+          "たま.う",
+          "たも.う",
+          "-たま.え"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kyuu"
+        ],
+        "kun": [
+          "tamau",
+          "tamou",
+          "tamae"
+        ]
+      },
+      "form": {
+        "glyph": "給",
+        "animated": false
+      }
     },
     {
       "id": "b:缶@cn",
@@ -14613,6 +15385,46 @@
       }
     },
     {
+      "id": "b:要@cn",
+      "glyph_id": "g:要",
+      "lang": "cn",
+      "name": "要",
+      "readings": [
+        "yào"
+      ],
+      "gloss": "to want; to need; will",
+      "extra": "要求、重要、我要 · 要求 本义读 yāo"
+    },
+    {
+      "id": "b:要@jp",
+      "glyph_id": "g:要",
+      "lang": "jp",
+      "name": "要",
+      "readings": [
+        "いる"
+      ],
+      "gloss": "to need; essential",
+      "extra": "漢字「要」(い-る · ヨウ) · 必要(ひつよう)、重要(じゅうよう)、要る(いる)",
+      "yomi": {
+        "on": [
+          "ヨウ"
+        ],
+        "kun": [
+          "い.る",
+          "かなめ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "you"
+        ],
+        "kun": [
+          "iru",
+          "kaname"
+        ]
+      }
+    },
+    {
       "id": "b:見@cn",
       "glyph_id": "g:見",
       "lang": "cn",
@@ -15510,6 +16322,58 @@
       "readings": [],
       "gloss": "walk (radical form)",
       "extra": "しんにょう · 辵(162)の旁形 · 通・道・進・返 の左下"
+    },
+    {
+      "id": "b:过@cn",
+      "glyph_id": "g:过",
+      "lang": "cn",
+      "name": "过",
+      "readings": [
+        "guò"
+      ],
+      "gloss": "to pass; to cross; (aspect) have done",
+      "extra": "过去、经过、过来 · 动词后「过」= 曾经 · 繁: 過"
+    },
+    {
+      "id": "b:过@jp",
+      "glyph_id": "g:过",
+      "lang": "jp",
+      "name": "過",
+      "readings": [
+        "すぎる"
+      ],
+      "gloss": "to pass; to exceed",
+      "extra": "漢字「過」(す-ぎる・す-ごす・あやま-ち · カ) · 過去(かこ)、過ぎる(すぎる) · 中文簡体作「过」",
+      "yomi": {
+        "on": [
+          "カ"
+        ],
+        "kun": [
+          "す.ぎる",
+          "す.ごす",
+          "あやま.ち",
+          "あやま.つ",
+          "よぎ.る",
+          "よ.ぎる"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ka"
+        ],
+        "kun": [
+          "sugiru",
+          "sugosu",
+          "ayamachi",
+          "ayamatsu",
+          "yogiru",
+          "yogiru"
+        ]
+      },
+      "form": {
+        "glyph": "過",
+        "animated": false
+      }
     },
     {
       "id": "b:近@cn",

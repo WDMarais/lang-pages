@@ -2425,6 +2425,23 @@
           }
         },
         {
+          "glyph": "国",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "guo2",
+          "jpAudioKey": "kuni",
+          "script": {"traditional": [{"glyph": "國"}]},
+          "cn": {
+            "name": "国", "reading": "guó", "gloss": "country; nation",
+            "extra": "中国、国家、外国 · 繁: 國"
+          },
+          "jp": {
+            "name": "国", "reading": "くに", "gloss": "country; nation",
+            "extra": "漢字「国」(くに · コク) · 国(くに)、外国(がいこく)、中国(ちゅうごく) · 旧字「國」"
+          }
+        },
+        {
           "glyph": "在",
           "tag": "char",
           "image": "",
@@ -2753,6 +2770,57 @@
           }
         },
         {
+          "glyph": "对",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "dui4",
+          "jpAudioKey": "tai",
+          "script": {"traditional": [{"glyph": "對"}]},
+          "cn": {
+            "name": "对", "reading": "duì", "gloss": "correct; towards; pair",
+            "extra": "对不起、对面、一对 · 繁: 對"
+          },
+          "jp": {
+            "name": "対", "reading": "たい", "gloss": "versus; opposite; pair",
+            "extra": "漢字「対」(タイ・ツイ) · 反対(はんたい)、対(たい)、一対(いっつい) · 中文簡体作「对」"
+          }
+        },
+        {
+          "glyph": "寺",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "si4",
+          "jpAudioKey": "tera",
+          "script": {"same": true},
+          "cn": {
+            "name": "寺", "reading": "sì", "gloss": "temple",
+            "extra": "寺庙、清真寺 · 土 + 寸 · 见于 等 特 时(時) 持"
+          },
+          "jp": {
+            "name": "寺", "reading": "てら", "gloss": "temple",
+            "extra": "漢字「寺」(てら · ジ) · 寺(てら)、お寺(おてら)、東大寺(とうだいじ)"
+          }
+        },
+        {
+          "glyph": "将",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jiang1",
+          "jpAudioKey": "shou",
+          "script": {"traditional": [{"glyph": "將"}]},
+          "cn": {
+            "name": "将", "reading": "jiāng", "gloss": "about to; (military) general",
+            "extra": "将来、将要、即将 · 将军 读 jiàng · 繁: 將"
+          },
+          "jp": {
+            "name": "将", "reading": "しょう", "gloss": "general; commander; about to",
+            "extra": "漢字「将」(ショウ) · 将来(しょうらい)、将軍(しょうぐん)、主将(しゅしょう) · 旧字「將」"
+          }
+        },
+        {
           "glyph": "少",
           "tag": "char",
           "image": "",
@@ -3021,6 +3089,23 @@
           }
         },
         {
+          "glyph": "得",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "de2",
+          "jpAudioKey": "eru",
+          "script": {"same": true},
+          "cn": {
+            "name": "得", "reading": "dé", "gloss": "to obtain; to get",
+            "extra": "得到、觉得、获得 · 助词读 de（跑得快）· 必须读 děi"
+          },
+          "jp": {
+            "name": "得", "reading": "える", "gloss": "to obtain; to gain",
+            "extra": "漢字「得」(え-る・う-る · トク) · 得(とく)、得る(える)、納得(なっとく)"
+          }
+        },
+        {
           "glyph": "心",
           "tag": "char",
           "image": "",
@@ -3049,6 +3134,57 @@
           "jp": {
             "name": "想", "reading": "ソウ", "gloss": "idea; thought; imagine",
             "extra": "漢字「想」(ソウ・ソ) · 想像(そうぞう)、感想(かんそう)、予想(よそう)"
+          }
+        },
+        {
+          "glyph": "成",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "cheng2",
+          "jpAudioKey": "naru",
+          "script": {"same": true},
+          "cn": {
+            "name": "成", "reading": "chéng", "gloss": "to become; to succeed",
+            "extra": "成为、完成、成功"
+          },
+          "jp": {
+            "name": "成", "reading": "なる", "gloss": "to become; to succeed",
+            "extra": "漢字「成」(な-る・な-す · セイ・ジョウ) · 成長(せいちょう)、完成(かんせい)、成人(せいじん)"
+          }
+        },
+        {
+          "glyph": "我",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "wo3",
+          "jpAudioKey": "ware",
+          "script": {"same": true},
+          "cn": {
+            "name": "我", "reading": "wǒ", "gloss": "I; me",
+            "extra": "我们、我的、自我"
+          },
+          "jp": {
+            "name": "我", "reading": "われ", "gloss": "I; oneself (literary)",
+            "extra": "漢字「我」(われ・わ · ガ) · 我々(われわれ)、自我(じが)、我慢(がまん)"
+          }
+        },
+        {
+          "glyph": "或",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "huo4",
+          "jpAudioKey": "aru",
+          "script": {"same": true},
+          "cn": {
+            "name": "或", "reading": "huò", "gloss": "or; perhaps",
+            "extra": "或者、或许 · 「國/域」的本字"
+          },
+          "jp": {
+            "name": "或", "reading": "ある", "gloss": "a certain; or",
+            "extra": "漢字「或」(あ-る・あるい-は · ワク) · 或る(ある)、或いは(あるいは) · 多くは仮名書き"
           }
         },
         {
@@ -3195,6 +3331,23 @@
           "jp": {
             "name": "早", "reading": "はやい", "gloss": "early; fast",
             "extra": "漢字「早」(はや・い · ソウ・サ) · 早い(はやい)、早朝(そうちょう)、早速(さっそく)"
+          }
+        },
+        {
+          "glyph": "时",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "shi2",
+          "jpAudioKey": "toki",
+          "script": {"traditional": [{"glyph": "時"}]},
+          "cn": {
+            "name": "时", "reading": "shí", "gloss": "time; hour",
+            "extra": "时间、时候、小时 · 繁: 時"
+          },
+          "jp": {
+            "name": "時", "reading": "とき", "gloss": "time; hour",
+            "extra": "漢字「時」(とき · ジ) · 時(とき)、時間(じかん)、〜時(じ) · 中文簡体作「时」"
           }
         },
         {
@@ -3525,6 +3678,57 @@
           }
         },
         {
+          "glyph": "法",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "fa3",
+          "jpAudioKey": "hou",
+          "script": {"same": true},
+          "cn": {
+            "name": "法", "reading": "fǎ", "gloss": "law; method",
+            "extra": "法律、方法、办法、法国"
+          },
+          "jp": {
+            "name": "法", "reading": "ほう", "gloss": "law; method",
+            "extra": "漢字「法」(ホウ・ハッ・ホッ) · 法律(ほうりつ)、方法(ほうほう)、文法(ぶんぽう)"
+          }
+        },
+        {
+          "glyph": "活",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "huo2",
+          "jpAudioKey": "katsu",
+          "script": {"same": true},
+          "cn": {
+            "name": "活", "reading": "huó", "gloss": "to live; alive",
+            "extra": "生活、活动、活泼"
+          },
+          "jp": {
+            "name": "活", "reading": "かつ", "gloss": "activity; lively; living",
+            "extra": "漢字「活」(い-きる · カツ) · 生活(せいかつ)、活動(かつどう)、活字(かつじ)"
+          }
+        },
+        {
+          "glyph": "海",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "hai3",
+          "jpAudioKey": "umi",
+          "script": {"same": true},
+          "cn": {
+            "name": "海", "reading": "hǎi", "gloss": "sea",
+            "extra": "大海、海边、上海"
+          },
+          "jp": {
+            "name": "海", "reading": "うみ", "gloss": "sea",
+            "extra": "漢字「海」(うみ · カイ) · 海(うみ)、海外(かいがい)、日本海(にほんかい)"
+          }
+        },
+        {
           "glyph": "然",
           "tag": "char",
           "image": "",
@@ -3558,6 +3762,40 @@
             "name": "牛", "reading": "うし", "gloss": "cow; ox; cattle",
             "extra": "漢字「牛」(うし · ギュウ) · 牛、牛肉 · 偏旁「うしへん 牜」",
             "appearsIn": { "char": "物", "reading": "ブツ", "gloss": "thing" }
+          }
+        },
+        {
+          "glyph": "物",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "wu4",
+          "jpAudioKey": "mono",
+          "script": {"same": true},
+          "cn": {
+            "name": "物", "reading": "wù", "gloss": "thing; object",
+            "extra": "东西 vs 物：动物、礼物、物理"
+          },
+          "jp": {
+            "name": "物", "reading": "もの", "gloss": "thing; object",
+            "extra": "漢字「物」(もの · ブツ・モツ) · 物(もの)、動物(どうぶつ)、荷物(にもつ)"
+          }
+        },
+        {
+          "glyph": "特",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "te4",
+          "jpAudioKey": "toku",
+          "script": {"same": true},
+          "cn": {
+            "name": "特", "reading": "tè", "gloss": "special",
+            "extra": "特别、特色、特点"
+          },
+          "jp": {
+            "name": "特", "reading": "とく", "gloss": "special",
+            "extra": "漢字「特」(トク) · 特別(とくべつ)、特に(とくに)、特色(とくしょく)"
           }
         },
         {
@@ -3999,6 +4237,23 @@
           }
         },
         {
+          "glyph": "等",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "deng3",
+          "jpAudioKey": "nado",
+          "script": {"same": true},
+          "cn": {
+            "name": "等", "reading": "děng", "gloss": "to wait; class; etc.",
+            "extra": "等待、等等、平等、一等"
+          },
+          "jp": {
+            "name": "等", "reading": "など", "gloss": "etc.; class; equal",
+            "extra": "漢字「等」(ひと-しい・など · トウ) · 平等(びょうどう)、等しい(ひとしい)、一等(いっとう)"
+          }
+        },
+        {
           "glyph": "米",
           "tag": "char",
           "image": "",
@@ -4012,6 +4267,57 @@
           "jp": {
             "name": "米", "reading": "こめ", "gloss": "rice",
             "extra": "漢字「米」(こめ · ベイ・マイ) · 米(こめ)、米国(べいこく)、新米(しんまい)"
+          }
+        },
+        {
+          "glyph": "系",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xi4",
+          "jpAudioKey": "kei",
+          "script": {"traditional": [{"glyph": "係"}, {"glyph": "繫"}]},
+          "cn": {
+            "name": "系", "reading": "xì", "gloss": "to tie; system; department",
+            "extra": "系统、关系、中文系 · 「係」「繫」简化后并入「系」(联系、关系); 系鞋带 读 jì"
+          },
+          "jp": {
+            "name": "系", "reading": "けい", "gloss": "lineage; system",
+            "extra": "漢字「系」(ケイ) · 系統(けいとう)、体系(たいけい)、太陽系(たいようけい)"
+          }
+        },
+        {
+          "glyph": "经",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jing1",
+          "jpAudioKey": "kei",
+          "script": {"traditional": [{"glyph": "經"}]},
+          "cn": {
+            "name": "经", "reading": "jīng", "gloss": "to pass through; scripture; longitude",
+            "extra": "经过、已经、经济、佛经 · 繁: 經"
+          },
+          "jp": {
+            "name": "経", "reading": "けい", "gloss": "to pass through; sutra; longitude",
+            "extra": "漢字「経」(へ-る · ケイ・キョウ) · 経済(けいざい)、お経(おきょう)、経験(けいけん) · 中文簡体作「经」"
+          }
+        },
+        {
+          "glyph": "给",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "gei3",
+          "jpAudioKey": "kyuu",
+          "script": {"traditional": [{"glyph": "給"}]},
+          "cn": {
+            "name": "给", "reading": "gěi", "gloss": "to give; for, to (someone)",
+            "extra": "给你、送给、给我看看 · 书面读 jǐ（供给）· 繁: 給"
+          },
+          "jp": {
+            "name": "給", "reading": "きゅう", "gloss": "to supply; salary",
+            "extra": "漢字「給」(キュウ) · 給料(きゅうりょう)、供給(きょうきゅう) · 中文簡体作「给」"
           }
         },
         {
@@ -4227,6 +4533,23 @@
           "jp": {
             "name": "西", "reading": "にし", "gloss": "west",
             "extra": "漢字「西」(にし · セイ・サイ) · 西口、関西、北西"
+          }
+        },
+        {
+          "glyph": "要",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "yao4",
+          "jpAudioKey": "iru",
+          "script": {"same": true},
+          "cn": {
+            "name": "要", "reading": "yào", "gloss": "to want; to need; will",
+            "extra": "要求、重要、我要 · 要求 本义读 yāo"
+          },
+          "jp": {
+            "name": "要", "reading": "いる", "gloss": "to need; essential",
+            "extra": "漢字「要」(い-る · ヨウ) · 必要(ひつよう)、重要(じゅうよう)、要る(いる)"
           }
         },
         {
@@ -4448,6 +4771,23 @@
             "name": "車", "reading": "くるま", "gloss": "car; vehicle",
             "extra": "漢字「車」(くるま · シャ) · 車、電車、自動車",
             "appearsIn": { "char": "軍", "reading": "グン", "gloss": "army" }
+          }
+        },
+        {
+          "glyph": "过",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "guo4",
+          "jpAudioKey": "sugiru",
+          "script": {"traditional": [{"glyph": "過"}]},
+          "cn": {
+            "name": "过", "reading": "guò", "gloss": "to pass; to cross; (aspect) have done",
+            "extra": "过去、经过、过来 · 动词后「过」= 曾经 · 繁: 過"
+          },
+          "jp": {
+            "name": "過", "reading": "すぎる", "gloss": "to pass; to exceed",
+            "extra": "漢字「過」(す-ぎる・す-ごす・あやま-ち · カ) · 過去(かこ)、過ぎる(すぎる) · 中文簡体作「过」"
           }
         },
         {

@@ -1235,6 +1235,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:国",
+      "to": "r:country",
+      "kind": "denotes"
+    },
+    {
       "from": "g:在",
       "to": "r:exist",
       "kind": "denotes"
@@ -1347,6 +1352,31 @@
     {
       "from": "g:寸",
       "to": "r:inch",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:对",
+      "to": "r:correct",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:对",
+      "to": "r:versus",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:寺",
+      "to": "r:temple",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:将",
+      "to": "r:about-to",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:将",
+      "to": "r:general",
       "kind": "denotes"
     },
     {
@@ -1510,6 +1540,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:得",
+      "to": "r:obtain",
+      "kind": "denotes"
+    },
+    {
       "from": "g:心",
       "to": "r:heart",
       "kind": "denotes"
@@ -1527,6 +1562,26 @@
     {
       "from": "g:戈",
       "to": "r:halberd",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:成",
+      "to": "r:become",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:我",
+      "to": "r:i",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:或",
+      "to": "r:or",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:或",
+      "to": "r:a-certain",
       "kind": "denotes"
     },
     {
@@ -1613,6 +1668,11 @@
     {
       "from": "g:早",
       "to": "r:early",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:时",
+      "to": "r:time",
       "kind": "denotes"
     },
     {
@@ -1802,6 +1862,26 @@
       "kind": "composes"
     },
     {
+      "from": "g:法",
+      "to": "r:law",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:活",
+      "to": "r:live",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:活",
+      "to": "r:activity",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:海",
+      "to": "r:sea",
+      "kind": "denotes"
+    },
+    {
       "from": "g:灬",
       "to": "r:fire-radical",
       "kind": "denotes"
@@ -1845,6 +1925,16 @@
       "from": "g:牛",
       "to": "g:物",
       "kind": "composes"
+    },
+    {
+      "from": "g:物",
+      "to": "r:thing",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:特",
+      "to": "r:special",
+      "kind": "denotes"
     },
     {
       "from": "g:犭",
@@ -2082,13 +2172,48 @@
       "kind": "denotes"
     },
     {
+      "from": "g:等",
+      "to": "r:wait",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:等",
+      "to": "r:etc",
+      "kind": "denotes"
+    },
+    {
       "from": "g:米",
       "to": "r:rice",
       "kind": "denotes"
     },
     {
+      "from": "g:系",
+      "to": "r:tie",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:系",
+      "to": "r:system",
+      "kind": "denotes"
+    },
+    {
       "from": "g:纟",
       "to": "r:silk",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:经",
+      "to": "r:pass-through",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:给",
+      "to": "r:give",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:给",
+      "to": "r:supply",
       "kind": "denotes"
     },
     {
@@ -2307,6 +2432,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:要",
+      "to": "r:want",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:要",
+      "to": "r:need",
+      "kind": "denotes"
+    },
+    {
       "from": "g:見",
       "to": "r:see",
       "kind": "denotes"
@@ -2449,6 +2584,11 @@
     {
       "from": "g:辶",
       "to": "r:walk",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:过",
+      "to": "r:pass",
       "kind": "denotes"
     },
     {
@@ -4544,6 +4684,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:囗",
+      "to": "g:国",
+      "kind": "composes"
+    },
+    {
+      "from": "g:玉",
+      "to": "g:国",
+      "kind": "composes"
+    },
+    {
       "from": "g:才",
       "to": "g:在",
       "kind": "composes"
@@ -4747,6 +4897,41 @@
     {
       "from": "g:丶",
       "to": "g:寸",
+      "kind": "composes"
+    },
+    {
+      "from": "g:又",
+      "to": "g:对",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寸",
+      "to": "g:对",
+      "kind": "composes"
+    },
+    {
+      "from": "g:土",
+      "to": "g:寺",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寸",
+      "to": "g:寺",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丬",
+      "to": "g:将",
+      "kind": "composes"
+    },
+    {
+      "from": "g:夕",
+      "to": "g:将",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寸",
+      "to": "g:将",
       "kind": "composes"
     },
     {
@@ -5025,6 +5210,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:彳",
+      "to": "g:得",
+      "kind": "composes"
+    },
+    {
+      "from": "g:旦",
+      "to": "g:得",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寸",
+      "to": "g:得",
+      "kind": "composes"
+    },
+    {
       "from": "g:丶",
       "to": "g:心",
       "kind": "composes"
@@ -5042,6 +5242,46 @@
     {
       "from": "g:丿",
       "to": "g:戈",
+      "kind": "composes"
+    },
+    {
+      "from": "g:戈",
+      "to": "g:成",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:成",
+      "kind": "composes"
+    },
+    {
+      "from": "g:㇆",
+      "to": "g:成",
+      "kind": "composes"
+    },
+    {
+      "from": "g:扌",
+      "to": "g:我",
+      "kind": "composes"
+    },
+    {
+      "from": "g:戈",
+      "to": "g:我",
+      "kind": "composes"
+    },
+    {
+      "from": "g:戈",
+      "to": "g:或",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "g:或",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:或",
       "kind": "composes"
     },
     {
@@ -5177,6 +5417,16 @@
     {
       "from": "g:十",
       "to": "g:早",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "g:时",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寸",
+      "to": "g:时",
       "kind": "composes"
     },
     {
@@ -5485,6 +5735,36 @@
       "kind": "composes"
     },
     {
+      "from": "g:水",
+      "to": "g:法",
+      "kind": "composes"
+    },
+    {
+      "from": "g:去",
+      "to": "g:法",
+      "kind": "composes"
+    },
+    {
+      "from": "g:水",
+      "to": "g:活",
+      "kind": "composes"
+    },
+    {
+      "from": "g:舌",
+      "to": "g:活",
+      "kind": "composes"
+    },
+    {
+      "from": "g:水",
+      "to": "g:海",
+      "kind": "composes"
+    },
+    {
+      "from": "g:毎",
+      "to": "g:海",
+      "kind": "composes"
+    },
+    {
       "from": "g:肉",
       "to": "g:然",
       "kind": "composes"
@@ -5582,6 +5862,21 @@
     {
       "from": "g:丨",
       "to": "g:牛",
+      "kind": "composes"
+    },
+    {
+      "from": "g:勿",
+      "to": "g:物",
+      "kind": "composes"
+    },
+    {
+      "from": "g:牛",
+      "to": "g:特",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寺",
+      "to": "g:特",
       "kind": "composes"
     },
     {
@@ -6012,6 +6307,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:竹",
+      "to": "g:等",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寺",
+      "to": "g:等",
+      "kind": "composes"
+    },
+    {
       "from": "g:丷",
       "to": "g:米",
       "kind": "composes"
@@ -6019,6 +6324,41 @@
     {
       "from": "g:木",
       "to": "g:米",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:系",
+      "kind": "composes"
+    },
+    {
+      "from": "g:糸",
+      "to": "g:系",
+      "kind": "composes"
+    },
+    {
+      "from": "g:糸",
+      "to": "g:经",
+      "kind": "composes"
+    },
+    {
+      "from": "g:又",
+      "to": "g:经",
+      "kind": "composes"
+    },
+    {
+      "from": "g:工",
+      "to": "g:经",
+      "kind": "composes"
+    },
+    {
+      "from": "g:糸",
+      "to": "g:给",
+      "kind": "composes"
+    },
+    {
+      "from": "g:合",
+      "to": "g:给",
       "kind": "composes"
     },
     {
@@ -6442,6 +6782,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:女",
+      "to": "g:要",
+      "kind": "composes"
+    },
+    {
       "from": "g:目",
       "to": "g:見",
       "kind": "composes"
@@ -6694,6 +7039,16 @@
     {
       "from": "g:止",
       "to": "g:辵",
+      "kind": "composes"
+    },
+    {
+      "from": "g:辵",
+      "to": "g:过",
+      "kind": "composes"
+    },
+    {
+      "from": "g:寸",
+      "to": "g:过",
       "kind": "composes"
     },
     {
@@ -14219,6 +14574,191 @@
     {
       "from": "w:夕方@jp",
       "to": "r:evening",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:不少@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:少",
+      "to": "w:不少@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:不少@cn",
+      "to": "r:quite-a-lot",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:为",
+      "to": "w:为何@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:何",
+      "to": "w:为何@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:为何@cn",
+      "to": "r:why",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:别",
+      "to": "w:别人@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:别人@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:别人@cn",
+      "to": "r:others",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:大",
+      "to": "w:大多数@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:多",
+      "to": "w:大多数@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:数",
+      "to": "w:大多数@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:大多数@cn",
+      "to": "r:majority",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:女",
+      "to": "w:女儿@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:儿",
+      "to": "w:女儿@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:女儿@cn",
+      "to": "r:daughter",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:变",
+      "to": "w:变化@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:化",
+      "to": "w:变化@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:变化@cn",
+      "to": "r:change",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:多",
+      "to": "w:多少@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:少",
+      "to": "w:多少@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:多少@cn",
+      "to": "r:how-many",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:女",
+      "to": "w:女人@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:女人@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:女人@cn",
+      "to": "r:woman",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:安",
+      "to": "w:安全@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:全",
+      "to": "w:安全@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:安全@cn",
+      "to": "r:safe",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:美",
+      "to": "w:美女@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:女",
+      "to": "w:美女@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:美女@cn",
+      "to": "r:beautiful-woman",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:如",
+      "to": "w:如何@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:何",
+      "to": "w:如何@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:如何@cn",
+      "to": "r:how",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:反",
+      "to": "w:反正@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:正",
+      "to": "w:反正@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:反正@cn",
+      "to": "r:anyway",
       "kind": "denotes"
     },
     {

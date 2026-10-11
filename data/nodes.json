@@ -3823,6 +3823,31 @@
       "label": "diagram"
     },
     {
+      "id": "g:国",
+      "kind": "glyph",
+      "glyph": "国",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "guo2",
+      "jpAudioKey": "kuni",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "國"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:country",
+      "kind": "referent",
+      "label": "country"
+    },
+    {
       "id": "g:在",
       "kind": "glyph",
       "glyph": "在",
@@ -4282,6 +4307,139 @@
       "id": "r:inch",
       "kind": "referent",
       "label": "inch"
+    },
+    {
+      "id": "g:对",
+      "kind": "glyph",
+      "glyph": "对",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dui4",
+      "jpAudioKey": "tai",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "對"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "correct; towards; pair",
+          "denotes": "correct",
+          "cn": {
+            "readings": [
+              "duì"
+            ],
+            "audioKeys": [
+              "dui4"
+            ]
+          }
+        },
+        {
+          "gloss": "versus; opposite; pair",
+          "denotes": "versus",
+          "jp": {
+            "readings": [
+              "たい"
+            ],
+            "audioKeys": [
+              "tai"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:correct",
+      "kind": "referent",
+      "label": "to correct"
+    },
+    {
+      "id": "r:versus",
+      "kind": "referent",
+      "label": "versus"
+    },
+    {
+      "id": "g:寺",
+      "kind": "glyph",
+      "glyph": "寺",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "si4",
+      "jpAudioKey": "tera",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:temple",
+      "kind": "referent",
+      "label": "temple"
+    },
+    {
+      "id": "g:将",
+      "kind": "glyph",
+      "glyph": "将",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jiang1",
+      "jpAudioKey": "shou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "將"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "about to; (military) general",
+          "denotes": "about-to",
+          "cn": {
+            "readings": [
+              "jiāng"
+            ],
+            "audioKeys": [
+              "jiang1"
+            ]
+          }
+        },
+        {
+          "gloss": "general; commander; about to",
+          "denotes": "general",
+          "jp": {
+            "readings": [
+              "しょう"
+            ],
+            "audioKeys": [
+              "shou"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:about-to",
+      "kind": "referent",
+      "label": "about to"
+    },
+    {
+      "id": "r:general",
+      "kind": "referent",
+      "label": "general"
     },
     {
       "id": "g:少",
@@ -4855,6 +5013,27 @@
       "label": "very"
     },
     {
+      "id": "g:得",
+      "kind": "glyph",
+      "glyph": "得",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "de2",
+      "jpAudioKey": "eru",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:obtain",
+      "kind": "referent",
+      "label": "to obtain"
+    },
+    {
       "id": "g:心",
       "kind": "glyph",
       "glyph": "心",
@@ -4916,6 +5095,100 @@
       "id": "r:halberd",
       "kind": "referent",
       "label": "halberd"
+    },
+    {
+      "id": "g:成",
+      "kind": "glyph",
+      "glyph": "成",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "cheng2",
+      "jpAudioKey": "naru",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:become",
+      "kind": "referent",
+      "label": "to become"
+    },
+    {
+      "id": "g:我",
+      "kind": "glyph",
+      "glyph": "我",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wo3",
+      "jpAudioKey": "ware",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:i",
+      "kind": "referent",
+      "label": "I"
+    },
+    {
+      "id": "g:或",
+      "kind": "glyph",
+      "glyph": "或",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huo4",
+      "jpAudioKey": "aru",
+      "script": {
+        "same": true
+      },
+      "senses": [
+        {
+          "gloss": "or; perhaps",
+          "denotes": "or",
+          "cn": {
+            "readings": [
+              "huò"
+            ],
+            "audioKeys": [
+              "huo4"
+            ]
+          }
+        },
+        {
+          "gloss": "a certain; or",
+          "denotes": "a-certain",
+          "jp": {
+            "readings": [
+              "ある"
+            ],
+            "audioKeys": [
+              "aru"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:or",
+      "kind": "referent",
+      "label": "or"
+    },
+    {
+      "id": "r:a-certain",
+      "kind": "referent",
+      "label": "a certain"
     },
     {
       "id": "g:戶",
@@ -5226,6 +5499,31 @@
       "id": "r:early",
       "kind": "referent",
       "label": "early"
+    },
+    {
+      "id": "g:时",
+      "kind": "glyph",
+      "glyph": "时",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi2",
+      "jpAudioKey": "toki",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "時"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:time",
+      "kind": "referent",
+      "label": "time"
     },
     {
       "id": "g:明",
@@ -5582,11 +5880,6 @@
       "jpExAudioKey": "sei"
     },
     {
-      "id": "r:correct",
-      "kind": "referent",
-      "label": "to correct"
-    },
-    {
       "id": "g:此",
       "kind": "glyph",
       "glyph": "此",
@@ -5670,7 +5963,7 @@
     {
       "id": "r:pass-through",
       "kind": "referent",
-      "label": "pass through"
+      "label": "to pass through"
     },
     {
       "id": "g:母",
@@ -5691,13 +5984,6 @@
       "id": "r:mother",
       "kind": "referent",
       "label": "mother"
-    },
-    {
-      "id": "g:海",
-      "kind": "glyph",
-      "glyph": "海",
-      "tier": null,
-      "frontier": true
     },
     {
       "id": "g:毎",
@@ -5884,6 +6170,100 @@
       "label": "water radical"
     },
     {
+      "id": "g:法",
+      "kind": "glyph",
+      "glyph": "法",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fa3",
+      "jpAudioKey": "hou",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:law",
+      "kind": "referent",
+      "label": "law"
+    },
+    {
+      "id": "g:活",
+      "kind": "glyph",
+      "glyph": "活",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huo2",
+      "jpAudioKey": "katsu",
+      "script": {
+        "same": true
+      },
+      "senses": [
+        {
+          "gloss": "to live; alive",
+          "denotes": "live",
+          "cn": {
+            "readings": [
+              "huó"
+            ],
+            "audioKeys": [
+              "huo2"
+            ]
+          }
+        },
+        {
+          "gloss": "activity; lively; living",
+          "denotes": "activity",
+          "jp": {
+            "readings": [
+              "かつ"
+            ],
+            "audioKeys": [
+              "katsu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:live",
+      "kind": "referent",
+      "label": "to live"
+    },
+    {
+      "id": "r:activity",
+      "kind": "referent",
+      "label": "activity"
+    },
+    {
+      "id": "g:海",
+      "kind": "glyph",
+      "glyph": "海",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hai3",
+      "jpAudioKey": "umi",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:sea",
+      "kind": "referent",
+      "label": "sea"
+    },
+    {
       "id": "g:灬",
       "kind": "glyph",
       "glyph": "灬",
@@ -6021,8 +6401,43 @@
       "id": "g:物",
       "kind": "glyph",
       "glyph": "物",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wu4",
+      "jpAudioKey": "mono",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:thing",
+      "kind": "referent",
+      "label": "thing"
+    },
+    {
+      "id": "g:特",
+      "kind": "glyph",
+      "glyph": "特",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "te4",
+      "jpAudioKey": "toku",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:special",
+      "kind": "referent",
+      "label": "special"
     },
     {
       "id": "g:犭",
@@ -6869,6 +7284,58 @@
       "label": "bamboo"
     },
     {
+      "id": "g:等",
+      "kind": "glyph",
+      "glyph": "等",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "deng3",
+      "jpAudioKey": "nado",
+      "script": {
+        "same": true
+      },
+      "senses": [
+        {
+          "gloss": "to wait; class; etc.",
+          "denotes": "wait",
+          "cn": {
+            "readings": [
+              "děng"
+            ],
+            "audioKeys": [
+              "deng3"
+            ]
+          }
+        },
+        {
+          "gloss": "etc.; class; equal",
+          "denotes": "etc",
+          "jp": {
+            "readings": [
+              "など"
+            ],
+            "audioKeys": [
+              "nado"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:wait",
+      "kind": "referent",
+      "label": "to wait"
+    },
+    {
+      "id": "r:etc",
+      "kind": "referent",
+      "label": "etc."
+    },
+    {
       "id": "g:米",
       "kind": "glyph",
       "glyph": "米",
@@ -6887,6 +7354,65 @@
       "label": "rice"
     },
     {
+      "id": "g:系",
+      "kind": "glyph",
+      "glyph": "系",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xi4",
+      "jpAudioKey": "kei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "係"
+          },
+          {
+            "glyph": "繫"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "to tie; system; department",
+          "denotes": "tie",
+          "cn": {
+            "readings": [
+              "xì"
+            ],
+            "audioKeys": [
+              "xi4"
+            ]
+          }
+        },
+        {
+          "gloss": "lineage; system",
+          "denotes": "system",
+          "jp": {
+            "readings": [
+              "けい"
+            ],
+            "audioKeys": [
+              "kei"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:tie",
+      "kind": "referent",
+      "label": "to tie"
+    },
+    {
+      "id": "r:system",
+      "kind": "referent",
+      "label": "lineage"
+    },
+    {
       "id": "g:纟",
       "kind": "glyph",
       "glyph": "纟",
@@ -6896,6 +7422,82 @@
         "animated": true,
         "image": ""
       }
+    },
+    {
+      "id": "g:经",
+      "kind": "glyph",
+      "glyph": "经",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jing1",
+      "jpAudioKey": "kei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "經"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g:给",
+      "kind": "glyph",
+      "glyph": "给",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gei3",
+      "jpAudioKey": "kyuu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "給"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "to give; for, to (someone)",
+          "denotes": "give",
+          "cn": {
+            "readings": [
+              "gěi"
+            ],
+            "audioKeys": [
+              "gei3"
+            ]
+          }
+        },
+        {
+          "gloss": "to supply; salary",
+          "denotes": "supply",
+          "jp": {
+            "readings": [
+              "きゅう"
+            ],
+            "audioKeys": [
+              "kyuu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:give",
+      "kind": "referent",
+      "label": "to give"
+    },
+    {
+      "id": "r:supply",
+      "kind": "referent",
+      "label": "to supply"
     },
     {
       "id": "g:缶",
@@ -7614,8 +8216,53 @@
       "id": "g:要",
       "kind": "glyph",
       "glyph": "要",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yao4",
+      "jpAudioKey": "iru",
+      "script": {
+        "same": true
+      },
+      "senses": [
+        {
+          "gloss": "to want; to need; will",
+          "denotes": "want",
+          "cn": {
+            "readings": [
+              "yào"
+            ],
+            "audioKeys": [
+              "yao4"
+            ]
+          }
+        },
+        {
+          "gloss": "to need; essential",
+          "denotes": "need",
+          "jp": {
+            "readings": [
+              "いる"
+            ],
+            "audioKeys": [
+              "iru"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:want",
+      "kind": "referent",
+      "label": "to want"
+    },
+    {
+      "id": "r:need",
+      "kind": "referent",
+      "label": "to need"
     },
     {
       "id": "g:見",
@@ -8137,6 +8784,31 @@
         "animated": true,
         "image": ""
       }
+    },
+    {
+      "id": "g:过",
+      "kind": "glyph",
+      "glyph": "过",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "guo4",
+      "jpAudioKey": "sugiru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "過"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:pass",
+      "kind": "referent",
+      "label": "to pass"
     },
     {
       "id": "g:近",
@@ -9889,13 +10561,6 @@
       "label": "slant hook"
     },
     {
-      "id": "g:我",
-      "kind": "glyph",
-      "glyph": "我",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:㇇",
       "kind": "glyph",
       "glyph": "㇇",
@@ -9951,6 +10616,13 @@
       "frontier": true
     },
     {
+      "id": "g:丬",
+      "kind": "glyph",
+      "glyph": "丬",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:孝",
       "kind": "glyph",
       "glyph": "孝",
@@ -9968,6 +10640,13 @@
       "id": "g:丩",
       "kind": "glyph",
       "glyph": "丩",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:勿",
+      "kind": "glyph",
+      "glyph": "勿",
       "tier": null,
       "frontier": true
     },
@@ -10017,13 +10696,6 @@
       "id": "g:仑",
       "kind": "glyph",
       "glyph": "仑",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:勿",
-      "kind": "glyph",
-      "glyph": "勿",
       "tier": null,
       "frontier": true
     },
@@ -16238,11 +16910,6 @@
       "jpAudioKey": "ikiru"
     },
     {
-      "id": "r:live",
-      "kind": "referent",
-      "label": "to live"
-    },
-    {
       "id": "w:右手@jp",
       "kind": "word",
       "tier": "word",
@@ -16627,6 +17294,166 @@
       "reading": "ゆうがた",
       "gloss": "evening; dusk",
       "jpAudioKey": "yuugata"
+    },
+    {
+      "id": "w:不少@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不少",
+      "reading": "bùshǎo",
+      "gloss": "quite a lot; not a few (lit. not-few)",
+      "cnAudioKey": "bu4shao3"
+    },
+    {
+      "id": "r:quite-a-lot",
+      "kind": "referent",
+      "label": "quite a lot"
+    },
+    {
+      "id": "w:为何@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "为何",
+      "reading": "wèihé",
+      "gloss": "why (formal); for what reason",
+      "cnAudioKey": "wei4he2"
+    },
+    {
+      "id": "w:别人@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "别人",
+      "reading": "biérén",
+      "gloss": "others; other people",
+      "cnAudioKey": "bie2ren2"
+    },
+    {
+      "id": "w:大多数@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大多数",
+      "reading": "dàduōshù",
+      "gloss": "the great majority; most",
+      "cnAudioKey": "da4duo1shu4"
+    },
+    {
+      "id": "r:majority",
+      "kind": "referent",
+      "label": "the great majority"
+    },
+    {
+      "id": "w:女儿@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "女儿",
+      "reading": "nǚ'ér",
+      "gloss": "daughter",
+      "cnAudioKey": "nv3er2"
+    },
+    {
+      "id": "r:daughter",
+      "kind": "referent",
+      "label": "daughter"
+    },
+    {
+      "id": "w:变化@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "变化",
+      "reading": "biànhuà",
+      "gloss": "change; to change",
+      "cnAudioKey": "bian4hua4"
+    },
+    {
+      "id": "w:多少@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "多少",
+      "reading": "duōshao",
+      "gloss": "how many; how much (lit. many-few)",
+      "cnAudioKey": "duo1shao5"
+    },
+    {
+      "id": "r:how-many",
+      "kind": "referent",
+      "label": "how many"
+    },
+    {
+      "id": "w:女人@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "女人",
+      "reading": "nǚrén",
+      "gloss": "woman",
+      "cnAudioKey": "nv3ren2"
+    },
+    {
+      "id": "w:安全@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "安全",
+      "reading": "ānquán",
+      "gloss": "safe; safety; security",
+      "cnAudioKey": "an1quan2"
+    },
+    {
+      "id": "r:safe",
+      "kind": "referent",
+      "label": "safe"
+    },
+    {
+      "id": "w:美女@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "美女",
+      "reading": "měinǚ",
+      "gloss": "beautiful woman; (colloq.) miss, pretty girl",
+      "cnAudioKey": "mei3nv3"
+    },
+    {
+      "id": "r:beautiful-woman",
+      "kind": "referent",
+      "label": "beautiful woman"
+    },
+    {
+      "id": "w:如何@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "如何",
+      "reading": "rúhé",
+      "gloss": "how; in what way (formal)",
+      "cnAudioKey": "ru2he2"
+    },
+    {
+      "id": "r:how",
+      "kind": "referent",
+      "label": "how"
+    },
+    {
+      "id": "w:反正@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "反正",
+      "reading": "fǎnzhèng",
+      "gloss": "anyway; in any case",
+      "cnAudioKey": "fan3zheng4"
+    },
+    {
+      "id": "r:anyway",
+      "kind": "referent",
+      "label": "anyway"
     }
   ]
 }
