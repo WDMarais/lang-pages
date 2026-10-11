@@ -2453,6 +2453,11 @@
     },
     {
       "from": "g:角",
+      "to": "r:corner",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:角",
       "to": "g:解",
       "kind": "composes"
     },
@@ -14759,6 +14764,616 @@
     {
       "from": "w:反正@cn",
       "to": "r:anyway",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:平",
+      "to": "w:平行@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:行",
+      "to": "w:平行@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:平行@jp",
+      "to": "r:parallel",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:西",
+      "to": "w:西@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:西@jp",
+      "to": "r:west",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:上",
+      "to": "w:上手い@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:手",
+      "to": "w:上手い@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:上手い@jp",
+      "to": "r:skillful",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:見",
+      "to": "w:見える@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:見える@jp",
+      "to": "r:visible",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:他",
+      "to": "w:その他@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:その他@jp",
+      "to": "r:others",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:止",
+      "to": "w:止まる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:止まる@jp",
+      "to": "r:stop",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:出",
+      "to": "w:出す@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:出す@jp",
+      "to": "r:take-out",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:立",
+      "to": "w:立てる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:立てる@jp",
+      "to": "r:stand-up",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:分",
+      "to": "w:分かる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:分かる@jp",
+      "to": "r:understand",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:生",
+      "to": "w:生む@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:生む@jp",
+      "to": "r:give-birth",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:入",
+      "to": "w:入れる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:入れる@jp",
+      "to": "r:insert",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:上",
+      "to": "w:上がる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:上がる@jp",
+      "to": "r:go-up",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:下",
+      "to": "w:下がる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:下がる@jp",
+      "to": "r:go-down",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:兄",
+      "to": "w:兄@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:兄@jp",
+      "to": "r:older-brother",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:皮",
+      "to": "w:皮@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:皮@jp",
+      "to": "r:skin",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:交",
+      "to": "w:交ぜる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:交ぜる@jp",
+      "to": "r:mix",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:会",
+      "to": "w:会う@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:会う@jp",
+      "to": "r:meet",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:光",
+      "to": "w:光@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:光@jp",
+      "to": "r:light",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:月",
+      "to": "w:月光@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:光",
+      "to": "w:月光@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:月光@jp",
+      "to": "r:moonlight",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:日光@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:光",
+      "to": "w:日光@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:日光@jp",
+      "to": "r:sunlight",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:三",
+      "to": "w:三日月@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:三日月@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:月",
+      "to": "w:三日月@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:三日月@jp",
+      "to": "r:crescent-moon",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:同",
+      "to": "w:同じ@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:同じ@jp",
+      "to": "r:same",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:回",
+      "to": "w:〜回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:〜回@jp",
+      "to": "r:times-counter",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:回",
+      "to": "w:回る@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:回る@jp",
+      "to": "r:revolve",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:一",
+      "to": "w:一回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:回",
+      "to": "w:一回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:一回@jp",
+      "to": "r:once",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:今",
+      "to": "w:今回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:回",
+      "to": "w:今回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:今回@jp",
+      "to": "r:this-time",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:毎",
+      "to": "w:毎回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:回",
+      "to": "w:毎回@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:毎回@jp",
+      "to": "r:every-time",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:多",
+      "to": "w:多い@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:多い@jp",
+      "to": "r:many",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:多",
+      "to": "w:多分@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:分",
+      "to": "w:多分@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:多分@jp",
+      "to": "r:maybe",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:当",
+      "to": "w:当たる@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:当たる@jp",
+      "to": "r:hit",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:当",
+      "to": "w:当たり@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:当たり@jp",
+      "to": "r:success",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:毎",
+      "to": "w:毎月@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:月",
+      "to": "w:毎月@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:毎月@jp",
+      "to": "r:every-month",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:毎",
+      "to": "w:毎日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "w:毎日@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:毎日@jp",
+      "to": "r:every-day",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:毎",
+      "to": "w:毎年@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:年",
+      "to": "w:毎年@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:毎年@jp",
+      "to": "r:every-year",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:米",
+      "to": "w:米@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:米@jp",
+      "to": "r:rice",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:羽",
+      "to": "w:羽@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:羽@jp",
+      "to": "r:feather",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:考",
+      "to": "w:考える@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:考える@jp",
+      "to": "r:think",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:肉",
+      "to": "w:肉@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:肉@jp",
+      "to": "r:meat",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:牛",
+      "to": "w:牛肉@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:肉",
+      "to": "w:牛肉@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:牛肉@jp",
+      "to": "r:beef",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:豚",
+      "to": "w:豚@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:豚@jp",
+      "to": "r:pig",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:太",
+      "to": "w:太字@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:字",
+      "to": "w:太字@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:太字@jp",
+      "to": "r:bold-type",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:皮",
+      "to": "w:皮肉@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:肉",
+      "to": "w:皮肉@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:皮肉@jp",
+      "to": "r:irony",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:自",
+      "to": "w:自分@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:分",
+      "to": "w:自分@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:自分@jp",
+      "to": "r:oneself",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:自",
+      "to": "w:自立@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:立",
+      "to": "w:自立@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:自立@jp",
+      "to": "r:independence",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:色",
+      "to": "w:色@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:色@jp",
+      "to": "r:color",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:それ@jp",
+      "to": "r:that",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:コンビニ@jp",
+      "to": "r:convenience-store",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:デパート@jp",
+      "to": "r:department-store",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:すみません@jp",
+      "to": "r:excuse-me",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:いいえ@jp",
+      "to": "r:no",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:あなた@jp",
+      "to": "r:you",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:体",
+      "to": "w:体@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:体@jp",
+      "to": "r:body",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:図",
+      "to": "w:図@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:図@jp",
+      "to": "r:diagram",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:声",
+      "to": "w:声@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:声@jp",
+      "to": "r:voice",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:角",
+      "to": "w:角@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:角@jp",
+      "to": "r:corner",
       "kind": "denotes"
     },
     {
