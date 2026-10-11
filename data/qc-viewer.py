@@ -496,8 +496,8 @@ REVIEW_TAGS = ["anchor:etymology", "anchor:shape", "guise", "cw", "contemporary"
 
 
 def review_manifest(radicals, pack_name):
-    """The pack in the generic review-viewer's manifest shape (agent-skills
-    curation/review-loop/review-viewer.py). Candidate ids are the same pack-relative
+    """The pack in the generic tiering-viewer's manifest shape (agent-skills
+    anchors/candidate-tiering/tiering-viewer.py). Candidate ids are the same pack-relative
     image paths this viewer keys its decisions on, so the two exports line up."""
     items = []
     for r in radicals:
@@ -530,7 +530,7 @@ def main():
     ap.add_argument("--pack", default=str(DEFAULT_PACK), help="pack dir (folder-per-radical)")
     ap.add_argument("--out", default="", help="output HTML path (default <pack>/viewer.html)")
     ap.add_argument("--manifest", default="", metavar="PATH",
-                    help="instead write the generic review-viewer manifest (agent-skills review-loop)")
+                    help="instead write the generic tiering-viewer manifest (agent-skills candidate-tiering)")
     args = ap.parse_args()
 
     root = os.path.abspath(args.pack)

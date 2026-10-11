@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Contact sheets + a triage listing for radicals in a referent-imagery QC pack.
 
-The batch-review loop (see the `review-loop` skill) needs, per radical, one glance at
+The tiering run (see the `candidate-tiering` skill) needs, per radical, one glance at
 every candidate and the facts that decide a tier without opening each file: licence,
 title, contributor notes, and the defects that would otherwise surface only at fold
 time. This prints that listing and writes one montage JPEG per radical to look at.
