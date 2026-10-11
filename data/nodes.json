@@ -679,13 +679,6 @@
       ]
     },
     {
-      "id": "g:林",
-      "kind": "glyph",
-      "glyph": "林",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:日",
       "kind": "glyph",
       "glyph": "日",
@@ -2432,6 +2425,27 @@
       "label": "he"
     },
     {
+      "id": "g:代",
+      "kind": "glyph",
+      "glyph": "代",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dai4",
+      "jpAudioKey": "dai",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:substitute",
+      "kind": "referent",
+      "label": "to substitute"
+    },
+    {
       "id": "g:们",
       "kind": "glyph",
       "glyph": "们",
@@ -3778,6 +3792,37 @@
       "label": "cause"
     },
     {
+      "id": "g:図",
+      "kind": "glyph",
+      "glyph": "図",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": false,
+        "image": ""
+      },
+      "cnAudioKey": "tu2",
+      "jpAudioKey": "zu",
+      "script": {
+        "keyed": "shinjitai",
+        "simplified": [
+          {
+            "glyph": "图"
+          }
+        ],
+        "traditional": [
+          {
+            "glyph": "圖"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:diagram",
+      "kind": "referent",
+      "label": "diagram"
+    },
+    {
       "id": "g:在",
       "kind": "glyph",
       "glyph": "在",
@@ -3829,6 +3874,31 @@
       "id": "r:scholar",
       "kind": "referent",
       "label": "scholar"
+    },
+    {
+      "id": "g:声",
+      "kind": "glyph",
+      "glyph": "声",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "sheng1",
+      "jpAudioKey": "koe",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "聲"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:voice",
+      "kind": "referent",
+      "label": "voice"
     },
     {
       "id": "g:夂",
@@ -3924,6 +3994,27 @@
       "id": "r:many",
       "kind": "referent",
       "label": "many"
+    },
+    {
+      "id": "g:夜",
+      "kind": "glyph",
+      "glyph": "夜",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ye4",
+      "jpAudioKey": "yoru",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:night",
+      "kind": "referent",
+      "label": "night"
     },
     {
       "id": "g:太",
@@ -4041,6 +4132,31 @@
       "id": "r:as",
       "kind": "referent",
       "label": "as"
+    },
+    {
+      "id": "g:学",
+      "kind": "glyph",
+      "glyph": "学",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xue2",
+      "jpAudioKey": "gaku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "學"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:study",
+      "kind": "referent",
+      "label": "to study"
     },
     {
       "id": "g:它",
@@ -4542,6 +4658,30 @@
       "label": "twenty"
     },
     {
+      "id": "g:开",
+      "kind": "glyph",
+      "glyph": "开",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "kai1",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "開"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:open",
+      "kind": "referent",
+      "label": "to open"
+    },
+    {
       "id": "g:弋",
       "kind": "glyph",
       "glyph": "弋",
@@ -4575,6 +4715,27 @@
       "id": "r:pull",
       "kind": "referent",
       "label": "to pull"
+    },
+    {
+      "id": "g:弟",
+      "kind": "glyph",
+      "glyph": "弟",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "di4",
+      "jpAudioKey": "otouto",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:younger-brother",
+      "kind": "referent",
+      "label": "younger brother"
     },
     {
       "id": "g:彐",
@@ -4637,6 +4798,27 @@
       "id": "r:bristle",
       "kind": "referent",
       "label": "bristle"
+    },
+    {
+      "id": "g:形",
+      "kind": "glyph",
+      "glyph": "形",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xing2",
+      "jpAudioKey": "katachi",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:shape",
+      "kind": "referent",
+      "label": "shape"
     },
     {
       "id": "g:彳",
@@ -4716,7 +4898,7 @@
     {
       "id": "r:think",
       "kind": "referent",
-      "label": "think"
+      "label": "to think"
     },
     {
       "id": "g:戈",
@@ -5246,6 +5428,55 @@
       "label": "strip"
     },
     {
+      "id": "g:来",
+      "kind": "glyph",
+      "glyph": "来",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lai2",
+      "jpAudioKey": "kuru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "來"
+          }
+        ]
+      },
+      "variants": [
+        "來"
+      ]
+    },
+    {
+      "id": "r:come",
+      "kind": "referent",
+      "label": "to come"
+    },
+    {
+      "id": "g:林",
+      "kind": "glyph",
+      "glyph": "林",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lin2",
+      "jpAudioKey": "hayashi",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:grove",
+      "kind": "referent",
+      "label": "grove"
+    },
+    {
       "id": "g:果",
       "kind": "glyph",
       "glyph": "果",
@@ -5467,6 +5698,37 @@
       "glyph": "海",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:毎",
+      "kind": "glyph",
+      "glyph": "毎",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": false,
+        "image": ""
+      },
+      "cnAudioKey": "mei3",
+      "jpAudioKey": "mai",
+      "script": {
+        "keyed": "shinjitai",
+        "simplified": [
+          {
+            "glyph": "每"
+          }
+        ],
+        "traditional": [
+          {
+            "glyph": "每"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:every",
+      "kind": "referent",
+      "label": "every"
     },
     {
       "id": "g:比",
@@ -6395,6 +6657,58 @@
       "label": "courtesy"
     },
     {
+      "id": "g:社",
+      "kind": "glyph",
+      "glyph": "社",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "she4",
+      "jpAudioKey": "sha",
+      "script": {
+        "same": true
+      },
+      "senses": [
+        {
+          "gloss": "society; organization",
+          "denotes": "society",
+          "cn": {
+            "readings": [
+              "shè"
+            ],
+            "audioKeys": [
+              "she4"
+            ]
+          }
+        },
+        {
+          "gloss": "company; shrine",
+          "denotes": "company",
+          "jp": {
+            "readings": [
+              "しゃ"
+            ],
+            "audioKeys": [
+              "sha"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:society",
+      "kind": "referent",
+      "label": "society"
+    },
+    {
+      "id": "r:company",
+      "kind": "referent",
+      "label": "company"
+    },
+    {
       "id": "g:神",
       "kind": "glyph",
       "glyph": "神",
@@ -6496,6 +6810,22 @@
       "id": "r:cave",
       "kind": "referent",
       "label": "cave"
+    },
+    {
+      "id": "g:空",
+      "kind": "glyph",
+      "glyph": "空",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "kong1",
+      "jpAudioKey": "sora",
+      "script": {
+        "same": true
+      }
     },
     {
       "id": "g:立",
@@ -6686,6 +7016,22 @@
       "id": "r:old-radical",
       "kind": "referent",
       "label": "old radical"
+    },
+    {
+      "id": "g:考",
+      "kind": "glyph",
+      "glyph": "考",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "kao3",
+      "jpAudioKey": "kangaeru",
+      "script": {
+        "same": true
+      }
     },
     {
       "id": "g:者",
@@ -6957,7 +7303,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "se4"
+      "cnAudioKey": "se4",
+      "jpAudioKey": "iro"
     },
     {
       "id": "r:color",
@@ -7015,6 +7362,22 @@
       "id": "r:flower",
       "kind": "referent",
       "label": "flower"
+    },
+    {
+      "id": "g:草",
+      "kind": "glyph",
+      "glyph": "草",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "cao3",
+      "jpAudioKey": "kusa",
+      "script": {
+        "same": true
+      }
     },
     {
       "id": "g:虍",
@@ -7476,6 +7839,53 @@
       "label": "pig"
     },
     {
+      "id": "g:豚",
+      "kind": "glyph",
+      "glyph": "豚",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tun2",
+      "jpAudioKey": "buta",
+      "script": {
+        "same": true
+      },
+      "senses": [
+        {
+          "gloss": "piglet; suckling pig",
+          "denotes": "piglet",
+          "cn": {
+            "readings": [
+              "tún"
+            ],
+            "audioKeys": [
+              "tun2"
+            ]
+          }
+        },
+        {
+          "gloss": "pig; pork",
+          "denotes": "pig",
+          "jp": {
+            "readings": [
+              "ぶた"
+            ],
+            "audioKeys": [
+              "buta"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:piglet",
+      "kind": "referent",
+      "label": "piglet"
+    },
+    {
       "id": "g:豸",
       "kind": "glyph",
       "glyph": "豸",
@@ -7727,6 +8137,27 @@
         "animated": true,
         "image": ""
       }
+    },
+    {
+      "id": "g:近",
+      "kind": "glyph",
+      "glyph": "近",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jin4",
+      "jpAudioKey": "chikai",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:near",
+      "kind": "referent",
+      "label": "near"
     },
     {
       "id": "g:还",
@@ -8697,6 +9128,26 @@
       "label": "wheat"
     },
     {
+      "id": "g:麦",
+      "kind": "glyph",
+      "glyph": "麦",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mai4",
+      "jpAudioKey": "mugi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "麥"
+          }
+        ]
+      }
+    },
+    {
       "id": "g:麻",
       "kind": "glyph",
       "glyph": "麻",
@@ -8966,6 +9417,22 @@
       "id": "r:growth-top-component",
       "kind": "referent",
       "label": "\"growth\" top component"
+    },
+    {
+      "id": "g:龸",
+      "kind": "glyph",
+      "glyph": "龸",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      }
+    },
+    {
+      "id": "r:study-top-component",
+      "kind": "referent",
+      "label": "\"study\" top component"
     },
     {
       "id": "g:𠆢",
@@ -9617,13 +10084,6 @@
       "frontier": true
     },
     {
-      "id": "g:來",
-      "kind": "glyph",
-      "glyph": "來",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:壴",
       "kind": "glyph",
       "glyph": "壴",
@@ -9641,6 +10101,13 @@
       "id": "g:亼",
       "kind": "glyph",
       "glyph": "亼",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:⺍",
+      "kind": "glyph",
+      "glyph": "⺍",
       "tier": null,
       "frontier": true
     },
@@ -16105,6 +16572,61 @@
       "id": "r:method",
       "kind": "referent",
       "label": "way"
+    },
+    {
+      "id": "w:お礼@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "お礼",
+      "reading": "おれい",
+      "gloss": "thanks; gratitude; a thank-you gift",
+      "jpAudioKey": "orei"
+    },
+    {
+      "id": "r:gratitude",
+      "kind": "referent",
+      "label": "thanks"
+    },
+    {
+      "id": "w:不正@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "不正",
+      "reading": "ふせい",
+      "gloss": "injustice; dishonesty; fraud (lit. not-correct)",
+      "jpAudioKey": "fusei"
+    },
+    {
+      "id": "r:injustice",
+      "kind": "referent",
+      "label": "injustice"
+    },
+    {
+      "id": "w:宝石@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "宝石",
+      "reading": "ほうせき",
+      "gloss": "gem; jewel (lit. treasure-stone)",
+      "jpAudioKey": "houseki"
+    },
+    {
+      "id": "r:gem",
+      "kind": "referent",
+      "label": "gem"
+    },
+    {
+      "id": "w:夕方@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "夕方",
+      "reading": "ゆうがた",
+      "gloss": "evening; dusk",
+      "jpAudioKey": "yuugata"
     }
   ]
 }

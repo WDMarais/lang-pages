@@ -1519,6 +1519,23 @@
           }
         },
         {
+          "glyph": "代",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "dai4",
+          "jpAudioKey": "dai",
+          "script": {"same": true},
+          "cn": {
+            "name": "代", "reading": "dài", "gloss": "to substitute; generation; era",
+            "extra": "代替、时代、代表、一代人"
+          },
+          "jp": {
+            "name": "代", "reading": "だい", "gloss": "to substitute; generation; fee",
+            "extra": "漢字「代」(か-わる・よ・しろ · ダイ・タイ) · 時代(じだい)、代金(だいきん)、三十代(さんじゅうだい)"
+          }
+        },
+        {
           "glyph": "们",
           "tag": "char",
           "image": "",
@@ -2391,6 +2408,23 @@
           }
         },
         {
+          "glyph": "図",
+          "tag": "char",
+          "image": "",
+          "animated": false,
+          "cnAudioKey": "tu2",
+          "jpAudioKey": "zu",
+          "script": {"keyed": "shinjitai", "simplified": [{"glyph": "图"}], "traditional": [{"glyph": "圖"}]},
+          "cn": {
+            "name": "図", "reading": "tú", "gloss": "diagram; map; drawing",
+            "extra": "日本新字体 · 简体作「图」、繁体作「圖」"
+          },
+          "jp": {
+            "name": "図", "reading": "ず", "gloss": "diagram; map; drawing",
+            "extra": "漢字「図」(はか-る · ズ・ト) · 図(ず)、地図(ちず)、図書館(としょかん) · 旧字「圖」"
+          }
+        },
+        {
           "glyph": "在",
           "tag": "char",
           "image": "",
@@ -2420,6 +2454,23 @@
           "jp": {
             "name": "地", "reading": "チ", "gloss": "ground; earth",
             "extra": "漢字「地」(チ · ジ) · 地面(じめん)、土地(とち)"
+          }
+        },
+        {
+          "glyph": "声",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "sheng1",
+          "jpAudioKey": "koe",
+          "script": {"traditional": [{"glyph": "聲"}]},
+          "cn": {
+            "name": "声", "reading": "shēng", "gloss": "voice; sound",
+            "extra": "声音、大声、声调 · 繁: 聲"
+          },
+          "jp": {
+            "name": "声", "reading": "こえ", "gloss": "voice",
+            "extra": "漢字「声」(こえ · セイ・ショウ) · 声(こえ)、大声(おおごえ)、音声(おんせい) · 旧字「聲」"
           }
         },
         {
@@ -2469,6 +2520,23 @@
           "jp": {
             "name": "多", "reading": "おおい", "gloss": "many; much",
             "extra": "漢字「多」(おお-い · タ) · 多い(おおい)、多分(たぶん)、多数(たすう)"
+          }
+        },
+        {
+          "glyph": "夜",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ye4",
+          "jpAudioKey": "yoru",
+          "script": {"same": true},
+          "cn": {
+            "name": "夜", "reading": "yè", "gloss": "night",
+            "extra": "夜晚、半夜、夜里"
+          },
+          "jp": {
+            "name": "夜", "reading": "よる", "gloss": "night",
+            "extra": "漢字「夜」(よる・よ · ヤ) · 夜(よる)、今夜(こんや)、夜中(よなか)"
           }
         },
         {
@@ -2566,6 +2634,23 @@
           "jp": {
             "name": "如", "reading": "ジョ", "gloss": "like; as if",
             "extra": "漢字「如」(ジョ・ニョ · ごと-し) · 如実(にょじつ)、欠如(けつじょ)"
+          }
+        },
+        {
+          "glyph": "学",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xue2",
+          "jpAudioKey": "gaku",
+          "script": {"traditional": [{"glyph": "學"}]},
+          "cn": {
+            "name": "学", "reading": "xué", "gloss": "to study; learning",
+            "extra": "学习、学生、大学 · 繁: 學"
+          },
+          "jp": {
+            "name": "学", "reading": "がく", "gloss": "study; learning",
+            "extra": "漢字「学」(まな-ぶ · ガク) · 学生(がくせい)、大学(だいがく)、学ぶ(まなぶ) · 旧字「學」"
           }
         },
         {
@@ -2838,6 +2923,22 @@
           }
         },
         {
+          "glyph": "开",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "kai1",
+          "script": {"traditional": [{"glyph": "開"}]},
+          "cn": {
+            "name": "开", "reading": "kāi", "gloss": "to open",
+            "extra": "开门、开始、开车 · 一 + 廾 · 繁: 開"
+          },
+          "jp": {
+            "name": "开", "reading": "", "gloss": "to open (Chinese simplified form; not a Japanese kanji)",
+            "extra": "日本語では「開」· 形・研 の左/上部の形として現れる"
+          }
+        },
+        {
           "glyph": "引",
           "tag": "char",
           "image": "",
@@ -2851,6 +2952,23 @@
           "jp": {
             "name": "引", "reading": "ひ", "gloss": "pull; draw",
             "extra": "漢字「引」(ひ・く · イン) · 引く、引力、字引"
+          }
+        },
+        {
+          "glyph": "弟",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "di4",
+          "jpAudioKey": "otouto",
+          "script": {"same": true},
+          "cn": {
+            "name": "弟", "reading": "dì", "gloss": "younger brother",
+            "extra": "弟弟、兄弟、徒弟"
+          },
+          "jp": {
+            "name": "弟", "reading": "おとうと", "gloss": "younger brother",
+            "extra": "漢字「弟」(おとうと · テイ・ダイ・デ) · 弟(おとうと)、兄弟(きょうだい)"
           }
         },
         {
@@ -2868,6 +2986,23 @@
           "jp": {
             "name": "当", "reading": "あたる", "gloss": "to hit; to be apt",
             "extra": "漢字「当」(あ-たる · トウ) · 当たる、本当(ほんとう)、当日(とうじつ) · 旧字「當」"
+          }
+        },
+        {
+          "glyph": "形",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xing2",
+          "jpAudioKey": "katachi",
+          "script": {"same": true},
+          "cn": {
+            "name": "形", "reading": "xíng", "gloss": "shape; form",
+            "extra": "形状、图形、形成"
+          },
+          "jp": {
+            "name": "形", "reading": "かたち", "gloss": "shape; form",
+            "extra": "漢字「形」(かた・かたち · ケイ・ギョウ) · 形(かたち)、人形(にんぎょう)、三角形(さんかくけい)"
           }
         },
         {
@@ -3180,6 +3315,40 @@
           }
         },
         {
+          "glyph": "来",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "lai2",
+          "jpAudioKey": "kuru",
+          "script": {"traditional": [{"glyph": "來"}]},
+          "cn": {
+            "name": "来", "reading": "lái", "gloss": "to come",
+            "extra": "来自、回来、未来 · 繁: 來"
+          },
+          "jp": {
+            "name": "来", "reading": "くる", "gloss": "to come",
+            "extra": "漢字「来」(く-る · ライ) · 来る(くる)、来年(らいねん)、来月(らいげつ) · 旧字「來」"
+          }
+        },
+        {
+          "glyph": "林",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "lin2",
+          "jpAudioKey": "hayashi",
+          "script": {"same": true},
+          "cn": {
+            "name": "林", "reading": "lín", "gloss": "grove; woods",
+            "extra": "树林、森林、林业"
+          },
+          "jp": {
+            "name": "林", "reading": "はやし", "gloss": "grove; woods",
+            "extra": "漢字「林」(はやし · リン) · 林(はやし)、森林(しんりん)"
+          }
+        },
+        {
           "glyph": "果",
           "tag": "char",
           "image": "",
@@ -3287,6 +3456,23 @@
             "name": "母", "reading": "はは", "gloss": "mother",
             "extra": "漢字「母」(はは · ボ) · お母さん、母国",
             "appearsIn": { "char": "海", "reading": "うみ", "gloss": "sea" }
+          }
+        },
+        {
+          "glyph": "毎",
+          "tag": "char",
+          "image": "",
+          "animated": false,
+          "cnAudioKey": "mei3",
+          "jpAudioKey": "mai",
+          "script": {"keyed": "shinjitai", "simplified": [{"glyph": "每"}], "traditional": [{"glyph": "每"}]},
+          "cn": {
+            "name": "毎", "reading": "měi", "gloss": "every; each",
+            "extra": "日本新字体 · 简体/繁体均作「每」"
+          },
+          "jp": {
+            "name": "毎", "reading": "まい", "gloss": "every; each",
+            "extra": "漢字「毎」(ごと · マイ) · 毎日(まいにち)、毎年(まいとし)、毎回(まいかい) · 旧字「每」"
           }
         },
         {
@@ -3694,6 +3880,23 @@
           }
         },
         {
+          "glyph": "社",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "she4",
+          "jpAudioKey": "sha",
+          "script": {"same": true},
+          "cn": {
+            "name": "社", "reading": "shè", "gloss": "society; organization",
+            "extra": "社会、公社、社区"
+          },
+          "jp": {
+            "name": "社", "reading": "しゃ", "gloss": "company; shrine",
+            "extra": "漢字「社」(やしろ · シャ) · 会社(かいしゃ)、社長(しゃちょう)、神社(じんじゃ)"
+          }
+        },
+        {
           "glyph": "神",
           "tag": "char",
           "image": "",
@@ -3740,6 +3943,23 @@
           "jp": {
             "name": "穴", "reading": "あな", "gloss": "hole; cave",
             "extra": "漢字「穴」(あな · ケツ) · 穴(あな)、落とし穴(おとしあな) · 部首「あなかんむり」"
+          }
+        },
+        {
+          "glyph": "空",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "kong1",
+          "jpAudioKey": "sora",
+          "script": {"same": true},
+          "cn": {
+            "name": "空", "reading": "kōng", "gloss": "sky; air; empty",
+            "extra": "天空、空气、空间"
+          },
+          "jp": {
+            "name": "空", "reading": "そら", "gloss": "sky; empty",
+            "extra": "漢字「空」(そら・あ-く・から · クウ) · 空(そら)、空気(くうき)、空港(くうこう)"
           }
         },
         {
@@ -3808,6 +4028,23 @@
           "jp": {
             "name": "美", "reading": "うつくしい", "gloss": "beauty; beautiful",
             "extra": "漢字「美」(うつく-しい · ビ・ミ) · 美しい、美人(びじん)、美術(びじゅつ)"
+          }
+        },
+        {
+          "glyph": "考",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "kao3",
+          "jpAudioKey": "kangaeru",
+          "script": {"same": true},
+          "cn": {
+            "name": "考", "reading": "kǎo", "gloss": "to think; to consider; to test",
+            "extra": "考虑、思考、考试 · 耂 + 丂"
+          },
+          "jp": {
+            "name": "考", "reading": "かんがえる", "gloss": "to think; to consider",
+            "extra": "漢字「考」(かんが-える · コウ) · 考える、参考(さんこう)、考古学(こうこがく)"
           }
         },
         {
@@ -3895,6 +4132,22 @@
           }
         },
         {
+          "glyph": "色",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "se4",
+          "jpAudioKey": "iro",
+          "cn": {
+            "name": "色", "reading": "sè", "gloss": "color",
+            "extra": "康熙部首 139 · 颜色、红色、特色"
+          },
+          "jp": {
+            "name": "色", "reading": "いろ", "gloss": "color",
+            "extra": "漢字「色」(いろ · ショク・シキ) · 色(いろ)、色々(いろいろ)、水色(みずいろ)"
+          }
+        },
+        {
           "glyph": "花",
           "tag": "char",
           "image": "",
@@ -3909,6 +4162,23 @@
           "jp": {
             "name": "花", "reading": "はな", "gloss": "flower",
             "extra": "漢字「花」(はな · カ) · 花火(はなび)、花見(はなみ)、生け花(いけばな)"
+          }
+        },
+        {
+          "glyph": "草",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "cao3",
+          "jpAudioKey": "kusa",
+          "script": {"same": true},
+          "cn": {
+            "name": "草", "reading": "cǎo", "gloss": "grass",
+            "extra": "草地、草原、草莓"
+          },
+          "jp": {
+            "name": "草", "reading": "くさ", "gloss": "grass",
+            "extra": "漢字「草」(くさ · ソウ) · 草(くさ)、草原(そうげん)、仕草(しぐさ)"
           }
         },
         {
@@ -4064,6 +4334,23 @@
           }
         },
         {
+          "glyph": "豚",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "tun2",
+          "jpAudioKey": "buta",
+          "script": {"same": true},
+          "cn": {
+            "name": "豚", "reading": "tún", "gloss": "piglet; suckling pig",
+            "extra": "海豚(dolphin) · ⺼ + 豕 · 中文「猪」才是常用的 pig"
+          },
+          "jp": {
+            "name": "豚", "reading": "ぶた", "gloss": "pig; pork",
+            "extra": "漢字「豚」(ぶた · トン) · 豚(ぶた)、豚肉(ぶたにく)、豚カツ(とんかつ)"
+          }
+        },
+        {
           "glyph": "貝",
           "tag": "char",
           "image": "",
@@ -4161,6 +4448,23 @@
             "name": "車", "reading": "くるま", "gloss": "car; vehicle",
             "extra": "漢字「車」(くるま · シャ) · 車、電車、自動車",
             "appearsIn": { "char": "軍", "reading": "グン", "gloss": "army" }
+          }
+        },
+        {
+          "glyph": "近",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jin4",
+          "jpAudioKey": "chikai",
+          "script": {"same": true},
+          "cn": {
+            "name": "近", "reading": "jìn", "gloss": "near",
+            "extra": "附近、最近、近代"
+          },
+          "jp": {
+            "name": "近", "reading": "ちかい", "gloss": "near",
+            "extra": "漢字「近」(ちか-い · キン・コン) · 近い(ちかい)、近所(きんじょ)、最近(さいきん)"
           }
         },
         {
@@ -4345,6 +4649,23 @@
           "jp": {
             "name": "魚", "reading": "さかな", "gloss": "fish",
             "extra": "漢字「魚」(さかな · うお · ギョ)"
+          }
+        },
+        {
+          "glyph": "麦",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "mai4",
+          "jpAudioKey": "mugi",
+          "script": {"traditional": [{"glyph": "麥"}]},
+          "cn": {
+            "name": "麦", "reading": "mài", "gloss": "wheat",
+            "extra": "麦子、小麦、大麦 · 繁: 麥"
+          },
+          "jp": {
+            "name": "麦", "reading": "むぎ", "gloss": "wheat; barley",
+            "extra": "漢字「麦」(むぎ · バク) · 麦(むぎ)、小麦(こむぎ) · 旧字「麥」"
           }
         }
       ]
