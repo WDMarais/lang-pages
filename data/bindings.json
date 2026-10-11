@@ -4455,6 +4455,62 @@
       }
     },
     {
+      "id": "b:交@cn",
+      "glyph_id": "g:交",
+      "lang": "cn",
+      "name": "交",
+      "readings": [
+        "jiāo"
+      ],
+      "gloss": "to cross; to exchange; to hand over",
+      "extra": "交通、交流、交换、交给 · 亠 + 父（古字象人交腿）"
+    },
+    {
+      "id": "b:交@jp",
+      "glyph_id": "g:交",
+      "lang": "jp",
+      "name": "交",
+      "readings": [
+        "まじわる"
+      ],
+      "gloss": "cross; mix; exchange",
+      "extra": "漢字「交」(まじ.わる、ま.ぜる、か.わす · コウ) · 交通(こうつう)、交番(こうばん)、交差点(こうさてん)",
+      "yomi": {
+        "on": [
+          "コウ"
+        ],
+        "kun": [
+          "まじ.わる",
+          "まじ.える",
+          "ま.じる",
+          "まじ.る",
+          "ま.ざる",
+          "ま.ぜる",
+          "-か.う",
+          "か.わす",
+          "かわ.す",
+          "こもごも"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kou"
+        ],
+        "kun": [
+          "majiwaru",
+          "majieru",
+          "majiru",
+          "majiru",
+          "mazaru",
+          "mazeru",
+          "kau",
+          "kawasu",
+          "kawasu",
+          "komogomo"
+        ]
+      }
+    },
+    {
       "id": "b:什@cn",
       "glyph_id": "g:什",
       "lang": "cn",
@@ -5181,6 +5237,86 @@
         ],
         "kun": [
           "moto"
+        ]
+      }
+    },
+    {
+      "id": "b:兄@cn",
+      "glyph_id": "g:兄",
+      "lang": "cn",
+      "name": "兄",
+      "readings": [
+        "xiōng"
+      ],
+      "gloss": "older brother",
+      "extra": "兄弟、兄长、师兄 · ⿱口儿"
+    },
+    {
+      "id": "b:兄@jp",
+      "glyph_id": "g:兄",
+      "lang": "jp",
+      "name": "兄",
+      "readings": [
+        "あに"
+      ],
+      "gloss": "older brother",
+      "extra": "漢字「兄」(あに · キョウ・ケイ) · 兄(あに)、お兄さん(おにいさん)、兄弟(きょうだい)",
+      "yomi": {
+        "on": [
+          "ケイ",
+          "キョウ"
+        ],
+        "kun": [
+          "あに"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kei",
+          "kyou"
+        ],
+        "kun": [
+          "ani"
+        ]
+      }
+    },
+    {
+      "id": "b:光@cn",
+      "glyph_id": "g:光",
+      "lang": "cn",
+      "name": "光",
+      "readings": [
+        "guāng"
+      ],
+      "gloss": "light; ray; bright",
+      "extra": "光明、阳光、月光 · ⺌ + 兀（古字象人顶火）"
+    },
+    {
+      "id": "b:光@jp",
+      "glyph_id": "g:光",
+      "lang": "jp",
+      "name": "光",
+      "readings": [
+        "ひかり"
+      ],
+      "gloss": "light",
+      "extra": "漢字「光」(ひかり、ひか.る · コウ) · 光(ひかり)、光る(ひかる)、日光(にっこう)",
+      "yomi": {
+        "on": [
+          "コウ"
+        ],
+        "kun": [
+          "ひか.る",
+          "ひかり"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kou"
+        ],
+        "kun": [
+          "hikaru",
+          "hikari"
         ]
       }
     },
@@ -11687,16 +11823,18 @@
         "pí"
       ],
       "gloss": "skin",
-      "extra": "康熙部首 107"
+      "extra": "康熙部首 107 · 皮肤、皮鞋、皮包 · 古字象手剥兽皮"
     },
     {
       "id": "b:皮@jp",
       "glyph_id": "g:皮",
       "lang": "jp",
       "name": "皮",
-      "readings": [],
+      "readings": [
+        "かわ"
+      ],
       "gloss": "skin",
-      "extra": "",
+      "extra": "漢字「皮」(かわ · ヒ) · 皮(かわ)、毛皮(けがわ)、皮肉(ひにく)",
       "yomi": {
         "on": [
           "ヒ"
@@ -17114,6 +17252,24 @@
           "fue"
         ]
       }
+    },
+    {
+      "id": "b:龶@cn",
+      "glyph_id": "g:龶",
+      "lang": "cn",
+      "name": "龶",
+      "readings": [],
+      "gloss": "\"growth\" top component (青/麦 top)",
+      "extra": "无独立字义 · 三 + 丨 · 生/丰 的上部变形 · 见于 青 麦 表 毒 素 责"
+    },
+    {
+      "id": "b:龶@jp",
+      "glyph_id": "g:龶",
+      "lang": "jp",
+      "name": "龶",
+      "readings": [],
+      "gloss": "\"growth\" top component (青/麦 top)",
+      "extra": "独立字なし · 青・麦・表・毒・素・責 の上部"
     },
     {
       "id": "b:𠆢@cn",

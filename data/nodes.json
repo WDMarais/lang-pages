@@ -2311,6 +2311,27 @@
       "label": "some"
     },
     {
+      "id": "g:交",
+      "kind": "glyph",
+      "glyph": "交",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jiao1",
+      "jpAudioKey": "majiwaru",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:cross",
+      "kind": "referent",
+      "label": "to cross"
+    },
+    {
       "id": "g:什",
       "kind": "glyph",
       "glyph": "什",
@@ -2719,6 +2740,48 @@
       "id": "r:origin",
       "kind": "referent",
       "label": "origin"
+    },
+    {
+      "id": "g:兄",
+      "kind": "glyph",
+      "glyph": "兄",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xiong1",
+      "jpAudioKey": "ani",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:older-brother",
+      "kind": "referent",
+      "label": "older brother"
+    },
+    {
+      "id": "g:光",
+      "kind": "glyph",
+      "glyph": "光",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "guang1",
+      "jpAudioKey": "hikari",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:light",
+      "kind": "referent",
+      "label": "light"
     },
     {
       "id": "g:全",
@@ -4523,7 +4586,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ji4"
+      "cnAudioKey": "ji4",
+      "variants": [
+        "ヨ"
+      ]
     },
     {
       "id": "r:snout",
@@ -6099,7 +6165,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "pi2"
+      "cnAudioKey": "pi2",
+      "jpAudioKey": "kawa"
     },
     {
       "id": "r:skin",
@@ -8885,6 +8952,22 @@
       "label": "flute"
     },
     {
+      "id": "g:龶",
+      "kind": "glyph",
+      "glyph": "龶",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      }
+    },
+    {
+      "id": "r:growth-top-component",
+      "kind": "referent",
+      "label": "\"growth\" top component"
+    },
+    {
       "id": "g:𠆢",
       "kind": "glyph",
       "glyph": "𠆢",
@@ -9502,13 +9585,6 @@
       "id": "g:令",
       "kind": "glyph",
       "glyph": "令",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:龶",
-      "kind": "glyph",
-      "glyph": "龶",
       "tier": null,
       "frontier": true
     },
@@ -15968,6 +16044,67 @@
       "gloss": "red",
       "okurigana": "い",
       "jpAudioKey": "akai"
+    },
+    {
+      "id": "w:足りる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "足りる",
+      "reading": "たりる",
+      "gloss": "to be enough; to suffice",
+      "okurigana": "りる",
+      "jpAudioKey": "tariru"
+    },
+    {
+      "id": "r:enough",
+      "kind": "referent",
+      "label": "to be enough"
+    },
+    {
+      "id": "w:不足@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "不足",
+      "reading": "ふそく",
+      "gloss": "shortage; insufficiency (lit. not-enough)",
+      "jpAudioKey": "fusoku"
+    },
+    {
+      "id": "r:shortage",
+      "kind": "referent",
+      "label": "shortage"
+    },
+    {
+      "id": "w:車内@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "車内",
+      "reading": "しゃない",
+      "gloss": "inside the car (train, bus); in-car",
+      "jpAudioKey": "shanai"
+    },
+    {
+      "id": "r:car-interior",
+      "kind": "referent",
+      "label": "inside the car"
+    },
+    {
+      "id": "w:仕方@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "仕方",
+      "reading": "しかた",
+      "gloss": "way (of doing); method; means (仕方がない: it can't be helped)",
+      "jpAudioKey": "shikata"
+    },
+    {
+      "id": "r:method",
+      "kind": "referent",
+      "label": "way"
     }
   ]
 }
