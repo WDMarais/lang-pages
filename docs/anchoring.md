@@ -122,6 +122,23 @@ around it. A clip is the cheapest place to get a **both** anchor, since it can b
 drawn to echo the strokes. Third-party clip art (e.g. Emojione 👅 for 舌, CC BY-SA)
 is a stand-in until we draw our own.
 
+**Archetype-coded images.** For human referents (面 face, 人, 女, 身), statues,
+busts, masks and drawn figures isolate the attribute we mean (a face as such)
+without inviting "why this person and not that one?" questions about who is shown.
+They make good leads, and the SVG clip pass is the most neutral version of the same
+idea. Photos of real, varied people stay in the pool and guise tiers, since
+recognising the real thing is the point of transfer.
+
+**Register: the lead sets the referent's tone.** A lead colours how the referent
+feels, not just what it looks like. Revered or sacred referents (龍, 鬼, 示, 卜, 鬯,
+鼎) need a lead in the register the culture gives them. Dragon kites and parade
+dragons are true culture (舞龍), but as the first dragon a learner meets they read
+as slapstick; the anchor wants the rain-bringing sage (Chen Rong's *Nine Dragons*,
+temple ceiling dragons). Festive or comic images stay in the guise and sentence
+tiers with a `register: festive|comic` tag at fold time. The audit covers the 214
+leads and the keeps of sacred referents, no further: finer tonal nuance is the
+learner's to pick up from reading and in the field.
+
 **Content warnings: opt-in photos.** Some referents are unpleasant to be shown
 cold: raw meat (肉), and likely blood (血), insects and snakes (虫), corpse (尸) and
 bones (骨). Each image gets an optional `cw` tag (`cw: raw-meat` …) at fold time.
@@ -145,6 +162,27 @@ money in CN, any shellfish in JP), 辛 (からい / つらい in JP; CN spicy is
   layer ("originally: run"), never as the lead, the same rule as shape hooks.
   Leaving the learner to discover the mismatch plants exactly the cross-language
   interference §2 is there to avoid.
+- **Metaphorical extensions get sentences, not images.** A *separate* sense with its
+  own concrete referent gets its own image: CN 面 noodles, 頁 page. A *metaphorical
+  extension* of the core sense doesn't: JP 高い "expensive" is "the price is high".
+  A price tag or a diamond depicts price or luxury, not height, so it binds the glyph
+  to the wrong thing and dilutes the anchor. The same goes for 首都 (the "head" city)
+  or 風 as "style". Such images still exist, but they attach to the word or sentence
+  they depict (洋風 → a Western-style room; 首都 → a capital skyline), or sit as
+  context images on the extended sense, never in the glyph's baseline pile.
+  Two separate questions decide where a sense goes:
+  - **How often it's used** decides whether the sense gets its own row on the glyph
+    card. A frequent extension (JP 〜風 ふう "style", 高い "expensive") is shown as a
+    sense in its own right, not hidden. A different reading (かぜ vs ふう) is a
+    good sign that the sense has split off.
+  - **Whether it can be depicted** decides what fills that row: a photo when the
+    sense has a concrete referent of its own, otherwise sentences or a diagram.
+  The index (the Kangxi atlas) and the glyph's lead stay on the core sense. The
+  exception is a diagram that draws the mapping itself: one vertical axis where price,
+  temperature or pitch (高い声) sits high or low covers the whole "up = more" family
+  and teaches it once. Spend effort where the metaphor differs from the learner's L1
+  (顔が広い "wide face" = well connected); English shares "high price", so that one
+  is cheap.
 - **Data:** each image gets `sense: cn | jp | both` and an optional `historical: true`
   at fold time. During QC, a note gives a per-language lead where they differ.
 
