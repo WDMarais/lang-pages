@@ -490,10 +490,47 @@ route();
 </script></body></html>"""
 
 
+# Fold-time tags, offered as chips in the generic review viewer (docs/anchoring.md §4–§6).
+REVIEW_TAGS = ["anchor:etymology", "anchor:shape", "guise", "cw", "contemporary",
+               "historical", "sense:cn", "sense:jp", "register:festive", "register:comic"]
+
+
+def review_manifest(radicals, pack_name):
+    """The pack in the generic review-viewer's manifest shape (agent-skills
+    curation/review-loop/review-viewer.py). Candidate ids are the same pack-relative
+    image paths this viewer keys its decisions on, so the two exports line up."""
+    items = []
+    for r in radicals:
+        info = [[k, v] for k, v in (("our referent", r["ourRef"]), ("kangxi", r["kmean"]),
+                                    ("anchor", " · ".join(r["reps"])),
+                                    ("keyword", r["keyword"])) if v]
+        cands = [{"id": im["path"], "media": im["path"], "title": im.get("title") or im["file"],
+                  "credit": im.get("credit", ""), "license": im["license"],
+                  "licenseOk": licence_ok(im["license"]), "source": im.get("source", ""),
+                  "notes": im.get("notes", ""), "by": im["by"], "file": im["file"],
+                  "flags": (["MISSING"] if im["missing"] else [])
+                           + ([f"json said {im['declared']}"] if im["drift"] else [])}
+                 for im in r["images"]]
+        items.append({"id": str(r["num"]), "glyph": r["glyph"], "title": r["label"],
+                      "subtitle": f"№{r['num']} · {r['slug']}", "info": info,
+                      "brief": r["boundary"], "candidates": cands})
+    return {"name": pack_name, "lead": True, "tags": REVIEW_TAGS, "items": items}
+
+
+def licence_ok(lic):
+    """Python twin of the page's licOk(): PD / CC0 / CC BY / CC BY-SA, any version."""
+    u = (lic or "").strip().upper()
+    if u.startswith("PUBLIC DOMAIN") or u == "PD" or u.startswith("PD ") or u.startswith("CC0"):
+        return True
+    return any(u == o or u.startswith(o + " ") for o in ("CC BY", "CC BY-SA"))
+
+
 def main():
     ap = argparse.ArgumentParser(description="Build a self-contained referent-imagery QC viewer.")
     ap.add_argument("--pack", default=str(DEFAULT_PACK), help="pack dir (folder-per-radical)")
     ap.add_argument("--out", default="", help="output HTML path (default <pack>/viewer.html)")
+    ap.add_argument("--manifest", default="", metavar="PATH",
+                    help="instead write the generic review-viewer manifest (agent-skills review-loop)")
     args = ap.parse_args()
 
     root = os.path.abspath(args.pack)
@@ -502,6 +539,11 @@ def main():
     radicals = gather(root)
     if not radicals:
         raise SystemExit(f"no numbered radical folders with JSON found under {root}")
+
+    if args.manifest:
+        paths.write_json(args.manifest, review_manifest(radicals, os.path.basename(root)))
+        print(f"wrote {args.manifest}: {len(radicals)} items")
+        return
 
     payload = json.dumps(radicals, ensure_ascii=False)
     total_imgs = sum(len(r["images"]) for r in radicals)
