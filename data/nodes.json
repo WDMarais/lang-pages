@@ -8306,12 +8306,51 @@
       "cnAudioKey": "jiao3",
       "cnExAudioKey": "jie3",
       "jpAudioKey": "tsuno",
-      "jpExAudioKey": "kai"
+      "jpExAudioKey": "kai",
+      "senses": [
+        {
+          "gloss": "horn; angle",
+          "denotes": "horn",
+          "cn": {
+            "readings": [
+              "jiǎo"
+            ],
+            "audioKeys": [
+              "jiao3"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "つの"
+            ],
+            "audioKeys": [
+              "tsuno"
+            ]
+          }
+        },
+        {
+          "gloss": "corner",
+          "denotes": "corner",
+          "jp": {
+            "readings": [
+              "かど"
+            ],
+            "audioKeys": [
+              "kado"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:horn",
       "kind": "referent",
       "label": "horn"
+    },
+    {
+      "id": "r:corner",
+      "kind": "referent",
+      "label": "corner"
     },
     {
       "id": "g:解",
@@ -14441,7 +14480,7 @@
     {
       "id": "r:meet",
       "kind": "referent",
-      "label": "to meet with"
+      "label": "to meet"
     },
     {
       "id": "w:不同@cn",
@@ -17454,6 +17493,719 @@
       "id": "r:anyway",
       "kind": "referent",
       "label": "anyway"
+    },
+    {
+      "id": "w:平行@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "平行",
+      "reading": "へいこう",
+      "gloss": "parallel; running side by side (lit. level-going)",
+      "jpAudioKey": "heikou"
+    },
+    {
+      "id": "r:parallel",
+      "kind": "referent",
+      "label": "parallel"
+    },
+    {
+      "id": "w:西@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "西",
+      "reading": "にし",
+      "gloss": "west",
+      "jpAudioKey": "nishi"
+    },
+    {
+      "id": "w:上手い@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "上手い",
+      "reading": "うまい",
+      "gloss": "skillful; good at (also written 美味い: tasty)",
+      "okurigana": "い",
+      "jpAudioKey": "umai"
+    },
+    {
+      "id": "w:見える@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "見える",
+      "reading": "みえる",
+      "gloss": "to be visible; to be seen; to seem",
+      "okurigana": "える",
+      "jpAudioKey": "mieru"
+    },
+    {
+      "id": "r:visible",
+      "kind": "referent",
+      "label": "to be visible"
+    },
+    {
+      "id": "w:その他@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "その他",
+      "reading": "そのほか",
+      "gloss": "the others; the rest; etc. (その «that» + 他 «other»)",
+      "jpAudioKey": "sonohoka"
+    },
+    {
+      "id": "w:止まる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "止まる",
+      "reading": "とまる",
+      "gloss": "to stop (of itself; intransitive)",
+      "okurigana": "まる",
+      "jpAudioKey": "tomaru"
+    },
+    {
+      "id": "w:出す@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "出す",
+      "reading": "だす",
+      "gloss": "to take out; to put out; to send",
+      "okurigana": "す",
+      "jpAudioKey": "dasu"
+    },
+    {
+      "id": "r:take-out",
+      "kind": "referent",
+      "label": "to take out"
+    },
+    {
+      "id": "w:立てる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "立てる",
+      "reading": "たてる",
+      "gloss": "to stand (something) up; to set up",
+      "okurigana": "てる",
+      "jpAudioKey": "tateru"
+    },
+    {
+      "id": "r:stand-up",
+      "kind": "referent",
+      "label": "to stand up"
+    },
+    {
+      "id": "w:分かる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "分かる",
+      "reading": "わかる",
+      "gloss": "to understand; to be clear",
+      "okurigana": "かる",
+      "jpAudioKey": "wakaru"
+    },
+    {
+      "id": "w:生む@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "生む",
+      "reading": "うむ",
+      "gloss": "to give birth; to produce",
+      "okurigana": "む",
+      "jpAudioKey": "umu"
+    },
+    {
+      "id": "r:give-birth",
+      "kind": "referent",
+      "label": "to give birth"
+    },
+    {
+      "id": "w:入れる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "入れる",
+      "reading": "いれる",
+      "gloss": "to put in; to insert",
+      "okurigana": "れる",
+      "jpAudioKey": "ireru"
+    },
+    {
+      "id": "r:insert",
+      "kind": "referent",
+      "label": "to put in"
+    },
+    {
+      "id": "w:上がる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "上がる",
+      "reading": "あがる",
+      "gloss": "to go up; to rise; to enter (a house)",
+      "okurigana": "がる",
+      "jpAudioKey": "agaru"
+    },
+    {
+      "id": "r:go-up",
+      "kind": "referent",
+      "label": "to go up"
+    },
+    {
+      "id": "w:下がる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "下がる",
+      "reading": "さがる",
+      "gloss": "to go down; to drop; to step back",
+      "okurigana": "がる",
+      "jpAudioKey": "sagaru"
+    },
+    {
+      "id": "w:兄@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "兄",
+      "reading": "あに",
+      "gloss": "(one's own) older brother",
+      "jpAudioKey": "ani"
+    },
+    {
+      "id": "w:皮@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "皮",
+      "reading": "かわ",
+      "gloss": "skin; hide; peel",
+      "jpAudioKey": "kawa"
+    },
+    {
+      "id": "w:交ぜる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "交ぜる",
+      "reading": "まぜる",
+      "gloss": "to mix (things together)",
+      "okurigana": "ぜる",
+      "jpAudioKey": "mazeru"
+    },
+    {
+      "id": "r:mix",
+      "kind": "referent",
+      "label": "to mix"
+    },
+    {
+      "id": "w:会う@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "会う",
+      "reading": "あう",
+      "gloss": "to meet",
+      "okurigana": "う",
+      "jpAudioKey": "au"
+    },
+    {
+      "id": "w:光@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "光",
+      "reading": "ひかり",
+      "gloss": "light; ray",
+      "jpAudioKey": "hikari"
+    },
+    {
+      "id": "w:月光@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "月光",
+      "reading": "げっこう",
+      "gloss": "moonlight",
+      "jpAudioKey": "gekkou"
+    },
+    {
+      "id": "r:moonlight",
+      "kind": "referent",
+      "label": "moonlight"
+    },
+    {
+      "id": "w:日光@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "日光",
+      "reading": "にっこう",
+      "gloss": "sunlight; (place) Nikkō",
+      "jpAudioKey": "nikkou"
+    },
+    {
+      "id": "r:sunlight",
+      "kind": "referent",
+      "label": "sunlight"
+    },
+    {
+      "id": "w:三日月@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "三日月",
+      "reading": "みかづき",
+      "gloss": "crescent moon (lit. third-day moon)",
+      "jpAudioKey": "mikazuki"
+    },
+    {
+      "id": "r:crescent-moon",
+      "kind": "referent",
+      "label": "crescent moon"
+    },
+    {
+      "id": "w:同じ@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "同じ",
+      "reading": "おなじ",
+      "gloss": "same",
+      "okurigana": "じ",
+      "jpAudioKey": "onaji"
+    },
+    {
+      "id": "w:〜回@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "〜回",
+      "reading": "かい",
+      "gloss": "counter for times, occurrences (e.g. 三回 «three times»)",
+      "jpAudioKey": "kai"
+    },
+    {
+      "id": "r:times-counter",
+      "kind": "referent",
+      "label": "counter for times, occurrences"
+    },
+    {
+      "id": "w:回る@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "回る",
+      "reading": "まわる",
+      "gloss": "to turn; to revolve; to go around",
+      "okurigana": "る",
+      "jpAudioKey": "mawaru"
+    },
+    {
+      "id": "r:revolve",
+      "kind": "referent",
+      "label": "to turn"
+    },
+    {
+      "id": "w:一回@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "一回",
+      "reading": "いっかい",
+      "gloss": "once; one time",
+      "jpAudioKey": "ikkai"
+    },
+    {
+      "id": "r:once",
+      "kind": "referent",
+      "label": "once"
+    },
+    {
+      "id": "w:今回@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "今回",
+      "reading": "こんかい",
+      "gloss": "this time; now",
+      "jpAudioKey": "konkai"
+    },
+    {
+      "id": "r:this-time",
+      "kind": "referent",
+      "label": "this time"
+    },
+    {
+      "id": "w:毎回@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "毎回",
+      "reading": "まいかい",
+      "gloss": "every time",
+      "jpAudioKey": "maikai"
+    },
+    {
+      "id": "r:every-time",
+      "kind": "referent",
+      "label": "every time"
+    },
+    {
+      "id": "w:多い@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "多い",
+      "reading": "おおい",
+      "gloss": "many; a lot",
+      "okurigana": "い",
+      "jpAudioKey": "ooi"
+    },
+    {
+      "id": "w:多分@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "多分",
+      "reading": "たぶん",
+      "gloss": "probably; maybe (lit. large-portion)",
+      "jpAudioKey": "tabun"
+    },
+    {
+      "id": "r:maybe",
+      "kind": "referent",
+      "label": "probably"
+    },
+    {
+      "id": "w:当たる@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "当たる",
+      "reading": "あたる",
+      "gloss": "to hit; to be right; to win (a lottery)",
+      "okurigana": "たる",
+      "jpAudioKey": "ataru"
+    },
+    {
+      "id": "w:当たり@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "当たり",
+      "reading": "あたり",
+      "gloss": "a hit; a success; a win",
+      "okurigana": "たり",
+      "jpAudioKey": "atari"
+    },
+    {
+      "id": "r:success",
+      "kind": "referent",
+      "label": "a hit"
+    },
+    {
+      "id": "w:毎月@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "毎月",
+      "reading": "まいつき",
+      "gloss": "every month (also まいげつ)",
+      "jpAudioKey": "maitsuki"
+    },
+    {
+      "id": "r:every-month",
+      "kind": "referent",
+      "label": "every month"
+    },
+    {
+      "id": "w:毎日@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "毎日",
+      "reading": "まいにち",
+      "gloss": "every day",
+      "jpAudioKey": "mainichi"
+    },
+    {
+      "id": "r:every-day",
+      "kind": "referent",
+      "label": "every day"
+    },
+    {
+      "id": "w:毎年@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "毎年",
+      "reading": "まいとし",
+      "gloss": "every year (also まいねん)",
+      "jpAudioKey": "maitoshi"
+    },
+    {
+      "id": "r:every-year",
+      "kind": "referent",
+      "label": "every year"
+    },
+    {
+      "id": "w:米@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "米",
+      "reading": "こめ",
+      "gloss": "(uncooked) rice",
+      "jpAudioKey": "kome"
+    },
+    {
+      "id": "w:羽@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "羽",
+      "reading": "はね",
+      "gloss": "feather; wing",
+      "jpAudioKey": "hane"
+    },
+    {
+      "id": "w:考える@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "考える",
+      "reading": "かんがえる",
+      "gloss": "to think (about); to consider",
+      "okurigana": "える",
+      "jpAudioKey": "kangaeru"
+    },
+    {
+      "id": "w:肉@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "肉",
+      "reading": "にく",
+      "gloss": "meat",
+      "jpAudioKey": "niku"
+    },
+    {
+      "id": "w:牛肉@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "牛肉",
+      "reading": "ぎゅうにく",
+      "gloss": "beef (lit. cow-meat)",
+      "jpAudioKey": "gyuuniku"
+    },
+    {
+      "id": "r:beef",
+      "kind": "referent",
+      "label": "beef"
+    },
+    {
+      "id": "w:豚@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "豚",
+      "reading": "ぶた",
+      "gloss": "pig",
+      "jpAudioKey": "buta"
+    },
+    {
+      "id": "w:太字@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "太字",
+      "reading": "ふとじ",
+      "gloss": "bold type (lit. fat letter)",
+      "jpAudioKey": "futoji"
+    },
+    {
+      "id": "r:bold-type",
+      "kind": "referent",
+      "label": "bold type"
+    },
+    {
+      "id": "w:皮肉@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "皮肉",
+      "reading": "ひにく",
+      "gloss": "irony; sarcasm (lit. skin-and-flesh)",
+      "jpAudioKey": "hiniku"
+    },
+    {
+      "id": "r:irony",
+      "kind": "referent",
+      "label": "irony"
+    },
+    {
+      "id": "w:自分@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "自分",
+      "reading": "じぶん",
+      "gloss": "oneself; myself",
+      "jpAudioKey": "jibun"
+    },
+    {
+      "id": "w:自立@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "自立",
+      "reading": "じりつ",
+      "gloss": "independence; self-reliance (lit. self-standing)",
+      "jpAudioKey": "jiritsu"
+    },
+    {
+      "id": "r:independence",
+      "kind": "referent",
+      "label": "independence"
+    },
+    {
+      "id": "w:色@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "色",
+      "reading": "いろ",
+      "gloss": "colour",
+      "jpAudioKey": "iro"
+    },
+    {
+      "id": "w:それ@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "それ",
+      "reading": "それ",
+      "gloss": "that; that one (near the listener)",
+      "jpAudioKey": "sore"
+    },
+    {
+      "id": "w:コンビニ@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "コンビニ",
+      "reading": "コンビニ",
+      "gloss": "convenience store (from English «convenience»)",
+      "jpAudioKey": "konbini"
+    },
+    {
+      "id": "r:convenience-store",
+      "kind": "referent",
+      "label": "convenience store"
+    },
+    {
+      "id": "w:デパート@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "デパート",
+      "reading": "デパート",
+      "gloss": "department store (from English «department»)",
+      "jpAudioKey": "depaato"
+    },
+    {
+      "id": "r:department-store",
+      "kind": "referent",
+      "label": "department store"
+    },
+    {
+      "id": "w:すみません@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "すみません",
+      "reading": "すみません",
+      "gloss": "excuse me; I'm sorry; thank you (for the trouble)",
+      "jpAudioKey": "sumimasen"
+    },
+    {
+      "id": "r:excuse-me",
+      "kind": "referent",
+      "label": "excuse me"
+    },
+    {
+      "id": "w:いいえ@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "いいえ",
+      "reading": "いいえ",
+      "gloss": "no",
+      "jpAudioKey": "iie"
+    },
+    {
+      "id": "r:no",
+      "kind": "referent",
+      "label": "no"
+    },
+    {
+      "id": "w:あなた@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "あなた",
+      "reading": "あなた",
+      "gloss": "you (often avoided; names are preferred)",
+      "jpAudioKey": "anata"
+    },
+    {
+      "id": "w:体@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "体",
+      "reading": "からだ",
+      "gloss": "body",
+      "jpAudioKey": "karada"
+    },
+    {
+      "id": "w:図@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "図",
+      "reading": "ず",
+      "gloss": "diagram; figure; drawing",
+      "jpAudioKey": "zu"
+    },
+    {
+      "id": "w:声@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "声",
+      "reading": "こえ",
+      "gloss": "voice",
+      "jpAudioKey": "koe"
+    },
+    {
+      "id": "w:角@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "角",
+      "reading": "かど",
+      "gloss": "corner (of a street, a table)",
+      "jpAudioKey": "kado"
     }
   ]
 }
