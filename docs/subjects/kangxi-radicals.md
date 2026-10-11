@@ -63,6 +63,32 @@ they're not worth the risk. `blood` (143) and `ghost` (194) *are* sourceable but
 them tasteful and neutral (a single drop / a clean medical image for blood; a classic
 illustrated ghost is fine). Nothing gory, ever.
 
+**Lessons from the first run (2026-10).** The core brief's *common traps* list came
+from this subject. The Kangxi-specific ones:
+
+- **Strokes and dim tiles:** we now make the four `stroke` rows ourselves
+  (calligraphy and typefaces), so skip them, and skip dim tiles too.
+- **Abstract rows:** one clean digit or sign is enough (a "1" for `one`). For
+  numbers, a photo of that many things (one bird, two ducks) beats more symbols.
+- **The component sense, not the modern word:** 儿 is `legs`, not "son"; 几 is a
+  `small table`, not "how many". Source the sheet's meaning.
+- **Revered referents** (`dragon`, `ghost`, `spirit`, `divination`, `sacrificial
+  wine`, `tripod`): lead with the traditional, respectful form. Dragon kites and
+  parade dragons are extras.
+- **Pun traps seen:** `second` (clock, PS2), `slash` (guitarist), `hook` (boxing),
+  `earth` (planet), `line` (metro line 1), `river` (a US river), `tooth` (smiles),
+  `even` (symmetry), `high` (prices), `pipes` (any flute).
+
+**For whoever writes the next subject sheet.** The English gloss alone invited most
+of the puns. Give each row:
+
+- a one-line **sense** in plain words (we now have one per radical in the QC notes);
+- one **example word** in the target language;
+- the **pun traps** you can foresee;
+- at most one or two **"don't confuse with"** neighbours that are genuinely
+  confusable. A long list gets skimmed.
+- a mark on **revered or sensitive** referents.
+
 ---
 
 ## Suggested starting batch (the trial ≈5)
@@ -85,7 +111,8 @@ Radicals are often a *bare noun*, which returns messy results. Two habits help:
   `"axe on white"`, `"single feather"`.
 - For an **action**, name a subject doing it: `"person running"`, `"man yawning"`,
   `"eating a meal"`.
-- For a **quality/colour**, ask for a plain carrier: `"red colour swatch"`,
+- For a **quality/colour**, ask for a plain carrier: `"red colour swatch"`, `"red object"`
+  (青 spans blue *and* green: a few swatches across that range show it best),
   `"bamboo forest"` (for the plant) vs `"green"` (for the colour) — keep them distinct.
 - For a **`stroke`**, ask for the brushwork: `"Chinese calligraphy brushstroke"`,
   `"héng calligraphy stroke"` — the stroke is the subject here, so the character *is*
@@ -133,7 +160,9 @@ word names:
 **Quality:**
 - `even` (210) — *uniform / level*, all the same height: a neat row of equal-size,
   equal-height things, or a flush level edge. It's "uniform / aligned", **not** "equal
-  weight" — so a tidy even row reads better than a balance scale.
+  weight" — so a tidy even row reads better than a balance scale. Nor is it
+  *symmetry*: a mirrored bridge or vault isn't even. Best of all: a field of grain with
+  every ear at one height (the original drawing is three ears of grain).
 
 **Strokes:**
 - `丨 丶 丿 亅` (2, 3, 4, 6) — a single clean calligraphy brushstroke of that stroke on

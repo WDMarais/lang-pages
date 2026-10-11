@@ -159,7 +159,9 @@ type). Here's what each type asks for:
 
 4. **Quality (colour / property)** — `red`, `big`, `dry`. The **property** has to be
    the obvious point, not the thing carrying it. Show it on a clear, neutral carrier
-   (a red swatch or a plainly-red single object for `red`), and where you can, pick a
+   (a plainly-red single object for `red`; a clean colour swatch is fine as one of the
+   set, especially where the language draws the colour's edges differently from
+   English, e.g. one word spanning blue and green), and where you can, pick a
    carrier that isn't itself an important referent — so the learner reads the *quality*,
    not the object. For comparative qualities (`big`, `long`) a shot that implies the
    contrast reads best.
@@ -183,6 +185,48 @@ honestly find 2 or 3 good ones, that's fine — quality beats hitting the number
 
 ---
 
+## Common traps (learned from the first run)
+
+The first full run (214 Kangxi radicals, ~3,400 images) went well, and the images the
+editor had to set aside fell into a handful of repeating patterns. None of them are
+careless mistakes; most come from reading the **English label** instead of the meaning.
+Check each image against this list before you add it.
+
+1. **English puns.** The English label is a translation, not the meaning. An image
+   that only fits because of the English word is out: `second` → a clock's second
+   hand or a PlayStation 2; `slash` → the guitarist; `hook` → a boxing punch; `earth`
+   (soil) → planet Earth; `Yellow River` → a river in Indiana. Read the sheet's
+   *sense* line and ask: would someone who speaks the language, not English, call
+   this picture by this word?
+2. **A nearby idea instead of the idea.** `even` (all the same height) drifted into
+   *symmetry*; `pipes` (bundled pipes) into any flute; `tooth` into smiling faces.
+   The referent should be the **subject** of the picture, filling the frame, not
+   something incidental in it.
+3. **A figurative sense.** Many words have a literal sense and a figurative one
+   (`high` → "expensive"). Source the literal one; a price tag doesn't show height.
+4. **Another item's picture.** Some images fit a *neighbouring* referent better: dice
+   pips (that's `dot`), a manhole cover (that's `cover`), a side-blown flute (that's
+   `flute`, not `pipes`). If your sheet lists a "don't confuse with", check it.
+5. **The wrong tone.** For revered or sacred referents (a dragon, a spirit, a ritual
+   vessel), lead with the respectful, traditional form. Festival, toy and cartoon
+   versions are welcome *extras*, not the main images. Glamour shots, likewise: an
+   extra at most, never the main image.
+6. **People as the point.** No celebrities or named people as the subject, even when
+   the photo is great; a famous face anchors to that person, not the meaning.
+7. **Five copies of one symbol.** One clean conventional symbol (a digit, a sign) is
+   enough; spend the other slots on real things.
+8. **Mnemonic names.** Study apps give some components invented names ("barb",
+   "stick"). Those are memory aids, not meanings; source the sheet's meaning.
+9. **Recording slips.** The source must be the image's *file page*, never a search
+   results page. Don't add an image someone else on the team already sent (the
+   linker greys out ones already in the collection: check before re-adding).
+
+**A bonus worth a note:** if you find a photo that echoes the character's *original
+drawing* (a swaddled baby for 子, a three-legged bronze cauldron for 鼎), say so in the
+notes. Those make the best lead images.
+
+---
+
 ## Definition of done (per referent)
 
 - About 5 image cards for the referent (a *varied set* for **broad** referents; fewer
@@ -192,7 +236,9 @@ honestly find 2 or 3 good ones, that's fine — quality beats hitting the number
 - Hand-added cards: source page URL, licence, and credit all filled in accurately.
 - Every licence allows commercial reuse and modification (e.g. PD / CC0 / CC BY / CC BY-SA).
 - The image clearly and unambiguously depicts the meaning, **judged by the referent's
-  type** (see the type menu above — object vs broad vs action vs quality vs identity).
+  type** (see the type menu above — object vs broad vs action vs quality vs identity),
+  and passes the **common traps** list (no puns on the English label, no figurative
+  sense, the referent is the subject).
 - **Abstract / not-suitable** referents: flagged as such (per your sheet's
   instruction), not forced with a misleading image.
 - **Exported** — hit **export all** (or **export a selection**) and send back the file it
