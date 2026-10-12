@@ -310,6 +310,20 @@ function licOk(l){
   return ['CC BY','CC BY-SA'].some(o=>u===o||u.startsWith(o+' '));
 }
 const PACK=__PACKJSON__;
+// A file whose bytes don't match its extension (a PNG fetched under an .svg name) is
+// served with the wrong type and fails to decode. Sniff the bytes and retry once as a
+// correctly typed blob; only a genuinely unreadable file falls through to `fail`.
+const RETYPED={};
+function sniff(b){const s=String.fromCharCode(...b.slice(0,12));
+  if(b[0]===0x89&&s.slice(1,4)==='PNG')return'image/png';
+  if(b[0]===0xFF&&b[1]===0xD8)return'image/jpeg';
+  if(s.startsWith('GIF8'))return'image/gif';
+  if(s.startsWith('RIFF')&&s.slice(8,12)==='WEBP')return'image/webp';
+  if(/^\\s*</.test(s))return'image/svg+xml';return null;}
+function retype(img,url,fail){if(img.dataset.retyped){fail();return;}img.dataset.retyped=1;
+  fetch(url).then(r=>r.arrayBuffer()).then(buf=>{const t=sniff(new Uint8Array(buf));if(!t)throw 0;
+    img.src=RETYPED[url]=URL.createObjectURL(new Blob([buf],{type:t}));}).catch(fail);}
+const shown=u=>RETYPED[u]||u;
 // Decisions are namespaced per pack, so a second pack can't inherit the first's
 // Keep/Reject calls. The original pack wrote to a bare 'qc' key — adopt it once,
 // without deleting it, so an older export stays recoverable.
@@ -415,7 +429,7 @@ function step(d){                   // j/k and arrows walk the FILTERED list
 function card(im){
   const ok=licOk(im.license);const state=dec[im.path]||'';
   const c=document.createElement('div');c.className='card'+(state==='rej'?' rej':state==='sentence'?' sent':state==='pool'?' pool':'');
-  c.innerHTML=`<div class="imgwrap"><span class="badge ${ok?'ok':'no'}">${ok?'✓ '+im.license:'✗ '+(im.license||'no license')}</span>${im.missing?'<div class="miss">FILE MISSING</div>':`<img loading="lazy" src="${im.path}" onerror="this.closest('.imgwrap').classList.add('broken');this.alt='failed: '+this.src">`}</div>
+  c.innerHTML=`<div class="imgwrap"><span class="badge ${ok?'ok':'no'}">${ok?'✓ '+im.license:'✗ '+(im.license||'no license')}</span>${im.missing?'<div class="miss">FILE MISSING</div>':`<img loading="lazy" src="${im.path}" onerror="retype(this,this.getAttribute('src'),()=>{this.closest('.imgwrap').classList.add('broken');this.alt='failed: '+this.src})">`}</div>
   <div class="body">
     <div class="title-row"><span class="title">${im.title||im.file}</span><span class="by" title="contributed by">${im.by||'—'}</span></div>
     <div class="row"><b>Credit:</b> ${im.credit||'—'}</div>
@@ -430,7 +444,7 @@ function card(im){
       <button class="${state==='rej'?'on-rej':''}" onclick="setD('${im.path}','rej')">Reject</button>
     </div>
   </div>`;
-  c.querySelector('.imgwrap').onclick=e=>{if(e.target.tagName==='IMG'){lb.querySelector('img').src=im.path;lb.style.display='flex';}};
+  c.querySelector('.imgwrap').onclick=e=>{if(e.target.tagName==='IMG'){lb.querySelector('img').src=shown(im.path);lb.style.display='flex';}};
   return c;
 }
 function setD(p,v){if(dec[p]===v)delete dec[p];else dec[p]=v;save();render();}
