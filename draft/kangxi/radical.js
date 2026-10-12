@@ -1,13 +1,12 @@
 // Draft Kangxi pages (/draft/kangxi/ and /draft/kangxi/<n>/), behind the owner login.
 // One script for both: the index renders the 214-tile grid, a numbered page renders
-// that radical — lead image, stroke animation, readings, characters it builds, and
-// the imported gallery by tier (keep / sentence / pool). Read-only for now; the
-// annotation mode layers on top of the same render.
+// that radical, deliberately sparse — stroke animation, one language's sound (中 by
+// default, 日 on the toggle), and the imported gallery by tier (keep / sentence /
+// pool); no English gloss. Read-only for now; the annotation mode layers on top.
 //
 // Data (root-absolute, so any page depth works):
 //   /draft/kangxi/gallery.json   data/kangxi-import.py output (gated)
 //   /kangxi/kangxi.json          the public 214-card deck: readings, audio keys
-//   /data/edges.json             composes edges → "characters that contain it"
 
 (() => {
 const KX = '/draft/kangxi/';
@@ -18,8 +17,6 @@ const TIER_LABEL = {
 };
 const esc = s => String(s ?? '').replace(/[&<>"']/g,
   c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-// Commons descriptions arrive as HTML; show their text only.
-const plain = s => { const d = document.createElement('div'); d.innerHTML = s || ''; return d.textContent.trim(); };
 const safeUrl = u => (/^https?:\/\//i.test(u || '') ? u : '');
 const getJSON = u => fetch(u).then(r => { if (!r.ok) { throw new Error(`${u}: ${r.status}`); } return r.json(); });
 
@@ -44,62 +41,71 @@ function renderIndex(D) {
   for (let n = 1; n <= 214; n++) {
     const r = D.byNum[n], c = D.cards[n] || {}, im = lead(r), [k, s, p] = counts(r);
     const glyph = (r && r.glyph) || c.glyph || '';
-    const meaning = (r && r.meaning) || (c.cn && c.cn.gloss) || '';
     tiles.push(`<a class="kx-tile" href="${KX}${n}/">
       <div class="kx-thumb">${im ? `<img loading="lazy" src="${KX}${esc(im.file)}" alt="">` : `<span class="kx-thumb-g">${esc(glyph)}</span>`}</div>
-      <div class="kx-cap"><span class="kx-g">${esc(glyph)}</span><span class="kx-num">${n}</span>
-        <span class="kx-mean">${esc(meaning)}</span>
-        <span class="kx-cnt" title="keep · sentence · pool">${r ? `${k}·${s}·${p}` : 'no images'}</span></div></a>`);
+      <div class="kx-cap"><span class="kx-g">${esc(glyph)}</span>
+        <span class="kx-cnt" title="touchstones · sentence · pool">${r ? `${k}·${s}·${p}` : '—'}</span><span class="kx-num">${n}</span></div></a>`);
   }
   host.innerHTML = `<div class="kx-grid">${tiles.join('')}</div>`;
 }
 
 // ── one radical ──
-function readingRow(tag, cls, v, key, bank) {
-  if (!v) { return ''; }
-  const src = key ? `${bank}${key}.mp3` : '';
-  return `<div class="kx-read ${cls}"><span class="kx-lang">${tag}</span>
-    <span class="kx-rname">${esc(v.name)}</span>${v.reading ? `<span class="kx-rr">${esc(v.reading)}</span>` : ''}
-    ${src ? `<button class="vplay kx-play" data-src="${esc(src)}" aria-label="play">▶</button>` : ''}
-    ${v.extra ? `<div class="kx-extra">${esc(v.extra)}</div>` : ''}</div>`;
+// One language's sound at a time: Chinese by default, Japanese on the toggle. The
+// choice is a per-viewer convenience, so storage failing just means Chinese again.
+const LANGS = {
+  cn: { tag: '中', key: 'cnAudioKey', bank: '/audio/cn/' },
+  jp: { tag: '日', key: 'jpAudioKey', bank: '/audio/jp/' },
+};
+const getLang = () => { try { return localStorage.getItem('kx:lang') === 'jp' ? 'jp' : 'cn'; } catch { return 'cn'; } };
+const setLang = l => { try { localStorage.setItem('kx:lang', l); } catch { /* per-viewer only */ } };
+
+function sound(c, glyph, lang) {
+  const v = c[lang], L = LANGS[lang];
+  const src = c[L.key] ? `${L.bank}${c[L.key]}.mp3` : '';
+  if (!v || !(v.reading || src)) { return '<span class="kx-rr kx-none">—</span>'; }
+  // The name only when it isn't the glyph itself (a radical form named by its parent).
+  return `${v.name && v.name !== glyph ? `<span class="kx-rname">${esc(v.name)}</span>` : ''}
+    ${v.reading ? `<span class="kx-rr">${esc(v.reading)}</span>` : ''}
+    ${src ? `<button class="vplay kx-play" data-src="${esc(src)}" aria-label="play">▶</button>` : ''}`;
 }
+
+// What each tier promises, said once above it.
+const TIER_NOTE = {
+  keep: 'The whole picture is the radical.',
+  sentence: 'The radical in a scene — a short line says where it fits.',
+  pool: 'Unsorted candidates.',
+};
 
 function tile(im, i) {
   return `<button class="kx-img" data-i="${i}" title="${esc(im.title)}">
     <img loading="lazy" src="${KX}${esc(im.file)}" alt="${esc(im.title)}"></button>`;
 }
 
-function renderRadical(D, n, contains) {
+function renderRadical(D, n) {
   const r = D.byNum[n], c = D.cards[n] || {};
   const glyph = (r && r.glyph) || c.glyph || '?';
-  const meaning = (r && r.meaning) || (c.cn && c.cn.gloss) || '';
   const images = r ? r.images : [];
-  const im = lead(r);
   document.title = `${glyph} · ${n} · Kangxi draft`;
 
   const prev = n > 1 ? n - 1 : 214, next = n < 214 ? n + 1 : 1;
   const nav = `<nav class="kx-nav">
     <a href="${KX}${prev}/" rel="prev">← ${prev}</a>
-    <a href="${KX}" class="kx-home">部首 · all 214</a>
+    <a href="${KX}" class="kx-home">部首</a>
     <a href="${KX}${next}/" rel="next">${next} →</a></nav>`;
 
+  let lang = getLang();
+  const toggle = Object.entries(LANGS).map(([k, L]) =>
+    `<button class="kx-tog" data-lang="${k}" aria-pressed="${k === lang}">${L.tag}</button>`).join('');
   const hero = `<section class="kx-hero">
-    <div class="kx-lead">${im ? `<button class="kx-img kx-lead-img" data-i="${images.indexOf(im)}">
-      <img src="${KX}${esc(im.file)}" alt="${esc(im.title)}"></button>` : `<div class="kx-nolead">${esc(glyph)}</div>`}</div>
-    <div class="kx-id">
-      <div class="kx-hw" data-char="${esc(glyph)}"></div>
-      <div class="kx-meta">No. ${n} ·<span class="kx-trad">${esc(meaning)}</span></div>
-      ${readingRow('中', 'kx-cn', c.cn, c.cnAudioKey, '/audio/cn/')}
-      ${readingRow('日', 'kx-jp', c.jp, c.jpAudioKey, '/audio/jp/')}
-      ${contains.length ? `<div class="kx-contains"><span class="kx-lang">例</span>
-        ${contains.map(g => `<a href="/glyph/#${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</div>` : ''}
-    </div></section>`;
+    <div class="kx-hw" data-char="${esc(glyph)}"></div>
+    <div class="kx-sound">${sound(c, glyph, lang)}</div>
+    <div class="kx-toggle" role="group" aria-label="language">${toggle}</div></section>`;
 
   const sections = ['keep', 'sentence', 'pool'].map(t => {
     const list = images.map((x, i) => [x, i]).filter(([x]) => x.tier === t);
     if (!list.length) { return ''; }
     const [en, zh] = TIER_LABEL[t];
-    const body = `<div class="kx-gal">${list.map(([x, i]) => tile(x, i)).join('')}</div>`;
+    const body = `<p class="kx-tnote">${TIER_NOTE[t]}</p><div class="kx-gal">${list.map(([x, i]) => tile(x, i)).join('')}</div>`;
     const head = `<span class="zh">${zh}</span> ${en} <span class="kx-n">${list.length}</span>`;
     // The pool is the least curated tier: folded by default so the page stays at-a-glance.
     return t === 'pool'
@@ -108,12 +114,18 @@ function renderRadical(D, n, contains) {
   }).join('');
 
   document.getElementById('kx').innerHTML = nav + hero
-    + (images.length ? sections : `<p class="kx-empty">No images imported for this radical yet.</p>`) + nav;
+    + (images.length ? sections : `<p class="kx-empty">No images yet.</p>`) + nav;
 
+  document.querySelectorAll('.kx-tog').forEach(b => (b.onclick = () => {
+    lang = b.dataset.lang;
+    setLang(lang);
+    document.querySelector('.kx-sound').innerHTML = sound(c, glyph, lang);
+    document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  }));
   wireLightbox(images);
   const hw = document.querySelector('.kx-hw');
   if (hw && typeof hzCreate === 'function' && c.animated) {
-    const w = hzCreate(hw, glyph, 170);
+    const w = hzCreate(hw, glyph, 200);
     const loop = () => w.animateCharacter({ onComplete: () => setTimeout(loop, 1600) });
     loop();
   } else if (hw) { hw.innerHTML = `<span class="kx-static">${esc(glyph)}</span>`; }
@@ -131,12 +143,11 @@ function wireLightbox(images) {
   let at = 0;
   const show = i => {
     at = (i + images.length) % images.length;
-    const im = images[at], src = safeUrl(im.source), note = plain(im.note);
+    // Attribution only (CC BY needs it); the source's own descriptions stay off the page.
+    const im = images[at], src = safeUrl(im.source);
     lb.querySelector('img').src = KX + im.file;
-    lb.querySelector('.lb-cap').innerHTML = `<div class="lb-title">${esc(im.title)}
-        <span class="lb-tier lb-${im.tier}">${im.tier}</span></div>
-      <div>${esc(im.credit || 'unknown author')} · ${esc(im.license)}${src ? ` · <a href="${esc(src)}" target="_blank" rel="noopener">source ↗</a>` : ''}</div>
-      ${note ? `<div class="lb-note">${esc(note.length > 280 ? note.slice(0, 280) + '…' : note)}</div>` : ''}`;
+    lb.querySelector('.lb-cap').innerHTML = `<div class="lb-credit">${esc(im.credit || 'unknown author')}
+      · ${esc(im.license)}${src ? ` · <a href="${esc(src)}" target="_blank" rel="noopener">source ↗</a>` : ''}</div>`;
     lb.classList.add('on');
   };
   document.querySelectorAll('.kx-img').forEach(b => (b.onclick = () => show(+b.dataset.i)));
@@ -149,18 +160,9 @@ function wireLightbox(images) {
   });
 }
 
-function containsOf(glyph) {
-  return getJSON('/data/edges.json').then(ed => ed.edges
-    .filter(e => e.kind === 'composes' && e.from === `g:${glyph}` && e.to.startsWith('g:'))
-    .map(e => e.to.slice(2)))
-    .catch(() => []);
-}
-
 const m = location.pathname.match(/\/(\d+)\/?$/);
 loadAll().then(D => {
-  if (!m) { renderIndex(D); return; }
-  const n = +m[1], r = D.byNum[n], c = D.cards[n] || {};
-  return containsOf((r && r.glyph) || c.glyph).then(cs => renderRadical(D, n, cs));
+  if (m) { renderRadical(D, +m[1]); } else { renderIndex(D); }
 }).catch(err => {
   document.getElementById('kx').innerHTML = `<p class="kx-empty">Could not load: ${esc(err.message)}</p>`;
 });

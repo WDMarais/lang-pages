@@ -38,7 +38,6 @@ PAGE = """<!DOCTYPE html>
 
 INDEX_HEADER = """<header class="kx-head">
   <h1>康熙部首 · 214 <span class="kx-draft">draft · private</span></h1>
-  <p>Every imported image, per radical. Lead = first touchstone; counts are keep · sentence · pool.</p>
 </header>
 """
 
