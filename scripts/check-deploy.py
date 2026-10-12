@@ -71,7 +71,8 @@ PRIVATE = ["addons/*"]
 ADDONS = ROOT / "addons"
 # Served, but only behind the owner-only login (the add-on pages, scripts/nginx.conf):
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
-GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json"]
+GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json",
+         "draft/kangxi/", "draft/kangxi/gallery.json"]
 UA = "lang-pages-check-deploy (+https://github.com/WDMarais/lang-pages)"
 
 # One keep-alive connection per worker thread, reused across the files that

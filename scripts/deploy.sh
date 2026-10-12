@@ -32,3 +32,11 @@ fi
 
 $SSH "$HOST" "cd $DEST && git pull -q --ff-only && git -C addons pull -q --ff-only"
 "${RSYNC[@]}" --stats "$ROOT/audio/" "$HOST:$DEST/audio/" | grep -E 'transferred|deleted' || true
+
+# Draft gallery images (draft/kangxi/img/): same story as the audio banks — git-ignored,
+# regenerated locally by data/kangxi-import.py, so they ship from this disk. Plain
+# --delete is safe here: the directory holds nothing but the import's output.
+if [[ -d "$ROOT/draft/kangxi/img" ]]; then
+  rsync -rtz --delete -e "$SSH" --stats "$ROOT/draft/kangxi/img/" "$HOST:$DEST/draft/kangxi/img/" \
+    | grep -E 'transferred|deleted' || true
+fi
