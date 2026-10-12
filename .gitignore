@@ -29,3 +29,7 @@ tools/preview/assets/*
 # manifest.json), shipped to the box by scripts/deploy.sh's rsync — not git.
 # Lesson-dir audio (xi-zhuang/audio/…) stays tracked: it may hold human 录音.
 /audio/*/*.mp3
+
+# draft Kangxi gallery images: regenerable from the local QC pack by data/kangxi-import.py,
+# shipped to the box by scripts/deploy.sh's rsync (like the audio banks) — not git.
+/draft/kangxi/img/
