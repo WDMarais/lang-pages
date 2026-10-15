@@ -2,10 +2,17 @@
 // One script for both: the index renders the 214-tile grid, a numbered page renders
 // that radical, deliberately sparse — stroke animation, one language's sound (中 by
 // default, 日 on the toggle), and the imported gallery by tier (keep / sentence /
-// pool). English only on asking: the E toggle. Read-only for now; the annotation mode layers on top.
+// pool). English only on asking: the E toggle.
+//
+// Edit mode (✎, or the E key) is the same page with controls: per image a tier
+// (keep / sentence / pool / drop), the lead star, a caption per language (the line
+// saying why it fits), a private note and tags. Annotations layer over the import:
+// notes.json is the committed base, this browser's edits sit on top in localStorage
+// until exported (Export → commit the file as draft/kangxi/notes.json).
 //
 // Data (root-absolute, so any page depth works):
-//   /draft/kangxi/gallery.json   data/kangxi-import.py output (gated)
+//   /draft/kangxi/gallery.json   data/kangxi-import.py output (gated; never hand-edit)
+//   /draft/kangxi/notes.json     committed annotations, keyed radical → image id
 //   /kangxi/kangxi.json          the public 214-card deck: readings, audio keys
 
 (() => {
@@ -14,34 +21,179 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g,
   c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = u => (/^https?:\/\//i.test(u || '') ? u : '');
 const getJSON = u => fetch(u).then(r => { if (!r.ok) { throw new Error(`${u}: ${r.status}`); } return r.json(); });
+// Browser storage is a convenience: unavailable just means nothing remembered.
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
+  del(k) { try { localStorage.removeItem(k); } catch { /* nothing stored */ } },
+};
+
+// ── annotations ──
+// Shape (notes.json, the localStorage layer and Export alike):
+//   {version: 1, radicals: {"85": {lead: id, note, images: {id: {tier, caption: {cn, jp, en}, note, tags}}}}}
+// The radical-level note and the per-image notes are private: shown in edit mode only.
+// Keyed by radical first: the same image (same content hash) can sit under two radicals.
+const TIERS = ['keep', 'sentence', 'pool', 'drop'];
+const TIER_KEY = { keep: 'K', sentence: 'S', pool: 'P', drop: '✕' };
+const LOCAL = 'kx:notes';
+const emptyNotes = () => ({ version: 1, radicals: {} });
+
+// Field-level overlay: a later layer's value wins, an emptied one ('' / []) included,
+// so clearing a committed caption locally clears it (prune drops the empty on export).
+function mergeNotes(...layers) {
+  const out = emptyNotes();
+  layers.forEach(src => Object.entries((src && src.radicals) || {}).forEach(([n, r]) => {
+    const o = out.radicals[n] || (out.radicals[n] = { images: {} });
+    if (r.lead !== undefined) { o.lead = r.lead; }
+    if (r.note !== undefined) { o.note = r.note; }
+    Object.entries(r.images || {}).forEach(([id, a]) => {
+      const prev = o.images[id] || {};
+      o.images[id] = { ...prev, ...a, caption: { ...prev.caption, ...a.caption } };
+    });
+  }));
+  return out;
+}
+
+// What gets exported: only what differs from the import, empties dropped, trimmed.
+function prune(notes, byNum) {
+  const out = emptyNotes();
+  Object.entries(notes.radicals).forEach(([n, r]) => {
+    const imported = {};
+    ((byNum[n] && byNum[n].images) || []).forEach(im => (imported[im.id] = im.tier));
+    const images = {};
+    Object.entries(r.images || {}).forEach(([id, a]) => {
+      const x = {};
+      if (a.tier && a.tier !== imported[id]) { x.tier = a.tier; }
+      const cap = Object.entries(a.caption || {}).filter(([, v]) => v && v.trim()).map(([k, v]) => [k, v.trim()]);
+      if (cap.length) { x.caption = Object.fromEntries(cap); }
+      if (a.note && a.note.trim()) { x.note = a.note.trim(); }
+      if (a.tags && a.tags.length) { x.tags = a.tags; }
+      if (Object.keys(x).length) { images[id] = x; }
+    });
+    const o = {};
+    if (r.lead) { o.lead = r.lead; }
+    if (r.note && r.note.trim()) { o.note = r.note.trim(); }
+    if (Object.keys(images).length) { o.images = images; }
+    if (Object.keys(o).length) { out.radicals[n] = o; }
+  });
+  return out;
+}
+
+// A radical as annotated: each image carries its effective tier + its annotation, and
+// the lead is the starred image, else the first touchstone, else the first kept image.
+function effective(r, notes) {
+  if (!r) { return null; }
+  const rn = notes.radicals[r.num] || {}, ann = rn.images || {};
+  const images = r.images.map(im => {
+    const a = ann[im.id] || {};
+    return { ...im, tier: a.tier || im.tier, ann: { caption: a.caption || {}, note: a.note || '', tags: a.tags || [] } };
+  });
+  const live = images.filter(im => im.tier !== 'drop');
+  const starred = live.find(im => im.id === rn.lead) || null;
+  const lead = starred || live.find(im => im.tier === 'keep') || live[0] || null;
+  return { ...r, images, lead, starred, note: rn.note || '' };
+}
+
+const localEdits = L => Object.values(L.radicals).reduce(
+  (k, r) => k + Object.keys(r.images || {}).length + (r.lead !== undefined) + (r.note !== undefined), 0);
 
 function loadAll() {
-  return Promise.all([getJSON(KX + 'gallery.json'), getJSON('/kangxi/kangxi.json')])
-    .then(([gal, deck]) => {
+  const notes = fetch(KX + 'notes.json').then(r => (r.ok ? r.json() : emptyNotes())).catch(emptyNotes);
+  return Promise.all([getJSON(KX + 'gallery.json'), getJSON('/kangxi/kangxi.json'), notes])
+    .then(([gal, deck, base]) => {
       const byNum = {};
       gal.radicals.forEach(r => (byNum[r.num] = r));
       const cards = {};
       deck.groups.forEach(g => g.cards.forEach(c => { if (c.kx) { cards[c.kx] = c; } }));
-      return { byNum, cards };
+      const D = { byNum, cards, base, local: store.get(LOCAL, emptyNotes()) };
+      D.notes = mergeNotes(D.base, D.local);
+      return D;
     });
 }
 
-const lead = r => (r && r.images.find(im => im.tier === 'keep')) || (r && r.images[0]) || null;
-const counts = r => ['keep', 'sentence', 'pool'].map(t => (r ? r.images.filter(im => im.tier === t).length : 0));
+// One image's annotation changed: write it to the local layer and re-derive the merge.
+function annotate(D, n, id, patch) {
+  const r = D.local.radicals[n] || (D.local.radicals[n] = { images: {} });
+  const a = (r.images || (r.images = {}))[id] || (r.images[id] = {});
+  Object.assign(a, patch, patch.caption ? { caption: { ...a.caption, ...patch.caption } } : {});
+  store.set(LOCAL, D.local);
+  D.notes = mergeNotes(D.base, D.local);
+}
+// A radical-level field (lead, note).
+function setRadical(D, n, patch) {
+  Object.assign(D.local.radicals[n] || (D.local.radicals[n] = { images: {} }), patch);
+  store.set(LOCAL, D.local);
+  D.notes = mergeNotes(D.base, D.local);
+}
+
+// ── edit mode + its toolbar (export / import / clear) ──
+const isEditing = () => store.get('kx:edit', false) === true;
+
+const editCount = D => { const k = localEdits(D.local); return `✎ editing · ${k} unexported edit${k === 1 ? '' : 's'}`; };
+
+function toolbar(D) {
+  const k = localEdits(D.local);
+  return `<div class="kx-tools"><span class="kx-tools-l">${editCount(D)}</span>
+    <button data-tool="export" title="download the merged notes → commit as draft/kangxi/notes.json">Export</button>
+    <button data-tool="import">Import</button>
+    <button data-tool="clear"${k ? '' : ' disabled'}>Clear local</button>
+    <input type="file" accept="application/json,.json" hidden></div>`;
+}
+
+function wireTools(D, host, redraw) {
+  const q = s => host.querySelector(s);
+  if (!q('.kx-tools')) { return; }
+  q('[data-tool="export"]').onclick = () => {
+    const blob = new Blob([JSON.stringify(prune(D.notes, D.byNum), null, 2) + '\n'], { type: 'application/json' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: 'kangxi-notes.json' });
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  const file = q('input[type="file"]');
+  q('[data-tool="import"]').onclick = () => file.click();
+  file.onchange = () => {
+    const f = file.files[0];
+    if (!f) { return; }
+    f.text().then(t => {
+      const j = JSON.parse(t);
+      if (!j || typeof j.radicals !== 'object') { throw new Error('no "radicals" object'); }
+      D.local = mergeNotes(D.local, j);
+      store.set(LOCAL, D.local);
+      D.notes = mergeNotes(D.base, D.local);
+      redraw();
+    }).catch(err => alert(`Import failed: ${err.message}`));
+  };
+  q('[data-tool="clear"]').onclick = () => {
+    if (!confirm('Discard this browser\'s unexported edits?')) { return; }
+    D.local = emptyNotes();
+    store.del(LOCAL);
+    D.notes = mergeNotes(D.base, D.local);
+    redraw();
+  };
+}
 
 // ── index: the 214-tile grid ──
 function renderIndex(D) {
   const host = document.getElementById('kx');
-  const tiles = [];
-  for (let n = 1; n <= 214; n++) {
-    const r = D.byNum[n], c = D.cards[n] || {}, im = lead(r), [k, s, p] = counts(r);
-    const glyph = (r && r.glyph) || c.glyph || '';
-    tiles.push(`<a class="kx-tile" href="${KX}${n}/">
-      <div class="kx-thumb">${im ? `<img loading="lazy" src="${KX}${esc(im.file)}" alt="">` : `<span class="kx-thumb-g">${esc(glyph)}</span>`}</div>
-      <div class="kx-cap"><span class="kx-g">${esc(glyph)}</span>
-        <span class="kx-cnt" title="touchstones · sentence · pool">${r ? `${k}·${s}·${p}` : '—'}</span><span class="kx-num">${n}</span></div></a>`);
-  }
-  host.innerHTML = `<div class="kx-grid">${tiles.join('')}</div>`;
+  const draw = () => {
+    const tiles = [];
+    for (let n = 1; n <= 214; n++) {
+      const r = effective(D.byNum[n], D.notes), c = D.cards[n] || {}, im = r && r.lead;
+      const [k, s, p] = ['keep', 'sentence', 'pool'].map(t => (r ? r.images.filter(x => x.tier === t).length : 0));
+      const glyph = (r && r.glyph) || c.glyph || '';
+      tiles.push(`<a class="kx-tile" href="${KX}${n}/">
+        <div class="kx-thumb">${im ? `<img loading="lazy" src="${KX}${esc(im.file)}" alt="">` : `<span class="kx-thumb-g">${esc(glyph)}</span>`}</div>
+        <div class="kx-cap"><span class="kx-g">${esc(glyph)}</span>
+          <span class="kx-cnt" title="touchstones · sentence · pool">${r ? `${k}·${s}·${p}` : '—'}</span><span class="kx-num">${n}</span></div></a>`);
+    }
+    host.innerHTML = (isEditing() ? toolbar(D) : '') + `<div class="kx-grid">${tiles.join('')}</div>`;
+    wireTools(D, host, draw);
+  };
+  draw();
+  document.addEventListener('keydown', e => {
+    if (e.target.closest('input, textarea') || e.ctrlKey || e.metaKey || e.altKey) { return; }
+    if (e.key === 'e') { store.set('kx:edit', !isEditing()); draw(); }
+  });
 }
 
 // ── one radical ──
@@ -69,6 +221,7 @@ function sound(c, glyph, lang, meaning, n) {
 }
 
 // Each tier's name and what it promises, said once above it, in the toggled language.
+// `drop` is only ever shown in edit mode.
 const TIER_TEXT = {
   keep: {
     cn: ['部首图', '整张图就是这个部首。'],
@@ -85,93 +238,182 @@ const TIER_TEXT = {
     jp: ['候補', '未整理。'],
     en: ['Pool', 'Unsorted candidates.'],
   },
+  drop: {
+    cn: ['弃用', '不在页面上显示。'],
+    jp: ['不採用', 'ページには表示しない。'],
+    en: ['Dropped', 'Hidden from the page.'],
+  },
 };
 
-function tile(im, i) {
-  return `<button class="kx-img" data-i="${i}" title="${esc(im.title)}">
-    <img loading="lazy" src="${KX}${esc(im.file)}" alt="${esc(im.title)}"></button>`;
+// ★ solid = starred lead; faint = the lead by default (first touchstone), not yet chosen.
+function tierButtons(im, R) {
+  const star = im === R.starred ? ' on' : im === R.lead ? ' auto' : '';
+  return `<button class="kx-star${star}" data-act="lead" title="lead (L)">★</button>`
+    + TIERS.map((t, i) => `<button data-act="${t}" class="${im.tier === t ? 'on' : ''}" title="${t} (${i + 1})">${TIER_KEY[t]}</button>`).join('');
+}
+
+function cell(im, k, R, S) {
+  const cap = im.ann.caption[S.lang];
+  const marks = S.edit ? `<div class="kx-bar">${tierButtons(im, R)}
+    ${im.ann.tags.length ? `<span class="kx-has" title="${esc(im.ann.tags.join(', '))}">#${im.ann.tags.length}</span>` : ''}</div>
+    <textarea class="kx-inote" data-id="${esc(im.id)}" rows="2" placeholder="注 note on this image">${esc(im.ann.note)}</textarea>` : '';
+  return `<figure class="kx-cell" data-id="${esc(im.id)}">
+    <button class="kx-img" data-k="${k}" title="${esc(im.title)}"><img loading="lazy" src="${KX}${esc(im.file)}" alt="${esc(im.title)}"></button>
+    ${marks}${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+}
+
+// The tier sections; also fills S.order, the display order the lightbox steps through.
+function gallery(R, S) {
+  S.order = [];
+  if (!R || !R.images.length) { return '<p class="kx-empty">No images yet.</p>'; }
+  return (S.edit ? TIERS : TIERS.slice(0, 3)).map(t => {
+    let list = R.images.filter(im => im.tier === t);
+    if (list.includes(R.lead)) { list = [R.lead, ...list.filter(im => im !== R.lead)]; }
+    if (!list.length) { return ''; }
+    const start = S.order.length;
+    S.order.push(...list);
+    const [name, note] = TIER_TEXT[t][S.lang];
+    const body = `<p class="kx-tnote">${note}</p>
+      <div class="kx-gal">${list.map((im, j) => cell(im, start + j, R, S)).join('')}</div>`;
+    const head = `<span class="kx-tname">${name}</span> <span class="kx-n">${list.length}</span>`;
+    // The pool is the least curated tier: folded by default so the page stays at-a-glance.
+    return t === 'pool' || t === 'drop'
+      ? `<details class="kx-tier kx-${t}"${S.open[t] ? ' open' : ''} data-tier="${t}"><summary><h2>${head}</h2></summary>${body}</details>`
+      : `<section class="kx-tier kx-${t}"><h2>${head}</h2>${body}</section>`;
+  }).join('');
 }
 
 function renderRadical(D, n) {
   const r = D.byNum[n], c = D.cards[n] || {};
   const glyph = (r && r.glyph) || c.glyph || '?';
   const meaning = (r && r.meaning) || (c.cn && c.cn.gloss) || '';
-  const images = r ? r.images : [];
   document.title = `${glyph} · ${n} · Kangxi draft`;
 
   const prev = n > 1 ? n - 1 : 214, next = n < 214 ? n + 1 : 1;
-  const nav = `<nav class="kx-nav">
+  const nav = edit => `<nav class="kx-nav">
     <a href="${KX}${prev}/" rel="prev">← ${prev}</a>
-    <a href="${KX}" class="kx-home">部首</a>
+    <span><a href="${KX}" class="kx-home">部首</a>${edit ? '<button class="kx-edit-tog" title="edit mode (E)">✎</button>' : ''}</span>
     <a href="${KX}${next}/" rel="next">${next} →</a></nav>`;
 
-  let lang = getLang();
+  const S = { lang: getLang(), edit: isEditing(), order: [], open: {}, at: null };
   const toggle = Object.entries(LANGS).map(([k, L]) =>
-    `<button class="kx-tog" data-lang="${k}" aria-pressed="${k === lang}">${L.tag}</button>`).join('');
-  const hero = `<section class="kx-hero">
+    `<button class="kx-tog" data-lang="${k}" aria-pressed="${k === S.lang}">${L.tag}</button>`).join('');
+  document.getElementById('kx').innerHTML = nav(true) + `<section class="kx-hero">
     <div class="kx-hw" data-char="${esc(glyph)}"></div>
-    <div class="kx-sound">${sound(c, glyph, lang, meaning, n)}</div>
-    <div class="kx-toggle" role="group" aria-label="language">${toggle}</div></section>`;
+    <div class="kx-sound">${sound(c, glyph, S.lang, meaning, n)}</div>
+    <div class="kx-toggle" role="group" aria-label="language">${toggle}</div></section>
+    <div id="kx-tools"></div><div id="kx-rnote"></div><div id="kx-body"></div>` + nav(false);
 
-  const sections = ['keep', 'sentence', 'pool'].map(t => {
-    const list = images.map((x, i) => [x, i]).filter(([x]) => x.tier === t);
-    if (!list.length) { return ''; }
-    const [name, note] = TIER_TEXT[t][lang];
-    const body = `<p class="kx-tnote" data-tier="${t}">${note}</p><div class="kx-gal">${list.map(([x, i]) => tile(x, i)).join('')}</div>`;
-    const head = `<span class="kx-tname" data-tier="${t}">${name}</span> <span class="kx-n">${list.length}</span>`;
-    // The pool is the least curated tier: folded by default so the page stays at-a-glance.
-    return t === 'pool'
-      ? `<details class="kx-tier"><summary><h2>${head}</h2></summary>${body}</details>`
-      : `<section class="kx-tier"><h2>${head}</h2>${body}</section>`;
-  }).join('');
+  const body = document.getElementById('kx-body'), tools = document.getElementById('kx-tools');
+  const rnote = document.getElementById('kx-rnote');
+  const lb = document.getElementById('lb');
+  let R = effective(r, D.notes);
 
-  document.getElementById('kx').innerHTML = nav + hero
-    + (images.length ? sections : `<p class="kx-empty">No images yet.</p>`) + nav;
+  // Re-render everything below the hero; the stroke animation keeps running.
+  const drawBody = () => {
+    R = effective(r, D.notes);
+    tools.innerHTML = S.edit ? toolbar(D) : '';
+    wireTools(D, tools, draw);
+    body.innerHTML = gallery(R, S);
+    body.querySelectorAll('details[data-tier]').forEach(d => (d.ontoggle = () => (S.open[d.dataset.tier] = d.open)));
+  };
+  const draw = () => {
+    document.body.classList.toggle('kx-editing', S.edit);
+    drawBody();
+    rnote.innerHTML = S.edit ? `<textarea class="kx-rnote" rows="3"
+      placeholder="注 notes on ${esc(glyph)} (radical ${n}) — private">${esc(R.note)}</textarea>` : '';
+    if (lb.classList.contains('on')) { show(S.at); }
+  };
+  // Typing in a note box: save, refresh only the edit count (the box keeps its focus).
+  const counted = () => { const l = tools.querySelector('.kx-tools-l'); if (l) { l.textContent = editCount(D); } };
+  rnote.oninput = e => { setRadical(D, n, { note: e.target.value }); counted(); };
+  body.oninput = e => {
+    if (e.target.classList.contains('kx-inote')) { annotate(D, n, e.target.dataset.id, { note: e.target.value }); counted(); }
+  };
 
-  document.querySelectorAll('.kx-tog').forEach(b => (b.onclick = () => {
-    lang = b.dataset.lang;
-    setLang(lang);
-    document.querySelector('.kx-sound').innerHTML = sound(c, glyph, lang, meaning, n);
-    document.querySelectorAll('.kx-tname').forEach(e => (e.textContent = TIER_TEXT[e.dataset.tier][lang][0]));
-    document.querySelectorAll('.kx-tnote').forEach(e => (e.textContent = TIER_TEXT[e.dataset.tier][lang][1]));
+  // An edit: tier / lead buttons on a tile or in the lightbox.
+  const act = (id, what) => {
+    if (what === 'lead') { setRadical(D, n, { lead: R.starred && R.starred.id === id ? '' : id }); } else { annotate(D, n, id, { tier: what }); }
+    draw();
+  };
+  body.onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) { return; }
+    if (b.dataset.act) { act(b.closest('.kx-cell').dataset.id, b.dataset.act); } else if (b.dataset.k) { show(S.order[+b.dataset.k].id); }
+  };
+
+  // ── lightbox: the image at full size + its attribution (+ the edit form) ──
+  const show = id => {
+    let k = S.order.findIndex(im => im.id === id);
+    if (k < 0) { k = 0; }
+    if (!S.order.length) { lb.classList.remove('on'); return; }
+    const im = S.order[k], src = safeUrl(im.source);
+    S.at = im.id;
+    lb.querySelector('img').src = KX + im.file;
+    // Attribution only (CC BY needs it); the source's own descriptions stay off the page.
+    const credit = `<div class="lb-credit">${esc(im.credit || 'unknown author')}
+      · ${esc(im.license)}${src ? ` · <a href="${esc(src)}" target="_blank" rel="noopener">source ↗</a>` : ''}</div>`;
+    const cap = im.ann.caption[S.lang];
+    const form = S.edit ? `<div class="lb-edit">
+      <div class="lb-acts">${tierButtons(im, R)}<span class="lb-pos">${k + 1} / ${S.order.length}</span></div>
+      ${Object.entries(LANGS).map(([l, L]) => `<label><span>${L.tag}</span>
+        <input data-cap="${l}" value="${esc(im.ann.caption[l] || '')}" placeholder="caption — why it fits"></label>`).join('')}
+      <label><span>注</span><textarea data-f="note" rows="2" placeholder="private note">${esc(im.ann.note)}</textarea></label>
+      <label><span>#</span><input data-f="tags" value="${esc(im.ann.tags.join(', '))}" placeholder="tags, comma-separated"></label>
+      </div>` : (cap ? `<div class="lb-caption">${esc(cap)}</div>` : '');
+    lb.querySelector('.lb-cap').innerHTML = form + credit;
+    lb.classList.add('on');
+  };
+  lb.onclick = e => {
+    const b = e.target.closest('.lb-edit button');
+    if (b) { act(S.at, b.dataset.act); return; }
+    if (!e.target.closest('a, .lb-edit')) { lb.classList.remove('on'); }
+  };
+  // Typing saves as you go, into the local layer only; the gallery redraws on change.
+  lb.oninput = e => {
+    const f = e.target;
+    if (f.dataset.cap) { annotate(D, n, S.at, { caption: { [f.dataset.cap]: f.value } }); }
+    if (f.dataset.f === 'note') { annotate(D, n, S.at, { note: f.value }); }
+    if (f.dataset.f === 'tags') { annotate(D, n, S.at, { tags: f.value.split(',').map(t => t.trim()).filter(Boolean) }); }
+  };
+  lb.onchange = drawBody;
+
+  document.querySelector('.kx-toggle').onclick = e => {
+    const b = e.target.closest('.kx-tog');
+    if (!b) { return; }
+    S.lang = b.dataset.lang;
+    setLang(S.lang);
+    document.querySelector('.kx-sound').innerHTML = sound(c, glyph, S.lang, meaning, n);
     document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-  }));
-  wireLightbox(images);
+    draw();
+  };
+  const toggleEdit = () => { S.edit = !S.edit; store.set('kx:edit', S.edit); draw(); };
+  document.querySelector('.kx-edit-tog').onclick = toggleEdit;
+
+  document.addEventListener('keydown', e => {
+    if (e.target.closest('input, textarea')) { if (e.key === 'Escape') { e.target.blur(); } return; }
+    if (e.ctrlKey || e.metaKey || e.altKey) { return; }
+    if (lb.classList.contains('on')) {
+      const k = S.order.findIndex(im => im.id === S.at), len = S.order.length;
+      if (e.key === 'Escape') { lb.classList.remove('on'); }
+      if (e.key === 'ArrowRight') { show(S.order[(k + 1) % len].id); }
+      if (e.key === 'ArrowLeft') { show(S.order[(k - 1 + len) % len].id); }
+      if (S.edit && e.key >= '1' && e.key <= '4') { act(S.at, TIERS[+e.key - 1]); }
+      if (S.edit && e.key.toLowerCase() === 'l') { act(S.at, 'lead'); }
+      return;
+    }
+    if (e.key === 'ArrowLeft') { location.href = `${KX}${prev}/`; }
+    if (e.key === 'ArrowRight') { location.href = `${KX}${next}/`; }
+    if (e.key === 'e') { toggleEdit(); }
+  });
+
+  draw();
   const hw = document.querySelector('.kx-hw');
   if (hw && typeof hzCreate === 'function' && c.animated) {
     const w = hzCreate(hw, glyph, 200);
     const loop = () => w.animateCharacter({ onComplete: () => setTimeout(loop, 1600) });
     loop();
   } else if (hw) { hw.innerHTML = `<span class="kx-static">${esc(glyph)}</span>`; }
-
-  document.addEventListener('keydown', e => {
-    if (document.getElementById('lb').classList.contains('on')) { return; }
-    if (e.key === 'ArrowLeft') { location.href = `${KX}${prev}/`; }
-    if (e.key === 'ArrowRight') { location.href = `${KX}${next}/`; }
-  });
-}
-
-// ── lightbox: the image at full size + its attribution ──
-function wireLightbox(images) {
-  const lb = document.getElementById('lb');
-  let at = 0;
-  const show = i => {
-    at = (i + images.length) % images.length;
-    // Attribution only (CC BY needs it); the source's own descriptions stay off the page.
-    const im = images[at], src = safeUrl(im.source);
-    lb.querySelector('img').src = KX + im.file;
-    lb.querySelector('.lb-cap').innerHTML = `<div class="lb-credit">${esc(im.credit || 'unknown author')}
-      · ${esc(im.license)}${src ? ` · <a href="${esc(src)}" target="_blank" rel="noopener">source ↗</a>` : ''}</div>`;
-    lb.classList.add('on');
-  };
-  document.querySelectorAll('.kx-img').forEach(b => (b.onclick = () => show(+b.dataset.i)));
-  lb.onclick = e => { if (!e.target.closest('a')) { lb.classList.remove('on'); } };
-  document.addEventListener('keydown', e => {
-    if (!lb.classList.contains('on')) { return; }
-    if (e.key === 'Escape') { lb.classList.remove('on'); }
-    if (e.key === 'ArrowRight') { show(at + 1); }
-    if (e.key === 'ArrowLeft') { show(at - 1); }
-  });
 }
 
 const m = location.pathname.match(/\/(\d+)\/?$/);
