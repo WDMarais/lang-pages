@@ -30,6 +30,8 @@ loadGraph().then(g => {
   renderIndex(g.nodes);
   window.addEventListener('resize', () => { if (selected) { drawEgoWires(); } });
   // deep-link: /graph/#生 focuses that glyph on load; back/forward + hash edits re-focus.
+  // Arriving WITH a hash is a shared link, so it opens the visitor view (no console).
+  if (location.hash.length > 1) { document.body.classList.add('visitor'); }
   window.addEventListener('hashchange', routeHash);
   routeHash();
 });

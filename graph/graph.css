@@ -2,6 +2,12 @@
    layout + colour carry meaning; text is demoted to hover/detail. */
 
 .cover-slim { padding-top: 2.4rem; padding-bottom: 2.4rem; }
+/* a deep link (/graph/#明) is a visitor's way in: hide the author console */
+.visitor-only, body.visitor .author-only { display: none; }
+body.visitor .visitor-only { display: block; }
+/* …and leads with the neighbourhood, full width; the glyph index follows */
+body.visitor .graph-cols { flex-direction: column-reverse; align-items: stretch; gap: 1.6rem; }
+body.visitor .graph-cols > .graph-right { position: static; margin: 0; }
 
 /* two-column layout is dense — let it breathe wider than the shared 860px default */
 .wrap { max-width: 1200px; }
