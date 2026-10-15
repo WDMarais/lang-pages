@@ -2,7 +2,7 @@
 // One script for both: the index renders the 214-tile grid, a numbered page renders
 // that radical, deliberately sparse — stroke animation, one language's sound (中 by
 // default, 日 on the toggle), and the imported gallery by tier (keep / sentence /
-// pool); no English gloss. Read-only for now; the annotation mode layers on top.
+// pool). English only on asking: the E toggle. Read-only for now; the annotation mode layers on top.
 //
 // Data (root-absolute, so any page depth works):
 //   /draft/kangxi/gallery.json   data/kangxi-import.py output (gated)
@@ -10,11 +10,6 @@
 
 (() => {
 const KX = '/draft/kangxi/';
-const TIER_LABEL = {
-  keep: ['Touchstones', '部首图'],
-  sentence: ['Sentence images', '例句图'],
-  pool: ['Pool', '图库'],
-};
 const esc = s => String(s ?? '').replace(/[&<>"']/g,
   c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const safeUrl = u => (/^https?:\/\//i.test(u || '') ? u : '');
@@ -50,16 +45,20 @@ function renderIndex(D) {
 }
 
 // ── one radical ──
-// One language's sound at a time: Chinese by default, Japanese on the toggle. The
-// choice is a per-viewer convenience, so storage failing just means Chinese again.
+// One language at a time: Chinese by default; Japanese, or English on asking, via the
+// toggle. The choice is a per-viewer convenience, so storage failing just means Chinese.
 const LANGS = {
   cn: { tag: '中', key: 'cnAudioKey', bank: '/audio/cn/' },
   jp: { tag: '日', key: 'jpAudioKey', bank: '/audio/jp/' },
+  en: { tag: 'E' },
 };
-const getLang = () => { try { return localStorage.getItem('kx:lang') === 'jp' ? 'jp' : 'cn'; } catch { return 'cn'; } };
+const getLang = () => { try { const l = localStorage.getItem('kx:lang'); return l in LANGS ? l : 'cn'; } catch { return 'cn'; } };
 const setLang = l => { try { localStorage.setItem('kx:lang', l); } catch { /* per-viewer only */ } };
 
-function sound(c, glyph, lang) {
+function sound(c, glyph, lang, meaning, n) {
+  if (lang === 'en') {
+    return `<span class="kx-rr">${esc(meaning || '—')}</span><span class="kx-num">Kangxi ${n}</span>`;
+  }
   const v = c[lang], L = LANGS[lang];
   const src = c[L.key] ? `${L.bank}${c[L.key]}.mp3` : '';
   if (!v || !(v.reading || src)) { return '<span class="kx-rr kx-none">—</span>'; }
@@ -69,11 +68,23 @@ function sound(c, glyph, lang) {
     ${src ? `<button class="vplay kx-play" data-src="${esc(src)}" aria-label="play">▶</button>` : ''}`;
 }
 
-// What each tier promises, said once above it.
-const TIER_NOTE = {
-  keep: 'The whole picture is the radical.',
-  sentence: 'The radical in a scene — a short line says where it fits.',
-  pool: 'Unsorted candidates.',
+// Each tier's name and what it promises, said once above it, in the toggled language.
+const TIER_TEXT = {
+  keep: {
+    cn: ['部首图', '整张图就是这个部首。'],
+    jp: ['部首図', '写真全体がこの部首。'],
+    en: ['Touchstones', 'The whole picture is the radical.'],
+  },
+  sentence: {
+    cn: ['例句图', '部首出现在场景中，一句话说明为何合适。'],
+    jp: ['例文図', '場面の中の部首。一文で理由を示す。'],
+    en: ['Sentence images', 'The radical in a scene — a short line says why it fits.'],
+  },
+  pool: {
+    cn: ['图库', '未整理。'],
+    jp: ['候補', '未整理。'],
+    en: ['Pool', 'Unsorted candidates.'],
+  },
 };
 
 function tile(im, i) {
@@ -84,6 +95,7 @@ function tile(im, i) {
 function renderRadical(D, n) {
   const r = D.byNum[n], c = D.cards[n] || {};
   const glyph = (r && r.glyph) || c.glyph || '?';
+  const meaning = (r && r.meaning) || (c.cn && c.cn.gloss) || '';
   const images = r ? r.images : [];
   document.title = `${glyph} · ${n} · Kangxi draft`;
 
@@ -98,15 +110,15 @@ function renderRadical(D, n) {
     `<button class="kx-tog" data-lang="${k}" aria-pressed="${k === lang}">${L.tag}</button>`).join('');
   const hero = `<section class="kx-hero">
     <div class="kx-hw" data-char="${esc(glyph)}"></div>
-    <div class="kx-sound">${sound(c, glyph, lang)}</div>
+    <div class="kx-sound">${sound(c, glyph, lang, meaning, n)}</div>
     <div class="kx-toggle" role="group" aria-label="language">${toggle}</div></section>`;
 
   const sections = ['keep', 'sentence', 'pool'].map(t => {
     const list = images.map((x, i) => [x, i]).filter(([x]) => x.tier === t);
     if (!list.length) { return ''; }
-    const [en, zh] = TIER_LABEL[t];
-    const body = `<p class="kx-tnote">${TIER_NOTE[t]}</p><div class="kx-gal">${list.map(([x, i]) => tile(x, i)).join('')}</div>`;
-    const head = `<span class="zh">${zh}</span> ${en} <span class="kx-n">${list.length}</span>`;
+    const [name, note] = TIER_TEXT[t][lang];
+    const body = `<p class="kx-tnote" data-tier="${t}">${note}</p><div class="kx-gal">${list.map(([x, i]) => tile(x, i)).join('')}</div>`;
+    const head = `<span class="kx-tname" data-tier="${t}">${name}</span> <span class="kx-n">${list.length}</span>`;
     // The pool is the least curated tier: folded by default so the page stays at-a-glance.
     return t === 'pool'
       ? `<details class="kx-tier"><summary><h2>${head}</h2></summary>${body}</details>`
@@ -119,7 +131,9 @@ function renderRadical(D, n) {
   document.querySelectorAll('.kx-tog').forEach(b => (b.onclick = () => {
     lang = b.dataset.lang;
     setLang(lang);
-    document.querySelector('.kx-sound').innerHTML = sound(c, glyph, lang);
+    document.querySelector('.kx-sound').innerHTML = sound(c, glyph, lang, meaning, n);
+    document.querySelectorAll('.kx-tname').forEach(e => (e.textContent = TIER_TEXT[e.dataset.tier][lang][0]));
+    document.querySelectorAll('.kx-tnote').forEach(e => (e.textContent = TIER_TEXT[e.dataset.tier][lang][1]));
     document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   }));
   wireLightbox(images);

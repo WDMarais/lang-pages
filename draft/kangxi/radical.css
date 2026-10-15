@@ -44,7 +44,7 @@
 .kx-tier h2 { font-size: 18px; font-weight: 600; color: var(--navy); margin: 0 0 12px; display: inline; }
 .kx-tier > h2 { display: block; margin-bottom: 0; }
 .kx-tier summary { cursor: pointer; margin-bottom: 12px; }
-.kx-tier .zh { font-family: 'LXGW WenKai', serif; }
+.kx-tname, .kx-tnote { font-family: 'LXGW WenKai', serif; }
 .kx-n { font-size: 13px; color: var(--muted); font-weight: 400; margin-left: 4px; }
 .kx-gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
 .kx-img { display: block; padding: 0; border: 0; background: var(--white); cursor: zoom-in; aspect-ratio: 4 / 3;
