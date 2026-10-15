@@ -8380,7 +8380,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yan2"
+      "cnAudioKey": "yan2",
+      "jpAudioKey": "gen"
     },
     {
       "id": "r:speech",
@@ -8483,7 +8484,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gu3"
+      "cnAudioKey": "gu3",
+      "jpAudioKey": "tani"
     },
     {
       "id": "r:valley",
@@ -9092,7 +9094,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "li3"
+      "cnAudioKey": "li3",
+      "jpAudioKey": "sato"
     },
     {
       "id": "g:金",
@@ -9104,7 +9107,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "jin1"
+      "cnAudioKey": "jin1",
+      "jpAudioKey": "kin"
     },
     {
       "id": "r:gold",
@@ -9314,7 +9318,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yu3"
+      "cnAudioKey": "yu3",
+      "jpAudioKey": "ame"
     },
     {
       "id": "r:rain",
@@ -9451,7 +9456,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yin1"
+      "cnAudioKey": "yin1",
+      "jpAudioKey": "oto"
     },
     {
       "id": "r:sound",
@@ -19191,6 +19197,16 @@
       "id": "r:west-exit",
       "kind": "referent",
       "label": "west exit"
+    },
+    {
+      "id": "w:更加@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "更加",
+      "reading": "gèngjiā",
+      "gloss": "even more; still more",
+      "cnAudioKey": "geng4jia1"
     }
   ]
 }
