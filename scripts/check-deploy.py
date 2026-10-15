@@ -25,11 +25,20 @@ Gentle on the box: keep-alive connections are reused (one per worker thread), so
 a full sweep opens ~JOBS connections rather than a fresh TCP+TLS handshake per
 file — the actual cost of a 1000-file check against a small instance.
 
-  python3 scripts/check-deploy.py                        # audio banks + page data
-  python3 scripts/check-deploy.py 'audio/cn/*.mp3'       # any glob (matched vs the ref's paths)
-  HOST=localhost:8765 python3 scripts/check-deploy.py    # point at the dev server
+Two modes. The default is the FAST one (seconds): a single SSH call reports the box
+checkout's HEAD, its worktree status, and a sha1 of every shipped-from-disk file
+(audio banks, draft images), compared here against REF and the local disk — then a
+small HTTP sample (gated routes, private paths, one file per top-dir+extension)
+checks what nginx actually serves, the cache invariant included. The full HTTP sweep
+(--http, ~90s) downloads every file instead; it is what a glob or a localhost HOST uses.
 
-Env: HOST (default: DOMAIN in scripts/site.conf), REF (default origin/main), JOBS (default 24).
+  python3 scripts/check-deploy.py                        # fast: SSH hashes + HTTP sample
+  python3 scripts/check-deploy.py --http                 # full sweep: download + hash everything
+  python3 scripts/check-deploy.py 'audio/cn/*.mp3'       # any glob (full sweep, matched vs the ref's paths)
+  HOST=localhost:8765 python3 scripts/check-deploy.py    # point at the dev server (full sweep)
+
+Env: HOST (default: DOMAIN in scripts/site.conf), REF (default origin/main), JOBS (default 24),
+SSH_HOST (default ubuntu@DOMAIN), KEY (default ~/.ssh/wdmarais-dev.pem).
 Exit: 0 all match (or only auth-gated paths, reported but unverifiable) · 1 drift
 found, a PRIVATE path (course data) served instead of 404'd, or a GATED route
 (the add-on pages) answering without a login · 2 no tracked file
@@ -73,6 +82,10 @@ ADDONS = ROOT / "addons"
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
 GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json",
          "draft/kangxi/", "draft/kangxi/gallery.json"]
+# Shipped by deploy.sh's rsync from this disk, not by git: the fast mode hashes these
+# on both ends. (Draft images are gated, so the HTTP sweep could never verify them.)
+DISK_GLOBS = [BANK_GLOB, "draft/kangxi/img/*"]
+DEST = "/var/www/lang-pages"
 UA = "lang-pages-check-deploy (+https://github.com/WDMarais/lang-pages)"
 
 # One keep-alive connection per worker thread, reused across the files that
@@ -206,6 +219,82 @@ def probe_gated(scheme, host, route):
     return [] if code == 401 else [f"UNGATED    /{route}  (HTTP {code}, must be 401)"]
 
 
+def disk_hashes():
+    """{path: sha1} for every shipped-from-disk file here (DISK_GLOBS)."""
+    return {f.relative_to(ROOT).as_posix(): hashlib.sha1(f.read_bytes()).hexdigest()
+            for g in DISK_GLOBS for f in sorted(ROOT.glob(g)) if f.is_file()}
+
+
+# One round trip: HEADs, then tracked-file modifications, then sha1sum of the disk-
+# shipped files. Sections split on a marker line no path can equal.
+REMOTE = f"""set -e; cd {DEST}
+git rev-parse HEAD; git -C addons rev-parse HEAD 2>/dev/null || echo none
+echo @@; git status --porcelain --untracked-files=no
+echo @@; find audio -mindepth 2 -maxdepth 2 -type f -name '*.mp3' -print0 | xargs -0 -r sha1sum
+find draft/kangxi/img -type f -print0 2>/dev/null | xargs -0 -r sha1sum"""
+
+
+def box_state(ssh_host, key):
+    """(head, addons_head, dirty_lines, {path: sha1}) as the box sees its checkout."""
+    proc = subprocess.run(["ssh", "-i", key, "-o", "BatchMode=yes", ssh_host, REMOTE],
+                          capture_output=True, text=True, timeout=120)
+    if proc.returncode != 0:
+        raise SystemExit(f"ssh to {ssh_host} failed ({proc.returncode}): {proc.stderr.strip()}")
+    heads, status, sums = proc.stdout.split("@@\n")
+    head, addons_head = heads.split()
+    files = {}
+    for line in sums.splitlines():
+        digest, _, path = line.partition("  ")
+        files[path] = digest
+    return head, addons_head, [ln for ln in status.splitlines() if ln], files
+
+
+def rev(ref, cwd=ROOT):
+    return subprocess.run(["git", "rev-parse", ref], cwd=cwd, capture_output=True,
+                          text=True, check=True).stdout.strip()
+
+
+def sample(items):
+    """One item per (top-level dir, extension): enough to see that nginx serves the
+    checkout and that each location block's cache policy holds, without the sweep."""
+    seen, out = set(), []
+    for obj, path in items:
+        top = path.split("/", 1)[0] if "/" in path else ""
+        key = (top, path.rsplit(".", 1)[-1])
+        if key not in seen:
+            seen.add(key)
+            out.append((obj, path))
+    return out
+
+
+def fast(host, ref, ssh_host, key, jobs):
+    """Box-side hashes over one SSH call, plus a small HTTP sample. Problem lines."""
+    want_head = rev(ref)
+    head, addons_head, dirty, box = box_state(ssh_host, key)
+    problems = []
+    if head != want_head:
+        problems.append(f"BEHIND     checkout at {head[:10]}, {ref} is {want_head[:10]}")
+    if (ADDONS / ".git").exists() and addons_head != (want := rev(ref, ADDONS)):
+        problems.append(f"BEHIND     addons at {addons_head[:10]}, {ref} is {want[:10]}")
+    problems += [f"DIRTY      {ln[3:]}  (modified on the box: {ln[:2].strip()})" for ln in dirty]
+    local = disk_hashes()
+    for path, digest in local.items():
+        if path not in box:
+            problems.append(f"MISSING    {path}  (not on the box)")
+        elif box[path] != digest:
+            problems.append(f"STALE      {path}  (differs from the local disk)")
+    problems += [f"EXTRA      {p}  (on the box, not on the local disk)" for p in box if p not in local]
+
+    items = expected(ref, DEFAULT_PATTERNS)
+    probes = sample(items) + private_items()
+    print(f"==> box {head[:10]} vs {ref}; {len(local)} disk-shipped files hashed;"
+          f" HTTP sample of {len(probes)} files (+{len(GATED)} gated routes) on {host}")
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        problems += [p for res in pool.map(lambda it: probe("https", host, ref, it), probes) for p in res]
+        problems += [p for res in pool.map(lambda r: probe_gated("https", host, r), GATED) for p in res]
+    return problems, len(local) + len(probes)
+
+
 def site_domain():
     """DOMAIN from scripts/site.conf — the one place the hostname lives."""
     conf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site.conf")
@@ -217,27 +306,40 @@ def site_domain():
     raise SystemExit(f"no DOMAIN in {conf}")
 
 
-def main(argv):
-    host = os.environ.get("HOST") or site_domain()
-    ref = os.environ.get("REF", "origin/main")
-    jobs = int(os.environ.get("JOBS", "24"))
-    patterns = argv or DEFAULT_PATTERNS
+def sweep(host, ref, patterns, jobs):
+    """The full HTTP sweep: download and hash every matching file. Problem lines."""
     scheme = "http" if host.startswith(("localhost", "127.0.0.1")) else "https"
-
     items = expected(ref, patterns)
     if not items:
         print(f"no tracked files match: {' '.join(patterns)}", file=sys.stderr)
-        return 2
+        sys.exit(2)
     items += private_items()
-
     print(f"==> checking {len(items)} files on {host} against {ref}"
           f" (+{len(GATED)} gated routes)")
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         problems = [p for res in pool.map(lambda it: probe(scheme, host, ref, it), items) for p in res]
         problems += [p for res in pool.map(lambda r: probe_gated(scheme, host, r), GATED) for p in res]
+    return problems, len(items)
 
-    if not problems:
-        print(f"==> ok: all {len(items)} files match {ref}, cache policy sane")
+
+def main(argv):
+    domain = site_domain()
+    host = os.environ.get("HOST") or domain
+    ref = os.environ.get("REF", "origin/main")
+    jobs = int(os.environ.get("JOBS", "24"))
+    full = "--http" in argv
+    patterns = [a for a in argv if a != "--http"]
+    local = host.startswith(("localhost", "127.0.0.1"))
+
+    if full or patterns or local:
+        problems, n = sweep(host, ref, patterns or DEFAULT_PATTERNS, jobs)
+    else:
+        problems, n = fast(host, ref, os.environ.get("SSH_HOST", f"ubuntu@{domain}"),
+                           os.environ.get("KEY", os.path.expanduser("~/.ssh/wdmarais-dev.pem")), jobs)
+
+    if not [p for p in problems if not p.startswith("PROTECTED")]:
+        print(f"==> ok: {n} files match {ref}, cache policy sane"
+              + (f" ({len(problems)} auth-gated, not verified)" if problems else ""))
         return 0
 
     for line in sorted(problems):
@@ -247,7 +349,8 @@ def main(argv):
     # mutable-asset wants the nginx config re-applied; PROTECTED is informational only
     # (auth-gated, content unverifiable) and never a failure on its own.
     protected = [p for p in problems if p.startswith("PROTECTED")]
-    drift = [p for p in problems if p.startswith("MISSING") or p.startswith("STALE")]
+    drift = [p for p in problems if p.startswith(("MISSING", "STALE", "BEHIND", "EXTRA"))]
+    dirty = [p for p in problems if p.startswith("DIRTY")]
     cache = [p for p in problems if p.startswith("IMMUTABLE")]
     exposed = [p for p in problems if p.startswith(("EXPOSED", "UNGATED"))]
     if protected:
@@ -255,13 +358,16 @@ def main(argv):
     if drift:
         print(f"==> {len(drift)} file(s) drifted -- run:")
         print("    bash scripts/deploy.sh")
+    if dirty:
+        print(f"==> {len(dirty)} tracked file(s) edited on the box -- the next --ff-only pull may"
+              f" refuse; inspect: ssh in, cd {DEST} && git diff")
     if cache:
         print(f"==> {len(cache)} mutable asset(s) served `immutable` -- the box needs:")
         print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
     if exposed:
         print(f"==> {len(exposed)} private path(s) served -- re-apply the nginx config "
               "(scripts/nginx.conf: location ^~ /addons/, /wk/, /pd/)")
-    return 1 if (drift or cache or exposed) else 0
+    return 1 if (drift or dirty or cache or exposed) else 0
 
 
 if __name__ == "__main__":
