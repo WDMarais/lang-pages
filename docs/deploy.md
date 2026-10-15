@@ -56,7 +56,8 @@ From the authoring machine, after pushing:
 
 ```bash
 bash scripts/deploy.sh              # box: pull both checkouts; then rsync audio banks up
-python3 scripts/check-deploy.py     # byte-hash + cache-policy verification
+python3 scripts/check-deploy.py     # ~20s: box HEAD + disk-file hashes over SSH, HTTP sample
+python3 scripts/check-deploy.py --http   # ~90s: download + hash every served file
 ```
 
 `deploy.sh` pulls first, then rsyncs only the `*.mp3` clips (with `--delete`, so a clip
@@ -65,8 +66,10 @@ rsync. `DRY_RUN=1` shows what the rsync would change. When `scripts/nginx.conf` 
 also run `bash scripts/apply-repo.sh` on the box — the lightweight counterpart to
 `setup.sh`: it assumes apt + clone already happened and only re-applies config (re-renders
 nginx.conf, re-runs certbot — a no-op if valid — and reloads). `check-deploy.py` is the
-gate — it confirms the served bytes match the committed bytes (the audio banks: the local
-clips) and the cache headers are what nginx.conf declares.
+gate — it confirms the box checkout is at the pushed commit with no local edits, the
+rsynced files (audio banks, draft images) hash the same as the local disk, and a sample of
+served files carries the committed bytes and the cache headers nginx.conf declares. The
+`--http` sweep is the slow, belt-and-braces version: it fetches every file over HTTPS.
 
 On a fresh authoring checkout the banks are empty: `python3 data/gen-audio.py`
 regenerates them (edge-tts, a few minutes).
