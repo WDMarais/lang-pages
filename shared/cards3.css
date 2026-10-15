@@ -193,7 +193,7 @@
 }
 .rk-card {
   display: flex; flex-direction: column; gap: 0.8rem;
-  padding: 1rem; margin-bottom: 0;
+  padding: 1rem; margin-bottom: 0; min-width: 0;
   /* skip layout/paint for offscreen tiles; pairs with the viewport-gated glyph
      animation (initHanzi) so a 214-tile deck stays smooth to scroll. */
   content-visibility: auto;
@@ -239,5 +239,7 @@ body.show-jp .rk-jp { display: block; }
 .rk-ref { height: 132px; width: auto; flex: 0 0 auto; border-radius: 8px; object-fit: cover; }
 
 @media (max-width: 760px) {
-  .rk-grid { grid-template-columns: 1fr; }
+  /* minmax(0, …): the cards' contain-intrinsic-size (500px, both axes) would
+     otherwise set the column's minimum and overflow a phone */
+  .rk-grid { grid-template-columns: minmax(0, 1fr); }
 }
