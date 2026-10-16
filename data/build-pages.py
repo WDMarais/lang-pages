@@ -5,7 +5,7 @@
         strokes/strokes.json       on_strokes
         characters/characters.json on_characters
         kangxi/kangxi.json         on_kangxi ⋈ data/kangxi.json (the 214 spine)
-        kangxi/<n>/, kangxi/<glyph>/  one page shell per radical (kangxi/radical.js renders)
+        kangxi/radical.html        the one-radical page template (/kangxi/9/, /kangxi/人/)
         addons/<name>/web/deck.json  each add-on's tagged glyphs + words, by level
 
 The card files are GENERATED (kept committed so deploy stays build-free). Which
@@ -162,7 +162,7 @@ RADICAL_SHELL = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{title}</title>
+<title>康熙部首</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="/shared/base.css">
@@ -180,18 +180,12 @@ RADICAL_SHELL = """<!DOCTYPE html>
 """
 
 
-def build_radical_shells():
-    """One page per radical: /kangxi/<n>/ and its glyph alias /kangxi/<glyph>/ (which
-    redirects to the number). Every shell is the same small page — kangxi/radical.js
-    reads the URL and renders from kangxi.json — so they change only with this template."""
-    ref = read_json(DATA / "kangxi.json")["radicals"]
-    for e in ref:
-        for name in (str(e["num"]), e["glyph"]):
-            d = ROOT / "kangxi" / name
-            d.mkdir(exist_ok=True)
-            (d / "index.html").write_text(
-                RADICAL_SHELL.format(title=f"{e['glyph']} · {e['num']} · 康熙部首"), encoding="utf-8")
-    print(f"{'kangxi/<n>/':24} {len(ref):3} radical pages (+ glyph aliases)")
+def build_radical_template():
+    """The one page behind every /kangxi/<n>/ and /kangxi/<glyph>/ route: nginx (and
+    scripts/dev-server.py locally) serve it for each, and kangxi/radical.js reads the
+    radical from the URL and renders it from kangxi.json."""
+    (ROOT / "kangxi" / "radical.html").write_text(RADICAL_SHELL, encoding="utf-8")
+    print(f"{'kangxi/radical.html':24}   1 template for the 214 radical routes")
 
 
 def build_addon_decks(syms):
@@ -246,7 +240,7 @@ def main():
         print(f"{name+'.json':24} {len(cards):3} cards")
 
     build_kangxi_page(syms)
-    build_radical_shells()
+    build_radical_template()
     build_addon_decks(syms)
 
     char_only = [g for g, sym in syms.items()

@@ -81,7 +81,12 @@ ADDONS = ROOT / "addons"
 # Served, but only behind the owner-only login (the add-on pages, scripts/nginx.conf):
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
 GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json",
-         "draft/kangxi/", "draft/kangxi/gallery.json"]
+         "draft/kangxi/", "draft/kangxi/gallery.json", "draft/kangxi/85/"]
+# Page routes nginx serves from one template (scripts/nginx.conf rewrites): each must
+# answer 200 with exactly the template's bytes. A number, a glyph, and a glyph without
+# the trailing slash — so a missing or broken rewrite shows as MISSING / STALE.
+ROUTED = {"kangxi/9/": "kangxi/radical.html", "kangxi/人/": "kangxi/radical.html",
+          "kangxi/人": "kangxi/radical.html"}
 # Shipped by deploy.sh's rsync from this disk, not by git: the fast mode hashes these
 # on both ends. (Draft images are gated, so the HTTP sweep could never verify them.)
 DISK_GLOBS = [BANK_GLOB, "draft/kangxi/img/*"]
@@ -128,6 +133,16 @@ def expected(ref, patterns):
     items = [it for it in tracked(ref) if not fnmatch.fnmatchcase(it[1], BANK)]
     return [(obj, path) for obj, path in items + bank_clips()
             if any(fnmatch.fnmatchcase(path, p) for p in patterns)]
+
+
+def routed_items(ref):
+    """(the template's objectname, route) per ROUTED entry: probe() fetches the route
+    and compares it with the template as committed in `ref`."""
+    obj = dict((path, o) for o, path in tracked(ref))
+    missing = sorted({t for t in ROUTED.values() if t not in obj})
+    if missing:
+        raise SystemExit(f"ROUTED template(s) not tracked in {ref}: {', '.join(missing)}")
+    return [(obj[template], route) for route, template in ROUTED.items()]
 
 
 def private_items():
@@ -286,7 +301,7 @@ def fast(host, ref, ssh_host, key, jobs):
     problems += [f"EXTRA      {p}  (on the box, not on the local disk)" for p in box if p not in local]
 
     items = expected(ref, DEFAULT_PATTERNS)
-    probes = sample(items) + private_items()
+    probes = sample(items) + routed_items(ref) + private_items()
     print(f"==> box {head[:10]} vs {ref}; {len(local)} disk-shipped files hashed;"
           f" HTTP sample of {len(probes)} files (+{len(GATED)} gated routes) on {host}")
     with ThreadPoolExecutor(max_workers=jobs) as pool:
@@ -313,7 +328,7 @@ def sweep(host, ref, patterns, jobs):
     if not items:
         print(f"no tracked files match: {' '.join(patterns)}", file=sys.stderr)
         sys.exit(2)
-    items += private_items()
+    items += routed_items(ref) + private_items()
     print(f"==> checking {len(items)} files on {host} against {ref}"
           f" (+{len(GATED)} gated routes)")
     with ThreadPoolExecutor(max_workers=jobs) as pool:

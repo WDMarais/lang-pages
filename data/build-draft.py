@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Write the draft Kangxi page shells: draft/kangxi/index.html + draft/kangxi/<n>/index.html.
+"""Write the draft Kangxi pages: draft/kangxi/index.html + draft/kangxi/radical.html.
 
-Every shell is the same small page; draft/kangxi/radical.js reads the number from the
-URL and renders from gallery.json + the public deck, so the shells only change when this
-template does. They live under /draft/, which nginx serves behind the owner-only login.
+Both are the same small page; draft/kangxi/radical.js renders the index, or — from the
+number in the URL — one radical, from gallery.json + the public deck. radical.html is the
+template nginx serves for every /draft/kangxi/<n>/ (scripts/dev-server.py locally). They
+live under /draft/, which nginx serves behind the owner-only login.
 
     python3 data/build-draft.py
 """
@@ -44,16 +45,11 @@ INDEX_HEADER = """<header class="kx-head">
 
 
 def main():
-    radicals = paths.read_json(paths.DATA / "kangxi.json")["radicals"]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "index.html").write_text(
         PAGE.format(title="康熙部首 · draft", header=INDEX_HEADER), encoding="utf-8")
-    for r in radicals:
-        d = OUT / str(r["num"])
-        d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(
-            PAGE.format(title=f"{r['glyph']} · {r['num']} · Kangxi draft", header=""), encoding="utf-8")
-    print(f"draft/kangxi: index + {len(radicals)} radical shells")
+    (OUT / "radical.html").write_text(PAGE.format(title="Kangxi draft", header=""), encoding="utf-8")
+    print("draft/kangxi: index.html + radical.html (the template for every /draft/kangxi/<n>/)")
 
 
 if __name__ == "__main__":
