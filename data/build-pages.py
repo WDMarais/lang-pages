@@ -5,6 +5,7 @@
         strokes/strokes.json       on_strokes
         characters/characters.json on_characters
         kangxi/kangxi.json         on_kangxi ⋈ data/kangxi.json (the 214 spine)
+        kangxi/<n>/, kangxi/<glyph>/  one page shell per radical (kangxi/radical.js renders)
         addons/<name>/web/deck.json  each add-on's tagged glyphs + words, by level
 
 The card files are GENERATED (kept committed so deploy stays build-free). Which
@@ -156,6 +157,43 @@ def build_kangxi_page(syms):
           f"{len(annex)} annex)")
 
 
+RADICAL_SHELL = """<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{title}</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/shared/radical-page.css">
+</head>
+<body class="bg-cream">
+<main class="kx-wrap"><div id="kx"></div></main>
+<div id="lb"><img alt=""><div class="lb-cap"></div></div>
+<script src="/shared/base.js"></script>
+<script src="/shared/vendor/hanzi-writer.min.js"></script>
+<script src="/shared/cards3.js"></script>
+<script src="/kangxi/radical.js"></script>
+</body>
+</html>
+"""
+
+
+def build_radical_shells():
+    """One page per radical: /kangxi/<n>/ and its glyph alias /kangxi/<glyph>/ (which
+    redirects to the number). Every shell is the same small page — kangxi/radical.js
+    reads the URL and renders from kangxi.json — so they change only with this template."""
+    ref = read_json(DATA / "kangxi.json")["radicals"]
+    for e in ref:
+        for name in (str(e["num"]), e["glyph"]):
+            d = ROOT / "kangxi" / name
+            d.mkdir(exist_ok=True)
+            (d / "index.html").write_text(
+                RADICAL_SHELL.format(title=f"{e['glyph']} · {e['num']} · 康熙部首"), encoding="utf-8")
+    print(f"{'kangxi/<n>/':24} {len(ref):3} radical pages (+ glyph aliases)")
+
+
 def build_addon_decks(syms):
     """One level-grouped deck per add-on that declares a DECK path (served only behind
     the private login — scripts/nginx.conf): every symbol the add-on tags, under the
@@ -208,6 +246,7 @@ def main():
         print(f"{name+'.json':24} {len(cards):3} cards")
 
     build_kangxi_page(syms)
+    build_radical_shells()
     build_addon_decks(syms)
 
     char_only = [g for g, sym in syms.items()

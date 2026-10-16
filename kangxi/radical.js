@@ -1,0 +1,146 @@
+// One Kangxi radical, public: /kangxi/<n>/ (and /kangxi/<glyph>/, which redirects to
+// its number). Every page is the same shell (data/build-pages.py writes them); this
+// reads the radical from the URL and renders it from the public deck alone — the
+// draft gallery stays behind the login. Same layout as the draft page
+// (shared/radical-page.css): the glyph drawing itself, one language's sound (中 by
+// default, 日 / E on the toggle), its example word, then the referent images — one
+// section per sense, and none at all while a sense has no images yet.
+//
+// Data: /kangxi/kangxi.json, the 214-card deck (readings, audio keys, referents).
+
+(() => {
+const KX = '/kangxi/';
+const esc = s => String(s ?? '').replace(/[&<>"']/g,
+  c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// The deck's image paths are relative to /kangxi/; these pages sit one level deeper.
+const deckUrl = src => new URL(src, location.origin + KX).pathname;
+
+// One language at a time; the choice is a per-viewer convenience shared with the
+// draft page, so storage failing just means Chinese.
+const LANGS = {
+  cn: { tag: '中', key: 'cnAudioKey', ex: 'cnExAudioKey', bank: '/audio/cn/' },
+  jp: { tag: '日', key: 'jpAudioKey', ex: 'jpExAudioKey', bank: '/audio/jp/' },
+  en: { tag: 'E' },
+};
+const getLang = () => { try { const l = localStorage.getItem('kx:lang'); return l in LANGS ? l : 'cn'; } catch { return 'cn'; } };
+const setLang = l => { try { localStorage.setItem('kx:lang', l); } catch { /* per-viewer only */ } };
+const playBtn = src => `<button class="vplay kx-play" data-src="${esc(src)}" aria-label="play">▶</button>`;
+
+function sound(c, lang) {
+  if (lang === 'en') {
+    return `<span class="kx-rr">${esc((c.cn && c.cn.gloss) || '—')}</span><span class="kx-num">Kangxi ${c.kx}</span>`;
+  }
+  const v = c[lang], L = LANGS[lang];
+  const src = c[L.key] ? `${L.bank}${c[L.key]}.mp3` : '';
+  if (!v || !(v.reading || src)) { return '<span class="kx-rr kx-none">—</span>'; }
+  // The name only when it isn't the glyph itself (a radical form named by its parent).
+  return `${v.name && v.name !== c.glyph ? `<span class="kx-rname">${esc(v.name)}</span>` : ''}
+    ${v.reading ? `<span class="kx-rr">${esc(v.reading)}</span>` : ''}${src ? playBtn(src) : ''}`;
+}
+
+// Under the sound: the card's one-line note and its example word, in the toggled
+// language (English shows the CN side's glosses).
+function about(c, lang) {
+  const L = LANGS[lang === 'en' ? 'cn' : lang], v = c[lang === 'en' ? 'cn' : lang] || {};
+  const ex = v.appearsIn, src = c[L.ex] ? `${L.bank}${c[L.ex]}.mp3` : '';
+  const exLine = ex ? `<div class="kx-ex"><span class="kx-exl">例</span><span class="kx-exc">${esc(ex.char)}</span>
+    ${lang === 'en' ? `<span class="kx-exg">${esc(ex.gloss)}</span>` : `<span class="kx-exr">${esc(ex.reading)}</span>${src ? playBtn(src) : ''}`}</div>` : '';
+  const extra = v.extra && lang !== 'en' ? `<p class="kx-extra">${esc(v.extra)}</p>` : '';
+  return extra + exLine;
+}
+
+// One section per sense that has images; numbered and labelled only when there are
+// several, so a single-sense radical is just its pictures. Fills `order` for the lightbox.
+function senses(c, order) {
+  const live = (c.referents || []).filter(r => (r.images || []).length);
+  const many = live.length > 1;
+  return live.map((r, i) => {
+    const cells = r.images.map(im => {
+      order.push({ ...im, label: r.label });
+      return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}" title="${esc(r.label)}">
+        <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}"></button></figure>`;
+    }).join('');
+    const head = many ? `<h2 class="kx-sense-h"><span class="kx-sense-n">${i + 1}</span>${esc(r.label)}</h2>` : '';
+    return `<section class="kx-sense">${head}<div class="kx-gal">${cells}</div></section>`;
+  }).join('');
+}
+
+function render(cards, n) {
+  const c = cards[n];
+  document.title = `${c.glyph} · ${n} · 康熙部首`;
+  const prev = n > 1 ? n - 1 : 214, next = n < 214 ? n + 1 : 1;
+  const nav = `<nav class="kx-nav"><a href="${KX}${prev}/" rel="prev">← ${prev}</a>
+    <a href="${KX}" class="kx-home">部首</a><a href="${KX}${next}/" rel="next">${next} →</a></nav>`;
+  let lang = getLang();
+  const toggle = Object.entries(LANGS).map(([k, L]) =>
+    `<button class="kx-tog" data-lang="${k}" aria-pressed="${k === lang}">${L.tag}</button>`).join('');
+  const order = [];
+  document.getElementById('kx').innerHTML = nav + `<section class="kx-hero">
+    <div class="kx-hw" data-char="${esc(c.glyph)}"></div>
+    <div class="kx-sound">${sound(c, lang)}</div>
+    <div class="kx-toggle" role="group" aria-label="language">${toggle}</div>
+    <div class="kx-about">${about(c, lang)}</div></section>
+    <div class="kx-senses">${senses(c, order)}</div>
+    <p class="kx-more"><a href="/graph/#${encodeURIComponent(c.glyph)}">${esc(c.glyph)} → 字图 graph</a>
+      · <a href="/credits/">图片来源 credits</a></p>` + nav;
+
+  document.querySelector('.kx-toggle').onclick = e => {
+    const b = e.target.closest('.kx-tog');
+    if (!b) { return; }
+    lang = b.dataset.lang;
+    setLang(lang);
+    document.querySelector('.kx-sound').innerHTML = sound(c, lang);
+    document.querySelector('.kx-about').innerHTML = about(c, lang);
+    document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  };
+
+  // Lightbox: the image at full size + its attribution (CC BY needs it).
+  const lb = document.getElementById('lb');
+  let at = 0;
+  const show = k => {
+    at = (k + order.length) % order.length;
+    const im = order[at];
+    lb.querySelector('img').src = deckUrl(im.src);
+    lb.querySelector('.lb-cap').innerHTML = `<div class="lb-credit">${esc(im.label)} · ${esc(im.credit || 'unknown author')}`
+      + `${im.license ? ` · ${esc(im.license)}` : ''} · <a href="/credits/">credits</a></div>`;
+    lb.classList.add('on');
+  };
+  document.querySelector('.kx-senses').onclick = e => {
+    const b = e.target.closest('.kx-img');
+    if (b) { show(+b.dataset.k); }
+  };
+  lb.onclick = e => { if (!e.target.closest('a')) { lb.classList.remove('on'); } };
+  document.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey) { return; }
+    if (lb.classList.contains('on')) {
+      if (e.key === 'Escape') { lb.classList.remove('on'); }
+      if (e.key === 'ArrowRight') { show(at + 1); }
+      if (e.key === 'ArrowLeft') { show(at - 1); }
+      return;
+    }
+    if (e.key === 'ArrowLeft') { location.href = `${KX}${prev}/`; }
+    if (e.key === 'ArrowRight') { location.href = `${KX}${next}/`; }
+  });
+
+  const hw = document.querySelector('.kx-hw');
+  if (typeof hzCreate === 'function' && c.animated) {
+    const w = hzCreate(hw, c.glyph, 200);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const loop = () => w.animateCharacter({ onComplete: () => setTimeout(loop, 1600) });
+      loop();
+    }
+  } else { hw.innerHTML = `<span class="kx-static">${esc(c.glyph)}</span>`; }
+}
+
+const fail = msg => { document.getElementById('kx').innerHTML = `<p class="kx-empty">${esc(msg)} · <a href="${KX}">部首</a></p>`; };
+const seg = decodeURIComponent(location.pathname.replace(/\/$/, '').split('/').pop());
+fetch(KX + 'kangxi.json').then(r => { if (!r.ok) { throw new Error(`kangxi.json: ${r.status}`); } return r.json(); })
+  .then(deck => {
+    const cards = {}, byGlyph = {};
+    deck.groups.forEach(g => g.cards.forEach(c => { if (c.kx) { cards[c.kx] = c; byGlyph[c.glyph] = c.kx; } }));
+    if (/^\d+$/.test(seg) && cards[+seg]) { render(cards, +seg); return; }
+    if (byGlyph[seg]) { location.replace(`${KX}${byGlyph[seg]}/`); return; }
+    fail(`No Kangxi radical "${seg}"`);
+  })
+  .catch(err => fail(`Could not load: ${err.message}`));
+})();

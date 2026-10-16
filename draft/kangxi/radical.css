@@ -1,6 +1,6 @@
-/* Draft Kangxi pages — on top of shared/base.css (tokens: --cream --navy --ink --muted
-   --border --red --gold --green). */
-.kx-wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px 48px; }
+/* Draft Kangxi pages — on top of shared/base.css and shared/radical-page.css (the
+   one-radical layout both the draft and the public page use). This file: the draft
+   badge, the 214-tile index, the tiers, and edit mode. */
 .kx-draft { display: inline-block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
   color: var(--red); border: 1px solid var(--red); border-radius: 3px; padding: 1px 6px; margin-left: 8px;
   vertical-align: middle; }
@@ -16,44 +16,14 @@
 .kx-cap { display: flex; align-items: baseline; gap: 8px; padding: 6px 10px 8px; }
 .kx-g { font-family: 'LXGW WenKai', serif; font-size: 26px; color: var(--navy); }
 .kx-cnt { flex: 1; font-size: 11px; color: var(--muted); }
-.kx-num { font-size: 12px; color: var(--muted); }
 
-/* radical page */
-.kx-nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; font-size: 15px; }
-.kx-nav a { color: var(--navy); text-decoration: none; padding: 4px 8px; border-radius: 4px; }
-.kx-nav a:hover { background: var(--white); }
-.kx-home { font-family: 'LXGW WenKai', serif; }
-/* hero: the glyph drawing itself, its sound, and the 中/日 switch — nothing else */
-.kx-hero { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 8px 0 4px; }
-.kx-hw { width: 200px; height: 200px; background: var(--white); border: 1px solid var(--border); border-radius: 8px; }
-.kx-static { display: flex; align-items: center; justify-content: center; height: 100%;
-  font-family: 'LXGW WenKai', serif; font-size: 140px; color: var(--navy); }
-.kx-sound { display: flex; align-items: center; gap: 12px; min-height: 40px; }
-.kx-rname { font-family: 'LXGW WenKai', serif; font-size: 28px; color: var(--ink); }
-.kx-rr { color: var(--ink); font-size: 24px; }
-.kx-play { border: 1px solid var(--border); background: var(--white); border-radius: 50%; width: 36px; height: 36px;
-  cursor: pointer; color: var(--navy); font-size: 13px; }
-.kx-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
-.kx-tog { border: 0; background: var(--white); color: var(--muted); font-family: 'LXGW WenKai', serif;
-  font-size: 15px; padding: 3px 14px; cursor: pointer; }
-.kx-tog[aria-pressed="true"] { background: var(--navy); color: var(--white); }
-.kx-tog[data-lang="jp"][aria-pressed="true"] { background: var(--red); }
-
+/* tiers */
 .kx-tier { margin-top: 32px; padding: 0; }  /* base.css pads every <section> 3rem */
-.kx-tnote { margin: 4px 0 12px; font-size: 13px; color: var(--muted); }
 .kx-tier h2 { font-size: 18px; font-weight: 600; color: var(--navy); margin: 0 0 12px; display: inline; }
 .kx-tier > h2 { display: block; margin-bottom: 0; }
 .kx-tier summary { cursor: pointer; margin-bottom: 12px; }
 .kx-tname, .kx-tnote { font-family: 'LXGW WenKai', serif; }
 .kx-n { font-size: 13px; color: var(--muted); font-weight: 400; margin-left: 4px; }
-.kx-gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
-.kx-img { display: block; padding: 0; border: 0; background: var(--white); cursor: zoom-in; aspect-ratio: 4 / 3;
-  overflow: hidden; border-radius: 6px; }
-.kx-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .2s; }
-.kx-gal .kx-img:hover img { transform: scale(1.04); }
-.kx-empty { color: var(--muted); padding: 32px 0; }
-.kx-cell { margin: 0; }
-.kx-cell figcaption { font-family: 'LXGW WenKai', serif; font-size: 14px; color: var(--ink); padding: 4px 2px 0; line-height: 1.4; }
 
 /* edit mode: the same page plus controls */
 .kx-edit-tog { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 15px; margin-left: 6px;
@@ -75,14 +45,7 @@
 .kx-has { margin-left: auto; color: var(--navy); font-size: 13px; cursor: help; }
 .kx-drop .kx-img { opacity: .45; }
 
-/* lightbox */
-#lb { position: fixed; inset: 0; background: rgba(12, 16, 28, .92); display: none; flex-direction: column;
-  align-items: center; justify-content: center; gap: 12px; padding: 16px; z-index: 50; cursor: zoom-out; }
-#lb.on { display: flex; }
-#lb img { max-width: 100%; max-height: calc(100vh - 150px); object-fit: contain; }
-.lb-cap { color: #E8E4DA; font-size: 14px; max-width: 900px; text-align: center; line-height: 1.5; }
-.lb-cap a { color: #9EC1FF; }
-.lb-caption { font-family: 'LXGW WenKai', serif; font-size: 18px; color: #fff; margin-bottom: 6px; }
+/* lightbox edit form */
 .lb-edit { display: grid; gap: 6px; width: min(640px, 92vw); margin: 0 auto 8px; text-align: left; cursor: default; }
 .lb-acts { display: flex; align-items: center; gap: 4px; }
 .lb-pos { margin-left: auto; color: #B8B4AA; font-size: 12px; }
@@ -93,7 +56,6 @@
 .kx-editing #lb img { max-height: calc(100vh - 330px); }
 
 @media (max-width: 760px) {
-  .kx-gal { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   .kx-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
 }
 .lb-acts button.on { border-color: #fff; }
