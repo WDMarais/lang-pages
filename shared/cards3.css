@@ -202,6 +202,14 @@
 /* hero: a count-aware collage of the tile's referents (the anchor). The badge
    floats over it; cells fill a 16:10 band. */
 .rk-herowrap { position: relative; }
+/* a tile opens its radical's page (/kangxi/<n>/); the № badge is the visible link */
+.rk-card[data-kx], .scard-stub[data-kx] { cursor: pointer; }
+a.sc-kx { text-decoration: none; }
+a.sc-kx:hover { color: var(--navy); border-color: var(--navy); }
+/* the "most images first" ordering, swapped in by body.rk-by-imgs (toggleSort) */
+.rk-sorted { display: none; }
+body.rk-by-imgs .rk-sorted { display: block; }
+body.rk-by-imgs #cards > .sc-group { display: none; }
 .rk-hero {
   display: grid; gap: 6px; width: 100%; aspect-ratio: 3 / 2;
   border-radius: 10px; overflow: hidden;

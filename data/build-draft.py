@@ -21,6 +21,7 @@ PAGE = """<!DOCTYPE html>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/shared/radical-page.css">
 <link rel="stylesheet" href="/draft/kangxi/radical.css">
 </head>
 <body class="bg-cream">

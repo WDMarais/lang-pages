@@ -79,7 +79,7 @@ const TAG_LABEL = { stroke: '笔画', comp: '部件', char: '字' };
 // /kangxi/ page is a complete, honest 214-deck with the gaps visible.
 function renderStub(c) {
   return html`
-    <div class="scard scard-stub" title="Kangxi ${c.kx} · ${c.meaning}">
+    <div class="scard scard-stub" data-kx="${c.kx}" title="Kangxi ${c.kx} · ${c.meaning}">
       <span class="sc-kx">${c.kx}</span>
       <svg class="sc-hero sc-stub-glyph" viewBox="0 0 100 100" aria-hidden="true">
         <text class="sc-gtext" x="50" y="50">${c.glyph}</text>
@@ -264,7 +264,9 @@ function refCollage(referents) {
 // images get added. The full gallery rides a hidden detail block for Phase 2.
 function renderKangxiCard(c) {
   if (c.stub) { return renderStub(c); }
-  const kx = c.kx ? html`<span class="sc-kx">${c.kx}</span>` : '';
+  // № links to the radical's own page (/kangxi/<n>/); the whole tile does too (kxOpen).
+  const kx = c.kx ? html`<a class="sc-kx" href="/kangxi/${c.kx}/">${c.kx}</a>` : '';
+  const at = c.kx ? html` data-kx="${c.kx}"` : '';
   const readings = html`
         <div class="rk-readings">
           ${readingLine('rk-cn', c.cn, cnSrc(c, false))}
@@ -273,7 +275,7 @@ function renderKangxiCard(c) {
   const collage = refCollage(c.referents);
   if (!collage) {
     return html`
-    <div class="scard rk-card rk-card-glyph">
+    <div class="scard rk-card rk-card-glyph"${at}>
       <div class="rk-herowrap">${kx}
         <div class="rk-hero rk-hero-glyph"><div class="rk-heroglyph">${diagram(c)}</div></div>
       </div>
@@ -283,7 +285,7 @@ function renderKangxiCard(c) {
   const imgs = refImages(c.referents).map(im =>
     html`<img class="rk-ref" src="${im.src}" alt="${im.label}" title="${refTitle(im)}">`);
   return html`
-    <div class="scard rk-card">
+    <div class="scard rk-card"${at}>
       <div class="rk-herowrap">${kx}${collage}</div>
       <div class="rk-cap">
         <div class="rk-capglyph">${diagram(c)}</div>
@@ -298,6 +300,33 @@ function toggleLang() {
   document.body.classList.toggle('show-jp');
   const b = document.getElementById('langBtn');
   if (b) { b.textContent = document.body.classList.contains('show-jp') ? '中文' : '日本語'; }
+}
+
+// A tile's image count: every referent's images (the sort key for "most images first").
+const imgCount = c => (c.referents || []).reduce((k, r) => k + (r.images || []).length, 0);
+
+// /kangxi/ second ordering: the 214 radicals as one grid, most images first, ties in
+// Kangxi order. Rendered once beside the stroke-count groups and swapped by a body
+// class (toggleSort), so the stroke animations' viewport gating keeps working.
+function renderByImages(groups) {
+  const cards = groups.flatMap(g => g.cards).filter(c => c.kx)
+    .sort((a, b) => imgCount(b) - imgCount(a) || a.kx - b.kx);
+  const g = { title: '按图片数', sub: 'most images first', cards };
+  return html`<div class="rk-sorted">${raw(renderGroup(g))}</div>`;
+}
+const SORT_KEY = 'kx:sort';
+function toggleSort(force) {
+  const on = document.body.classList.toggle('rk-by-imgs', force);
+  try { localStorage.setItem(SORT_KEY, on ? 'imgs' : ''); } catch { /* per-viewer only */ }
+  const b = document.getElementById('sortBtn');
+  if (b) { b.textContent = on ? '按笔画' : '按图片'; }
+}
+
+// A click anywhere on a radical tile opens its page — except on its own controls.
+function kxOpen(e) {
+  if (e.target.closest('a, button')) { return; }
+  const t = e.target.closest('[data-kx]');
+  if (t) { location.href = `/kangxi/${t.dataset.kx}/`; }
 }
 
 function renderGroup(g) {
@@ -389,5 +418,15 @@ if (host) {
   if (LAYOUT === 'radical') { host.classList.add('rk-host'); }  // break the tile grid out wider
   fetch(host.dataset.src)
     .then(r => r.json())
-    .then(d => { host.innerHTML = d.groups.map(renderGroup).join(''); initHanzi(); });
+    .then(d => {
+      host.innerHTML = d.groups.map(renderGroup).join('')
+        + (LAYOUT === 'radical' ? renderByImages(d.groups) : '');
+      if (LAYOUT === 'radical') {
+        host.addEventListener('click', kxOpen);
+        let saved = '';
+        try { saved = localStorage.getItem(SORT_KEY) || ''; } catch { /* per-viewer only */ }
+        toggleSort(saved === 'imgs');
+      }
+      initHanzi();
+    });
 }
