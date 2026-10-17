@@ -799,6 +799,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:乍",
+      "to": "r:suddenly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:乍",
+      "to": "g:作",
+      "kind": "composes"
+    },
+    {
       "from": "g:乙",
       "to": "r:second",
       "kind": "denotes"
@@ -983,6 +993,16 @@
       "from": "g:内",
       "to": "r:inside",
       "kind": "denotes"
+    },
+    {
+      "from": "g:冋",
+      "to": "r:enclosing",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:冋",
+      "to": "g:高",
+      "kind": "composes"
     },
     {
       "from": "g:冖",
@@ -3963,6 +3983,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:𠂉",
+      "to": "g:乍",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丨",
+      "to": "g:乍",
+      "kind": "composes"
+    },
+    {
+      "from": "g:二",
+      "to": "g:乍",
+      "kind": "composes"
+    },
+    {
       "from": "g:㇆",
       "to": "g:也",
       "kind": "composes"
@@ -4148,11 +4183,6 @@
       "kind": "composes"
     },
     {
-      "from": "g:乍",
-      "to": "g:作",
-      "kind": "composes"
-    },
-    {
       "from": "g:亻",
       "to": "g:你",
       "kind": "composes"
@@ -4245,6 +4275,16 @@
     {
       "from": "g:人",
       "to": "g:内",
+      "kind": "composes"
+    },
+    {
+      "from": "g:冂",
+      "to": "g:冋",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "g:冋",
       "kind": "composes"
     },
     {
@@ -7533,11 +7573,6 @@
     },
     {
       "from": "g:口",
-      "to": "g:高",
-      "kind": "composes"
-    },
-    {
-      "from": "g:冋",
       "to": "g:高",
       "kind": "composes"
     },
@@ -16359,6 +16394,36 @@
     {
       "from": "w:更加@cn",
       "to": "r:more",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:人",
+      "to": "w:人物@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:物",
+      "to": "w:人物@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:人物@cn",
+      "to": "r:personage",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:动",
+      "to": "w:动物@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:物",
+      "to": "w:动物@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:动物@cn",
+      "to": "r:animal",
       "kind": "denotes"
     },
     {

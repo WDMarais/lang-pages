@@ -1298,6 +1298,26 @@
           }
         },
         {
+          "glyph": "乍",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zha4",
+          "cnExAudioKey": "zuo4",
+          "jpAudioKey": "saku",
+          "jpExAudioKey": "saku",
+          "cn": {
+            "name": "乍", "reading": "zhà", "gloss": "suddenly; at first",
+            "extra": "作、昨、怎 的声旁 · 乍看（zhàkàn）",
+            "appearsIn": { "char": "作", "reading": "zuò", "gloss": "to make; to do" }
+          },
+          "jp": {
+            "name": "乍", "reading": "サク", "gloss": "suddenly; while",
+            "extra": "漢字「乍」(サ・サク · ながら) · 作(サク)・昨(サク) の音符",
+            "appearsIn": { "char": "作", "reading": "サク", "gloss": "to make" }
+          }
+        },
+        {
           "glyph": "也",
           "tag": "char",
           "image": "",
@@ -4744,12 +4764,14 @@
           "image": "",
           "animated": true,
           "cnAudioKey": "zou3",
+          "jpAudioKey": "sou",
           "cn": {
             "name": "走", "reading": "zǒu", "gloss": "run",
             "extra": "康熙部首 156"
           },
           "jp": {
-            "name": "走", "reading": "", "gloss": "run"
+            "name": "走", "reading": "ソウ", "gloss": "run",
+            "extra": "漢字「走」(ソウ · はし.る) · 走る(はしる)、走行(そうこう)"
           }
         },
         {
