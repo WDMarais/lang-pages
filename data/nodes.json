@@ -3031,6 +3031,24 @@
       "label": "冂 enclosing 口"
     },
     {
+      "id": "g:再",
+      "kind": "glyph",
+      "glyph": "再",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zai4",
+      "jpAudioKey": "sai"
+    },
+    {
+      "id": "r:again",
+      "kind": "referent",
+      "label": "again"
+    },
+    {
       "id": "g:冖",
       "kind": "glyph",
       "glyph": "冖",
@@ -3564,11 +3582,6 @@
       "jpAudioKey": "mata"
     },
     {
-      "id": "r:again",
-      "kind": "referent",
-      "label": "again"
-    },
-    {
       "id": "g:及",
       "kind": "glyph",
       "glyph": "及",
@@ -4056,6 +4069,31 @@
       "label": "land"
     },
     {
+      "id": "g:场",
+      "kind": "glyph",
+      "glyph": "场",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chang3",
+      "jpAudioKey": "jou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "場"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:place",
+      "kind": "referent",
+      "label": "place"
+    },
+    {
       "id": "g:士",
       "kind": "glyph",
       "glyph": "士",
@@ -4133,11 +4171,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "r:place",
-      "kind": "referent",
-      "label": "place"
     },
     {
       "id": "g:夊",
@@ -5232,6 +5265,24 @@
         "animated": true,
         "image": ""
       }
+    },
+    {
+      "id": "g:必",
+      "kind": "glyph",
+      "glyph": "必",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bi4",
+      "jpAudioKey": "hitsu"
+    },
+    {
+      "id": "r:must",
+      "kind": "referent",
+      "label": "must"
     },
     {
       "id": "g:想",
@@ -8109,7 +8160,7 @@
     {
       "id": "r:oppose",
       "kind": "referent",
-      "label": "oppose"
+      "label": "to oppose"
     },
     {
       "id": "g:舟",
@@ -9850,7 +9901,15 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ma3"
+      "cnAudioKey": "ma3",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "马"
+          }
+        ]
+      }
     },
     {
       "id": "r:horse",
@@ -10937,6 +10996,25 @@
       "id": "r:horizontal-then-left-falling",
       "kind": "referent",
       "label": "horizontal-then-left-falling"
+    },
+    {
+      "id": "g:㇋",
+      "kind": "glyph",
+      "glyph": "㇋",
+      "tier": "stroke",
+      "source": "strokes",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hengzhezhezhegou",
+      "cnExAudioKey": "chang3",
+      "jpAudioKey": "ousetsusetsusetsukou"
+    },
+    {
+      "id": "r:horizontal-fold-fold-fold-hook",
+      "kind": "referent",
+      "label": "horizontal-fold-fold-fold hook"
     },
     {
       "id": "g:旦",
@@ -19734,6 +19812,141 @@
       "id": "r:regarding",
       "kind": "referent",
       "label": "regarding"
+    },
+    {
+      "id": "w:过分@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "过分",
+      "reading": "guòfèn",
+      "gloss": "going too far; excessive; uncalled-for",
+      "cnAudioKey": "guo4fen4"
+    },
+    {
+      "id": "r:going-too-far",
+      "kind": "referent",
+      "label": "going too far"
+    },
+    {
+      "id": "w:我们@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "我们",
+      "reading": "wǒmen",
+      "gloss": "we; us",
+      "cnAudioKey": "wo3men5"
+    },
+    {
+      "id": "r:we",
+      "kind": "referent",
+      "label": "we"
+    },
+    {
+      "id": "w:不要@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不要",
+      "reading": "búyào",
+      "gloss": "don't (do something); do not want",
+      "cnAudioKey": "bu2yao4"
+    },
+    {
+      "id": "w:成为@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "成为",
+      "reading": "chéngwéi",
+      "gloss": "to become",
+      "cnAudioKey": "cheng2wei2"
+    },
+    {
+      "id": "w:过去@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "过去",
+      "reading": "guòqù",
+      "gloss": "the past; to go over (there)",
+      "cnAudioKey": "guo4qu4"
+    },
+    {
+      "id": "r:past",
+      "kind": "referent",
+      "label": "the past"
+    },
+    {
+      "id": "w:反对@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "反对",
+      "reading": "fǎnduì",
+      "gloss": "to oppose; to object to",
+      "cnAudioKey": "fan3dui4"
+    },
+    {
+      "id": "w:将军@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "将军",
+      "reading": "jiāngjūn",
+      "gloss": "general (military rank)",
+      "cnAudioKey": "jiang1jun1"
+    },
+    {
+      "id": "w:经过@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "经过",
+      "reading": "jīngguò",
+      "gloss": "to pass through; via; process (of events)",
+      "cnAudioKey": "jing1guo4"
+    },
+    {
+      "id": "w:变成@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "变成",
+      "reading": "biànchéng",
+      "gloss": "to turn into; to become (change into)",
+      "cnAudioKey": "bian4cheng2"
+    },
+    {
+      "id": "r:turn-into",
+      "kind": "referent",
+      "label": "to turn into"
+    },
+    {
+      "id": "w:特工@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "特工",
+      "reading": "tègōng",
+      "gloss": "secret agent; secret service",
+      "cnAudioKey": "te4gong1"
+    },
+    {
+      "id": "r:secret-agent",
+      "kind": "referent",
+      "label": "secret agent"
+    },
+    {
+      "id": "w:国家@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "国家",
+      "reading": "guójiā",
+      "gloss": "country; nation; state",
+      "cnAudioKey": "guo2jia1"
     }
   ]
 }

@@ -5657,6 +5657,46 @@
       }
     },
     {
+      "id": "b:再@cn",
+      "glyph_id": "g:再",
+      "lang": "cn",
+      "name": "再",
+      "readings": [
+        "zài"
+      ],
+      "gloss": "again; once more",
+      "extra": "再见、再说、一再、不再 · 一 + 冂 + 土"
+    },
+    {
+      "id": "b:再@jp",
+      "glyph_id": "g:再",
+      "lang": "jp",
+      "name": "再",
+      "readings": [
+        "サイ"
+      ],
+      "gloss": "again; re-",
+      "extra": "漢字「再」(サイ・サ · ふたた.び) · 再び(ふたたび)、再来年(さらいねん)、再会(さいかい)",
+      "yomi": {
+        "on": [
+          "サイ",
+          "サ"
+        ],
+        "kun": [
+          "ふたた.び"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sai",
+          "sa"
+        ],
+        "kun": [
+          "futatabi"
+        ]
+      }
+    },
+    {
       "id": "b:冖@cn",
       "glyph_id": "g:冖",
       "lang": "cn",
@@ -7636,6 +7676,50 @@
           "ji"
         ],
         "kun": []
+      }
+    },
+    {
+      "id": "b:场@cn",
+      "glyph_id": "g:场",
+      "lang": "cn",
+      "name": "场",
+      "readings": [
+        "chǎng"
+      ],
+      "gloss": "place; venue; field (measure word for events)",
+      "extra": "市场、机场、广场、一场比赛 · 土 + 𠃓（㇋ 丿 丿）"
+    },
+    {
+      "id": "b:场@jp",
+      "glyph_id": "g:场",
+      "lang": "jp",
+      "name": "場",
+      "readings": [
+        "ジョウ"
+      ],
+      "gloss": "place; field",
+      "extra": "漢字「場」(ジョウ · ば) · 場所(ばしょ)、会場(かいじょう)、市場(いちば) · 中文簡体作「场」",
+      "yomi": {
+        "on": [
+          "ジョウ",
+          "チョウ"
+        ],
+        "kun": [
+          "ば"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "jou",
+          "chou"
+        ],
+        "kun": [
+          "ba"
+        ]
+      },
+      "form": {
+        "glyph": "場",
+        "animated": false
       }
     },
     {
@@ -9785,6 +9869,44 @@
       "readings": [],
       "gloss": "heart (radical form)",
       "extra": "りっしんべん · 心(61)の偏形 · 性・情・快 の左"
+    },
+    {
+      "id": "b:必@cn",
+      "glyph_id": "g:必",
+      "lang": "cn",
+      "name": "必",
+      "readings": [
+        "bì"
+      ],
+      "gloss": "must; surely; certainly",
+      "extra": "必须、必要、不必、何必 · 心 + 丿"
+    },
+    {
+      "id": "b:必@jp",
+      "glyph_id": "g:必",
+      "lang": "jp",
+      "name": "必",
+      "readings": [
+        "ヒツ"
+      ],
+      "gloss": "certain; inevitable",
+      "extra": "漢字「必」(ヒツ · かなら.ず) · 必ず(かならず)、必要(ひつよう)",
+      "yomi": {
+        "on": [
+          "ヒツ"
+        ],
+        "kun": [
+          "かなら.ず"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "hitsu"
+        ],
+        "kun": [
+          "kanarazu"
+        ]
+      }
     },
     {
       "id": "b:想@cn",
@@ -19916,6 +20038,33 @@
         "reading": "みず",
         "gloss": "water"
       }
+    },
+    {
+      "id": "b:㇋@cn",
+      "glyph_id": "g:㇋",
+      "lang": "cn",
+      "name": "横折折折钩",
+      "readings": [
+        "héngzhézhézhégōu"
+      ],
+      "gloss": "horizontal-fold-fold-fold hook",
+      "extra": "先横、折而下、再折横、又折而下行、末端向左出钩 · Unicode 注为「乃」的第二笔 · 简体 场、汤、扬、杨 的右部 𠃓 以此笔起 · 勿与 ㇌ 横撇弯钩（阝）混淆",
+      "appearsIn": {
+        "glyph": "场",
+        "reading": "chǎng",
+        "gloss": "field; place; venue"
+      }
+    },
+    {
+      "id": "b:㇋@jp",
+      "glyph_id": "g:㇋",
+      "lang": "jp",
+      "name": "横折折折鉤",
+      "readings": [
+        "おうせつせつせつこう"
+      ],
+      "gloss": "horizontal-fold-fold-fold hook",
+      "extra": "横から三度折れて下り、末尾で左へはねる一画 (「乃」の第二画) · ㇌ (阝) とは別の画"
     }
   ]
 }
