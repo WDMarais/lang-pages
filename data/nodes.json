@@ -2226,6 +2226,26 @@
       "frontier": true
     },
     {
+      "id": "g:乍",
+      "kind": "glyph",
+      "glyph": "乍",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zha4",
+      "cnExAudioKey": "zuo4",
+      "jpAudioKey": "saku",
+      "jpExAudioKey": "saku"
+    },
+    {
+      "id": "r:suddenly",
+      "kind": "referent",
+      "label": "suddenly"
+    },
+    {
       "id": "g:乙",
       "kind": "glyph",
       "glyph": "乙",
@@ -2961,6 +2981,24 @@
       "id": "r:inside",
       "kind": "referent",
       "label": "inside"
+    },
+    {
+      "id": "g:冋",
+      "kind": "glyph",
+      "glyph": "冋",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnExAudioKey": "gao1",
+      "jpExAudioKey": "takai"
+    },
+    {
+      "id": "r:enclosing",
+      "kind": "referent",
+      "label": "冂 enclosing 口"
     },
     {
       "id": "g:冖",
@@ -8793,7 +8831,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zou3"
+      "cnAudioKey": "zou3",
+      "jpAudioKey": "sou"
     },
     {
       "id": "r:run",
@@ -10833,13 +10872,6 @@
       "frontier": true
     },
     {
-      "id": "g:乍",
-      "kind": "glyph",
-      "glyph": "乍",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:吏",
       "kind": "glyph",
       "glyph": "吏",
@@ -10983,13 +11015,6 @@
       "id": "g:冎",
       "kind": "glyph",
       "glyph": "冎",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:冋",
-      "kind": "glyph",
-      "glyph": "冋",
       "tier": null,
       "frontier": true
     },
@@ -19407,6 +19432,36 @@
       "reading": "gèngjiā",
       "gloss": "even more; still more",
       "cnAudioKey": "geng4jia1"
+    },
+    {
+      "id": "w:人物@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "人物",
+      "reading": "rénwù",
+      "gloss": "person; figure; character (in a story)",
+      "cnAudioKey": "ren2wu4"
+    },
+    {
+      "id": "r:personage",
+      "kind": "referent",
+      "label": "person"
+    },
+    {
+      "id": "w:动物@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "动物",
+      "reading": "dòngwù",
+      "gloss": "animal",
+      "cnAudioKey": "dong4wu4"
+    },
+    {
+      "id": "r:animal",
+      "kind": "referent",
+      "label": "animal"
     }
   ]
 }

@@ -4098,6 +4098,58 @@
       }
     },
     {
+      "id": "b:乍@cn",
+      "glyph_id": "g:乍",
+      "lang": "cn",
+      "name": "乍",
+      "readings": [
+        "zhà"
+      ],
+      "gloss": "suddenly; at first",
+      "extra": "作、昨、怎 的声旁 · 乍看（zhàkàn）",
+      "appearsIn": {
+        "glyph": "作",
+        "reading": "zuò",
+        "gloss": "to make; to do"
+      }
+    },
+    {
+      "id": "b:乍@jp",
+      "glyph_id": "g:乍",
+      "lang": "jp",
+      "name": "乍",
+      "readings": [
+        "サク"
+      ],
+      "gloss": "suddenly; while",
+      "extra": "漢字「乍」(サ・サク · ながら) · 作(サク)・昨(サク) の音符",
+      "appearsIn": {
+        "glyph": "作",
+        "reading": "サク",
+        "gloss": "to make"
+      },
+      "yomi": {
+        "on": [
+          "サ",
+          "サク"
+        ],
+        "kun": [
+          "-なが.ら",
+          "たちま.ち"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sa",
+          "saku"
+        ],
+        "kun": [
+          "nagara",
+          "tachimachi"
+        ]
+      }
+    },
+    {
       "id": "b:乙@cn",
       "glyph_id": "g:乙",
       "lang": "cn",
@@ -5494,6 +5546,34 @@
         "kun": [
           "uchi"
         ]
+      }
+    },
+    {
+      "id": "b:冋@cn",
+      "glyph_id": "g:冋",
+      "lang": "cn",
+      "name": "冋",
+      "readings": [],
+      "gloss": "冂 enclosing 口 (component)",
+      "extra": "冂 + 口 · 高 的中部",
+      "appearsIn": {
+        "glyph": "高",
+        "reading": "gāo",
+        "gloss": "tall; high"
+      }
+    },
+    {
+      "id": "b:冋@jp",
+      "glyph_id": "g:冋",
+      "lang": "jp",
+      "name": "冋",
+      "readings": [],
+      "gloss": "冂 enclosing 口 (component)",
+      "extra": "冂 + 口 · 「高」の中ほど",
+      "appearsIn": {
+        "glyph": "高",
+        "reading": "たかい",
+        "gloss": "tall; high"
       }
     },
     {
@@ -16044,9 +16124,11 @@
       "glyph_id": "g:走",
       "lang": "jp",
       "name": "走",
-      "readings": [],
+      "readings": [
+        "ソウ"
+      ],
       "gloss": "run",
-      "extra": "",
+      "extra": "漢字「走」(ソウ · はし.る) · 走る(はしる)、走行(そうこう)",
       "yomi": {
         "on": [
           "ソウ"

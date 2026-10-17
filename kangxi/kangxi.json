@@ -3971,11 +3971,13 @@
           },
           "jp": {
             "name": "走",
-            "reading": "",
-            "gloss": "run"
+            "reading": "ソウ",
+            "gloss": "run",
+            "extra": "漢字「走」(ソウ · はし.る) · 走る(はしる)、走行(そうこう)"
           },
           "kx": 156,
-          "cnAudioKey": "zou3"
+          "cnAudioKey": "zou3",
+          "jpAudioKey": "sou"
         },
         {
           "glyph": "足",
@@ -5799,6 +5801,36 @@
           "cnAudioKey": "yi4",
           "cnExAudioKey": "fu4",
           "jpExAudioKey": "chichi"
+        },
+        {
+          "glyph": "冋",
+          "tag": "comp",
+          "image": "",
+          "animated": true,
+          "cn": {
+            "name": "冋",
+            "reading": "",
+            "gloss": "冂 enclosing 口 (component)",
+            "extra": "冂 + 口 · 高 的中部",
+            "appearsIn": {
+              "char": "高",
+              "reading": "gāo",
+              "gloss": "tall; high"
+            }
+          },
+          "jp": {
+            "name": "冋",
+            "reading": "",
+            "gloss": "冂 enclosing 口 (component)",
+            "extra": "冂 + 口 · 「高」の中ほど",
+            "appearsIn": {
+              "char": "高",
+              "reading": "たかい",
+              "gloss": "tall; high"
+            }
+          },
+          "cnExAudioKey": "gao1",
+          "jpExAudioKey": "takai"
         },
         {
           "glyph": "刂",
