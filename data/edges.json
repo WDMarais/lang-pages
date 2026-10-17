@@ -1015,6 +1015,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:再",
+      "to": "r:again",
+      "kind": "denotes"
+    },
+    {
       "from": "g:冖",
       "to": "r:cover",
       "kind": "denotes"
@@ -1277,6 +1282,11 @@
     {
       "from": "g:地",
       "to": "r:land",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:场",
+      "to": "r:place",
       "kind": "denotes"
     },
     {
@@ -1582,6 +1592,11 @@
     {
       "from": "g:忄",
       "to": "r:heart",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:必",
+      "to": "r:must",
       "kind": "denotes"
     },
     {
@@ -3218,6 +3233,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:㇋",
+      "to": "r:horizontal-fold-fold-fold-hook",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:㇋",
+      "to": "g:场",
+      "kind": "composes"
+    },
+    {
       "from": "g:丿",
       "to": "g:八",
       "kind": "composes"
@@ -4333,6 +4358,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:一",
+      "to": "g:再",
+      "kind": "composes"
+    },
+    {
+      "from": "g:冂",
+      "to": "g:再",
+      "kind": "composes"
+    },
+    {
+      "from": "g:土",
+      "to": "g:再",
+      "kind": "composes"
+    },
+    {
       "from": "g:冖",
       "to": "g:写",
       "kind": "composes"
@@ -4791,6 +4831,16 @@
     {
       "from": "g:土",
       "to": "g:在",
+      "kind": "composes"
+    },
+    {
+      "from": "g:土",
+      "to": "g:场",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:场",
       "kind": "composes"
     },
     {
@@ -5317,6 +5367,16 @@
     {
       "from": "g:丶",
       "to": "g:心",
+      "kind": "composes"
+    },
+    {
+      "from": "g:心",
+      "to": "g:必",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:必",
       "kind": "composes"
     },
     {
@@ -16729,6 +16789,171 @@
     {
       "from": "w:对于@cn",
       "to": "r:regarding",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:过",
+      "to": "w:过分@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:分",
+      "to": "w:过分@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:过分@cn",
+      "to": "r:going-too-far",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:我",
+      "to": "w:我们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:们",
+      "to": "w:我们@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:我们@cn",
+      "to": "r:we",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:不要@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:要",
+      "to": "w:不要@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:不要@cn",
+      "to": "r:do-not",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:成",
+      "to": "w:成为@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:为",
+      "to": "w:成为@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:成为@cn",
+      "to": "r:become",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:过",
+      "to": "w:过去@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:去",
+      "to": "w:过去@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:过去@cn",
+      "to": "r:past",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:反",
+      "to": "w:反对@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:对",
+      "to": "w:反对@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:反对@cn",
+      "to": "r:oppose",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:将",
+      "to": "w:将军@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:军",
+      "to": "w:将军@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:将军@cn",
+      "to": "r:general",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:经",
+      "to": "w:经过@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:过",
+      "to": "w:经过@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:经过@cn",
+      "to": "r:pass-through",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:变",
+      "to": "w:变成@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:成",
+      "to": "w:变成@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:变成@cn",
+      "to": "r:turn-into",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:特",
+      "to": "w:特工@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:工",
+      "to": "w:特工@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:特工@cn",
+      "to": "r:secret-agent",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:国",
+      "to": "w:国家@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:家",
+      "to": "w:国家@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:国家@cn",
+      "to": "r:country",
       "kind": "denotes"
     },
     {
