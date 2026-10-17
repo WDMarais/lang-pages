@@ -6211,6 +6211,48 @@
       }
     },
     {
+      "id": "b:务@cn",
+      "glyph_id": "g:务",
+      "lang": "cn",
+      "name": "务",
+      "readings": [
+        "wù"
+      ],
+      "gloss": "business; affair; duty",
+      "extra": "任务、服务、事务、务必 · 夂 + 力"
+    },
+    {
+      "id": "b:务@jp",
+      "glyph_id": "g:务",
+      "lang": "jp",
+      "name": "務",
+      "readings": [
+        "ム"
+      ],
+      "gloss": "duty; serve",
+      "extra": "漢字「務」(ム · つと.める) · 事務(じむ)、義務(ぎむ) · 中文簡体作「务」",
+      "yomi": {
+        "on": [
+          "ム"
+        ],
+        "kun": [
+          "つと.める"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "mu"
+        ],
+        "kun": [
+          "tsutomeru"
+        ]
+      },
+      "form": {
+        "glyph": "務",
+        "animated": false
+      }
+    },
+    {
       "id": "b:动@cn",
       "glyph_id": "g:动",
       "lang": "cn",
@@ -7394,6 +7436,42 @@
           "nagoyaka",
           "aeru"
         ]
+      }
+    },
+    {
+      "id": "b:咸@cn",
+      "glyph_id": "g:咸",
+      "lang": "cn",
+      "name": "咸",
+      "readings": [
+        "xián"
+      ],
+      "gloss": "salty; all (classical)",
+      "extra": "咸菜、咸鱼 · 戊 + 一 + 口 · 感、喊、减 的声旁 · 繁: 鹹（咸味）"
+    },
+    {
+      "id": "b:咸@jp",
+      "glyph_id": "g:咸",
+      "lang": "jp",
+      "name": "咸",
+      "readings": [
+        "カン"
+      ],
+      "gloss": "all; together",
+      "extra": "漢字「咸」(カン · みな) · 感(カン)・減(ゲン) の音符 · 中文では「鹹」の簡体も兼ねる",
+      "yomi": {
+        "on": [
+          "カン",
+          "ゲン"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kan",
+          "gen"
+        ],
+        "kun": []
       }
     },
     {
@@ -8835,6 +8913,36 @@
       "extra": ""
     },
     {
+      "id": "b:巛@cn",
+      "glyph_id": "g:巛",
+      "lang": "cn",
+      "name": "巛",
+      "readings": [
+        "chuān"
+      ],
+      "gloss": "river (wavy form of 川)",
+      "extra": "川 的古形 · 康熙部首 47 本字 · 巡、災（灾）的部件",
+      "appearsIn": {
+        "glyph": "巡",
+        "reading": "xún",
+        "gloss": "to patrol"
+      }
+    },
+    {
+      "id": "b:巛@jp",
+      "glyph_id": "g:巛",
+      "lang": "jp",
+      "name": "巛",
+      "readings": [],
+      "gloss": "river (wavy form of 川)",
+      "extra": "「川」の古形（まがりかわ）· 巡・災 の部分",
+      "appearsIn": {
+        "glyph": "災",
+        "reading": "わざわい",
+        "gloss": "disaster"
+      }
+    },
+    {
       "id": "b:己@cn",
       "glyph_id": "g:己",
       "lang": "cn",
@@ -9813,6 +9921,44 @@
       }
     },
     {
+      "id": "b:德@cn",
+      "glyph_id": "g:德",
+      "lang": "cn",
+      "name": "德",
+      "readings": [
+        "dé"
+      ],
+      "gloss": "virtue; morals; ethics",
+      "extra": "道德、品德 · 彳 + 十 + 罒 + 一 + 心 · 德国 = Germany"
+    },
+    {
+      "id": "b:德@jp",
+      "glyph_id": "g:德",
+      "lang": "jp",
+      "name": "徳",
+      "readings": [
+        "トク"
+      ],
+      "gloss": "virtue",
+      "extra": "漢字「徳」(トク) · 道徳(どうとく)、人徳(じんとく) · 中文作「德」（罒 の下に一）",
+      "yomi": {
+        "on": [
+          "トク"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "toku"
+        ],
+        "kun": []
+      },
+      "form": {
+        "glyph": "徳",
+        "animated": false
+      }
+    },
+    {
       "id": "b:心@cn",
       "glyph_id": "g:心",
       "lang": "cn",
@@ -9949,6 +10095,40 @@
       }
     },
     {
+      "id": "b:感@cn",
+      "glyph_id": "g:感",
+      "lang": "cn",
+      "name": "感",
+      "readings": [
+        "gǎn"
+      ],
+      "gloss": "to feel; feeling; sense",
+      "extra": "感觉、感动、感谢、感情 · 咸 + 心（咸为声旁）"
+    },
+    {
+      "id": "b:感@jp",
+      "glyph_id": "g:感",
+      "lang": "jp",
+      "name": "感",
+      "readings": [
+        "カン"
+      ],
+      "gloss": "feeling; sense",
+      "extra": "漢字「感」(カン) · 感じる(かんじる)、感動(かんどう)、感想(かんそう)",
+      "yomi": {
+        "on": [
+          "カン"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kan"
+        ],
+        "kun": []
+      }
+    },
+    {
       "id": "b:戈@cn",
       "glyph_id": "g:戈",
       "lang": "cn",
@@ -9983,6 +10163,46 @@
         "kun": [
           "hoko",
           "hokozukuri"
+        ]
+      }
+    },
+    {
+      "id": "b:戊@cn",
+      "glyph_id": "g:戊",
+      "lang": "cn",
+      "name": "戊",
+      "readings": [
+        "wù"
+      ],
+      "gloss": "fifth Heavenly Stem",
+      "extra": "天干第五 · 戈 + 丿 · 咸、成 的近形"
+    },
+    {
+      "id": "b:戊@jp",
+      "glyph_id": "g:戊",
+      "lang": "jp",
+      "name": "戊",
+      "readings": [
+        "ボ"
+      ],
+      "gloss": "fifth calendar sign",
+      "extra": "漢字「戊」(ボ・ボウ · つちのえ) · 十干の第五",
+      "yomi": {
+        "on": [
+          "ボ",
+          "ボウ"
+        ],
+        "kun": [
+          "つちのえ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "bo",
+          "bou"
+        ],
+        "kun": [
+          "tsuchinoe"
         ]
       }
     },
@@ -14457,6 +14677,34 @@
       }
     },
     {
+      "id": "b:罒@cn",
+      "glyph_id": "g:罒",
+      "lang": "cn",
+      "name": "罒",
+      "readings": [],
+      "gloss": "net (top component, from 网)",
+      "extra": "网 在字头的变形（四字头）· 罗、置、德、买",
+      "appearsIn": {
+        "glyph": "德",
+        "reading": "dé",
+        "gloss": "virtue; morals"
+      }
+    },
+    {
+      "id": "b:罒@jp",
+      "glyph_id": "g:罒",
+      "lang": "jp",
+      "name": "罒",
+      "readings": [],
+      "gloss": "net (top component, from 网)",
+      "extra": "「网」の変形（あみがしら）· 置・罪・買",
+      "appearsIn": {
+        "glyph": "買",
+        "reading": "かう",
+        "gloss": "to buy"
+      }
+    },
+    {
       "id": "b:羊@cn",
       "glyph_id": "g:羊",
       "lang": "cn",
@@ -16003,6 +16251,50 @@
       "extra": "言(149)の簡体旁·ごんべん相当 · 中文简体 说・话・语 の左（日本語は 言/訁）"
     },
     {
+      "id": "b:计@cn",
+      "glyph_id": "g:计",
+      "lang": "cn",
+      "name": "计",
+      "readings": [
+        "jì"
+      ],
+      "gloss": "to calculate; to count; plan",
+      "extra": "计算、设计、会计、计划 · 讠 + 十"
+    },
+    {
+      "id": "b:计@jp",
+      "glyph_id": "g:计",
+      "lang": "jp",
+      "name": "計",
+      "readings": [
+        "ケイ"
+      ],
+      "gloss": "measure; plan",
+      "extra": "漢字「計」(ケイ · はか.る) · 時計(とけい)、計画(けいかく) · 中文簡体作「计」",
+      "yomi": {
+        "on": [
+          "ケイ"
+        ],
+        "kun": [
+          "はか.る",
+          "はか.らう"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kei"
+        ],
+        "kun": [
+          "hakaru",
+          "hakarau"
+        ]
+      },
+      "form": {
+        "glyph": "計",
+        "animated": false
+      }
+    },
+    {
       "id": "b:认@cn",
       "glyph_id": "g:认",
       "lang": "cn",
@@ -16352,6 +16644,44 @@
         "kun": [
           "kai"
         ]
+      }
+    },
+    {
+      "id": "b:资@cn",
+      "glyph_id": "g:资",
+      "lang": "cn",
+      "name": "资",
+      "readings": [
+        "zī"
+      ],
+      "gloss": "resources; capital, funds",
+      "extra": "资源、资料、工资、投资 · 次 + 贝（次为声旁）"
+    },
+    {
+      "id": "b:资@jp",
+      "glyph_id": "g:资",
+      "lang": "jp",
+      "name": "資",
+      "readings": [
+        "シ"
+      ],
+      "gloss": "resources; capital",
+      "extra": "漢字「資」(シ) · 資料(しりょう)、資本(しほん) · 中文簡体作「资」",
+      "yomi": {
+        "on": [
+          "シ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "shi"
+        ],
+        "kun": []
+      },
+      "form": {
+        "glyph": "資",
+        "animated": false
       }
     },
     {

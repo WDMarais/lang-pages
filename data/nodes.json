@@ -3352,6 +3352,31 @@
       "label": "to add"
     },
     {
+      "id": "g:务",
+      "kind": "glyph",
+      "glyph": "务",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wu4",
+      "jpAudioKey": "mu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "務"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:business",
+      "kind": "referent",
+      "label": "business"
+    },
+    {
       "id": "g:动",
       "kind": "glyph",
       "glyph": "动",
@@ -3923,6 +3948,55 @@
       },
       "cnAudioKey": "he2",
       "jpAudioKey": "wa"
+    },
+    {
+      "id": "g:咸",
+      "kind": "glyph",
+      "glyph": "咸",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xian2",
+      "jpAudioKey": "kan",
+      "senses": [
+        {
+          "gloss": "salty; all (classical)",
+          "denotes": "salty",
+          "cn": {
+            "readings": [
+              "xián"
+            ],
+            "audioKeys": [
+              "xian2"
+            ]
+          }
+        },
+        {
+          "gloss": "all; together",
+          "denotes": "all",
+          "jp": {
+            "readings": [
+              "カン"
+            ],
+            "audioKeys": [
+              "kan"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:salty",
+      "kind": "referent",
+      "label": "salty"
+    },
+    {
+      "id": "r:all",
+      "kind": "referent",
+      "label": "all"
     },
     {
       "id": "g:囗",
@@ -4724,6 +4798,34 @@
       "label": "sprout"
     },
     {
+      "id": "g:巛",
+      "kind": "glyph",
+      "glyph": "巛",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chuan1",
+      "cnExAudioKey": "xun2",
+      "jpExAudioKey": "wazawai"
+    },
+    {
+      "id": "g:巡",
+      "kind": "glyph",
+      "glyph": "巡",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:災",
+      "kind": "glyph",
+      "glyph": "災",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:己",
       "kind": "glyph",
       "glyph": "己",
@@ -5239,6 +5341,27 @@
       "label": "to obtain"
     },
     {
+      "id": "g:德",
+      "kind": "glyph",
+      "glyph": "德",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "de2",
+      "jpAudioKey": "toku",
+      "script": {
+        "same": true
+      }
+    },
+    {
+      "id": "r:virtue",
+      "kind": "referent",
+      "label": "virtue"
+    },
+    {
       "id": "g:心",
       "kind": "glyph",
       "glyph": "心",
@@ -5303,6 +5426,24 @@
       "label": "to think"
     },
     {
+      "id": "g:感",
+      "kind": "glyph",
+      "glyph": "感",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gan3",
+      "jpAudioKey": "kan"
+    },
+    {
+      "id": "r:feel",
+      "kind": "referent",
+      "label": "to feel"
+    },
+    {
       "id": "g:戈",
       "kind": "glyph",
       "glyph": "戈",
@@ -5318,6 +5459,24 @@
       "id": "r:halberd",
       "kind": "referent",
       "label": "halberd"
+    },
+    {
+      "id": "g:戊",
+      "kind": "glyph",
+      "glyph": "戊",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wu4",
+      "jpAudioKey": "bo"
+    },
+    {
+      "id": "r:fifth-heavenly-stem",
+      "kind": "referent",
+      "label": "fifth Heavenly Stem"
     },
     {
       "id": "g:成",
@@ -7835,6 +7994,26 @@
       "label": "net"
     },
     {
+      "id": "g:罒",
+      "kind": "glyph",
+      "glyph": "罒",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnExAudioKey": "de2",
+      "jpExAudioKey": "kau"
+    },
+    {
+      "id": "g:買",
+      "kind": "glyph",
+      "glyph": "買",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:羊",
       "kind": "glyph",
       "glyph": "羊",
@@ -8706,6 +8885,31 @@
       "label": "speech radical"
     },
     {
+      "id": "g:计",
+      "kind": "glyph",
+      "glyph": "计",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ji4",
+      "jpAudioKey": "kei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:calculate",
+      "kind": "referent",
+      "label": "to calculate"
+    },
+    {
       "id": "g:认",
       "kind": "glyph",
       "glyph": "认",
@@ -8919,6 +9123,31 @@
       "id": "r:shell",
       "kind": "referent",
       "label": "shell"
+    },
+    {
+      "id": "g:资",
+      "kind": "glyph",
+      "glyph": "资",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zi1",
+      "jpAudioKey": "shi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "資"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:resources",
+      "kind": "referent",
+      "label": "resources"
     },
     {
       "id": "g:赤",
@@ -9346,11 +9575,6 @@
       },
       "cnAudioKey": "dou1",
       "jpAudioKey": "miyako"
-    },
-    {
-      "id": "r:all",
-      "kind": "referent",
-      "label": "all"
     },
     {
       "id": "g:酉",
@@ -19947,6 +20171,141 @@
       "reading": "guójiā",
       "gloss": "country; nation; state",
       "cnAudioKey": "guo2jia1"
+    },
+    {
+      "id": "w:小时@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "小时",
+      "reading": "xiǎoshí",
+      "gloss": "hour",
+      "cnAudioKey": "xiao3shi2"
+    },
+    {
+      "id": "r:hour",
+      "kind": "referent",
+      "label": "hour"
+    },
+    {
+      "id": "w:特别@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "特别",
+      "reading": "tèbié",
+      "gloss": "special; especially",
+      "cnAudioKey": "te4bie2"
+    },
+    {
+      "id": "w:不对@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不对",
+      "reading": "búduì",
+      "gloss": "wrong; not right; incorrect",
+      "cnAudioKey": "bu2dui4"
+    },
+    {
+      "id": "w:不得不@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不得不",
+      "reading": "bùdébù",
+      "gloss": "have no option but to; cannot but",
+      "cnAudioKey": "bu4de2bu4"
+    },
+    {
+      "id": "w:那时@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "那时",
+      "reading": "nàshí",
+      "gloss": "then; at that time",
+      "cnAudioKey": "na4shi2"
+    },
+    {
+      "id": "r:at-that-time",
+      "kind": "referent",
+      "label": "then"
+    },
+    {
+      "id": "w:只不过@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "只不过",
+      "reading": "zhǐbúguò",
+      "gloss": "merely; only; it's just that",
+      "cnAudioKey": "zhi3bu2guo4"
+    },
+    {
+      "id": "w:对手@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "对手",
+      "reading": "duìshǒu",
+      "gloss": "opponent; rival",
+      "cnAudioKey": "dui4shou3"
+    },
+    {
+      "id": "r:opponent",
+      "kind": "referent",
+      "label": "opponent"
+    },
+    {
+      "id": "w:主要@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "主要",
+      "reading": "zhǔyào",
+      "gloss": "main; mainly; principal",
+      "cnAudioKey": "zhu3yao4"
+    },
+    {
+      "id": "w:想法@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "想法",
+      "reading": "xiǎngfǎ",
+      "gloss": "idea; way of thinking; opinion",
+      "cnAudioKey": "xiang3fa3"
+    },
+    {
+      "id": "r:idea",
+      "kind": "referent",
+      "label": "idea"
+    },
+    {
+      "id": "w:法国@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "法国",
+      "reading": "Fǎguó",
+      "gloss": "France",
+      "cnAudioKey": "fa3guo2"
+    },
+    {
+      "id": "r:france",
+      "kind": "referent",
+      "label": "France"
+    },
+    {
+      "id": "w:看法@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "看法",
+      "reading": "kànfǎ",
+      "gloss": "view; opinion (way of looking at it)",
+      "cnAudioKey": "kan4fa3"
     }
   ]
 }
