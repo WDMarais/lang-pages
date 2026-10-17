@@ -4865,6 +4865,44 @@
       }
     },
     {
+      "id": "b:件@cn",
+      "glyph_id": "g:件",
+      "lang": "cn",
+      "name": "件",
+      "readings": [
+        "jiàn"
+      ],
+      "gloss": "item counter (clothes, matters, documents)",
+      "extra": "一件衣服、事件、文件、条件 · 亻 + 牛"
+    },
+    {
+      "id": "b:件@jp",
+      "glyph_id": "g:件",
+      "lang": "jp",
+      "name": "件",
+      "readings": [
+        "ケン"
+      ],
+      "gloss": "counter for cases, matters; item",
+      "extra": "漢字「件」(ケン · くだん) · 事件(じけん)、条件(じょうけん)、一件(いっけん)",
+      "yomi": {
+        "on": [
+          "ケン"
+        ],
+        "kun": [
+          "くだん"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ken"
+        ],
+        "kun": [
+          "kudan"
+        ]
+      }
+    },
+    {
       "id": "b:休@cn",
       "glyph_id": "g:休",
       "lang": "cn",
@@ -5240,6 +5278,48 @@
           "shin"
         ],
         "kun": []
+      }
+    },
+    {
+      "id": "b:做@cn",
+      "glyph_id": "g:做",
+      "lang": "cn",
+      "name": "做",
+      "readings": [
+        "zuò"
+      ],
+      "gloss": "to do; to make",
+      "extra": "做饭、做事、做作业 · 亻 + 古 + 攵 · 与「作」同音"
+    },
+    {
+      "id": "b:做@jp",
+      "glyph_id": "g:做",
+      "lang": "jp",
+      "name": "做",
+      "readings": [],
+      "gloss": "to do; to make (Chinese; not a common Japanese kanji)",
+      "extra": "日本語では「作る」「する」· 常用漢字外",
+      "yomi": {
+        "on": [
+          "サ",
+          "サク",
+          "ソ"
+        ],
+        "kun": [
+          "な.す",
+          "つく.る"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sa",
+          "saku",
+          "so"
+        ],
+        "kun": [
+          "nasu",
+          "tsukuru"
+        ]
       }
     },
     {
@@ -7860,7 +7940,7 @@
       "readings": [
         "tài"
       ],
-      "gloss": "too; very; excessively",
+      "gloss": "excessively; too; very",
       "extra": "大 + 丶（点）· 太阳、太太、太子 · 指事（大而有加）"
     },
     {
@@ -10029,6 +10109,46 @@
           "utsu",
           "uchi",
           "butsu"
+        ]
+      }
+    },
+    {
+      "id": "b:接@cn",
+      "glyph_id": "g:接",
+      "lang": "cn",
+      "name": "接",
+      "readings": [
+        "jiē"
+      ],
+      "gloss": "to connect; to receive; to meet (someone); to catch",
+      "extra": "接受、接电话、直接、接人 · 扌 + 立 + 女"
+    },
+    {
+      "id": "b:接@jp",
+      "glyph_id": "g:接",
+      "lang": "jp",
+      "name": "接",
+      "readings": [
+        "セツ"
+      ],
+      "gloss": "connect; touch; come in contact",
+      "extra": "漢字「接」(セツ · つ.ぐ) · 直接(ちょくせつ)、接する(せっする)、面接(めんせつ)",
+      "yomi": {
+        "on": [
+          "セツ",
+          "ショウ"
+        ],
+        "kun": [
+          "つ.ぐ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "setsu",
+          "shou"
+        ],
+        "kun": [
+          "tsugu"
         ]
       }
     },
@@ -13071,6 +13191,58 @@
           "me",
           "me",
           "ma"
+        ]
+      }
+    },
+    {
+      "id": "b:直@cn",
+      "glyph_id": "g:直",
+      "lang": "cn",
+      "name": "直",
+      "readings": [
+        "zhí"
+      ],
+      "gloss": "straight; direct; vertical; all along",
+      "extra": "一直、直接、正直、笔直 · 十 + 目 + 一"
+    },
+    {
+      "id": "b:直@jp",
+      "glyph_id": "g:直",
+      "lang": "jp",
+      "name": "直",
+      "readings": [
+        "チョク"
+      ],
+      "gloss": "straight; direct; fix",
+      "extra": "漢字「直」(チョク・ジキ · なお.す、ただ.ちに) · 直す(なおす)、直接(ちょくせつ)、正直(しょうじき)",
+      "yomi": {
+        "on": [
+          "チョク",
+          "ジキ",
+          "ジカ"
+        ],
+        "kun": [
+          "ただ.ちに",
+          "なお.す",
+          "-なお.す",
+          "なお.る",
+          "なお.き",
+          "す.ぐ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "choku",
+          "jiki",
+          "jika"
+        ],
+        "kun": [
+          "tadachini",
+          "naosu",
+          "naosu",
+          "naoru",
+          "naoki",
+          "sugu"
         ]
       }
     },

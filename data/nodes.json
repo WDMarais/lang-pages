@@ -2595,6 +2595,24 @@
       "label": "plural suffix"
     },
     {
+      "id": "g:件",
+      "kind": "glyph",
+      "glyph": "件",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jian4",
+      "jpAudioKey": "ken"
+    },
+    {
+      "id": "r:item-counter",
+      "kind": "referent",
+      "label": "item counter"
+    },
+    {
       "id": "g:休",
       "kind": "glyph",
       "glyph": "休",
@@ -2814,6 +2832,18 @@
       "id": "r:letter",
       "kind": "referent",
       "label": "letter"
+    },
+    {
+      "id": "g:做",
+      "kind": "glyph",
+      "glyph": "做",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zuo4"
     },
     {
       "id": "g:億",
@@ -4197,9 +4227,9 @@
       "jpAudioKey": "futoi"
     },
     {
-      "id": "r:too",
+      "id": "r:excessively",
       "kind": "referent",
-      "label": "too"
+      "label": "excessively"
     },
     {
       "id": "g:央",
@@ -5388,6 +5418,24 @@
       "id": "r:hit",
       "kind": "referent",
       "label": "to hit"
+    },
+    {
+      "id": "g:接",
+      "kind": "glyph",
+      "glyph": "接",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jie1",
+      "jpAudioKey": "setsu"
+    },
+    {
+      "id": "r:connect",
+      "kind": "referent",
+      "label": "to connect"
     },
     {
       "id": "g:支",
@@ -7065,6 +7113,24 @@
           "source": "https://commons.wikimedia.org/wiki/File:The_Lion%27s_Eye.jpg"
         }
       ]
+    },
+    {
+      "id": "g:直",
+      "kind": "glyph",
+      "glyph": "直",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi2",
+      "jpAudioKey": "choku"
+    },
+    {
+      "id": "r:straight",
+      "kind": "referent",
+      "label": "straight"
     },
     {
       "id": "g:相",
@@ -9676,7 +9742,15 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "feng1"
+      "cnAudioKey": "feng1",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "风"
+          }
+        ]
+      }
     },
     {
       "id": "r:wind",
@@ -10931,13 +11005,6 @@
       "id": "g:卄",
       "kind": "glyph",
       "glyph": "卄",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:直",
-      "kind": "glyph",
-      "glyph": "直",
       "tier": null,
       "frontier": true
     },
@@ -19462,6 +19529,211 @@
       "id": "r:animal",
       "kind": "referent",
       "label": "animal"
+    },
+    {
+      "id": "w:时间@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "时间",
+      "reading": "shíjiān",
+      "gloss": "time; period of time",
+      "cnAudioKey": "shi2jian1"
+    },
+    {
+      "id": "w:全国@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "全国",
+      "reading": "quánguó",
+      "gloss": "nationwide; the whole country",
+      "cnAudioKey": "quan2guo2"
+    },
+    {
+      "id": "r:nationwide",
+      "kind": "referent",
+      "label": "nationwide"
+    },
+    {
+      "id": "w:或者@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "或者",
+      "reading": "huòzhě",
+      "gloss": "or; perhaps",
+      "cnAudioKey": "huo4zhe3"
+    },
+    {
+      "id": "w:不过@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不过",
+      "reading": "bùguò",
+      "gloss": "but; however; only",
+      "cnAudioKey": "bu4guo4"
+    },
+    {
+      "id": "w:成员@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "成员",
+      "reading": "chéngyuán",
+      "gloss": "member",
+      "cnAudioKey": "cheng2yuan2"
+    },
+    {
+      "id": "w:中国@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "中国",
+      "reading": "Zhōngguó",
+      "gloss": "China",
+      "cnAudioKey": "zhong1guo2"
+    },
+    {
+      "id": "r:china",
+      "kind": "referent",
+      "label": "China"
+    },
+    {
+      "id": "w:太@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "太",
+      "reading": "tài",
+      "gloss": "excessively; too (太好了 «great!»)",
+      "cnAudioKey": "tai4"
+    },
+    {
+      "id": "w:美国@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "美国",
+      "reading": "Měiguó",
+      "gloss": "United States; America",
+      "cnAudioKey": "mei3guo2"
+    },
+    {
+      "id": "r:united-states",
+      "kind": "referent",
+      "label": "United States"
+    },
+    {
+      "id": "w:神经@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "神经",
+      "reading": "shénjīng",
+      "gloss": "nerve; (colloq.) mental, crazy",
+      "cnAudioKey": "shen2jing1"
+    },
+    {
+      "id": "r:nerve",
+      "kind": "referent",
+      "label": "nerve"
+    },
+    {
+      "id": "w:等等@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "等等",
+      "reading": "děngděng",
+      "gloss": "et cetera; and so on; wait a minute",
+      "cnAudioKey": "deng3deng3"
+    },
+    {
+      "id": "w:只要@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "只要",
+      "reading": "zhǐyào",
+      "gloss": "as long as; provided that",
+      "cnAudioKey": "zhi3yao4"
+    },
+    {
+      "id": "r:as-long-as",
+      "kind": "referent",
+      "label": "as long as"
+    },
+    {
+      "id": "w:要么@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "要么",
+      "reading": "yàome",
+      "gloss": "either … or; or else",
+      "cnAudioKey": "yao4me5"
+    },
+    {
+      "id": "r:either-or",
+      "kind": "referent",
+      "label": "either … or"
+    },
+    {
+      "id": "w:有时@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "有时",
+      "reading": "yǒushí",
+      "gloss": "sometimes",
+      "cnAudioKey": "you3shi2"
+    },
+    {
+      "id": "r:sometimes",
+      "kind": "referent",
+      "label": "sometimes"
+    },
+    {
+      "id": "w:同时@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "同时",
+      "reading": "tóngshí",
+      "gloss": "simultaneously; at the same time",
+      "cnAudioKey": "tong2shi2"
+    },
+    {
+      "id": "r:simultaneously",
+      "kind": "referent",
+      "label": "simultaneously"
+    },
+    {
+      "id": "w:自我@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "自我",
+      "reading": "zìwǒ",
+      "gloss": "self; ego",
+      "cnAudioKey": "zi4wo3"
+    },
+    {
+      "id": "w:对于@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "对于",
+      "reading": "duìyú",
+      "gloss": "regarding; with respect to",
+      "cnAudioKey": "dui4yu2"
+    },
+    {
+      "id": "r:regarding",
+      "kind": "referent",
+      "label": "regarding"
     }
   ]
 }
