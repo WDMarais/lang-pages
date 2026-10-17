@@ -1100,6 +1100,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:务",
+      "to": "r:business",
+      "kind": "denotes"
+    },
+    {
       "from": "g:动",
       "to": "r:move",
       "kind": "denotes"
@@ -1247,6 +1252,16 @@
     {
       "from": "g:和",
       "to": "r:and",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:咸",
+      "to": "r:salty",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:咸",
+      "to": "r:all",
       "kind": "denotes"
     },
     {
@@ -1440,6 +1455,21 @@
       "kind": "denotes"
     },
     {
+      "from": "g:巛",
+      "to": "r:river",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:巛",
+      "to": "g:巡",
+      "kind": "composes"
+    },
+    {
+      "from": "g:巛",
+      "to": "g:災",
+      "kind": "composes"
+    },
+    {
       "from": "g:己",
       "to": "r:oneself",
       "kind": "denotes"
@@ -1585,6 +1615,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:德",
+      "to": "r:virtue",
+      "kind": "denotes"
+    },
+    {
       "from": "g:心",
       "to": "r:heart",
       "kind": "denotes"
@@ -1605,8 +1640,18 @@
       "kind": "denotes"
     },
     {
+      "from": "g:感",
+      "to": "r:feel",
+      "kind": "denotes"
+    },
+    {
       "from": "g:戈",
       "to": "r:halberd",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:戊",
+      "to": "r:fifth-heavenly-stem",
       "kind": "denotes"
     },
     {
@@ -2282,6 +2327,21 @@
       "kind": "denotes"
     },
     {
+      "from": "g:罒",
+      "to": "r:net",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:罒",
+      "to": "g:德",
+      "kind": "composes"
+    },
+    {
+      "from": "g:罒",
+      "to": "g:買",
+      "kind": "composes"
+    },
+    {
       "from": "g:羊",
       "to": "r:sheep",
       "kind": "denotes"
@@ -2532,6 +2592,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:计",
+      "to": "r:calculate",
+      "kind": "denotes"
+    },
+    {
       "from": "g:认",
       "to": "r:recognize",
       "kind": "denotes"
@@ -2579,6 +2644,11 @@
     {
       "from": "g:貝",
       "to": "r:shell",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:资",
+      "to": "r:resources",
       "kind": "denotes"
     },
     {
@@ -4489,6 +4559,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:夂",
+      "to": "g:务",
+      "kind": "composes"
+    },
+    {
+      "from": "g:力",
+      "to": "g:务",
+      "kind": "composes"
+    },
+    {
       "from": "g:云",
       "to": "g:动",
       "kind": "composes"
@@ -4766,6 +4846,21 @@
     {
       "from": "g:口",
       "to": "g:和",
+      "kind": "composes"
+    },
+    {
+      "from": "g:戊",
+      "to": "g:咸",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:咸",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "g:咸",
       "kind": "composes"
     },
     {
@@ -5115,6 +5210,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:㇛",
+      "to": "g:巛",
+      "kind": "composes"
+    },
+    {
       "from": "g:㇕",
       "to": "g:己",
       "kind": "composes"
@@ -5365,6 +5465,26 @@
       "kind": "composes"
     },
     {
+      "from": "g:彳",
+      "to": "g:德",
+      "kind": "composes"
+    },
+    {
+      "from": "g:十",
+      "to": "g:德",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:德",
+      "kind": "composes"
+    },
+    {
+      "from": "g:心",
+      "to": "g:德",
+      "kind": "composes"
+    },
+    {
       "from": "g:丶",
       "to": "g:心",
       "kind": "composes"
@@ -5385,6 +5505,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:咸",
+      "to": "g:感",
+      "kind": "composes"
+    },
+    {
+      "from": "g:心",
+      "to": "g:感",
+      "kind": "composes"
+    },
+    {
       "from": "g:弋",
       "to": "g:戈",
       "kind": "composes"
@@ -5392,6 +5522,16 @@
     {
       "from": "g:丿",
       "to": "g:戈",
+      "kind": "composes"
+    },
+    {
+      "from": "g:戈",
+      "to": "g:戊",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:戊",
       "kind": "composes"
     },
     {
@@ -6567,6 +6707,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:丨",
+      "to": "g:罒",
+      "kind": "composes"
+    },
+    {
+      "from": "g:㇕",
+      "to": "g:罒",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:罒",
+      "kind": "composes"
+    },
+    {
       "from": "g:丷",
       "to": "g:羊",
       "kind": "composes"
@@ -7013,6 +7168,16 @@
     },
     {
       "from": "g:讠",
+      "to": "g:计",
+      "kind": "composes"
+    },
+    {
+      "from": "g:十",
+      "to": "g:计",
+      "kind": "composes"
+    },
+    {
+      "from": "g:讠",
       "to": "g:认",
       "kind": "composes"
     },
@@ -7109,6 +7274,16 @@
     {
       "from": "g:八",
       "to": "g:貝",
+      "kind": "composes"
+    },
+    {
+      "from": "g:次",
+      "to": "g:资",
+      "kind": "composes"
+    },
+    {
+      "from": "g:貝",
+      "to": "g:资",
       "kind": "composes"
     },
     {
@@ -16954,6 +17129,176 @@
     {
       "from": "w:国家@cn",
       "to": "r:country",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:小",
+      "to": "w:小时@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:时",
+      "to": "w:小时@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:小时@cn",
+      "to": "r:hour",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:特",
+      "to": "w:特别@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:别",
+      "to": "w:特别@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:特别@cn",
+      "to": "r:special",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:不对@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:对",
+      "to": "w:不对@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:不对@cn",
+      "to": "r:wrong",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:不得不@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:得",
+      "to": "w:不得不@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:不得不@cn",
+      "to": "r:have-to",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:那",
+      "to": "w:那时@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:时",
+      "to": "w:那时@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:那时@cn",
+      "to": "r:at-that-time",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:只",
+      "to": "w:只不过@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:不",
+      "to": "w:只不过@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:过",
+      "to": "w:只不过@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:只不过@cn",
+      "to": "r:only",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:对",
+      "to": "w:对手@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:手",
+      "to": "w:对手@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:对手@cn",
+      "to": "r:opponent",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:主",
+      "to": "w:主要@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:要",
+      "to": "w:主要@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:主要@cn",
+      "to": "r:mainly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:想",
+      "to": "w:想法@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:法",
+      "to": "w:想法@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:想法@cn",
+      "to": "r:idea",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:法",
+      "to": "w:法国@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:国",
+      "to": "w:法国@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:法国@cn",
+      "to": "r:france",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:看",
+      "to": "w:看法@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:法",
+      "to": "w:看法@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:看法@cn",
+      "to": "r:viewpoint",
       "kind": "denotes"
     },
     {
