@@ -17,8 +17,13 @@ referent) are reported and skipped — author the glyph, re-run.
 
 Guardrails mirror referents-from-toml.py: only PD / CC0 / CC BY / CC BY-SA licenses
 are accepted (anything else is refused, not silently dropped), and the fold is
-idempotent — an image whose `source` is already recorded for that referent is
-skipped. Bytes come from the local pack (no network). After it runs, `data/build.py`
+idempotent — an image already in that referent is skipped: the same source (by
+`imaging.source_key`, so a percent-encoded URL is no new image), the same title, or
+the same picture (perceptual hash within `imaging.NEAR_DUP`, so a re-encode or resize
+is no new image either). A repeat author is reported for a spot-check, not skipped.
+A row with `"force": true` (hand-added, e.g. in an override file) skips the picture
+check only, for a different photo the hash wrongly matches.
+Bytes come from the local pack (no network). After it runs, `data/build.py`
 regenerates the graph + pages and `check-source.py` validates.
 
 Exit: 0 clean · 1 something needed attention (unresolved / rejected license).
@@ -102,8 +107,21 @@ def main():
 
     kept = [d for d in decisions if d.get("decision") == "keep"]
     planned, unresolved, rejected, skipped = [], [], [], []
-    existing_sources = {slug: {im.get("source", "") for im in e.get("images", [])}
+    existing_sources = {slug: {imaging.source_key(im.get("source", "")) for im in e.get("images", [])}
                         for slug, e in referents.items()}
+    titles = {}                    # refslug → title keys planned this run
+    credits = {slug: {im.get("credit", "") for im in e.get("images", [])}
+               for slug, e in referents.items()}
+    hashes = {}                    # refslug → [(label, phash)], filled on first use
+
+    def referent_hashes(refslug):
+        if refslug not in hashes:
+            hashes[refslug] = [(im["file"], imaging.phash(REFDIR / im["file"]))
+                               for im in referents.get(refslug, {}).get("images", [])
+                               if (REFDIR / im["file"]).exists()]
+        return hashes[refslug]
+
+    same_author = []
     # index reserved per (slug) as we plan, so two kept images for one referent
     # don't both grab the same -NN.
     reserved = {}
@@ -122,8 +140,12 @@ def main():
             continue
         refslug = rid[2:]
         src = d.get("source", "")
-        if src and src in existing_sources.get(refslug, set()):
+        skey, tkey = imaging.source_key(src), imaging.title_key(d.get("title", ""))
+        if src and skey in existing_sources.get(refslug, set()):
             skipped.append((d, f"already folded into r:{refslug}"))
+            continue
+        if tkey and tkey in titles.get(refslug, set()):
+            skipped.append((d, f"same title as another r:{refslug} image"))
             continue
         # locate bytes: prefer the exported path, else the "<num> <slug>/images/<file>" folder.
         rel = d.get("path") or f"{d.get('num')} {slug}/images/{d.get('file')}"
@@ -131,6 +153,15 @@ def main():
         if not os.path.exists(srcfile):
             skipped.append((d, f"byte source not found: {rel}"))
             continue
+        ph = imaging.phash(srcfile)
+        twin = ph and not d.get("force") and next((lbl for lbl, h in referent_hashes(refslug)
+                            if h and imaging.phash_distance(ph, h) <= imaging.NEAR_DUP), None)
+        if twin:
+            skipped.append((d, f"same picture as {twin}"))
+            continue
+        credit = d.get("credit", "")
+        if credit and credit in credits.get(refslug, set()):
+            same_author.append((refslug, d.get("file"), credit))
         ext = imaging.shipped_ext(srcfile)   # rasters ship as .webp (800px short edge)
         entries = referents.get(refslug, {}).get("images", [])
         idx = reserved.get(refslug, next_index(refslug, entries))
@@ -140,7 +171,11 @@ def main():
             "refslug": refslug, "srcfile": srcfile, "dest": dest,
             "credit": d.get("credit", ""), "license": d.get("license", ""), "source": src,
         })
-        existing_sources.setdefault(refslug, set()).add(src)
+        existing_sources.setdefault(refslug, set()).add(skey)
+        if tkey:
+            titles.setdefault(refslug, set()).add(tkey)
+        credits.setdefault(refslug, set()).add(credit)
+        referent_hashes(refslug).append((dest, ph))
 
     # ── report ──
     byref = {}
@@ -162,6 +197,9 @@ def main():
         print(f"\n· skipped ({len(skipped)}): "
               + "; ".join(f"{d.get('slug')}/{d.get('file')} [{why}]" for d, why in skipped[:8])
               + (" …" if len(skipped) > 8 else ""))
+    if same_author:
+        print(f"\n· same author again in one referent — spot-check these aren't one shot ({len(same_author)}): "
+              + "; ".join(f"r:{r} {f} ({c})" for r, f, c in same_author))
 
     if not args.apply:
         print("\n(dry-run — re-run with --apply to copy bytes + write referents.json)")
