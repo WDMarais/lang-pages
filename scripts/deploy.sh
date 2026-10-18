@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Deploy to the box: pull both checkouts, then rsync the audio banks.
+# Deploy to the box: pull both checkouts, then rsync the audio banks and images.
 #
 # The site audio banks (audio/{cn,jp,kana,sent}/*.mp3) are gen-audio's local cache,
 # gitignored — git carries only each bank's manifest.json. So a pull alone leaves the
@@ -27,6 +27,8 @@ RSYNC=(rsync -rtz --delete -e "$SSH" --include='*/' --include='*.mp3' --exclude=
 
 if [[ -n "${DRY_RUN:-}" ]]; then
   "${RSYNC[@]}" --dry-run --itemize-changes "$ROOT/audio/" "$HOST:$DEST/audio/"
+  rsync -rtz --delete -e "$SSH" --dry-run --itemize-changes \
+    "$ROOT/shared/referents/" "$HOST:$DEST/shared/referents/"
   exit 0
 fi
 
@@ -41,3 +43,10 @@ if [[ -d "$ROOT/draft/kangxi/img" ]]; then
   rsync -rtz --delete -e "$SSH" --stats "$ROOT/draft/kangxi/img/" "$HOST:$DEST/draft/kangxi/img/" \
     | grep -E 'transferred|deleted' || true
 fi
+
+# Referent images (shared/referents/): git-ignored, written by the referents-from-*
+# folds; data/referents.json (tracked) lists them. After the pull, so the pull that
+# stopped tracking them can't delete what this ships. The directory holds only images.
+$SSH "$HOST" "mkdir -p $DEST/shared/referents"
+rsync -rtz --delete -e "$SSH" --stats "$ROOT/shared/referents/" "$HOST:$DEST/shared/referents/" \
+  | grep -E 'transferred|deleted' || true

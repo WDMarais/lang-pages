@@ -39,6 +39,9 @@ is the short list of things that are easy to get wrong.
   gen-audio's local cache); commit only the banks' `manifest.json`. They ship via
   **`bash scripts/deploy.sh`** (box pull + audio rsync) — the deploy command, not a bare
   `git pull`. Lesson-dir audio (`xi-zhuang/audio/` …) stays tracked.
+- **Referent images are NOT in git either** (`shared/referents/` is gitignored); commit
+  `data/referents.json`, which lists them. deploy.sh rsyncs the folder;
+  `python3 data/referent-dupes.py` checks the folder against the list.
 - **`addons/` is a second repo** (private `WDMarais/lang-pages-addons`, gitignored here).
   A build rewrites its `*/web/deck.json` — check `git -C addons status` too, and commit
   there alongside the core commit. Deploy pulls both checkouts.

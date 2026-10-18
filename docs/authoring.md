@@ -32,7 +32,7 @@ the projection.
    data/referents.json          (referent → images)              ─▶ consumed by build-pages
 
  fetched (do NOT hand-edit):
-   shared/referents/*           ◀─ fetch-referent.py (Wikimedia Commons)
+   shared/referents/*           ◀─ fetch-referent.py, referents-from-qc.py   (not in git: deploy.sh rsyncs)
    audio/{cn,jp,kana}/*.mp3     ◀─ gen-audio.py       (edge-tts; content-keyed banks)
 ```
 
