@@ -12,7 +12,7 @@ then slide it into position. Tune s/tx/ty against a reference glyph; `--preview`
 writes an SVG you can open in a browser.
 
 Usage:
-    assemble.py <target> <part>[:<i>,<j>…]@<s>,<tx>,<ty> [...]
+    assemble.py <target> <part>[:<i>,<j>…]@<s>,<tx>,<ty>[,<sy>] [...]
     assemble.py 広 广@1,0,0 厶@0.68,250,32
     assemble.py 氷 水:0@1,0,0 丶@0.55,-33,352 水:1,2,3@1,0,0
     assemble.py 広 ... --preview     # also write <target>.preview.svg, don't touch data
@@ -20,6 +20,8 @@ Usage:
 Parts are concatenated in the order given — that IS the stroke (animation) order.
 An optional `:<i>,<j>…` selector takes only those strokes (0-based) of a part, so
 a stroke can be slotted between another part's strokes (氷: the dot is stroke 2).
+An optional 4th number scales y apart from x (sy; default s), to change a
+stroke's slope (図: the ㇏ of メ made steeper).
 """
 import json
 import re
@@ -30,17 +32,18 @@ HERE = Path(__file__).resolve().parent
 NUM = re.compile(r"-?\d+(?:\.\d+)?")
 
 
-def transform_path(path, s, tx, ty):
-    """Apply x'=s*x+tx, y'=s*y+ty to every coordinate in an SVG path string.
+def transform_path(path, s, tx, ty, sy=None):
+    """Apply x'=s*x+tx, y'=sy*y+ty (sy defaults to s) to every coordinate in an SVG path string.
     Safe because these paths use only M/L/Q/C/Z — all absolute, all whole
     (x,y) coordinate pairs (Z carries none), so numeric tokens pair up 1:1."""
+    sy = s if sy is None else sy
     nums = NUM.findall(path)
     if len(nums) % 2:
         raise ValueError(f"odd coordinate count in path: {path[:40]}…")
     out = []
     for i in range(0, len(nums), 2):
         x = float(nums[i]) * s + tx
-        y = float(nums[i + 1]) * s + ty
+        y = float(nums[i + 1]) * sy + ty
         out.append((_fmt(x), _fmt(y)))
     it = iter(out)
     # Re-emit the path, swapping each numeric token for its transformed value
@@ -56,8 +59,9 @@ def transform_path(path, s, tx, ty):
     return NUM.sub(repl, path)
 
 
-def transform_medians(medians, s, tx, ty):
-    return [[[_round(px * s + tx), _round(py * s + ty)] for px, py in stroke]
+def transform_medians(medians, s, tx, ty, sy=None):
+    sy = s if sy is None else sy
+    return [[[_round(px * s + tx), _round(py * sy + ty)] for px, py in stroke]
             for stroke in medians]
 
 
@@ -81,14 +85,14 @@ def load_part(glyph):
 
 def assemble(specs):
     strokes, medians = [], []
-    for glyph, idx, s, tx, ty in specs:
+    for glyph, idx, s, tx, ty, sy in specs:
         d = load_part(glyph)
         keep = range(len(d["strokes"])) if idx is None else idx
         for i in keep:
             if not 0 <= i < len(d["strokes"]):
                 sys.exit(f"{glyph} has {len(d['strokes'])} stroke(s); no stroke {i}")
-        strokes += [transform_path(d["strokes"][i], s, tx, ty) for i in keep]
-        medians += transform_medians([d["medians"][i] for i in keep], s, tx, ty)
+        strokes += [transform_path(d["strokes"][i], s, tx, ty, sy) for i in keep]
+        medians += transform_medians([d["medians"][i] for i in keep], s, tx, ty, sy)
     return {"strokes": strokes, "medians": medians}
 
 
@@ -109,21 +113,26 @@ def preview_svg(data):
 
 def parse_spec(tok):
     part, _, rest = tok.partition("@")
-    usage = f"bad spec {tok!r} — expected <part>[:<i>,<j>…]@<s>,<tx>,<ty>"
+    usage = f"bad spec {tok!r} — expected <part>[:<i>,<j>…]@<s>,<tx>,<ty>[,<sy>]"
     if not rest:
         sys.exit(usage)
     glyph, _, sel = part.partition(":")
     try:
-        s, tx, ty = (float(x) for x in rest.split(","))
+        nums = [float(x) for x in rest.split(",")]
+        if len(nums) not in (3, 4):
+            raise ValueError
+        s, tx, ty = nums[:3]
+        sy = nums[3] if len(nums) == 4 else None
         idx = [int(i) for i in sel.split(",")] if sel else None
     except ValueError:
         sys.exit(usage)
-    return (glyph, idx, s, tx, ty)
+    return (glyph, idx, s, tx, ty, sy)
 
 
-def _spec_str(glyph, idx, s, tx, ty):
+def _spec_str(glyph, idx, s, tx, ty, sy):
     sel = f":{','.join(map(str, idx))}" if idx is not None else ""
-    return f"{glyph}{sel}@{s},{tx},{ty}"
+    ysc = f",{sy}" if sy is not None else ""
+    return f"{glyph}{sel}@{s},{tx},{ty}{ysc}"
 
 
 def main(argv):

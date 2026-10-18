@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>assemble · strokes</title>
+<!--
+  A local authoring aid, not part of the site: the visual front end to
+  shared/hanzi-data/assemble.py. Paste an assemble.py command (or open
+  ?g=図&spec=…), drag the parts into place over a reference glyph, copy the
+  command back out and run it. Read-only: it never writes stroke data.
+-->
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="/tools/assemble/assemble.css">
+</head>
+<body>
+<header>
+  <h1>assemble <span>stroke placement · read-only</span></h1>
+  <form id="load">
+    <input id="cmd" spellcheck="false" autocomplete="off"
+      placeholder="python3 shared/hanzi-data/assemble.py 図 国:0,1@1,0,0 丶@0.33,229,321 …">
+    <button>Load</button>
+  </form>
+</header>
+<main>
+  <section class="stage">
+    <svg id="svg" viewBox="0 0 1024 1024" tabindex="0"></svg>
+    <p class="keys">
+      click a stroke to select its part · drag to move · wheel: scale ·
+      shift+wheel: height only · alt+wheel: width only · arrows: nudge (shift ×10)
+    </p>
+  </section>
+  <aside>
+    <h2>Parts <small>in stroke order</small></h2>
+    <table id="parts"></table>
+    <h2>Reference</h2>
+    <div class="ref">
+      <label>opacity <input id="refOp" type="range" min="0" max="1" step="0.05" value="0.35"></label>
+      <label>size <input id="refSize" type="range" min="700" max="1200" step="2" value="900"></label>
+      <label>x <input id="refX" type="range" min="400" max="620" step="1" value="512"></label>
+      <label>y <input id="refY" type="range" min="780" max="1020" step="1" value="868"></label>
+      <label><input id="saved" type="checkbox"> overlay the saved file</label>
+      <label><input id="nums" type="checkbox" checked> stroke numbers</label>
+    </div>
+    <h2>Animate</h2>
+    <div class="anim"><div id="writer"></div><button id="play">Play</button></div>
+    <h2>Command</h2>
+    <textarea id="out" readonly rows="4"></textarea>
+    <button id="copy">Copy</button> <span id="copied"></span>
+  </aside>
+</main>
+<script src="/shared/vendor/hanzi-writer.min.js"></script>
+<script src="/tools/assemble/assemble.js"></script>
+</body>
+</html>
