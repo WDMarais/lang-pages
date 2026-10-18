@@ -27,7 +27,7 @@ file — the actual cost of a 1000-file check against a small instance.
 
 Two modes. The default is the FAST one (seconds): a single SSH call reports the box
 checkout's HEAD, its worktree status, and a sha1 of every shipped-from-disk file
-(audio banks, draft images), compared here against REF and the local disk — then a
+(audio banks, draft and referent images), compared here against REF and the local disk — then a
 small HTTP sample (gated routes, private paths, one file per top-dir+extension)
 checks what nginx actually serves, the cache invariant included. The full HTTP sweep
 (--http, ~90s) downloads every file instead; it is what a glob or a localhost HOST uses.
@@ -90,7 +90,7 @@ ROUTED = {"kangxi/9/": "kangxi/radical.html", "kangxi/人/": "kangxi/radical.htm
           "kangxi/人": "kangxi/radical.html"}
 # Shipped by deploy.sh's rsync from this disk, not by git: the fast mode hashes these
 # on both ends. (Draft images are gated, so the HTTP sweep could never verify them.)
-DISK_GLOBS = [BANK_GLOB, "draft/kangxi/img/*"]
+DISK_GLOBS = [BANK_GLOB, "draft/kangxi/img/*", "shared/referents/*"]
 DEST = "/var/www/lang-pages"
 UA = "lang-pages-check-deploy (+https://github.com/WDMarais/lang-pages)"
 
@@ -247,7 +247,7 @@ REMOTE = f"""set -e; cd {DEST}
 git rev-parse HEAD; git -C addons rev-parse HEAD 2>/dev/null || echo none
 echo @@; git status --porcelain --untracked-files=no
 echo @@; find audio -mindepth 2 -maxdepth 2 -type f -name '*.mp3' -print0 | xargs -0 -r sha1sum
-find draft/kangxi/img -type f -print0 2>/dev/null | xargs -0 -r sha1sum"""
+find draft/kangxi/img shared/referents -type f -print0 2>/dev/null | xargs -0 -r sha1sum"""
 
 
 def box_state(ssh_host, key):

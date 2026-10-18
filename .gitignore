@@ -33,3 +33,8 @@ tools/preview/assets/*
 # draft Kangxi gallery images: regenerable from the local QC pack by data/kangxi-import.py,
 # shipped to the box by scripts/deploy.sh's rsync (like the audio banks) — not git.
 /draft/kangxi/img/
+
+# shipped referent images: data/referents.json (tracked) records each file with its
+# source, credit and license; the bytes ship by scripts/deploy.sh's rsync — not git,
+# so swapped or re-cropped images don't pile up in history.
+/shared/referents/
