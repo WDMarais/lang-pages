@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Audit the shipped referent images for one picture shipped twice.
+"""Audit the shipped referent images for one file shipped twice.
 
 Across ALL of data/referents.json (not per fold run), every pair of images is checked
 for the same source (imaging.source_key — so `Sheep,_Lake` and `Sheep%2C_Lake` are
-one file), identical bytes, and the same picture (perceptual hash within
-imaging.NEAR_DUP — a re-encode or resize of one image). Those are errors. A repeat
+one file) and identical bytes. Those are errors. The perceptual hash is a fold-time
+check only (referents-from-qc.py, overridable per row): over the whole store it mostly
+matches look-alike colour layouts (a sparrow on a grey rail vs a pig's snout). A repeat
 author inside one referent is listed for a spot-check only: one photographer often
 has several good, different shots.
 
@@ -17,7 +18,6 @@ import itertools
 import json
 import sys
 from collections import defaultdict
-from concurrent.futures import ThreadPoolExecutor
 
 import imaging
 import paths
@@ -29,19 +29,15 @@ def main():
     referents = json.load(open(paths.DATA / "referents.json", encoding="utf-8"))
     images = [(slug, im) for slug, e in referents.items() for im in e.get("images", [])
               if (REFDIR / im["file"]).exists()]
-    with ThreadPoolExecutor() as pool:
-        hashes = list(pool.map(lambda si: imaging.phash(REFDIR / si[1]["file"]), images))
     digests = [hashlib.sha256((REFDIR / im["file"]).read_bytes()).hexdigest() for _, im in images]
 
     dupes = []
-    for (i, (sa, a)), (j, (sb, b)) in itertools.combinations(enumerate(images), 2):
+    for (i, (_, a)), (j, (_, b)) in itertools.combinations(enumerate(images), 2):
         why = []
         if a.get("source") and imaging.source_key(a["source"]) == imaging.source_key(b.get("source", "")):
             why.append("same source")
         if digests[i] == digests[j]:
             why.append("identical bytes")
-        if hashes[i] and hashes[j] and (d := imaging.phash_distance(hashes[i], hashes[j])) <= imaging.NEAR_DUP:
-            why.append(f"same picture (phash {d:.1f})")
         if why:
             dupes.append((a["file"], b["file"], ", ".join(why)))
 
