@@ -20,6 +20,7 @@ import importlib.util
 import json
 import sys
 
+import imaging
 import paths
 
 DRAFT = paths.ROOT / "draft" / "kangxi"
@@ -33,8 +34,10 @@ def fold_module():
     return mod
 
 
-def picks(rad, notes, room):
-    """Up to `room` images for one radical: lead first, then the other touchstones."""
+def picks(rad, notes, room, have_sources=()):
+    """Up to `room` images for one radical: lead first, then the other touchstones. A
+    repeat of a picked or already-folded image (same source or title, however spelled)
+    is passed over, so the next touchstone fills its place."""
     over = notes.get("images", {})
     keep = [im for im in rad["images"]
             if over.get(im["id"], {}).get("tier", im["tier"]) == "keep"]
@@ -46,7 +49,15 @@ def picks(rad, notes, room):
         print(f"  {rad['num']} {rad['glyph']}: no ★ lead in notes.json — using the first touchstone",
               file=sys.stderr)
     order = ([first] if first else []) + [im for im in keep if im is not first]
-    return order[:max(room, 0)]
+    seen, out = set(have_sources), []
+    for im in order:
+        keys = {imaging.source_key(im["source"]), "title:" + imaging.title_key(im.get("title", ""))}
+        keys.discard("title:")
+        if keys & seen:
+            continue
+        seen |= keys
+        out.append(im)
+    return out[:max(room, 0)]
 
 
 def main():
@@ -68,10 +79,12 @@ def main():
     for n in args.nums:
         rad = gallery[n]
         rid = d2g.get(rad["glyph"], f"r:{rad['slug']}")
-        have = len(referents.get(rid[2:], {}).get("images", []))
-        for im in picks(rad, notes.get(str(n), {}), args.total - have):
+        folded = referents.get(rid[2:], {}).get("images", [])
+        have_sources = {imaging.source_key(im.get("source", "")) for im in folded}
+        for im in picks(rad, notes.get(str(n), {}), args.total - len(folded), have_sources):
             rows.append({"num": n, "glyph": rad["glyph"], "slug": rad["slug"], "file": im["id"],
-                         "path": im["file"], "credit": im["credit"], "license": im["license"],
+                         "path": im["file"], "title": im.get("title", ""),
+                         "credit": im["credit"], "license": im["license"],
                          "source": im["source"], "decision": "keep"})
     json.dump({"decisions": rows}, sys.stdout, ensure_ascii=False, indent=2)
     print()
