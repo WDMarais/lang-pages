@@ -17332,6 +17332,96 @@
       "kind": "denotes"
     },
     {
+      "from": "g:打",
+      "to": "w:打开@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:开",
+      "to": "w:打开@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:打开@cn",
+      "to": "r:open",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:活",
+      "to": "w:活动@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:动",
+      "to": "w:活动@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:活动@cn",
+      "to": "r:activity",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:开",
+      "to": "w:开门@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:門",
+      "to": "w:开门@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:开门@cn",
+      "to": "r:open-door",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:开",
+      "to": "w:开心@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:心",
+      "to": "w:开心@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:开心@cn",
+      "to": "r:happy",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:开",
+      "to": "w:开口@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "w:开口@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:开口@cn",
+      "to": "r:start-to-speak",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:分",
+      "to": "w:分开@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:开",
+      "to": "w:分开@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:分开@cn",
+      "to": "r:separate",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
