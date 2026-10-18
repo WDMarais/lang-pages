@@ -67,7 +67,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # audio banks + page data + the app code/shell — the code globs are cheap to sweep
 # and are what exercises the cache-policy invariant (a mutable asset served immutable).
-DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html"]
+DEFAULT_PATTERNS = ["audio/*.mp3", "*.json", "*.js", "*.css", "*.html",
+                    "*.webp", "*.svg", "*.png", "*.jpg"]
 # The site audio banks (audio/{cn,jp,kana,sent}/) are gitignored generated clips, so
 # they're checked against the local disk instead of the ref (bank_clips). Lesson-dir
 # audio (xi-zhuang/audio/…) is still tracked and matches neither.
@@ -302,12 +303,16 @@ def fast(host, ref, ssh_host, key, jobs):
 
     items = expected(ref, DEFAULT_PATTERNS)
     probes = sample(items) + routed_items(ref) + private_items()
-    print(f"==> box {head[:10]} vs {ref}; {len(local)} disk-shipped files hashed;"
-          f" HTTP sample of {len(probes)} files (+{len(GATED)} gated routes) on {host}")
+    # A git-shipped file is verified by the checkout as a whole (HEAD == ref, no tracked
+    # file modified), not hashed one by one — so it is counted here, not in `local`.
+    n_git = len(tracked(ref))
+    print(f"==> box {head[:10]} vs {ref}: {n_git} git-shipped files (by HEAD + clean status);"
+          f" {len(local)} disk-shipped files hashed; HTTP sample of {len(probes)} files"
+          f" (+{len(GATED)} gated routes) on {host}")
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         problems += [p for res in pool.map(lambda it: probe("https", host, ref, it), probes) for p in res]
         problems += [p for res in pool.map(lambda r: probe_gated("https", host, r), GATED) for p in res]
-    return problems, len(local) + len(probes)
+    return problems, n_git + len(local)
 
 
 def site_domain():
