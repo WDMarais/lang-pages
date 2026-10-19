@@ -28,8 +28,8 @@ Foundational:
 
 - **笔画 · strokes/** — the basic strokes, Chinese and Japanese side by side, with
   stroke-order animation and audio.
-- **部首 · kangxi/** — the 214 Kangxi radicals (real cards where we have the glyph,
-  grey stubs where we don't) plus a small annex of non-Kangxi components.
+- **部首 · kangxi/** — the 214 Kangxi radicals, each with free-licensed photos of
+  what it stands for and its own page (/kangxi/<n>/), plus a small annex of non-Kangxi components.
 - **单字 · characters/** — standalone and composite characters, same comparison card.
 - **字形图 · graph/** — a current-glyph-centered local-graph view over the data
   layer (a compact tier ladder + a radial ego graph). The browse/lookup consumer

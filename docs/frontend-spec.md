@@ -24,7 +24,7 @@ data-src="X.json">` + a local built JSON. Same template, differ only by data + a
 | page | shows | data | decision |
 |------|-------|------|----------|
 | `/characters/` | standalone/composite chars, 中·日 comparison | `characters.json` | **keep** |
-| `/kangxi/` | the 214 Kangxi radicals (cards + grey stubs) | `kangxi.json` | **keep** |
+| `/kangxi/` | the 214 Kangxi radicals (cards + referent photos; per-radical pages /kangxi/<n>/) | `kangxi.json` | **keep** |
 | `/strokes/` | the 8 basic strokes, animated | `strokes.json` | **keep** |
 | `/jp/` | JP-first focus view (音/訓/語彙) | graph substrate | **keep — fold renderer** (see contract) |
 
