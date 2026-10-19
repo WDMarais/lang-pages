@@ -6402,7 +6402,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "jin1"
+      "cnAudioKey": "jin1",
+      "jpAudioKey": "kin"
     },
     {
       "id": "r:axe",
@@ -12181,7 +12182,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "qing1"
+      "cnAudioKey": "qing1",
+      "jpAudioKey": "sei"
     },
     {
       "id": "r:blue-green",
@@ -23691,6 +23693,26 @@
       "reading": "そら",
       "gloss": "sky",
       "jpAudioKey": "sora"
+    },
+    {
+      "id": "w:草@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "草",
+      "reading": "くさ",
+      "gloss": "grass",
+      "jpAudioKey": "kusa"
+    },
+    {
+      "id": "w:音@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "音",
+      "reading": "おと",
+      "gloss": "sound",
+      "jpAudioKey": "oto"
     },
     {
       "id": "w:大声@cn",
