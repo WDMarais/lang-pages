@@ -14091,6 +14091,24 @@
       "label": "hat-shape component"
     },
     {
+      "id": "g:𧘇",
+      "kind": "glyph",
+      "glyph": "𧘇",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnExAudioKey": "yi1",
+      "jpExAudioKey": "koromo"
+    },
+    {
+      "id": "r:lower-half-of",
+      "kind": "referent",
+      "label": "lower half of 衣"
+    },
+    {
       "id": "g:乚",
       "kind": "glyph",
       "glyph": "乚",
@@ -23663,6 +23681,26 @@
       "reading": "むぎ",
       "gloss": "wheat; barley",
       "jpAudioKey": "mugi"
+    },
+    {
+      "id": "w:空@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "空",
+      "reading": "そら",
+      "gloss": "sky",
+      "jpAudioKey": "sora"
+    },
+    {
+      "id": "w:大声@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大声",
+      "reading": "dàshēng",
+      "gloss": "loud voice; loudly",
+      "cnAudioKey": "da4sheng1"
     },
     {
       "id": "w:打开@cn",

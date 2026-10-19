@@ -3072,6 +3072,16 @@
       "kind": "denotes"
     },
     {
+      "from": "g:𧘇",
+      "to": "r:lower-half-of",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:𧘇",
+      "to": "g:衣",
+      "kind": "composes"
+    },
+    {
       "from": "g:乚",
       "to": "r:vertical-curve-hook",
       "kind": "denotes"
@@ -7082,21 +7092,6 @@
       "kind": "composes"
     },
     {
-      "from": "g:丿",
-      "to": "g:衣",
-      "kind": "composes"
-    },
-    {
-      "from": "g:㇙",
-      "to": "g:衣",
-      "kind": "composes"
-    },
-    {
-      "from": "g:㇏",
-      "to": "g:衣",
-      "kind": "composes"
-    },
-    {
       "from": "g:兀",
       "to": "g:襾",
       "kind": "composes"
@@ -8424,6 +8419,21 @@
     {
       "from": "g:㇏",
       "to": "g:𠆢",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:𧘇",
+      "kind": "composes"
+    },
+    {
+      "from": "g:㇙",
+      "to": "g:𧘇",
+      "kind": "composes"
+    },
+    {
+      "from": "g:㇏",
+      "to": "g:𧘇",
       "kind": "composes"
     },
     {
@@ -17329,6 +17339,31 @@
     {
       "from": "w:麦@jp",
       "to": "r:wheat",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:空",
+      "to": "w:空@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:空@jp",
+      "to": "r:sky",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:大",
+      "to": "w:大声@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:声",
+      "to": "w:大声@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:大声@cn",
+      "to": "r:loud-voice",
       "kind": "denotes"
     },
     {
