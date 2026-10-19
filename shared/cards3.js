@@ -242,7 +242,7 @@ function refImages(referents) {
     (r.images || []).map(im => ({ ...im, label: r.label })));
 }
 
-const refTitle = im => `${im.label} · ${im.credit || 'Wikimedia Commons'}${im.license ? ' (' + im.license + ')' : ''}`;
+const refTitle = im => `${im.label} · ${im.credit || 'unknown author'}${im.license ? ' (' + im.license + ')' : ''}`;
 
 // Hero collage: show up to 4 available referents at once — the CC0 schematic (the
 // controlled anchor) alongside real photos. Layout is count-aware (1 fills, 2

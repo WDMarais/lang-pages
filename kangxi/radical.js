@@ -102,7 +102,7 @@ function render(cards, n) {
     const im = order[at];
     lb.querySelector('img').src = deckUrl(im.src);
     lb.querySelector('.lb-cap').innerHTML = `<div class="lb-credit">${esc(im.label)} · ${esc(im.credit || 'unknown author')}`
-      + `${im.license ? ` · ${esc(im.license)}` : ''} · <a href="/credits/">credits</a></div>`;
+      + `${im.license ? ` · ${esc(im.license)}` : ''} · <a href="/credits/#${encodeURIComponent(im.src.split('/').pop())}">credits</a></div>`;
     lb.classList.add('on');
   };
   document.querySelector('.kx-senses').onclick = e => {

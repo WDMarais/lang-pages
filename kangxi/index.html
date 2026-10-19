@@ -28,10 +28,37 @@
 
 <section class="bg-white">
   <div class="wrap">
-    <div class="sec-label"><span class="en">How to read this</span><span class="zh-alt">说明</span></div>
-    <h2>「部首」其实是四样东西</h2>
+    <div class="sec-label"><span class="en">What this is</span><span class="zh-alt">说明</span></div>
+    <h2>看图认部首</h2>
     <div class="sec-rule"></div>
 
+    <p class="intro">
+      汉字由 214 个康熙部首搭成。这里每个部首都配上它所指的<strong>实物照片</strong>——马就是马，
+      雨就是雨——再加笔顺动画、中文与日文读音。点卡片打开该部首的单页，点 ▶ 听发音。
+      <span class="en">Chinese characters and Japanese kanji are built from 214 Kangxi radicals. Each one
+      here is shown with <strong>photos of the thing it stands for</strong> — the horse, the rain, the
+      hand — plus stroke-order animation and Chinese and Japanese readings. Tap a card to open the
+      radical's own page; tap ▶ to hear it.</span>
+    </p>
+    <p class="intro">
+      先认实物，再记名字：照片是答案，不是翻译。少数部首（一、二、丨……）是抽象符号，暂时只有字形。
+      <span class="en">The thing first, then its name: the picture is the meaning, not an English
+      word. A few radicals (一, 二, 丨 …) are abstract marks and show only the glyph for now.</span>
+    </p>
+
+    <div class="legend">
+      <span><i class="lg-cn"></i> 中文 · 拼音</span>
+      <span><i class="lg-jp"></i> 日本語 · 仮名 —
+        <span class="en">right/上角 「日本語」 toggles the reading language</span>
+        <span class="zh-alt">点右上「日本語」切换读音语言</span></span>
+      <span class="lg-note">№ <span class="en">Kangxi index number</span><span class="zh-alt">部首序号</span></span>
+      <span class="lg-note"><span class="en">photos are free-licensed · <a href="/credits/">credits</a></span><span class="zh-alt">照片均为自由许可 · <a href="/credits/">来源</a></span></span>
+    </div>
+
+    <div id="cards" data-src="kangxi.json" data-layout="radical"></div>
+
+    <details class="intro" style="margin-top:2rem">
+    <summary><span class="en">Aside: "radical" means four different things</span><span class="zh-alt">附注：「部首」其实是四样东西</span></summary>
     <p class="intro">
       大家把好几样东西都叫「radical / 部首」，其实要分开：
       <span class="en">"Radical" gets used for four different things that are worth keeping apart:</span>
@@ -49,24 +76,7 @@
       メ radicals) — a convenience of the course, not a fact about the glyph, so it no longer
       decides which page a glyph lives on.</span>
     </p>
-    <p class="intro">
-      本页是<strong>完整的 214</strong>：已建好的显示整卡，其余是<strong>灰色占位</strong>——
-      是一份能逐步补全的清单（连同象形来源图，稍后加入）。点 ▶ 听发音，点卡片打开该部首的单页。
-      <span class="en">This page is the <strong>complete 214</strong>: built ones show a full card,
-      the rest are <strong>grey stubs</strong> — an honest deck to fill in over time (referent
-      images for the pictographs are coming). Tap ▶ for audio; tap a card to open that radical's own page.</span>
-    </p>
-
-    <div class="legend">
-      <span><i class="lg-cn"></i> 中文 · 拼音</span>
-      <span><i class="lg-jp"></i> 日本語 · 仮名 —
-        <span class="en">right/上角 「日本語」 toggles the reading language</span>
-        <span class="zh-alt">点右上「日本語」切换读音语言</span></span>
-      <span class="lg-note">№ <span class="en">Kangxi index number</span><span class="zh-alt">部首序号</span></span>
-      <span class="lg-note"><span class="en">right panel: referent images · <a href="/credits/">credits</a></span><span class="zh-alt">右栏：象形参照图 · <a href="/credits/">来源</a></span></span>
-    </div>
-
-    <div id="cards" data-src="kangxi.json" data-layout="radical"></div>
+    </details>
 
     <p class="intro" style="margin-top:2rem">
       → <a href="/strokes/">笔画</a>
