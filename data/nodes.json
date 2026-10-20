@@ -108,6 +108,7 @@
       },
       "cnAudioKey": "tou2",
       "cnExAudioKey": "liu4",
+      "jpAudioKey": "nabebuta",
       "jpExAudioKey": "roku"
     },
     {
@@ -123,7 +124,7 @@
         },
         {
           "file": "lid-02.webp",
-          "credit": "https://www.metmuseum.org/art/collection/search/246195",
+          "credit": "The Metropolitan Museum of Art",
           "license": "CC0",
           "source": "https://commons.wikimedia.org/wiki/File:Dish_with_lid_MET_969129b.jpg"
         },
@@ -423,7 +424,9 @@
         "image": ""
       },
       "cnAudioKey": "ru4",
-      "jpAudioKey": "hairu"
+      "cnExAudioKey": "quan2",
+      "jpAudioKey": "hairu",
+      "jpExAudioKey": "zen"
     },
     {
       "id": "r:enter",
@@ -508,6 +511,7 @@
       },
       "cnAudioKey": "bao1",
       "cnExAudioKey": "bao1",
+      "jpAudioKey": "tsutsumigamae",
       "jpExAudioKey": "tsutsumu"
     },
     {
@@ -2004,7 +2008,9 @@
         "image": ""
       },
       "cnAudioKey": "mi4",
+      "cnExAudioKey": "hong2",
       "jpAudioKey": "ito",
+      "jpExAudioKey": "kei",
       "senses": [
         {
           "gloss": "silk; thread",
@@ -2084,6 +2090,20 @@
       "label": "thread"
     },
     {
+      "id": "g:红",
+      "kind": "glyph",
+      "glyph": "红",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:経",
+      "kind": "glyph",
+      "glyph": "経",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:白",
       "kind": "glyph",
       "glyph": "白",
@@ -2094,7 +2114,9 @@
         "image": ""
       },
       "cnAudioKey": "bai2",
-      "jpAudioKey": "shiro"
+      "cnExAudioKey": "bai3",
+      "jpAudioKey": "shiro",
+      "jpExAudioKey": "hyaku"
     },
     {
       "id": "r:white",
@@ -2353,6 +2375,7 @@
       },
       "cnAudioKey": "er2",
       "cnExAudioKey": "yuan2",
+      "jpAudioKey": "hitoashi",
       "jpExAudioKey": "gen",
       "script": {
         "traditional": [
@@ -2453,6 +2476,7 @@
       },
       "cnAudioKey": "han4",
       "cnExAudioKey": "yuan2",
+      "jpAudioKey": "gandare",
       "jpExAudioKey": "gen"
     },
     {
@@ -2643,6 +2667,7 @@
       },
       "cnAudioKey": "shi1",
       "cnExAudioKey": "wu1",
+      "jpAudioKey": "shikabane",
       "jpExAudioKey": "ya"
     },
     {
@@ -2883,6 +2908,7 @@
       },
       "cnAudioKey": "mian2",
       "cnExAudioKey": "jia1",
+      "jpAudioKey": "ukanmuri",
       "jpExAudioKey": "ie"
     },
     {
@@ -3264,6 +3290,7 @@
       },
       "cnAudioKey": "jiong1",
       "cnExAudioKey": "nei4",
+      "jpAudioKey": "keigamae",
       "jpExAudioKey": "uchi"
     },
     {
@@ -3461,7 +3488,7 @@
         },
         {
           "file": "meat-02.webp",
-          "credit": "https://visualsonline.cancer.gov/details.cfm?imageid=2402",
+          "credit": "Unknown photographer, National Cancer Institute",
           "license": "Public Domain",
           "source": "https://commons.wikimedia.org/wiki/File:FoodMeat.jpg"
         },
@@ -3853,7 +3880,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yi3"
+      "cnAudioKey": "yi3",
+      "cnExAudioKey": "jiu3",
+      "jpAudioKey": "otsu",
+      "jpExAudioKey": "kyuu"
     },
     {
       "id": "r:second",
@@ -3898,7 +3928,10 @@
             "glyph": "習"
           }
         ]
-      }
+      },
+      "variants": [
+        "習"
+      ]
     },
     {
       "id": "r:practise",
@@ -4716,7 +4749,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "mi4"
+      "cnAudioKey": "mi4",
+      "cnExAudioKey": "xie3",
+      "jpAudioKey": "wakanmuri",
+      "jpExAudioKey": "sha"
     },
     {
       "id": "r:cover",
@@ -4861,7 +4897,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "bing1"
+      "cnAudioKey": "bing1",
+      "cnExAudioKey": "dong1",
+      "jpAudioKey": "hyou",
+      "jpExAudioKey": "fuyu"
     },
     {
       "id": "r:ice",
@@ -4940,7 +4979,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ji1"
+      "cnAudioKey": "ji1",
+      "cnExAudioKey": "deng4",
+      "jpAudioKey": "ki",
+      "jpExAudioKey": "sho"
     },
     {
       "id": "r:table",
@@ -4949,13 +4991,13 @@
       "images": [
         {
           "file": "table-01.webp",
-          "credit": "https://www.metmuseum.org/art/collection/search/460503",
+          "credit": "The Metropolitan Museum of Art",
           "license": "CC0",
           "source": "https://commons.wikimedia.org/wiki/File:Small_table_MET_SLP1961-1_7924.jpg"
         },
         {
           "file": "table-02.webp",
-          "credit": "https://www.metmuseum.org/art/collection/search/205793",
+          "credit": "The Metropolitan Museum of Art",
           "license": "CC0",
           "source": "https://commons.wikimedia.org/wiki/File:Small_oblong_table_MET_DP109218.jpg"
         },
@@ -4998,6 +5040,20 @@
       ]
     },
     {
+      "id": "g:凳",
+      "kind": "glyph",
+      "glyph": "凳",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:処",
+      "kind": "glyph",
+      "glyph": "処",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:凵",
       "kind": "glyph",
       "glyph": "凵",
@@ -5007,7 +5063,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "kan3"
+      "cnAudioKey": "kan3",
+      "cnExAudioKey": "chu1",
+      "jpAudioKey": "ukebako",
+      "jpExAudioKey": "shutsu"
     },
     {
       "id": "r:open-box",
@@ -5234,7 +5293,9 @@
         "image": ""
       },
       "cnAudioKey": "bi3",
-      "jpAudioKey": "hi"
+      "cnExAudioKey": "bei3",
+      "jpAudioKey": "hi",
+      "jpExAudioKey": "ka"
     },
     {
       "id": "r:spoon",
@@ -5328,7 +5389,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "fang1"
+      "cnAudioKey": "fang1",
+      "cnExAudioKey": "jiang4",
+      "jpAudioKey": "hakogamae",
+      "jpExAudioKey": "shou"
     },
     {
       "id": "r:box",
@@ -5344,6 +5408,13 @@
       ]
     },
     {
+      "id": "g:匠",
+      "kind": "glyph",
+      "glyph": "匠",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:匸",
       "kind": "glyph",
       "glyph": "匸",
@@ -5353,7 +5424,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "xi4"
+      "cnAudioKey": "xi4",
+      "cnExAudioKey": "pi3",
+      "jpAudioKey": "kakushigamae",
+      "jpExAudioKey": "ku"
     },
     {
       "id": "r:hiding-enclosure",
@@ -5379,6 +5453,20 @@
           "source": "https://commons.wikimedia.org/wiki/File:Hiding_Painted_Turtle.jpg"
         }
       ]
+    },
+    {
+      "id": "g:匹",
+      "kind": "glyph",
+      "glyph": "匹",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:区",
+      "kind": "glyph",
+      "glyph": "区",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:午",
@@ -5427,9 +5515,26 @@
         "image": ""
       },
       "cnAudioKey": "bu3",
+      "cnExAudioKey": "wo4",
+      "jpAudioKey": "boku",
+      "jpExAudioKey": "sen",
       "variants": [
         "ト"
       ]
+    },
+    {
+      "id": "g:卧",
+      "kind": "glyph",
+      "glyph": "卧",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:占",
+      "kind": "glyph",
+      "glyph": "占",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:卩",
@@ -5441,7 +5546,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "jie2"
+      "cnAudioKey": "jie2",
+      "cnExAudioKey": "wei1",
+      "jpAudioKey": "fushizukuri",
+      "jpExAudioKey": "ki"
     },
     {
       "id": "r:seal",
@@ -5487,6 +5595,13 @@
       ]
     },
     {
+      "id": "g:危",
+      "kind": "glyph",
+      "glyph": "危",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:厶",
       "kind": "glyph",
       "glyph": "厶",
@@ -5497,6 +5612,9 @@
         "image": ""
       },
       "cnAudioKey": "si1",
+      "cnExAudioKey": "qu4",
+      "jpAudioKey": "shi",
+      "jpExAudioKey": "kyo",
       "variants": [
         "ム"
       ]
@@ -5574,7 +5692,9 @@
         "image": ""
       },
       "cnAudioKey": "you4",
-      "jpAudioKey": "mata"
+      "cnExAudioKey": "you3",
+      "jpAudioKey": "mata",
+      "jpExAudioKey": "shu"
     },
     {
       "id": "g:及",
@@ -5978,7 +6098,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wei2"
+      "cnAudioKey": "wei2",
+      "cnExAudioKey": "si4",
+      "jpAudioKey": "kunigamae",
+      "jpExAudioKey": "koku"
     },
     {
       "id": "r:enclosure",
@@ -6203,7 +6326,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shi4"
+      "cnAudioKey": "shi4",
+      "cnExAudioKey": "sheng1",
+      "jpAudioKey": "shi",
+      "jpExAudioKey": "koe"
     },
     {
       "id": "r:scholar",
@@ -6313,7 +6439,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhi3"
+      "cnAudioKey": "zhi3",
+      "cnExAudioKey": "chu4",
+      "jpAudioKey": "fuyugashira",
+      "jpExAudioKey": "hen"
     },
     {
       "id": "r:follow-behind",
@@ -6353,6 +6482,13 @@
       ]
     },
     {
+      "id": "g:変",
+      "kind": "glyph",
+      "glyph": "変",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:处",
       "kind": "glyph",
       "glyph": "处",
@@ -6382,12 +6518,22 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "sui1"
+      "cnAudioKey": "sui1",
+      "cnExAudioKey": "xia4",
+      "jpAudioKey": "suinyou",
+      "jpExAudioKey": "ka"
     },
     {
       "id": "r:go-slowly",
       "kind": "referent",
       "label": "go slowly"
+    },
+    {
+      "id": "g:夏",
+      "kind": "glyph",
+      "glyph": "夏",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:外",
@@ -6750,7 +6896,9 @@
         "image": ""
       },
       "cnAudioKey": "cun4",
-      "jpAudioKey": "sun"
+      "cnExAudioKey": "dui4",
+      "jpAudioKey": "sun",
+      "jpExAudioKey": "shou"
     },
     {
       "id": "r:inch",
@@ -6963,7 +7111,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wang1"
+      "cnAudioKey": "wang1",
+      "cnExAudioKey": "jiu4",
+      "jpAudioKey": "dainomageashi",
+      "jpExAudioKey": "shuu"
     },
     {
       "id": "r:lame",
@@ -7003,6 +7154,13 @@
       ]
     },
     {
+      "id": "g:就",
+      "kind": "glyph",
+      "glyph": "就",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:屮",
       "kind": "glyph",
       "glyph": "屮",
@@ -7012,7 +7170,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "che4"
+      "cnAudioKey": "che4",
+      "jpAudioKey": "tetsu",
+      "jpExAudioKey": "ton"
     },
     {
       "id": "r:sprout",
@@ -7062,6 +7222,13 @@
           "source": "https://commons.wikimedia.org/wiki/File:DysAmb.jpg"
         }
       ]
+    },
+    {
+      "id": "g:屯",
+      "kind": "glyph",
+      "glyph": "屯",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:巛",
@@ -7207,7 +7374,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "jin1"
+      "cnAudioKey": "jin1",
+      "cnExAudioKey": "bu4",
+      "jpAudioKey": "kin",
+      "jpExAudioKey": "shi"
     },
     {
       "id": "r:cloth",
@@ -7257,6 +7427,13 @@
           "source": "https://commons.wikimedia.org/wiki/File:One_big_towel_beside_a_smaller_towel.jpg"
         }
       ]
+    },
+    {
+      "id": "g:布",
+      "kind": "glyph",
+      "glyph": "布",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:市",
@@ -7318,7 +7495,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gan1"
+      "cnAudioKey": "gan1",
+      "cnExAudioKey": "nian2",
+      "jpAudioKey": "kan",
+      "jpExAudioKey": "toshi"
     },
     {
       "id": "r:dry",
@@ -7415,7 +7595,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yao1"
+      "cnAudioKey": "yao1",
+      "cnExAudioKey": "xiang1",
+      "jpAudioKey": "itogashira",
+      "jpExAudioKey": "you"
     },
     {
       "id": "r:short-thread",
@@ -7430,7 +7613,7 @@
         },
         {
           "file": "short-thread-02.webp",
-          "credit": "The Portable Antiquities Scheme/ The Trustees of the British Museum",
+          "credit": "The Portable Antiquities Scheme / The Trustees of the British Museum",
           "license": "CC BY-SA 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Medieval_thread_from_within_a_thimble_(plan)._(FindID_515192).jpg"
         },
@@ -7467,6 +7650,20 @@
       ]
     },
     {
+      "id": "g:乡",
+      "kind": "glyph",
+      "glyph": "乡",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:幼",
+      "kind": "glyph",
+      "glyph": "幼",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:广",
       "kind": "glyph",
       "glyph": "广",
@@ -7476,7 +7673,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "guang3"
+      "cnAudioKey": "guang3",
+      "cnExAudioKey": "ying1",
+      "jpAudioKey": "madare",
+      "jpExAudioKey": "do"
     },
     {
       "id": "r:shelter",
@@ -7508,6 +7708,20 @@
           "source": "https://www.flickr.com/photos/pinkmoose/2877502563/"
         }
       ]
+    },
+    {
+      "id": "g:应",
+      "kind": "glyph",
+      "glyph": "应",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:度",
+      "kind": "glyph",
+      "glyph": "度",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:広",
@@ -7550,7 +7764,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yin3"
+      "cnAudioKey": "yin3",
+      "cnExAudioKey": "jian4",
+      "jpAudioKey": "ennyou",
+      "jpExAudioKey": "ken"
     },
     {
       "id": "r:stride",
@@ -7572,6 +7789,13 @@
       ]
     },
     {
+      "id": "g:建",
+      "kind": "glyph",
+      "glyph": "建",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:廾",
       "kind": "glyph",
       "glyph": "廾",
@@ -7581,7 +7805,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gong3"
+      "cnAudioKey": "gong3",
+      "cnExAudioKey": "kai1",
+      "jpAudioKey": "nijuuashi",
+      "jpExAudioKey": "ben"
     },
     {
       "id": "r:two-hands",
@@ -7590,7 +7817,7 @@
       "images": [
         {
           "file": "two-hands-01.webp",
-          "credit": "https://www.metmuseum.org/art/collection/search/271614",
+          "credit": "The Metropolitan Museum of Art",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:-Margaret_Prosser%27s_Clasped_Hands_in_Lap-_MET_DP224381_cropped.jpg"
         },
@@ -7613,6 +7840,13 @@
           "source": "https://www.flickr.com/photos/basykes/472399630/"
         }
       ]
+    },
+    {
+      "id": "g:弁",
+      "kind": "glyph",
+      "glyph": "弁",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:廿",
@@ -7666,7 +7900,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yi4"
+      "cnAudioKey": "yi4",
+      "jpAudioKey": "shikigamae",
+      "jpExAudioKey": "shiki"
     },
     {
       "id": "r:shoot",
@@ -7680,6 +7916,13 @@
           "source": "https://www.flickr.com/photos/cobaltfish/9339364961/"
         }
       ]
+    },
+    {
+      "id": "g:式",
+      "kind": "glyph",
+      "glyph": "式",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:引",
@@ -7731,6 +7974,9 @@
         "image": ""
       },
       "cnAudioKey": "ji4",
+      "cnExAudioKey": "dang1",
+      "jpAudioKey": "keigashira",
+      "jpExAudioKey": "tou",
       "variants": [
         "ヨ"
       ]
@@ -7795,7 +8041,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shan1"
+      "cnAudioKey": "shan1",
+      "cnExAudioKey": "xing2",
+      "jpAudioKey": "sanzukuri",
+      "jpExAudioKey": "kei"
     },
     {
       "id": "r:bristle",
@@ -7907,7 +8156,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chi4"
+      "cnAudioKey": "chi4",
+      "cnExAudioKey": "hen3",
+      "jpAudioKey": "gyouninben",
+      "jpExAudioKey": "toku"
     },
     {
       "id": "r:step",
@@ -8004,11 +8256,20 @@
         "image": ""
       },
       "cnAudioKey": "xin1",
+      "cnExAudioKey": "mang2",
       "jpAudioKey": "kokoro",
+      "jpExAudioKey": "kan",
       "variants": [
         "⺗",
         "忄"
       ]
+    },
+    {
+      "id": "g:忙",
+      "kind": "glyph",
+      "glyph": "忙",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:忄",
@@ -8085,7 +8346,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ge1"
+      "cnAudioKey": "ge1",
+      "cnExAudioKey": "wo3",
+      "jpAudioKey": "ka",
+      "jpExAudioKey": "sei"
     },
     {
       "id": "r:halberd",
@@ -8247,7 +8511,9 @@
         "image": ""
       },
       "cnAudioKey": "hu4",
+      "cnExAudioKey": "fang2",
       "jpAudioKey": "to",
+      "jpExAudioKey": "sho",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -8275,6 +8541,20 @@
           "source": "https://commons.wikimedia.org/wiki/File:Single_open_door.svg"
         }
       ]
+    },
+    {
+      "id": "g:房",
+      "kind": "glyph",
+      "glyph": "房",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:所",
+      "kind": "glyph",
+      "glyph": "所",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:扌",
@@ -8368,6 +8648,9 @@
         "image": ""
       },
       "cnAudioKey": "pu1",
+      "cnExAudioKey": "jiao4",
+      "jpAudioKey": "bokuzukuri",
+      "jpExAudioKey": "sei",
       "variants": [
         "攵"
       ]
@@ -8514,7 +8797,9 @@
         "image": ""
       },
       "cnAudioKey": "wen2",
-      "jpAudioKey": "bun"
+      "cnExAudioKey": "ban1",
+      "jpAudioKey": "bun",
+      "jpExAudioKey": "sai"
     },
     {
       "id": "r:writing",
@@ -8542,6 +8827,20 @@
       ]
     },
     {
+      "id": "g:斑",
+      "kind": "glyph",
+      "glyph": "斑",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:斎",
+      "kind": "glyph",
+      "glyph": "斎",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:斗",
       "kind": "glyph",
       "glyph": "斗",
@@ -8551,7 +8850,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "dou3"
+      "cnAudioKey": "dou3",
+      "cnExAudioKey": "liao4",
+      "jpAudioKey": "to",
+      "jpExAudioKey": "ryou"
     },
     {
       "id": "r:dipper",
@@ -8573,6 +8875,13 @@
       ]
     },
     {
+      "id": "g:料",
+      "kind": "glyph",
+      "glyph": "料",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:斤",
       "kind": "glyph",
       "glyph": "斤",
@@ -8583,7 +8892,9 @@
         "image": ""
       },
       "cnAudioKey": "jin1",
-      "jpAudioKey": "kin"
+      "cnExAudioKey": "xin1",
+      "jpAudioKey": "kin",
+      "jpExAudioKey": "shin"
     },
     {
       "id": "r:axe",
@@ -8617,6 +8928,13 @@
       ]
     },
     {
+      "id": "g:新",
+      "kind": "glyph",
+      "glyph": "新",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:方",
       "kind": "glyph",
       "glyph": "方",
@@ -8627,7 +8945,9 @@
         "image": ""
       },
       "cnAudioKey": "fang1",
-      "jpAudioKey": "hou"
+      "cnExAudioKey": "pang2",
+      "jpAudioKey": "hou",
+      "jpExAudioKey": "shi"
     },
     {
       "id": "r:square",
@@ -8655,6 +8975,20 @@
       ]
     },
     {
+      "id": "g:旁",
+      "kind": "glyph",
+      "glyph": "旁",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:施",
+      "kind": "glyph",
+      "glyph": "施",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:无",
       "kind": "glyph",
       "glyph": "无",
@@ -8664,7 +8998,17 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wu2"
+      "cnAudioKey": "wu2",
+      "cnExAudioKey": "ji4",
+      "jpAudioKey": "bu",
+      "jpExAudioKey": "ki"
+    },
+    {
+      "id": "g:既",
+      "kind": "glyph",
+      "glyph": "既",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:早",
@@ -8740,7 +9084,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yue1"
+      "cnAudioKey": "yue1",
+      "cnExAudioKey": "geng4",
+      "jpAudioKey": "etsu",
+      "jpExAudioKey": "sai"
     },
     {
       "id": "r:say",
@@ -9153,7 +9500,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "qian4"
+      "cnAudioKey": "qian4",
+      "cnExAudioKey": "ci4",
+      "jpAudioKey": "ketsu",
+      "jpExAudioKey": "ji"
     },
     {
       "id": "r:yawn",
@@ -9280,7 +9630,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "dai3"
+      "cnAudioKey": "dai3",
+      "cnExAudioKey": "si3",
+      "jpAudioKey": "gatsuhen",
+      "jpExAudioKey": "shi"
     },
     {
       "id": "r:death",
@@ -9314,6 +9667,13 @@
       ]
     },
     {
+      "id": "g:死",
+      "kind": "glyph",
+      "glyph": "死",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:殳",
       "kind": "glyph",
       "glyph": "殳",
@@ -9323,7 +9683,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shu1"
+      "cnAudioKey": "shu1",
+      "cnExAudioKey": "duan4",
+      "jpAudioKey": "rumata",
+      "jpExAudioKey": "dan"
     },
     {
       "id": "r:weapon",
@@ -9338,7 +9701,7 @@
         },
         {
           "file": "weapon-02.webp",
-          "credit": "This file has been provided by York Museums Trust as part of a GLAMwiki partnership. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+          "credit": "York Museums Trust",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Crudely_shaped_trench_club_from_World_War_One_-_YORCM1960_145_8.JPG"
         },
@@ -9357,6 +9720,13 @@
       ]
     },
     {
+      "id": "g:段",
+      "kind": "glyph",
+      "glyph": "段",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:毋",
       "kind": "glyph",
       "glyph": "毋",
@@ -9366,7 +9736,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wu2"
+      "cnAudioKey": "wu2",
+      "cnExAudioKey": "mu3",
+      "jpAudioKey": "bu",
+      "jpExAudioKey": "mai"
     },
     {
       "id": "r:do-not",
@@ -9471,7 +9844,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "bi3"
+      "cnAudioKey": "bi3",
+      "cnExAudioKey": "bi4",
+      "jpAudioKey": "hi"
     },
     {
       "id": "r:compare",
@@ -9493,6 +9868,13 @@
       ]
     },
     {
+      "id": "g:毕",
+      "kind": "glyph",
+      "glyph": "毕",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:毛",
       "kind": "glyph",
       "glyph": "毛",
@@ -9503,6 +9885,7 @@
         "image": ""
       },
       "cnAudioKey": "mao2",
+      "cnExAudioKey": "hao2",
       "jpAudioKey": "ke"
     },
     {
@@ -9543,6 +9926,13 @@
       ]
     },
     {
+      "id": "g:毫",
+      "kind": "glyph",
+      "glyph": "毫",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:氏",
       "kind": "glyph",
       "glyph": "氏",
@@ -9552,7 +9942,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shi4"
+      "cnAudioKey": "shi4",
+      "cnExAudioKey": "min2",
+      "jpAudioKey": "shi",
+      "jpExAudioKey": "min"
     },
     {
       "id": "r:clan",
@@ -9580,6 +9973,13 @@
       ]
     },
     {
+      "id": "g:民",
+      "kind": "glyph",
+      "glyph": "民",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:气",
       "kind": "glyph",
       "glyph": "气",
@@ -9589,7 +9989,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "qi4"
+      "cnAudioKey": "qi4",
+      "cnExAudioKey": "fen1",
+      "jpAudioKey": "ki"
     },
     {
       "id": "r:steam",
@@ -9633,6 +10035,13 @@
           "source": "https://www.flickr.com/photos/20087733@N00/145450640"
         }
       ]
+    },
+    {
+      "id": "g:氛",
+      "kind": "glyph",
+      "glyph": "氛",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:気",
@@ -9851,7 +10260,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhao3"
+      "cnAudioKey": "zhao3",
+      "cnExAudioKey": "pa2",
+      "jpAudioKey": "tsume"
     },
     {
       "id": "r:claw",
@@ -9897,6 +10308,13 @@
       ]
     },
     {
+      "id": "g:爬",
+      "kind": "glyph",
+      "glyph": "爬",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:爻",
       "kind": "glyph",
       "glyph": "爻",
@@ -9906,7 +10324,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yao2"
+      "cnAudioKey": "yao2",
+      "cnExAudioKey": "shuang3",
+      "jpAudioKey": "kou",
+      "jpExAudioKey": "sou"
     },
     {
       "id": "r:trigram-lines",
@@ -9946,6 +10367,13 @@
       ]
     },
     {
+      "id": "g:爽",
+      "kind": "glyph",
+      "glyph": "爽",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:爿",
       "kind": "glyph",
       "glyph": "爿",
@@ -9955,7 +10383,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "qiang2"
+      "cnAudioKey": "qiang2",
+      "jpAudioKey": "shouhen"
     },
     {
       "id": "r:split-wood",
@@ -10016,7 +10445,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "pian4"
+      "cnAudioKey": "pian4",
+      "cnExAudioKey": "pai2",
+      "jpAudioKey": "hen",
+      "jpExAudioKey": "han"
     },
     {
       "id": "r:slice",
@@ -10086,6 +10518,20 @@
       ]
     },
     {
+      "id": "g:牌",
+      "kind": "glyph",
+      "glyph": "牌",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:版",
+      "kind": "glyph",
+      "glyph": "版",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:牙",
       "kind": "glyph",
       "glyph": "牙",
@@ -10095,7 +10541,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ya2"
+      "cnAudioKey": "ya2",
+      "jpAudioKey": "kiba"
     },
     {
       "id": "r:fang",
@@ -10266,7 +10713,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "xuan2"
+      "cnAudioKey": "xuan2",
+      "cnExAudioKey": "lv4",
+      "jpAudioKey": "gen",
+      "jpExAudioKey": "sotsu"
     },
     {
       "id": "r:profound",
@@ -10300,6 +10750,13 @@
       ]
     },
     {
+      "id": "g:率",
+      "kind": "glyph",
+      "glyph": "率",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:玉",
       "kind": "glyph",
       "glyph": "玉",
@@ -10310,7 +10767,9 @@
         "image": ""
       },
       "cnAudioKey": "yu4",
-      "jpAudioKey": "gyoku"
+      "cnExAudioKey": "xian4",
+      "jpAudioKey": "gyoku",
+      "jpExAudioKey": "ou"
     },
     {
       "id": "r:jade",
@@ -10384,7 +10843,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gua1"
+      "cnAudioKey": "gua1",
+      "cnExAudioKey": "ban4",
+      "jpAudioKey": "ka"
     },
     {
       "id": "r:melon",
@@ -10430,6 +10891,13 @@
       ]
     },
     {
+      "id": "g:瓣",
+      "kind": "glyph",
+      "glyph": "瓣",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:瓦",
       "kind": "glyph",
       "glyph": "瓦",
@@ -10439,7 +10907,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wa3"
+      "cnAudioKey": "wa3",
+      "cnExAudioKey": "ping2",
+      "jpAudioKey": "kawara",
+      "jpExAudioKey": "bin"
     },
     {
       "id": "r:tile",
@@ -10485,6 +10956,13 @@
       ]
     },
     {
+      "id": "g:瓶",
+      "kind": "glyph",
+      "glyph": "瓶",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:甘",
       "kind": "glyph",
       "glyph": "甘",
@@ -10494,7 +10972,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gan1"
+      "cnAudioKey": "gan1",
+      "cnExAudioKey": "shen4",
+      "jpAudioKey": "amai",
+      "jpExAudioKey": "jin"
     },
     {
       "id": "r:sweet",
@@ -10576,6 +11057,13 @@
       ]
     },
     {
+      "id": "g:甚",
+      "kind": "glyph",
+      "glyph": "甚",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:生",
       "kind": "glyph",
       "glyph": "生",
@@ -10586,7 +11074,9 @@
         "image": ""
       },
       "cnAudioKey": "sheng1",
+      "cnExAudioKey": "sheng1",
       "jpAudioKey": "sei",
+      "jpExAudioKey": "san",
       "senses": [
         {
           "gloss": "life",
@@ -10689,6 +11179,20 @@
       "id": "r:raw",
       "kind": "referent",
       "label": "raw"
+    },
+    {
+      "id": "g:甥",
+      "kind": "glyph",
+      "glyph": "甥",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:産",
+      "kind": "glyph",
+      "glyph": "産",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:用",
@@ -10823,7 +11327,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "pi3"
+      "cnAudioKey": "pi3",
+      "cnExAudioKey": "yi2",
+      "jpAudioKey": "hiki",
+      "jpExAudioKey": "gi"
     },
     {
       "id": "r:bolt-of-cloth",
@@ -10863,6 +11370,13 @@
       ]
     },
     {
+      "id": "g:疑",
+      "kind": "glyph",
+      "glyph": "疑",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:疒",
       "kind": "glyph",
       "glyph": "疒",
@@ -10872,7 +11386,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ne4"
+      "cnAudioKey": "ne4",
+      "cnExAudioKey": "bing4",
+      "jpAudioKey": "yamaidare",
+      "jpExAudioKey": "byou"
     },
     {
       "id": "r:sickness",
@@ -10912,6 +11429,13 @@
       ]
     },
     {
+      "id": "g:病",
+      "kind": "glyph",
+      "glyph": "病",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:癶",
       "kind": "glyph",
       "glyph": "癶",
@@ -10921,7 +11445,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "bo1"
+      "cnAudioKey": "bo1",
+      "cnExAudioKey": "deng1",
+      "jpAudioKey": "hatsugashira",
+      "jpExAudioKey": "hatsu"
     },
     {
       "id": "r:footsteps",
@@ -10961,6 +11488,20 @@
       ]
     },
     {
+      "id": "g:登",
+      "kind": "glyph",
+      "glyph": "登",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:発",
+      "kind": "glyph",
+      "glyph": "発",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:百",
       "kind": "glyph",
       "glyph": "百",
@@ -10998,6 +11539,7 @@
         "image": ""
       },
       "cnAudioKey": "pi2",
+      "cnExAudioKey": "zhou4",
       "jpAudioKey": "kawa"
     },
     {
@@ -11044,6 +11586,13 @@
       ]
     },
     {
+      "id": "g:皱",
+      "kind": "glyph",
+      "glyph": "皱",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:皿",
       "kind": "glyph",
       "glyph": "皿",
@@ -11054,7 +11603,9 @@
         "image": ""
       },
       "cnAudioKey": "min3",
-      "jpAudioKey": "sara"
+      "cnExAudioKey": "pen2",
+      "jpAudioKey": "sara",
+      "jpExAudioKey": "kan"
     },
     {
       "id": "r:dish",
@@ -11112,6 +11663,20 @@
       ]
     },
     {
+      "id": "g:盆",
+      "kind": "glyph",
+      "glyph": "盆",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:監",
+      "kind": "glyph",
+      "glyph": "監",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:目",
       "kind": "glyph",
       "glyph": "目",
@@ -11122,7 +11687,9 @@
         "image": ""
       },
       "cnAudioKey": "mu4",
-      "jpAudioKey": "me"
+      "cnExAudioKey": "kan4",
+      "jpAudioKey": "me",
+      "jpExAudioKey": "sou"
     },
     {
       "id": "r:eye",
@@ -11288,7 +11855,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "mao2"
+      "cnAudioKey": "mao2",
+      "jpAudioKey": "mu"
     },
     {
       "id": "r:spear",
@@ -11344,7 +11912,9 @@
         "image": ""
       },
       "cnAudioKey": "shi3",
-      "jpAudioKey": "ya"
+      "cnExAudioKey": "zhi1",
+      "jpAudioKey": "ya",
+      "jpExAudioKey": "chi"
     },
     {
       "id": "r:arrow",
@@ -11359,7 +11929,7 @@
         },
         {
           "file": "arrow-02.webp",
-          "credit": "https://www.metmuseum.org/art/collection/search/3",
+          "credit": "The Metropolitan Museum of Art",
           "license": "Public Domain",
           "source": "https://commons.wikimedia.org/wiki/File:Two_Arrows_MET_DP169749.jpg"
         },
@@ -11378,6 +11948,13 @@
       ]
     },
     {
+      "id": "g:知",
+      "kind": "glyph",
+      "glyph": "知",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:石",
       "kind": "glyph",
       "glyph": "石",
@@ -11388,7 +11965,9 @@
         "image": ""
       },
       "cnAudioKey": "shi2",
-      "jpAudioKey": "ishi"
+      "cnExAudioKey": "po4",
+      "jpAudioKey": "ishi",
+      "jpExAudioKey": "kaku"
     },
     {
       "id": "r:stone",
@@ -11428,6 +12007,20 @@
       ]
     },
     {
+      "id": "g:破",
+      "kind": "glyph",
+      "glyph": "破",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:確",
+      "kind": "glyph",
+      "glyph": "確",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:示",
       "kind": "glyph",
       "glyph": "示",
@@ -11437,7 +12030,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shi4"
+      "cnAudioKey": "shi4",
+      "cnExAudioKey": "li3",
+      "jpAudioKey": "ji",
+      "jpExAudioKey": "sha"
     },
     {
       "id": "r:altar",
@@ -11582,7 +12178,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "rou2"
+      "cnAudioKey": "rou2",
+      "cnExAudioKey": "li2",
+      "jpAudioKey": "juu"
     },
     {
       "id": "r:track",
@@ -11658,6 +12256,13 @@
       ]
     },
     {
+      "id": "g:离",
+      "kind": "glyph",
+      "glyph": "离",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:禾",
       "kind": "glyph",
       "glyph": "禾",
@@ -11667,7 +12272,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "he2"
+      "cnAudioKey": "he2",
+      "cnExAudioKey": "zhong3",
+      "jpAudioKey": "nogihen",
+      "jpExAudioKey": "shi"
     },
     {
       "id": "r:grain",
@@ -11713,6 +12321,13 @@
       ]
     },
     {
+      "id": "g:私",
+      "kind": "glyph",
+      "glyph": "私",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:种",
       "kind": "glyph",
       "glyph": "种",
@@ -11748,7 +12363,9 @@
         "image": ""
       },
       "cnAudioKey": "xue2",
-      "jpAudioKey": "ana"
+      "cnExAudioKey": "kong1",
+      "jpAudioKey": "ana",
+      "jpExAudioKey": "sora"
     },
     {
       "id": "r:cave",
@@ -11884,7 +12501,9 @@
         "image": ""
       },
       "cnAudioKey": "zhu2",
+      "cnExAudioKey": "deng3",
       "jpAudioKey": "take",
+      "jpExAudioKey": "dai",
       "variants": [
         "⺮"
       ]
@@ -11937,6 +12556,13 @@
           "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Jardim_Bot%C3%A2nico.jpg"
         }
       ]
+    },
+    {
+      "id": "g:第",
+      "kind": "glyph",
+      "glyph": "第",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:等",
@@ -12001,7 +12627,9 @@
         "image": ""
       },
       "cnAudioKey": "mi3",
-      "jpAudioKey": "kome"
+      "cnExAudioKey": "fen3",
+      "jpAudioKey": "kome",
+      "jpExAudioKey": "sei"
     },
     {
       "id": "r:rice",
@@ -12069,6 +12697,13 @@
           "source": "https://commons.wikimedia.org/wiki/File:Kalanamak_rice_grains.jpg"
         }
       ]
+    },
+    {
+      "id": "g:精",
+      "kind": "glyph",
+      "glyph": "精",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:系",
@@ -12226,7 +12861,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "fou3"
+      "cnAudioKey": "fou3",
+      "cnExAudioKey": "gang1",
+      "jpAudioKey": "kan"
     },
     {
       "id": "r:jar",
@@ -12278,6 +12915,13 @@
       ]
     },
     {
+      "id": "g:缸",
+      "kind": "glyph",
+      "glyph": "缸",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:网",
       "kind": "glyph",
       "glyph": "网",
@@ -12287,7 +12931,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wang3"
+      "cnAudioKey": "wang3",
+      "cnExAudioKey": "ba4",
+      "jpAudioKey": "mou",
+      "jpExAudioKey": "chi"
     },
     {
       "id": "r:net",
@@ -12333,6 +12980,20 @@
       ]
     },
     {
+      "id": "g:罢",
+      "kind": "glyph",
+      "glyph": "罢",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:置",
+      "kind": "glyph",
+      "glyph": "置",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:罒",
       "kind": "glyph",
       "glyph": "罒",
@@ -12362,7 +13023,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yang2"
+      "cnAudioKey": "yang2",
+      "cnExAudioKey": "mei3",
+      "jpAudioKey": "hitsuji",
+      "jpExAudioKey": "bi"
     },
     {
       "id": "r:sheep",
@@ -12436,7 +13100,9 @@
         "image": ""
       },
       "cnAudioKey": "yu3",
-      "jpAudioKey": "hane"
+      "cnExAudioKey": "chi4",
+      "jpAudioKey": "hane",
+      "jpExAudioKey": "shuu"
     },
     {
       "id": "r:feather",
@@ -12482,6 +13148,13 @@
       ]
     },
     {
+      "id": "g:翅",
+      "kind": "glyph",
+      "glyph": "翅",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:老",
       "kind": "glyph",
       "glyph": "老",
@@ -12491,7 +13164,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "lao3"
+      "cnAudioKey": "lao3",
+      "cnExAudioKey": "kao3",
+      "jpAudioKey": "rou",
+      "jpExAudioKey": "sha"
     },
     {
       "id": "r:old",
@@ -12627,12 +13303,29 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "er2"
+      "cnAudioKey": "er2",
+      "cnExAudioKey": "shua3",
+      "jpAudioKey": "ji",
+      "jpExAudioKey": "tai"
     },
     {
       "id": "r:and-then",
       "kind": "referent",
       "label": "and then"
+    },
+    {
+      "id": "g:耍",
+      "kind": "glyph",
+      "glyph": "耍",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:耐",
+      "kind": "glyph",
+      "glyph": "耐",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:耒",
@@ -12644,7 +13337,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "lei3"
+      "cnAudioKey": "lei3",
+      "cnExAudioKey": "geng1",
+      "jpAudioKey": "rai",
+      "jpExAudioKey": "kou"
     },
     {
       "id": "r:plow",
@@ -12664,6 +13360,13 @@
           "source": "https://commons.wikimedia.org/wiki/File:Plough_-_Kasimov_museum-reserve.jpg"
         }
       ]
+    },
+    {
+      "id": "g:耕",
+      "kind": "glyph",
+      "glyph": "耕",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:耳",
@@ -12745,7 +13448,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yu4"
+      "cnAudioKey": "yu4",
+      "cnExAudioKey": "su4",
+      "jpAudioKey": "ichi",
+      "jpExAudioKey": "shuku"
     },
     {
       "id": "r:brush",
@@ -12785,6 +13491,20 @@
       ]
     },
     {
+      "id": "g:肃",
+      "kind": "glyph",
+      "glyph": "肃",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:粛",
+      "kind": "glyph",
+      "glyph": "粛",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:肉",
       "kind": "glyph",
       "glyph": "肉",
@@ -12795,7 +13515,9 @@
         "image": ""
       },
       "cnAudioKey": "rou4",
+      "cnExAudioKey": "neng2",
       "jpAudioKey": "niku",
+      "jpExAudioKey": "nou",
       "variants": [
         "⺼"
       ]
@@ -12828,12 +13550,21 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chen2"
+      "cnAudioKey": "chen2",
+      "jpAudioKey": "shin",
+      "jpExAudioKey": "rin"
     },
     {
       "id": "r:minister",
       "kind": "referent",
       "label": "minister"
+    },
+    {
+      "id": "g:臨",
+      "kind": "glyph",
+      "glyph": "臨",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:自",
@@ -12846,7 +13577,9 @@
         "image": ""
       },
       "cnAudioKey": "zi4",
-      "jpAudioKey": "ji"
+      "cnExAudioKey": "chou4",
+      "jpAudioKey": "ji",
+      "jpExAudioKey": "shuu"
     },
     {
       "id": "r:self",
@@ -12868,6 +13601,13 @@
       ]
     },
     {
+      "id": "g:臭",
+      "kind": "glyph",
+      "glyph": "臭",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:至",
       "kind": "glyph",
       "glyph": "至",
@@ -12877,7 +13617,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhi4"
+      "cnAudioKey": "zhi4",
+      "cnExAudioKey": "zhi4",
+      "jpAudioKey": "shi",
+      "jpExAudioKey": "chi"
     },
     {
       "id": "r:arrive",
@@ -12893,6 +13636,13 @@
       ]
     },
     {
+      "id": "g:致",
+      "kind": "glyph",
+      "glyph": "致",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:臼",
       "kind": "glyph",
       "glyph": "臼",
@@ -12902,7 +13652,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "jiu4"
+      "cnAudioKey": "jiu4",
+      "cnExAudioKey": "jiu4",
+      "jpAudioKey": "kyuu",
+      "jpExAudioKey": "kou"
     },
     {
       "id": "r:mortar",
@@ -12959,7 +13712,7 @@
         },
         {
           "file": "mortar-09.webp",
-          "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 21:37, 11 June 2023 (UTC)",
+          "credit": "Donald Trung Quoc Don",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:%C3%84delsten_%28pestle_and_mortar%29%2C_IKEA_Delft_%282023%29_04.jpg"
         },
@@ -12978,6 +13731,20 @@
       ]
     },
     {
+      "id": "g:舅",
+      "kind": "glyph",
+      "glyph": "舅",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:興",
+      "kind": "glyph",
+      "glyph": "興",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:舌",
       "kind": "glyph",
       "glyph": "舌",
@@ -12987,7 +13754,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "she2"
+      "cnAudioKey": "she2",
+      "cnExAudioKey": "she3",
+      "jpAudioKey": "shita"
     },
     {
       "id": "r:tongue",
@@ -13074,7 +13843,7 @@
         },
         {
           "file": "tongue-14.svg",
-          "credit": "https://github.com/emojione/emojione/graphs/contributors",
+          "credit": "EmojiOne contributors",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Emojione_1F445.svg"
         },
@@ -13087,6 +13856,13 @@
       ]
     },
     {
+      "id": "g:舍",
+      "kind": "glyph",
+      "glyph": "舍",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:舛",
       "kind": "glyph",
       "glyph": "舛",
@@ -13096,7 +13872,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chuan3"
+      "cnAudioKey": "chuan3",
+      "cnExAudioKey": "wu3",
+      "jpAudioKey": "maiashi",
+      "jpExAudioKey": "bu"
     },
     {
       "id": "r:oppose",
@@ -13112,6 +13891,13 @@
       ]
     },
     {
+      "id": "g:舞",
+      "kind": "glyph",
+      "glyph": "舞",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:舟",
       "kind": "glyph",
       "glyph": "舟",
@@ -13121,7 +13907,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhou1"
+      "cnAudioKey": "zhou1",
+      "cnExAudioKey": "chuan2",
+      "jpAudioKey": "shuu",
+      "jpExAudioKey": "han"
     },
     {
       "id": "r:boat",
@@ -13173,6 +13962,20 @@
       ]
     },
     {
+      "id": "g:船",
+      "kind": "glyph",
+      "glyph": "船",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:般",
+      "kind": "glyph",
+      "glyph": "般",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:艮",
       "kind": "glyph",
       "glyph": "艮",
@@ -13182,12 +13985,22 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gen4"
+      "cnAudioKey": "gen4",
+      "cnExAudioKey": "liang2",
+      "jpAudioKey": "konzukuri",
+      "jpExAudioKey": "ryou"
     },
     {
       "id": "r:stopping",
       "kind": "referent",
       "label": "stopping"
+    },
+    {
+      "id": "g:良",
+      "kind": "glyph",
+      "glyph": "良",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:色",
@@ -13200,7 +14013,8 @@
         "image": ""
       },
       "cnAudioKey": "se4",
-      "jpAudioKey": "iro"
+      "jpAudioKey": "iro",
+      "jpExAudioKey": "en"
     },
     {
       "id": "r:color",
@@ -13257,7 +14071,7 @@
         },
         {
           "file": "color-09.svg",
-          "credit": "Amousey but heavily based on public domain work File:RGB color wheel 360.svg by László Németh (25 June 2013).",
+          "credit": "Amousey, after László Németh",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Color_wheel_vector.svg"
         },
@@ -13270,6 +14084,13 @@
       ]
     },
     {
+      "id": "g:艶",
+      "kind": "glyph",
+      "glyph": "艶",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:艸",
       "kind": "glyph",
       "glyph": "艸",
@@ -13280,6 +14101,9 @@
         "image": ""
       },
       "cnAudioKey": "cao3",
+      "cnExAudioKey": "hua1",
+      "jpAudioKey": "sou",
+      "jpExAudioKey": "tou",
       "variants": [
         "艹"
       ]
@@ -13326,6 +14150,13 @@
           "source": "https://commons.wikimedia.org/wiki/File:Grass_dsc08672-nevit.jpg"
         }
       ]
+    },
+    {
+      "id": "g:藤",
+      "kind": "glyph",
+      "glyph": "藤",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:艹",
@@ -13385,7 +14216,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "hu1"
+      "cnAudioKey": "hu1",
+      "cnExAudioKey": "hu3",
+      "jpAudioKey": "ko",
+      "jpExAudioKey": "kyo"
     },
     {
       "id": "r:tiger",
@@ -13443,6 +14277,20 @@
       ]
     },
     {
+      "id": "g:虎",
+      "kind": "glyph",
+      "glyph": "虎",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:虚",
+      "kind": "glyph",
+      "glyph": "虚",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:虫",
       "kind": "glyph",
       "glyph": "虫",
@@ -13453,7 +14301,9 @@
         "image": ""
       },
       "cnAudioKey": "chong2",
-      "jpAudioKey": "mushi"
+      "cnExAudioKey": "feng1",
+      "jpAudioKey": "mushi",
+      "jpExAudioKey": "yuu"
     },
     {
       "id": "r:insect",
@@ -13535,6 +14385,20 @@
       ]
     },
     {
+      "id": "g:蜂",
+      "kind": "glyph",
+      "glyph": "蜂",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:融",
+      "kind": "glyph",
+      "glyph": "融",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:血",
       "kind": "glyph",
       "glyph": "血",
@@ -13544,7 +14408,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "xue4"
+      "cnAudioKey": "xue4",
+      "jpAudioKey": "chi",
+      "jpExAudioKey": "shuu"
     },
     {
       "id": "r:blood",
@@ -13553,7 +14419,7 @@
       "images": [
         {
           "file": "blood-01.webp",
-          "credit": "https://www.flickr.com/people/8161563@N04",
+          "credit": "Alden Chadwick",
           "license": "CC BY 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Blood_Test_(15575812743).jpg"
         },
@@ -13590,6 +14456,13 @@
       ]
     },
     {
+      "id": "g:衆",
+      "kind": "glyph",
+      "glyph": "衆",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:行",
       "kind": "glyph",
       "glyph": "行",
@@ -13600,7 +14473,9 @@
         "image": ""
       },
       "cnAudioKey": "xing2",
+      "cnExAudioKey": "jie1",
       "jpAudioKey": "iku",
+      "jpExAudioKey": "jutsu",
       "senses": [
         {
           "gloss": "to go; to walk",
@@ -13701,6 +14576,20 @@
       "label": "to carry out"
     },
     {
+      "id": "g:街",
+      "kind": "glyph",
+      "glyph": "街",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:術",
+      "kind": "glyph",
+      "glyph": "術",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:衣",
       "kind": "glyph",
       "glyph": "衣",
@@ -13710,7 +14599,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yi1"
+      "cnAudioKey": "yi1",
+      "cnExAudioKey": "biao3",
+      "jpAudioKey": "i",
+      "jpExAudioKey": "hyou"
     },
     {
       "id": "r:clothes",
@@ -13810,6 +14702,13 @@
       ]
     },
     {
+      "id": "g:表",
+      "kind": "glyph",
+      "glyph": "表",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:襾",
       "kind": "glyph",
       "glyph": "襾",
@@ -13820,6 +14719,9 @@
         "image": ""
       },
       "cnAudioKey": "ya4",
+      "cnExAudioKey": "xi1",
+      "jpAudioKey": "nishi",
+      "jpExAudioKey": "you",
       "variants": [
         "覀"
       ]
@@ -13937,7 +14839,9 @@
         "image": ""
       },
       "cnAudioKey": "jian4",
+      "cnExAudioKey": "guan1",
       "jpAudioKey": "miru",
+      "jpExAudioKey": "ki",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -14028,6 +14932,20 @@
           "source": "https://commons.wikimedia.org/wiki/File:SV_Mattersburg_vs_FK_Dukla_Bansk%C3%A1_Bystrica_2013-06-21_%2806%29.jpg"
         }
       ]
+    },
+    {
+      "id": "g:观",
+      "kind": "glyph",
+      "glyph": "观",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:規",
+      "kind": "glyph",
+      "glyph": "規",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:角",
@@ -14185,12 +15103,21 @@
         "image": ""
       },
       "cnAudioKey": "yan2",
-      "jpAudioKey": "gen"
+      "cnExAudioKey": "ren4",
+      "jpAudioKey": "gen",
+      "jpExAudioKey": "gi"
     },
     {
       "id": "r:speech",
       "kind": "referent",
       "label": "speech"
+    },
+    {
+      "id": "g:議",
+      "kind": "glyph",
+      "glyph": "議",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:讠",
@@ -14381,7 +15308,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "dou4"
+      "cnAudioKey": "dou4",
+      "jpAudioKey": "mame",
+      "jpExAudioKey": "hou"
     },
     {
       "id": "r:bean",
@@ -14481,6 +15410,13 @@
       ]
     },
     {
+      "id": "g:豊",
+      "kind": "glyph",
+      "glyph": "豊",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:豕",
       "kind": "glyph",
       "glyph": "豕",
@@ -14490,7 +15426,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shi3"
+      "cnAudioKey": "shi3",
+      "cnExAudioKey": "xiang4",
+      "jpAudioKey": "shi",
+      "jpExAudioKey": "buta"
     },
     {
       "id": "r:pig",
@@ -14554,6 +15493,13 @@
       ]
     },
     {
+      "id": "g:象",
+      "kind": "glyph",
+      "glyph": "象",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:豚",
       "kind": "glyph",
       "glyph": "豚",
@@ -14610,7 +15556,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhi4"
+      "cnAudioKey": "zhi4",
+      "cnExAudioKey": "mao4",
+      "jpAudioKey": "mujinahen"
     },
     {
       "id": "r:badger",
@@ -14668,6 +15616,13 @@
       ]
     },
     {
+      "id": "g:貌",
+      "kind": "glyph",
+      "glyph": "貌",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:貝",
       "kind": "glyph",
       "glyph": "貝",
@@ -14678,7 +15633,9 @@
         "image": ""
       },
       "cnAudioKey": "bei4",
+      "cnExAudioKey": "bai4",
       "jpAudioKey": "kai",
+      "jpExAudioKey": "shi",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -14747,6 +15704,13 @@
       ]
     },
     {
+      "id": "g:败",
+      "kind": "glyph",
+      "glyph": "败",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:资",
       "kind": "glyph",
       "glyph": "资",
@@ -14764,7 +15728,10 @@
             "glyph": "資"
           }
         ]
-      }
+      },
+      "variants": [
+        "資"
+      ]
     },
     {
       "id": "r:resources",
@@ -14782,7 +15749,8 @@
         "image": ""
       },
       "cnAudioKey": "chi4",
-      "jpAudioKey": "aka"
+      "jpAudioKey": "aka",
+      "jpExAudioKey": "sha"
     },
     {
       "id": "r:red",
@@ -14810,6 +15778,13 @@
       ]
     },
     {
+      "id": "g:赦",
+      "kind": "glyph",
+      "glyph": "赦",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:走",
       "kind": "glyph",
       "glyph": "走",
@@ -14820,7 +15795,9 @@
         "image": ""
       },
       "cnAudioKey": "zou3",
-      "jpAudioKey": "sou"
+      "cnExAudioKey": "qi3",
+      "jpAudioKey": "sou",
+      "jpExAudioKey": "ki"
     },
     {
       "id": "r:run",
@@ -14995,7 +15972,16 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shen1"
+      "cnAudioKey": "shen1",
+      "cnExAudioKey": "duo3",
+      "jpAudioKey": "shin"
+    },
+    {
+      "id": "g:躲",
+      "kind": "glyph",
+      "glyph": "躲",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:車",
@@ -15008,6 +15994,7 @@
         "image": ""
       },
       "cnAudioKey": "che1",
+      "cnExAudioKey": "qing1",
       "jpAudioKey": "kuruma",
       "jpExAudioKey": "gun",
       "script": {
@@ -15073,6 +16060,13 @@
       "label": "car"
     },
     {
+      "id": "g:轻",
+      "kind": "glyph",
+      "glyph": "轻",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:辛",
       "kind": "glyph",
       "glyph": "辛",
@@ -15082,7 +16076,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "xin1"
+      "cnAudioKey": "xin1",
+      "cnExAudioKey": "bian4",
+      "jpAudioKey": "karai",
+      "jpExAudioKey": "ji"
     },
     {
       "id": "r:bitter",
@@ -15104,6 +16101,20 @@
       ]
     },
     {
+      "id": "g:辨",
+      "kind": "glyph",
+      "glyph": "辨",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:辞",
+      "kind": "glyph",
+      "glyph": "辞",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:辰",
       "kind": "glyph",
       "glyph": "辰",
@@ -15113,12 +16124,29 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chen2"
+      "cnAudioKey": "chen2",
+      "cnExAudioKey": "ru3",
+      "jpAudioKey": "shin",
+      "jpExAudioKey": "nou"
     },
     {
       "id": "r:morning",
       "kind": "referent",
       "label": "morning"
+    },
+    {
+      "id": "g:辱",
+      "kind": "glyph",
+      "glyph": "辱",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:農",
+      "kind": "glyph",
+      "glyph": "農",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:辵",
@@ -15131,6 +16159,9 @@
         "image": ""
       },
       "cnAudioKey": "chuo4",
+      "cnExAudioKey": "guo4",
+      "jpAudioKey": "shinnyou",
+      "jpExAudioKey": "kin",
       "variants": [
         "辶"
       ]
@@ -15357,7 +16388,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yi4"
+      "cnAudioKey": "yi4",
+      "cnExAudioKey": "na4",
+      "jpAudioKey": "oozato",
+      "jpExAudioKey": "to"
     },
     {
       "id": "g:那",
@@ -15400,7 +16434,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "you3"
+      "cnAudioKey": "you3",
+      "cnExAudioKey": "pei4",
+      "jpAudioKey": "yuu",
+      "jpExAudioKey": "hai"
     },
     {
       "id": "r:wine",
@@ -15434,6 +16471,13 @@
       ]
     },
     {
+      "id": "g:配",
+      "kind": "glyph",
+      "glyph": "配",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:釆",
       "kind": "glyph",
       "glyph": "釆",
@@ -15443,12 +16487,29 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "bian4"
+      "cnAudioKey": "bian4",
+      "cnExAudioKey": "cai3",
+      "jpAudioKey": "nogome",
+      "jpExAudioKey": "shaku"
     },
     {
       "id": "r:distinguish",
       "kind": "referent",
       "label": "distinguish"
+    },
+    {
+      "id": "g:采",
+      "kind": "glyph",
+      "glyph": "采",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:釈",
+      "kind": "glyph",
+      "glyph": "釈",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:里",
@@ -15461,7 +16522,23 @@
         "image": ""
       },
       "cnAudioKey": "li3",
-      "jpAudioKey": "sato"
+      "cnExAudioKey": "zhong4",
+      "jpAudioKey": "sato",
+      "jpExAudioKey": "ya"
+    },
+    {
+      "id": "g:重",
+      "kind": "glyph",
+      "glyph": "重",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:野",
+      "kind": "glyph",
+      "glyph": "野",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:金",
@@ -15474,7 +16551,9 @@
         "image": ""
       },
       "cnAudioKey": "jin1",
-      "jpAudioKey": "kin"
+      "cnExAudioKey": "cuo4",
+      "jpAudioKey": "kin",
+      "jpExAudioKey": "gin"
     },
     {
       "id": "r:gold",
@@ -15501,7 +16580,7 @@
         },
         {
           "file": "gold-04.webp",
-          "credit": "The authors are unknown, but the pictures belong to the Alliance for Responsible Mining.",
+          "credit": "Alliance for Responsible Mining",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Fairmined_ingot_and_nugget.jpg"
         },
@@ -15520,6 +16599,20 @@
       ]
     },
     {
+      "id": "g:错",
+      "kind": "glyph",
+      "glyph": "错",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:銀",
+      "kind": "glyph",
+      "glyph": "銀",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:長",
       "kind": "glyph",
       "glyph": "長",
@@ -15529,7 +16622,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chang2"
+      "cnAudioKey": "chang2",
+      "jpAudioKey": "nagai"
     },
     {
       "id": "r:long",
@@ -15556,7 +16650,7 @@
         },
         {
           "file": "long-04.webp",
-          "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 18:33, 19 December 2019 (UTC)",
+          "credit": "Donald Trung Quoc Don",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Measuring_tape_%281_meter_-_3_foot%29%2C_Oude_Pekela_%282019%29_04.jpg"
         },
@@ -15591,7 +16685,9 @@
         "image": ""
       },
       "cnAudioKey": "men2",
+      "cnExAudioKey": "wen4",
       "jpAudioKey": "mon",
+      "jpExAudioKey": "kan",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -15778,7 +16874,10 @@
             "glyph": "間"
           }
         ]
-      }
+      },
+      "variants": [
+        "間"
+      ]
     },
     {
       "id": "r:between",
@@ -15795,7 +16894,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "fu4"
+      "cnAudioKey": "fu4",
+      "cnExAudioKey": "dui4",
+      "jpAudioKey": "kozatohen",
+      "jpExAudioKey": "in"
     },
     {
       "id": "r:mound",
@@ -15829,6 +16931,20 @@
       ]
     },
     {
+      "id": "g:队",
+      "kind": "glyph",
+      "glyph": "队",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:院",
+      "kind": "glyph",
+      "glyph": "院",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:阝",
       "kind": "glyph",
       "glyph": "阝",
@@ -15850,7 +16966,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "li4"
+      "cnAudioKey": "li4",
+      "jpAudioKey": "tai",
+      "jpExAudioKey": "rei"
     },
     {
       "id": "r:slave",
@@ -15884,6 +17002,13 @@
       ]
     },
     {
+      "id": "g:隷",
+      "kind": "glyph",
+      "glyph": "隷",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:隹",
       "kind": "glyph",
       "glyph": "隹",
@@ -15893,7 +17018,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhui1"
+      "cnAudioKey": "zhui1",
+      "cnExAudioKey": "nan2",
+      "jpAudioKey": "furutori",
+      "jpExAudioKey": "shuu"
     },
     {
       "id": "r:short-tailed-bird",
@@ -15974,7 +17102,7 @@
         },
         {
           "file": "short-tailed-bird-13.webp",
-          "credit": "MichaelMaggs – Edited (sharpened, down-sampled, contrast corrected, noise removed) by: Arad",
+          "credit": "MichaelMaggs; edited by Arad",
           "license": "CC BY-SA 2.5",
           "source": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_chaffinch_male_edit2.jpg"
         },
@@ -16005,6 +17133,20 @@
       ]
     },
     {
+      "id": "g:难",
+      "kind": "glyph",
+      "glyph": "难",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:集",
+      "kind": "glyph",
+      "glyph": "集",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:雨",
       "kind": "glyph",
       "glyph": "雨",
@@ -16015,7 +17157,9 @@
         "image": ""
       },
       "cnAudioKey": "yu3",
-      "jpAudioKey": "ame"
+      "cnExAudioKey": "ling2",
+      "jpAudioKey": "ame",
+      "jpExAudioKey": "den"
     },
     {
       "id": "r:rain",
@@ -16055,6 +17199,13 @@
       ]
     },
     {
+      "id": "g:電",
+      "kind": "glyph",
+      "glyph": "電",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:零",
       "kind": "glyph",
       "glyph": "零",
@@ -16083,7 +17234,9 @@
         "image": ""
       },
       "cnAudioKey": "qing1",
-      "jpAudioKey": "sei"
+      "cnExAudioKey": "jing4",
+      "jpAudioKey": "sei",
+      "jpExAudioKey": "sei"
     },
     {
       "id": "r:blue-green",
@@ -16201,6 +17354,13 @@
       ]
     },
     {
+      "id": "g:静",
+      "kind": "glyph",
+      "glyph": "静",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:非",
       "kind": "glyph",
       "glyph": "非",
@@ -16210,12 +17370,21 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "fei1"
+      "cnAudioKey": "fei1",
+      "cnExAudioKey": "kao4",
+      "jpAudioKey": "hi"
     },
     {
       "id": "r:wrong",
       "kind": "referent",
       "label": "wrong"
+    },
+    {
+      "id": "g:靠",
+      "kind": "glyph",
+      "glyph": "靠",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:面",
@@ -16227,7 +17396,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "mian4"
+      "cnAudioKey": "mian4",
+      "jpAudioKey": "men"
     },
     {
       "id": "r:face",
@@ -16336,7 +17506,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ge2"
+      "cnAudioKey": "ge2",
+      "cnExAudioKey": "xie2",
+      "jpAudioKey": "kawa",
+      "jpExAudioKey": "ka"
     },
     {
       "id": "r:leather",
@@ -16358,6 +17531,20 @@
       ]
     },
     {
+      "id": "g:鞋",
+      "kind": "glyph",
+      "glyph": "鞋",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:靴",
+      "kind": "glyph",
+      "glyph": "靴",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:韋",
       "kind": "glyph",
       "glyph": "韋",
@@ -16367,7 +17554,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "wei2"
+      "cnAudioKey": "wei2",
+      "jpAudioKey": "nameshigawa",
+      "jpExAudioKey": "kan"
     },
     {
       "id": "r:tanned-leather",
@@ -16389,6 +17578,13 @@
       ]
     },
     {
+      "id": "g:韓",
+      "kind": "glyph",
+      "glyph": "韓",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:韭",
       "kind": "glyph",
       "glyph": "韭",
@@ -16398,7 +17594,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "jiu3"
+      "cnAudioKey": "jiu3",
+      "jpAudioKey": "kyuu"
     },
     {
       "id": "r:leek",
@@ -16466,7 +17663,9 @@
         "image": ""
       },
       "cnAudioKey": "yin1",
-      "jpAudioKey": "oto"
+      "cnExAudioKey": "zhang1",
+      "jpAudioKey": "oto",
+      "jpExAudioKey": "kyou"
     },
     {
       "id": "r:sound",
@@ -16488,6 +17687,20 @@
       ]
     },
     {
+      "id": "g:章",
+      "kind": "glyph",
+      "glyph": "章",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:響",
+      "kind": "glyph",
+      "glyph": "響",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:頁",
       "kind": "glyph",
       "glyph": "頁",
@@ -16497,7 +17710,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ye4"
+      "cnAudioKey": "ye4",
+      "cnExAudioKey": "ding3",
+      "jpAudioKey": "oogai",
+      "jpExAudioKey": "dai"
     },
     {
       "id": "r:page",
@@ -16561,6 +17777,20 @@
       ]
     },
     {
+      "id": "g:顶",
+      "kind": "glyph",
+      "glyph": "顶",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:題",
+      "kind": "glyph",
+      "glyph": "題",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:風",
       "kind": "glyph",
       "glyph": "風",
@@ -16571,6 +17801,8 @@
         "image": ""
       },
       "cnAudioKey": "feng1",
+      "cnExAudioKey": "piao1",
+      "jpAudioKey": "kaze",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -16612,6 +17844,13 @@
       ]
     },
     {
+      "id": "g:飘",
+      "kind": "glyph",
+      "glyph": "飘",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:飛",
       "kind": "glyph",
       "glyph": "飛",
@@ -16621,7 +17860,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "fei1"
+      "cnAudioKey": "fei1",
+      "jpAudioKey": "tobu"
     },
     {
       "id": "r:fly",
@@ -16738,7 +17978,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shi2"
+      "cnAudioKey": "shi2",
+      "cnExAudioKey": "fan4",
+      "jpAudioKey": "taberu",
+      "jpExAudioKey": "kan"
     },
     {
       "id": "r:eat",
@@ -16820,6 +18063,20 @@
       ]
     },
     {
+      "id": "g:饭",
+      "kind": "glyph",
+      "glyph": "饭",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:館",
+      "kind": "glyph",
+      "glyph": "館",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:首",
       "kind": "glyph",
       "glyph": "首",
@@ -16829,7 +18086,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shou3"
+      "cnAudioKey": "shou3",
+      "jpAudioKey": "kubi"
     },
     {
       "id": "g:香",
@@ -16841,7 +18099,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "xiang1"
+      "cnAudioKey": "xiang1",
+      "jpAudioKey": "kou"
     },
     {
       "id": "r:fragrant",
@@ -16859,6 +18118,9 @@
         "image": ""
       },
       "cnAudioKey": "ma3",
+      "cnExAudioKey": "qi2",
+      "jpAudioKey": "uma",
+      "jpExAudioKey": "ken",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -16935,7 +18197,7 @@
         },
         {
           "file": "horse-11.webp",
-          "credit": "Nokota_Horses.jpg: François Marchal derivative work: Dana boomer (talk)",
+          "credit": "François Marchal; derivative by Dana boomer",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg"
         },
@@ -16960,6 +18222,20 @@
       ]
     },
     {
+      "id": "g:骑",
+      "kind": "glyph",
+      "glyph": "骑",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:験",
+      "kind": "glyph",
+      "glyph": "験",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:骨",
       "kind": "glyph",
       "glyph": "骨",
@@ -16969,7 +18245,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gu3"
+      "cnAudioKey": "gu3",
+      "jpAudioKey": "hone",
+      "jpExAudioKey": "zui"
     },
     {
       "id": "r:bone",
@@ -16990,7 +18268,7 @@
         },
         {
           "file": "bone-03.webp",
-          "credit": "Matteo De Stefano/MUSE This file was uploaded by MUSE - Science Museum of Trento in cooperation with Wikimedia Italia.",
+          "credit": "Matteo De Stefano / MUSE – Science Museum of Trento",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Equidae_leg_bones_-_MUSE.JPG"
         },
@@ -17003,6 +18281,13 @@
       ]
     },
     {
+      "id": "g:髄",
+      "kind": "glyph",
+      "glyph": "髄",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:高",
       "kind": "glyph",
       "glyph": "高",
@@ -17012,7 +18297,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gao1"
+      "cnAudioKey": "gao1",
+      "jpAudioKey": "takai"
     },
     {
       "id": "r:tall",
@@ -17061,7 +18347,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "biao1"
+      "cnAudioKey": "biao1",
+      "jpAudioKey": "hyuu",
+      "jpExAudioKey": "hatsu"
     },
     {
       "id": "r:long-hair",
@@ -17112,11 +18400,18 @@
         },
         {
           "file": "long-hair-08.webp",
-          "credit": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble). Email the author: David R. Tribble Also see my personal gallery at Google Photos",
+          "credit": "David R. Tribble (Loadmaster)",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Hair-Spray-Painting-6423.jpg"
         }
       ]
+    },
+    {
+      "id": "g:髪",
+      "kind": "glyph",
+      "glyph": "髪",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:鬥",
@@ -17243,7 +18538,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chang4"
+      "cnAudioKey": "chang4",
+      "jpAudioKey": "chou"
     },
     {
       "id": "r:sacrificial-wine",
@@ -17260,7 +18556,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "li4"
+      "cnAudioKey": "li4",
+      "jpAudioKey": "kaku"
     },
     {
       "id": "r:cauldron",
@@ -17339,7 +18636,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gui3"
+      "cnAudioKey": "gui3",
+      "cnExAudioKey": "mo2",
+      "jpAudioKey": "oni",
+      "jpExAudioKey": "mi"
     },
     {
       "id": "r:ghost",
@@ -17397,6 +18697,20 @@
       ]
     },
     {
+      "id": "g:魔",
+      "kind": "glyph",
+      "glyph": "魔",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:魅",
+      "kind": "glyph",
+      "glyph": "魅",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:魚",
       "kind": "glyph",
       "glyph": "魚",
@@ -17407,7 +18721,9 @@
         "image": ""
       },
       "cnAudioKey": "yu2",
+      "cnExAudioKey": "xian1",
       "jpAudioKey": "sakana",
+      "jpExAudioKey": "sen",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -17497,6 +18813,20 @@
       ]
     },
     {
+      "id": "g:鲜",
+      "kind": "glyph",
+      "glyph": "鲜",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:鮮",
+      "kind": "glyph",
+      "glyph": "鮮",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:鳥",
       "kind": "glyph",
       "glyph": "鳥",
@@ -17507,7 +18837,9 @@
         "image": ""
       },
       "cnAudioKey": "niao3",
+      "cnExAudioKey": "ji1",
       "jpAudioKey": "tori",
+      "jpExAudioKey": "mei",
       "script": {
         "keyed": "traditional",
         "simplified": [
@@ -17590,7 +18922,7 @@
         },
         {
           "file": "bird-12.webp",
-          "credit": "Image taken by Alan D. Wilson, and modified by Diliff (cropped and noise reduction applied).",
+          "credit": "Alan D. Wilson; edited by Diliff",
           "license": "CC BY-SA 2.5",
           "source": "https://commons.wikimedia.org/wiki/File:Canada_goose_flight_cropped_and_NR.jpg"
         },
@@ -17615,6 +18947,20 @@
       ]
     },
     {
+      "id": "g:鸡",
+      "kind": "glyph",
+      "glyph": "鸡",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:鳴",
+      "kind": "glyph",
+      "glyph": "鳴",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:鹵",
       "kind": "glyph",
       "glyph": "鹵",
@@ -17624,7 +18970,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "lu3"
+      "cnAudioKey": "lu3",
+      "jpAudioKey": "ro"
     },
     {
       "id": "r:salt",
@@ -17691,7 +19038,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "lu4"
+      "cnAudioKey": "lu4",
+      "jpAudioKey": "shika",
+      "jpExAudioKey": "rei"
     },
     {
       "id": "r:deer",
@@ -17785,6 +19134,13 @@
       ]
     },
     {
+      "id": "g:麗",
+      "kind": "glyph",
+      "glyph": "麗",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:麥",
       "kind": "glyph",
       "glyph": "麥",
@@ -17794,7 +19150,9 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "mai4"
+      "cnAudioKey": "mai4",
+      "jpAudioKey": "mugi",
+      "jpExAudioKey": "men"
     },
     {
       "id": "r:wheat",
@@ -17839,11 +19197,18 @@
         },
         {
           "file": "wheat-07.svg",
-          "credit": "Own work",
+          "credit": "Henry Salomé",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Meuble_bl%C3%A9_tig%C3%A9_feuill%C3%A9.svg"
         }
       ]
+    },
+    {
+      "id": "g:麺",
+      "kind": "glyph",
+      "glyph": "麺",
+      "tier": null,
+      "frontier": true
     },
     {
       "id": "g:麦",
@@ -17875,7 +19240,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ma2"
+      "cnAudioKey": "ma2",
+      "jpAudioKey": "asa"
     },
     {
       "id": "r:hemp",
@@ -17924,7 +19290,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "huang2"
+      "cnAudioKey": "huang2",
+      "jpAudioKey": "kou"
     },
     {
       "id": "r:yellow",
@@ -18039,7 +19406,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shu3"
+      "cnAudioKey": "shu3",
+      "jpAudioKey": "sho"
     },
     {
       "id": "r:millet",
@@ -18088,7 +19456,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "hei1"
+      "cnAudioKey": "hei1",
+      "cnExAudioKey": "mo4",
+      "jpAudioKey": "kuro",
+      "jpExAudioKey": "moku"
     },
     {
       "id": "r:black",
@@ -18158,6 +19529,20 @@
       ]
     },
     {
+      "id": "g:墨",
+      "kind": "glyph",
+      "glyph": "墨",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:黙",
+      "kind": "glyph",
+      "glyph": "黙",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:黹",
       "kind": "glyph",
       "glyph": "黹",
@@ -18167,7 +19552,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "zhi3"
+      "cnAudioKey": "zhi3",
+      "jpAudioKey": "chi"
     },
     {
       "id": "r:embroidery",
@@ -18266,7 +19652,7 @@
         },
         {
           "file": "embroidery-16.webp",
-          "credit": "Donata Kaczocha https://ckis.kalisz.pl/folklor-tworcy/donata-kaczocha-hafciarka-i-koronkarka-z-glogowej/",
+          "credit": "Donata Kaczocha",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Serwetki_frywolitkowe._Koronka_cz%C3%B3%C5%82enkowa_01.jpg"
         }
@@ -18282,7 +19668,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "min3"
+      "cnAudioKey": "min3",
+      "jpAudioKey": "bou"
     },
     {
       "id": "r:frog",
@@ -18351,7 +19738,7 @@
         },
         {
           "file": "frog-11.webp",
-          "credit": "JJ Harrison (https://www.jjharrison.com.au/)",
+          "credit": "JJ Harrison",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Litoria_infrafrenata_-_Julatten.jpg"
         },
@@ -18373,7 +19760,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "ding3"
+      "cnAudioKey": "ding3",
+      "jpAudioKey": "tei"
     },
     {
       "id": "r:tripod",
@@ -18422,7 +19810,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gu3"
+      "cnAudioKey": "gu3",
+      "jpAudioKey": "ko"
     },
     {
       "id": "r:drum",
@@ -18525,7 +19914,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "shu3"
+      "cnAudioKey": "shu3",
+      "jpAudioKey": "nezumi"
     },
     {
       "id": "r:rat",
@@ -18592,7 +19982,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "bi2"
+      "cnAudioKey": "bi2",
+      "jpAudioKey": "hana"
     },
     {
       "id": "r:nose",
@@ -18701,7 +20092,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "qi2"
+      "cnAudioKey": "qi2",
+      "jpAudioKey": "sei"
     },
     {
       "id": "r:even",
@@ -18762,7 +20154,10 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "chi3"
+      "cnAudioKey": "chi3",
+      "cnExAudioKey": "ling2",
+      "jpAudioKey": "ha",
+      "jpExAudioKey": "rei"
     },
     {
       "id": "r:tooth",
@@ -18862,6 +20257,20 @@
       ]
     },
     {
+      "id": "g:龄",
+      "kind": "glyph",
+      "glyph": "龄",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:齢",
+      "kind": "glyph",
+      "glyph": "齢",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:龍",
       "kind": "glyph",
       "glyph": "龍",
@@ -18871,7 +20280,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "long2"
+      "cnAudioKey": "long2",
+      "jpAudioKey": "ryuu"
     },
     {
       "id": "r:dragon",
@@ -18974,7 +20384,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "gui1"
+      "cnAudioKey": "gui1",
+      "jpAudioKey": "kame"
     },
     {
       "id": "r:turtle",
@@ -19019,7 +20430,7 @@
         },
         {
           "file": "turtle-07.webp",
-          "credit": "Tokugawapants at English Wikipedia + PiccoloNamek (Modifie version)",
+          "credit": "Tokugawapants; edited by PiccoloNamek",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:GreenSeaTurtle-2.jpg"
         },
@@ -19083,7 +20494,8 @@
         "animated": true,
         "image": ""
       },
-      "cnAudioKey": "yue4"
+      "cnAudioKey": "yue4",
+      "jpAudioKey": "yaku"
     },
     {
       "id": "r:flute",
@@ -19819,13 +21231,6 @@
       "id": "g:令",
       "kind": "glyph",
       "glyph": "令",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:良",
-      "kind": "glyph",
-      "glyph": "良",
       "tier": null,
       "frontier": true
     },
