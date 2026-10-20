@@ -51,11 +51,13 @@ function about(c, lang) {
 
 // One section per sense that has images; numbered and labelled only when there are
 // several, so a single-sense radical is just its pictures. Fills `order` for the lightbox.
+// Images within a sense come in a fresh order each load (cards3 shuffled: no fixed
+// position to memorise); the senses themselves keep their authored order.
 function senses(c, order) {
   const live = (c.referents || []).filter(r => (r.images || []).length);
   const many = live.length > 1;
   return live.map((r, i) => {
-    const cells = r.images.map(im => {
+    const cells = shuffled(r.images).map(im => {
       order.push({ ...im, label: r.label });
       return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}" title="${esc(r.label)}">
         <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}"></button></figure>`;

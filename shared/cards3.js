@@ -242,17 +242,41 @@ function refImages(referents) {
     (r.images || []).map(im => ({ ...im, label: r.label })));
 }
 
+// A fresh random order on every page load (Fisher–Yates, copy). Image order is
+// rotated on purpose: a fixed layout lets "the top-left picture" stand in for the
+// meaning, a cheap proxy the learner would memorise instead of the referent.
+function shuffled(xs) {
+  const a = [...xs];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
 const refTitle = im => `${im.label} · ${im.credit || 'unknown author'}${im.license ? ' (' + im.license + ')' : ''}`;
 
 // Hero collage: show up to 4 available referents at once — the CC0 schematic (the
 // controlled anchor) alongside real photos. Layout is count-aware (1 fills, 2
 // split, 3 banner+pair, 4 quad); SVGs `contain` so the diagram never crops,
-// photos `cover`. Fewer referents → fewer cells, no gaps.
+// photos `cover`. Fewer referents → fewer cells, no gaps. Which 4, and where each
+// sits, rotates per load (see shuffled): deal round-robin across the senses, each
+// sense shuffled, so a multi-sense radical still shows every sense it can. A clean
+// diagram (SVG), when the radical has one, is always among the 4 — its slot rotates.
 function refCollage(referents) {
-  const imgs = refImages(referents).slice(0, 4);
+  const isSvg = im => /\.svg(\?|$)/.test(im.src);
+  const piles = (referents || []).map(r =>
+    shuffled((r.images || []).map(im => ({ ...im, label: r.label })))).filter(p => p.length);
+  const diagram = shuffled(piles.flat().filter(isSvg))[0];
+  const dealt = diagram ? [diagram] : [];
+  if (diagram) { piles.forEach((p, i) => { piles[i] = p.filter(im => im !== diagram); }); }
+  for (let k = 0; dealt.length < 4 && piles.some(p => k < p.length); k++) {
+    piles.forEach(p => { if (k < p.length && dealt.length < 4) { dealt.push(p[k]); } });
+  }
+  const imgs = shuffled(dealt);
   if (!imgs.length) { return null; }
   const cells = imgs.map(im => {
-    const svg = /\.svg(\?|$)/.test(im.src);
+    const svg = isSvg(im);
     return html`<img class="rk-cell ${svg ? 'rk-cell-svg' : 'rk-cell-photo'}" src="${im.src}" alt="${im.label}" title="${refTitle(im)}">`;
   });
   return html`<div class="rk-hero rk-hero-n${imgs.length}">${cells}</div>`;
