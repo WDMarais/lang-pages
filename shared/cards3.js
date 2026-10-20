@@ -233,7 +233,27 @@ function readingLine(langCls, v, audioName) {
         <div class="rk-nameline"><span class="sc-name">${v.name}</span>${
           v.reading ? html` <span class="sc-reading">${v.reading}</span>` : ''}${v.reading ? play(audioName) : ''}</div>
         <div class="rk-gloss en">${v.gloss || ''}</div>
+        ${everydayLine(v.everyday)}
       </div>`;
+}
+
+// How a Kangxi radical lives in today's language, per language (symbol field
+// readings.{cn,jp}.everyday). Kangxi is a 1716 dictionary index, so many radicals
+// aren't the word people actually use: 口 is 嘴 in speech, 黽 is 青蛙.
+const EVERYDAY_KIND = {
+  W: { zh: '常用', en: 'everyday word' },
+  C: { zh: '组词', en: 'lives on in words; everyday word differs' },
+  H: { zh: '古', en: 'historical, not in everyday use' },
+  M: { zh: '部件', en: 'a part or stroke, not a word' },
+};
+
+// Tile line: kind chip + the everyday word(s), one line, full text on hover.
+function everydayLine(ev) {
+  if (!ev || !EVERYDAY_KIND[ev.kind]) { return ''; }
+  const k = EVERYDAY_KIND[ev.kind];
+  const text = [ev.form, ev.text].filter(Boolean).join(' · ');
+  return html`<div class="rk-ev" title="${k.en}${text ? ` — ${text}` : ''}"><span class="rk-evk rk-evk-${ev.kind}">${k.zh}</span>${
+    ev.merged ? html`<span class="rk-evw">⚠</span>` : ''}${text}</div>`;
 }
 
 // Flatten a card's referents to a single image list (each tagged with its label).

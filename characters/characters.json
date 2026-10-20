@@ -16,12 +16,14 @@
           "cn": {
             "name": "一", "reading": "yī", "gloss": "one",
             "extra": "一横 · 最简单的汉字 · 也是笔画「横」",
-            "appearsIn": { "char": "三", "reading": "sān", "gloss": "three" }
+            "appearsIn": { "char": "三", "reading": "sān", "gloss": "three" },
+            "everyday": { "kind": "W", "text": "一 yī" }
           },
           "jp": {
             "name": "一", "reading": "いち", "gloss": "one",
             "extra": "漢字「一」(ひと-つ) · 一画の字",
-            "appearsIn": { "char": "三", "reading": "サン", "gloss": "three" }
+            "appearsIn": { "char": "三", "reading": "サン", "gloss": "three" },
+            "everyday": { "kind": "W", "text": "一 いち" }
           }
         },
         {
@@ -36,12 +38,14 @@
           "cn": {
             "name": "八", "reading": "bā", "gloss": "eight",
             "extra": "撇 + 捺 · 作部件叫「八字头」",
-            "appearsIn": { "char": "分", "reading": "fēn", "gloss": "to divide" }
+            "appearsIn": { "char": "分", "reading": "fēn", "gloss": "to divide" },
+            "everyday": { "kind": "W", "text": "八 bā" }
           },
           "jp": {
             "name": "八", "reading": "ハチ", "gloss": "eight",
             "extra": "部首「八」(はちがしら)",
-            "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" }
+            "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" },
+            "everyday": { "kind": "W", "text": "八 はち" }
           }
         },
         {
@@ -56,12 +60,14 @@
           "cn": {
             "name": "二", "reading": "èr", "gloss": "two",
             "extra": "两个 横 · 也是数字「二」",
-            "appearsIn": { "char": "元", "reading": "yuán", "gloss": "first; origin" }
+            "appearsIn": { "char": "元", "reading": "yuán", "gloss": "first; origin" },
+            "everyday": { "kind": "W", "text": "二 èr / 两 liǎng" }
           },
           "jp": {
             "name": "二", "reading": "ニ", "gloss": "two",
             "extra": "漢字「二」(ふた-つ)",
-            "appearsIn": { "char": "元", "reading": "ゲン", "gloss": "origin" }
+            "appearsIn": { "char": "元", "reading": "ゲン", "gloss": "origin" },
+            "everyday": { "kind": "W", "text": "二 に" }
           }
         },
         {
@@ -108,12 +114,14 @@
           "cn": {
             "name": "大", "reading": "dà", "gloss": "big; huge; large",
             "extra": "一 + 人 形 · 也是汉字「大」",
-            "appearsIn": { "char": "天", "reading": "tiān", "gloss": "sky" }
+            "appearsIn": { "char": "天", "reading": "tiān", "gloss": "sky" },
+            "everyday": { "kind": "W", "text": "大 dà" }
           },
           "jp": {
             "name": "大", "reading": "ダイ", "gloss": "big",
             "extra": "漢字「大」(おお-きい)",
-            "appearsIn": { "char": "天", "reading": "テン", "gloss": "heaven; sky" }
+            "appearsIn": { "char": "天", "reading": "テン", "gloss": "heaven; sky" },
+            "everyday": { "kind": "W", "text": "大きい おおきい" }
           }
         },
         {
@@ -144,12 +152,14 @@
           "cn": {
             "name": "小", "reading": "xiǎo", "gloss": "small; little",
             "extra": "康熙部首 42 · 与「大」相对 · 象形",
-            "appearsIn": { "char": "少", "reading": "shǎo", "gloss": "few; little" }
+            "appearsIn": { "char": "少", "reading": "shǎo", "gloss": "few; little" },
+            "everyday": { "kind": "W", "text": "小 xiǎo" }
           },
           "jp": {
             "name": "小", "reading": "ちいさい", "gloss": "small",
             "extra": "漢字「小」(ちい-さい · ショウ) · 小さい",
-            "appearsIn": { "char": "少", "reading": "ショウ", "gloss": "few" }
+            "appearsIn": { "char": "少", "reading": "ショウ", "gloss": "few" },
+            "everyday": { "kind": "W", "text": "小さい ちいさい" }
           }
         },
         {
@@ -164,12 +174,14 @@
           "cn": {
             "name": "人", "reading": "rén", "gloss": "person",
             "extra": "撇 + 捺 · 注意与「入」之别",
-            "appearsIn": { "char": "从", "reading": "cóng", "gloss": "from; to follow (two people)" }
+            "appearsIn": { "char": "从", "reading": "cóng", "gloss": "from; to follow (two people)" },
+            "everyday": { "kind": "W", "text": "人 rén" }
           },
           "jp": {
             "name": "人", "reading": "ひと", "gloss": "person",
             "extra": "「人」と「入」は紛らわしい",
-            "appearsIn": { "char": "从", "reading": "ジュウ", "gloss": "obey; follow (two people)" }
+            "appearsIn": { "char": "从", "reading": "ジュウ", "gloss": "obey; follow (two people)" },
+            "everyday": { "kind": "W", "text": "人 ひと" }
           }
         },
         {
@@ -181,11 +193,13 @@
           "jpAudioKey": "hairu",
           "cn": {
             "name": "入", "reading": "rù", "gloss": "to enter",
-            "extra": "左撇短，捺在上方起笔 · 易与「人」混 ·「全」归入部，但其上实作「𠆢」形"
+            "extra": "左撇短，捺在上方起笔 · 易与「人」混 ·「全」归入部，但其上实作「𠆢」形",
+            "everyday": { "kind": "C", "text": "进 jìn；入口 rùkǒu" }
           },
           "jp": {
             "name": "入", "reading": "はいる", "gloss": "to enter",
-            "extra": "「入」は「人」と区別すること · 「全」は入部だが、字形の上部は「𠆢」"
+            "extra": "「入」は「人」と区別すること · 「全」は入部だが、字形の上部は「𠆢」",
+            "everyday": { "kind": "W", "text": "入る はいる" }
           }
         },
         {
@@ -200,12 +214,14 @@
           "cn": {
             "name": "力", "reading": "lì", "gloss": "power; strength",
             "extra": "横折钩 + 撇 · 汉字「力」· 康熙部首 19",
-            "appearsIn": { "char": "男", "reading": "nán", "gloss": "male" }
+            "appearsIn": { "char": "男", "reading": "nán", "gloss": "male" },
+            "everyday": { "kind": "W", "text": "力气 lìqi" }
           },
           "jp": {
             "name": "力", "reading": "ちから", "gloss": "power",
             "extra": "漢字「力」(ちから · リョク)",
-            "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" }
+            "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" },
+            "everyday": { "kind": "W", "text": "力 ちから" }
           }
         },
         {
@@ -220,12 +236,14 @@
           "cn": {
             "name": "口", "reading": "kǒu", "gloss": "mouth",
             "extra": "竖 + 横折 + 横 · 汉字「口」· 康熙部首 30",
-            "appearsIn": { "char": "名", "reading": "míng", "gloss": "name" }
+            "appearsIn": { "char": "名", "reading": "míng", "gloss": "name" },
+            "everyday": { "kind": "C", "text": "嘴 zuǐ；门口 ménkǒu" }
           },
           "jp": {
             "name": "口", "reading": "くち", "gloss": "mouth",
             "extra": "漢字「口」(くち · コウ)",
-            "appearsIn": { "char": "名", "reading": "メイ", "gloss": "name" }
+            "appearsIn": { "char": "名", "reading": "メイ", "gloss": "name" },
+            "everyday": { "kind": "W", "text": "口 くち" }
           }
         },
         {
@@ -240,12 +258,14 @@
           "cn": {
             "name": "女", "reading": "nǚ", "gloss": "woman",
             "extra": "撇折 + 撇 + 横 · 汉字「女」· 康熙部首 38",
-            "appearsIn": { "char": "好", "reading": "hǎo", "gloss": "good" }
+            "appearsIn": { "char": "好", "reading": "hǎo", "gloss": "good" },
+            "everyday": { "kind": "W", "text": "女 nǚ / 女人" }
           },
           "jp": {
             "name": "女", "reading": "おんな", "gloss": "woman",
             "extra": "漢字「女」(おんな · ジョ)",
-            "appearsIn": { "char": "好", "reading": "すき", "gloss": "to like" }
+            "appearsIn": { "char": "好", "reading": "すき", "gloss": "to like" },
+            "everyday": { "kind": "W", "text": "女 おんな" }
           }
         },
         {
@@ -260,12 +280,14 @@
           "cn": {
             "name": "子", "reading": "zǐ", "gloss": "child; son",
             "extra": "康熙部首 39 · 象形（婴儿）· 儿子、孩子",
-            "appearsIn": { "char": "字", "reading": "zì", "gloss": "character; word" }
+            "appearsIn": { "char": "字", "reading": "zì", "gloss": "character; word" },
+            "everyday": { "kind": "C", "text": "孩子 háizi；儿子" }
           },
           "jp": {
             "name": "子", "reading": "こ", "gloss": "child",
             "extra": "漢字「子」(こ · シ) · 子供、様子",
-            "appearsIn": { "char": "字", "reading": "ジ", "gloss": "character" }
+            "appearsIn": { "char": "字", "reading": "ジ", "gloss": "character" },
+            "everyday": { "kind": "W", "text": "子 こ / 子供" }
           }
         },
         {
@@ -336,12 +358,14 @@
           "cn": {
             "name": "十", "reading": "shí", "gloss": "ten",
             "extra": "横 + 竖 · 数字「十」· 康熙部首 24",
-            "appearsIn": { "char": "古", "reading": "gǔ", "gloss": "ancient" }
+            "appearsIn": { "char": "古", "reading": "gǔ", "gloss": "ancient" },
+            "everyday": { "kind": "W", "text": "十 shí" }
           },
           "jp": {
             "name": "十", "reading": "ジュウ", "gloss": "ten",
             "extra": "漢字「十」(とお · ジュウ)",
-            "appearsIn": { "char": "古", "reading": "ふるい", "gloss": "old" }
+            "appearsIn": { "char": "古", "reading": "ふるい", "gloss": "old" },
+            "everyday": { "kind": "W", "text": "十 じゅう" }
           }
         },
         {
@@ -412,12 +436,14 @@
           "cn": {
             "name": "川", "reading": "chuān", "gloss": "river",
             "extra": "三竖 · 象形「河流」· 康熙部首 47",
-            "appearsIn": { "char": "州", "reading": "zhōu", "gloss": "province; state" }
+            "appearsIn": { "char": "州", "reading": "zhōu", "gloss": "province; state" },
+            "everyday": { "kind": "C", "text": "河 hé / 江 jiāng；四川" }
           },
           "jp": {
             "name": "川", "reading": "かわ", "gloss": "river",
             "extra": "漢字「川」(かわ · セン)",
-            "appearsIn": { "char": "州", "reading": "シュウ", "gloss": "state" }
+            "appearsIn": { "char": "州", "reading": "シュウ", "gloss": "state" },
+            "everyday": { "kind": "W", "text": "川 かわ" }
           }
         },
         {
@@ -432,12 +458,14 @@
           "cn": {
             "name": "工", "reading": "gōng", "gloss": "work; labour",
             "extra": "横 + 竖 + 横 · 工具/工作 · 康熙部首 48",
-            "appearsIn": { "char": "江", "reading": "jiāng", "gloss": "river" }
+            "appearsIn": { "char": "江", "reading": "jiāng", "gloss": "river" },
+            "everyday": { "kind": "C", "text": "工作 gōngzuò，工人" }
           },
           "jp": {
             "name": "工", "reading": "コウ", "gloss": "construction; craft",
             "extra": "漢字「工」(コウ · ク)",
-            "appearsIn": { "char": "江", "reading": "コウ", "gloss": "large river; inlet" }
+            "appearsIn": { "char": "江", "reading": "コウ", "gloss": "large river; inlet" },
+            "everyday": { "kind": "C", "text": "工事 こうじ" }
           }
         },
         {
@@ -452,12 +480,14 @@
           "cn": {
             "name": "山", "reading": "shān", "gloss": "mountain",
             "extra": "象形「三峰」· 康熙部首 46",
-            "appearsIn": { "char": "岩", "reading": "yán", "gloss": "rock; cliff" }
+            "appearsIn": { "char": "岩", "reading": "yán", "gloss": "rock; cliff" },
+            "everyday": { "kind": "W", "text": "山 shān" }
           },
           "jp": {
             "name": "山", "reading": "やま", "gloss": "mountain",
             "extra": "漢字「山」(やま · サン)",
-            "appearsIn": { "char": "岩", "reading": "いわ", "gloss": "rock" }
+            "appearsIn": { "char": "岩", "reading": "いわ", "gloss": "rock" },
+            "everyday": { "kind": "W", "text": "山 やま" }
           }
         },
         {
@@ -472,12 +502,14 @@
           "cn": {
             "name": "止", "reading": "zhǐ", "gloss": "stop",
             "extra": "康熙部首 77 · 象形（脚趾）· 停止/禁止",
-            "appearsIn": { "char": "正", "reading": "zhèng", "gloss": "upright; correct" }
+            "appearsIn": { "char": "正", "reading": "zhèng", "gloss": "upright; correct" },
+            "everyday": { "kind": "C", "text": "停 tíng / 停止" }
           },
           "jp": {
             "name": "止", "reading": "シ", "gloss": "stop",
             "extra": "漢字「止」(シ · と-まる/と-める) · 中止・禁止・止まる",
-            "appearsIn": { "char": "正", "reading": "セイ", "gloss": "correct; justice" }
+            "appearsIn": { "char": "正", "reading": "セイ", "gloss": "correct; justice" },
+            "everyday": { "kind": "C", "text": "止まる とまる" }
           }
         },
         {
@@ -492,12 +524,14 @@
           "cn": {
             "name": "木", "reading": "mù", "gloss": "tree; wood",
             "extra": "横 + 竖 + 撇 + 捺 · 象形「树」· 康熙部首 75",
-            "appearsIn": { "char": "林", "reading": "lín", "gloss": "woods; forest" }
+            "appearsIn": { "char": "林", "reading": "lín", "gloss": "woods; forest" },
+            "everyday": { "kind": "C", "text": "树 shù，木头 mùtou" }
           },
           "jp": {
             "name": "木", "reading": "き", "gloss": "tree; wood",
             "extra": "漢字「木」(き · モク · ボク)",
-            "appearsIn": { "char": "林", "reading": "はやし", "gloss": "woods" }
+            "appearsIn": { "char": "林", "reading": "はやし", "gloss": "woods" },
+            "everyday": { "kind": "W", "text": "木 き" }
           }
         },
         {
@@ -512,12 +546,14 @@
           "cn": {
             "name": "日", "reading": "rì", "gloss": "sun; day",
             "extra": "象形「太阳」· 竖 横折 横 横 · 康熙部首 72",
-            "appearsIn": { "char": "明", "reading": "míng", "gloss": "bright" }
+            "appearsIn": { "char": "明", "reading": "míng", "gloss": "bright" },
+            "everyday": { "kind": "C", "text": "太阳 tàiyáng；天 / 日" }
           },
           "jp": {
             "name": "日", "reading": "ひ", "gloss": "sun; day",
             "extra": "漢字「日」(ひ · ニチ · ジツ)",
-            "appearsIn": { "char": "明", "reading": "あかるい", "gloss": "bright" }
+            "appearsIn": { "char": "明", "reading": "あかるい", "gloss": "bright" },
+            "everyday": { "kind": "W", "text": "日 ひ" }
           }
         },
         {
@@ -532,12 +568,14 @@
           "cn": {
             "name": "田", "reading": "tián", "gloss": "field",
             "extra": "康熙部首 102 · 象形（阡陌纵横的农田）· 田地、水田",
-            "appearsIn": { "char": "男", "reading": "nán", "gloss": "male" }
+            "appearsIn": { "char": "男", "reading": "nán", "gloss": "male" },
+            "everyday": { "kind": "C", "text": "田地，稻田" }
           },
           "jp": {
             "name": "田", "reading": "た", "gloss": "rice paddy",
             "extra": "漢字「田」(た · デン) · 田んぼ、水田",
-            "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" }
+            "appearsIn": { "char": "男", "reading": "おとこ", "gloss": "man" },
+            "everyday": { "kind": "W", "text": "田んぼ たんぼ" }
           }
         },
         {
@@ -677,12 +715,14 @@
           "cn": {
             "name": "夕", "reading": "xī", "gloss": "evening; dusk",
             "extra": "康熙部首 36 · 夕阳、七夕 · 象形（半月）",
-            "appearsIn": { "char": "外", "reading": "wài", "gloss": "outside" }
+            "appearsIn": { "char": "外", "reading": "wài", "gloss": "outside" },
+            "everyday": { "kind": "C", "text": "晚上 wǎnshang；七夕" }
           },
           "jp": {
             "name": "夕", "reading": "ゆう", "gloss": "evening",
             "extra": "漢字「夕」(ゆう · セキ) · 夕べ、七夕",
-            "appearsIn": { "char": "外", "reading": "そと", "gloss": "outside" }
+            "appearsIn": { "char": "外", "reading": "そと", "gloss": "outside" },
+            "everyday": { "kind": "C", "text": "夕方 ゆうがた" }
           }
         },
         {
@@ -729,12 +769,14 @@
           "cn": {
             "name": "水", "reading": "shuǐ", "gloss": "water",
             "extra": "象形「水流」· 康熙部首 85 · 作偏旁写作 氵",
-            "appearsIn": { "char": "冰", "reading": "bīng", "gloss": "ice" }
+            "appearsIn": { "char": "冰", "reading": "bīng", "gloss": "ice" },
+            "everyday": { "kind": "W", "text": "水 shuǐ" }
           },
           "jp": {
             "name": "水", "reading": "みず", "gloss": "water",
             "extra": "漢字「水」(みず · スイ) · 偏旁「さんずい 氵」",
-            "appearsIn": { "char": "氷", "reading": "こおり", "gloss": "ice" }
+            "appearsIn": { "char": "氷", "reading": "こおり", "gloss": "ice" },
+            "everyday": { "kind": "W", "text": "水 みず" }
           }
         },
         {
@@ -749,12 +791,14 @@
           "cn": {
             "name": "土", "reading": "tǔ", "gloss": "earth; soil",
             "extra": "横 + 竖 + 横 · 象形「土」· 康熙部首 32",
-            "appearsIn": { "char": "地", "reading": "dì", "gloss": "ground; land" }
+            "appearsIn": { "char": "地", "reading": "dì", "gloss": "ground; land" },
+            "everyday": { "kind": "W", "text": "土 tǔ / 泥土" }
           },
           "jp": {
             "name": "土", "reading": "つち", "gloss": "dirt; earth",
             "extra": "漢字「土」(つち · ド · ト)",
-            "appearsIn": { "char": "地", "reading": "チ", "gloss": "ground" }
+            "appearsIn": { "char": "地", "reading": "チ", "gloss": "ground" },
+            "everyday": { "kind": "W", "text": "土 つち" }
           }
         },
         {
@@ -769,12 +813,14 @@
           "cn": {
             "name": "刀", "reading": "dāo", "gloss": "knife; blade",
             "extra": "横折钩 + 撇 · 象形「刀」· 康熙部首 18 · 作偏旁作 刂",
-            "appearsIn": { "char": "分", "reading": "fēn", "gloss": "to divide" }
+            "appearsIn": { "char": "分", "reading": "fēn", "gloss": "to divide" },
+            "everyday": { "kind": "W", "text": "刀 dāo" }
           },
           "jp": {
             "name": "刀", "reading": "かたな", "gloss": "sword; katana",
             "extra": "漢字「刀」(かたな · トウ) · 偏旁「りっとう 刂」",
-            "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" }
+            "appearsIn": { "char": "分", "reading": "わける", "gloss": "to divide" },
+            "everyday": { "kind": "W", "text": "刀 かたな；包丁 ほうちょう" }
           }
         },
         {
@@ -789,12 +835,14 @@
           "cn": {
             "name": "弓", "reading": "gōng", "gloss": "bow",
             "extra": "康熙部首 57 · 弓箭 · 象形",
-            "appearsIn": { "char": "引", "reading": "yǐn", "gloss": "to pull; draw" }
+            "appearsIn": { "char": "引", "reading": "yǐn", "gloss": "to pull; draw" },
+            "everyday": { "kind": "W", "text": "弓 gōng (弓箭)" }
           },
           "jp": {
             "name": "弓", "reading": "ゆみ", "gloss": "bow",
             "extra": "漢字「弓」(ゆみ · キュウ) · 弓道",
-            "appearsIn": { "char": "引", "reading": "ひく", "gloss": "to pull" }
+            "appearsIn": { "char": "引", "reading": "ひく", "gloss": "to pull" },
+            "everyday": { "kind": "W", "text": "弓 ゆみ" }
           }
         },
         {
@@ -806,11 +854,13 @@
           "jpAudioKey": "ito",
           "cn": {
             "name": "糸", "reading": "mì", "gloss": "silk; thread",
-            "extra": "康熙部首 120 · 作偏旁写作 纟 (绞丝旁) · 幺 + 小"
+            "extra": "康熙部首 120 · 作偏旁写作 纟 (绞丝旁) · 幺 + 小",
+            "everyday": { "kind": "M", "form": "纟", "text": "线 xiàn，丝 sī" }
           },
           "jp": {
             "name": "糸", "reading": "いと", "gloss": "thread",
-            "extra": "漢字「糸」(いと · シ) · 偏旁「いとへん 糹」"
+            "extra": "漢字「糸」(いと · シ) · 偏旁「いとへん 糹」",
+            "everyday": { "kind": "W", "text": "糸 いと" }
           }
         },
         {
@@ -822,11 +872,13 @@
           "jpAudioKey": "shiro",
           "cn": {
             "name": "白", "reading": "bái", "gloss": "white",
-            "extra": "撇 + 日 · 象形「白」· 康熙部首 106"
+            "extra": "撇 + 日 · 象形「白」· 康熙部首 106",
+            "everyday": { "kind": "W", "text": "白 bái" }
           },
           "jp": {
             "name": "白", "reading": "しろ", "gloss": "white",
-            "extra": "漢字「白」(しろ · ハク · ビャク)"
+            "extra": "漢字「白」(しろ · ハク · ビャク)",
+            "everyday": { "kind": "W", "text": "白 しろ" }
           }
         },
         {
@@ -873,12 +925,14 @@
           "cn": {
             "name": "火", "reading": "huǒ", "gloss": "fire",
             "extra": "象形「火焰」· 康熙部首 86 · 作偏旁作 灬 (四点底)",
-            "appearsIn": { "char": "炎", "reading": "yán", "gloss": "flame; blaze" }
+            "appearsIn": { "char": "炎", "reading": "yán", "gloss": "flame; blaze" },
+            "everyday": { "kind": "W", "text": "火 huǒ" }
           },
           "jp": {
             "name": "火", "reading": "ひ", "gloss": "fire",
             "extra": "漢字「火」(ひ · カ) · 偏旁「れっか 灬」",
-            "appearsIn": { "char": "炎", "reading": "ほのお", "gloss": "flame" }
+            "appearsIn": { "char": "炎", "reading": "ほのお", "gloss": "flame" },
+            "everyday": { "kind": "W", "text": "火 ひ" }
           }
         },
         {
@@ -893,12 +947,14 @@
           "cn": {
             "name": "犬", "reading": "quǎn", "gloss": "dog",
             "extra": "康熙部首 94 · 象形 · 作偏旁作 犭 (反犬旁)",
-            "appearsIn": { "char": "伏", "reading": "fú", "gloss": "lie prone; crouch" }
+            "appearsIn": { "char": "伏", "reading": "fú", "gloss": "lie prone; crouch" },
+            "everyday": { "kind": "C", "text": "狗 gǒu；警犬" }
           },
           "jp": {
             "name": "犬", "reading": "いぬ", "gloss": "dog",
             "extra": "漢字「犬」(いぬ · ケン) · 偏旁「けものへん 犭」",
-            "appearsIn": { "char": "伏", "reading": "ふせる", "gloss": "to lie face down" }
+            "appearsIn": { "char": "伏", "reading": "ふせる", "gloss": "to lie face down" },
+            "everyday": { "kind": "W", "text": "犬 いぬ" }
           }
         },
         {
@@ -1005,12 +1061,14 @@
           "cn": {
             "name": "父", "reading": "fù", "gloss": "father",
             "extra": "父亲、父母 · 康熙部首 88 · 象形「持斧之手」",
-            "appearsIn": { "char": "斧", "reading": "fǔ", "gloss": "axe" }
+            "appearsIn": { "char": "斧", "reading": "fǔ", "gloss": "axe" },
+            "everyday": { "kind": "C", "text": "爸爸 bàba / 父亲" }
           },
           "jp": {
             "name": "父", "reading": "ちち", "gloss": "father",
             "extra": "漢字「父」(ちち · フ)",
-            "appearsIn": { "char": "斧", "reading": "おの", "gloss": "axe" }
+            "appearsIn": { "char": "斧", "reading": "おの", "gloss": "axe" },
+            "everyday": { "kind": "W", "text": "父 ちち" }
           }
         },
         {
@@ -1079,12 +1137,14 @@
           "cn": {
             "name": "手", "reading": "shǒu", "gloss": "hand",
             "extra": "象形「手」· 康熙部首 64 · 作偏旁作 扌",
-            "appearsIn": { "char": "拳", "reading": "quán", "gloss": "fist" }
+            "appearsIn": { "char": "拳", "reading": "quán", "gloss": "fist" },
+            "everyday": { "kind": "W", "text": "手 shǒu" }
           },
           "jp": {
             "name": "手", "reading": "て", "gloss": "hand",
             "extra": "漢字「手」(て · シュ) · 偏旁「てへん 扌」",
-            "appearsIn": { "char": "拳", "reading": "こぶし", "gloss": "fist" }
+            "appearsIn": { "char": "拳", "reading": "こぶし", "gloss": "fist" },
+            "everyday": { "kind": "W", "text": "手 て" }
           }
         },
         {
@@ -2076,11 +2136,13 @@
           "jpAudioKey": "hi",
           "cn": {
             "name": "匕", "reading": "bǐ", "gloss": "spoon; dagger",
-            "extra": "匕首 · 康熙部首 21 · 比、北、能、它的部件"
+            "extra": "匕首 · 康熙部首 21 · 比、北、能、它的部件",
+            "everyday": { "kind": "C", "text": "匕首 bǐshǒu；勺子 sháozi" }
           },
           "jp": {
             "name": "匕", "reading": "ヒ", "gloss": "spoon; dagger",
-            "extra": "漢字「匕」(ヒ · さじ) · 匕首(あいくち・ひしゅ) · 部首名「さじのひ」"
+            "extra": "漢字「匕」(ヒ · さじ) · 匕首(あいくち・ひしゅ) · 部首名「さじのひ」",
+            "everyday": { "kind": "H", "text": "匙 さじ / スプーン" }
           }
         },
         {
@@ -2173,11 +2235,13 @@
           "jpAudioKey": "mata",
           "cn": {
             "name": "又", "reading": "yòu", "gloss": "again; also; anyway",
-            "extra": "又来了、又大又好 · 康熙部首 29"
+            "extra": "又来了、又大又好 · 康熙部首 29",
+            "everyday": { "kind": "W", "text": "又 yòu（再）" }
           },
           "jp": {
             "name": "又", "reading": "また", "gloss": "again; also",
-            "extra": "漢字「又」(ユウ · また) · 又(また)、又は(または) · 現代では「また」と仮名書きが多い"
+            "extra": "漢字「又」(ユウ · また) · 又(また)、又は(または) · 現代では「また」と仮名書きが多い",
+            "everyday": { "kind": "W", "text": "又 また" }
           }
         },
         {
@@ -2879,11 +2943,13 @@
           "jpAudioKey": "sun",
           "cn": {
             "name": "寸", "reading": "cùn", "gloss": "inch",
-            "extra": "一寸、尺寸 · 康熙部首 41"
+            "extra": "一寸、尺寸 · 康熙部首 41",
+            "everyday": { "kind": "C", "text": "尺寸 chǐcun；英寸" }
           },
           "jp": {
             "name": "寸", "reading": "すん", "gloss": "inch; a little",
-            "extra": "漢字「寸」(スン) · 一寸(いっすん)、寸法(すんぽう) · 部首「寸」(すん)"
+            "extra": "漢字「寸」(スン) · 一寸(いっすん)、寸法(すんぽう) · 部首「寸」(すん)",
+            "everyday": { "kind": "H", "text": "寸 すん（昔の長さ）" }
           }
         },
         {
@@ -2982,12 +3048,14 @@
           "cn": {
             "name": "己", "reading": "jǐ", "gloss": "oneself; self",
             "extra": "康熙部首 49 · 开口己 —— 左上一笔不封口（对比 半口已、闭口巳）· 自己、知己",
-            "appearsIn": { "char": "起", "reading": "qǐ", "gloss": "to rise; to get up" }
+            "appearsIn": { "char": "起", "reading": "qǐ", "gloss": "to rise; to get up" },
+            "everyday": { "kind": "C", "text": "自己 zìjǐ" }
           },
           "jp": {
             "name": "己", "reading": "おのれ", "gloss": "oneself; self",
             "extra": "漢字「己」(おのれ · コ・キ) · 自己、知己 · 上の筆画が開く（已 は半開き、巳 は閉じる）",
-            "appearsIn": { "char": "記", "reading": "キ", "gloss": "to record; note" }
+            "appearsIn": { "char": "記", "reading": "キ", "gloss": "to record; note" },
+            "everyday": { "kind": "C", "text": "自分 じぶん；己 おのれ（文語）" }
           }
         },
         {
@@ -3248,10 +3316,12 @@
           "jpAudioKey": "kokoro",
           "cn": {
             "name": "心", "reading": "xīn", "gloss": "heart; centre; mind, intention",
-            "extra": "中心、小心、心意 · 康熙部首 61"
+            "extra": "中心、小心、心意 · 康熙部首 61",
+            "everyday": { "kind": "W", "text": "心 xīn" }
           },
           "jp": {
-            "name": "心", "reading": "こころ", "gloss": "heart"
+            "name": "心", "reading": "こころ", "gloss": "heart",
+            "everyday": { "kind": "W", "text": "心 こころ" }
           }
         },
         {
@@ -3379,11 +3449,13 @@
           "script": {"keyed": "traditional", "simplified": [{"glyph": "户"}]},
           "cn": {
             "name": "戶", "reading": "hù", "gloss": "door; household",
-            "extra": "康熙部首 63 · 门户、窗户、户口、户外"
+            "extra": "康熙部首 63 · 门户、窗户、户口、户外",
+            "everyday": { "kind": "C", "form": "户", "text": "门 mén；窗户，户口" }
           },
           "jp": {
             "name": "戸", "reading": "と", "gloss": "door",
-            "extra": "漢字「戸」(と · コ) · 戸(と)、戸口(とぐち)、雨戸(あまど) · 新字体（旧字体 戶）"
+            "extra": "漢字「戸」(と · コ) · 戸(と)、戸口(とぐち)、雨戸(あまど) · 新字体（旧字体 戶）",
+            "everyday": { "kind": "W", "form": "戸", "text": "戸 と" }
           }
         },
         {
@@ -3427,11 +3499,13 @@
           "jpAudioKey": "shi",
           "cn": {
             "name": "支", "reading": "zhī", "gloss": "branch; to support; to pay out",
-            "extra": "支持、一支笔、支付 · 十 + 又 · 康熙部首 65"
+            "extra": "支持、一支笔、支付 · 十 + 又 · 康熙部首 65",
+            "everyday": { "kind": "W", "text": "支 zhī（一支笔）；支持" }
           },
           "jp": {
             "name": "支", "reading": "シ", "gloss": "branch; support",
-            "extra": "漢字「支」(シ · ささ-える) · 支える(ささえる)、支店(してん)、支度(したく) · 部首「しにょう」"
+            "extra": "漢字「支」(シ · ささ-える) · 支える(ささえる)、支店(してん)、支度(したく) · 部首「しにょう」",
+            "everyday": { "kind": "C", "text": "支える ささえる" }
           }
         },
         {
@@ -3492,11 +3566,13 @@
           "jpAudioKey": "bun",
           "cn": {
             "name": "文", "reading": "wén", "gloss": "writing; script; language",
-            "extra": "康熙部首 67 · 象形（交错的花纹）· 文字、文化、语文"
+            "extra": "康熙部首 67 · 象形（交错的花纹）· 文字、文化、语文",
+            "everyday": { "kind": "C", "text": "中文，文字" }
           },
           "jp": {
             "name": "文", "reading": "ブン", "gloss": "writing; sentence; text",
-            "extra": "漢字「文」(ブン・モン · ふみ) · 文章、作文、注文"
+            "extra": "漢字「文」(ブン・モン · ふみ) · 文章、作文、注文",
+            "everyday": { "kind": "W", "text": "文 ぶん" }
           }
         },
         {
@@ -3508,11 +3584,13 @@
           "jpAudioKey": "kin",
           "cn": {
             "name": "斤", "reading": "jīn", "gloss": "axe",
-            "extra": "康熙部首 69"
+            "extra": "康熙部首 69",
+            "everyday": { "kind": "W", "text": "斤 jīn（半公斤）；斧头 fǔtou" }
           },
           "jp": {
             "name": "斤", "reading": "キン", "gloss": "axe",
-            "extra": "漢字「斤」(キン) · 〜斤(きん)"
+            "extra": "漢字「斤」(キン) · 〜斤(きん)",
+            "everyday": { "kind": "W", "text": "斤 きん（食パン一斤）" }
           }
         },
         {
@@ -3524,10 +3602,12 @@
           "jpAudioKey": "hou",
           "cn": {
             "name": "方", "reading": "fāng", "gloss": "square",
-            "extra": "康熙部首 70"
+            "extra": "康熙部首 70",
+            "everyday": { "kind": "W", "text": "方 fāng；正方形，地方" }
           },
           "jp": {
-            "name": "方", "reading": "ホウ", "gloss": "direction; way; person (polite)"
+            "name": "方", "reading": "ホウ", "gloss": "direction; way; person (polite)",
+            "everyday": { "kind": "W", "text": "方 ほう / かた" }
           }
         },
         {
@@ -3624,12 +3704,14 @@
           "cn": {
             "name": "月", "reading": "yuè", "gloss": "moon; month",
             "extra": "康熙部首 74 · 象形「月牙」· 月亮、月份 · 亦作「肉」旁",
-            "appearsIn": { "char": "明", "reading": "míng", "gloss": "bright" }
+            "appearsIn": { "char": "明", "reading": "míng", "gloss": "bright" },
+            "everyday": { "kind": "C", "text": "月亮 yuèliang；一月" }
           },
           "jp": {
             "name": "月", "reading": "つき", "gloss": "moon; month",
             "extra": "漢字「月」(つき · ゲツ・ガツ) · 月曜日、一月",
-            "appearsIn": { "char": "明", "reading": "メイ", "gloss": "bright" }
+            "appearsIn": { "char": "明", "reading": "メイ", "gloss": "bright" },
+            "everyday": { "kind": "W", "text": "月 つき" }
           }
         },
         {
@@ -3851,10 +3933,12 @@
           "jpAudioKey": "ke",
           "cn": {
             "name": "毛", "reading": "máo", "gloss": "fur",
-            "extra": "康熙部首 82"
+            "extra": "康熙部首 82",
+            "everyday": { "kind": "W", "text": "毛 máo；一毛钱" }
           },
           "jp": {
-            "name": "毛", "reading": "け", "gloss": "hair; fur"
+            "name": "毛", "reading": "け", "gloss": "hair; fur",
+            "everyday": { "kind": "W", "text": "毛 け" }
           }
         },
         {
@@ -3970,12 +4054,14 @@
           "cn": {
             "name": "牛", "reading": "niú", "gloss": "cow; ox",
             "extra": "康熙部首 93 · 象形（牛头）· 牛、水牛 · 作偏旁作 牜",
-            "appearsIn": { "char": "物", "reading": "wù", "gloss": "thing; matter" }
+            "appearsIn": { "char": "物", "reading": "wù", "gloss": "thing; matter" },
+            "everyday": { "kind": "W", "text": "牛 niú" }
           },
           "jp": {
             "name": "牛", "reading": "うし", "gloss": "cow; ox; cattle",
             "extra": "漢字「牛」(うし · ギュウ) · 牛、牛肉 · 偏旁「うしへん 牜」",
-            "appearsIn": { "char": "物", "reading": "ブツ", "gloss": "thing" }
+            "appearsIn": { "char": "物", "reading": "ブツ", "gloss": "thing" },
+            "everyday": { "kind": "W", "text": "牛 うし" }
           }
         },
         {
@@ -4021,11 +4107,13 @@
           "jpAudioKey": "gyoku",
           "cn": {
             "name": "玉", "reading": "yù", "gloss": "jade",
-            "extra": "康熙部首 96 · 玉、玉石、宝玉"
+            "extra": "康熙部首 96 · 玉、玉石、宝玉",
+            "everyday": { "kind": "W", "text": "玉 yù；玉石" }
           },
           "jp": {
             "name": "玉", "reading": "ギョク", "gloss": "jade; ball",
-            "extra": "漢字「玉」(ギョク · たま) · 玉(たま)、玉ねぎ、水玉"
+            "extra": "漢字「玉」(ギョク · たま) · 玉(たま)、玉ねぎ、水玉",
+            "everyday": { "kind": "W", "text": "玉 たま；玉ねぎ" }
           }
         },
         {
@@ -4054,11 +4142,13 @@
           "jpAudioKey": "sei",
           "cn": {
             "name": "生", "reading": "shēng", "gloss": "life",
-            "extra": "康熙部首 100"
+            "extra": "康熙部首 100",
+            "everyday": { "kind": "W", "text": "生 shēng；学生" }
           },
           "jp": {
             "name": "生", "reading": "せい", "gloss": "life",
-            "extra": "漢字「生」(い-きる · う-まれる · なま · セイ・ショウ) · 生活(せいかつ)、学生(がくせい)、生(なま)"
+            "extra": "漢字「生」(い-きる · う-まれる · なま · セイ・ショウ) · 生活(せいかつ)、学生(がくせい)、生(なま)",
+            "everyday": { "kind": "C", "text": "生きる いきる；生 なま" }
           }
         },
         {
@@ -4070,11 +4160,13 @@
           "jpAudioKey": "you",
           "cn": {
             "name": "用", "reading": "yòng", "gloss": "use",
-            "extra": "康熙部首 101 · 用途、作用、使用"
+            "extra": "康熙部首 101 · 用途、作用、使用",
+            "everyday": { "kind": "W", "text": "用 yòng" }
           },
           "jp": {
             "name": "用", "reading": "よう", "gloss": "use",
-            "extra": "漢字「用」(もち·いる · ヨウ) · 用いる、用事(ようじ)、使用"
+            "extra": "漢字「用」(もち·いる · ヨウ) · 用いる、用事(ようじ)、使用",
+            "everyday": { "kind": "C", "text": "使う つかう；用事" }
           }
         },
         {
@@ -4175,11 +4267,13 @@
           "jpAudioKey": "kawa",
           "cn": {
             "name": "皮", "reading": "pí", "gloss": "skin",
-            "extra": "康熙部首 107 · 皮肤、皮鞋、皮包 · 古字象手剥兽皮"
+            "extra": "康熙部首 107 · 皮肤、皮鞋、皮包 · 古字象手剥兽皮",
+            "everyday": { "kind": "W", "text": "皮 pí" }
           },
           "jp": {
             "name": "皮", "reading": "かわ", "gloss": "skin",
-            "extra": "漢字「皮」(かわ · ヒ) · 皮(かわ)、毛皮(けがわ)、皮肉(ひにく)"
+            "extra": "漢字「皮」(かわ · ヒ) · 皮(かわ)、毛皮(けがわ)、皮肉(ひにく)",
+            "everyday": { "kind": "W", "text": "皮 かわ" }
           }
         },
         {
@@ -4191,11 +4285,13 @@
           "jpAudioKey": "sara",
           "cn": {
             "name": "皿", "reading": "mǐn", "gloss": "dish; vessel",
-            "extra": "器皿 · 象形（有底座的盛器）· 康熙部首 108（盆/盘/盖 皆从皿）"
+            "extra": "器皿 · 象形（有底座的盛器）· 康熙部首 108（盆/盘/盖 皆从皿）",
+            "everyday": { "kind": "C", "text": "盘子 pánzi / 碟子" }
           },
           "jp": {
             "name": "皿", "reading": "さら", "gloss": "plate; dish",
-            "extra": "漢字「皿」(さら) · 皿(さら)、お皿(おさら)、灰皿(はいざら) · 部首「さら」"
+            "extra": "漢字「皿」(さら) · 皿(さら)、お皿(おさら)、灰皿(はいざら) · 部首「さら」",
+            "everyday": { "kind": "W", "text": "皿 さら" }
           }
         },
         {
@@ -4207,11 +4303,13 @@
           "jpAudioKey": "me",
           "cn": {
             "name": "目", "reading": "mù", "gloss": "eye",
-            "extra": "康熙部首 109 · 象形（竖起的眼睛）· 目光、目的、题目"
+            "extra": "康熙部首 109 · 象形（竖起的眼睛）· 目光、目的、题目",
+            "everyday": { "kind": "C", "text": "眼睛 yǎnjing；目标" }
           },
           "jp": {
             "name": "目", "reading": "め", "gloss": "eye",
-            "extra": "漢字「目」(め · モク・ボク) · 目、目的、注目"
+            "extra": "漢字「目」(め · モク・ボク) · 目、目的、注目",
+            "everyday": { "kind": "W", "text": "目 め" }
           }
         },
         {
@@ -4307,11 +4405,13 @@
           "jpAudioKey": "ya",
           "cn": {
             "name": "矢", "reading": "shǐ", "gloss": "arrow",
-            "extra": "康熙部首 111 · 弓矢、流矢、有的放矢"
+            "extra": "康熙部首 111 · 弓矢、流矢、有的放矢",
+            "everyday": { "kind": "H", "text": "箭 jiàn" }
           },
           "jp": {
             "name": "矢", "reading": "や", "gloss": "arrow",
-            "extra": "漢字「矢」(や · シ) · 矢、弓矢(ゆみや)、矢印(やじるし)"
+            "extra": "漢字「矢」(や · シ) · 矢、弓矢(ゆみや)、矢印(やじるし)",
+            "everyday": { "kind": "W", "text": "矢 や" }
           }
         },
         {
@@ -4323,11 +4423,13 @@
           "jpAudioKey": "ishi",
           "cn": {
             "name": "石", "reading": "shí", "gloss": "stone",
-            "extra": "康熙部首 112 · 厂 + 口 · 石头、岩石、宝石"
+            "extra": "康熙部首 112 · 厂 + 口 · 石头、岩石、宝石",
+            "everyday": { "kind": "C", "text": "石头 shítou" }
           },
           "jp": {
             "name": "石", "reading": "いし", "gloss": "stone",
-            "extra": "漢字「石」(いし · セキ・コク・シャク) · 石(いし)、宝石(ほうせき)"
+            "extra": "漢字「石」(いし · セキ・コク・シャク) · 石(いし)、宝石(ほうせき)",
+            "everyday": { "kind": "W", "text": "石 いし" }
           }
         },
         {
@@ -4406,11 +4508,13 @@
           "jpAudioKey": "ana",
           "cn": {
             "name": "穴", "reading": "xué", "gloss": "cave; hole; acupuncture point",
-            "extra": "洞穴、穴位 · 宀 + 八 · 康熙部首 116"
+            "extra": "洞穴、穴位 · 宀 + 八 · 康熙部首 116",
+            "everyday": { "kind": "C", "text": "洞 dòng；穴位" }
           },
           "jp": {
             "name": "穴", "reading": "あな", "gloss": "hole; cave",
-            "extra": "漢字「穴」(あな · ケツ) · 穴(あな)、落とし穴(おとしあな) · 部首「あなかんむり」"
+            "extra": "漢字「穴」(あな · ケツ) · 穴(あな)、落とし穴(おとしあな) · 部首「あなかんむり」",
+            "everyday": { "kind": "W", "text": "穴 あな" }
           }
         },
         {
@@ -4442,12 +4546,14 @@
           "cn": {
             "name": "立", "reading": "lì", "gloss": "stand",
             "extra": "康熙部首 117 · 站立、成立 · 象形（人立于地）",
-            "appearsIn": { "char": "音", "reading": "yīn", "gloss": "sound" }
+            "appearsIn": { "char": "音", "reading": "yīn", "gloss": "sound" },
+            "everyday": { "kind": "C", "text": "站 zhàn；立刻" }
           },
           "jp": {
             "name": "立", "reading": "たつ", "gloss": "to stand",
             "extra": "漢字「立」(た-つ · リツ) · 立つ、独立",
-            "appearsIn": { "char": "音", "reading": "オン", "gloss": "sound" }
+            "appearsIn": { "char": "音", "reading": "オン", "gloss": "sound" },
+            "everyday": { "kind": "W", "text": "立つ たつ" }
           }
         },
         {
@@ -4459,11 +4565,13 @@
           "jpAudioKey": "take",
           "cn": {
             "name": "竹", "reading": "zhú", "gloss": "bamboo",
-            "extra": "竹子、竹林 · 康熙部首 118 · 作字头写作⺮"
+            "extra": "竹子、竹林 · 康熙部首 118 · 作字头写作⺮",
+            "everyday": { "kind": "C", "text": "竹子 zhúzi" }
           },
           "jp": {
             "name": "竹", "reading": "たけ", "gloss": "bamboo",
-            "extra": "漢字「竹」(チク · たけ) · 竹(たけ)、竹林(ちくりん) · 部首「⺮」(たけかんむり)"
+            "extra": "漢字「竹」(チク · たけ) · 竹(たけ)、竹林(ちくりん) · 部首「⺮」(たけかんむり)",
+            "everyday": { "kind": "W", "text": "竹 たけ" }
           }
         },
         {
@@ -4492,11 +4600,13 @@
           "jpAudioKey": "kome",
           "cn": {
             "name": "米", "reading": "mǐ", "gloss": "rice",
-            "extra": "康熙部首 119"
+            "extra": "康熙部首 119",
+            "everyday": { "kind": "W", "text": "米 mǐ；米饭；一米" }
           },
           "jp": {
             "name": "米", "reading": "こめ", "gloss": "rice",
-            "extra": "漢字「米」(こめ · ベイ・マイ) · 米(こめ)、米国(べいこく)、新米(しんまい)"
+            "extra": "漢字「米」(こめ · ベイ・マイ) · 米(こめ)、米国(べいこく)、新米(しんまい)",
+            "everyday": { "kind": "W", "text": "米 こめ；ご飯" }
           }
         },
         {
@@ -4611,12 +4721,14 @@
           "cn": {
             "name": "耳", "reading": "ěr", "gloss": "ear",
             "extra": "康熙部首 128 · 象形（耳朵）· 耳朵、耳目",
-            "appearsIn": { "char": "取", "reading": "qǔ", "gloss": "to take" }
+            "appearsIn": { "char": "取", "reading": "qǔ", "gloss": "to take" },
+            "everyday": { "kind": "C", "text": "耳朵 ěrduo" }
           },
           "jp": {
             "name": "耳", "reading": "みみ", "gloss": "ear",
             "extra": "漢字「耳」(みみ · ジ) · 耳、中耳",
-            "appearsIn": { "char": "取", "reading": "シュ", "gloss": "take" }
+            "appearsIn": { "char": "取", "reading": "シュ", "gloss": "take" },
+            "everyday": { "kind": "W", "text": "耳 みみ" }
           }
         },
         {
@@ -4628,11 +4740,13 @@
           "jpAudioKey": "niku",
           "cn": {
             "name": "肉", "reading": "ròu", "gloss": "meat",
-            "extra": "康熙部首 130 · 象形（一块肉）· 肉、肌肉 · 作偏旁写作「月」(肉月)"
+            "extra": "康熙部首 130 · 象形（一块肉）· 肉、肌肉 · 作偏旁写作「月」(肉月)",
+            "everyday": { "kind": "W", "text": "肉 ròu" }
           },
           "jp": {
             "name": "肉", "reading": "ニク", "gloss": "meat; flesh",
-            "extra": "漢字「肉」(ニク) · 偏旁「にくづき 月」· 筋肉、肉屋"
+            "extra": "漢字「肉」(ニク) · 偏旁「にくづき 月」· 筋肉、肉屋",
+            "everyday": { "kind": "W", "text": "肉 にく" }
           }
         },
         {
@@ -4660,11 +4774,13 @@
           "jpAudioKey": "ji",
           "cn": {
             "name": "自", "reading": "zì", "gloss": "self; oneself; from, since",
-            "extra": "自己、自然、自由、来自 · 康熙部首 132 · 本义是鼻（象形）"
+            "extra": "自己、自然、自由、来自 · 康熙部首 132 · 本义是鼻（象形）",
+            "everyday": { "kind": "C", "text": "自己；自从" }
           },
           "jp": {
             "name": "自", "reading": "ジ", "gloss": "self; oneself",
-            "extra": "漢字「自」(ジ・シ · みずか.ら) · 自分(じぶん)、自然(しぜん)、自由(じゆう)"
+            "extra": "漢字「自」(ジ・シ · みずか.ら) · 自分(じぶん)、自然(しぜん)、自由(じゆう)",
+            "everyday": { "kind": "C", "text": "自分 じぶん" }
           }
         },
         {
@@ -4676,11 +4792,13 @@
           "jpAudioKey": "iro",
           "cn": {
             "name": "色", "reading": "sè", "gloss": "color",
-            "extra": "康熙部首 139 · 颜色、红色、特色"
+            "extra": "康熙部首 139 · 颜色、红色、特色",
+            "everyday": { "kind": "C", "text": "颜色 yánsè" }
           },
           "jp": {
             "name": "色", "reading": "いろ", "gloss": "color",
-            "extra": "漢字「色」(いろ · ショク・シキ) · 色(いろ)、色々(いろいろ)、水色(みずいろ)"
+            "extra": "漢字「色」(いろ · ショク・シキ) · 色(いろ)、色々(いろいろ)、水色(みずいろ)",
+            "everyday": { "kind": "W", "text": "色 いろ" }
           }
         },
         {
@@ -4726,11 +4844,13 @@
           "jpAudioKey": "mushi",
           "cn": {
             "name": "虫", "reading": "chóng", "gloss": "insect",
-            "extra": "康熙部首 142"
+            "extra": "康熙部首 142",
+            "everyday": { "kind": "W", "text": "虫子 chóngzi" }
           },
           "jp": {
             "name": "虫", "reading": "むし", "gloss": "insect",
-            "extra": "漢字「虫」(むし · チュウ) · 虫(むし)、毛虫(けむし)、昆虫(こんちゅう)"
+            "extra": "漢字「虫」(むし · チュウ) · 虫(むし)、毛虫(けむし)、昆虫(こんちゅう)",
+            "everyday": { "kind": "W", "text": "虫 むし" }
           }
         },
         {
@@ -4742,11 +4862,13 @@
           "jpAudioKey": "iku",
           "cn": {
             "name": "行", "reading": "xíng", "gloss": "to go; to walk",
-            "extra": "康熙部首 144（本义：十字路口）· 行走、不行、行李 · háng：银行、行业、一行 · 彳 + 亍"
+            "extra": "康熙部首 144（本义：十字路口）· 行走、不行、行李 · háng：银行、行业、一行 · 彳 + 亍",
+            "everyday": { "kind": "W", "text": "行 xíng（行！）；银行 háng" }
           },
           "jp": {
             "name": "行", "reading": "いく", "gloss": "to go; to carry out",
-            "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)"
+            "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)",
+            "everyday": { "kind": "W", "text": "行く いく" }
           }
         },
         {
@@ -4792,11 +4914,13 @@
           "script": {"keyed": "traditional", "simplified": [{"glyph": "见"}]},
           "cn": {
             "name": "見", "reading": "jiàn", "gloss": "see",
-            "extra": "康熙部首 147 · 会意（目+儿）· 见、看见、见面"
+            "extra": "康熙部首 147 · 会意（目+儿）· 见、看见、见面",
+            "everyday": { "kind": "C", "form": "见", "text": "看 kàn；再见" }
           },
           "jp": {
             "name": "見", "reading": "みる", "gloss": "see",
-            "extra": "漢字「見」(み-る · ケン) · 見る(みる)、意見(いけん)"
+            "extra": "漢字「見」(み-る · ケン) · 見る(みる)、意見(いけん)",
+            "everyday": { "kind": "W", "text": "見る みる" }
           }
         },
         {
@@ -4811,12 +4935,14 @@
           "cn": {
             "name": "角", "reading": "jiǎo", "gloss": "horn; angle",
             "extra": "康熙部首 148 · 象形（兽角）· 牛角、角度、墙角",
-            "appearsIn": { "char": "解", "reading": "jiě", "gloss": "to untie; to solve" }
+            "appearsIn": { "char": "解", "reading": "jiě", "gloss": "to untie; to solve" },
+            "everyday": { "kind": "W", "text": "角 jiǎo（牛角，墙角；一角钱）" }
           },
           "jp": {
             "name": "角", "reading": "つの", "gloss": "horn; corner",
             "extra": "漢字「角」(つの・かど · カク) · 角、三角、街角",
-            "appearsIn": { "char": "解", "reading": "カイ", "gloss": "untie; solve" }
+            "appearsIn": { "char": "解", "reading": "カイ", "gloss": "untie; solve" },
+            "everyday": { "kind": "W", "text": "角 つの / かど" }
           }
         },
         {
@@ -4844,11 +4970,13 @@
           "jpAudioKey": "gen",
           "cn": {
             "name": "言", "reading": "yán", "gloss": "speech",
-            "extra": "康熙部首 149 · 语言、发言、言语"
+            "extra": "康熙部首 149 · 语言、发言、言语",
+            "everyday": { "kind": "C", "text": "说 shuō；语言" }
           },
           "jp": {
             "name": "言", "reading": "ゲン", "gloss": "speech",
-            "extra": "漢字「言」(ゲン・ゴン · い.う・こと) · 言う(いう)、言語(げんご)、伝言(でんごん)"
+            "extra": "漢字「言」(ゲン・ゴン · い.う・こと) · 言う(いう)、言語(げんご)、伝言(でんごん)",
+            "everyday": { "kind": "W", "text": "言う いう" }
           }
         },
         {
@@ -4928,11 +5056,13 @@
           "jpAudioKey": "tani",
           "cn": {
             "name": "谷", "reading": "gǔ", "gloss": "valley",
-            "extra": "康熙部首 150 · 山谷、峡谷"
+            "extra": "康熙部首 150 · 山谷、峡谷",
+            "everyday": { "kind": "C", "text": "山谷；谷 = 穀：谷子", "merged": true }
           },
           "jp": {
             "name": "谷", "reading": "たに", "gloss": "valley",
-            "extra": "漢字「谷」(たに · コク) · 谷(たに)、谷間(たにま)、渓谷(けいこく)"
+            "extra": "漢字「谷」(たに · コク) · 谷(たに)、谷間(たにま)、渓谷(けいこく)",
+            "everyday": { "kind": "W", "text": "谷 たに" }
           }
         },
         {
@@ -4962,11 +5092,13 @@
           "script": {"keyed": "traditional", "simplified": [{"glyph": "贝"}]},
           "cn": {
             "name": "貝", "reading": "bèi", "gloss": "shell",
-            "extra": "康熙部首 154 · 象形（贝）· 贝壳、宝贝、财货"
+            "extra": "康熙部首 154 · 象形（贝）· 贝壳、宝贝、财货",
+            "everyday": { "kind": "C", "form": "贝", "text": "贝壳 bèiké" }
           },
           "jp": {
             "name": "貝", "reading": "かい", "gloss": "shell",
-            "extra": "漢字「貝」(かい) · 貝(かい)、貝殻(かいがら)"
+            "extra": "漢字「貝」(かい) · 貝(かい)、貝殻(かいがら)",
+            "everyday": { "kind": "W", "text": "貝 かい" }
           }
         },
         {
@@ -4995,11 +5127,13 @@
           "jpAudioKey": "aka",
           "cn": {
             "name": "赤", "reading": "chì", "gloss": "red",
-            "extra": "康熙部首 155 · 赤色、赤道、赤字 · 土 + 火"
+            "extra": "康熙部首 155 · 赤色、赤道、赤字 · 土 + 火",
+            "everyday": { "kind": "C", "text": "红 hóng；赤道，赤脚" }
           },
           "jp": {
             "name": "赤", "reading": "あか", "gloss": "red",
-            "extra": "漢字「赤」(あか · セキ) · 赤い(あかい)、赤ちゃん(あかちゃん)、赤道(せきどう)"
+            "extra": "漢字「赤」(あか · セキ) · 赤い(あかい)、赤ちゃん(あかちゃん)、赤道(せきどう)",
+            "everyday": { "kind": "W", "text": "赤 あか" }
           }
         },
         {
@@ -5011,11 +5145,13 @@
           "jpAudioKey": "sou",
           "cn": {
             "name": "走", "reading": "zǒu", "gloss": "run",
-            "extra": "康熙部首 156"
+            "extra": "康熙部首 156",
+            "everyday": { "kind": "W", "text": "走 zǒu（步行）；跑 pǎo" }
           },
           "jp": {
             "name": "走", "reading": "ソウ", "gloss": "run",
-            "extra": "漢字「走」(ソウ · はし.る) · 走る(はしる)、走行(そうこう)"
+            "extra": "漢字「走」(ソウ · はし.る) · 走る(はしる)、走行(そうこう)",
+            "everyday": { "kind": "W", "text": "走る はしる" }
           }
         },
         {
@@ -5030,12 +5166,14 @@
           "cn": {
             "name": "足", "reading": "zú", "gloss": "foot",
             "extra": "康熙部首 157 · 脚、足够 · 口 + 龰(止)",
-            "appearsIn": { "char": "跑", "reading": "pǎo", "gloss": "to run" }
+            "appearsIn": { "char": "跑", "reading": "pǎo", "gloss": "to run" },
+            "everyday": { "kind": "C", "text": "脚 jiǎo；足球" }
           },
           "jp": {
             "name": "足", "reading": "あし", "gloss": "foot; leg",
             "extra": "漢字「足」(あし · ソク) · 足りる（た-りる）",
-            "appearsIn": { "char": "促", "reading": "ソク", "gloss": "urge; prompt" }
+            "appearsIn": { "char": "促", "reading": "ソク", "gloss": "urge; prompt" },
+            "everyday": { "kind": "W", "text": "足 あし" }
           }
         },
         {
@@ -5046,10 +5184,12 @@
           "cnAudioKey": "shen1",
           "cn": {
             "name": "身", "reading": "shēn", "gloss": "body",
-            "extra": "康熙部首 158"
+            "extra": "康熙部首 158",
+            "everyday": { "kind": "C", "text": "身体 shēntǐ" }
           },
           "jp": {
-            "name": "身", "reading": "", "gloss": "body"
+            "name": "身", "reading": "", "gloss": "body",
+            "everyday": { "kind": "C", "text": "体 からだ；身 み" }
           }
         },
         {
@@ -5063,12 +5203,14 @@
           "script": {"keyed": "traditional", "simplified": [{"glyph": "车"}]},
           "cn": {
             "name": "車", "reading": "chē", "gloss": "cart; vehicle",
-            "extra": "康熙部首 159 · 象形（车）· 车、汽车、火车"
+            "extra": "康熙部首 159 · 象形（车）· 车、汽车、火车",
+            "everyday": { "kind": "W", "form": "车", "text": "车 chē；汽车" }
           },
           "jp": {
             "name": "車", "reading": "くるま", "gloss": "car; vehicle",
             "extra": "漢字「車」(くるま · シャ) · 車、電車、自動車",
-            "appearsIn": { "char": "軍", "reading": "グン", "gloss": "army" }
+            "appearsIn": { "char": "軍", "reading": "グン", "gloss": "army" },
+            "everyday": { "kind": "W", "text": "車 くるま" }
           }
         },
         {
@@ -5197,11 +5339,13 @@
           "jpAudioKey": "sato",
           "cn": {
             "name": "里", "reading": "lǐ", "gloss": "village",
-            "extra": "康熙部首 166 · 公里、乡里、这里"
+            "extra": "康熙部首 166 · 公里、乡里、这里",
+            "everyday": { "kind": "W", "text": "里 = 裏：里面；公里", "merged": true }
           },
           "jp": {
             "name": "里", "reading": "さと", "gloss": "village",
-            "extra": "漢字「里」(さと · リ) · 里(さと)、古里(ふるさと)、里帰り(さとがえり)"
+            "extra": "漢字「里」(さと · リ) · 里(さと)、古里(ふるさと)、里帰り(さとがえり)",
+            "everyday": { "kind": "C", "text": "里 さと（ふるさと）" }
           }
         },
         {
@@ -5213,11 +5357,13 @@
           "jpAudioKey": "kin",
           "cn": {
             "name": "金", "reading": "jīn", "gloss": "gold",
-            "extra": "康熙部首 167 · 金子、金色、黄金"
+            "extra": "康熙部首 167 · 金子、金色、黄金",
+            "everyday": { "kind": "C", "text": "金子，黄金；现金" }
           },
           "jp": {
             "name": "金", "reading": "きん", "gloss": "gold",
-            "extra": "漢字「金」(キン・コン · かね) · 金(きん)、お金(おかね)、金曜日(きんようび)"
+            "extra": "漢字「金」(キン・コン · かね) · 金(きん)、お金(おかね)、金曜日(きんようび)",
+            "everyday": { "kind": "W", "text": "金 きん；お金 おかね" }
           }
         },
         {
@@ -5230,11 +5376,13 @@
           "script": {"keyed": "traditional", "simplified": [{"glyph": "门"}]},
           "cn": {
             "name": "門", "reading": "mén", "gloss": "gate; door",
-            "extra": "康熙部首 169 · 象形（两扇门）· 简体 门 · 门口、大门、开门"
+            "extra": "康熙部首 169 · 象形（两扇门）· 简体 门 · 门口、大门、开门",
+            "everyday": { "kind": "W", "form": "门", "text": "门 mén" }
           },
           "jp": {
             "name": "門", "reading": "もん", "gloss": "gate",
-            "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)"
+            "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)",
+            "everyday": { "kind": "W", "text": "門 もん" }
           }
         },
         {
@@ -5280,11 +5428,13 @@
           "jpAudioKey": "ame",
           "cn": {
             "name": "雨", "reading": "yǔ", "gloss": "rain",
-            "extra": "康熙部首 173 · 下雨、雨天、大雨"
+            "extra": "康熙部首 173 · 下雨、雨天、大雨",
+            "everyday": { "kind": "W", "text": "雨 yǔ (下雨)" }
           },
           "jp": {
             "name": "雨", "reading": "あめ", "gloss": "rain",
-            "extra": "漢字「雨」(あめ・あま · ウ) · 雨(あめ)、大雨(おおあめ)、雨天(うてん)"
+            "extra": "漢字「雨」(あめ・あま · ウ) · 雨(あめ)、大雨(おおあめ)、雨天(うてん)",
+            "everyday": { "kind": "W", "text": "雨 あめ" }
           }
         },
         {
@@ -5312,11 +5462,13 @@
           "jpAudioKey": "sei",
           "cn": {
             "name": "青", "reading": "qīng", "gloss": "blue-green",
-            "extra": "康熙部首 174"
+            "extra": "康熙部首 174",
+            "everyday": { "kind": "C", "text": "蓝 lán / 绿 lǜ；青菜，青年" }
           },
           "jp": {
             "name": "青", "reading": "セイ", "gloss": "blue-green",
-            "extra": "漢字「青」(セイ · あお) · 青い(あおい)、青年(せいねん)"
+            "extra": "漢字「青」(セイ · あお) · 青い(あおい)、青年(せいねん)",
+            "everyday": { "kind": "W", "text": "青 あお（青信号）" }
           }
         },
         {
@@ -5328,11 +5480,13 @@
           "jpAudioKey": "oto",
           "cn": {
             "name": "音", "reading": "yīn", "gloss": "sound",
-            "extra": "康熙部首 180 · 声音、音乐、发音"
+            "extra": "康熙部首 180 · 声音、音乐、发音",
+            "everyday": { "kind": "C", "text": "声音 shēngyīn；音乐" }
           },
           "jp": {
             "name": "音", "reading": "おと", "gloss": "sound",
-            "extra": "漢字「音」(おと・ね · オン) · 音(おと)、音楽(おんがく)、本音(ほんね)"
+            "extra": "漢字「音」(おと・ね · オン) · 音(おと)、音楽(おんがく)、本音(ほんね)",
+            "everyday": { "kind": "W", "text": "音 おと" }
           }
         },
         {
@@ -5362,11 +5516,13 @@
           "script": {"keyed": "traditional", "simplified": [{"glyph": "鱼"}]},
           "cn": {
             "name": "魚", "reading": "yú", "gloss": "fish",
-            "extra": "康熙部首 195 · 象形（鱼） · 鱼、金鱼、钓鱼"
+            "extra": "康熙部首 195 · 象形（鱼） · 鱼、金鱼、钓鱼",
+            "everyday": { "kind": "W", "form": "鱼", "text": "鱼 yú" }
           },
           "jp": {
             "name": "魚", "reading": "さかな", "gloss": "fish",
-            "extra": "漢字「魚」(さかな · うお · ギョ)"
+            "extra": "漢字「魚」(さかな · うお · ギョ)",
+            "everyday": { "kind": "W", "text": "魚 さかな" }
           }
         },
         {

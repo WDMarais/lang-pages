@@ -33,6 +33,11 @@
 .kx-exr { color: var(--ink); }
 .kx-exg { color: var(--muted); font-size: 15px; }
 .kx-ex .kx-play { width: 30px; height: 30px; font-size: 11px; }
+/* everyday use: kind chip (styles from cards3.css .rk-evk), modern form, the word in use */
+.kx-ev { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 6px 10px; font-size: 17px; text-align: center; }
+.kx-ev .rk-evk { font-size: 13px; margin: 0; }
+.kx-evf { color: var(--navy); }
+.kx-evt { color: var(--ink); }
 .kx-senses { margin-top: 28px; }
 .kx-sense { padding: 0; margin-top: 24px; }  /* base.css pads every <section> 3rem */
 .kx-sense-h { font-size: 17px; font-weight: 600; color: var(--navy); margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }

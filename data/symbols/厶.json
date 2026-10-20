@@ -8,18 +8,28 @@
     "animated": true,
     "image": ""
   },
-  "variants": ["ム"],
+  "variants": [
+    "ム"
+  ],
   "readings": {
     "cn": {
       "name": "厶",
       "reading": "sī",
       "gloss": "private",
-      "extra": "康熙部首 28"
+      "extra": "康熙部首 28",
+      "everyday": {
+        "kind": "M",
+        "text": "私 sī"
+      }
     },
     "jp": {
       "name": "厶",
       "reading": "",
-      "gloss": "private"
+      "gloss": "private",
+      "everyday": {
+        "kind": "M",
+        "text": "私 わたし"
+      }
     }
   }
 }

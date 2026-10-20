@@ -108,6 +108,8 @@ def make_binding(glyph, lang, v, card):
         b["appearsIn"] = {"glyph": ai["char"],
                           "reading": ai.get("reading", ""),
                           "gloss": ai.get("gloss", "")}
+    if v.get("everyday"):  # radical's everyday-use note: {kind W|C|H|M, form?, text?, merged?}
+        b["everyday"] = v["everyday"]
     return b
 
 
@@ -507,6 +509,8 @@ def view(b):
     if "appearsIn" in b:
         e = b["appearsIn"]
         v["appearsIn"] = {"char": e["glyph"], "reading": e["reading"], "gloss": e["gloss"]}
+    if "everyday" in b:
+        v["everyday"] = b["everyday"]
     return v
 
 
