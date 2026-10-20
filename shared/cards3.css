@@ -235,6 +235,10 @@ body.rk-by-imgs #cards > .sc-group { display: none; }
 .rk-nameline { display: flex; align-items: baseline; gap: 0.4rem; flex-wrap: wrap; }
 .rk-nameline .sc-name { font-size: 1.25rem; }
 .rk-gloss { font-size: 0.82rem; color: var(--muted); margin-top: 0.15rem; }
+/* everyday-use line: kind chip + the word people actually use */
+.rk-ev { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rk-ev .rk-evk { font-size: 0.66rem; margin-right: 0.35em; }
+.rk-ev .rk-evw { margin-right: 0.25em; }
 /* CN shown by default; page-level toggle (toggleLang) flips to JP */
 .rk-jp { display: none; }
 body.show-jp .rk-cn { display: none; }

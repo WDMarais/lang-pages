@@ -46,7 +46,28 @@ function about(c, lang) {
   const exLine = ex ? `<div class="kx-ex"><span class="kx-exl">例</span><span class="kx-exc">${esc(ex.char)}</span>
     ${lang === 'en' ? `<span class="kx-exg">${esc(ex.gloss)}</span>` : `<span class="kx-exr">${esc(ex.reading)}</span>${src ? playBtn(src) : ''}`}</div>` : '';
   const extra = v.extra && lang !== 'en' ? `<p class="kx-extra">${esc(v.extra)}</p>` : '';
-  return extra + exLine;
+  return everyday(c, lang) + extra + exLine;
+}
+
+// How the radical lives in today's language (EVERYDAY_KIND in cards3.js): the kind,
+// the modern form (简体 / 新字体) when it differs, the word people actually use, a ⚠
+// when simplification merged it with another character. English shows both
+// languages' kinds side by side, plus the radical's (English) note.
+function everyday(c, lang) {
+  const row = (l, ev) => {
+    if (!ev || !EVERYDAY_KIND[ev.kind]) { return ''; }
+    const k = EVERYDAY_KIND[ev.kind];
+    const formTag = l === 'cn' ? '简体' : '新字体';
+    return `<div class="kx-ev"><span class="rk-evk rk-evk-${ev.kind}" title="${esc(k.en)}">${lang === 'en' ? `${LANGS[l].tag} ${esc(k.en)}` : esc(k.zh)}</span>
+      ${ev.form ? `<span class="kx-evf"><span class="kx-exl">${formTag}</span> ${esc(ev.form)}</span>` : ''}
+      ${ev.merged ? '<span class="rk-evw" title="simplification merged this with another character">⚠</span>' : ''}
+      ${ev.text && lang !== 'en' ? `<span class="kx-evt">${esc(ev.text)}</span>` : ''}</div>`;
+  };
+  const rows = lang === 'en' ? row('cn', c.cn && c.cn.everyday) + row('jp', c.jp && c.jp.everyday)
+    : row(lang, c[lang] && c[lang].everyday);
+  // The note is English, so only the English view shows it: 中 / 日 stay target-language.
+  const note = c.kxNote && lang === 'en' ? `<p class="kx-extra">${esc(c.kxNote)}</p>` : '';
+  return rows + note;
 }
 
 // One section per sense that has images; numbered and labelled only when there are

@@ -86,6 +86,8 @@ def lang_block(v):
         seg.append(f'{s("extra")}: {s(v["extra"])}')
     if "appearsIn" in v:
         seg.append(f'{s("appearsIn")}: ' + inline_obj(v["appearsIn"], ["char", "reading", "gloss"]))
+    if "everyday" in v:
+        seg.append(f'{s("everyday")}: ' + inline_obj(v["everyday"], ["kind", "form", "text", "merged"]))
     return "{\n            " + ",\n            ".join(seg) + "\n          }"
 
 
@@ -124,6 +126,8 @@ def build_kangxi_page(syms):
         if e["num"] in by_num:
             c = to_card(by_num[e["num"]])
             c["kx"] = e["num"]
+            if by_num[e["num"]].get("kangxiNote"):   # one-line note on the radical's modern use
+                c["kxNote"] = by_num[e["num"]]["kangxiNote"]
             stamp_audio(c)                    # CN + JP audio → /audio/{cn,jp}/ banks
             attach_referents(c, refmap)
             real += 1

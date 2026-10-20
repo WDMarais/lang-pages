@@ -179,3 +179,12 @@ footer .credit a { color: rgba(255,255,255,0.5); }
 @media (max-width: 620px) {
   .grid-2 { grid-template-columns: 1fr; }
 }
+
+/* Kangxi everyday-use kind chip (cards3 tiles + /kangxi/<n>/ pages): W everyday word,
+   C lives on in words, H historical, M part or stroke only. ⚠ = merged by simplification. */
+.rk-evk { display: inline-block; padding: 0 0.3em; border-radius: 3px; border: 1px solid currentColor; line-height: 1.4; }
+.rk-evk-W { color: var(--green); }
+.rk-evk-C { color: var(--navy); }
+.rk-evk-H { color: var(--gold); }
+.rk-evk-M { color: var(--muted); }
+.rk-evw { color: var(--red); }
