@@ -299,7 +299,9 @@
       "glyph_id": "g:亠",
       "lang": "jp",
       "name": "なべぶた",
-      "readings": [],
+      "readings": [
+        "なべぶた"
+      ],
       "gloss": "pot-lid top",
       "extra": "部首「なべぶた / けいさんかんむり」",
       "appearsIn": {
@@ -578,6 +580,11 @@
       ],
       "gloss": "to enter",
       "extra": "左撇短，捺在上方起笔 · 易与「人」混 ·「全」归入部，但其上实作「𠆢」形",
+      "appearsIn": {
+        "glyph": "全",
+        "reading": "quán",
+        "gloss": "maintain"
+      },
       "everyday": {
         "kind": "C",
         "text": "进 jìn；入口 rùkǒu"
@@ -593,6 +600,11 @@
       ],
       "gloss": "to enter",
       "extra": "「入」は「人」と区別すること · 「全」は入部だが、字形の上部は「𠆢」",
+      "appearsIn": {
+        "glyph": "全",
+        "reading": "ゼン",
+        "gloss": "whole"
+      },
       "everyday": {
         "kind": "W",
         "text": "入る はいる"
@@ -711,7 +723,9 @@
       "glyph_id": "g:勹",
       "lang": "jp",
       "name": "つつみがまえ",
-      "readings": [],
+      "readings": [
+        "つつみがまえ"
+      ],
       "gloss": "wrapping enclosure",
       "extra": "部首「つつみがまえ」",
       "appearsIn": {
@@ -2530,6 +2544,11 @@
       ],
       "gloss": "silk; thread",
       "extra": "康熙部首 120 · 作偏旁写作 纟 (绞丝旁) · 幺 + 小",
+      "appearsIn": {
+        "glyph": "红",
+        "reading": "hóng",
+        "gloss": "red"
+      },
       "everyday": {
         "kind": "M",
         "form": "纟",
@@ -2546,6 +2565,11 @@
       ],
       "gloss": "thread",
       "extra": "漢字「糸」(いと · シ) · 偏旁「いとへん 糹」",
+      "appearsIn": {
+        "glyph": "経",
+        "reading": "ケイ",
+        "gloss": "sutra"
+      },
       "everyday": {
         "kind": "W",
         "text": "糸 いと"
@@ -2577,6 +2601,11 @@
       ],
       "gloss": "white",
       "extra": "撇 + 日 · 象形「白」· 康熙部首 106",
+      "appearsIn": {
+        "glyph": "百",
+        "reading": "bǎi",
+        "gloss": "one hundred"
+      },
       "everyday": {
         "kind": "W",
         "text": "白 bái"
@@ -2592,6 +2621,11 @@
       ],
       "gloss": "white",
       "extra": "漢字「白」(しろ · ハク · ビャク)",
+      "appearsIn": {
+        "glyph": "百",
+        "reading": "ヒャク",
+        "gloss": "hundred"
+      },
       "everyday": {
         "kind": "W",
         "text": "白 しろ"
@@ -2897,7 +2931,9 @@
       "glyph_id": "g:儿",
       "lang": "jp",
       "name": "ひとあし",
-      "readings": [],
+      "readings": [
+        "ひとあし"
+      ],
       "gloss": "legs (human-legs radical)",
       "extra": "部首「ひとあし / にんにょう」·「人」の下部形",
       "appearsIn": {
@@ -2936,7 +2972,9 @@
       "glyph_id": "g:厂",
       "lang": "jp",
       "name": "がんだれ",
-      "readings": [],
+      "readings": [
+        "がんだれ"
+      ],
       "gloss": "cliff radical",
       "extra": "部首「がんだれ」· 崖・屋根の形",
       "appearsIn": {
@@ -2974,7 +3012,9 @@
       "glyph_id": "g:尸",
       "lang": "jp",
       "name": "尸",
-      "readings": [],
+      "readings": [
+        "しかばね"
+      ],
       "gloss": "flag shape (radical)",
       "extra": "部首「尸」· 「屍」の偏旁",
       "appearsIn": {
@@ -3278,7 +3318,9 @@
       "glyph_id": "g:宀",
       "lang": "jp",
       "name": "うかんむり",
-      "readings": [],
+      "readings": [
+        "うかんむり"
+      ],
       "gloss": "roof radical",
       "extra": "部首「うかんむり」· 屋根の形",
       "appearsIn": {
@@ -3753,7 +3795,9 @@
       "glyph_id": "g:冂",
       "lang": "jp",
       "name": "けいがまえ",
-      "readings": [],
+      "readings": [
+        "けいがまえ"
+      ],
       "gloss": "down-box enclosure",
       "extra": "部首「けいがまえ / どうがまえ」· 囲む形",
       "appearsIn": {
@@ -4458,6 +4502,11 @@
       ],
       "gloss": "second",
       "extra": "康熙部首 5",
+      "appearsIn": {
+        "glyph": "九",
+        "reading": "jiǔ",
+        "gloss": "nine"
+      },
       "everyday": {
         "kind": "W",
         "text": "甲乙 jiǎyǐ（第二）"
@@ -4468,9 +4517,16 @@
       "glyph_id": "g:乙",
       "lang": "jp",
       "name": "乙",
-      "readings": [],
+      "readings": [
+        "オツ"
+      ],
       "gloss": "second",
       "extra": "",
+      "appearsIn": {
+        "glyph": "九",
+        "reading": "キュウ",
+        "gloss": "nine"
+      },
       "everyday": {
         "kind": "W",
         "text": "乙 おつ（二番目）"
@@ -6013,6 +6069,11 @@
       ],
       "gloss": "cover",
       "extra": "康熙部首 14",
+      "appearsIn": {
+        "glyph": "写",
+        "reading": "xiě",
+        "gloss": "write"
+      },
       "everyday": {
         "kind": "M",
         "text": "秃宝盖"
@@ -6023,9 +6084,16 @@
       "glyph_id": "g:冖",
       "lang": "jp",
       "name": "わかんむり",
-      "readings": [],
+      "readings": [
+        "わかんむり"
+      ],
       "gloss": "cover",
       "extra": "部首「わかんむり」· 写/軍 の上",
+      "appearsIn": {
+        "glyph": "写",
+        "reading": "シャ",
+        "gloss": "copy"
+      },
       "everyday": {
         "kind": "M",
         "text": "わかんむり"
@@ -6129,6 +6197,11 @@
       ],
       "gloss": "ice",
       "extra": "康熙部首 15",
+      "appearsIn": {
+        "glyph": "冬",
+        "reading": "dōng",
+        "gloss": "winter"
+      },
       "everyday": {
         "kind": "C",
         "text": "冰 bīng"
@@ -6139,9 +6212,16 @@
       "glyph_id": "g:冫",
       "lang": "jp",
       "name": "冫",
-      "readings": [],
+      "readings": [
+        "ヒョウ"
+      ],
       "gloss": "ice",
       "extra": "",
+      "appearsIn": {
+        "glyph": "冬",
+        "reading": "ふゆ",
+        "gloss": "winter"
+      },
       "everyday": {
         "kind": "C",
         "text": "氷 こおり"
@@ -6195,6 +6275,11 @@
       ],
       "gloss": "table",
       "extra": "康熙部首 16",
+      "appearsIn": {
+        "glyph": "凳",
+        "reading": "dèng",
+        "gloss": "bench"
+      },
       "everyday": {
         "kind": "C",
         "text": "几 = 幾（多少）：几个；茶几 chájī，桌子 zhuōzi",
@@ -6206,9 +6291,16 @@
       "glyph_id": "g:几",
       "lang": "jp",
       "name": "几",
-      "readings": [],
+      "readings": [
+        "キ"
+      ],
       "gloss": "table",
       "extra": "",
+      "appearsIn": {
+        "glyph": "処",
+        "reading": "ショ",
+        "gloss": "dispose"
+      },
       "everyday": {
         "kind": "C",
         "text": "机 つくえ"
@@ -6240,6 +6332,11 @@
       ],
       "gloss": "open box",
       "extra": "康熙部首 17",
+      "appearsIn": {
+        "glyph": "出",
+        "reading": "chū",
+        "gloss": "go out"
+      },
       "everyday": {
         "kind": "M",
         "text": "凶字框"
@@ -6250,9 +6347,16 @@
       "glyph_id": "g:凵",
       "lang": "jp",
       "name": "凵",
-      "readings": [],
+      "readings": [
+        "うけばこ"
+      ],
       "gloss": "open box",
       "extra": "",
+      "appearsIn": {
+        "glyph": "出",
+        "reading": "シュツ",
+        "gloss": "exit"
+      },
       "everyday": {
         "kind": "M",
         "text": "うけばこ"
@@ -6646,6 +6750,11 @@
       ],
       "gloss": "spoon; dagger",
       "extra": "匕首 · 康熙部首 21 · 比、北、能、它的部件",
+      "appearsIn": {
+        "glyph": "北",
+        "reading": "běi",
+        "gloss": "north"
+      },
       "everyday": {
         "kind": "C",
         "text": "匕首 bǐshǒu；勺子 sháozi"
@@ -6661,6 +6770,11 @@
       ],
       "gloss": "spoon; dagger",
       "extra": "漢字「匕」(ヒ · さじ) · 匕首(あいくち・ひしゅ) · 部首名「さじのひ」",
+      "appearsIn": {
+        "glyph": "化",
+        "reading": "カ",
+        "gloss": "change"
+      },
       "everyday": {
         "kind": "H",
         "text": "匙 さじ / スプーン"
@@ -6776,6 +6890,11 @@
       ],
       "gloss": "box",
       "extra": "康熙部首 22",
+      "appearsIn": {
+        "glyph": "匠",
+        "reading": "jiàng",
+        "gloss": "craftsman"
+      },
       "everyday": {
         "kind": "M",
         "text": "三框"
@@ -6786,9 +6905,16 @@
       "glyph_id": "g:匚",
       "lang": "jp",
       "name": "匚",
-      "readings": [],
+      "readings": [
+        "はこがまえ"
+      ],
       "gloss": "box",
       "extra": "",
+      "appearsIn": {
+        "glyph": "匠",
+        "reading": "ショウ",
+        "gloss": "artisan"
+      },
       "everyday": {
         "kind": "M",
         "text": "はこがまえ"
@@ -6804,6 +6930,11 @@
       ],
       "gloss": "hiding enclosure",
       "extra": "康熙部首 23",
+      "appearsIn": {
+        "glyph": "匹",
+        "reading": "pǐ",
+        "gloss": "bolt of cloth"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -6813,9 +6944,16 @@
       "glyph_id": "g:匸",
       "lang": "jp",
       "name": "匸",
-      "readings": [],
+      "readings": [
+        "かくしがまえ"
+      ],
       "gloss": "hiding enclosure",
       "extra": "",
+      "appearsIn": {
+        "glyph": "区",
+        "reading": "ク",
+        "gloss": "ward"
+      },
       "everyday": {
         "kind": "M",
         "text": "かくしがまえ"
@@ -6907,6 +7045,11 @@
       ],
       "gloss": "divination",
       "extra": "康熙部首 25",
+      "appearsIn": {
+        "glyph": "卧",
+        "reading": "wò",
+        "gloss": "lie down"
+      },
       "everyday": {
         "kind": "C",
         "text": "占卜 zhānbǔ；卜 = 蔔：萝卜 luóbo",
@@ -6918,9 +7061,16 @@
       "glyph_id": "g:卜",
       "lang": "jp",
       "name": "卜",
-      "readings": [],
+      "readings": [
+        "ボク"
+      ],
       "gloss": "divination",
       "extra": "",
+      "appearsIn": {
+        "glyph": "占",
+        "reading": "セン",
+        "gloss": "divining"
+      },
       "everyday": {
         "kind": "C",
         "text": "占い うらない"
@@ -6954,6 +7104,11 @@
       ],
       "gloss": "seal",
       "extra": "康熙部首 26",
+      "appearsIn": {
+        "glyph": "危",
+        "reading": "wēi",
+        "gloss": "dangerous"
+      },
       "everyday": {
         "kind": "M",
         "text": "单耳刀"
@@ -6964,9 +7119,16 @@
       "glyph_id": "g:卩",
       "lang": "jp",
       "name": "卩",
-      "readings": [],
+      "readings": [
+        "ふしづくり"
+      ],
       "gloss": "seal",
       "extra": "",
+      "appearsIn": {
+        "glyph": "危",
+        "reading": "キ",
+        "gloss": "dangerous"
+      },
       "everyday": {
         "kind": "M",
         "text": "ふしづくり"
@@ -6982,6 +7144,11 @@
       ],
       "gloss": "private",
       "extra": "康熙部首 28",
+      "appearsIn": {
+        "glyph": "去",
+        "reading": "qù",
+        "gloss": "go away"
+      },
       "everyday": {
         "kind": "M",
         "text": "私 sī"
@@ -6992,9 +7159,16 @@
       "glyph_id": "g:厶",
       "lang": "jp",
       "name": "厶",
-      "readings": [],
+      "readings": [
+        "シ"
+      ],
       "gloss": "private",
       "extra": "",
+      "appearsIn": {
+        "glyph": "去",
+        "reading": "キョ",
+        "gloss": "gone"
+      },
       "everyday": {
         "kind": "M",
         "text": "私 わたし"
@@ -7052,6 +7226,11 @@
       ],
       "gloss": "again; also; anyway",
       "extra": "又来了、又大又好 · 康熙部首 29",
+      "appearsIn": {
+        "glyph": "友",
+        "reading": "yǒu",
+        "gloss": "friend"
+      },
       "everyday": {
         "kind": "W",
         "text": "又 yòu（再）"
@@ -7067,6 +7246,11 @@
       ],
       "gloss": "again; also",
       "extra": "漢字「又」(ユウ · また) · 又(また)、又は(または) · 現代では「また」と仮名書きが多い",
+      "appearsIn": {
+        "glyph": "取",
+        "reading": "シュ",
+        "gloss": "take"
+      },
       "everyday": {
         "kind": "W",
         "text": "又 また"
@@ -7880,6 +8064,11 @@
       ],
       "gloss": "enclosure",
       "extra": "康熙部首 31",
+      "appearsIn": {
+        "glyph": "四",
+        "reading": "sì",
+        "gloss": "four"
+      },
       "everyday": {
         "kind": "M",
         "text": "方框"
@@ -7890,9 +8079,16 @@
       "glyph_id": "g:囗",
       "lang": "jp",
       "name": "囗",
-      "readings": [],
+      "readings": [
+        "くにがまえ"
+      ],
       "gloss": "enclosure",
       "extra": "",
+      "appearsIn": {
+        "glyph": "国",
+        "reading": "コク",
+        "gloss": "country"
+      },
       "everyday": {
         "kind": "M",
         "text": "くにがまえ"
@@ -8214,6 +8410,11 @@
       ],
       "gloss": "scholar",
       "extra": "康熙部首 33",
+      "appearsIn": {
+        "glyph": "声",
+        "reading": "shēng",
+        "gloss": "sound"
+      },
       "everyday": {
         "kind": "C",
         "text": "士兵，博士，护士"
@@ -8224,9 +8425,16 @@
       "glyph_id": "g:士",
       "lang": "jp",
       "name": "士",
-      "readings": [],
+      "readings": [
+        "シ"
+      ],
       "gloss": "scholar",
       "extra": "",
+      "appearsIn": {
+        "glyph": "声",
+        "reading": "こえ",
+        "gloss": "voice"
+      },
       "everyday": {
         "kind": "C",
         "text": "〜士 (弁護士)"
@@ -8300,6 +8508,11 @@
       ],
       "gloss": "follow behind",
       "extra": "康熙部首 34 · 说文「从后至也」· 旧译常作 go，与动词「去」同名，故此处取「follow behind」以别之 · 另与部首 35「夊」(suī, go slowly) 形近易混",
+      "appearsIn": {
+        "glyph": "处",
+        "reading": "chù",
+        "gloss": "place"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -8309,9 +8522,16 @@
       "glyph_id": "g:夂",
       "lang": "jp",
       "name": "夂",
-      "readings": [],
+      "readings": [
+        "ふゆがしら"
+      ],
       "gloss": "follow behind",
       "extra": "康熙部首 34「ちにょう」· 後ろから来る意 · 部首 35「夊」(go slowly) と形が紛らわしい",
+      "appearsIn": {
+        "glyph": "変",
+        "reading": "ヘン",
+        "gloss": "unusual"
+      },
       "everyday": {
         "kind": "M",
         "text": "ふゆがしら"
@@ -8373,6 +8593,11 @@
       ],
       "gloss": "go slowly",
       "extra": "康熙部首 35",
+      "appearsIn": {
+        "glyph": "夏",
+        "reading": "xià",
+        "gloss": "summer"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -8382,9 +8607,16 @@
       "glyph_id": "g:夊",
       "lang": "jp",
       "name": "夊",
-      "readings": [],
+      "readings": [
+        "すいにょう"
+      ],
       "gloss": "go slowly",
       "extra": "",
+      "appearsIn": {
+        "glyph": "夏",
+        "reading": "カ",
+        "gloss": "summer"
+      },
       "everyday": {
         "kind": "M",
         "text": "すいにょう"
@@ -9040,6 +9272,11 @@
       ],
       "gloss": "inch",
       "extra": "一寸、尺寸 · 康熙部首 41",
+      "appearsIn": {
+        "glyph": "对",
+        "reading": "duì",
+        "gloss": "correct"
+      },
       "everyday": {
         "kind": "C",
         "text": "尺寸 chǐcun；英寸"
@@ -9055,6 +9292,11 @@
       ],
       "gloss": "inch; a little",
       "extra": "漢字「寸」(スン) · 一寸(いっすん)、寸法(すんぽう) · 部首「寸」(すん)",
+      "appearsIn": {
+        "glyph": "将",
+        "reading": "ショウ",
+        "gloss": "leader"
+      },
       "everyday": {
         "kind": "H",
         "text": "寸 すん（昔の長さ）"
@@ -9316,6 +9558,11 @@
       ],
       "gloss": "lame",
       "extra": "康熙部首 43",
+      "appearsIn": {
+        "glyph": "就",
+        "reading": "jiù",
+        "gloss": "just"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -9325,9 +9572,16 @@
       "glyph_id": "g:尢",
       "lang": "jp",
       "name": "尢",
-      "readings": [],
+      "readings": [
+        "だいのまげあし"
+      ],
       "gloss": "lame",
       "extra": "",
+      "appearsIn": {
+        "glyph": "就",
+        "reading": "シュウ",
+        "gloss": "concerning"
+      },
       "everyday": {
         "kind": "M",
         "text": "だいのまげあし"
@@ -9353,9 +9607,16 @@
       "glyph_id": "g:屮",
       "lang": "jp",
       "name": "屮",
-      "readings": [],
+      "readings": [
+        "テツ"
+      ],
       "gloss": "sprout",
       "extra": "",
+      "appearsIn": {
+        "glyph": "屯",
+        "reading": "トン",
+        "gloss": "barracks"
+      },
       "everyday": {
         "kind": "H",
         "text": "芽 め"
@@ -9593,6 +9854,11 @@
       ],
       "gloss": "cloth",
       "extra": "康熙部首 50",
+      "appearsIn": {
+        "glyph": "布",
+        "reading": "bù",
+        "gloss": "cotton cloth"
+      },
       "everyday": {
         "kind": "C",
         "text": "毛巾 máojīn，围巾 wéijīn"
@@ -9603,9 +9869,16 @@
       "glyph_id": "g:巾",
       "lang": "jp",
       "name": "巾",
-      "readings": [],
+      "readings": [
+        "キン"
+      ],
       "gloss": "cloth",
       "extra": "",
+      "appearsIn": {
+        "glyph": "市",
+        "reading": "し",
+        "gloss": "market"
+      },
       "everyday": {
         "kind": "C",
         "text": "布 ぬの"
@@ -9681,6 +9954,11 @@
       ],
       "gloss": "dry",
       "extra": "康熙部首 51",
+      "appearsIn": {
+        "glyph": "年",
+        "reading": "nián",
+        "gloss": "year"
+      },
       "everyday": {
         "kind": "W",
         "text": "干 = 乾（干净）、幹（干活）",
@@ -9692,9 +9970,16 @@
       "glyph_id": "g:干",
       "lang": "jp",
       "name": "干",
-      "readings": [],
+      "readings": [
+        "カン"
+      ],
       "gloss": "dry",
       "extra": "",
+      "appearsIn": {
+        "glyph": "年",
+        "reading": "とし",
+        "gloss": "year"
+      },
       "everyday": {
         "kind": "C",
         "text": "干す ほす"
@@ -9816,6 +10101,11 @@
       ],
       "gloss": "short thread",
       "extra": "康熙部首 52",
+      "appearsIn": {
+        "glyph": "乡",
+        "reading": "xiāng",
+        "gloss": "country"
+      },
       "everyday": {
         "kind": "W",
         "text": "幺 yāo（报数时的「一」）"
@@ -9826,9 +10116,16 @@
       "glyph_id": "g:幺",
       "lang": "jp",
       "name": "幺",
-      "readings": [],
+      "readings": [
+        "いとがしら"
+      ],
       "gloss": "short thread",
       "extra": "",
+      "appearsIn": {
+        "glyph": "幼",
+        "reading": "ヨウ",
+        "gloss": "infancy"
+      },
       "everyday": {
         "kind": "M",
         "text": "いとがしら"
@@ -9844,6 +10141,11 @@
       ],
       "gloss": "shelter",
       "extra": "康熙部首 53",
+      "appearsIn": {
+        "glyph": "应",
+        "reading": "yīng",
+        "gloss": "should"
+      },
       "everyday": {
         "kind": "M",
         "text": "广 = 廣：广告，广州",
@@ -9855,9 +10157,16 @@
       "glyph_id": "g:广",
       "lang": "jp",
       "name": "广",
-      "readings": [],
+      "readings": [
+        "まだれ"
+      ],
       "gloss": "shelter",
       "extra": "",
+      "appearsIn": {
+        "glyph": "度",
+        "reading": "ド",
+        "gloss": "degrees"
+      },
       "everyday": {
         "kind": "M",
         "form": "広",
@@ -9932,6 +10241,11 @@
       ],
       "gloss": "stride",
       "extra": "康熙部首 54",
+      "appearsIn": {
+        "glyph": "建",
+        "reading": "jiàn",
+        "gloss": "build"
+      },
       "everyday": {
         "kind": "M",
         "text": "建之旁"
@@ -9942,9 +10256,16 @@
       "glyph_id": "g:廴",
       "lang": "jp",
       "name": "廴",
-      "readings": [],
+      "readings": [
+        "えんにょう"
+      ],
       "gloss": "stride",
       "extra": "",
+      "appearsIn": {
+        "glyph": "建",
+        "reading": "ケン",
+        "gloss": "build"
+      },
       "everyday": {
         "kind": "M",
         "text": "えんにょう"
@@ -9960,6 +10281,11 @@
       ],
       "gloss": "two hands",
       "extra": "康熙部首 55",
+      "appearsIn": {
+        "glyph": "开",
+        "reading": "kāi",
+        "gloss": "open"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -9969,9 +10295,16 @@
       "glyph_id": "g:廾",
       "lang": "jp",
       "name": "廾",
-      "readings": [],
+      "readings": [
+        "にじゅうあし"
+      ],
       "gloss": "two hands",
       "extra": "",
+      "appearsIn": {
+        "glyph": "弁",
+        "reading": "ベン",
+        "gloss": "valve"
+      },
       "everyday": {
         "kind": "M",
         "text": "にじゅうあし"
@@ -10064,9 +10397,16 @@
       "glyph_id": "g:弋",
       "lang": "jp",
       "name": "しきがまえ",
-      "readings": [],
+      "readings": [
+        "しきがまえ"
+      ],
       "gloss": "shoot",
       "extra": "部首「しきがまえ」· 式/代 に見える",
+      "appearsIn": {
+        "glyph": "式",
+        "reading": "シキ",
+        "gloss": "style"
+      },
       "everyday": {
         "kind": "M",
         "text": "しきがまえ"
@@ -10180,6 +10520,11 @@
       ],
       "gloss": "snout",
       "extra": "康熙部首 58",
+      "appearsIn": {
+        "glyph": "当",
+        "reading": "dāng",
+        "gloss": "bear"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -10189,9 +10534,16 @@
       "glyph_id": "g:彐",
       "lang": "jp",
       "name": "彐",
-      "readings": [],
+      "readings": [
+        "けいがしら"
+      ],
       "gloss": "snout",
       "extra": "",
+      "appearsIn": {
+        "glyph": "当",
+        "reading": "トウ",
+        "gloss": "hit"
+      },
       "everyday": {
         "kind": "M",
         "text": "けいがしら"
@@ -10255,6 +10607,11 @@
       ],
       "gloss": "bristle",
       "extra": "康熙部首 59",
+      "appearsIn": {
+        "glyph": "形",
+        "reading": "xíng",
+        "gloss": "form"
+      },
       "everyday": {
         "kind": "M",
         "text": "三撇"
@@ -10265,9 +10622,16 @@
       "glyph_id": "g:彡",
       "lang": "jp",
       "name": "彡",
-      "readings": [],
+      "readings": [
+        "さんづくり"
+      ],
       "gloss": "bristle; hair",
       "extra": "漢字部首「さんづくり」",
+      "appearsIn": {
+        "glyph": "形",
+        "reading": "ケイ",
+        "gloss": "shape"
+      },
       "everyday": {
         "kind": "M",
         "text": "さんづくり"
@@ -10343,6 +10707,11 @@
       ],
       "gloss": "step",
       "extra": "康熙部首 60",
+      "appearsIn": {
+        "glyph": "很",
+        "reading": "hěn",
+        "gloss": "very"
+      },
       "everyday": {
         "kind": "M",
         "text": "双人旁"
@@ -10353,9 +10722,16 @@
       "glyph_id": "g:彳",
       "lang": "jp",
       "name": "彳",
-      "readings": [],
+      "readings": [
+        "ぎょうにんべん"
+      ],
       "gloss": "step",
       "extra": "",
+      "appearsIn": {
+        "glyph": "得",
+        "reading": "トク",
+        "gloss": "gain"
+      },
       "everyday": {
         "kind": "M",
         "text": "ぎょうにんべん"
@@ -10505,6 +10881,11 @@
       ],
       "gloss": "heart; centre; mind, intention",
       "extra": "中心、小心、心意 · 康熙部首 61",
+      "appearsIn": {
+        "glyph": "忙",
+        "reading": "máng",
+        "gloss": "busy"
+      },
       "everyday": {
         "kind": "W",
         "text": "心 xīn"
@@ -10520,6 +10901,11 @@
       ],
       "gloss": "heart",
       "extra": "",
+      "appearsIn": {
+        "glyph": "感",
+        "reading": "カン",
+        "gloss": "emotion"
+      },
       "everyday": {
         "kind": "W",
         "text": "心 こころ"
@@ -10683,6 +11069,11 @@
       ],
       "gloss": "halberd",
       "extra": "康熙部首 62",
+      "appearsIn": {
+        "glyph": "我",
+        "reading": "wǒ",
+        "gloss": "our"
+      },
       "everyday": {
         "kind": "H",
         "text": "干戈"
@@ -10693,9 +11084,16 @@
       "glyph_id": "g:戈",
       "lang": "jp",
       "name": "戈",
-      "readings": [],
+      "readings": [
+        "カ"
+      ],
       "gloss": "halberd",
       "extra": "",
+      "appearsIn": {
+        "glyph": "成",
+        "reading": "セイ",
+        "gloss": "turn into"
+      },
       "everyday": {
         "kind": "H",
         "text": "戈 ほこ"
@@ -10903,6 +11301,11 @@
       ],
       "gloss": "door; household",
       "extra": "康熙部首 63 · 门户、窗户、户口、户外",
+      "appearsIn": {
+        "glyph": "房",
+        "reading": "fáng",
+        "gloss": "house"
+      },
       "everyday": {
         "kind": "C",
         "form": "户",
@@ -10919,6 +11322,11 @@
       ],
       "gloss": "door",
       "extra": "漢字「戸」(と · コ) · 戸(と)、戸口(とぐち)、雨戸(あまど) · 新字体（旧字体 戶）",
+      "appearsIn": {
+        "glyph": "所",
+        "reading": "ショ",
+        "gloss": "place"
+      },
       "everyday": {
         "kind": "W",
         "form": "戸",
@@ -11117,6 +11525,11 @@
       ],
       "gloss": "tap",
       "extra": "康熙部首 66",
+      "appearsIn": {
+        "glyph": "教",
+        "reading": "jiào",
+        "gloss": "teach"
+      },
       "everyday": {
         "kind": "M",
         "text": "反文"
@@ -11127,9 +11540,16 @@
       "glyph_id": "g:攴",
       "lang": "jp",
       "name": "攴",
-      "readings": [],
+      "readings": [
+        "ぼくづくり"
+      ],
       "gloss": "tap",
       "extra": "",
+      "appearsIn": {
+        "glyph": "政",
+        "reading": "セイ",
+        "gloss": "politics"
+      },
       "everyday": {
         "kind": "M",
         "text": "ぼくづくり"
@@ -11293,6 +11713,11 @@
       ],
       "gloss": "writing; script; language",
       "extra": "康熙部首 67 · 象形（交错的花纹）· 文字、文化、语文",
+      "appearsIn": {
+        "glyph": "斑",
+        "reading": "bān",
+        "gloss": "mottled"
+      },
       "everyday": {
         "kind": "C",
         "text": "中文，文字"
@@ -11308,6 +11733,11 @@
       ],
       "gloss": "writing; sentence; text",
       "extra": "漢字「文」(ブン・モン · ふみ) · 文章、作文、注文",
+      "appearsIn": {
+        "glyph": "斎",
+        "reading": "サイ",
+        "gloss": "purification"
+      },
       "everyday": {
         "kind": "W",
         "text": "文 ぶん"
@@ -11343,6 +11773,11 @@
       ],
       "gloss": "dipper",
       "extra": "康熙部首 68",
+      "appearsIn": {
+        "glyph": "料",
+        "reading": "liào",
+        "gloss": "consider"
+      },
       "everyday": {
         "kind": "W",
         "text": "斗 dǒu；北斗；斗 = 鬥：战斗",
@@ -11354,9 +11789,16 @@
       "glyph_id": "g:斗",
       "lang": "jp",
       "name": "斗",
-      "readings": [],
+      "readings": [
+        "ト"
+      ],
       "gloss": "dipper",
       "extra": "",
+      "appearsIn": {
+        "glyph": "料",
+        "reading": "リョウ",
+        "gloss": "fee"
+      },
       "everyday": {
         "kind": "H",
         "text": "北斗七星"
@@ -11386,6 +11828,11 @@
       ],
       "gloss": "axe",
       "extra": "康熙部首 69",
+      "appearsIn": {
+        "glyph": "新",
+        "reading": "xīn",
+        "gloss": "new"
+      },
       "everyday": {
         "kind": "W",
         "text": "斤 jīn（半公斤）；斧头 fǔtou"
@@ -11401,6 +11848,11 @@
       ],
       "gloss": "axe",
       "extra": "漢字「斤」(キン) · 〜斤(きん)",
+      "appearsIn": {
+        "glyph": "新",
+        "reading": "シン",
+        "gloss": "new"
+      },
       "everyday": {
         "kind": "W",
         "text": "斤 きん（食パン一斤）"
@@ -11428,6 +11880,11 @@
       ],
       "gloss": "square",
       "extra": "康熙部首 70",
+      "appearsIn": {
+        "glyph": "旁",
+        "reading": "páng",
+        "gloss": "side"
+      },
       "everyday": {
         "kind": "W",
         "text": "方 fāng；正方形，地方"
@@ -11443,6 +11900,11 @@
       ],
       "gloss": "direction; way; person (polite)",
       "extra": "",
+      "appearsIn": {
+        "glyph": "施",
+        "reading": "シ",
+        "gloss": "give"
+      },
       "everyday": {
         "kind": "W",
         "text": "方 ほう / かた"
@@ -11478,6 +11940,11 @@
       ],
       "gloss": "not",
       "extra": "康熙部首 71",
+      "appearsIn": {
+        "glyph": "既",
+        "reading": "jì",
+        "gloss": "already"
+      },
       "everyday": {
         "kind": "W",
         "text": "无 wú = 無：无聊"
@@ -11488,9 +11955,16 @@
       "glyph_id": "g:无",
       "lang": "jp",
       "name": "无",
-      "readings": [],
+      "readings": [
+        "ブ"
+      ],
       "gloss": "not",
       "extra": "",
+      "appearsIn": {
+        "glyph": "既",
+        "reading": "キ",
+        "gloss": "previously"
+      },
       "everyday": {
         "kind": "C",
         "form": "無",
@@ -11681,6 +12155,11 @@
       ],
       "gloss": "say",
       "extra": "康熙部首 73",
+      "appearsIn": {
+        "glyph": "更",
+        "reading": "gèng",
+        "gloss": "more"
+      },
       "everyday": {
         "kind": "H",
         "text": "说 shuō；子曰"
@@ -11691,9 +12170,16 @@
       "glyph_id": "g:曰",
       "lang": "jp",
       "name": "曰",
-      "readings": [],
+      "readings": [
+        "エツ"
+      ],
       "gloss": "say",
       "extra": "",
+      "appearsIn": {
+        "glyph": "最",
+        "reading": "サイ",
+        "gloss": "utmost"
+      },
       "everyday": {
         "kind": "H",
         "text": "曰く いわく"
@@ -12191,6 +12677,11 @@
       ],
       "gloss": "yawn",
       "extra": "康熙部首 76",
+      "appearsIn": {
+        "glyph": "次",
+        "reading": "cì",
+        "gloss": "order"
+      },
       "everyday": {
         "kind": "W",
         "text": "欠 qiàn（欠钱）；打哈欠"
@@ -12201,9 +12692,16 @@
       "glyph_id": "g:欠",
       "lang": "jp",
       "name": "欠",
-      "readings": [],
+      "readings": [
+        "ケツ"
+      ],
       "gloss": "yawn",
       "extra": "",
+      "appearsIn": {
+        "glyph": "次",
+        "reading": "ジ",
+        "gloss": "next"
+      },
       "everyday": {
         "kind": "C",
         "text": "欠ける かける"
@@ -12379,6 +12877,11 @@
       ],
       "gloss": "death",
       "extra": "康熙部首 78",
+      "appearsIn": {
+        "glyph": "死",
+        "reading": "sǐ",
+        "gloss": "die"
+      },
       "everyday": {
         "kind": "C",
         "text": "好歹，歹徒"
@@ -12389,9 +12892,16 @@
       "glyph_id": "g:歹",
       "lang": "jp",
       "name": "歹",
-      "readings": [],
+      "readings": [
+        "がつへん"
+      ],
       "gloss": "death",
       "extra": "",
+      "appearsIn": {
+        "glyph": "死",
+        "reading": "シ",
+        "gloss": "death"
+      },
       "everyday": {
         "kind": "M",
         "text": "がつへん"
@@ -12423,6 +12933,11 @@
       ],
       "gloss": "weapon",
       "extra": "康熙部首 79",
+      "appearsIn": {
+        "glyph": "段",
+        "reading": "duàn",
+        "gloss": "section"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -12432,9 +12947,16 @@
       "glyph_id": "g:殳",
       "lang": "jp",
       "name": "殳",
-      "readings": [],
+      "readings": [
+        "るまた"
+      ],
       "gloss": "weapon",
       "extra": "",
+      "appearsIn": {
+        "glyph": "段",
+        "reading": "ダン",
+        "gloss": "grade"
+      },
       "everyday": {
         "kind": "M",
         "text": "るまた"
@@ -12468,6 +12990,11 @@
       ],
       "gloss": "do not",
       "extra": "康熙部首 80 · 部首本形（勿、不要）· 通行字形多作 母（每/毒/毓）",
+      "appearsIn": {
+        "glyph": "母",
+        "reading": "mǔ",
+        "gloss": "mother"
+      },
       "everyday": {
         "kind": "H",
         "text": "别 bié / 不要"
@@ -12478,9 +13005,16 @@
       "glyph_id": "g:毋",
       "lang": "jp",
       "name": "毋",
-      "readings": [],
+      "readings": [
+        "ブ"
+      ],
       "gloss": "do not",
       "extra": "",
+      "appearsIn": {
+        "glyph": "毎",
+        "reading": "マイ",
+        "gloss": "every"
+      },
       "everyday": {
         "kind": "H",
         "text": "〜するな"
@@ -12646,6 +13180,11 @@
       ],
       "gloss": "compare",
       "extra": "康熙部首 81",
+      "appearsIn": {
+        "glyph": "毕",
+        "reading": "bì",
+        "gloss": "end"
+      },
       "everyday": {
         "kind": "W",
         "text": "比 bǐ (A比B大)"
@@ -12656,7 +13195,9 @@
       "glyph_id": "g:比",
       "lang": "jp",
       "name": "比",
-      "readings": [],
+      "readings": [
+        "ヒ"
+      ],
       "gloss": "compare",
       "extra": "",
       "everyday": {
@@ -12690,6 +13231,11 @@
       ],
       "gloss": "fur",
       "extra": "康熙部首 82",
+      "appearsIn": {
+        "glyph": "毫",
+        "reading": "háo",
+        "gloss": "fine hair"
+      },
       "everyday": {
         "kind": "W",
         "text": "毛 máo；一毛钱"
@@ -12736,6 +13282,11 @@
       ],
       "gloss": "clan",
       "extra": "康熙部首 83",
+      "appearsIn": {
+        "glyph": "民",
+        "reading": "mín",
+        "gloss": "people"
+      },
       "everyday": {
         "kind": "C",
         "text": "姓氏"
@@ -12746,9 +13297,16 @@
       "glyph_id": "g:氏",
       "lang": "jp",
       "name": "氏",
-      "readings": [],
+      "readings": [
+        "シ"
+      ],
       "gloss": "clan",
       "extra": "",
+      "appearsIn": {
+        "glyph": "民",
+        "reading": "ミン",
+        "gloss": "people"
+      },
       "everyday": {
         "kind": "C",
         "text": "〜氏 し（山田氏）"
@@ -12782,6 +13340,11 @@
       ],
       "gloss": "steam; air, gas; qi (vital energy)",
       "extra": "康熙部首 84 · 象形（云气升腾）· 空气、天气、生气 · 繁体作氣",
+      "appearsIn": {
+        "glyph": "氛",
+        "reading": "fēn",
+        "gloss": "gas"
+      },
       "everyday": {
         "kind": "W",
         "text": "气 qì = 氣：生气，空气"
@@ -12792,7 +13355,9 @@
       "glyph_id": "g:气",
       "lang": "jp",
       "name": "气",
-      "readings": [],
+      "readings": [
+        "キ"
+      ],
       "gloss": "steam",
       "extra": "部首「きがまえ」· 気/汽 の部首 · 旧字: 氣",
       "everyday": {
@@ -13147,6 +13712,11 @@
       ],
       "gloss": "claw",
       "extra": "康熙部首 87",
+      "appearsIn": {
+        "glyph": "爬",
+        "reading": "pá",
+        "gloss": "crawl"
+      },
       "everyday": {
         "kind": "C",
         "text": "爪子 zhuǎzi"
@@ -13157,7 +13727,9 @@
       "glyph_id": "g:爪",
       "lang": "jp",
       "name": "爪",
-      "readings": [],
+      "readings": [
+        "つめ"
+      ],
       "gloss": "claw",
       "extra": "",
       "everyday": {
@@ -13193,6 +13765,11 @@
       ],
       "gloss": "trigram lines",
       "extra": "康熙部首 89",
+      "appearsIn": {
+        "glyph": "爽",
+        "reading": "shuǎng",
+        "gloss": "happy"
+      },
       "everyday": {
         "kind": "H",
         "text": "八卦 bāguà"
@@ -13203,9 +13780,16 @@
       "glyph_id": "g:爻",
       "lang": "jp",
       "name": "爻",
-      "readings": [],
+      "readings": [
+        "コウ"
+      ],
       "gloss": "trigram lines",
       "extra": "",
+      "appearsIn": {
+        "glyph": "爽",
+        "reading": "ソウ",
+        "gloss": "refreshing"
+      },
       "everyday": {
         "kind": "H",
         "text": "八卦 はっけ"
@@ -13248,7 +13832,9 @@
       "glyph_id": "g:爿",
       "lang": "jp",
       "name": "爿",
-      "readings": [],
+      "readings": [
+        "しょうへん"
+      ],
       "gloss": "split wood",
       "extra": "",
       "everyday": {
@@ -13266,6 +13852,11 @@
       ],
       "gloss": "slice",
       "extra": "康熙部首 91",
+      "appearsIn": {
+        "glyph": "牌",
+        "reading": "pái",
+        "gloss": "signboard"
+      },
       "everyday": {
         "kind": "W",
         "text": "片 piàn；一片面包"
@@ -13276,9 +13867,16 @@
       "glyph_id": "g:片",
       "lang": "jp",
       "name": "片",
-      "readings": [],
+      "readings": [
+        "ヘン"
+      ],
       "gloss": "slice",
       "extra": "",
+      "appearsIn": {
+        "glyph": "版",
+        "reading": "ハン",
+        "gloss": "printing block"
+      },
       "everyday": {
         "kind": "C",
         "text": "片方 かたほう"
@@ -13322,7 +13920,9 @@
       "glyph_id": "g:牙",
       "lang": "jp",
       "name": "牙",
-      "readings": [],
+      "readings": [
+        "きば"
+      ],
       "gloss": "fang",
       "extra": "",
       "everyday": {
@@ -13510,6 +14110,11 @@
       ],
       "gloss": "profound",
       "extra": "康熙部首 95",
+      "appearsIn": {
+        "glyph": "率",
+        "reading": "lǜ",
+        "gloss": "to lead"
+      },
       "everyday": {
         "kind": "H",
         "text": "玄学"
@@ -13520,9 +14125,16 @@
       "glyph_id": "g:玄",
       "lang": "jp",
       "name": "玄",
-      "readings": [],
+      "readings": [
+        "ゲン"
+      ],
       "gloss": "profound",
       "extra": "",
+      "appearsIn": {
+        "glyph": "率",
+        "reading": "ソツ",
+        "gloss": "ratio"
+      },
       "everyday": {
         "kind": "C",
         "text": "玄関 げんかん"
@@ -13556,6 +14168,11 @@
       ],
       "gloss": "jade",
       "extra": "康熙部首 96 · 玉、玉石、宝玉",
+      "appearsIn": {
+        "glyph": "现",
+        "reading": "xiàn",
+        "gloss": "appear"
+      },
       "everyday": {
         "kind": "W",
         "text": "玉 yù；玉石"
@@ -13571,6 +14188,11 @@
       ],
       "gloss": "jade; ball",
       "extra": "漢字「玉」(ギョク · たま) · 玉(たま)、玉ねぎ、水玉",
+      "appearsIn": {
+        "glyph": "王",
+        "reading": "おう",
+        "gloss": "king"
+      },
       "everyday": {
         "kind": "W",
         "text": "玉 たま；玉ねぎ"
@@ -13654,6 +14276,11 @@
       ],
       "gloss": "melon",
       "extra": "康熙部首 97",
+      "appearsIn": {
+        "glyph": "瓣",
+        "reading": "bàn",
+        "gloss": "petal"
+      },
       "everyday": {
         "kind": "W",
         "text": "西瓜，黄瓜"
@@ -13664,7 +14291,9 @@
       "glyph_id": "g:瓜",
       "lang": "jp",
       "name": "瓜",
-      "readings": [],
+      "readings": [
+        "カ"
+      ],
       "gloss": "melon",
       "extra": "",
       "everyday": {
@@ -13700,6 +14329,11 @@
       ],
       "gloss": "tile",
       "extra": "康熙部首 98",
+      "appearsIn": {
+        "glyph": "瓶",
+        "reading": "píng",
+        "gloss": "jug"
+      },
       "everyday": {
         "kind": "W",
         "text": "瓦 wǎ；瓦片"
@@ -13710,9 +14344,16 @@
       "glyph_id": "g:瓦",
       "lang": "jp",
       "name": "瓦",
-      "readings": [],
+      "readings": [
+        "かわら"
+      ],
       "gloss": "tile",
       "extra": "",
+      "appearsIn": {
+        "glyph": "瓶",
+        "reading": "ビン",
+        "gloss": "bottle"
+      },
       "everyday": {
         "kind": "W",
         "text": "瓦 かわら"
@@ -13746,6 +14387,11 @@
       ],
       "gloss": "sweet",
       "extra": "康熙部首 99",
+      "appearsIn": {
+        "glyph": "甚",
+        "reading": "shèn",
+        "gloss": "great extent"
+      },
       "everyday": {
         "kind": "C",
         "text": "甜 tián"
@@ -13756,9 +14402,16 @@
       "glyph_id": "g:甘",
       "lang": "jp",
       "name": "甘",
-      "readings": [],
+      "readings": [
+        "あまい"
+      ],
       "gloss": "sweet",
       "extra": "",
+      "appearsIn": {
+        "glyph": "甚",
+        "reading": "ジン",
+        "gloss": "tremendously"
+      },
       "everyday": {
         "kind": "W",
         "text": "甘い あまい"
@@ -13796,6 +14449,11 @@
       ],
       "gloss": "life",
       "extra": "康熙部首 100",
+      "appearsIn": {
+        "glyph": "甥",
+        "reading": "shēng",
+        "gloss": "niece"
+      },
       "everyday": {
         "kind": "W",
         "text": "生 shēng；学生"
@@ -13811,6 +14469,11 @@
       ],
       "gloss": "life",
       "extra": "漢字「生」(い-きる · う-まれる · なま · セイ・ショウ) · 生活(せいかつ)、学生(がくせい)、生(なま)",
+      "appearsIn": {
+        "glyph": "産",
+        "reading": "サン",
+        "gloss": "products"
+      },
       "everyday": {
         "kind": "C",
         "text": "生きる いきる；生 なま"
@@ -14100,6 +14763,11 @@
       ],
       "gloss": "bolt of cloth",
       "extra": "康熙部首 103",
+      "appearsIn": {
+        "glyph": "疑",
+        "reading": "yí",
+        "gloss": "doubt"
+      },
       "everyday": {
         "kind": "H",
         "text": "匹 pǐ（一匹布）"
@@ -14110,9 +14778,16 @@
       "glyph_id": "g:疋",
       "lang": "jp",
       "name": "疋",
-      "readings": [],
+      "readings": [
+        "ヒキ"
+      ],
       "gloss": "bolt of cloth",
       "extra": "",
+      "appearsIn": {
+        "glyph": "疑",
+        "reading": "ギ",
+        "gloss": "doubt"
+      },
       "everyday": {
         "kind": "H",
         "text": "匹 ひき"
@@ -14150,6 +14825,11 @@
       ],
       "gloss": "sickness",
       "extra": "康熙部首 104",
+      "appearsIn": {
+        "glyph": "病",
+        "reading": "bìng",
+        "gloss": "illness"
+      },
       "everyday": {
         "kind": "M",
         "text": "病 bìng"
@@ -14160,9 +14840,16 @@
       "glyph_id": "g:疒",
       "lang": "jp",
       "name": "疒",
-      "readings": [],
+      "readings": [
+        "やまいだれ"
+      ],
       "gloss": "sickness",
       "extra": "",
+      "appearsIn": {
+        "glyph": "病",
+        "reading": "ビョウ",
+        "gloss": "ill"
+      },
       "everyday": {
         "kind": "M",
         "text": "やまいだれ；病気"
@@ -14178,6 +14865,11 @@
       ],
       "gloss": "footsteps",
       "extra": "康熙部首 105",
+      "appearsIn": {
+        "glyph": "登",
+        "reading": "dēng",
+        "gloss": "rise"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -14187,9 +14879,16 @@
       "glyph_id": "g:癶",
       "lang": "jp",
       "name": "癶",
-      "readings": [],
+      "readings": [
+        "はつがしら"
+      ],
       "gloss": "footsteps",
       "extra": "",
+      "appearsIn": {
+        "glyph": "発",
+        "reading": "ハツ",
+        "gloss": "departure"
+      },
       "everyday": {
         "kind": "M",
         "text": "はつがしら"
@@ -14255,6 +14954,11 @@
       ],
       "gloss": "skin",
       "extra": "康熙部首 107 · 皮肤、皮鞋、皮包 · 古字象手剥兽皮",
+      "appearsIn": {
+        "glyph": "皱",
+        "reading": "zhòu",
+        "gloss": "wrinkles"
+      },
       "everyday": {
         "kind": "W",
         "text": "皮 pí"
@@ -14301,6 +15005,11 @@
       ],
       "gloss": "dish; vessel",
       "extra": "器皿 · 象形（有底座的盛器）· 康熙部首 108（盆/盘/盖 皆从皿）",
+      "appearsIn": {
+        "glyph": "盆",
+        "reading": "pén",
+        "gloss": "basin"
+      },
       "everyday": {
         "kind": "C",
         "text": "盘子 pánzi / 碟子"
@@ -14316,6 +15025,11 @@
       ],
       "gloss": "plate; dish",
       "extra": "漢字「皿」(さら) · 皿(さら)、お皿(おさら)、灰皿(はいざら) · 部首「さら」",
+      "appearsIn": {
+        "glyph": "監",
+        "reading": "カン",
+        "gloss": "oversee"
+      },
       "everyday": {
         "kind": "W",
         "text": "皿 さら"
@@ -14347,6 +15061,11 @@
       ],
       "gloss": "eye",
       "extra": "康熙部首 109 · 象形（竖起的眼睛）· 目光、目的、题目",
+      "appearsIn": {
+        "glyph": "看",
+        "reading": "kàn",
+        "gloss": "look"
+      },
       "everyday": {
         "kind": "C",
         "text": "眼睛 yǎnjing；目标"
@@ -14362,6 +15081,11 @@
       ],
       "gloss": "eye",
       "extra": "漢字「目」(め · モク・ボク) · 目、目的、注目",
+      "appearsIn": {
+        "glyph": "相",
+        "reading": "ソウ",
+        "gloss": "mutual"
+      },
       "everyday": {
         "kind": "W",
         "text": "目 め"
@@ -14637,7 +15361,9 @@
       "glyph_id": "g:矛",
       "lang": "jp",
       "name": "矛",
-      "readings": [],
+      "readings": [
+        "ム"
+      ],
       "gloss": "spear",
       "extra": "",
       "everyday": {
@@ -14673,6 +15399,11 @@
       ],
       "gloss": "arrow",
       "extra": "康熙部首 111 · 弓矢、流矢、有的放矢",
+      "appearsIn": {
+        "glyph": "知",
+        "reading": "zhī",
+        "gloss": "know"
+      },
       "everyday": {
         "kind": "H",
         "text": "箭 jiàn"
@@ -14688,6 +15419,11 @@
       ],
       "gloss": "arrow",
       "extra": "漢字「矢」(や · シ) · 矢、弓矢(ゆみや)、矢印(やじるし)",
+      "appearsIn": {
+        "glyph": "知",
+        "reading": "チ",
+        "gloss": "know"
+      },
       "everyday": {
         "kind": "W",
         "text": "矢 や"
@@ -14719,6 +15455,11 @@
       ],
       "gloss": "stone",
       "extra": "康熙部首 112 · 厂 + 口 · 石头、岩石、宝石",
+      "appearsIn": {
+        "glyph": "破",
+        "reading": "pò",
+        "gloss": "break"
+      },
       "everyday": {
         "kind": "C",
         "text": "石头 shítou"
@@ -14734,6 +15475,11 @@
       ],
       "gloss": "stone",
       "extra": "漢字「石」(いし · セキ・コク・シャク) · 石(いし)、宝石(ほうせき)",
+      "appearsIn": {
+        "glyph": "確",
+        "reading": "カク",
+        "gloss": "assurance"
+      },
       "everyday": {
         "kind": "W",
         "text": "石 いし"
@@ -14769,6 +15515,11 @@
       ],
       "gloss": "altar",
       "extra": "康熙部首 113",
+      "appearsIn": {
+        "glyph": "礼",
+        "reading": "lǐ",
+        "gloss": "social custom"
+      },
       "everyday": {
         "kind": "C",
         "text": "表示，显示"
@@ -14779,9 +15530,16 @@
       "glyph_id": "g:示",
       "lang": "jp",
       "name": "示",
-      "readings": [],
+      "readings": [
+        "ジ"
+      ],
       "gloss": "altar",
       "extra": "",
+      "appearsIn": {
+        "glyph": "社",
+        "reading": "シャ",
+        "gloss": "company"
+      },
       "everyday": {
         "kind": "C",
         "text": "示す しめす"
@@ -14961,6 +15719,11 @@
       ],
       "gloss": "track",
       "extra": "康熙部首 114",
+      "appearsIn": {
+        "glyph": "离",
+        "reading": "lí",
+        "gloss": "rare beast"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -14970,7 +15733,9 @@
       "glyph_id": "g:禸",
       "lang": "jp",
       "name": "禸",
-      "readings": [],
+      "readings": [
+        "ジュウ"
+      ],
       "gloss": "track",
       "extra": "",
       "everyday": {
@@ -14987,6 +15752,11 @@
       ],
       "gloss": "grain",
       "extra": "康熙部首 115",
+      "appearsIn": {
+        "glyph": "种",
+        "reading": "zhǒng",
+        "gloss": "seed"
+      },
       "everyday": {
         "kind": "H",
         "text": "稻 dào / 庄稼"
@@ -14997,9 +15767,16 @@
       "glyph_id": "g:禾",
       "lang": "jp",
       "name": "禾",
-      "readings": [],
+      "readings": [
+        "のぎへん"
+      ],
       "gloss": "grain",
       "extra": "",
+      "appearsIn": {
+        "glyph": "私",
+        "reading": "シ",
+        "gloss": "private"
+      },
       "everyday": {
         "kind": "M",
         "text": "のぎへん"
@@ -15075,6 +15852,11 @@
       ],
       "gloss": "cave; hole; acupuncture point",
       "extra": "洞穴、穴位 · 宀 + 八 · 康熙部首 116",
+      "appearsIn": {
+        "glyph": "空",
+        "reading": "kōng",
+        "gloss": "empty"
+      },
       "everyday": {
         "kind": "C",
         "text": "洞 dòng；穴位"
@@ -15090,6 +15872,11 @@
       ],
       "gloss": "hole; cave",
       "extra": "漢字「穴」(あな · ケツ) · 穴(あな)、落とし穴(おとしあな) · 部首「あなかんむり」",
+      "appearsIn": {
+        "glyph": "空",
+        "reading": "そら",
+        "gloss": "empty"
+      },
       "everyday": {
         "kind": "W",
         "text": "穴 あな"
@@ -15251,6 +16038,11 @@
       ],
       "gloss": "bamboo",
       "extra": "竹子、竹林 · 康熙部首 118 · 作字头写作⺮",
+      "appearsIn": {
+        "glyph": "等",
+        "reading": "děng",
+        "gloss": "rank"
+      },
       "everyday": {
         "kind": "C",
         "text": "竹子 zhúzi"
@@ -15266,6 +16058,11 @@
       ],
       "gloss": "bamboo",
       "extra": "漢字「竹」(チク · たけ) · 竹(たけ)、竹林(ちくりん) · 部首「⺮」(たけかんむり)",
+      "appearsIn": {
+        "glyph": "第",
+        "reading": "ダイ",
+        "gloss": "residence"
+      },
       "everyday": {
         "kind": "W",
         "text": "竹 たけ"
@@ -15339,6 +16136,11 @@
       ],
       "gloss": "rice",
       "extra": "康熙部首 119",
+      "appearsIn": {
+        "glyph": "粉",
+        "reading": "fěn",
+        "gloss": "powder"
+      },
       "everyday": {
         "kind": "W",
         "text": "米 mǐ；米饭；一米"
@@ -15354,6 +16156,11 @@
       ],
       "gloss": "rice",
       "extra": "漢字「米」(こめ · ベイ・マイ) · 米(こめ)、米国(べいこく)、新米(しんまい)",
+      "appearsIn": {
+        "glyph": "精",
+        "reading": "セイ",
+        "gloss": "refined"
+      },
       "everyday": {
         "kind": "W",
         "text": "米 こめ；ご飯"
@@ -15543,6 +16350,11 @@
       ],
       "gloss": "jar",
       "extra": "康熙部首 121",
+      "appearsIn": {
+        "glyph": "缸",
+        "reading": "gāng",
+        "gloss": "earthenware jug"
+      },
       "everyday": {
         "kind": "H",
         "text": "罐 guàn"
@@ -15553,7 +16365,9 @@
       "glyph_id": "g:缶",
       "lang": "jp",
       "name": "缶",
-      "readings": [],
+      "readings": [
+        "かん"
+      ],
       "gloss": "jar",
       "extra": "",
       "everyday": {
@@ -15587,6 +16401,11 @@
       ],
       "gloss": "net",
       "extra": "康熙部首 122",
+      "appearsIn": {
+        "glyph": "罢",
+        "reading": "bà",
+        "gloss": "cease"
+      },
       "everyday": {
         "kind": "W",
         "text": "网 wǎng = 網：上网"
@@ -15597,9 +16416,16 @@
       "glyph_id": "g:网",
       "lang": "jp",
       "name": "网",
-      "readings": [],
+      "readings": [
+        "モウ"
+      ],
       "gloss": "net",
       "extra": "",
+      "appearsIn": {
+        "glyph": "置",
+        "reading": "チ",
+        "gloss": "placement"
+      },
       "everyday": {
         "kind": "C",
         "form": "網",
@@ -15662,6 +16488,11 @@
       ],
       "gloss": "sheep",
       "extra": "康熙部首 123",
+      "appearsIn": {
+        "glyph": "美",
+        "reading": "měi",
+        "gloss": "beautiful"
+      },
       "everyday": {
         "kind": "W",
         "text": "羊 yáng"
@@ -15672,9 +16503,16 @@
       "glyph_id": "g:羊",
       "lang": "jp",
       "name": "羊",
-      "readings": [],
+      "readings": [
+        "ひつじ"
+      ],
       "gloss": "sheep",
       "extra": "",
+      "appearsIn": {
+        "glyph": "美",
+        "reading": "ビ",
+        "gloss": "beauty"
+      },
       "everyday": {
         "kind": "W",
         "text": "羊 ひつじ"
@@ -15746,6 +16584,11 @@
       ],
       "gloss": "feather",
       "extra": "康熙部首 124",
+      "appearsIn": {
+        "glyph": "翅",
+        "reading": "chì",
+        "gloss": "wings"
+      },
       "everyday": {
         "kind": "C",
         "text": "羽毛 yǔmáo"
@@ -15761,6 +16604,11 @@
       ],
       "gloss": "feather",
       "extra": "",
+      "appearsIn": {
+        "glyph": "習",
+        "reading": "シュウ",
+        "gloss": "learn"
+      },
       "everyday": {
         "kind": "W",
         "text": "羽 はね"
@@ -15796,6 +16644,11 @@
       ],
       "gloss": "old",
       "extra": "康熙部首 125",
+      "appearsIn": {
+        "glyph": "考",
+        "reading": "kǎo",
+        "gloss": "examine"
+      },
       "everyday": {
         "kind": "W",
         "text": "老 lǎo"
@@ -15806,9 +16659,16 @@
       "glyph_id": "g:老",
       "lang": "jp",
       "name": "老",
-      "readings": [],
+      "readings": [
+        "ロウ"
+      ],
       "gloss": "old",
       "extra": "",
+      "appearsIn": {
+        "glyph": "者",
+        "reading": "シャ",
+        "gloss": "someone"
+      },
       "everyday": {
         "kind": "C",
         "text": "年寄り；老いる"
@@ -15948,6 +16808,11 @@
       ],
       "gloss": "and then; and yet",
       "extra": "连接谓语或分句，不连名词（不能说「我而你」）· 承接「取而代之」· 转折「大而无当」· 并列「美而廉」· 与并列连词「和 / 与 / 及」不同 · 康熙部首 126",
+      "appearsIn": {
+        "glyph": "耍",
+        "reading": "shuǎ",
+        "gloss": "frolic"
+      },
       "everyday": {
         "kind": "C",
         "text": "而且，然而"
@@ -15958,9 +16823,16 @@
       "glyph_id": "g:而",
       "lang": "jp",
       "name": "而",
-      "readings": [],
+      "readings": [
+        "ジ"
+      ],
       "gloss": "and then; and yet",
       "extra": "",
+      "appearsIn": {
+        "glyph": "耐",
+        "reading": "タイ",
+        "gloss": "enduring"
+      },
       "everyday": {
         "kind": "H",
         "text": "そして；しかし"
@@ -16006,6 +16878,11 @@
       ],
       "gloss": "plow",
       "extra": "康熙部首 127",
+      "appearsIn": {
+        "glyph": "耕",
+        "reading": "gēng",
+        "gloss": "plow"
+      },
       "everyday": {
         "kind": "H",
         "text": "犁 lí"
@@ -16016,9 +16893,16 @@
       "glyph_id": "g:耒",
       "lang": "jp",
       "name": "耒",
-      "readings": [],
+      "readings": [
+        "ライ"
+      ],
       "gloss": "plow",
       "extra": "",
+      "appearsIn": {
+        "glyph": "耕",
+        "reading": "コウ",
+        "gloss": "till"
+      },
       "everyday": {
         "kind": "M",
         "text": "鋤 すき"
@@ -16112,6 +16996,11 @@
       ],
       "gloss": "brush",
       "extra": "康熙部首 129",
+      "appearsIn": {
+        "glyph": "肃",
+        "reading": "sù",
+        "gloss": "pay respects"
+      },
       "everyday": {
         "kind": "M",
         "text": "笔 bǐ"
@@ -16122,9 +17011,16 @@
       "glyph_id": "g:聿",
       "lang": "jp",
       "name": "聿",
-      "readings": [],
+      "readings": [
+        "イチ"
+      ],
       "gloss": "brush",
       "extra": "",
+      "appearsIn": {
+        "glyph": "粛",
+        "reading": "シュク",
+        "gloss": "solemn"
+      },
       "everyday": {
         "kind": "M",
         "text": "筆 ふで"
@@ -16160,6 +17056,11 @@
       ],
       "gloss": "meat",
       "extra": "康熙部首 130 · 象形（一块肉）· 肉、肌肉 · 作偏旁写作「月」(肉月)",
+      "appearsIn": {
+        "glyph": "能",
+        "reading": "néng",
+        "gloss": "to be able"
+      },
       "everyday": {
         "kind": "W",
         "text": "肉 ròu"
@@ -16175,6 +17076,11 @@
       ],
       "gloss": "meat; flesh",
       "extra": "漢字「肉」(ニク) · 偏旁「にくづき 月」· 筋肉、肉屋",
+      "appearsIn": {
+        "glyph": "能",
+        "reading": "ノウ",
+        "gloss": "ability"
+      },
       "everyday": {
         "kind": "W",
         "text": "肉 にく"
@@ -16256,9 +17162,16 @@
       "glyph_id": "g:臣",
       "lang": "jp",
       "name": "臣",
-      "readings": [],
+      "readings": [
+        "シン"
+      ],
       "gloss": "minister",
       "extra": "",
+      "appearsIn": {
+        "glyph": "臨",
+        "reading": "リン",
+        "gloss": "look to"
+      },
       "everyday": {
         "kind": "C",
         "text": "大臣 だいじん"
@@ -16288,6 +17201,11 @@
       ],
       "gloss": "self; oneself; from, since",
       "extra": "自己、自然、自由、来自 · 康熙部首 132 · 本义是鼻（象形）",
+      "appearsIn": {
+        "glyph": "臭",
+        "reading": "chòu",
+        "gloss": "smell"
+      },
       "everyday": {
         "kind": "C",
         "text": "自己；自从"
@@ -16303,6 +17221,11 @@
       ],
       "gloss": "self; oneself",
       "extra": "漢字「自」(ジ・シ · みずか.ら) · 自分(じぶん)、自然(しぜん)、自由(じゆう)",
+      "appearsIn": {
+        "glyph": "臭",
+        "reading": "シュウ",
+        "gloss": "stinking"
+      },
       "everyday": {
         "kind": "C",
         "text": "自分 じぶん"
@@ -16340,6 +17263,11 @@
       ],
       "gloss": "arrive",
       "extra": "康熙部首 133",
+      "appearsIn": {
+        "glyph": "致",
+        "reading": "zhì",
+        "gloss": "send"
+      },
       "everyday": {
         "kind": "C",
         "text": "至少；到 dào"
@@ -16350,9 +17278,16 @@
       "glyph_id": "g:至",
       "lang": "jp",
       "name": "至",
-      "readings": [],
+      "readings": [
+        "シ"
+      ],
       "gloss": "arrive",
       "extra": "",
+      "appearsIn": {
+        "glyph": "致",
+        "reading": "チ",
+        "gloss": "send"
+      },
       "everyday": {
         "kind": "C",
         "text": "至る いたる；至急"
@@ -16384,6 +17319,11 @@
       ],
       "gloss": "mortar",
       "extra": "康熙部首 134",
+      "appearsIn": {
+        "glyph": "舅",
+        "reading": "jiù",
+        "gloss": "mother's brother"
+      },
       "everyday": {
         "kind": "C",
         "text": "石臼"
@@ -16394,9 +17334,16 @@
       "glyph_id": "g:臼",
       "lang": "jp",
       "name": "臼",
-      "readings": [],
+      "readings": [
+        "キュウ"
+      ],
       "gloss": "mortar",
       "extra": "",
+      "appearsIn": {
+        "glyph": "興",
+        "reading": "コウ",
+        "gloss": "entertain"
+      },
       "everyday": {
         "kind": "W",
         "text": "臼 うす（餅つき）"
@@ -16432,6 +17379,11 @@
       ],
       "gloss": "tongue",
       "extra": "康熙部首 135",
+      "appearsIn": {
+        "glyph": "舍",
+        "reading": "shě",
+        "gloss": "house"
+      },
       "everyday": {
         "kind": "C",
         "text": "舌头 shétou"
@@ -16442,7 +17394,9 @@
       "glyph_id": "g:舌",
       "lang": "jp",
       "name": "舌",
-      "readings": [],
+      "readings": [
+        "した"
+      ],
       "gloss": "tongue",
       "extra": "",
       "everyday": {
@@ -16476,6 +17430,11 @@
       ],
       "gloss": "oppose",
       "extra": "康熙部首 136",
+      "appearsIn": {
+        "glyph": "舞",
+        "reading": "wǔ",
+        "gloss": "dance"
+      },
       "everyday": {
         "kind": "H",
         "text": "违背 wéibèi；舛错"
@@ -16486,9 +17445,16 @@
       "glyph_id": "g:舛",
       "lang": "jp",
       "name": "舛",
-      "readings": [],
+      "readings": [
+        "まいあし"
+      ],
       "gloss": "oppose",
       "extra": "",
+      "appearsIn": {
+        "glyph": "舞",
+        "reading": "ブ",
+        "gloss": "dance"
+      },
       "everyday": {
         "kind": "M",
         "text": "まいあし；背く そむく"
@@ -16524,6 +17490,11 @@
       ],
       "gloss": "boat",
       "extra": "康熙部首 137",
+      "appearsIn": {
+        "glyph": "船",
+        "reading": "chuán",
+        "gloss": "ship"
+      },
       "everyday": {
         "kind": "H",
         "text": "船 chuán"
@@ -16534,9 +17505,16 @@
       "glyph_id": "g:舟",
       "lang": "jp",
       "name": "舟",
-      "readings": [],
+      "readings": [
+        "シュウ"
+      ],
       "gloss": "boat",
       "extra": "",
+      "appearsIn": {
+        "glyph": "般",
+        "reading": "ハン",
+        "gloss": "carrier"
+      },
       "everyday": {
         "kind": "W",
         "text": "舟 ふね（小舟）"
@@ -16572,6 +17550,11 @@
       ],
       "gloss": "stopping",
       "extra": "康熙部首 138",
+      "appearsIn": {
+        "glyph": "良",
+        "reading": "liáng",
+        "gloss": "good"
+      },
       "everyday": {
         "kind": "H",
         "text": "艮 gěn（方言）"
@@ -16582,9 +17565,16 @@
       "glyph_id": "g:艮",
       "lang": "jp",
       "name": "艮",
-      "readings": [],
+      "readings": [
+        "こんづくり"
+      ],
       "gloss": "stopping",
       "extra": "",
+      "appearsIn": {
+        "glyph": "良",
+        "reading": "リョウ",
+        "gloss": "good"
+      },
       "everyday": {
         "kind": "M",
         "text": "こんづくり"
@@ -16633,6 +17623,11 @@
       ],
       "gloss": "color",
       "extra": "漢字「色」(いろ · ショク・シキ) · 色(いろ)、色々(いろいろ)、水色(みずいろ)",
+      "appearsIn": {
+        "glyph": "艶",
+        "reading": "エン",
+        "gloss": "glossy"
+      },
       "everyday": {
         "kind": "W",
         "text": "色 いろ"
@@ -16666,6 +17661,11 @@
       ],
       "gloss": "grass",
       "extra": "康熙部首 140",
+      "appearsIn": {
+        "glyph": "花",
+        "reading": "huā",
+        "gloss": "flower"
+      },
       "everyday": {
         "kind": "M",
         "text": "草 cǎo"
@@ -16676,9 +17676,16 @@
       "glyph_id": "g:艸",
       "lang": "jp",
       "name": "艸",
-      "readings": [],
+      "readings": [
+        "ソウ"
+      ],
       "gloss": "grass",
       "extra": "",
+      "appearsIn": {
+        "glyph": "藤",
+        "reading": "トウ",
+        "gloss": "wisteria"
+      },
       "everyday": {
         "kind": "M",
         "text": "草 くさ"
@@ -16810,6 +17817,11 @@
       ],
       "gloss": "tiger",
       "extra": "康熙部首 141",
+      "appearsIn": {
+        "glyph": "虎",
+        "reading": "hǔ",
+        "gloss": "tiger"
+      },
       "everyday": {
         "kind": "M",
         "text": "老虎 lǎohǔ"
@@ -16820,9 +17832,16 @@
       "glyph_id": "g:虍",
       "lang": "jp",
       "name": "虍",
-      "readings": [],
+      "readings": [
+        "コ"
+      ],
       "gloss": "tiger",
       "extra": "",
+      "appearsIn": {
+        "glyph": "虚",
+        "reading": "キョ",
+        "gloss": "void"
+      },
       "everyday": {
         "kind": "M",
         "text": "虎 とら"
@@ -16838,6 +17857,11 @@
       ],
       "gloss": "insect",
       "extra": "康熙部首 142",
+      "appearsIn": {
+        "glyph": "蜂",
+        "reading": "fēng",
+        "gloss": "bee"
+      },
       "everyday": {
         "kind": "W",
         "text": "虫子 chóngzi"
@@ -16853,6 +17877,11 @@
       ],
       "gloss": "insect",
       "extra": "漢字「虫」(むし · チュウ) · 虫(むし)、毛虫(けむし)、昆虫(こんちゅう)",
+      "appearsIn": {
+        "glyph": "融",
+        "reading": "ユウ",
+        "gloss": "dissolve"
+      },
       "everyday": {
         "kind": "W",
         "text": "虫 むし"
@@ -16896,9 +17925,16 @@
       "glyph_id": "g:血",
       "lang": "jp",
       "name": "血",
-      "readings": [],
+      "readings": [
+        "ち"
+      ],
       "gloss": "blood",
       "extra": "",
+      "appearsIn": {
+        "glyph": "衆",
+        "reading": "シュウ",
+        "gloss": "masses"
+      },
       "everyday": {
         "kind": "W",
         "text": "血 ち"
@@ -16930,6 +17966,11 @@
       ],
       "gloss": "to go; to walk",
       "extra": "康熙部首 144（本义：十字路口）· 行走、不行、行李 · háng：银行、行业、一行 · 彳 + 亍",
+      "appearsIn": {
+        "glyph": "街",
+        "reading": "jiē",
+        "gloss": "street"
+      },
       "everyday": {
         "kind": "W",
         "text": "行 xíng（行！）；银行 háng"
@@ -16945,6 +17986,11 @@
       ],
       "gloss": "to go; to carry out",
       "extra": "漢字「行」(い.く · ゆ.く · おこな.う · コウ・ギョウ・アン) · 行く(いく)、旅行(りょこう)、銀行(ぎんこう)、一行(いちぎょう)",
+      "appearsIn": {
+        "glyph": "術",
+        "reading": "ジュツ",
+        "gloss": "art"
+      },
       "everyday": {
         "kind": "W",
         "text": "行く いく"
@@ -16994,6 +18040,11 @@
       ],
       "gloss": "clothes",
       "extra": "康熙部首 145",
+      "appearsIn": {
+        "glyph": "表",
+        "reading": "biǎo",
+        "gloss": "show"
+      },
       "everyday": {
         "kind": "C",
         "text": "衣服 yīfu"
@@ -17004,9 +18055,16 @@
       "glyph_id": "g:衣",
       "lang": "jp",
       "name": "衣",
-      "readings": [],
+      "readings": [
+        "イ"
+      ],
       "gloss": "clothes",
       "extra": "",
+      "appearsIn": {
+        "glyph": "表",
+        "reading": "ヒョウ",
+        "gloss": "surface"
+      },
       "everyday": {
         "kind": "C",
         "text": "服 ふく"
@@ -17044,6 +18102,11 @@
       ],
       "gloss": "cap; cover",
       "extra": "康熙部首 146",
+      "appearsIn": {
+        "glyph": "西",
+        "reading": "xī",
+        "gloss": "west(ern)"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -17053,9 +18116,16 @@
       "glyph_id": "g:襾",
       "lang": "jp",
       "name": "襾",
-      "readings": [],
+      "readings": [
+        "にし"
+      ],
       "gloss": "cap; cover",
       "extra": "",
+      "appearsIn": {
+        "glyph": "要",
+        "reading": "ヨウ",
+        "gloss": "need"
+      },
       "everyday": {
         "kind": "M",
         "text": "にし"
@@ -17197,6 +18267,11 @@
       ],
       "gloss": "see",
       "extra": "康熙部首 147 · 会意（目+儿）· 见、看见、见面",
+      "appearsIn": {
+        "glyph": "观",
+        "reading": "guān",
+        "gloss": "see"
+      },
       "everyday": {
         "kind": "C",
         "form": "见",
@@ -17213,6 +18288,11 @@
       ],
       "gloss": "see",
       "extra": "漢字「見」(み-る · ケン) · 見る(みる)、意見(いけん)",
+      "appearsIn": {
+        "glyph": "規",
+        "reading": "キ",
+        "gloss": "standard"
+      },
       "everyday": {
         "kind": "W",
         "text": "見る みる"
@@ -17358,6 +18438,11 @@
       ],
       "gloss": "speech",
       "extra": "康熙部首 149 · 语言、发言、言语",
+      "appearsIn": {
+        "glyph": "认",
+        "reading": "rèn",
+        "gloss": "recognize"
+      },
       "everyday": {
         "kind": "C",
         "text": "说 shuō；语言"
@@ -17373,6 +18458,11 @@
       ],
       "gloss": "speech",
       "extra": "漢字「言」(ゲン・ゴン · い.う・こと) · 言う(いう)、言語(げんご)、伝言(でんごん)",
+      "appearsIn": {
+        "glyph": "議",
+        "reading": "ギ",
+        "gloss": "deliberation"
+      },
       "everyday": {
         "kind": "W",
         "text": "言う いう"
@@ -17659,9 +18749,16 @@
       "glyph_id": "g:豆",
       "lang": "jp",
       "name": "豆",
-      "readings": [],
+      "readings": [
+        "まめ"
+      ],
       "gloss": "bean",
       "extra": "",
+      "appearsIn": {
+        "glyph": "豊",
+        "reading": "ホウ",
+        "gloss": "bountiful"
+      },
       "everyday": {
         "kind": "W",
         "text": "豆 まめ"
@@ -17697,6 +18794,11 @@
       ],
       "gloss": "pig",
       "extra": "康熙部首 152",
+      "appearsIn": {
+        "glyph": "象",
+        "reading": "xiàng",
+        "gloss": "elephant"
+      },
       "everyday": {
         "kind": "H",
         "text": "猪 zhū"
@@ -17707,9 +18809,16 @@
       "glyph_id": "g:豕",
       "lang": "jp",
       "name": "豕",
-      "readings": [],
+      "readings": [
+        "シ"
+      ],
       "gloss": "pig",
       "extra": "",
+      "appearsIn": {
+        "glyph": "豚",
+        "reading": "ぶた",
+        "gloss": "pork"
+      },
       "everyday": {
         "kind": "H",
         "text": "豚 ぶた"
@@ -17775,6 +18884,11 @@
       ],
       "gloss": "badger",
       "extra": "康熙部首 153",
+      "appearsIn": {
+        "glyph": "貌",
+        "reading": "mào",
+        "gloss": "countenance"
+      },
       "everyday": {
         "kind": "M"
       }
@@ -17784,7 +18898,9 @@
       "glyph_id": "g:豸",
       "lang": "jp",
       "name": "豸",
-      "readings": [],
+      "readings": [
+        "むじなへん"
+      ],
       "gloss": "badger",
       "extra": "",
       "everyday": {
@@ -17816,6 +18932,11 @@
       ],
       "gloss": "shell",
       "extra": "康熙部首 154 · 象形（贝）· 贝壳、宝贝、财货",
+      "appearsIn": {
+        "glyph": "败",
+        "reading": "bài",
+        "gloss": "be defeated"
+      },
       "everyday": {
         "kind": "C",
         "form": "贝",
@@ -17832,6 +18953,11 @@
       ],
       "gloss": "shell",
       "extra": "漢字「貝」(かい) · 貝(かい)、貝殻(かいがら)",
+      "appearsIn": {
+        "glyph": "資",
+        "reading": "シ",
+        "gloss": "assets"
+      },
       "everyday": {
         "kind": "W",
         "text": "貝 かい"
@@ -17916,6 +19042,11 @@
       ],
       "gloss": "red",
       "extra": "漢字「赤」(あか · セキ) · 赤い(あかい)、赤ちゃん(あかちゃん)、赤道(せきどう)",
+      "appearsIn": {
+        "glyph": "赦",
+        "reading": "シャ",
+        "gloss": "pardon"
+      },
       "everyday": {
         "kind": "W",
         "text": "赤 あか"
@@ -17957,6 +19088,11 @@
       ],
       "gloss": "run",
       "extra": "康熙部首 156",
+      "appearsIn": {
+        "glyph": "起",
+        "reading": "qǐ",
+        "gloss": "rise"
+      },
       "everyday": {
         "kind": "W",
         "text": "走 zǒu（步行）；跑 pǎo"
@@ -17972,6 +19108,11 @@
       ],
       "gloss": "run",
       "extra": "漢字「走」(ソウ · はし.る) · 走る(はしる)、走行(そうこう)",
+      "appearsIn": {
+        "glyph": "起",
+        "reading": "キ",
+        "gloss": "rouse"
+      },
       "everyday": {
         "kind": "W",
         "text": "走る はしる"
@@ -18065,6 +19206,11 @@
       ],
       "gloss": "body",
       "extra": "康熙部首 158",
+      "appearsIn": {
+        "glyph": "躲",
+        "reading": "duǒ",
+        "gloss": "hide"
+      },
       "everyday": {
         "kind": "C",
         "text": "身体 shēntǐ"
@@ -18075,7 +19221,9 @@
       "glyph_id": "g:身",
       "lang": "jp",
       "name": "身",
-      "readings": [],
+      "readings": [
+        "シン"
+      ],
       "gloss": "body",
       "extra": "",
       "everyday": {
@@ -18109,6 +19257,11 @@
       ],
       "gloss": "cart; vehicle",
       "extra": "康熙部首 159 · 象形（车）· 车、汽车、火车",
+      "appearsIn": {
+        "glyph": "轻",
+        "reading": "qīng",
+        "gloss": "light"
+      },
       "everyday": {
         "kind": "W",
         "form": "车",
@@ -18161,6 +19314,11 @@
       ],
       "gloss": "bitter",
       "extra": "康熙部首 160",
+      "appearsIn": {
+        "glyph": "辨",
+        "reading": "biàn",
+        "gloss": "distinguish"
+      },
       "everyday": {
         "kind": "C",
         "text": "辛苦；辣 là"
@@ -18171,9 +19329,16 @@
       "glyph_id": "g:辛",
       "lang": "jp",
       "name": "辛",
-      "readings": [],
+      "readings": [
+        "からい"
+      ],
       "gloss": "bitter",
       "extra": "",
+      "appearsIn": {
+        "glyph": "辞",
+        "reading": "ジ",
+        "gloss": "resign"
+      },
       "everyday": {
         "kind": "W",
         "text": "辛い からい"
@@ -18211,6 +19376,11 @@
       ],
       "gloss": "morning",
       "extra": "康熙部首 161",
+      "appearsIn": {
+        "glyph": "辱",
+        "reading": "rǔ",
+        "gloss": "humiliate"
+      },
       "everyday": {
         "kind": "H",
         "text": "时辰；龙年"
@@ -18221,9 +19391,16 @@
       "glyph_id": "g:辰",
       "lang": "jp",
       "name": "辰",
-      "readings": [],
+      "readings": [
+        "シン"
+      ],
       "gloss": "morning",
       "extra": "",
+      "appearsIn": {
+        "glyph": "農",
+        "reading": "ノウ",
+        "gloss": "agriculture"
+      },
       "everyday": {
         "kind": "H",
         "text": "辰 たつ"
@@ -18257,6 +19434,11 @@
       ],
       "gloss": "walk",
       "extra": "康熙部首 162",
+      "appearsIn": {
+        "glyph": "过",
+        "reading": "guò",
+        "gloss": "pass"
+      },
       "everyday": {
         "kind": "M",
         "text": "走之"
@@ -18267,9 +19449,16 @@
       "glyph_id": "g:辵",
       "lang": "jp",
       "name": "辵",
-      "readings": [],
+      "readings": [
+        "しんにょう"
+      ],
       "gloss": "walk",
       "extra": "",
+      "appearsIn": {
+        "glyph": "近",
+        "reading": "キン",
+        "gloss": "near"
+      },
       "everyday": {
         "kind": "M",
         "text": "しんにょう"
@@ -18543,6 +19732,11 @@
       ],
       "gloss": "city",
       "extra": "康熙部首 163",
+      "appearsIn": {
+        "glyph": "那",
+        "reading": "nà",
+        "gloss": "that"
+      },
       "everyday": {
         "kind": "H",
         "text": "城市"
@@ -18553,9 +19747,16 @@
       "glyph_id": "g:邑",
       "lang": "jp",
       "name": "邑",
-      "readings": [],
+      "readings": [
+        "おおざと"
+      ],
       "gloss": "city",
       "extra": "",
+      "appearsIn": {
+        "glyph": "都",
+        "reading": "ト",
+        "gloss": "metropolis"
+      },
       "everyday": {
         "kind": "M",
         "text": "おおざと"
@@ -18671,6 +19872,11 @@
       ],
       "gloss": "wine",
       "extra": "康熙部首 164",
+      "appearsIn": {
+        "glyph": "配",
+        "reading": "pèi",
+        "gloss": "match"
+      },
       "everyday": {
         "kind": "H",
         "text": "酒 jiǔ；鸡年"
@@ -18681,9 +19887,16 @@
       "glyph_id": "g:酉",
       "lang": "jp",
       "name": "酉",
-      "readings": [],
+      "readings": [
+        "ユウ"
+      ],
       "gloss": "wine",
       "extra": "",
+      "appearsIn": {
+        "glyph": "配",
+        "reading": "ハイ",
+        "gloss": "distribute"
+      },
       "everyday": {
         "kind": "H",
         "text": "酒 さけ"
@@ -18715,6 +19928,11 @@
       ],
       "gloss": "distinguish",
       "extra": "康熙部首 165",
+      "appearsIn": {
+        "glyph": "采",
+        "reading": "cǎi",
+        "gloss": "collect"
+      },
       "everyday": {
         "kind": "H",
         "text": "辨别 biànbié"
@@ -18725,9 +19943,16 @@
       "glyph_id": "g:釆",
       "lang": "jp",
       "name": "釆",
-      "readings": [],
+      "readings": [
+        "のごめ"
+      ],
       "gloss": "distinguish",
       "extra": "",
+      "appearsIn": {
+        "glyph": "釈",
+        "reading": "シャク",
+        "gloss": "explanation"
+      },
       "everyday": {
         "kind": "M",
         "text": "のごめ；見分ける みわける"
@@ -18767,6 +19992,11 @@
       ],
       "gloss": "village",
       "extra": "康熙部首 166 · 公里、乡里、这里",
+      "appearsIn": {
+        "glyph": "重",
+        "reading": "zhòng",
+        "gloss": "heavy"
+      },
       "everyday": {
         "kind": "W",
         "text": "里 = 裏：里面；公里",
@@ -18783,6 +20013,11 @@
       ],
       "gloss": "village",
       "extra": "漢字「里」(さと · リ) · 里(さと)、古里(ふるさと)、里帰り(さとがえり)",
+      "appearsIn": {
+        "glyph": "野",
+        "reading": "ヤ",
+        "gloss": "plains"
+      },
       "everyday": {
         "kind": "C",
         "text": "里 さと（ふるさと）"
@@ -18814,6 +20049,11 @@
       ],
       "gloss": "gold",
       "extra": "康熙部首 167 · 金子、金色、黄金",
+      "appearsIn": {
+        "glyph": "错",
+        "reading": "cuò",
+        "gloss": "error"
+      },
       "everyday": {
         "kind": "C",
         "text": "金子，黄金；现金"
@@ -18829,6 +20069,11 @@
       ],
       "gloss": "gold",
       "extra": "漢字「金」(キン・コン · かね) · 金(きん)、お金(おかね)、金曜日(きんようび)",
+      "appearsIn": {
+        "glyph": "銀",
+        "reading": "ギン",
+        "gloss": "silver"
+      },
       "everyday": {
         "kind": "W",
         "text": "金 きん；お金 おかね"
@@ -18879,7 +20124,9 @@
       "glyph_id": "g:長",
       "lang": "jp",
       "name": "長",
-      "readings": [],
+      "readings": [
+        "ながい"
+      ],
       "gloss": "long",
       "extra": "",
       "everyday": {
@@ -18915,6 +20162,11 @@
       ],
       "gloss": "gate; door",
       "extra": "康熙部首 169 · 象形（两扇门）· 简体 门 · 门口、大门、开门",
+      "appearsIn": {
+        "glyph": "问",
+        "reading": "wèn",
+        "gloss": "ask about"
+      },
       "everyday": {
         "kind": "W",
         "form": "门",
@@ -18931,6 +20183,11 @@
       ],
       "gloss": "gate",
       "extra": "漢字「門」(かど · モン) · 門(もん)、校門(こうもん)、専門(せんもん)",
+      "appearsIn": {
+        "glyph": "間",
+        "reading": "カン",
+        "gloss": "interval"
+      },
       "everyday": {
         "kind": "W",
         "text": "門 もん"
@@ -19058,6 +20315,11 @@
       ],
       "gloss": "mound",
       "extra": "康熙部首 170",
+      "appearsIn": {
+        "glyph": "队",
+        "reading": "duì",
+        "gloss": "team"
+      },
       "everyday": {
         "kind": "H",
         "text": "土丘 tǔqiū"
@@ -19068,9 +20330,16 @@
       "glyph_id": "g:阜",
       "lang": "jp",
       "name": "阜",
-      "readings": [],
+      "readings": [
+        "こざとへん"
+      ],
       "gloss": "mound",
       "extra": "",
+      "appearsIn": {
+        "glyph": "院",
+        "reading": "イン",
+        "gloss": "institution"
+      },
       "everyday": {
         "kind": "M",
         "text": "こざとへん；丘 おか"
@@ -19130,9 +20399,16 @@
       "glyph_id": "g:隶",
       "lang": "jp",
       "name": "隶",
-      "readings": [],
+      "readings": [
+        "タイ"
+      ],
       "gloss": "slave",
       "extra": "",
+      "appearsIn": {
+        "glyph": "隷",
+        "reading": "レイ",
+        "gloss": "slave"
+      },
       "everyday": {
         "kind": "H",
         "text": "奴隷 どれい"
@@ -19160,6 +20436,11 @@
       ],
       "gloss": "short-tailed bird",
       "extra": "康熙部首 172",
+      "appearsIn": {
+        "glyph": "难",
+        "reading": "nán",
+        "gloss": "difficult"
+      },
       "everyday": {
         "kind": "H",
         "text": "鸟 niǎo"
@@ -19170,9 +20451,16 @@
       "glyph_id": "g:隹",
       "lang": "jp",
       "name": "隹",
-      "readings": [],
+      "readings": [
+        "ふるとり"
+      ],
       "gloss": "short-tailed bird",
       "extra": "",
+      "appearsIn": {
+        "glyph": "集",
+        "reading": "シュウ",
+        "gloss": "gather"
+      },
       "everyday": {
         "kind": "M",
         "text": "ふるとり；鳥"
@@ -19206,6 +20494,11 @@
       ],
       "gloss": "rain",
       "extra": "康熙部首 173 · 下雨、雨天、大雨",
+      "appearsIn": {
+        "glyph": "零",
+        "reading": "líng",
+        "gloss": "zero"
+      },
       "everyday": {
         "kind": "W",
         "text": "雨 yǔ (下雨)"
@@ -19221,6 +20514,11 @@
       ],
       "gloss": "rain",
       "extra": "漢字「雨」(あめ・あま · ウ) · 雨(あめ)、大雨(おおあめ)、雨天(うてん)",
+      "appearsIn": {
+        "glyph": "電",
+        "reading": "デン",
+        "gloss": "electricity"
+      },
       "everyday": {
         "kind": "W",
         "text": "雨 あめ"
@@ -19298,6 +20596,11 @@
       ],
       "gloss": "blue-green",
       "extra": "康熙部首 174",
+      "appearsIn": {
+        "glyph": "静",
+        "reading": "jìng",
+        "gloss": "quiet"
+      },
       "everyday": {
         "kind": "C",
         "text": "蓝 lán / 绿 lǜ；青菜，青年"
@@ -19313,6 +20616,11 @@
       ],
       "gloss": "blue-green",
       "extra": "漢字「青」(セイ · あお) · 青い(あおい)、青年(せいねん)",
+      "appearsIn": {
+        "glyph": "静",
+        "reading": "セイ",
+        "gloss": "quiet"
+      },
       "everyday": {
         "kind": "W",
         "text": "青 あお（青信号）"
@@ -19350,6 +20658,11 @@
       ],
       "gloss": "wrong",
       "extra": "康熙部首 175",
+      "appearsIn": {
+        "glyph": "靠",
+        "reading": "kào",
+        "gloss": "lean on"
+      },
       "everyday": {
         "kind": "C",
         "text": "非常，是非"
@@ -19360,7 +20673,9 @@
       "glyph_id": "g:非",
       "lang": "jp",
       "name": "非",
-      "readings": [],
+      "readings": [
+        "ヒ"
+      ],
       "gloss": "wrong",
       "extra": "",
       "everyday": {
@@ -19405,7 +20720,9 @@
       "glyph_id": "g:面",
       "lang": "jp",
       "name": "面",
-      "readings": [],
+      "readings": [
+        "メン"
+      ],
       "gloss": "face",
       "extra": "",
       "everyday": {
@@ -19445,6 +20762,11 @@
       ],
       "gloss": "leather",
       "extra": "康熙部首 177",
+      "appearsIn": {
+        "glyph": "鞋",
+        "reading": "xié",
+        "gloss": "shoes"
+      },
       "everyday": {
         "kind": "C",
         "text": "皮革；革命"
@@ -19455,9 +20777,16 @@
       "glyph_id": "g:革",
       "lang": "jp",
       "name": "革",
-      "readings": [],
+      "readings": [
+        "かわ"
+      ],
       "gloss": "leather",
       "extra": "",
+      "appearsIn": {
+        "glyph": "靴",
+        "reading": "カ",
+        "gloss": "shoes"
+      },
       "everyday": {
         "kind": "W",
         "text": "革 かわ"
@@ -19500,9 +20829,16 @@
       "glyph_id": "g:韋",
       "lang": "jp",
       "name": "韋",
-      "readings": [],
+      "readings": [
+        "なめしがわ"
+      ],
       "gloss": "tanned leather",
       "extra": "",
+      "appearsIn": {
+        "glyph": "韓",
+        "reading": "カン",
+        "gloss": "Korea"
+      },
       "everyday": {
         "kind": "M",
         "text": "なめしがわ"
@@ -19544,7 +20880,9 @@
       "glyph_id": "g:韭",
       "lang": "jp",
       "name": "韭",
-      "readings": [],
+      "readings": [
+        "キュウ"
+      ],
       "gloss": "leek",
       "extra": "",
       "everyday": {
@@ -19576,6 +20914,11 @@
       ],
       "gloss": "sound",
       "extra": "康熙部首 180 · 声音、音乐、发音",
+      "appearsIn": {
+        "glyph": "章",
+        "reading": "zhāng",
+        "gloss": "composition"
+      },
       "everyday": {
         "kind": "C",
         "text": "声音 shēngyīn；音乐"
@@ -19591,6 +20934,11 @@
       ],
       "gloss": "sound",
       "extra": "漢字「音」(おと・ね · オン) · 音(おと)、音楽(おんがく)、本音(ほんね)",
+      "appearsIn": {
+        "glyph": "響",
+        "reading": "キョウ",
+        "gloss": "echo"
+      },
       "everyday": {
         "kind": "W",
         "text": "音 おと"
@@ -19628,6 +20976,11 @@
       ],
       "gloss": "page; head",
       "extra": "康熙部首 181",
+      "appearsIn": {
+        "glyph": "顶",
+        "reading": "dǐng",
+        "gloss": "top"
+      },
       "everyday": {
         "kind": "W",
         "form": "页",
@@ -19639,9 +20992,16 @@
       "glyph_id": "g:頁",
       "lang": "jp",
       "name": "頁",
-      "readings": [],
+      "readings": [
+        "おおがい"
+      ],
       "gloss": "page; head",
       "extra": "",
+      "appearsIn": {
+        "glyph": "題",
+        "reading": "ダイ",
+        "gloss": "topic"
+      },
       "everyday": {
         "kind": "M",
         "text": "おおがい；頁 ページ"
@@ -19677,6 +21037,11 @@
       ],
       "gloss": "wind",
       "extra": "康熙部首 182",
+      "appearsIn": {
+        "glyph": "飘",
+        "reading": "piāo",
+        "gloss": "whirlwind"
+      },
       "everyday": {
         "kind": "W",
         "form": "风",
@@ -19688,7 +21053,9 @@
       "glyph_id": "g:風",
       "lang": "jp",
       "name": "風",
-      "readings": [],
+      "readings": [
+        "かぜ"
+      ],
       "gloss": "wind",
       "extra": "",
       "everyday": {
@@ -19737,7 +21104,9 @@
       "glyph_id": "g:飛",
       "lang": "jp",
       "name": "飛",
-      "readings": [],
+      "readings": [
+        "とぶ"
+      ],
       "gloss": "fly",
       "extra": "",
       "everyday": {
@@ -19821,6 +21190,11 @@
       ],
       "gloss": "eat",
       "extra": "康熙部首 184",
+      "appearsIn": {
+        "glyph": "饭",
+        "reading": "fàn",
+        "gloss": "cooked rice"
+      },
       "everyday": {
         "kind": "C",
         "text": "吃 chī；食物，食堂"
@@ -19831,9 +21205,16 @@
       "glyph_id": "g:食",
       "lang": "jp",
       "name": "食",
-      "readings": [],
+      "readings": [
+        "たべる"
+      ],
       "gloss": "eat",
       "extra": "",
+      "appearsIn": {
+        "glyph": "館",
+        "reading": "カン",
+        "gloss": "building"
+      },
       "everyday": {
         "kind": "W",
         "text": "食べる たべる"
@@ -19883,7 +21264,9 @@
       "glyph_id": "g:首",
       "lang": "jp",
       "name": "首",
-      "readings": [],
+      "readings": [
+        "くび"
+      ],
       "gloss": "head",
       "extra": "",
       "everyday": {
@@ -19927,7 +21310,9 @@
       "glyph_id": "g:香",
       "lang": "jp",
       "name": "香",
-      "readings": [],
+      "readings": [
+        "コウ"
+      ],
       "gloss": "fragrant",
       "extra": "",
       "everyday": {
@@ -19967,6 +21352,11 @@
       ],
       "gloss": "horse",
       "extra": "康熙部首 187",
+      "appearsIn": {
+        "glyph": "骑",
+        "reading": "qí",
+        "gloss": "ride horseback"
+      },
       "everyday": {
         "kind": "W",
         "form": "马",
@@ -19978,9 +21368,16 @@
       "glyph_id": "g:馬",
       "lang": "jp",
       "name": "馬",
-      "readings": [],
+      "readings": [
+        "うま"
+      ],
       "gloss": "horse",
       "extra": "",
+      "appearsIn": {
+        "glyph": "験",
+        "reading": "ケン",
+        "gloss": "verification"
+      },
       "everyday": {
         "kind": "W",
         "text": "馬 うま"
@@ -20032,9 +21429,16 @@
       "glyph_id": "g:骨",
       "lang": "jp",
       "name": "骨",
-      "readings": [],
+      "readings": [
+        "ほね"
+      ],
       "gloss": "bone",
       "extra": "",
+      "appearsIn": {
+        "glyph": "髄",
+        "reading": "ズイ",
+        "gloss": "marrow"
+      },
       "everyday": {
         "kind": "W",
         "text": "骨 ほね"
@@ -20076,7 +21480,9 @@
       "glyph_id": "g:高",
       "lang": "jp",
       "name": "高",
-      "readings": [],
+      "readings": [
+        "たかい"
+      ],
       "gloss": "tall",
       "extra": "",
       "everyday": {
@@ -20128,9 +21534,16 @@
       "glyph_id": "g:髟",
       "lang": "jp",
       "name": "髟",
-      "readings": [],
+      "readings": [
+        "ヒュウ"
+      ],
       "gloss": "long hair",
       "extra": "",
+      "appearsIn": {
+        "glyph": "髪",
+        "reading": "ハツ",
+        "gloss": "hair of the head"
+      },
       "everyday": {
         "kind": "M",
         "text": "髪 かみ"
@@ -20195,7 +21608,9 @@
       "glyph_id": "g:鬯",
       "lang": "jp",
       "name": "鬯",
-      "readings": [],
+      "readings": [
+        "チョウ"
+      ],
       "gloss": "sacrificial wine",
       "extra": "",
       "everyday": {
@@ -20239,7 +21654,9 @@
       "glyph_id": "g:鬲",
       "lang": "jp",
       "name": "鬲",
-      "readings": [],
+      "readings": [
+        "カク"
+      ],
       "gloss": "cauldron",
       "extra": "",
       "everyday": {
@@ -20277,6 +21694,11 @@
       ],
       "gloss": "ghost",
       "extra": "康熙部首 194",
+      "appearsIn": {
+        "glyph": "魔",
+        "reading": "mó",
+        "gloss": "demon"
+      },
       "everyday": {
         "kind": "W",
         "text": "鬼 guǐ"
@@ -20287,9 +21709,16 @@
       "glyph_id": "g:鬼",
       "lang": "jp",
       "name": "鬼",
-      "readings": [],
+      "readings": [
+        "おに"
+      ],
       "gloss": "ghost",
       "extra": "",
+      "appearsIn": {
+        "glyph": "魅",
+        "reading": "ミ",
+        "gloss": "fascination"
+      },
       "everyday": {
         "kind": "W",
         "text": "鬼 おに"
@@ -20323,6 +21752,11 @@
       ],
       "gloss": "fish",
       "extra": "康熙部首 195 · 象形（鱼） · 鱼、金鱼、钓鱼",
+      "appearsIn": {
+        "glyph": "鲜",
+        "reading": "xiān",
+        "gloss": "fresh"
+      },
       "everyday": {
         "kind": "W",
         "form": "鱼",
@@ -20339,6 +21773,11 @@
       ],
       "gloss": "fish",
       "extra": "漢字「魚」(さかな · うお · ギョ)",
+      "appearsIn": {
+        "glyph": "鮮",
+        "reading": "セン",
+        "gloss": "fresh"
+      },
       "everyday": {
         "kind": "W",
         "text": "魚 さかな"
@@ -20374,6 +21813,11 @@
       ],
       "gloss": "bird",
       "extra": "康熙部首 196 · 象形（鸟）· 鸟、小鸟、鸟类",
+      "appearsIn": {
+        "glyph": "鸡",
+        "reading": "jī",
+        "gloss": "chicken"
+      },
       "everyday": {
         "kind": "W",
         "form": "鸟",
@@ -20390,6 +21834,11 @@
       ],
       "gloss": "bird",
       "extra": "漢字「鳥」(とり · チョウ) · 鳥(とり)、小鳥(ことり)",
+      "appearsIn": {
+        "glyph": "鳴",
+        "reading": "メイ",
+        "gloss": "chirp"
+      },
       "everyday": {
         "kind": "W",
         "text": "鳥 とり"
@@ -20432,7 +21881,9 @@
       "glyph_id": "g:鹵",
       "lang": "jp",
       "name": "鹵",
-      "readings": [],
+      "readings": [
+        "ロ"
+      ],
       "gloss": "salt",
       "extra": "",
       "everyday": {
@@ -20480,9 +21931,16 @@
       "glyph_id": "g:鹿",
       "lang": "jp",
       "name": "鹿",
-      "readings": [],
+      "readings": [
+        "しか"
+      ],
       "gloss": "deer",
       "extra": "",
+      "appearsIn": {
+        "glyph": "麗",
+        "reading": "レイ",
+        "gloss": "lovely"
+      },
       "everyday": {
         "kind": "W",
         "text": "鹿 しか"
@@ -20527,9 +21985,16 @@
       "glyph_id": "g:麥",
       "lang": "jp",
       "name": "麦",
-      "readings": [],
+      "readings": [
+        "むぎ"
+      ],
       "gloss": "wheat",
       "extra": "",
+      "appearsIn": {
+        "glyph": "麺",
+        "reading": "メン",
+        "gloss": "noodles"
+      },
       "everyday": {
         "kind": "W",
         "form": "麦",
@@ -20614,7 +22079,9 @@
       "glyph_id": "g:麻",
       "lang": "jp",
       "name": "麻",
-      "readings": [],
+      "readings": [
+        "あさ"
+      ],
       "gloss": "hemp",
       "extra": "",
       "everyday": {
@@ -20661,7 +22128,9 @@
       "glyph_id": "g:黃",
       "lang": "jp",
       "name": "黄",
-      "readings": [],
+      "readings": [
+        "コウ"
+      ],
       "gloss": "yellow",
       "extra": "",
       "everyday": {
@@ -20712,7 +22181,9 @@
       "glyph_id": "g:黍",
       "lang": "jp",
       "name": "黍",
-      "readings": [],
+      "readings": [
+        "ショ"
+      ],
       "gloss": "millet",
       "extra": "",
       "everyday": {
@@ -20746,6 +22217,11 @@
       ],
       "gloss": "black",
       "extra": "康熙部首 203",
+      "appearsIn": {
+        "glyph": "墨",
+        "reading": "mò",
+        "gloss": "ink"
+      },
       "everyday": {
         "kind": "W",
         "text": "黑 hēi"
@@ -20756,9 +22232,16 @@
       "glyph_id": "g:黑",
       "lang": "jp",
       "name": "黒",
-      "readings": [],
+      "readings": [
+        "くろ"
+      ],
       "gloss": "black",
       "extra": "",
+      "appearsIn": {
+        "glyph": "黙",
+        "reading": "モク",
+        "gloss": "silence"
+      },
       "everyday": {
         "kind": "W",
         "form": "黒",
@@ -20807,7 +22290,9 @@
       "glyph_id": "g:黹",
       "lang": "jp",
       "name": "黹",
-      "readings": [],
+      "readings": [
+        "チ"
+      ],
       "gloss": "embroidery",
       "extra": "",
       "everyday": {
@@ -20854,7 +22339,9 @@
       "glyph_id": "g:黽",
       "lang": "jp",
       "name": "黽",
-      "readings": [],
+      "readings": [
+        "ボウ"
+      ],
       "gloss": "frog",
       "extra": "",
       "everyday": {
@@ -20908,7 +22395,9 @@
       "glyph_id": "g:鼎",
       "lang": "jp",
       "name": "鼎",
-      "readings": [],
+      "readings": [
+        "テイ"
+      ],
       "gloss": "tripod",
       "extra": "",
       "everyday": {
@@ -20952,7 +22441,9 @@
       "glyph_id": "g:鼓",
       "lang": "jp",
       "name": "鼓",
-      "readings": [],
+      "readings": [
+        "コ"
+      ],
       "gloss": "drum",
       "extra": "",
       "everyday": {
@@ -20996,7 +22487,9 @@
       "glyph_id": "g:鼠",
       "lang": "jp",
       "name": "鼠",
-      "readings": [],
+      "readings": [
+        "ねずみ"
+      ],
       "gloss": "rat",
       "extra": "",
       "everyday": {
@@ -21044,7 +22537,9 @@
       "glyph_id": "g:鼻",
       "lang": "jp",
       "name": "鼻",
-      "readings": [],
+      "readings": [
+        "はな"
+      ],
       "gloss": "nose",
       "extra": "",
       "everyday": {
@@ -21089,7 +22584,9 @@
       "glyph_id": "g:齊",
       "lang": "jp",
       "name": "斉",
-      "readings": [],
+      "readings": [
+        "セイ"
+      ],
       "gloss": "even",
       "extra": "",
       "everyday": {
@@ -21138,6 +22635,11 @@
       ],
       "gloss": "tooth",
       "extra": "康熙部首 211",
+      "appearsIn": {
+        "glyph": "龄",
+        "reading": "líng",
+        "gloss": "age"
+      },
       "everyday": {
         "kind": "C",
         "form": "齿",
@@ -21149,9 +22651,16 @@
       "glyph_id": "g:齒",
       "lang": "jp",
       "name": "歯",
-      "readings": [],
+      "readings": [
+        "は"
+      ],
       "gloss": "tooth",
       "extra": "",
+      "appearsIn": {
+        "glyph": "齢",
+        "reading": "レイ",
+        "gloss": "age"
+      },
       "everyday": {
         "kind": "W",
         "form": "歯",
@@ -21205,7 +22714,9 @@
       "glyph_id": "g:龍",
       "lang": "jp",
       "name": "竜",
-      "readings": [],
+      "readings": [
+        "りゅう"
+      ],
       "gloss": "dragon",
       "extra": "",
       "everyday": {
@@ -21259,7 +22770,9 @@
       "glyph_id": "g:龜",
       "lang": "jp",
       "name": "亀",
-      "readings": [],
+      "readings": [
+        "かめ"
+      ],
       "gloss": "turtle",
       "extra": "",
       "everyday": {
@@ -21312,7 +22825,9 @@
       "glyph_id": "g:龠",
       "lang": "jp",
       "name": "龠",
-      "readings": [],
+      "readings": [
+        "ヤク"
+      ],
       "gloss": "flute",
       "extra": "",
       "everyday": {

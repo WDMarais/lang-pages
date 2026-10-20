@@ -181,20 +181,33 @@
             "everyday": {
               "kind": "W",
               "text": "甲乙 jiǎyǐ（第二）"
+            },
+            "appearsIn": {
+              "char": "九",
+              "reading": "jiǔ",
+              "gloss": "nine"
             }
           },
           "jp": {
             "name": "乙",
-            "reading": "",
+            "reading": "オツ",
             "gloss": "second",
             "everyday": {
               "kind": "W",
               "text": "乙 おつ（二番目）"
+            },
+            "appearsIn": {
+              "char": "九",
+              "reading": "キュウ",
+              "gloss": "nine"
             }
           },
           "kx": 5,
           "kxNote": "inside characters it is mostly the hook 乚",
-          "cnAudioKey": "yi3"
+          "cnAudioKey": "yi3",
+          "cnExAudioKey": "jiu3",
+          "jpAudioKey": "otsu",
+          "jpExAudioKey": "kyuu"
         },
         {
           "glyph": "亅",
@@ -307,7 +320,7 @@
           },
           "jp": {
             "name": "なべぶた",
-            "reading": "",
+            "reading": "なべぶた",
             "gloss": "pot-lid top",
             "extra": "部首「なべぶた / けいさんかんむり」",
             "appearsIn": {
@@ -324,6 +337,7 @@
           "kxNote": "no meaning of its own",
           "cnAudioKey": "tou2",
           "cnExAudioKey": "liu4",
+          "jpAudioKey": "nabebuta",
           "jpExAudioKey": "roku",
           "referents": [
             {
@@ -336,7 +350,7 @@
                 },
                 {
                   "src": "../shared/referents/lid-02.webp",
-                  "credit": "https://www.metmuseum.org/art/collection/search/246195",
+                  "credit": "The Metropolitan Museum of Art",
                   "license": "CC0"
                 },
                 {
@@ -475,7 +489,7 @@
           },
           "jp": {
             "name": "ひとあし",
-            "reading": "",
+            "reading": "ひとあし",
             "gloss": "legs (human-legs radical)",
             "extra": "部首「ひとあし / にんにょう」·「人」の下部形",
             "appearsIn": {
@@ -499,6 +513,7 @@
           "kxNote": "the \"legs\" meaning has no word; the simplified 儿 is a different character",
           "cnAudioKey": "er2",
           "cnExAudioKey": "yuan2",
+          "jpAudioKey": "hitoashi",
           "jpExAudioKey": "gen",
           "referents": [
             {
@@ -581,6 +596,11 @@
             "everyday": {
               "kind": "C",
               "text": "进 jìn；入口 rùkǒu"
+            },
+            "appearsIn": {
+              "char": "全",
+              "reading": "quán",
+              "gloss": "maintain"
             }
           },
           "jp": {
@@ -591,11 +611,18 @@
             "everyday": {
               "kind": "W",
               "text": "入る はいる"
+            },
+            "appearsIn": {
+              "char": "全",
+              "reading": "ゼン",
+              "gloss": "whole"
             }
           },
           "kx": 11,
           "cnAudioKey": "ru4",
+          "cnExAudioKey": "quan2",
           "jpAudioKey": "hairu",
+          "jpExAudioKey": "zen",
           "referents": [
             {
               "label": "to enter",
@@ -677,7 +704,7 @@
           },
           "jp": {
             "name": "けいがまえ",
-            "reading": "",
+            "reading": "けいがまえ",
             "gloss": "down-box enclosure",
             "extra": "部首「けいがまえ / どうがまえ」· 囲む形",
             "appearsIn": {
@@ -693,6 +720,7 @@
           "kx": 13,
           "cnAudioKey": "jiong1",
           "cnExAudioKey": "nei4",
+          "jpAudioKey": "keigamae",
           "jpExAudioKey": "uchi",
           "referents": [
             {
@@ -745,20 +773,33 @@
             "everyday": {
               "kind": "M",
               "text": "秃宝盖"
+            },
+            "appearsIn": {
+              "char": "写",
+              "reading": "xiě",
+              "gloss": "write"
             }
           },
           "jp": {
             "name": "わかんむり",
-            "reading": "",
+            "reading": "わかんむり",
             "gloss": "cover",
             "extra": "部首「わかんむり」· 写/軍 の上",
             "everyday": {
               "kind": "M",
               "text": "わかんむり"
+            },
+            "appearsIn": {
+              "char": "写",
+              "reading": "シャ",
+              "gloss": "copy"
             }
           },
           "kx": 14,
           "cnAudioKey": "mi4",
+          "cnExAudioKey": "xie3",
+          "jpAudioKey": "wakanmuri",
+          "jpExAudioKey": "sha",
           "referents": [
             {
               "label": "cover",
@@ -815,20 +856,33 @@
             "everyday": {
               "kind": "C",
               "text": "冰 bīng"
+            },
+            "appearsIn": {
+              "char": "冬",
+              "reading": "dōng",
+              "gloss": "winter"
             }
           },
           "jp": {
             "name": "冫",
-            "reading": "",
+            "reading": "ヒョウ",
             "gloss": "ice",
             "everyday": {
               "kind": "C",
               "text": "氷 こおり"
+            },
+            "appearsIn": {
+              "char": "冬",
+              "reading": "ふゆ",
+              "gloss": "winter"
             }
           },
           "kx": 15,
           "kxNote": "a form of 冰",
           "cnAudioKey": "bing1",
+          "cnExAudioKey": "dong1",
+          "jpAudioKey": "hyou",
+          "jpExAudioKey": "fuyu",
           "referents": [
             {
               "label": "ice",
@@ -886,31 +940,44 @@
               "kind": "C",
               "text": "几 = 幾（多少）：几个；茶几 chájī，桌子 zhuōzi",
               "merged": true
+            },
+            "appearsIn": {
+              "char": "凳",
+              "reading": "dèng",
+              "gloss": "bench"
             }
           },
           "jp": {
             "name": "几",
-            "reading": "",
+            "reading": "キ",
             "gloss": "table",
             "everyday": {
               "kind": "C",
               "text": "机 つくえ"
+            },
+            "appearsIn": {
+              "char": "処",
+              "reading": "ショ",
+              "gloss": "dispose"
             }
           },
           "kx": 16,
           "cnAudioKey": "ji1",
+          "cnExAudioKey": "deng4",
+          "jpAudioKey": "ki",
+          "jpExAudioKey": "sho",
           "referents": [
             {
               "label": "table",
               "images": [
                 {
                   "src": "../shared/referents/table-01.webp",
-                  "credit": "https://www.metmuseum.org/art/collection/search/460503",
+                  "credit": "The Metropolitan Museum of Art",
                   "license": "CC0"
                 },
                 {
                   "src": "../shared/referents/table-02.webp",
-                  "credit": "https://www.metmuseum.org/art/collection/search/205793",
+                  "credit": "The Metropolitan Museum of Art",
                   "license": "CC0"
                 },
                 {
@@ -960,19 +1027,32 @@
             "everyday": {
               "kind": "M",
               "text": "凶字框"
+            },
+            "appearsIn": {
+              "char": "出",
+              "reading": "chū",
+              "gloss": "go out"
             }
           },
           "jp": {
             "name": "凵",
-            "reading": "",
+            "reading": "うけばこ",
             "gloss": "open box",
             "everyday": {
               "kind": "M",
               "text": "うけばこ"
+            },
+            "appearsIn": {
+              "char": "出",
+              "reading": "シュツ",
+              "gloss": "exit"
             }
           },
           "kx": 17,
           "cnAudioKey": "kan3",
+          "cnExAudioKey": "chu1",
+          "jpAudioKey": "ukebako",
+          "jpExAudioKey": "shutsu",
           "referents": [
             {
               "label": "open box",
@@ -1180,7 +1260,7 @@
           },
           "jp": {
             "name": "つつみがまえ",
-            "reading": "",
+            "reading": "つつみがまえ",
             "gloss": "wrapping enclosure",
             "extra": "部首「つつみがまえ」",
             "appearsIn": {
@@ -1196,6 +1276,7 @@
           "kx": 20,
           "cnAudioKey": "bao1",
           "cnExAudioKey": "bao1",
+          "jpAudioKey": "tsutsumigamae",
           "jpExAudioKey": "tsutsumu",
           "referents": [
             {
@@ -1273,6 +1354,11 @@
             "everyday": {
               "kind": "C",
               "text": "匕首 bǐshǒu；勺子 sháozi"
+            },
+            "appearsIn": {
+              "char": "北",
+              "reading": "běi",
+              "gloss": "north"
             }
           },
           "jp": {
@@ -1283,11 +1369,18 @@
             "everyday": {
               "kind": "H",
               "text": "匙 さじ / スプーン"
+            },
+            "appearsIn": {
+              "char": "化",
+              "reading": "カ",
+              "gloss": "change"
             }
           },
           "kx": 21,
           "cnAudioKey": "bi3",
+          "cnExAudioKey": "bei3",
           "jpAudioKey": "hi",
+          "jpExAudioKey": "ka",
           "referents": [
             {
               "label": "spoon; dagger",
@@ -1339,19 +1432,32 @@
             "everyday": {
               "kind": "M",
               "text": "三框"
+            },
+            "appearsIn": {
+              "char": "匠",
+              "reading": "jiàng",
+              "gloss": "craftsman"
             }
           },
           "jp": {
             "name": "匚",
-            "reading": "",
+            "reading": "はこがまえ",
             "gloss": "box",
             "everyday": {
               "kind": "M",
               "text": "はこがまえ"
+            },
+            "appearsIn": {
+              "char": "匠",
+              "reading": "ショウ",
+              "gloss": "artisan"
             }
           },
           "kx": 22,
           "cnAudioKey": "fang1",
+          "cnExAudioKey": "jiang4",
+          "jpAudioKey": "hakogamae",
+          "jpExAudioKey": "shou",
           "referents": [
             {
               "label": "box",
@@ -1377,19 +1483,32 @@
             "extra": "康熙部首 23",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "匹",
+              "reading": "pǐ",
+              "gloss": "bolt of cloth"
             }
           },
           "jp": {
             "name": "匸",
-            "reading": "",
+            "reading": "かくしがまえ",
             "gloss": "hiding enclosure",
             "everyday": {
               "kind": "M",
               "text": "かくしがまえ"
+            },
+            "appearsIn": {
+              "char": "区",
+              "reading": "ク",
+              "gloss": "ward"
             }
           },
           "kx": 23,
           "cnAudioKey": "xi4",
+          "cnExAudioKey": "pi3",
+          "jpAudioKey": "kakushigamae",
+          "jpExAudioKey": "ku",
           "referents": [
             {
               "label": "hiding enclosure",
@@ -1468,20 +1587,33 @@
               "kind": "C",
               "text": "占卜 zhānbǔ；卜 = 蔔：萝卜 luóbo",
               "merged": true
+            },
+            "appearsIn": {
+              "char": "卧",
+              "reading": "wò",
+              "gloss": "lie down"
             }
           },
           "jp": {
             "name": "卜",
-            "reading": "",
+            "reading": "ボク",
             "gloss": "divination",
             "everyday": {
               "kind": "C",
               "text": "占い うらない"
+            },
+            "appearsIn": {
+              "char": "占",
+              "reading": "セン",
+              "gloss": "divining"
             }
           },
           "kx": 25,
           "kxNote": "the simplified 卜 also stands for 蔔 (萝卜 luóbo, radish)",
           "cnAudioKey": "bu3",
+          "cnExAudioKey": "wo4",
+          "jpAudioKey": "boku",
+          "jpExAudioKey": "sen",
           "referents": [
             {
               "label": "divination",
@@ -1508,19 +1640,32 @@
             "everyday": {
               "kind": "M",
               "text": "单耳刀"
+            },
+            "appearsIn": {
+              "char": "危",
+              "reading": "wēi",
+              "gloss": "dangerous"
             }
           },
           "jp": {
             "name": "卩",
-            "reading": "",
+            "reading": "ふしづくり",
             "gloss": "seal",
             "everyday": {
               "kind": "M",
               "text": "ふしづくり"
+            },
+            "appearsIn": {
+              "char": "危",
+              "reading": "キ",
+              "gloss": "dangerous"
             }
           },
           "kx": 26,
           "cnAudioKey": "jie2",
+          "cnExAudioKey": "wei1",
+          "jpAudioKey": "fushizukuri",
+          "jpExAudioKey": "ki",
           "referents": [
             {
               "label": "seal",
@@ -1582,7 +1727,7 @@
           },
           "jp": {
             "name": "がんだれ",
-            "reading": "",
+            "reading": "がんだれ",
             "gloss": "cliff radical",
             "extra": "部首「がんだれ」· 崖・屋根の形",
             "appearsIn": {
@@ -1598,6 +1743,7 @@
           "kx": 27,
           "cnAudioKey": "han4",
           "cnExAudioKey": "yuan2",
+          "jpAudioKey": "gandare",
           "jpExAudioKey": "gen",
           "referents": [
             {
@@ -1755,19 +1901,32 @@
             "everyday": {
               "kind": "M",
               "text": "私 sī"
+            },
+            "appearsIn": {
+              "char": "去",
+              "reading": "qù",
+              "gloss": "go away"
             }
           },
           "jp": {
             "name": "厶",
-            "reading": "",
+            "reading": "シ",
             "gloss": "private",
             "everyday": {
               "kind": "M",
               "text": "私 わたし"
+            },
+            "appearsIn": {
+              "char": "去",
+              "reading": "キョ",
+              "gloss": "gone"
             }
           },
           "kx": 28,
-          "cnAudioKey": "si1"
+          "cnAudioKey": "si1",
+          "cnExAudioKey": "qu4",
+          "jpAudioKey": "shi",
+          "jpExAudioKey": "kyo"
         },
         {
           "glyph": "又",
@@ -1782,6 +1941,11 @@
             "everyday": {
               "kind": "W",
               "text": "又 yòu（再）"
+            },
+            "appearsIn": {
+              "char": "友",
+              "reading": "yǒu",
+              "gloss": "friend"
             }
           },
           "jp": {
@@ -1792,12 +1956,19 @@
             "everyday": {
               "kind": "W",
               "text": "又 また"
+            },
+            "appearsIn": {
+              "char": "取",
+              "reading": "シュ",
+              "gloss": "take"
             }
           },
           "kx": 29,
           "kxNote": "originally a right hand",
           "cnAudioKey": "you4",
+          "cnExAudioKey": "you3",
           "jpAudioKey": "mata",
+          "jpExAudioKey": "shu",
           "referents": [
             {
               "label": "again; also; anyway",
@@ -1923,20 +2094,33 @@
             "everyday": {
               "kind": "M",
               "text": "方框"
+            },
+            "appearsIn": {
+              "char": "四",
+              "reading": "sì",
+              "gloss": "four"
             }
           },
           "jp": {
             "name": "囗",
-            "reading": "",
+            "reading": "くにがまえ",
             "gloss": "enclosure",
             "everyday": {
               "kind": "M",
               "text": "くにがまえ"
+            },
+            "appearsIn": {
+              "char": "国",
+              "reading": "コク",
+              "gloss": "country"
             }
           },
           "kx": 31,
           "kxNote": "≠ 口",
           "cnAudioKey": "wei2",
+          "cnExAudioKey": "si4",
+          "jpAudioKey": "kunigamae",
+          "jpExAudioKey": "koku",
           "referents": [
             {
               "label": "enclosure",
@@ -2066,19 +2250,32 @@
             "everyday": {
               "kind": "C",
               "text": "士兵，博士，护士"
+            },
+            "appearsIn": {
+              "char": "声",
+              "reading": "shēng",
+              "gloss": "sound"
             }
           },
           "jp": {
             "name": "士",
-            "reading": "",
+            "reading": "シ",
             "gloss": "scholar",
             "everyday": {
               "kind": "C",
               "text": "〜士 (弁護士)"
+            },
+            "appearsIn": {
+              "char": "声",
+              "reading": "こえ",
+              "gloss": "voice"
             }
           },
           "kx": 33,
           "cnAudioKey": "shi4",
+          "cnExAudioKey": "sheng1",
+          "jpAudioKey": "shi",
+          "jpExAudioKey": "koe",
           "referents": [
             {
               "label": "scholar",
@@ -2154,20 +2351,33 @@
             "extra": "康熙部首 34 · 说文「从后至也」· 旧译常作 go，与动词「去」同名，故此处取「follow behind」以别之 · 另与部首 35「夊」(suī, go slowly) 形近易混",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "处",
+              "reading": "chù",
+              "gloss": "place"
             }
           },
           "jp": {
             "name": "夂",
-            "reading": "",
+            "reading": "ふゆがしら",
             "gloss": "follow behind",
             "extra": "康熙部首 34「ちにょう」· 後ろから来る意 · 部首 35「夊」(go slowly) と形が紛らわしい",
             "everyday": {
               "kind": "M",
               "text": "ふゆがしら"
+            },
+            "appearsIn": {
+              "char": "変",
+              "reading": "ヘン",
+              "gloss": "unusual"
             }
           },
           "kx": 34,
           "cnAudioKey": "zhi3",
+          "cnExAudioKey": "chu4",
+          "jpAudioKey": "fuyugashira",
+          "jpExAudioKey": "hen",
           "referents": [
             {
               "label": "follow behind",
@@ -2213,19 +2423,32 @@
             "extra": "康熙部首 35",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "夏",
+              "reading": "xià",
+              "gloss": "summer"
             }
           },
           "jp": {
             "name": "夊",
-            "reading": "",
+            "reading": "すいにょう",
             "gloss": "go slowly",
             "everyday": {
               "kind": "M",
               "text": "すいにょう"
+            },
+            "appearsIn": {
+              "char": "夏",
+              "reading": "カ",
+              "gloss": "summer"
             }
           },
           "kx": 35,
-          "cnAudioKey": "sui1"
+          "cnAudioKey": "sui1",
+          "cnExAudioKey": "xia4",
+          "jpAudioKey": "suinyou",
+          "jpExAudioKey": "ka"
         },
         {
           "glyph": "夕",
@@ -2631,7 +2854,7 @@
           },
           "jp": {
             "name": "うかんむり",
-            "reading": "",
+            "reading": "うかんむり",
             "gloss": "roof radical",
             "extra": "部首「うかんむり」· 屋根の形",
             "appearsIn": {
@@ -2647,6 +2870,7 @@
           "kx": 40,
           "cnAudioKey": "mian2",
           "cnExAudioKey": "jia1",
+          "jpAudioKey": "ukanmuri",
           "jpExAudioKey": "ie",
           "referents": [
             {
@@ -2729,6 +2953,11 @@
             "everyday": {
               "kind": "C",
               "text": "尺寸 chǐcun；英寸"
+            },
+            "appearsIn": {
+              "char": "对",
+              "reading": "duì",
+              "gloss": "correct"
             }
           },
           "jp": {
@@ -2739,11 +2968,18 @@
             "everyday": {
               "kind": "H",
               "text": "寸 すん（昔の長さ）"
+            },
+            "appearsIn": {
+              "char": "将",
+              "reading": "ショウ",
+              "gloss": "leader"
             }
           },
           "kx": 41,
           "cnAudioKey": "cun4",
+          "cnExAudioKey": "dui4",
           "jpAudioKey": "sun",
+          "jpExAudioKey": "shou",
           "referents": [
             {
               "label": "inch",
@@ -2872,19 +3108,32 @@
             "extra": "康熙部首 43",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "就",
+              "reading": "jiù",
+              "gloss": "just"
             }
           },
           "jp": {
             "name": "尢",
-            "reading": "",
+            "reading": "だいのまげあし",
             "gloss": "lame",
             "everyday": {
               "kind": "M",
               "text": "だいのまげあし"
+            },
+            "appearsIn": {
+              "char": "就",
+              "reading": "シュウ",
+              "gloss": "concerning"
             }
           },
           "kx": 43,
           "cnAudioKey": "wang1",
+          "cnExAudioKey": "jiu4",
+          "jpAudioKey": "dainomageashi",
+          "jpExAudioKey": "shuu",
           "referents": [
             {
               "label": "lame",
@@ -2940,7 +3189,7 @@
           },
           "jp": {
             "name": "尸",
-            "reading": "",
+            "reading": "しかばね",
             "gloss": "flag shape (radical)",
             "extra": "部首「尸」· 「屍」の偏旁",
             "appearsIn": {
@@ -2957,6 +3206,7 @@
           "kxNote": "in characters it is mostly a \"body/roof\" shape: 屋, 局",
           "cnAudioKey": "shi1",
           "cnExAudioKey": "wu1",
+          "jpAudioKey": "shikabane",
           "jpExAudioKey": "ya",
           "referents": [
             {
@@ -3018,15 +3268,22 @@
           },
           "jp": {
             "name": "屮",
-            "reading": "",
+            "reading": "テツ",
             "gloss": "sprout",
             "everyday": {
               "kind": "H",
               "text": "芽 め"
+            },
+            "appearsIn": {
+              "char": "屯",
+              "reading": "トン",
+              "gloss": "barracks"
             }
           },
           "kx": 45,
           "cnAudioKey": "che4",
+          "jpAudioKey": "tetsu",
+          "jpExAudioKey": "ton",
           "referents": [
             {
               "label": "sprout",
@@ -3420,19 +3677,32 @@
             "everyday": {
               "kind": "C",
               "text": "毛巾 máojīn，围巾 wéijīn"
+            },
+            "appearsIn": {
+              "char": "布",
+              "reading": "bù",
+              "gloss": "cotton cloth"
             }
           },
           "jp": {
             "name": "巾",
-            "reading": "",
+            "reading": "キン",
             "gloss": "cloth",
             "everyday": {
               "kind": "C",
               "text": "布 ぬの"
+            },
+            "appearsIn": {
+              "char": "市",
+              "reading": "し",
+              "gloss": "market"
             }
           },
           "kx": 50,
           "cnAudioKey": "jin1",
+          "cnExAudioKey": "bu4",
+          "jpAudioKey": "kin",
+          "jpExAudioKey": "shi",
           "referents": [
             {
               "label": "cloth",
@@ -3490,20 +3760,33 @@
               "kind": "W",
               "text": "干 = 乾（干净）、幹（干活）",
               "merged": true
+            },
+            "appearsIn": {
+              "char": "年",
+              "reading": "nián",
+              "gloss": "year"
             }
           },
           "jp": {
             "name": "干",
-            "reading": "",
+            "reading": "カン",
             "gloss": "dry",
             "everyday": {
               "kind": "C",
               "text": "干す ほす"
+            },
+            "appearsIn": {
+              "char": "年",
+              "reading": "とし",
+              "gloss": "year"
             }
           },
           "kx": 51,
           "kxNote": "originally a shield",
           "cnAudioKey": "gan1",
+          "cnExAudioKey": "nian2",
+          "jpAudioKey": "kan",
+          "jpExAudioKey": "toshi",
           "referents": [
             {
               "label": "dry",
@@ -3560,19 +3843,32 @@
             "everyday": {
               "kind": "W",
               "text": "幺 yāo（报数时的「一」）"
+            },
+            "appearsIn": {
+              "char": "乡",
+              "reading": "xiāng",
+              "gloss": "country"
             }
           },
           "jp": {
             "name": "幺",
-            "reading": "",
+            "reading": "いとがしら",
             "gloss": "short thread",
             "everyday": {
               "kind": "M",
               "text": "いとがしら"
+            },
+            "appearsIn": {
+              "char": "幼",
+              "reading": "ヨウ",
+              "gloss": "infancy"
             }
           },
           "kx": 52,
           "cnAudioKey": "yao1",
+          "cnExAudioKey": "xiang1",
+          "jpAudioKey": "itogashira",
+          "jpExAudioKey": "you",
           "referents": [
             {
               "label": "short thread",
@@ -3584,7 +3880,7 @@
                 },
                 {
                   "src": "../shared/referents/short-thread-02.webp",
-                  "credit": "The Portable Antiquities Scheme/ The Trustees of the British Museum",
+                  "credit": "The Portable Antiquities Scheme / The Trustees of the British Museum",
                   "license": "CC BY-SA 2.0"
                 },
                 {
@@ -3630,20 +3926,33 @@
               "kind": "M",
               "text": "广 = 廣：广告，广州",
               "merged": true
+            },
+            "appearsIn": {
+              "char": "应",
+              "reading": "yīng",
+              "gloss": "should"
             }
           },
           "jp": {
             "name": "广",
-            "reading": "",
+            "reading": "まだれ",
             "gloss": "shelter",
             "everyday": {
               "kind": "M",
               "form": "広",
               "text": "まだれ"
+            },
+            "appearsIn": {
+              "char": "度",
+              "reading": "ド",
+              "gloss": "degrees"
             }
           },
           "kx": 53,
           "cnAudioKey": "guang3",
+          "cnExAudioKey": "ying1",
+          "jpAudioKey": "madare",
+          "jpExAudioKey": "do",
           "referents": [
             {
               "label": "shelter",
@@ -3685,19 +3994,32 @@
             "everyday": {
               "kind": "M",
               "text": "建之旁"
+            },
+            "appearsIn": {
+              "char": "建",
+              "reading": "jiàn",
+              "gloss": "build"
             }
           },
           "jp": {
             "name": "廴",
-            "reading": "",
+            "reading": "えんにょう",
             "gloss": "stride",
             "everyday": {
               "kind": "M",
               "text": "えんにょう"
+            },
+            "appearsIn": {
+              "char": "建",
+              "reading": "ケン",
+              "gloss": "build"
             }
           },
           "kx": 54,
           "cnAudioKey": "yin3",
+          "cnExAudioKey": "jian4",
+          "jpAudioKey": "ennyou",
+          "jpExAudioKey": "ken",
           "referents": [
             {
               "label": "stride",
@@ -3728,26 +4050,39 @@
             "extra": "康熙部首 55",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "开",
+              "reading": "kāi",
+              "gloss": "open"
             }
           },
           "jp": {
             "name": "廾",
-            "reading": "",
+            "reading": "にじゅうあし",
             "gloss": "two hands",
             "everyday": {
               "kind": "M",
               "text": "にじゅうあし"
+            },
+            "appearsIn": {
+              "char": "弁",
+              "reading": "ベン",
+              "gloss": "valve"
             }
           },
           "kx": 55,
           "cnAudioKey": "gong3",
+          "cnExAudioKey": "kai1",
+          "jpAudioKey": "nijuuashi",
+          "jpExAudioKey": "ben",
           "referents": [
             {
               "label": "two hands",
               "images": [
                 {
                   "src": "../shared/referents/two-hands-01.webp",
-                  "credit": "https://www.metmuseum.org/art/collection/search/271614",
+                  "credit": "The Metropolitan Museum of Art",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -3785,16 +4120,23 @@
           },
           "jp": {
             "name": "しきがまえ",
-            "reading": "",
+            "reading": "しきがまえ",
             "gloss": "shoot",
             "extra": "部首「しきがまえ」· 式/代 に見える",
             "everyday": {
               "kind": "M",
               "text": "しきがまえ"
+            },
+            "appearsIn": {
+              "char": "式",
+              "reading": "シキ",
+              "gloss": "style"
             }
           },
           "kx": 56,
           "cnAudioKey": "yi4",
+          "jpAudioKey": "shikigamae",
+          "jpExAudioKey": "shiki",
           "referents": [
             {
               "label": "shoot",
@@ -3888,19 +4230,32 @@
             "extra": "康熙部首 58",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "当",
+              "reading": "dāng",
+              "gloss": "bear"
             }
           },
           "jp": {
             "name": "彐",
-            "reading": "",
+            "reading": "けいがしら",
             "gloss": "snout",
             "everyday": {
               "kind": "M",
               "text": "けいがしら"
+            },
+            "appearsIn": {
+              "char": "当",
+              "reading": "トウ",
+              "gloss": "hit"
             }
           },
           "kx": 58,
           "cnAudioKey": "ji4",
+          "cnExAudioKey": "dang1",
+          "jpAudioKey": "keigashira",
+          "jpExAudioKey": "tou",
           "referents": [
             {
               "label": "snout",
@@ -3937,20 +4292,33 @@
             "everyday": {
               "kind": "M",
               "text": "三撇"
+            },
+            "appearsIn": {
+              "char": "形",
+              "reading": "xíng",
+              "gloss": "form"
             }
           },
           "jp": {
             "name": "彡",
-            "reading": "",
+            "reading": "さんづくり",
             "gloss": "bristle; hair",
             "extra": "漢字部首「さんづくり」",
             "everyday": {
               "kind": "M",
               "text": "さんづくり"
+            },
+            "appearsIn": {
+              "char": "形",
+              "reading": "ケイ",
+              "gloss": "shape"
             }
           },
           "kx": 59,
           "cnAudioKey": "shan1",
+          "cnExAudioKey": "xing2",
+          "jpAudioKey": "sanzukuri",
+          "jpExAudioKey": "kei",
           "referents": [
             {
               "label": "bristle",
@@ -4032,20 +4400,33 @@
             "everyday": {
               "kind": "M",
               "text": "双人旁"
+            },
+            "appearsIn": {
+              "char": "很",
+              "reading": "hěn",
+              "gloss": "very"
             }
           },
           "jp": {
             "name": "彳",
-            "reading": "",
+            "reading": "ぎょうにんべん",
             "gloss": "step",
             "everyday": {
               "kind": "M",
               "text": "ぎょうにんべん"
+            },
+            "appearsIn": {
+              "char": "得",
+              "reading": "トク",
+              "gloss": "gain"
             }
           },
           "kx": 60,
           "kxNote": "a form of 行",
           "cnAudioKey": "chi4",
+          "cnExAudioKey": "hen3",
+          "jpAudioKey": "gyouninben",
+          "jpExAudioKey": "toku",
           "referents": [
             {
               "label": "step",
@@ -4088,6 +4469,11 @@
             "everyday": {
               "kind": "W",
               "text": "心 xīn"
+            },
+            "appearsIn": {
+              "char": "忙",
+              "reading": "máng",
+              "gloss": "busy"
             }
           },
           "jp": {
@@ -4097,12 +4483,19 @@
             "everyday": {
               "kind": "W",
               "text": "心 こころ"
+            },
+            "appearsIn": {
+              "char": "感",
+              "reading": "カン",
+              "gloss": "emotion"
             }
           },
           "kx": 61,
           "kxNote": "as a part: 忄 ⺗",
           "cnAudioKey": "xin1",
+          "cnExAudioKey": "mang2",
           "jpAudioKey": "kokoro",
+          "jpExAudioKey": "kan",
           "referents": [
             {
               "label": "heart; centre; mind, intention",
@@ -4159,19 +4552,32 @@
             "everyday": {
               "kind": "H",
               "text": "干戈"
+            },
+            "appearsIn": {
+              "char": "我",
+              "reading": "wǒ",
+              "gloss": "our"
             }
           },
           "jp": {
             "name": "戈",
-            "reading": "",
+            "reading": "カ",
             "gloss": "halberd",
             "everyday": {
               "kind": "H",
               "text": "戈 ほこ"
+            },
+            "appearsIn": {
+              "char": "成",
+              "reading": "セイ",
+              "gloss": "turn into"
             }
           },
           "kx": 62,
           "cnAudioKey": "ge1",
+          "cnExAudioKey": "wo3",
+          "jpAudioKey": "ka",
+          "jpExAudioKey": "sei",
           "referents": [
             {
               "label": "halberd",
@@ -4219,6 +4625,11 @@
               "kind": "C",
               "form": "户",
               "text": "门 mén；窗户，户口"
+            },
+            "appearsIn": {
+              "char": "房",
+              "reading": "fáng",
+              "gloss": "house"
             }
           },
           "jp": {
@@ -4230,6 +4641,11 @@
               "kind": "W",
               "form": "戸",
               "text": "戸 と"
+            },
+            "appearsIn": {
+              "char": "所",
+              "reading": "ショ",
+              "gloss": "place"
             }
           },
           "script": {
@@ -4242,7 +4658,9 @@
           },
           "kx": 63,
           "cnAudioKey": "hu4",
+          "cnExAudioKey": "fang2",
           "jpAudioKey": "to",
+          "jpExAudioKey": "sho",
           "referents": [
             {
               "label": "door; household",
@@ -4395,20 +4813,33 @@
             "everyday": {
               "kind": "M",
               "text": "反文"
+            },
+            "appearsIn": {
+              "char": "教",
+              "reading": "jiào",
+              "gloss": "teach"
             }
           },
           "jp": {
             "name": "攴",
-            "reading": "",
+            "reading": "ぼくづくり",
             "gloss": "tap",
             "everyday": {
               "kind": "M",
               "text": "ぼくづくり"
+            },
+            "appearsIn": {
+              "char": "政",
+              "reading": "セイ",
+              "gloss": "politics"
             }
           },
           "kx": 66,
           "kxNote": "as a part: 攵",
           "cnAudioKey": "pu1",
+          "cnExAudioKey": "jiao4",
+          "jpAudioKey": "bokuzukuri",
+          "jpExAudioKey": "sei",
           "referents": [
             {
               "label": "tap",
@@ -4440,6 +4871,11 @@
             "everyday": {
               "kind": "C",
               "text": "中文，文字"
+            },
+            "appearsIn": {
+              "char": "斑",
+              "reading": "bān",
+              "gloss": "mottled"
             }
           },
           "jp": {
@@ -4450,11 +4886,18 @@
             "everyday": {
               "kind": "W",
               "text": "文 ぶん"
+            },
+            "appearsIn": {
+              "char": "斎",
+              "reading": "サイ",
+              "gloss": "purification"
             }
           },
           "kx": 67,
           "cnAudioKey": "wen2",
+          "cnExAudioKey": "ban1",
           "jpAudioKey": "bun",
+          "jpExAudioKey": "sai",
           "referents": [
             {
               "label": "writing; script; language",
@@ -4492,20 +4935,33 @@
               "kind": "W",
               "text": "斗 dǒu；北斗；斗 = 鬥：战斗",
               "merged": true
+            },
+            "appearsIn": {
+              "char": "料",
+              "reading": "liào",
+              "gloss": "consider"
             }
           },
           "jp": {
             "name": "斗",
-            "reading": "",
+            "reading": "ト",
             "gloss": "dipper",
             "everyday": {
               "kind": "H",
               "text": "北斗七星"
+            },
+            "appearsIn": {
+              "char": "料",
+              "reading": "リョウ",
+              "gloss": "fee"
             }
           },
           "kx": 68,
           "kxNote": "the simplified 斗 also stands for 鬥 \"fight\" (#191)",
           "cnAudioKey": "dou3",
+          "cnExAudioKey": "liao4",
+          "jpAudioKey": "to",
+          "jpExAudioKey": "ryou",
           "referents": [
             {
               "label": "dipper",
@@ -4537,6 +4993,11 @@
             "everyday": {
               "kind": "W",
               "text": "斤 jīn（半公斤）；斧头 fǔtou"
+            },
+            "appearsIn": {
+              "char": "新",
+              "reading": "xīn",
+              "gloss": "new"
             }
           },
           "jp": {
@@ -4547,12 +5008,19 @@
             "everyday": {
               "kind": "W",
               "text": "斤 きん（食パン一斤）"
+            },
+            "appearsIn": {
+              "char": "新",
+              "reading": "シン",
+              "gloss": "new"
             }
           },
           "kx": 69,
           "kxNote": "the meaning has shifted",
           "cnAudioKey": "jin1",
+          "cnExAudioKey": "xin1",
           "jpAudioKey": "kin",
+          "jpExAudioKey": "shin",
           "referents": [
             {
               "label": "axe",
@@ -4594,6 +5062,11 @@
             "everyday": {
               "kind": "W",
               "text": "方 fāng；正方形，地方"
+            },
+            "appearsIn": {
+              "char": "旁",
+              "reading": "páng",
+              "gloss": "side"
             }
           },
           "jp": {
@@ -4603,11 +5076,18 @@
             "everyday": {
               "kind": "W",
               "text": "方 ほう / かた"
+            },
+            "appearsIn": {
+              "char": "施",
+              "reading": "シ",
+              "gloss": "give"
             }
           },
           "kx": 70,
           "cnAudioKey": "fang1",
+          "cnExAudioKey": "pang2",
           "jpAudioKey": "hou",
+          "jpExAudioKey": "shi",
           "referents": [
             {
               "label": "square",
@@ -4644,20 +5124,33 @@
             "everyday": {
               "kind": "W",
               "text": "无 wú = 無：无聊"
+            },
+            "appearsIn": {
+              "char": "既",
+              "reading": "jì",
+              "gloss": "already"
             }
           },
           "jp": {
             "name": "无",
-            "reading": "",
+            "reading": "ブ",
             "gloss": "not",
             "everyday": {
               "kind": "C",
               "form": "無",
               "text": "無 む"
+            },
+            "appearsIn": {
+              "char": "既",
+              "reading": "キ",
+              "gloss": "previously"
             }
           },
           "kx": 71,
           "cnAudioKey": "wu2",
+          "cnExAudioKey": "ji4",
+          "jpAudioKey": "bu",
+          "jpExAudioKey": "ki",
           "referents": [
             {
               "label": "not",
@@ -4787,20 +5280,33 @@
             "everyday": {
               "kind": "H",
               "text": "说 shuō；子曰"
+            },
+            "appearsIn": {
+              "char": "更",
+              "reading": "gèng",
+              "gloss": "more"
             }
           },
           "jp": {
             "name": "曰",
-            "reading": "",
+            "reading": "エツ",
             "gloss": "say",
             "everyday": {
               "kind": "H",
               "text": "曰く いわく"
+            },
+            "appearsIn": {
+              "char": "最",
+              "reading": "サイ",
+              "gloss": "utmost"
             }
           },
           "kx": 73,
           "kxNote": "≠ 日",
           "cnAudioKey": "yue1",
+          "cnExAudioKey": "geng4",
+          "jpAudioKey": "etsu",
+          "jpExAudioKey": "sai",
           "referents": [
             {
               "label": "say",
@@ -5079,19 +5585,32 @@
             "everyday": {
               "kind": "W",
               "text": "欠 qiàn（欠钱）；打哈欠"
+            },
+            "appearsIn": {
+              "char": "次",
+              "reading": "cì",
+              "gloss": "order"
             }
           },
           "jp": {
             "name": "欠",
-            "reading": "",
+            "reading": "ケツ",
             "gloss": "yawn",
             "everyday": {
               "kind": "C",
               "text": "欠ける かける"
+            },
+            "appearsIn": {
+              "char": "次",
+              "reading": "ジ",
+              "gloss": "next"
             }
           },
           "kx": 76,
           "cnAudioKey": "qian4",
+          "cnExAudioKey": "ci4",
+          "jpAudioKey": "ketsu",
+          "jpExAudioKey": "ji",
           "referents": [
             {
               "label": "yawn",
@@ -5216,19 +5735,32 @@
             "everyday": {
               "kind": "C",
               "text": "好歹，歹徒"
+            },
+            "appearsIn": {
+              "char": "死",
+              "reading": "sǐ",
+              "gloss": "die"
             }
           },
           "jp": {
             "name": "歹",
-            "reading": "",
+            "reading": "がつへん",
             "gloss": "death",
             "everyday": {
               "kind": "M",
               "text": "がつへん"
+            },
+            "appearsIn": {
+              "char": "死",
+              "reading": "シ",
+              "gloss": "death"
             }
           },
           "kx": 78,
           "cnAudioKey": "dai3",
+          "cnExAudioKey": "si3",
+          "jpAudioKey": "gatsuhen",
+          "jpExAudioKey": "shi",
           "referents": [
             {
               "label": "death",
@@ -5269,19 +5801,32 @@
             "extra": "康熙部首 79",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "段",
+              "reading": "duàn",
+              "gloss": "section"
             }
           },
           "jp": {
             "name": "殳",
-            "reading": "",
+            "reading": "るまた",
             "gloss": "weapon",
             "everyday": {
               "kind": "M",
               "text": "るまた"
+            },
+            "appearsIn": {
+              "char": "段",
+              "reading": "ダン",
+              "gloss": "grade"
             }
           },
           "kx": 79,
           "cnAudioKey": "shu1",
+          "cnExAudioKey": "duan4",
+          "jpAudioKey": "rumata",
+          "jpExAudioKey": "dan",
           "referents": [
             {
               "label": "weapon",
@@ -5293,7 +5838,7 @@
                 },
                 {
                   "src": "../shared/referents/weapon-02.webp",
-                  "credit": "This file has been provided by York Museums Trust as part of a GLAMwiki partnership. This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+                  "credit": "York Museums Trust",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -5323,20 +5868,33 @@
             "everyday": {
               "kind": "H",
               "text": "别 bié / 不要"
+            },
+            "appearsIn": {
+              "char": "母",
+              "reading": "mǔ",
+              "gloss": "mother"
             }
           },
           "jp": {
             "name": "毋",
-            "reading": "",
+            "reading": "ブ",
             "gloss": "do not",
             "everyday": {
               "kind": "H",
               "text": "〜するな"
+            },
+            "appearsIn": {
+              "char": "毎",
+              "reading": "マイ",
+              "gloss": "every"
             }
           },
           "kx": 80,
           "kxNote": "≠ 母",
           "cnAudioKey": "wu2",
+          "cnExAudioKey": "mu3",
+          "jpAudioKey": "bu",
+          "jpExAudioKey": "mai",
           "referents": [
             {
               "label": "do not",
@@ -5373,11 +5931,16 @@
             "everyday": {
               "kind": "W",
               "text": "比 bǐ (A比B大)"
+            },
+            "appearsIn": {
+              "char": "毕",
+              "reading": "bì",
+              "gloss": "end"
             }
           },
           "jp": {
             "name": "比",
-            "reading": "",
+            "reading": "ヒ",
             "gloss": "compare",
             "everyday": {
               "kind": "C",
@@ -5386,6 +5949,8 @@
           },
           "kx": 81,
           "cnAudioKey": "bi3",
+          "cnExAudioKey": "bi4",
+          "jpAudioKey": "hi",
           "referents": [
             {
               "label": "compare",
@@ -5417,6 +5982,11 @@
             "everyday": {
               "kind": "W",
               "text": "毛 máo；一毛钱"
+            },
+            "appearsIn": {
+              "char": "毫",
+              "reading": "háo",
+              "gloss": "fine hair"
             }
           },
           "jp": {
@@ -5430,6 +6000,7 @@
           },
           "kx": 82,
           "cnAudioKey": "mao2",
+          "cnExAudioKey": "hao2",
           "jpAudioKey": "ke",
           "referents": [
             {
@@ -5477,19 +6048,32 @@
             "everyday": {
               "kind": "C",
               "text": "姓氏"
+            },
+            "appearsIn": {
+              "char": "民",
+              "reading": "mín",
+              "gloss": "people"
             }
           },
           "jp": {
             "name": "氏",
-            "reading": "",
+            "reading": "シ",
             "gloss": "clan",
             "everyday": {
               "kind": "C",
               "text": "〜氏 し（山田氏）"
+            },
+            "appearsIn": {
+              "char": "民",
+              "reading": "ミン",
+              "gloss": "people"
             }
           },
           "kx": 83,
           "cnAudioKey": "shi4",
+          "cnExAudioKey": "min2",
+          "jpAudioKey": "shi",
+          "jpExAudioKey": "min",
           "referents": [
             {
               "label": "clan",
@@ -5526,11 +6110,16 @@
             "everyday": {
               "kind": "W",
               "text": "气 qì = 氣：生气，空气"
+            },
+            "appearsIn": {
+              "char": "氛",
+              "reading": "fēn",
+              "gloss": "gas"
             }
           },
           "jp": {
             "name": "气",
-            "reading": "",
+            "reading": "キ",
             "gloss": "steam",
             "extra": "部首「きがまえ」· 気/汽 の部首 · 旧字: 氣",
             "everyday": {
@@ -5541,6 +6130,8 @@
           },
           "kx": 84,
           "cnAudioKey": "qi4",
+          "cnExAudioKey": "fen1",
+          "jpAudioKey": "ki",
           "referents": [
             {
               "label": "steam; air, gas; qi (vital energy)",
@@ -5750,11 +6341,16 @@
             "everyday": {
               "kind": "C",
               "text": "爪子 zhuǎzi"
+            },
+            "appearsIn": {
+              "char": "爬",
+              "reading": "pá",
+              "gloss": "crawl"
             }
           },
           "jp": {
             "name": "爪",
-            "reading": "",
+            "reading": "つめ",
             "gloss": "claw",
             "everyday": {
               "kind": "W",
@@ -5764,6 +6360,8 @@
           "kx": 87,
           "kxNote": "as a part: 爫",
           "cnAudioKey": "zhao3",
+          "cnExAudioKey": "pa2",
+          "jpAudioKey": "tsume",
           "referents": [
             {
               "label": "claw",
@@ -5898,19 +6496,32 @@
             "everyday": {
               "kind": "H",
               "text": "八卦 bāguà"
+            },
+            "appearsIn": {
+              "char": "爽",
+              "reading": "shuǎng",
+              "gloss": "happy"
             }
           },
           "jp": {
             "name": "爻",
-            "reading": "",
+            "reading": "コウ",
             "gloss": "trigram lines",
             "everyday": {
               "kind": "H",
               "text": "八卦 はっけ"
+            },
+            "appearsIn": {
+              "char": "爽",
+              "reading": "ソウ",
+              "gloss": "refreshing"
             }
           },
           "kx": 89,
           "cnAudioKey": "yao2",
+          "cnExAudioKey": "shuang3",
+          "jpAudioKey": "kou",
+          "jpExAudioKey": "sou",
           "referents": [
             {
               "label": "trigram lines",
@@ -5960,7 +6571,7 @@
           },
           "jp": {
             "name": "爿",
-            "reading": "",
+            "reading": "しょうへん",
             "gloss": "split wood",
             "everyday": {
               "kind": "M",
@@ -5970,6 +6581,7 @@
           "kx": 90,
           "kxNote": "the simplified part is 丬",
           "cnAudioKey": "qiang2",
+          "jpAudioKey": "shouhen",
           "referents": [
             {
               "label": "split wood",
@@ -6026,19 +6638,32 @@
             "everyday": {
               "kind": "W",
               "text": "片 piàn；一片面包"
+            },
+            "appearsIn": {
+              "char": "牌",
+              "reading": "pái",
+              "gloss": "signboard"
             }
           },
           "jp": {
             "name": "片",
-            "reading": "",
+            "reading": "ヘン",
             "gloss": "slice",
             "everyday": {
               "kind": "C",
               "text": "片方 かたほう"
+            },
+            "appearsIn": {
+              "char": "版",
+              "reading": "ハン",
+              "gloss": "printing block"
             }
           },
           "kx": 91,
           "cnAudioKey": "pian4",
+          "cnExAudioKey": "pai2",
+          "jpAudioKey": "hen",
+          "jpExAudioKey": "han",
           "referents": [
             {
               "label": "slice",
@@ -6114,7 +6739,7 @@
           },
           "jp": {
             "name": "牙",
-            "reading": "",
+            "reading": "きば",
             "gloss": "fang",
             "everyday": {
               "kind": "W",
@@ -6124,6 +6749,7 @@
           "kx": 92,
           "kxNote": "in CN the everyday \"tooth\"; compare #211",
           "cnAudioKey": "ya2",
+          "jpAudioKey": "kiba",
           "referents": [
             {
               "label": "fang",
@@ -6327,19 +6953,32 @@
             "everyday": {
               "kind": "H",
               "text": "玄学"
+            },
+            "appearsIn": {
+              "char": "率",
+              "reading": "lǜ",
+              "gloss": "to lead"
             }
           },
           "jp": {
             "name": "玄",
-            "reading": "",
+            "reading": "ゲン",
             "gloss": "profound",
             "everyday": {
               "kind": "C",
               "text": "玄関 げんかん"
+            },
+            "appearsIn": {
+              "char": "率",
+              "reading": "ソツ",
+              "gloss": "ratio"
             }
           },
           "kx": 95,
           "cnAudioKey": "xuan2",
+          "cnExAudioKey": "lv4",
+          "jpAudioKey": "gen",
+          "jpExAudioKey": "sotsu",
           "referents": [
             {
               "label": "profound",
@@ -6381,6 +7020,11 @@
             "everyday": {
               "kind": "W",
               "text": "玉 yù；玉石"
+            },
+            "appearsIn": {
+              "char": "现",
+              "reading": "xiàn",
+              "gloss": "appear"
             }
           },
           "jp": {
@@ -6391,12 +7035,19 @@
             "everyday": {
               "kind": "W",
               "text": "玉 たま；玉ねぎ"
+            },
+            "appearsIn": {
+              "char": "王",
+              "reading": "おう",
+              "gloss": "king"
             }
           },
           "kx": 96,
           "kxNote": "as a part: 王",
           "cnAudioKey": "yu4",
+          "cnExAudioKey": "xian4",
           "jpAudioKey": "gyoku",
+          "jpExAudioKey": "ou",
           "referents": [
             {
               "label": "jade",
@@ -6443,11 +7094,16 @@
             "everyday": {
               "kind": "W",
               "text": "西瓜，黄瓜"
+            },
+            "appearsIn": {
+              "char": "瓣",
+              "reading": "bàn",
+              "gloss": "petal"
             }
           },
           "jp": {
             "name": "瓜",
-            "reading": "",
+            "reading": "カ",
             "gloss": "melon",
             "everyday": {
               "kind": "C",
@@ -6456,6 +7112,8 @@
           },
           "kx": 97,
           "cnAudioKey": "gua1",
+          "cnExAudioKey": "ban4",
+          "jpAudioKey": "ka",
           "referents": [
             {
               "label": "melon",
@@ -6507,19 +7165,32 @@
             "everyday": {
               "kind": "W",
               "text": "瓦 wǎ；瓦片"
+            },
+            "appearsIn": {
+              "char": "瓶",
+              "reading": "píng",
+              "gloss": "jug"
             }
           },
           "jp": {
             "name": "瓦",
-            "reading": "",
+            "reading": "かわら",
             "gloss": "tile",
             "everyday": {
               "kind": "W",
               "text": "瓦 かわら"
+            },
+            "appearsIn": {
+              "char": "瓶",
+              "reading": "ビン",
+              "gloss": "bottle"
             }
           },
           "kx": 98,
           "cnAudioKey": "wa3",
+          "cnExAudioKey": "ping2",
+          "jpAudioKey": "kawara",
+          "jpExAudioKey": "bin",
           "referents": [
             {
               "label": "tile",
@@ -6571,19 +7242,32 @@
             "everyday": {
               "kind": "C",
               "text": "甜 tián"
+            },
+            "appearsIn": {
+              "char": "甚",
+              "reading": "shèn",
+              "gloss": "great extent"
             }
           },
           "jp": {
             "name": "甘",
-            "reading": "",
+            "reading": "あまい",
             "gloss": "sweet",
             "everyday": {
               "kind": "W",
               "text": "甘い あまい"
+            },
+            "appearsIn": {
+              "char": "甚",
+              "reading": "ジン",
+              "gloss": "tremendously"
             }
           },
           "kx": 99,
           "cnAudioKey": "gan1",
+          "cnExAudioKey": "shen4",
+          "jpAudioKey": "amai",
+          "jpExAudioKey": "jin",
           "referents": [
             {
               "label": "sweet",
@@ -6665,6 +7349,11 @@
             "everyday": {
               "kind": "W",
               "text": "生 shēng；学生"
+            },
+            "appearsIn": {
+              "char": "甥",
+              "reading": "shēng",
+              "gloss": "niece"
             }
           },
           "jp": {
@@ -6675,11 +7364,18 @@
             "everyday": {
               "kind": "C",
               "text": "生きる いきる；生 なま"
+            },
+            "appearsIn": {
+              "char": "産",
+              "reading": "サン",
+              "gloss": "products"
             }
           },
           "kx": 100,
           "cnAudioKey": "sheng1",
+          "cnExAudioKey": "sheng1",
           "jpAudioKey": "sei",
+          "jpExAudioKey": "san",
           "referents": [
             {
               "label": "life",
@@ -6855,19 +7551,32 @@
             "everyday": {
               "kind": "H",
               "text": "匹 pǐ（一匹布）"
+            },
+            "appearsIn": {
+              "char": "疑",
+              "reading": "yí",
+              "gloss": "doubt"
             }
           },
           "jp": {
             "name": "疋",
-            "reading": "",
+            "reading": "ヒキ",
             "gloss": "bolt of cloth",
             "everyday": {
               "kind": "H",
               "text": "匹 ひき"
+            },
+            "appearsIn": {
+              "char": "疑",
+              "reading": "ギ",
+              "gloss": "doubt"
             }
           },
           "kx": 103,
           "cnAudioKey": "pi3",
+          "cnExAudioKey": "yi2",
+          "jpAudioKey": "hiki",
+          "jpExAudioKey": "gi",
           "referents": [
             {
               "label": "bolt of cloth",
@@ -6914,19 +7623,32 @@
             "everyday": {
               "kind": "M",
               "text": "病 bìng"
+            },
+            "appearsIn": {
+              "char": "病",
+              "reading": "bìng",
+              "gloss": "illness"
             }
           },
           "jp": {
             "name": "疒",
-            "reading": "",
+            "reading": "やまいだれ",
             "gloss": "sickness",
             "everyday": {
               "kind": "M",
               "text": "やまいだれ；病気"
+            },
+            "appearsIn": {
+              "char": "病",
+              "reading": "ビョウ",
+              "gloss": "ill"
             }
           },
           "kx": 104,
           "cnAudioKey": "ne4",
+          "cnExAudioKey": "bing4",
+          "jpAudioKey": "yamaidare",
+          "jpExAudioKey": "byou",
           "referents": [
             {
               "label": "sickness",
@@ -6972,19 +7694,32 @@
             "extra": "康熙部首 105",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "登",
+              "reading": "dēng",
+              "gloss": "rise"
             }
           },
           "jp": {
             "name": "癶",
-            "reading": "",
+            "reading": "はつがしら",
             "gloss": "footsteps",
             "everyday": {
               "kind": "M",
               "text": "はつがしら"
+            },
+            "appearsIn": {
+              "char": "発",
+              "reading": "ハツ",
+              "gloss": "departure"
             }
           },
           "kx": 105,
           "cnAudioKey": "bo1",
+          "cnExAudioKey": "deng1",
+          "jpAudioKey": "hatsugashira",
+          "jpExAudioKey": "hatsu",
           "referents": [
             {
               "label": "footsteps",
@@ -7031,6 +7766,11 @@
             "everyday": {
               "kind": "W",
               "text": "白 bái"
+            },
+            "appearsIn": {
+              "char": "百",
+              "reading": "bǎi",
+              "gloss": "one hundred"
             }
           },
           "jp": {
@@ -7041,11 +7781,18 @@
             "everyday": {
               "kind": "W",
               "text": "白 しろ"
+            },
+            "appearsIn": {
+              "char": "百",
+              "reading": "ヒャク",
+              "gloss": "hundred"
             }
           },
           "kx": 106,
           "cnAudioKey": "bai2",
+          "cnExAudioKey": "bai3",
           "jpAudioKey": "shiro",
+          "jpExAudioKey": "hyaku",
           "referents": [
             {
               "label": "white",
@@ -7117,6 +7864,11 @@
             "everyday": {
               "kind": "W",
               "text": "皮 pí"
+            },
+            "appearsIn": {
+              "char": "皱",
+              "reading": "zhòu",
+              "gloss": "wrinkles"
             }
           },
           "jp": {
@@ -7131,6 +7883,7 @@
           },
           "kx": 107,
           "cnAudioKey": "pi2",
+          "cnExAudioKey": "zhou4",
           "jpAudioKey": "kawa",
           "referents": [
             {
@@ -7183,6 +7936,11 @@
             "everyday": {
               "kind": "C",
               "text": "盘子 pánzi / 碟子"
+            },
+            "appearsIn": {
+              "char": "盆",
+              "reading": "pén",
+              "gloss": "basin"
             }
           },
           "jp": {
@@ -7193,11 +7951,18 @@
             "everyday": {
               "kind": "W",
               "text": "皿 さら"
+            },
+            "appearsIn": {
+              "char": "監",
+              "reading": "カン",
+              "gloss": "oversee"
             }
           },
           "kx": 108,
           "cnAudioKey": "min3",
+          "cnExAudioKey": "pen2",
           "jpAudioKey": "sara",
+          "jpExAudioKey": "kan",
           "referents": [
             {
               "label": "dish; vessel",
@@ -7259,6 +8024,11 @@
             "everyday": {
               "kind": "C",
               "text": "眼睛 yǎnjing；目标"
+            },
+            "appearsIn": {
+              "char": "看",
+              "reading": "kàn",
+              "gloss": "look"
             }
           },
           "jp": {
@@ -7269,11 +8039,18 @@
             "everyday": {
               "kind": "W",
               "text": "目 め"
+            },
+            "appearsIn": {
+              "char": "相",
+              "reading": "ソウ",
+              "gloss": "mutual"
             }
           },
           "kx": 109,
           "cnAudioKey": "mu4",
+          "cnExAudioKey": "kan4",
           "jpAudioKey": "me",
+          "jpExAudioKey": "sou",
           "referents": [
             {
               "label": "eye",
@@ -7349,7 +8126,7 @@
           },
           "jp": {
             "name": "矛",
-            "reading": "",
+            "reading": "ム",
             "gloss": "spear",
             "everyday": {
               "kind": "C",
@@ -7358,6 +8135,7 @@
           },
           "kx": 110,
           "cnAudioKey": "mao2",
+          "jpAudioKey": "mu",
           "referents": [
             {
               "label": "spear",
@@ -7409,6 +8187,11 @@
             "everyday": {
               "kind": "H",
               "text": "箭 jiàn"
+            },
+            "appearsIn": {
+              "char": "知",
+              "reading": "zhī",
+              "gloss": "know"
             }
           },
           "jp": {
@@ -7419,11 +8202,18 @@
             "everyday": {
               "kind": "W",
               "text": "矢 や"
+            },
+            "appearsIn": {
+              "char": "知",
+              "reading": "チ",
+              "gloss": "know"
             }
           },
           "kx": 111,
           "cnAudioKey": "shi3",
+          "cnExAudioKey": "zhi1",
           "jpAudioKey": "ya",
+          "jpExAudioKey": "chi",
           "referents": [
             {
               "label": "arrow",
@@ -7435,7 +8225,7 @@
                 },
                 {
                   "src": "../shared/referents/arrow-02.webp",
-                  "credit": "https://www.metmuseum.org/art/collection/search/3",
+                  "credit": "The Metropolitan Museum of Art",
                   "license": "Public Domain"
                 },
                 {
@@ -7465,6 +8255,11 @@
             "everyday": {
               "kind": "C",
               "text": "石头 shítou"
+            },
+            "appearsIn": {
+              "char": "破",
+              "reading": "pò",
+              "gloss": "break"
             }
           },
           "jp": {
@@ -7475,11 +8270,18 @@
             "everyday": {
               "kind": "W",
               "text": "石 いし"
+            },
+            "appearsIn": {
+              "char": "確",
+              "reading": "カク",
+              "gloss": "assurance"
             }
           },
           "kx": 112,
           "cnAudioKey": "shi2",
+          "cnExAudioKey": "po4",
           "jpAudioKey": "ishi",
+          "jpExAudioKey": "kaku",
           "referents": [
             {
               "label": "stone",
@@ -7526,20 +8328,33 @@
             "everyday": {
               "kind": "C",
               "text": "表示，显示"
+            },
+            "appearsIn": {
+              "char": "礼",
+              "reading": "lǐ",
+              "gloss": "social custom"
             }
           },
           "jp": {
             "name": "示",
-            "reading": "",
+            "reading": "ジ",
             "gloss": "altar",
             "everyday": {
               "kind": "C",
               "text": "示す しめす"
+            },
+            "appearsIn": {
+              "char": "社",
+              "reading": "シャ",
+              "gloss": "company"
             }
           },
           "kx": 113,
           "kxNote": "as a part: 礻 (altar)",
           "cnAudioKey": "shi4",
+          "cnExAudioKey": "li3",
+          "jpAudioKey": "ji",
+          "jpExAudioKey": "sha",
           "referents": [
             {
               "label": "altar",
@@ -7575,11 +8390,16 @@
             "extra": "康熙部首 114",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "离",
+              "reading": "lí",
+              "gloss": "rare beast"
             }
           },
           "jp": {
             "name": "禸",
-            "reading": "",
+            "reading": "ジュウ",
             "gloss": "track",
             "everyday": {
               "kind": "M"
@@ -7587,6 +8407,8 @@
           },
           "kx": 114,
           "cnAudioKey": "rou2",
+          "cnExAudioKey": "li2",
+          "jpAudioKey": "juu",
           "referents": [
             {
               "label": "track",
@@ -7663,19 +8485,32 @@
             "everyday": {
               "kind": "H",
               "text": "稻 dào / 庄稼"
+            },
+            "appearsIn": {
+              "char": "种",
+              "reading": "zhǒng",
+              "gloss": "seed"
             }
           },
           "jp": {
             "name": "禾",
-            "reading": "",
+            "reading": "のぎへん",
             "gloss": "grain",
             "everyday": {
               "kind": "M",
               "text": "のぎへん"
+            },
+            "appearsIn": {
+              "char": "私",
+              "reading": "シ",
+              "gloss": "private"
             }
           },
           "kx": 115,
           "cnAudioKey": "he2",
+          "cnExAudioKey": "zhong3",
+          "jpAudioKey": "nogihen",
+          "jpExAudioKey": "shi",
           "referents": [
             {
               "label": "grain",
@@ -7727,6 +8562,11 @@
             "everyday": {
               "kind": "C",
               "text": "洞 dòng；穴位"
+            },
+            "appearsIn": {
+              "char": "空",
+              "reading": "kōng",
+              "gloss": "empty"
             }
           },
           "jp": {
@@ -7737,11 +8577,18 @@
             "everyday": {
               "kind": "W",
               "text": "穴 あな"
+            },
+            "appearsIn": {
+              "char": "空",
+              "reading": "そら",
+              "gloss": "empty"
             }
           },
           "kx": 116,
           "cnAudioKey": "xue2",
+          "cnExAudioKey": "kong1",
           "jpAudioKey": "ana",
+          "jpExAudioKey": "sora",
           "referents": [
             {
               "label": "cave; hole; acupuncture point",
@@ -7882,6 +8729,11 @@
             "everyday": {
               "kind": "C",
               "text": "竹子 zhúzi"
+            },
+            "appearsIn": {
+              "char": "等",
+              "reading": "děng",
+              "gloss": "rank"
             }
           },
           "jp": {
@@ -7892,11 +8744,18 @@
             "everyday": {
               "kind": "W",
               "text": "竹 たけ"
+            },
+            "appearsIn": {
+              "char": "第",
+              "reading": "ダイ",
+              "gloss": "residence"
             }
           },
           "kx": 118,
           "cnAudioKey": "zhu2",
+          "cnExAudioKey": "deng3",
           "jpAudioKey": "take",
+          "jpExAudioKey": "dai",
           "referents": [
             {
               "label": "bamboo",
@@ -7953,6 +8812,11 @@
             "everyday": {
               "kind": "W",
               "text": "米 mǐ；米饭；一米"
+            },
+            "appearsIn": {
+              "char": "粉",
+              "reading": "fěn",
+              "gloss": "powder"
             }
           },
           "jp": {
@@ -7963,11 +8827,18 @@
             "everyday": {
               "kind": "W",
               "text": "米 こめ；ご飯"
+            },
+            "appearsIn": {
+              "char": "精",
+              "reading": "セイ",
+              "gloss": "refined"
             }
           },
           "kx": 119,
           "cnAudioKey": "mi3",
+          "cnExAudioKey": "fen3",
           "jpAudioKey": "kome",
+          "jpExAudioKey": "sei",
           "referents": [
             {
               "label": "rice",
@@ -8040,6 +8911,11 @@
               "kind": "M",
               "form": "纟",
               "text": "线 xiàn，丝 sī"
+            },
+            "appearsIn": {
+              "char": "红",
+              "reading": "hóng",
+              "gloss": "red"
             }
           },
           "jp": {
@@ -8050,11 +8926,18 @@
             "everyday": {
               "kind": "W",
               "text": "糸 いと"
+            },
+            "appearsIn": {
+              "char": "経",
+              "reading": "ケイ",
+              "gloss": "sutra"
             }
           },
           "kx": 120,
           "cnAudioKey": "mi4",
+          "cnExAudioKey": "hong2",
           "jpAudioKey": "ito",
+          "jpExAudioKey": "kei",
           "referents": [
             {
               "label": "silk; thread",
@@ -8106,11 +8989,16 @@
             "everyday": {
               "kind": "H",
               "text": "罐 guàn"
+            },
+            "appearsIn": {
+              "char": "缸",
+              "reading": "gāng",
+              "gloss": "earthenware jug"
             }
           },
           "jp": {
             "name": "缶",
-            "reading": "",
+            "reading": "かん",
             "gloss": "jar",
             "everyday": {
               "kind": "W",
@@ -8119,6 +9007,8 @@
           },
           "kx": 121,
           "cnAudioKey": "fou3",
+          "cnExAudioKey": "gang1",
+          "jpAudioKey": "kan",
           "referents": [
             {
               "label": "jar",
@@ -8175,21 +9065,34 @@
             "everyday": {
               "kind": "W",
               "text": "网 wǎng = 網：上网"
+            },
+            "appearsIn": {
+              "char": "罢",
+              "reading": "bà",
+              "gloss": "cease"
             }
           },
           "jp": {
             "name": "网",
-            "reading": "",
+            "reading": "モウ",
             "gloss": "net",
             "everyday": {
               "kind": "C",
               "form": "網",
               "text": "網 あみ"
+            },
+            "appearsIn": {
+              "char": "置",
+              "reading": "チ",
+              "gloss": "placement"
             }
           },
           "kx": 122,
           "kxNote": "as a part: 罒",
           "cnAudioKey": "wang3",
+          "cnExAudioKey": "ba4",
+          "jpAudioKey": "mou",
+          "jpExAudioKey": "chi",
           "referents": [
             {
               "label": "net",
@@ -8241,19 +9144,32 @@
             "everyday": {
               "kind": "W",
               "text": "羊 yáng"
+            },
+            "appearsIn": {
+              "char": "美",
+              "reading": "měi",
+              "gloss": "beautiful"
             }
           },
           "jp": {
             "name": "羊",
-            "reading": "",
+            "reading": "ひつじ",
             "gloss": "sheep",
             "everyday": {
               "kind": "W",
               "text": "羊 ひつじ"
+            },
+            "appearsIn": {
+              "char": "美",
+              "reading": "ビ",
+              "gloss": "beauty"
             }
           },
           "kx": 123,
           "cnAudioKey": "yang2",
+          "cnExAudioKey": "mei3",
+          "jpAudioKey": "hitsuji",
+          "jpExAudioKey": "bi",
           "referents": [
             {
               "label": "sheep",
@@ -8305,6 +9221,11 @@
             "everyday": {
               "kind": "C",
               "text": "羽毛 yǔmáo"
+            },
+            "appearsIn": {
+              "char": "翅",
+              "reading": "chì",
+              "gloss": "wings"
             }
           },
           "jp": {
@@ -8314,11 +9235,18 @@
             "everyday": {
               "kind": "W",
               "text": "羽 はね"
+            },
+            "appearsIn": {
+              "char": "習",
+              "reading": "シュウ",
+              "gloss": "learn"
             }
           },
           "kx": 124,
           "cnAudioKey": "yu3",
+          "cnExAudioKey": "chi4",
           "jpAudioKey": "hane",
+          "jpExAudioKey": "shuu",
           "referents": [
             {
               "label": "feather",
@@ -8370,19 +9298,32 @@
             "everyday": {
               "kind": "W",
               "text": "老 lǎo"
+            },
+            "appearsIn": {
+              "char": "考",
+              "reading": "kǎo",
+              "gloss": "examine"
             }
           },
           "jp": {
             "name": "老",
-            "reading": "",
+            "reading": "ロウ",
             "gloss": "old",
             "everyday": {
               "kind": "C",
               "text": "年寄り；老いる"
+            },
+            "appearsIn": {
+              "char": "者",
+              "reading": "シャ",
+              "gloss": "someone"
             }
           },
           "kx": 125,
           "cnAudioKey": "lao3",
+          "cnExAudioKey": "kao3",
+          "jpAudioKey": "rou",
+          "jpExAudioKey": "sha",
           "referents": [
             {
               "label": "old",
@@ -8459,20 +9400,33 @@
             "everyday": {
               "kind": "C",
               "text": "而且，然而"
+            },
+            "appearsIn": {
+              "char": "耍",
+              "reading": "shuǎ",
+              "gloss": "frolic"
             }
           },
           "jp": {
             "name": "而",
-            "reading": "",
+            "reading": "ジ",
             "gloss": "and then; and yet",
             "everyday": {
               "kind": "H",
               "text": "そして；しかし"
+            },
+            "appearsIn": {
+              "char": "耐",
+              "reading": "タイ",
+              "gloss": "enduring"
             }
           },
           "kx": 126,
           "kxNote": "originally a beard",
-          "cnAudioKey": "er2"
+          "cnAudioKey": "er2",
+          "cnExAudioKey": "shua3",
+          "jpAudioKey": "ji",
+          "jpExAudioKey": "tai"
         },
         {
           "glyph": "耒",
@@ -8487,19 +9441,32 @@
             "everyday": {
               "kind": "H",
               "text": "犁 lí"
+            },
+            "appearsIn": {
+              "char": "耕",
+              "reading": "gēng",
+              "gloss": "plow"
             }
           },
           "jp": {
             "name": "耒",
-            "reading": "",
+            "reading": "ライ",
             "gloss": "plow",
             "everyday": {
               "kind": "M",
               "text": "鋤 すき"
+            },
+            "appearsIn": {
+              "char": "耕",
+              "reading": "コウ",
+              "gloss": "till"
             }
           },
           "kx": 127,
           "cnAudioKey": "lei3",
+          "cnExAudioKey": "geng1",
+          "jpAudioKey": "rai",
+          "jpExAudioKey": "kou",
           "referents": [
             {
               "label": "plow",
@@ -8619,19 +9586,32 @@
             "everyday": {
               "kind": "M",
               "text": "笔 bǐ"
+            },
+            "appearsIn": {
+              "char": "肃",
+              "reading": "sù",
+              "gloss": "pay respects"
             }
           },
           "jp": {
             "name": "聿",
-            "reading": "",
+            "reading": "イチ",
             "gloss": "brush",
             "everyday": {
               "kind": "M",
               "text": "筆 ふで"
+            },
+            "appearsIn": {
+              "char": "粛",
+              "reading": "シュク",
+              "gloss": "solemn"
             }
           },
           "kx": 129,
           "cnAudioKey": "yu4",
+          "cnExAudioKey": "su4",
+          "jpAudioKey": "ichi",
+          "jpExAudioKey": "shuku",
           "referents": [
             {
               "label": "brush",
@@ -8678,6 +9658,11 @@
             "everyday": {
               "kind": "W",
               "text": "肉 ròu"
+            },
+            "appearsIn": {
+              "char": "能",
+              "reading": "néng",
+              "gloss": "to be able"
             }
           },
           "jp": {
@@ -8688,12 +9673,19 @@
             "everyday": {
               "kind": "W",
               "text": "肉 にく"
+            },
+            "appearsIn": {
+              "char": "能",
+              "reading": "ノウ",
+              "gloss": "ability"
             }
           },
           "kx": 130,
           "kxNote": "as a part: ⺼",
           "cnAudioKey": "rou4",
+          "cnExAudioKey": "neng2",
           "jpAudioKey": "niku",
+          "jpExAudioKey": "nou",
           "referents": [
             {
               "label": "meat",
@@ -8705,7 +9697,7 @@
                 },
                 {
                   "src": "../shared/referents/meat-02.webp",
-                  "credit": "https://visualsonline.cancer.gov/details.cfm?imageid=2402",
+                  "credit": "Unknown photographer, National Cancer Institute",
                   "license": "Public Domain"
                 },
                 {
@@ -8759,15 +9751,22 @@
           },
           "jp": {
             "name": "臣",
-            "reading": "",
+            "reading": "シン",
             "gloss": "minister",
             "everyday": {
               "kind": "C",
               "text": "大臣 だいじん"
+            },
+            "appearsIn": {
+              "char": "臨",
+              "reading": "リン",
+              "gloss": "look to"
             }
           },
           "kx": 131,
-          "cnAudioKey": "chen2"
+          "cnAudioKey": "chen2",
+          "jpAudioKey": "shin",
+          "jpExAudioKey": "rin"
         },
         {
           "glyph": "自",
@@ -8782,6 +9781,11 @@
             "everyday": {
               "kind": "C",
               "text": "自己；自从"
+            },
+            "appearsIn": {
+              "char": "臭",
+              "reading": "chòu",
+              "gloss": "smell"
             }
           },
           "jp": {
@@ -8792,12 +9796,19 @@
             "everyday": {
               "kind": "C",
               "text": "自分 じぶん"
+            },
+            "appearsIn": {
+              "char": "臭",
+              "reading": "シュウ",
+              "gloss": "stinking"
             }
           },
           "kx": 132,
           "kxNote": "originally a nose",
           "cnAudioKey": "zi4",
+          "cnExAudioKey": "chou4",
           "jpAudioKey": "ji",
+          "jpExAudioKey": "shuu",
           "referents": [
             {
               "label": "self; oneself; from, since",
@@ -8829,19 +9840,32 @@
             "everyday": {
               "kind": "C",
               "text": "至少；到 dào"
+            },
+            "appearsIn": {
+              "char": "致",
+              "reading": "zhì",
+              "gloss": "send"
             }
           },
           "jp": {
             "name": "至",
-            "reading": "",
+            "reading": "シ",
             "gloss": "arrive",
             "everyday": {
               "kind": "C",
               "text": "至る いたる；至急"
+            },
+            "appearsIn": {
+              "char": "致",
+              "reading": "チ",
+              "gloss": "send"
             }
           },
           "kx": 133,
           "cnAudioKey": "zhi4",
+          "cnExAudioKey": "zhi4",
+          "jpAudioKey": "shi",
+          "jpExAudioKey": "chi",
           "referents": [
             {
               "label": "arrive",
@@ -8868,19 +9892,32 @@
             "everyday": {
               "kind": "C",
               "text": "石臼"
+            },
+            "appearsIn": {
+              "char": "舅",
+              "reading": "jiù",
+              "gloss": "mother's brother"
             }
           },
           "jp": {
             "name": "臼",
-            "reading": "",
+            "reading": "キュウ",
             "gloss": "mortar",
             "everyday": {
               "kind": "W",
               "text": "臼 うす（餅つき）"
+            },
+            "appearsIn": {
+              "char": "興",
+              "reading": "コウ",
+              "gloss": "entertain"
             }
           },
           "kx": 134,
           "cnAudioKey": "jiu4",
+          "cnExAudioKey": "jiu4",
+          "jpAudioKey": "kyuu",
+          "jpExAudioKey": "kou",
           "referents": [
             {
               "label": "mortar",
@@ -8927,7 +9964,7 @@
                 },
                 {
                   "src": "../shared/referents/mortar-09.webp",
-                  "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 21:37, 11 June 2023 (UTC)",
+                  "credit": "Donald Trung Quoc Don",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -8957,11 +9994,16 @@
             "everyday": {
               "kind": "C",
               "text": "舌头 shétou"
+            },
+            "appearsIn": {
+              "char": "舍",
+              "reading": "shě",
+              "gloss": "house"
             }
           },
           "jp": {
             "name": "舌",
-            "reading": "",
+            "reading": "した",
             "gloss": "tongue",
             "everyday": {
               "kind": "W",
@@ -8970,6 +10012,8 @@
           },
           "kx": 135,
           "cnAudioKey": "she2",
+          "cnExAudioKey": "she3",
+          "jpAudioKey": "shita",
           "referents": [
             {
               "label": "tongue",
@@ -9041,7 +10085,7 @@
                 },
                 {
                   "src": "../shared/referents/tongue-14.svg",
-                  "credit": "https://github.com/emojione/emojione/graphs/contributors",
+                  "credit": "EmojiOne contributors",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -9066,19 +10110,32 @@
             "everyday": {
               "kind": "H",
               "text": "违背 wéibèi；舛错"
+            },
+            "appearsIn": {
+              "char": "舞",
+              "reading": "wǔ",
+              "gloss": "dance"
             }
           },
           "jp": {
             "name": "舛",
-            "reading": "",
+            "reading": "まいあし",
             "gloss": "oppose",
             "everyday": {
               "kind": "M",
               "text": "まいあし；背く そむく"
+            },
+            "appearsIn": {
+              "char": "舞",
+              "reading": "ブ",
+              "gloss": "dance"
             }
           },
           "kx": 136,
           "cnAudioKey": "chuan3",
+          "cnExAudioKey": "wu3",
+          "jpAudioKey": "maiashi",
+          "jpExAudioKey": "bu",
           "referents": [
             {
               "label": "oppose",
@@ -9105,19 +10162,32 @@
             "everyday": {
               "kind": "H",
               "text": "船 chuán"
+            },
+            "appearsIn": {
+              "char": "船",
+              "reading": "chuán",
+              "gloss": "ship"
             }
           },
           "jp": {
             "name": "舟",
-            "reading": "",
+            "reading": "シュウ",
             "gloss": "boat",
             "everyday": {
               "kind": "W",
               "text": "舟 ふね（小舟）"
+            },
+            "appearsIn": {
+              "char": "般",
+              "reading": "ハン",
+              "gloss": "carrier"
             }
           },
           "kx": 137,
           "cnAudioKey": "zhou1",
+          "cnExAudioKey": "chuan2",
+          "jpAudioKey": "shuu",
+          "jpExAudioKey": "han",
           "referents": [
             {
               "label": "boat",
@@ -9174,19 +10244,32 @@
             "everyday": {
               "kind": "H",
               "text": "艮 gěn（方言）"
+            },
+            "appearsIn": {
+              "char": "良",
+              "reading": "liáng",
+              "gloss": "good"
             }
           },
           "jp": {
             "name": "艮",
-            "reading": "",
+            "reading": "こんづくり",
             "gloss": "stopping",
             "everyday": {
               "kind": "M",
               "text": "こんづくり"
+            },
+            "appearsIn": {
+              "char": "良",
+              "reading": "リョウ",
+              "gloss": "good"
             }
           },
           "kx": 138,
-          "cnAudioKey": "gen4"
+          "cnAudioKey": "gen4",
+          "cnExAudioKey": "liang2",
+          "jpAudioKey": "konzukuri",
+          "jpExAudioKey": "ryou"
         },
         {
           "glyph": "色",
@@ -9211,11 +10294,17 @@
             "everyday": {
               "kind": "W",
               "text": "色 いろ"
+            },
+            "appearsIn": {
+              "char": "艶",
+              "reading": "エン",
+              "gloss": "glossy"
             }
           },
           "kx": 139,
           "cnAudioKey": "se4",
           "jpAudioKey": "iro",
+          "jpExAudioKey": "en",
           "referents": [
             {
               "label": "color",
@@ -9262,7 +10351,7 @@
                 },
                 {
                   "src": "../shared/referents/color-09.svg",
-                  "credit": "Amousey but heavily based on public domain work File:RGB color wheel 360.svg by László Németh (25 June 2013).",
+                  "credit": "Amousey, after László Németh",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -9287,20 +10376,33 @@
             "everyday": {
               "kind": "M",
               "text": "草 cǎo"
+            },
+            "appearsIn": {
+              "char": "花",
+              "reading": "huā",
+              "gloss": "flower"
             }
           },
           "jp": {
             "name": "艸",
-            "reading": "",
+            "reading": "ソウ",
             "gloss": "grass",
             "everyday": {
               "kind": "M",
               "text": "草 くさ"
+            },
+            "appearsIn": {
+              "char": "藤",
+              "reading": "トウ",
+              "gloss": "wisteria"
             }
           },
           "kx": 140,
           "kxNote": "as a part: 艹",
           "cnAudioKey": "cao3",
+          "cnExAudioKey": "hua1",
+          "jpAudioKey": "sou",
+          "jpExAudioKey": "tou",
           "referents": [
             {
               "label": "grass",
@@ -9352,19 +10454,32 @@
             "everyday": {
               "kind": "M",
               "text": "老虎 lǎohǔ"
+            },
+            "appearsIn": {
+              "char": "虎",
+              "reading": "hǔ",
+              "gloss": "tiger"
             }
           },
           "jp": {
             "name": "虍",
-            "reading": "",
+            "reading": "コ",
             "gloss": "tiger",
             "everyday": {
               "kind": "M",
               "text": "虎 とら"
+            },
+            "appearsIn": {
+              "char": "虚",
+              "reading": "キョ",
+              "gloss": "void"
             }
           },
           "kx": 141,
           "cnAudioKey": "hu1",
+          "cnExAudioKey": "hu3",
+          "jpAudioKey": "ko",
+          "jpExAudioKey": "kyo",
           "referents": [
             {
               "label": "tiger",
@@ -9426,6 +10541,11 @@
             "everyday": {
               "kind": "W",
               "text": "虫子 chóngzi"
+            },
+            "appearsIn": {
+              "char": "蜂",
+              "reading": "fēng",
+              "gloss": "bee"
             }
           },
           "jp": {
@@ -9436,11 +10556,18 @@
             "everyday": {
               "kind": "W",
               "text": "虫 むし"
+            },
+            "appearsIn": {
+              "char": "融",
+              "reading": "ユウ",
+              "gloss": "dissolve"
             }
           },
           "kx": 142,
           "cnAudioKey": "chong2",
+          "cnExAudioKey": "feng1",
           "jpAudioKey": "mushi",
+          "jpExAudioKey": "yuu",
           "referents": [
             {
               "label": "insect",
@@ -9526,22 +10653,29 @@
           },
           "jp": {
             "name": "血",
-            "reading": "",
+            "reading": "ち",
             "gloss": "blood",
             "everyday": {
               "kind": "W",
               "text": "血 ち"
+            },
+            "appearsIn": {
+              "char": "衆",
+              "reading": "シュウ",
+              "gloss": "masses"
             }
           },
           "kx": 143,
           "cnAudioKey": "xue4",
+          "jpAudioKey": "chi",
+          "jpExAudioKey": "shuu",
           "referents": [
             {
               "label": "blood",
               "images": [
                 {
                   "src": "../shared/referents/blood-01.webp",
-                  "credit": "https://www.flickr.com/people/8161563@N04",
+                  "credit": "Alden Chadwick",
                   "license": "CC BY 2.0"
                 },
                 {
@@ -9586,6 +10720,11 @@
             "everyday": {
               "kind": "W",
               "text": "行 xíng（行！）；银行 háng"
+            },
+            "appearsIn": {
+              "char": "街",
+              "reading": "jiē",
+              "gloss": "street"
             }
           },
           "jp": {
@@ -9596,11 +10735,18 @@
             "everyday": {
               "kind": "W",
               "text": "行く いく"
+            },
+            "appearsIn": {
+              "char": "術",
+              "reading": "ジュツ",
+              "gloss": "art"
             }
           },
           "kx": 144,
           "cnAudioKey": "xing2",
+          "cnExAudioKey": "jie1",
           "jpAudioKey": "iku",
+          "jpExAudioKey": "jutsu",
           "referents": [
             {
               "label": "to go; to walk",
@@ -9657,20 +10803,33 @@
             "everyday": {
               "kind": "C",
               "text": "衣服 yīfu"
+            },
+            "appearsIn": {
+              "char": "表",
+              "reading": "biǎo",
+              "gloss": "show"
             }
           },
           "jp": {
             "name": "衣",
-            "reading": "",
+            "reading": "イ",
             "gloss": "clothes",
             "everyday": {
               "kind": "C",
               "text": "服 ふく"
+            },
+            "appearsIn": {
+              "char": "表",
+              "reading": "ヒョウ",
+              "gloss": "surface"
             }
           },
           "kx": 145,
           "kxNote": "as a part: 衤",
           "cnAudioKey": "yi1",
+          "cnExAudioKey": "biao3",
+          "jpAudioKey": "i",
+          "jpExAudioKey": "hyou",
           "referents": [
             {
               "label": "clothes",
@@ -9766,19 +10925,32 @@
             "extra": "康熙部首 146",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "西",
+              "reading": "xī",
+              "gloss": "west(ern)"
             }
           },
           "jp": {
             "name": "襾",
-            "reading": "",
+            "reading": "にし",
             "gloss": "cap; cover",
             "everyday": {
               "kind": "M",
               "text": "にし"
+            },
+            "appearsIn": {
+              "char": "要",
+              "reading": "ヨウ",
+              "gloss": "need"
             }
           },
           "kx": 146,
           "cnAudioKey": "ya4",
+          "cnExAudioKey": "xi1",
+          "jpAudioKey": "nishi",
+          "jpExAudioKey": "you",
           "referents": [
             {
               "label": "cap; cover",
@@ -9817,6 +10989,11 @@
               "kind": "C",
               "form": "见",
               "text": "看 kàn；再见"
+            },
+            "appearsIn": {
+              "char": "观",
+              "reading": "guān",
+              "gloss": "see"
             }
           },
           "jp": {
@@ -9827,6 +11004,11 @@
             "everyday": {
               "kind": "W",
               "text": "見る みる"
+            },
+            "appearsIn": {
+              "char": "規",
+              "reading": "キ",
+              "gloss": "standard"
             }
           },
           "script": {
@@ -9839,7 +11021,9 @@
           },
           "kx": 147,
           "cnAudioKey": "jian4",
+          "cnExAudioKey": "guan1",
           "jpAudioKey": "miru",
+          "jpExAudioKey": "ki",
           "referents": [
             {
               "label": "see",
@@ -10024,6 +11208,11 @@
             "everyday": {
               "kind": "C",
               "text": "说 shuō；语言"
+            },
+            "appearsIn": {
+              "char": "认",
+              "reading": "rèn",
+              "gloss": "recognize"
             }
           },
           "jp": {
@@ -10034,12 +11223,19 @@
             "everyday": {
               "kind": "W",
               "text": "言う いう"
+            },
+            "appearsIn": {
+              "char": "議",
+              "reading": "ギ",
+              "gloss": "deliberation"
             }
           },
           "kx": 149,
           "kxNote": "as a part: 讠",
           "cnAudioKey": "yan2",
-          "jpAudioKey": "gen"
+          "cnExAudioKey": "ren4",
+          "jpAudioKey": "gen",
+          "jpExAudioKey": "gi"
         },
         {
           "glyph": "谷",
@@ -10136,15 +11332,22 @@
           },
           "jp": {
             "name": "豆",
-            "reading": "",
+            "reading": "まめ",
             "gloss": "bean",
             "everyday": {
               "kind": "W",
               "text": "豆 まめ"
+            },
+            "appearsIn": {
+              "char": "豊",
+              "reading": "ホウ",
+              "gloss": "bountiful"
             }
           },
           "kx": 151,
           "cnAudioKey": "dou4",
+          "jpAudioKey": "mame",
+          "jpExAudioKey": "hou",
           "referents": [
             {
               "label": "bean",
@@ -10241,19 +11444,32 @@
             "everyday": {
               "kind": "H",
               "text": "猪 zhū"
+            },
+            "appearsIn": {
+              "char": "象",
+              "reading": "xiàng",
+              "gloss": "elephant"
             }
           },
           "jp": {
             "name": "豕",
-            "reading": "",
+            "reading": "シ",
             "gloss": "pig",
             "everyday": {
               "kind": "H",
               "text": "豚 ぶた"
+            },
+            "appearsIn": {
+              "char": "豚",
+              "reading": "ぶた",
+              "gloss": "pork"
             }
           },
           "kx": 152,
           "cnAudioKey": "shi3",
+          "cnExAudioKey": "xiang4",
+          "jpAudioKey": "shi",
+          "jpExAudioKey": "buta",
           "referents": [
             {
               "label": "pig",
@@ -10319,11 +11535,16 @@
             "extra": "康熙部首 153",
             "everyday": {
               "kind": "M"
+            },
+            "appearsIn": {
+              "char": "貌",
+              "reading": "mào",
+              "gloss": "countenance"
             }
           },
           "jp": {
             "name": "豸",
-            "reading": "",
+            "reading": "むじなへん",
             "gloss": "badger",
             "everyday": {
               "kind": "M",
@@ -10332,6 +11553,8 @@
           },
           "kx": 153,
           "cnAudioKey": "zhi4",
+          "cnExAudioKey": "mao4",
+          "jpAudioKey": "mujinahen",
           "referents": [
             {
               "label": "badger",
@@ -10394,6 +11617,11 @@
               "kind": "C",
               "form": "贝",
               "text": "贝壳 bèiké"
+            },
+            "appearsIn": {
+              "char": "败",
+              "reading": "bài",
+              "gloss": "be defeated"
             }
           },
           "jp": {
@@ -10404,6 +11632,11 @@
             "everyday": {
               "kind": "W",
               "text": "貝 かい"
+            },
+            "appearsIn": {
+              "char": "資",
+              "reading": "シ",
+              "gloss": "assets"
             }
           },
           "script": {
@@ -10417,7 +11650,9 @@
           "kx": 154,
           "kxNote": "the money part",
           "cnAudioKey": "bei4",
+          "cnExAudioKey": "bai4",
           "jpAudioKey": "kai",
+          "jpExAudioKey": "shi",
           "referents": [
             {
               "label": "shell",
@@ -10489,11 +11724,17 @@
             "everyday": {
               "kind": "W",
               "text": "赤 あか"
+            },
+            "appearsIn": {
+              "char": "赦",
+              "reading": "シャ",
+              "gloss": "pardon"
             }
           },
           "kx": 155,
           "cnAudioKey": "chi4",
           "jpAudioKey": "aka",
+          "jpExAudioKey": "sha",
           "referents": [
             {
               "label": "red",
@@ -10530,6 +11771,11 @@
             "everyday": {
               "kind": "W",
               "text": "走 zǒu（步行）；跑 pǎo"
+            },
+            "appearsIn": {
+              "char": "起",
+              "reading": "qǐ",
+              "gloss": "rise"
             }
           },
           "jp": {
@@ -10540,12 +11786,19 @@
             "everyday": {
               "kind": "W",
               "text": "走る はしる"
+            },
+            "appearsIn": {
+              "char": "起",
+              "reading": "キ",
+              "gloss": "rouse"
             }
           },
           "kx": 156,
           "kxNote": "the classical meaning (run) survives in JP",
           "cnAudioKey": "zou3",
+          "cnExAudioKey": "qi3",
           "jpAudioKey": "sou",
+          "jpExAudioKey": "ki",
           "referents": [
             {
               "label": "run",
@@ -10715,11 +11968,16 @@
             "everyday": {
               "kind": "C",
               "text": "身体 shēntǐ"
+            },
+            "appearsIn": {
+              "char": "躲",
+              "reading": "duǒ",
+              "gloss": "hide"
             }
           },
           "jp": {
             "name": "身",
-            "reading": "",
+            "reading": "シン",
             "gloss": "body",
             "everyday": {
               "kind": "C",
@@ -10728,6 +11986,8 @@
           },
           "kx": 158,
           "cnAudioKey": "shen1",
+          "cnExAudioKey": "duo3",
+          "jpAudioKey": "shin",
           "referents": [
             {
               "label": "body",
@@ -10775,6 +12035,11 @@
               "kind": "W",
               "form": "车",
               "text": "车 chē；汽车"
+            },
+            "appearsIn": {
+              "char": "轻",
+              "reading": "qīng",
+              "gloss": "light"
             }
           },
           "jp": {
@@ -10802,6 +12067,7 @@
           },
           "kx": 159,
           "cnAudioKey": "che1",
+          "cnExAudioKey": "qing1",
           "jpAudioKey": "kuruma",
           "jpExAudioKey": "gun",
           "referents": [
@@ -10835,20 +12101,33 @@
             "everyday": {
               "kind": "C",
               "text": "辛苦；辣 là"
+            },
+            "appearsIn": {
+              "char": "辨",
+              "reading": "biàn",
+              "gloss": "distinguish"
             }
           },
           "jp": {
             "name": "辛",
-            "reading": "",
+            "reading": "からい",
             "gloss": "bitter",
             "everyday": {
               "kind": "W",
               "text": "辛い からい"
+            },
+            "appearsIn": {
+              "char": "辞",
+              "reading": "ジ",
+              "gloss": "resign"
             }
           },
           "kx": 160,
           "kxNote": "CN 辛 is hardship (辛苦); JP 辛い is spicy",
           "cnAudioKey": "xin1",
+          "cnExAudioKey": "bian4",
+          "jpAudioKey": "karai",
+          "jpExAudioKey": "ji",
           "referents": [
             {
               "label": "bitter",
@@ -10880,19 +12159,32 @@
             "everyday": {
               "kind": "H",
               "text": "时辰；龙年"
+            },
+            "appearsIn": {
+              "char": "辱",
+              "reading": "rǔ",
+              "gloss": "humiliate"
             }
           },
           "jp": {
             "name": "辰",
-            "reading": "",
+            "reading": "シン",
             "gloss": "morning",
             "everyday": {
               "kind": "H",
               "text": "辰 たつ"
+            },
+            "appearsIn": {
+              "char": "農",
+              "reading": "ノウ",
+              "gloss": "agriculture"
             }
           },
           "kx": 161,
-          "cnAudioKey": "chen2"
+          "cnAudioKey": "chen2",
+          "cnExAudioKey": "ru3",
+          "jpAudioKey": "shin",
+          "jpExAudioKey": "nou"
         },
         {
           "glyph": "辵",
@@ -10907,20 +12199,33 @@
             "everyday": {
               "kind": "M",
               "text": "走之"
+            },
+            "appearsIn": {
+              "char": "过",
+              "reading": "guò",
+              "gloss": "pass"
             }
           },
           "jp": {
             "name": "辵",
-            "reading": "",
+            "reading": "しんにょう",
             "gloss": "walk",
             "everyday": {
               "kind": "M",
               "text": "しんにょう"
+            },
+            "appearsIn": {
+              "char": "近",
+              "reading": "キン",
+              "gloss": "near"
             }
           },
           "kx": 162,
           "kxNote": "as a part: 辶",
           "cnAudioKey": "chuo4",
+          "cnExAudioKey": "guo4",
+          "jpAudioKey": "shinnyou",
+          "jpExAudioKey": "kin",
           "referents": [
             {
               "label": "walk",
@@ -10957,20 +12262,33 @@
             "everyday": {
               "kind": "H",
               "text": "城市"
+            },
+            "appearsIn": {
+              "char": "那",
+              "reading": "nà",
+              "gloss": "that"
             }
           },
           "jp": {
             "name": "邑",
-            "reading": "",
+            "reading": "おおざと",
             "gloss": "city",
             "everyday": {
               "kind": "M",
               "text": "おおざと"
+            },
+            "appearsIn": {
+              "char": "都",
+              "reading": "ト",
+              "gloss": "metropolis"
             }
           },
           "kx": 163,
           "kxNote": "as a part: 阝 (right side)",
           "cnAudioKey": "yi4",
+          "cnExAudioKey": "na4",
+          "jpAudioKey": "oozato",
+          "jpExAudioKey": "to",
           "referents": [
             {
               "label": "city",
@@ -11017,19 +12335,32 @@
             "everyday": {
               "kind": "H",
               "text": "酒 jiǔ；鸡年"
+            },
+            "appearsIn": {
+              "char": "配",
+              "reading": "pèi",
+              "gloss": "match"
             }
           },
           "jp": {
             "name": "酉",
-            "reading": "",
+            "reading": "ユウ",
             "gloss": "wine",
             "everyday": {
               "kind": "H",
               "text": "酒 さけ"
+            },
+            "appearsIn": {
+              "char": "配",
+              "reading": "ハイ",
+              "gloss": "distribute"
             }
           },
           "kx": 164,
           "cnAudioKey": "you3",
+          "cnExAudioKey": "pei4",
+          "jpAudioKey": "yuu",
+          "jpExAudioKey": "hai",
           "referents": [
             {
               "label": "wine",
@@ -11071,19 +12402,32 @@
             "everyday": {
               "kind": "H",
               "text": "辨别 biànbié"
+            },
+            "appearsIn": {
+              "char": "采",
+              "reading": "cǎi",
+              "gloss": "collect"
             }
           },
           "jp": {
             "name": "釆",
-            "reading": "",
+            "reading": "のごめ",
             "gloss": "distinguish",
             "everyday": {
               "kind": "M",
               "text": "のごめ；見分ける みわける"
+            },
+            "appearsIn": {
+              "char": "釈",
+              "reading": "シャク",
+              "gloss": "explanation"
             }
           },
           "kx": 165,
-          "cnAudioKey": "bian4"
+          "cnAudioKey": "bian4",
+          "cnExAudioKey": "cai3",
+          "jpAudioKey": "nogome",
+          "jpExAudioKey": "shaku"
         },
         {
           "glyph": "里",
@@ -11099,6 +12443,11 @@
               "kind": "W",
               "text": "里 = 裏：里面；公里",
               "merged": true
+            },
+            "appearsIn": {
+              "char": "重",
+              "reading": "zhòng",
+              "gloss": "heavy"
             }
           },
           "jp": {
@@ -11109,11 +12458,18 @@
             "everyday": {
               "kind": "C",
               "text": "里 さと（ふるさと）"
+            },
+            "appearsIn": {
+              "char": "野",
+              "reading": "ヤ",
+              "gloss": "plains"
             }
           },
           "kx": 166,
           "cnAudioKey": "li3",
+          "cnExAudioKey": "zhong4",
           "jpAudioKey": "sato",
+          "jpExAudioKey": "ya",
           "referents": [
             {
               "label": "village",
@@ -11156,6 +12512,11 @@
             "everyday": {
               "kind": "C",
               "text": "金子，黄金；现金"
+            },
+            "appearsIn": {
+              "char": "错",
+              "reading": "cuò",
+              "gloss": "error"
             }
           },
           "jp": {
@@ -11166,12 +12527,19 @@
             "everyday": {
               "kind": "W",
               "text": "金 きん；お金 おかね"
+            },
+            "appearsIn": {
+              "char": "銀",
+              "reading": "ギン",
+              "gloss": "silver"
             }
           },
           "kx": 167,
           "kxNote": "as a part: 钅 (CN)",
           "cnAudioKey": "jin1",
+          "cnExAudioKey": "cuo4",
           "jpAudioKey": "kin",
+          "jpExAudioKey": "gin",
           "referents": [
             {
               "label": "gold",
@@ -11193,7 +12561,7 @@
                 },
                 {
                   "src": "../shared/referents/gold-04.webp",
-                  "credit": "The authors are unknown, but the pictures belong to the Alliance for Responsible Mining.",
+                  "credit": "Alliance for Responsible Mining",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -11228,7 +12596,7 @@
           },
           "jp": {
             "name": "長",
-            "reading": "",
+            "reading": "ながい",
             "gloss": "long",
             "everyday": {
               "kind": "W",
@@ -11237,6 +12605,7 @@
           },
           "kx": 168,
           "cnAudioKey": "chang2",
+          "jpAudioKey": "nagai",
           "referents": [
             {
               "label": "long",
@@ -11258,7 +12627,7 @@
                 },
                 {
                   "src": "../shared/referents/long-04.webp",
-                  "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 18:33, 19 December 2019 (UTC)",
+                  "credit": "Donald Trung Quoc Don",
                   "license": "CC BY-SA 4.0"
                 },
                 {
@@ -11294,6 +12663,11 @@
               "kind": "W",
               "form": "门",
               "text": "门 mén"
+            },
+            "appearsIn": {
+              "char": "问",
+              "reading": "wèn",
+              "gloss": "ask about"
             }
           },
           "jp": {
@@ -11304,6 +12678,11 @@
             "everyday": {
               "kind": "W",
               "text": "門 もん"
+            },
+            "appearsIn": {
+              "char": "間",
+              "reading": "カン",
+              "gloss": "interval"
             }
           },
           "script": {
@@ -11317,7 +12696,9 @@
           "kx": 169,
           "kxNote": "CN 门 is any door; JP 門 is a gate",
           "cnAudioKey": "men2",
+          "cnExAudioKey": "wen4",
           "jpAudioKey": "mon",
+          "jpExAudioKey": "kan",
           "referents": [
             {
               "label": "gate; door",
@@ -11414,20 +12795,33 @@
             "everyday": {
               "kind": "H",
               "text": "土丘 tǔqiū"
+            },
+            "appearsIn": {
+              "char": "队",
+              "reading": "duì",
+              "gloss": "team"
             }
           },
           "jp": {
             "name": "阜",
-            "reading": "",
+            "reading": "こざとへん",
             "gloss": "mound",
             "everyday": {
               "kind": "M",
               "text": "こざとへん；丘 おか"
+            },
+            "appearsIn": {
+              "char": "院",
+              "reading": "イン",
+              "gloss": "institution"
             }
           },
           "kx": 170,
           "kxNote": "as a part: 阝 (left side)",
           "cnAudioKey": "fu4",
+          "cnExAudioKey": "dui4",
+          "jpAudioKey": "kozatohen",
+          "jpExAudioKey": "in",
           "referents": [
             {
               "label": "mound",
@@ -11473,15 +12867,22 @@
           },
           "jp": {
             "name": "隶",
-            "reading": "",
+            "reading": "タイ",
             "gloss": "slave",
             "everyday": {
               "kind": "H",
               "text": "奴隷 どれい"
+            },
+            "appearsIn": {
+              "char": "隷",
+              "reading": "レイ",
+              "gloss": "slave"
             }
           },
           "kx": 171,
           "cnAudioKey": "li4",
+          "jpAudioKey": "tai",
+          "jpExAudioKey": "rei",
           "referents": [
             {
               "label": "slave",
@@ -11523,19 +12924,32 @@
             "everyday": {
               "kind": "H",
               "text": "鸟 niǎo"
+            },
+            "appearsIn": {
+              "char": "难",
+              "reading": "nán",
+              "gloss": "difficult"
             }
           },
           "jp": {
             "name": "隹",
-            "reading": "",
+            "reading": "ふるとり",
             "gloss": "short-tailed bird",
             "everyday": {
               "kind": "M",
               "text": "ふるとり；鳥"
+            },
+            "appearsIn": {
+              "char": "集",
+              "reading": "シュウ",
+              "gloss": "gather"
             }
           },
           "kx": 172,
           "cnAudioKey": "zhui1",
+          "cnExAudioKey": "nan2",
+          "jpAudioKey": "furutori",
+          "jpExAudioKey": "shuu",
           "referents": [
             {
               "label": "short-tailed bird",
@@ -11602,7 +13016,7 @@
                 },
                 {
                   "src": "../shared/referents/short-tailed-bird-13.webp",
-                  "credit": "MichaelMaggs – Edited (sharpened, down-sampled, contrast corrected, noise removed) by: Arad",
+                  "credit": "MichaelMaggs; edited by Arad",
                   "license": "CC BY-SA 2.5"
                 },
                 {
@@ -11642,6 +13056,11 @@
             "everyday": {
               "kind": "W",
               "text": "雨 yǔ (下雨)"
+            },
+            "appearsIn": {
+              "char": "零",
+              "reading": "líng",
+              "gloss": "zero"
             }
           },
           "jp": {
@@ -11652,11 +13071,18 @@
             "everyday": {
               "kind": "W",
               "text": "雨 あめ"
+            },
+            "appearsIn": {
+              "char": "電",
+              "reading": "デン",
+              "gloss": "electricity"
             }
           },
           "kx": 173,
           "cnAudioKey": "yu3",
+          "cnExAudioKey": "ling2",
           "jpAudioKey": "ame",
+          "jpExAudioKey": "den",
           "referents": [
             {
               "label": "rain",
@@ -11703,6 +13129,11 @@
             "everyday": {
               "kind": "C",
               "text": "蓝 lán / 绿 lǜ；青菜，青年"
+            },
+            "appearsIn": {
+              "char": "静",
+              "reading": "jìng",
+              "gloss": "quiet"
             }
           },
           "jp": {
@@ -11713,11 +13144,18 @@
             "everyday": {
               "kind": "W",
               "text": "青 あお（青信号）"
+            },
+            "appearsIn": {
+              "char": "静",
+              "reading": "セイ",
+              "gloss": "quiet"
             }
           },
           "kx": 174,
           "cnAudioKey": "qing1",
+          "cnExAudioKey": "jing4",
           "jpAudioKey": "sei",
+          "jpExAudioKey": "sei",
           "referents": [
             {
               "label": "blue-green",
@@ -11829,11 +13267,16 @@
             "everyday": {
               "kind": "C",
               "text": "非常，是非"
+            },
+            "appearsIn": {
+              "char": "靠",
+              "reading": "kào",
+              "gloss": "lean on"
             }
           },
           "jp": {
             "name": "非",
-            "reading": "",
+            "reading": "ヒ",
             "gloss": "wrong",
             "everyday": {
               "kind": "C",
@@ -11841,7 +13284,9 @@
             }
           },
           "kx": 175,
-          "cnAudioKey": "fei1"
+          "cnAudioKey": "fei1",
+          "cnExAudioKey": "kao4",
+          "jpAudioKey": "hi"
         }
       ]
     },
@@ -11867,7 +13312,7 @@
           },
           "jp": {
             "name": "面",
-            "reading": "",
+            "reading": "メン",
             "gloss": "face",
             "everyday": {
               "kind": "C",
@@ -11876,6 +13321,7 @@
           },
           "kx": 176,
           "cnAudioKey": "mian4",
+          "jpAudioKey": "men",
           "referents": [
             {
               "label": "face",
@@ -11972,19 +13418,32 @@
             "everyday": {
               "kind": "C",
               "text": "皮革；革命"
+            },
+            "appearsIn": {
+              "char": "鞋",
+              "reading": "xié",
+              "gloss": "shoes"
             }
           },
           "jp": {
             "name": "革",
-            "reading": "",
+            "reading": "かわ",
             "gloss": "leather",
             "everyday": {
               "kind": "W",
               "text": "革 かわ"
+            },
+            "appearsIn": {
+              "char": "靴",
+              "reading": "カ",
+              "gloss": "shoes"
             }
           },
           "kx": 177,
           "cnAudioKey": "ge2",
+          "cnExAudioKey": "xie2",
+          "jpAudioKey": "kawa",
+          "jpExAudioKey": "ka",
           "referents": [
             {
               "label": "leather",
@@ -12021,15 +13480,22 @@
           },
           "jp": {
             "name": "韋",
-            "reading": "",
+            "reading": "なめしがわ",
             "gloss": "tanned leather",
             "everyday": {
               "kind": "M",
               "text": "なめしがわ"
+            },
+            "appearsIn": {
+              "char": "韓",
+              "reading": "カン",
+              "gloss": "Korea"
             }
           },
           "kx": 178,
           "cnAudioKey": "wei2",
+          "jpAudioKey": "nameshigawa",
+          "jpExAudioKey": "kan",
           "referents": [
             {
               "label": "tanned leather",
@@ -12065,7 +13531,7 @@
           },
           "jp": {
             "name": "韭",
-            "reading": "",
+            "reading": "キュウ",
             "gloss": "leek",
             "everyday": {
               "kind": "C",
@@ -12074,6 +13540,7 @@
           },
           "kx": 179,
           "cnAudioKey": "jiu3",
+          "jpAudioKey": "kyuu",
           "referents": [
             {
               "label": "leek",
@@ -12135,6 +13602,11 @@
             "everyday": {
               "kind": "C",
               "text": "声音 shēngyīn；音乐"
+            },
+            "appearsIn": {
+              "char": "章",
+              "reading": "zhāng",
+              "gloss": "composition"
             }
           },
           "jp": {
@@ -12145,11 +13617,18 @@
             "everyday": {
               "kind": "W",
               "text": "音 おと"
+            },
+            "appearsIn": {
+              "char": "響",
+              "reading": "キョウ",
+              "gloss": "echo"
             }
           },
           "kx": 180,
           "cnAudioKey": "yin1",
+          "cnExAudioKey": "zhang1",
           "jpAudioKey": "oto",
+          "jpExAudioKey": "kyou",
           "referents": [
             {
               "label": "sound",
@@ -12182,20 +13661,33 @@
               "kind": "W",
               "form": "页",
               "text": "页 yè；一页"
+            },
+            "appearsIn": {
+              "char": "顶",
+              "reading": "dǐng",
+              "gloss": "top"
             }
           },
           "jp": {
             "name": "頁",
-            "reading": "",
+            "reading": "おおがい",
             "gloss": "page; head",
             "everyday": {
               "kind": "M",
               "text": "おおがい；頁 ページ"
+            },
+            "appearsIn": {
+              "char": "題",
+              "reading": "ダイ",
+              "gloss": "topic"
             }
           },
           "kx": 181,
           "kxNote": "originally a head",
           "cnAudioKey": "ye4",
+          "cnExAudioKey": "ding3",
+          "jpAudioKey": "oogai",
+          "jpExAudioKey": "dai",
           "referents": [
             {
               "label": "page; head",
@@ -12263,11 +13755,16 @@
               "kind": "W",
               "form": "风",
               "text": "风 fēng"
+            },
+            "appearsIn": {
+              "char": "飘",
+              "reading": "piāo",
+              "gloss": "whirlwind"
             }
           },
           "jp": {
             "name": "風",
-            "reading": "",
+            "reading": "かぜ",
             "gloss": "wind",
             "everyday": {
               "kind": "W",
@@ -12284,6 +13781,8 @@
           },
           "kx": 182,
           "cnAudioKey": "feng1",
+          "cnExAudioKey": "piao1",
+          "jpAudioKey": "kaze",
           "referents": [
             {
               "label": "wind",
@@ -12330,7 +13829,7 @@
           },
           "jp": {
             "name": "飛",
-            "reading": "",
+            "reading": "とぶ",
             "gloss": "fly",
             "everyday": {
               "kind": "W",
@@ -12339,6 +13838,7 @@
           },
           "kx": 183,
           "cnAudioKey": "fei1",
+          "jpAudioKey": "tobu",
           "referents": [
             {
               "label": "fly",
@@ -12425,20 +13925,33 @@
             "everyday": {
               "kind": "C",
               "text": "吃 chī；食物，食堂"
+            },
+            "appearsIn": {
+              "char": "饭",
+              "reading": "fàn",
+              "gloss": "cooked rice"
             }
           },
           "jp": {
             "name": "食",
-            "reading": "",
+            "reading": "たべる",
             "gloss": "eat",
             "everyday": {
               "kind": "W",
               "text": "食べる たべる"
+            },
+            "appearsIn": {
+              "char": "館",
+              "reading": "カン",
+              "gloss": "building"
             }
           },
           "kx": 184,
           "kxNote": "as a part: 饣 (CN), 飠 (JP)",
           "cnAudioKey": "shi2",
+          "cnExAudioKey": "fan4",
+          "jpAudioKey": "taberu",
+          "jpExAudioKey": "kan",
           "referents": [
             {
               "label": "eat",
@@ -12524,7 +14037,7 @@
           },
           "jp": {
             "name": "首",
-            "reading": "",
+            "reading": "くび",
             "gloss": "head",
             "everyday": {
               "kind": "W",
@@ -12534,6 +14047,7 @@
           "kx": 185,
           "kxNote": "CN 首 in words means head (首都 capital); JP 首 is the neck",
           "cnAudioKey": "shou3",
+          "jpAudioKey": "kubi",
           "referents": [
             {
               "label": "head",
@@ -12594,7 +14108,7 @@
           },
           "jp": {
             "name": "香",
-            "reading": "",
+            "reading": "コウ",
             "gloss": "fragrant",
             "everyday": {
               "kind": "C",
@@ -12602,7 +14116,8 @@
             }
           },
           "kx": 186,
-          "cnAudioKey": "xiang1"
+          "cnAudioKey": "xiang1",
+          "jpAudioKey": "kou"
         }
       ]
     },
@@ -12624,15 +14139,25 @@
               "kind": "W",
               "form": "马",
               "text": "马 mǎ"
+            },
+            "appearsIn": {
+              "char": "骑",
+              "reading": "qí",
+              "gloss": "ride horseback"
             }
           },
           "jp": {
             "name": "馬",
-            "reading": "",
+            "reading": "うま",
             "gloss": "horse",
             "everyday": {
               "kind": "W",
               "text": "馬 うま"
+            },
+            "appearsIn": {
+              "char": "験",
+              "reading": "ケン",
+              "gloss": "verification"
             }
           },
           "script": {
@@ -12645,6 +14170,9 @@
           },
           "kx": 187,
           "cnAudioKey": "ma3",
+          "cnExAudioKey": "qi2",
+          "jpAudioKey": "uma",
+          "jpExAudioKey": "ken",
           "referents": [
             {
               "label": "horse",
@@ -12701,7 +14229,7 @@
                 },
                 {
                   "src": "../shared/referents/horse-11.webp",
-                  "credit": "Nokota_Horses.jpg: François Marchal derivative work: Dana boomer (talk)",
+                  "credit": "François Marchal; derivative by Dana boomer",
                   "license": "CC BY-SA 3.0"
                 },
                 {
@@ -12740,15 +14268,22 @@
           },
           "jp": {
             "name": "骨",
-            "reading": "",
+            "reading": "ほね",
             "gloss": "bone",
             "everyday": {
               "kind": "W",
               "text": "骨 ほね"
+            },
+            "appearsIn": {
+              "char": "髄",
+              "reading": "ズイ",
+              "gloss": "marrow"
             }
           },
           "kx": 188,
           "cnAudioKey": "gu3",
+          "jpAudioKey": "hone",
+          "jpExAudioKey": "zui",
           "referents": [
             {
               "label": "bone",
@@ -12765,7 +14300,7 @@
                 },
                 {
                   "src": "../shared/referents/bone-03.webp",
-                  "credit": "Matteo De Stefano/MUSE This file was uploaded by MUSE - Science Museum of Trento in cooperation with Wikimedia Italia.",
+                  "credit": "Matteo De Stefano / MUSE – Science Museum of Trento",
                   "license": "CC BY-SA 3.0"
                 },
                 {
@@ -12794,7 +14329,7 @@
           },
           "jp": {
             "name": "高",
-            "reading": "",
+            "reading": "たかい",
             "gloss": "tall",
             "everyday": {
               "kind": "W",
@@ -12803,6 +14338,7 @@
           },
           "kx": 189,
           "cnAudioKey": "gao1",
+          "jpAudioKey": "takai",
           "referents": [
             {
               "label": "tall",
@@ -12853,15 +14389,22 @@
           },
           "jp": {
             "name": "髟",
-            "reading": "",
+            "reading": "ヒュウ",
             "gloss": "long hair",
             "everyday": {
               "kind": "M",
               "text": "髪 かみ"
+            },
+            "appearsIn": {
+              "char": "髪",
+              "reading": "ハツ",
+              "gloss": "hair of the head"
             }
           },
           "kx": 190,
           "cnAudioKey": "biao1",
+          "jpAudioKey": "hyuu",
+          "jpExAudioKey": "hatsu",
           "referents": [
             {
               "label": "long hair",
@@ -12903,7 +14446,7 @@
                 },
                 {
                   "src": "../shared/referents/long-hair-08.webp",
-                  "credit": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble). Email the author: David R. Tribble Also see my personal gallery at Google Photos",
+                  "credit": "David R. Tribble (Loadmaster)",
                   "license": "CC BY-SA 3.0"
                 }
               ]
@@ -13045,7 +14588,7 @@
           },
           "jp": {
             "name": "鬯",
-            "reading": "",
+            "reading": "チョウ",
             "gloss": "sacrificial wine",
             "everyday": {
               "kind": "H",
@@ -13054,7 +14597,8 @@
           },
           "kx": 192,
           "kxNote": "ritual wine",
-          "cnAudioKey": "chang4"
+          "cnAudioKey": "chang4",
+          "jpAudioKey": "chou"
         },
         {
           "glyph": "鬲",
@@ -13073,7 +14617,7 @@
           },
           "jp": {
             "name": "鬲",
-            "reading": "",
+            "reading": "カク",
             "gloss": "cauldron",
             "everyday": {
               "kind": "H",
@@ -13083,6 +14627,7 @@
           "kx": 193,
           "kxNote": "ancient cooking pot",
           "cnAudioKey": "li4",
+          "jpAudioKey": "kaku",
           "referents": [
             {
               "label": "cauldron",
@@ -13154,20 +14699,33 @@
             "everyday": {
               "kind": "W",
               "text": "鬼 guǐ"
+            },
+            "appearsIn": {
+              "char": "魔",
+              "reading": "mó",
+              "gloss": "demon"
             }
           },
           "jp": {
             "name": "鬼",
-            "reading": "",
+            "reading": "おに",
             "gloss": "ghost",
             "everyday": {
               "kind": "W",
               "text": "鬼 おに"
+            },
+            "appearsIn": {
+              "char": "魅",
+              "reading": "ミ",
+              "gloss": "fascination"
             }
           },
           "kx": 194,
           "kxNote": "CN 鬼 is a ghost; JP 鬼 is an ogre",
           "cnAudioKey": "gui3",
+          "cnExAudioKey": "mo2",
+          "jpAudioKey": "oni",
+          "jpExAudioKey": "mi",
           "referents": [
             {
               "label": "ghost",
@@ -13236,6 +14794,11 @@
               "kind": "W",
               "form": "鱼",
               "text": "鱼 yú"
+            },
+            "appearsIn": {
+              "char": "鲜",
+              "reading": "xiān",
+              "gloss": "fresh"
             }
           },
           "jp": {
@@ -13246,6 +14809,11 @@
             "everyday": {
               "kind": "W",
               "text": "魚 さかな"
+            },
+            "appearsIn": {
+              "char": "鮮",
+              "reading": "セン",
+              "gloss": "fresh"
             }
           },
           "script": {
@@ -13258,7 +14826,9 @@
           },
           "kx": 195,
           "cnAudioKey": "yu2",
+          "cnExAudioKey": "xian1",
           "jpAudioKey": "sakana",
+          "jpExAudioKey": "sen",
           "referents": [
             {
               "label": "fish",
@@ -13341,6 +14911,11 @@
               "kind": "W",
               "form": "鸟",
               "text": "鸟 niǎo"
+            },
+            "appearsIn": {
+              "char": "鸡",
+              "reading": "jī",
+              "gloss": "chicken"
             }
           },
           "jp": {
@@ -13351,6 +14926,11 @@
             "everyday": {
               "kind": "W",
               "text": "鳥 とり"
+            },
+            "appearsIn": {
+              "char": "鳴",
+              "reading": "メイ",
+              "gloss": "chirp"
             }
           },
           "script": {
@@ -13363,7 +14943,9 @@
           },
           "kx": 196,
           "cnAudioKey": "niao3",
+          "cnExAudioKey": "ji1",
           "jpAudioKey": "tori",
+          "jpExAudioKey": "mei",
           "referents": [
             {
               "label": "bird",
@@ -13425,7 +15007,7 @@
                 },
                 {
                   "src": "../shared/referents/bird-12.webp",
-                  "credit": "Image taken by Alan D. Wilson, and modified by Diliff (cropped and noise reduction applied).",
+                  "credit": "Alan D. Wilson; edited by Diliff",
                   "license": "CC BY-SA 2.5"
                 },
                 {
@@ -13465,7 +15047,7 @@
           },
           "jp": {
             "name": "鹵",
-            "reading": "",
+            "reading": "ロ",
             "gloss": "salt",
             "everyday": {
               "kind": "H",
@@ -13474,6 +15056,7 @@
           },
           "kx": 197,
           "cnAudioKey": "lu3",
+          "jpAudioKey": "ro",
           "referents": [
             {
               "label": "salt",
@@ -13539,15 +15122,22 @@
           },
           "jp": {
             "name": "鹿",
-            "reading": "",
+            "reading": "しか",
             "gloss": "deer",
             "everyday": {
               "kind": "W",
               "text": "鹿 しか"
+            },
+            "appearsIn": {
+              "char": "麗",
+              "reading": "レイ",
+              "gloss": "lovely"
             }
           },
           "kx": 198,
           "cnAudioKey": "lu4",
+          "jpAudioKey": "shika",
+          "jpExAudioKey": "rei",
           "referents": [
             {
               "label": "deer",
@@ -13644,16 +15234,23 @@
           },
           "jp": {
             "name": "麦",
-            "reading": "",
+            "reading": "むぎ",
             "gloss": "wheat",
             "everyday": {
               "kind": "W",
               "form": "麦",
               "text": "麦 むぎ"
+            },
+            "appearsIn": {
+              "char": "麺",
+              "reading": "メン",
+              "gloss": "noodles"
             }
           },
           "kx": 199,
           "cnAudioKey": "mai4",
+          "jpAudioKey": "mugi",
+          "jpExAudioKey": "men",
           "referents": [
             {
               "label": "wheat",
@@ -13690,7 +15287,7 @@
                 },
                 {
                   "src": "../shared/referents/wheat-07.svg",
-                  "credit": "Own work",
+                  "credit": "Henry Salomé",
                   "license": "CC BY-SA 3.0"
                 }
               ]
@@ -13714,7 +15311,7 @@
           },
           "jp": {
             "name": "麻",
-            "reading": "",
+            "reading": "あさ",
             "gloss": "hemp",
             "everyday": {
               "kind": "W",
@@ -13723,6 +15320,7 @@
           },
           "kx": 200,
           "cnAudioKey": "ma2",
+          "jpAudioKey": "asa",
           "referents": [
             {
               "label": "hemp",
@@ -13780,7 +15378,7 @@
           },
           "jp": {
             "name": "黄",
-            "reading": "",
+            "reading": "コウ",
             "gloss": "yellow",
             "everyday": {
               "kind": "C",
@@ -13790,6 +15388,7 @@
           },
           "kx": 201,
           "cnAudioKey": "huang2",
+          "jpAudioKey": "kou",
           "referents": [
             {
               "label": "yellow",
@@ -13895,7 +15494,7 @@
           },
           "jp": {
             "name": "黍",
-            "reading": "",
+            "reading": "ショ",
             "gloss": "millet",
             "everyday": {
               "kind": "H",
@@ -13904,6 +15503,7 @@
           },
           "kx": 202,
           "cnAudioKey": "shu3",
+          "jpAudioKey": "sho",
           "referents": [
             {
               "label": "millet",
@@ -13950,20 +15550,33 @@
             "everyday": {
               "kind": "W",
               "text": "黑 hēi"
+            },
+            "appearsIn": {
+              "char": "墨",
+              "reading": "mò",
+              "gloss": "ink"
             }
           },
           "jp": {
             "name": "黒",
-            "reading": "",
+            "reading": "くろ",
             "gloss": "black",
             "everyday": {
               "kind": "W",
               "form": "黒",
               "text": "黒 くろ"
+            },
+            "appearsIn": {
+              "char": "黙",
+              "reading": "モク",
+              "gloss": "silence"
             }
           },
           "kx": 203,
           "cnAudioKey": "hei1",
+          "cnExAudioKey": "mo4",
+          "jpAudioKey": "kuro",
+          "jpExAudioKey": "moku",
           "referents": [
             {
               "label": "black",
@@ -14039,7 +15652,7 @@
           },
           "jp": {
             "name": "黹",
-            "reading": "",
+            "reading": "チ",
             "gloss": "embroidery",
             "everyday": {
               "kind": "M",
@@ -14048,6 +15661,7 @@
           },
           "kx": 204,
           "cnAudioKey": "zhi3",
+          "jpAudioKey": "chi",
           "referents": [
             {
               "label": "embroidery",
@@ -14129,7 +15743,7 @@
                 },
                 {
                   "src": "../shared/referents/embroidery-16.webp",
-                  "credit": "Donata Kaczocha https://ckis.kalisz.pl/folklor-tworcy/donata-kaczocha-hafciarka-i-koronkarka-z-glogowej/",
+                  "credit": "Donata Kaczocha",
                   "license": "CC BY-SA 4.0"
                 }
               ]
@@ -14160,7 +15774,7 @@
           },
           "jp": {
             "name": "黽",
-            "reading": "",
+            "reading": "ボウ",
             "gloss": "frog",
             "everyday": {
               "kind": "H",
@@ -14169,6 +15783,7 @@
           },
           "kx": 205,
           "cnAudioKey": "min3",
+          "jpAudioKey": "bou",
           "referents": [
             {
               "label": "frog",
@@ -14225,7 +15840,7 @@
                 },
                 {
                   "src": "../shared/referents/frog-11.webp",
-                  "credit": "JJ Harrison (https://www.jjharrison.com.au/)",
+                  "credit": "JJ Harrison",
                   "license": "CC BY-SA 3.0"
                 },
                 {
@@ -14254,7 +15869,7 @@
           },
           "jp": {
             "name": "鼎",
-            "reading": "",
+            "reading": "テイ",
             "gloss": "tripod",
             "everyday": {
               "kind": "H",
@@ -14263,6 +15878,7 @@
           },
           "kx": 206,
           "cnAudioKey": "ding3",
+          "jpAudioKey": "tei",
           "referents": [
             {
               "label": "tripod",
@@ -14313,7 +15929,7 @@
           },
           "jp": {
             "name": "鼓",
-            "reading": "",
+            "reading": "コ",
             "gloss": "drum",
             "everyday": {
               "kind": "C",
@@ -14322,6 +15938,7 @@
           },
           "kx": 207,
           "cnAudioKey": "gu3",
+          "jpAudioKey": "ko",
           "referents": [
             {
               "label": "drum",
@@ -14417,7 +16034,7 @@
           },
           "jp": {
             "name": "鼠",
-            "reading": "",
+            "reading": "ねずみ",
             "gloss": "rat",
             "everyday": {
               "kind": "W",
@@ -14426,6 +16043,7 @@
           },
           "kx": 208,
           "cnAudioKey": "shu3",
+          "jpAudioKey": "nezumi",
           "referents": [
             {
               "label": "rat",
@@ -14497,7 +16115,7 @@
           },
           "jp": {
             "name": "鼻",
-            "reading": "",
+            "reading": "はな",
             "gloss": "nose",
             "everyday": {
               "kind": "W",
@@ -14506,6 +16124,7 @@
           },
           "kx": 209,
           "cnAudioKey": "bi2",
+          "jpAudioKey": "hana",
           "referents": [
             {
               "label": "nose",
@@ -14607,7 +16226,7 @@
           },
           "jp": {
             "name": "斉",
-            "reading": "",
+            "reading": "セイ",
             "gloss": "even",
             "everyday": {
               "kind": "C",
@@ -14617,6 +16236,7 @@
           },
           "kx": 210,
           "cnAudioKey": "qi2",
+          "jpAudioKey": "sei",
           "referents": [
             {
               "label": "even",
@@ -14680,20 +16300,33 @@
               "kind": "C",
               "form": "齿",
               "text": "牙齿 yáchǐ / 牙"
+            },
+            "appearsIn": {
+              "char": "龄",
+              "reading": "líng",
+              "gloss": "age"
             }
           },
           "jp": {
             "name": "歯",
-            "reading": "",
+            "reading": "は",
             "gloss": "tooth",
             "everyday": {
               "kind": "W",
               "form": "歯",
               "text": "歯 は"
+            },
+            "appearsIn": {
+              "char": "齢",
+              "reading": "レイ",
+              "gloss": "age"
             }
           },
           "kx": 211,
           "cnAudioKey": "chi3",
+          "cnExAudioKey": "ling2",
+          "jpAudioKey": "ha",
+          "jpExAudioKey": "rei",
           "referents": [
             {
               "label": "tooth",
@@ -14801,7 +16434,7 @@
           },
           "jp": {
             "name": "竜",
-            "reading": "",
+            "reading": "りゅう",
             "gloss": "dragon",
             "everyday": {
               "kind": "W",
@@ -14811,6 +16444,7 @@
           },
           "kx": 212,
           "cnAudioKey": "long2",
+          "jpAudioKey": "ryuu",
           "referents": [
             {
               "label": "dragon",
@@ -14907,7 +16541,7 @@
           },
           "jp": {
             "name": "亀",
-            "reading": "",
+            "reading": "かめ",
             "gloss": "turtle",
             "everyday": {
               "kind": "W",
@@ -14917,6 +16551,7 @@
           },
           "kx": 213,
           "cnAudioKey": "gui1",
+          "jpAudioKey": "kame",
           "referents": [
             {
               "label": "turtle",
@@ -14953,7 +16588,7 @@
                 },
                 {
                   "src": "../shared/referents/turtle-07.webp",
-                  "credit": "Tokugawapants at English Wikipedia + PiccoloNamek (Modifie version)",
+                  "credit": "Tokugawapants; edited by PiccoloNamek",
                   "license": "CC BY-SA 3.0"
                 },
                 {
@@ -15023,7 +16658,7 @@
           },
           "jp": {
             "name": "龠",
-            "reading": "",
+            "reading": "ヤク",
             "gloss": "flute",
             "everyday": {
               "kind": "H",
@@ -15032,6 +16667,7 @@
           },
           "kx": 214,
           "cnAudioKey": "yue4",
+          "jpAudioKey": "yaku",
           "referents": [
             {
               "label": "flute",
@@ -15543,7 +17179,7 @@
                 },
                 {
                   "src": "../shared/referents/meat-02.webp",
-                  "credit": "https://visualsonline.cancer.gov/details.cfm?imageid=2402",
+                  "credit": "Unknown photographer, National Cancer Institute",
                   "license": "Public Domain"
                 },
                 {
