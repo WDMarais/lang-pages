@@ -3957,6 +3957,24 @@
       "label": "to complete"
     },
     {
+      "id": "g:事",
+      "kind": "glyph",
+      "glyph": "事",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi4",
+      "jpAudioKey": "koto"
+    },
+    {
+      "id": "r:matter",
+      "kind": "referent",
+      "label": "matter"
+    },
+    {
       "id": "g:于",
       "kind": "glyph",
       "glyph": "于",
@@ -4078,6 +4096,49 @@
       "id": "r:cross",
       "kind": "referent",
       "label": "to cross"
+    },
+    {
+      "id": "g:产",
+      "kind": "glyph",
+      "glyph": "产",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chan3",
+      "jpAudioKey": "san",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "產"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:produce",
+      "kind": "referent",
+      "label": "produce"
+    },
+    {
+      "id": "g:京",
+      "kind": "glyph",
+      "glyph": "京",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jing1",
+      "jpAudioKey": "kyou"
+    },
+    {
+      "id": "r:capital",
+      "kind": "referent",
+      "label": "capital"
     },
     {
       "id": "g:什",
@@ -4629,6 +4690,24 @@
       "label": "light"
     },
     {
+      "id": "g:兑",
+      "kind": "glyph",
+      "glyph": "兑",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dui4",
+      "jpAudioKey": "da"
+    },
+    {
+      "id": "r:exchange",
+      "kind": "referent",
+      "label": "exchange"
+    },
+    {
       "id": "g:全",
       "kind": "glyph",
       "glyph": "全",
@@ -4663,6 +4742,31 @@
       "id": "r:public",
       "kind": "referent",
       "label": "public"
+    },
+    {
+      "id": "g:关",
+      "kind": "glyph",
+      "glyph": "关",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "guan1",
+      "jpAudioKey": "kan",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "關"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:shut",
+      "kind": "referent",
+      "label": "shut"
     },
     {
       "id": "g:内",
@@ -4982,7 +5086,41 @@
       "cnAudioKey": "ji1",
       "cnExAudioKey": "deng4",
       "jpAudioKey": "ki",
-      "jpExAudioKey": "sho"
+      "jpExAudioKey": "sho",
+      "senses": [
+        {
+          "gloss": "table",
+          "denotes": "table",
+          "cn": {
+            "readings": [
+              "jī"
+            ],
+            "audioKeys": [
+              "ji1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "キ"
+            ],
+            "audioKeys": [
+              "ki"
+            ]
+          }
+        },
+        {
+          "gloss": "how many; a few",
+          "denotes": "how-many",
+          "cn": {
+            "readings": [
+              "jǐ"
+            ],
+            "audioKeys": [
+              "ji3"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:table",
@@ -5038,6 +5176,11 @@
           "source": "https://www.flickr.com/photos/derek_curry/160387262/"
         }
       ]
+    },
+    {
+      "id": "r:how-many",
+      "kind": "referent",
+      "label": "how many"
     },
     {
       "id": "g:凳",
@@ -5213,6 +5356,24 @@
       "id": "r:manufacture",
       "kind": "referent",
       "label": "to manufacture"
+    },
+    {
+      "id": "g:前",
+      "kind": "glyph",
+      "glyph": "前",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qian2",
+      "jpAudioKey": "mae"
+    },
+    {
+      "id": "r:front",
+      "kind": "referent",
+      "label": "front"
     },
     {
       "id": "g:加",
@@ -5533,8 +5694,19 @@
       "id": "g:占",
       "kind": "glyph",
       "glyph": "占",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhan4",
+      "jpAudioKey": "sen"
+    },
+    {
+      "id": "r:occupy",
+      "kind": "referent",
+      "label": "occupy"
     },
     {
       "id": "g:卩",
@@ -6025,6 +6197,74 @@
       "id": "r:member",
       "kind": "referent",
       "label": "member"
+    },
+    {
+      "id": "g:命",
+      "kind": "glyph",
+      "glyph": "命",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ming4",
+      "jpAudioKey": "inochi"
+    },
+    {
+      "id": "r:life",
+      "kind": "referent",
+      "label": "life",
+      "images": [
+        {
+          "file": "life-01.webp",
+          "credit": "Kimberly Vardeman",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_newborn_baby_in_men.jpg"
+        },
+        {
+          "file": "life-02.webp",
+          "credit": "Pink Sherbet Photography",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Child_Tending_Broken_Baby_Seedling_(3370498053).jpg"
+        },
+        {
+          "file": "life-03.webp",
+          "credit": "Nadiatalent",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Baby_African_violet.jpg"
+        },
+        {
+          "file": "life-04.webp",
+          "credit": "grendelkhan",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/grendelkhan/1739046816/"
+        },
+        {
+          "file": "life-05.webp",
+          "credit": "Muse Rosli",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/muse_rosli/9464795674/"
+        },
+        {
+          "file": "life-06.webp",
+          "credit": "Sami Keinänen",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/sami73/2318653089/"
+        },
+        {
+          "file": "life-07.webp",
+          "credit": "Asamapika",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lycodon_odishii_egg_hatchling.jpg"
+        },
+        {
+          "file": "life-08.webp",
+          "credit": "Mike Pennington",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hatching_skua_egg%2C_Hermaness_-_geograph.org.uk_-_6187228.jpg"
+        }
+      ]
     },
     {
       "id": "g:和",
@@ -7154,11 +7394,40 @@
       ]
     },
     {
+      "id": "g:尤",
+      "kind": "glyph",
+      "glyph": "尤",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "you2",
+      "jpAudioKey": "yuu"
+    },
+    {
+      "id": "r:especially",
+      "kind": "referent",
+      "label": "especially"
+    },
+    {
       "id": "g:就",
       "kind": "glyph",
       "glyph": "就",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jiu4",
+      "jpAudioKey": "shuu"
+    },
+    {
+      "id": "r:at-once",
+      "kind": "referent",
+      "label": "at once"
     },
     {
       "id": "g:屮",
@@ -7584,6 +7853,31 @@
       "id": "r:year",
       "kind": "referent",
       "label": "year"
+    },
+    {
+      "id": "g:并",
+      "kind": "glyph",
+      "glyph": "并",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bing4",
+      "jpAudioKey": "hei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "並"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:combine",
+      "kind": "referent",
+      "label": "combine"
     },
     {
       "id": "g:幺",
@@ -8301,6 +8595,49 @@
       "label": "must"
     },
     {
+      "id": "g:总",
+      "kind": "glyph",
+      "glyph": "总",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zong3",
+      "jpAudioKey": "sou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "總"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:total",
+      "kind": "referent",
+      "label": "total"
+    },
+    {
+      "id": "g:情",
+      "kind": "glyph",
+      "glyph": "情",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qing2",
+      "jpAudioKey": "jou"
+    },
+    {
+      "id": "r:feeling",
+      "kind": "referent",
+      "label": "feeling"
+    },
+    {
       "id": "g:想",
       "kind": "glyph",
       "glyph": "想",
@@ -8501,6 +8838,31 @@
       "label": "a certain"
     },
     {
+      "id": "g:战",
+      "kind": "glyph",
+      "glyph": "战",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhan4",
+      "jpAudioKey": "sen",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "戰"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:battle",
+      "kind": "referent",
+      "label": "battle"
+    },
+    {
       "id": "g:戶",
       "kind": "glyph",
       "glyph": "戶",
@@ -8586,6 +8948,31 @@
       "id": "r:hit",
       "kind": "referent",
       "label": "to hit"
+    },
+    {
+      "id": "g:报",
+      "kind": "glyph",
+      "glyph": "报",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bao4",
+      "jpAudioKey": "hou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "報"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:report",
+      "kind": "referent",
+      "label": "report"
     },
     {
       "id": "g:接",
@@ -9325,6 +9712,62 @@
       "id": "r:have",
       "kind": "referent",
       "label": "to have"
+    },
+    {
+      "id": "g:机",
+      "kind": "glyph",
+      "glyph": "机",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ji1",
+      "jpAudioKey": "tsukue",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "機"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "machine; opportunity",
+          "denotes": "machine",
+          "cn": {
+            "readings": [
+              "jī"
+            ],
+            "audioKeys": [
+              "ji1"
+            ]
+          }
+        },
+        {
+          "gloss": "desk",
+          "denotes": "desk",
+          "jp": {
+            "readings": [
+              "つくえ"
+            ],
+            "audioKeys": [
+              "tsukue"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:machine",
+      "kind": "referent",
+      "label": "machine"
+    },
+    {
+      "id": "r:desk",
+      "kind": "referent",
+      "label": "desk"
     },
     {
       "id": "g:村",
@@ -10238,6 +10681,31 @@
       "label": "fire radical"
     },
     {
+      "id": "g:点",
+      "kind": "glyph",
+      "glyph": "点",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dian3",
+      "jpAudioKey": "ten",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "點"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:dot",
+      "kind": "referent",
+      "label": "dot"
+    },
+    {
       "id": "g:然",
       "kind": "glyph",
       "glyph": "然",
@@ -11117,61 +11585,6 @@
               "nama"
             ]
           }
-        }
-      ]
-    },
-    {
-      "id": "r:life",
-      "kind": "referent",
-      "label": "life",
-      "images": [
-        {
-          "file": "life-01.webp",
-          "credit": "Kimberly Vardeman",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:The_newborn_baby_in_men.jpg"
-        },
-        {
-          "file": "life-02.webp",
-          "credit": "Pink Sherbet Photography",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Child_Tending_Broken_Baby_Seedling_(3370498053).jpg"
-        },
-        {
-          "file": "life-03.webp",
-          "credit": "Nadiatalent",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Baby_African_violet.jpg"
-        },
-        {
-          "file": "life-04.webp",
-          "credit": "grendelkhan",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/grendelkhan/1739046816/"
-        },
-        {
-          "file": "life-05.webp",
-          "credit": "Muse Rosli",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/muse_rosli/9464795674/"
-        },
-        {
-          "file": "life-06.webp",
-          "credit": "Sami Keinänen",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/sami73/2318653089/"
-        },
-        {
-          "file": "life-07.webp",
-          "credit": "Asamapika",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Lycodon_odishii_egg_hatchling.jpg"
-        },
-        {
-          "file": "life-08.webp",
-          "credit": "Mike Pennington",
-          "license": "CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Hatching_skua_egg%2C_Hermaness_-_geograph.org.uk_-_6187228.jpg"
         }
       ]
     },
@@ -14705,8 +15118,19 @@
       "id": "g:表",
       "kind": "glyph",
       "glyph": "表",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "biao3",
+      "jpAudioKey": "omote"
+    },
+    {
+      "id": "r:surface",
+      "kind": "referent",
+      "label": "surface"
     },
     {
       "id": "g:襾",
@@ -15226,6 +15650,26 @@
         "traditional": [
           {
             "glyph": "話"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g:说",
+      "kind": "glyph",
+      "glyph": "说",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shuo1",
+      "jpAudioKey": "setsu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "說"
           }
         ]
       }
@@ -27874,11 +28318,6 @@
       "cnAudioKey": "duo1shao5"
     },
     {
-      "id": "r:how-many",
-      "kind": "referent",
-      "label": "how many"
-    },
-    {
       "id": "w:女人@cn",
       "kind": "word",
       "tier": "word",
@@ -30340,6 +30779,131 @@
       "reading": "あめ",
       "gloss": "rain",
       "jpAudioKey": "ame"
+    },
+    {
+      "id": "w:不必@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不必",
+      "reading": "bùbì",
+      "gloss": "need not; not necessary",
+      "cnAudioKey": "bu4bi4"
+    },
+    {
+      "id": "r:need-not",
+      "kind": "referent",
+      "label": "need not"
+    },
+    {
+      "id": "w:直接@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "直接",
+      "reading": "zhíjiē",
+      "gloss": "direct; directly; straight",
+      "cnAudioKey": "zhi2jie1"
+    },
+    {
+      "id": "r:direct",
+      "kind": "referent",
+      "label": "direct"
+    },
+    {
+      "id": "w:再次@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "再次",
+      "reading": "zàicì",
+      "gloss": "once more; a second time; again",
+      "cnAudioKey": "zai4ci4"
+    },
+    {
+      "id": "w:再见@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "再见",
+      "reading": "zàijiàn",
+      "gloss": "goodbye; see you again",
+      "cnAudioKey": "zai4jian4"
+    },
+    {
+      "id": "w:一直@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "一直",
+      "reading": "yīzhí",
+      "gloss": "all along; continuously; straight ahead",
+      "cnAudioKey": "yi1zhi2"
+    },
+    {
+      "id": "w:做出@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "做出",
+      "reading": "zuòchū",
+      "gloss": "make; produce; come up with (a decision, contribution)",
+      "cnAudioKey": "zuo4chu1"
+    },
+    {
+      "id": "w:必要@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "必要",
+      "reading": "bìyào",
+      "gloss": "necessary; essential",
+      "cnAudioKey": "bi4yao4"
+    },
+    {
+      "id": "r:necessary",
+      "kind": "referent",
+      "label": "necessary"
+    },
+    {
+      "id": "w:不再@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不再",
+      "reading": "bùzài",
+      "gloss": "no longer; not any more",
+      "cnAudioKey": "bu4zai4"
+    },
+    {
+      "id": "r:no-longer",
+      "kind": "referent",
+      "label": "no longer"
+    },
+    {
+      "id": "w:接着@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "接着",
+      "reading": "jiēzhe",
+      "gloss": "then; next; carry on; follow on",
+      "cnAudioKey": "jie1zhe5"
+    },
+    {
+      "id": "w:文件@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "文件",
+      "reading": "wénjiàn",
+      "gloss": "document; file",
+      "cnAudioKey": "wen2jian4"
+    },
+    {
+      "id": "r:document",
+      "kind": "referent",
+      "label": "document"
     }
   ]
 }

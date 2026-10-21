@@ -1443,6 +1443,22 @@
           }
         },
         {
+          "glyph": "事",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "shi4",
+          "jpAudioKey": "koto",
+          "cn": {
+            "name": "事", "reading": "shì", "gloss": "matter; affair; thing",
+            "extra": "事情、没事、故事、同事"
+          },
+          "jp": {
+            "name": "事", "reading": "こと", "gloss": "matter; thing",
+            "extra": "漢字「事」(ジ · こと) · 事(こと)、仕事(しごと)、大事(だいじ)、食事(しょくじ)"
+          }
+        },
+        {
           "glyph": "于",
           "tag": "char",
           "image": "",
@@ -1526,6 +1542,39 @@
           "jp": {
             "name": "交", "reading": "まじわる", "gloss": "cross; mix; exchange",
             "extra": "漢字「交」(まじ.わる、ま.ぜる、か.わす · コウ) · 交通(こうつう)、交番(こうばん)、交差点(こうさてん)"
+          }
+        },
+        {
+          "glyph": "产",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "chan3",
+          "jpAudioKey": "san",
+          "script": {"traditional": [{"glyph": "產"}]},
+          "cn": {
+            "name": "产", "reading": "chǎn", "gloss": "produce; give birth",
+            "extra": "生产、产品、财产 · 亠 + 丷 + 厂 · 繁体作產"
+          },
+          "jp": {
+            "name": "産", "reading": "サン", "gloss": "produce; give birth",
+            "extra": "漢字「産」(サン · う.む) · 生産(せいさん)、お土産(おみやげ) · 中文簡体作「产」"
+          }
+        },
+        {
+          "glyph": "京",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jing1",
+          "jpAudioKey": "kyou",
+          "cn": {
+            "name": "京", "reading": "jīng", "gloss": "capital (city)",
+            "extra": "北京、南京、京剧 · 亠 + 口 + 小"
+          },
+          "jp": {
+            "name": "京", "reading": "キョウ", "gloss": "capital",
+            "extra": "漢字「京」(キョウ・ケイ · みやこ) · 東京(とうきょう)、京都(きょうと)"
           }
         },
         {
@@ -1891,6 +1940,22 @@
           }
         },
         {
+          "glyph": "兑",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "dui4",
+          "jpAudioKey": "da",
+          "cn": {
+            "name": "兑", "reading": "duì", "gloss": "exchange; convert",
+            "extra": "兑换 · 说、脱、税、阅 的声旁 · 丷 + 兄"
+          },
+          "jp": {
+            "name": "兌", "reading": "ダ", "gloss": "exchange",
+            "extra": "漢字「兌」(ダ) · 兌換(だかん) · 説(セツ)・脱(ダツ)・税(ゼイ) の音符"
+          }
+        },
+        {
           "glyph": "全",
           "tag": "char",
           "image": "",
@@ -1920,6 +1985,23 @@
           "jp": {
             "name": "公", "reading": "コウ", "gloss": "public; official",
             "extra": "漢字「公」(コウ · おおやけ) · 公園(こうえん)、公開(こうかい)、公平(こうへい)"
+          }
+        },
+        {
+          "glyph": "关",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "guan1",
+          "jpAudioKey": "kan",
+          "script": {"traditional": [{"glyph": "關"}]},
+          "cn": {
+            "name": "关", "reading": "guān", "gloss": "shut; close; turn off; concern",
+            "extra": "关门、关系、有关 · 丷 + 天 · 繁体作關"
+          },
+          "jp": {
+            "name": "関", "reading": "カン", "gloss": "barrier; connection",
+            "extra": "漢字「関」(カン · せき · かか.わる) · 関係(かんけい)、玄関(げんかん) · 中文簡体作「关」"
           }
         },
         {
@@ -2090,6 +2172,22 @@
           }
         },
         {
+          "glyph": "前",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "qian2",
+          "jpAudioKey": "mae",
+          "cn": {
+            "name": "前", "reading": "qián", "gloss": "front; before",
+            "extra": "前面、以前、前天、向前"
+          },
+          "jp": {
+            "name": "前", "reading": "まえ", "gloss": "front; before",
+            "extra": "漢字「前」(ゼン · まえ) · 前(まえ)、名前(なまえ)、午前(ごぜん)"
+          }
+        },
+        {
           "glyph": "加",
           "tag": "char",
           "image": "",
@@ -2224,6 +2322,22 @@
           "jp": {
             "name": "半", "reading": "ハン", "gloss": "half",
             "extra": "漢字「半」(ハン · なか-ば) · 半分(はんぶん)、半日(はんにち)"
+          }
+        },
+        {
+          "glyph": "占",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zhan4",
+          "jpAudioKey": "sen",
+          "cn": {
+            "name": "占", "reading": "zhàn", "gloss": "occupy; take up",
+            "extra": "占领、占有 · zhān：占卜 · ⺊ + 口"
+          },
+          "jp": {
+            "name": "占", "reading": "セン", "gloss": "occupy; divine",
+            "extra": "漢字「占」(セン · し.める · うらな.う) · 占める(しめる)、占い(うらない)"
           }
         },
         {
@@ -2527,6 +2641,22 @@
           "jp": {
             "name": "員", "reading": "イン", "gloss": "member; employee",
             "extra": "漢字「員」(イン) · 会員(かいいん)、社員(しゃいん)、店員(てんいん)"
+          }
+        },
+        {
+          "glyph": "命",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ming4",
+          "jpAudioKey": "inochi",
+          "cn": {
+            "name": "命", "reading": "mìng", "gloss": "life; fate; order",
+            "extra": "生命、命运、命令 · 令 + 口"
+          },
+          "jp": {
+            "name": "命", "reading": "いのち", "gloss": "life; command",
+            "extra": "漢字「命」(メイ・ミョウ · いのち) · 命(いのち)、生命(せいめい)、命令(めいれい)"
           }
         },
         {
@@ -3061,6 +3191,38 @@
           }
         },
         {
+          "glyph": "尤",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "you2",
+          "jpAudioKey": "yuu",
+          "cn": {
+            "name": "尤", "reading": "yóu", "gloss": "especially; outstanding",
+            "extra": "尤其、尤为 · 尢 + 丶"
+          },
+          "jp": {
+            "name": "尤", "reading": "ユウ", "gloss": "especially; outstanding",
+            "extra": "漢字「尤」(ユウ · もっと.も) · 尤も(もっとも)"
+          }
+        },
+        {
+          "glyph": "就",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jiu4",
+          "jpAudioKey": "shuu",
+          "cn": {
+            "name": "就", "reading": "jiù", "gloss": "at once; then; just",
+            "extra": "就是、成就、我就来 · 京 + 尤"
+          },
+          "jp": {
+            "name": "就", "reading": "シュウ", "gloss": "take up; concerning",
+            "extra": "漢字「就」(シュウ・ジュ · つ.く) · 就職(しゅうしょく)、成就(じょうじゅ)"
+          }
+        },
+        {
           "glyph": "己",
           "tag": "char",
           "image": "",
@@ -3164,6 +3326,23 @@
           "jp": {
             "name": "年", "reading": "とし", "gloss": "year",
             "extra": "漢字「年」(とし · ネン) · 今年(ことし)、一年(いちねん)"
+          }
+        },
+        {
+          "glyph": "并",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "bing4",
+          "jpAudioKey": "hei",
+          "script": {"traditional": [{"glyph": "並"}]},
+          "cn": {
+            "name": "并", "reading": "bìng", "gloss": "combine; side by side; and",
+            "extra": "并且、合并、并不 · 丷 + 开 · 繁体作並/併"
+          },
+          "jp": {
+            "name": "並", "reading": "ヘイ", "gloss": "row; line up; ordinary",
+            "extra": "漢字「並」(ヘイ · なら.ぶ · なみ) · 並ぶ(ならぶ)、並木(なみき) · 中文簡体作「并」"
           }
         },
         {
@@ -3369,6 +3548,39 @@
           }
         },
         {
+          "glyph": "总",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zong3",
+          "jpAudioKey": "sou",
+          "script": {"traditional": [{"glyph": "總"}]},
+          "cn": {
+            "name": "总", "reading": "zǒng", "gloss": "total; overall; always",
+            "extra": "总是、总共、总统 · 丷 + 口 + 心 · 繁体作總"
+          },
+          "jp": {
+            "name": "総", "reading": "ソウ", "gloss": "total; general",
+            "extra": "漢字「総」(ソウ · す.べて) · 総理(そうり)、総合(そうごう) · 中文簡体作「总」"
+          }
+        },
+        {
+          "glyph": "情",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "qing2",
+          "jpAudioKey": "jou",
+          "cn": {
+            "name": "情", "reading": "qíng", "gloss": "feeling; affection; situation",
+            "extra": "感情、爱情、事情、情况 · 忄 + 青"
+          },
+          "jp": {
+            "name": "情", "reading": "ジョウ", "gloss": "feeling; emotion",
+            "extra": "漢字「情」(ジョウ · なさ.け) · 感情(かんじょう)、情報(じょうほう)"
+          }
+        },
+        {
           "glyph": "想",
           "tag": "char",
           "image": "",
@@ -3468,6 +3680,23 @@
           }
         },
         {
+          "glyph": "战",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zhan4",
+          "jpAudioKey": "sen",
+          "script": {"traditional": [{"glyph": "戰"}]},
+          "cn": {
+            "name": "战", "reading": "zhàn", "gloss": "battle; war; fight",
+            "extra": "战争、战斗、挑战 · 占 + 戈 · 繁体作戰"
+          },
+          "jp": {
+            "name": "戦", "reading": "セン", "gloss": "war; battle",
+            "extra": "漢字「戦」(セン · たたか.う · いくさ) · 戦争(せんそう)、戦う(たたかう) · 中文簡体作「战」"
+          }
+        },
+        {
           "glyph": "戶",
           "tag": "char",
           "image": "",
@@ -3504,6 +3733,23 @@
           "jp": {
             "name": "打", "reading": "うつ", "gloss": "to hit; to strike",
             "extra": "漢字「打」(う-つ · ダ) · 打つ(うつ)、打者(だしゃ)、打楽器(だがっき)"
+          }
+        },
+        {
+          "glyph": "报",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "bao4",
+          "jpAudioKey": "hou",
+          "script": {"traditional": [{"glyph": "報"}]},
+          "cn": {
+            "name": "报", "reading": "bào", "gloss": "report; newspaper",
+            "extra": "报纸、报告、报名 · 扌 + 卩 + 又 · 繁体作報"
+          },
+          "jp": {
+            "name": "報", "reading": "ホウ", "gloss": "report; news",
+            "extra": "漢字「報」(ホウ · むく.いる) · 報告(ほうこく)、情報(じょうほう) · 中文簡体作「报」"
           }
         },
         {
@@ -3772,6 +4018,23 @@
           "jp": {
             "name": "有", "reading": "ある", "gloss": "to exist; to have",
             "extra": "漢字「有」(あ-る · ユウ・ウ) · 有る、有名(ゆうめい)"
+          }
+        },
+        {
+          "glyph": "机",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ji1",
+          "jpAudioKey": "tsukue",
+          "script": {"traditional": [{"glyph": "機"}]},
+          "cn": {
+            "name": "机", "reading": "jī", "gloss": "machine; opportunity",
+            "extra": "机器、飞机、手机、机会 · 木 + 几 · 繁体作機"
+          },
+          "jp": {
+            "name": "机", "reading": "つくえ", "gloss": "desk",
+            "extra": "漢字「机」(キ · つくえ) · 机(つくえ) · 日本語では「つくえ」、中文「机」は機の簡体"
           }
         },
         {
@@ -4070,6 +4333,23 @@
           "jp": {
             "name": "海", "reading": "うみ", "gloss": "sea",
             "extra": "漢字「海」(うみ · カイ) · 海(うみ)、海外(かいがい)、日本海(にほんかい)"
+          }
+        },
+        {
+          "glyph": "点",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "dian3",
+          "jpAudioKey": "ten",
+          "script": {"traditional": [{"glyph": "點"}]},
+          "cn": {
+            "name": "点", "reading": "diǎn", "gloss": "dot; point; o'clock",
+            "extra": "一点、三点钟、点头 · 占 + 灬 · 繁体作點"
+          },
+          "jp": {
+            "name": "点", "reading": "テン", "gloss": "dot; point; mark",
+            "extra": "漢字「点」(テン) · 点数(てんすう)、百点(ひゃくてん) · 旧字「點」"
           }
         },
         {
@@ -4974,6 +5254,22 @@
           }
         },
         {
+          "glyph": "表",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "biao3",
+          "jpAudioKey": "omote",
+          "cn": {
+            "name": "表", "reading": "biǎo", "gloss": "surface; list; meter; watch",
+            "extra": "表面、表格、手表、表示 · 龶 + 𧘇 · 繁体「錶」(手表)"
+          },
+          "jp": {
+            "name": "表", "reading": "おもて", "gloss": "surface; table; chart",
+            "extra": "漢字「表」(ヒョウ · おもて · あらわ.す) · 表(おもて)、表す(あらわす)、時刻表(じこくひょう)"
+          }
+        },
+        {
           "glyph": "西",
           "tag": "char",
           "image": "",
@@ -5155,6 +5451,23 @@
           "jp": {
             "name": "話", "reading": "はなし", "gloss": "talk; story; speech",
             "extra": "漢字「話」(はなし · ワ) · 話す(はなす)、電話(でんわ)、会話(かいわ)"
+          }
+        },
+        {
+          "glyph": "说",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "shuo1",
+          "jpAudioKey": "setsu",
+          "script": {"traditional": [{"glyph": "說"}]},
+          "cn": {
+            "name": "说", "reading": "shuō", "gloss": "say; speak",
+            "extra": "说话、小说、听说 · 讠 + 兑 · 繁体作說"
+          },
+          "jp": {
+            "name": "説", "reading": "セツ", "gloss": "explain; theory",
+            "extra": "漢字「説」(セツ・ゼイ · と.く) · 説明(せつめい)、小説(しょうせつ) · 中文簡体作「说」"
           }
         },
         {
