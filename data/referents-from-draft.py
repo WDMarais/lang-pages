@@ -6,7 +6,8 @@ the public /kangxi/ cards show a referent's images from data/referents.json. Thi
 bridges the two for an EXPLICIT list of radicals: per radical it takes the lead (the
 ★ in draft/kangxi/notes.json, else the first touchstone — reported, never silent),
 then the following touchstones, until the radical's referent holds --total images.
-Tier overrides from notes.json apply. It writes decision rows only; the fold itself
+Tier overrides from notes.json apply; a radical marked `ceiling: sentence` (no
+stand-alone picture can carry it) is skipped, said on stderr. It writes decision rows only; the fold itself
 (licence guard, dedupe by source, WebP, referents.json) stays referents-from-qc.py's.
 
     python3 data/referents-from-draft.py 86 85 75 > /tmp/draft-picks.json
@@ -78,6 +79,9 @@ def main():
     rows = []
     for n in args.nums:
         rad = gallery[n]
+        if notes.get(str(n), {}).get("ceiling") == "sentence":
+            print(f"  {n} {rad['glyph']}: ceiling = sentence — no touchstone to fold, skipped", file=sys.stderr)
+            continue
         rid = d2g.get(rad["glyph"], f"r:{rad['slug']}")
         folded = referents.get(rid[2:], {}).get("images", [])
         have_sources = {imaging.source_key(im.get("source", "")) for im in folded}

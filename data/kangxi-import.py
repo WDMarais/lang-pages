@@ -34,7 +34,6 @@ import imaging
 import paths
 
 PACK = paths.DATA / ".cache" / "qc" / "kangxi_radical_imagery"
-DEFAULT_DECISIONS = PACK / "qc-decisions-2026-10-12.json"
 OUT = paths.ROOT / "draft" / "kangxi"
 TIERS = ("keep", "sentence", "pool")      # display order; "rej" never comes in
 
@@ -92,12 +91,14 @@ def convert(src, fmt, dest):
 
 def main():
     ap = argparse.ArgumentParser(description="Bulk-import the Kangxi pack into draft/kangxi/.")
-    ap.add_argument("decisions", nargs="?", default=str(DEFAULT_DECISIONS), help="qc-decisions export")
+    ap.add_argument("decisions", nargs="*", help="qc-decisions exports (default: every "
+                    "qc-decisions-*.json in the pack — the QC export + commons-candidates.py's)")
     ap.add_argument("--apply", action="store_true", help="convert images + write gallery.json")
     ap.add_argument("-j", "--jobs", type=int, default=8, help="parallel conversions")
     args = ap.parse_args()
 
-    rows = paths.read_json(args.decisions)["decisions"]
+    files_in = args.decisions or sorted(PACK.glob("qc-decisions-*.json"))
+    rows = [r for f in files_in for r in paths.read_json(f)["decisions"]]
     radicals, files, refused, unreadable, dups = {}, {}, [], [], 0
     for d in rows:
         if d.get("decision") not in TIERS:

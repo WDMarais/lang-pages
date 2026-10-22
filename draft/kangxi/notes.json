@@ -1,4 +1,264 @@
 {
   "version": 1,
-  "radicals": {}
+  "radicals": {
+    "22": {
+      "note": "SVG diagrams will likely be easiest here - \"right open box\" is a fairly specific thing and can't really refer to objects in the world where right is a relative direction; only on a fixed diagram orientation plane",
+      "images": {
+        "b6996ba9c4e7": {
+          "note": "Opens to the top, not right"
+        }
+      }
+    },
+    "25": {
+      "lead": "10b6eded0a7b",
+      "images": {
+        "d5fbc0d6dadc": {
+          "tier": "sentence"
+        },
+        "cd8eb7016ee5": {
+          "tier": "sentence"
+        },
+        "53a1d37c73b8": {
+          "tier": "sentence"
+        },
+        "3bac052bcdcf": {
+          "tier": "sentence"
+        },
+        "144500efd439": {
+          "tier": "sentence"
+        },
+        "3c4a842cc3dc": {
+          "tier": "keep"
+        },
+        "a315b6914743": {
+          "tier": "keep"
+        },
+        "b7d3793ed1ab": {
+          "tier": "keep"
+        },
+        "5a38579e67f6": {
+          "tier": "keep"
+        },
+        "0bd25798aba9": {
+          "tier": "drop"
+        }
+      }
+    },
+    "56": {
+      "note": "Will need diagram/3D model likely - \"stave\" is pretty specific\n\nWas \"shoot\" also a valid use case? if so some sentences below might count",
+      "images": {
+        "ce25754cdfa2": {
+          "tier": "sentence"
+        },
+        "35520a800df2": {
+          "tier": "sentence"
+        },
+        "660f29940f52": {
+          "tier": "sentence"
+        },
+        "2770a1fe7433": {
+          "tier": "sentence"
+        },
+        "f348fda977d0": {
+          "tier": "sentence"
+        },
+        "67246b47c0c4": {
+          "tier": "sentence",
+          "note": "Keep if \"shoot\" counts"
+        },
+        "75f06b8ce1d4": {
+          "tier": "sentence",
+          "note": "Does \"arrow\" count? this is a kinda stave-like arrow"
+        },
+        "942b4d16d4fe": {
+          "tier": "sentence"
+        },
+        "0d352c1a7d94": {
+          "tier": "sentence"
+        },
+        "5f75598a454d": {
+          "tier": "sentence"
+        },
+        "68d60c9c7aae": {
+          "tier": "sentence"
+        },
+        "4e2fb82ceb19": {
+          "note": "Keep if \"shoot\" counts"
+        },
+        "33c52b06003d": {
+          "note": "Keep if \"shoot\" counts"
+        }
+      }
+    },
+    "131": {
+      "lead": "cd761f97b073",
+      "images": {
+        "657112b76133": {
+          "tier": "drop"
+        },
+        "fe46d9af6545": {
+          "tier": "keep"
+        },
+        "c90116d0bfa2": {
+          "tier": "keep",
+          "note": "Somewhat blurry, look for better shot of the artwork"
+        },
+        "d167f635ecaa": {
+          "tier": "drop"
+        },
+        "b3bf4c0770e5": {
+          "tier": "drop"
+        },
+        "e8699d4dc09a": {
+          "tier": "drop"
+        },
+        "9a0e55cacfaf": {
+          "tier": "sentence"
+        },
+        "306c7e880d96": {
+          "tier": "sentence"
+        },
+        "62c46767e766": {
+          "tier": "sentence"
+        },
+        "9dce062d81d1": {
+          "tier": "sentence"
+        },
+        "dd2160f2d8a4": {
+          "tier": "sentence"
+        },
+        "9b94ecc87143": {
+          "tier": "sentence"
+        },
+        "68c0e0bc9a4e": {
+          "tier": "sentence"
+        },
+        "5d15e729e1d3": {
+          "tier": "drop"
+        },
+        "cd761f97b073": {
+          "tier": "keep"
+        },
+        "94f24438ba58": {
+          "tier": "keep"
+        },
+        "b98697214281": {
+          "tier": "sentence"
+        }
+      }
+    },
+    "133": {
+      "note": "Diagrams here might help - does \"arrive\" apply at home (Japanese \"tadaima\" and all) too? Could supplement with that",
+      "images": {
+        "ef968a38d559": {
+          "tier": "keep"
+        },
+        "65af8286dce5": {
+          "tier": "keep"
+        },
+        "5f71f58042cb": {
+          "tier": "sentence"
+        },
+        "b3a5c2562957": {
+          "tier": "sentence"
+        }
+      }
+    },
+    "136": {
+      "note": "Autofetched images didn't turn out great here, SVG might fit - the magnetic \"oppose\" was good; if we want the \"people in opposition\" I figure sports teams in a directly adversarial sport (tug-of-war, jousting etc) might be a good fit"
+    },
+    "149": {
+      "ceiling": "sentence",
+      "images": {
+        "8324eee9fc45": {
+          "tier": "sentence"
+        },
+        "b73231ef4686": {
+          "tier": "sentence",
+          "note": "Wide shot, see if we can find more specific ones"
+        },
+        "d8ad7ce1d826": {
+          "tier": "sentence",
+          "note": "Somewhat blurry, see if we can find a better version of the painting"
+        },
+        "4719f4b6895e": {
+          "tier": "sentence",
+          "note": "Good metaphor"
+        }
+      }
+    },
+    "161": {
+      "note": "\"Morning\" needs context if not an SVG diagram or so that explicitly indicates time (on a clock, rooster crowing or whatever); you can't *know* that you're seeing early morning vs sunset etc",
+      "ceiling": "sentence",
+      "images": {
+        "354b611fbdc3": {
+          "tier": "sentence"
+        },
+        "c1adf5bae840": {
+          "tier": "sentence"
+        },
+        "86b493df273a": {
+          "tier": "sentence"
+        },
+        "7200ad24e67e": {
+          "tier": "sentence"
+        }
+      }
+    },
+    "186": {
+      "images": {
+        "02214c6980a1": {
+          "tier": "sentence"
+        },
+        "b24ea9ea829c": {
+          "tier": "sentence"
+        },
+        "c9cef46f1082": {
+          "tier": "sentence"
+        },
+        "1fca3603141c": {
+          "tier": "keep"
+        },
+        "aff183ae10c9": {
+          "tier": "keep"
+        },
+        "b668dcd665de": {
+          "tier": "sentence"
+        },
+        "3c918b87d71f": {
+          "tier": "sentence"
+        }
+      }
+    },
+    "192": {
+      "note": "Kind of impossible to know what \"sacrificial wine\" means without the imported context that it is wine for sacrifice; close could be an SVG diagram with highly recognizable sacrifices - altar and wine?",
+      "ceiling": "sentence",
+      "images": {
+        "355d0ca769f4": {
+          "tier": "sentence"
+        },
+        "c6876297e42a": {
+          "tier": "sentence"
+        },
+        "10ebb12c65bd": {
+          "tier": "sentence"
+        },
+        "209931c95ebb": {
+          "tier": "sentence"
+        },
+        "cba7de75524f": {
+          "tier": "sentence"
+        },
+        "d7192c6d7fde": {
+          "tier": "sentence"
+        },
+        "7f7df6460edd": {
+          "tier": "sentence"
+        },
+        "0e8640befbd4": {
+          "tier": "sentence"
+        }
+      }
+    }
+  }
 }

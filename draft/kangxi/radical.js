@@ -30,8 +30,10 @@ const store = {
 
 // ── annotations ──
 // Shape (notes.json, the localStorage layer and Export alike):
-//   {version: 1, radicals: {"85": {lead: id, note, images: {id: {tier, caption: {cn, jp, en}, note, tags}}}}}
+//   {version: 1, radicals: {"85": {lead: id, note, ceiling, images: {id: {tier, caption: {cn, jp, en}, note, tags}}}}}
 // The radical-level note and the per-image notes are private: shown in edit mode only.
+// `ceiling: "sentence"` marks a radical no stand-alone picture can carry (辰 morning, 香
+// fragrance): its best tier is the sentence image, so having no touchstone is not a gap.
 // Keyed by radical first: the same image (same content hash) can sit under two radicals.
 const TIERS = ['keep', 'sentence', 'pool', 'drop'];
 const TIER_KEY = { keep: 'K', sentence: 'S', pool: 'P', drop: '✕' };
@@ -46,6 +48,7 @@ function mergeNotes(...layers) {
     const o = out.radicals[n] || (out.radicals[n] = { images: {} });
     if (r.lead !== undefined) { o.lead = r.lead; }
     if (r.note !== undefined) { o.note = r.note; }
+    if (r.ceiling !== undefined) { o.ceiling = r.ceiling; }
     Object.entries(r.images || {}).forEach(([id, a]) => {
       const prev = o.images[id] || {};
       o.images[id] = { ...prev, ...a, caption: { ...prev.caption, ...a.caption } };
@@ -73,6 +76,7 @@ function prune(notes, byNum) {
     const o = {};
     if (r.lead) { o.lead = r.lead; }
     if (r.note && r.note.trim()) { o.note = r.note.trim(); }
+    if (r.ceiling) { o.ceiling = r.ceiling; }
     if (Object.keys(images).length) { o.images = images; }
     if (Object.keys(o).length) { out.radicals[n] = o; }
   });
@@ -80,7 +84,8 @@ function prune(notes, byNum) {
 }
 
 // A radical as annotated: each image carries its effective tier + its annotation, and
-// the lead is the starred image, else the first touchstone, else the first kept image.
+// the lead is the starred image, else the first image of the radical's top tier (the
+// touchstones, or the sentence images under a sentence ceiling), else the first kept one.
 function effective(r, notes) {
   if (!r) { return null; }
   const rn = notes.radicals[r.num] || {}, ann = rn.images || {};
@@ -90,12 +95,13 @@ function effective(r, notes) {
   });
   const live = images.filter(im => im.tier !== 'drop');
   const starred = live.find(im => im.id === rn.lead) || null;
-  const lead = starred || live.find(im => im.tier === 'keep') || live[0] || null;
-  return { ...r, images, lead, starred, note: rn.note || '' };
+  const ceiling = rn.ceiling || '', top = ceiling === 'sentence' ? 'sentence' : 'keep';
+  const lead = starred || live.find(im => im.tier === top) || live.find(im => im.tier === 'keep') || live[0] || null;
+  return { ...r, images, lead, starred, note: rn.note || '', ceiling };
 }
 
 const localEdits = L => Object.values(L.radicals).reduce(
-  (k, r) => k + Object.keys(r.images || {}).length + (r.lead !== undefined) + (r.note !== undefined), 0);
+  (k, r) => k + Object.keys(r.images || {}).length + (r.lead !== undefined) + (r.note !== undefined) + (r.ceiling !== undefined), 0);
 
 function loadAll() {
   const notes = fetch(KX + 'notes.json').then(r => (r.ok ? r.json() : emptyNotes())).catch(emptyNotes);
@@ -119,7 +125,7 @@ function annotate(D, n, id, patch) {
   store.set(LOCAL, D.local);
   D.notes = mergeNotes(D.base, D.local);
 }
-// A radical-level field (lead, note).
+// A radical-level field (lead, note, ceiling).
 function setRadical(D, n, patch) {
   Object.assign(D.local.radicals[n] || (D.local.radicals[n] = { images: {} }), patch);
   store.set(LOCAL, D.local);
@@ -184,7 +190,8 @@ function renderIndex(D) {
       tiles.push(`<a class="kx-tile" href="${KX}${n}/">
         <div class="kx-thumb">${im ? `<img loading="lazy" src="${KX}${esc(im.file)}" alt="">` : `<span class="kx-thumb-g">${esc(glyph)}</span>`}</div>
         <div class="kx-cap"><span class="kx-g">${esc(glyph)}</span>
-          <span class="kx-cnt" title="touchstones · sentence · pool">${r ? `${k}·${s}·${p}` : '—'}</span><span class="kx-num">${n}</span></div></a>`);
+          <span class="kx-cnt" title="touchstones · sentence · pool">${r ? `${k}·${s}·${p}` : '—'}</span>${r && r.ceiling
+            ? '<span class="kx-ceil-mark" title="ceiling: sentence — no touchstone by design">句</span>' : ''}<span class="kx-num">${n}</span></div></a>`);
     }
     host.innerHTML = (isEditing() ? toolbar(D) : '') + `<div class="kx-grid">${tiles.join('')}</div>`;
     wireTools(D, host, draw);
@@ -245,6 +252,9 @@ const TIER_TEXT = {
   },
 };
 
+// The radical-level ceiling choices: '' = a touchstone is possible (the default).
+const CEILINGS = [['', 'touchstone'], ['sentence', 'sentence only']];
+
 // ★ solid = starred lead; faint = the lead by default (first touchstone), not yet chosen.
 function tierButtons(im, R) {
   const star = im === R.starred ? ' on' : im === R.lead ? ' auto' : '';
@@ -266,7 +276,9 @@ function cell(im, k, R, S) {
 function gallery(R, S) {
   S.order = [];
   if (!R || !R.images.length) { return '<p class="kx-empty">No images yet.</p>'; }
-  return (S.edit ? TIERS : TIERS.slice(0, 3)).map(t => {
+  // Under a sentence ceiling the sentence images lead the page; touchstones, if any, follow.
+  const order = R.ceiling === 'sentence' ? ['sentence', 'keep', 'pool', 'drop'] : TIERS;
+  return order.filter(t => S.edit || t !== 'drop').map(t => {
     let list = R.images.filter(im => im.tier === t);
     if (list.includes(R.lead)) { list = [R.lead, ...list.filter(im => im !== R.lead)]; }
     if (!list.length) { return ''; }
@@ -276,9 +288,11 @@ function gallery(R, S) {
     const body = `<p class="kx-tnote">${note}</p>
       <div class="kx-gal">${list.map((im, j) => cell(im, start + j, R, S)).join('')}</div>`;
     const head = `<span class="kx-tname">${name}</span> <span class="kx-n">${list.length}</span>`;
-    // The pool is the least curated tier: folded by default so the page stays at-a-glance.
+    // The pool is the least curated tier: folded by default so the page stays at-a-glance —
+    // unless it is all there is (no touchstones or sentence images yet), then it opens.
+    const bare = !R.images.some(im => im.tier === 'keep' || im.tier === 'sentence');
     return t === 'pool' || t === 'drop'
-      ? `<details class="kx-tier kx-${t}"${S.open[t] ? ' open' : ''} data-tier="${t}"><summary><h2>${head}</h2></summary>${body}</details>`
+      ? `<details class="kx-tier kx-${t}"${(S.open[t] ?? (t === 'pool' && bare)) ? ' open' : ''} data-tier="${t}"><summary><h2>${head}</h2></summary>${body}</details>`
       : `<section class="kx-tier kx-${t}"><h2>${head}</h2>${body}</section>`;
   }).join('');
 }
@@ -320,13 +334,19 @@ function renderRadical(D, n) {
   const draw = () => {
     document.body.classList.toggle('kx-editing', S.edit);
     drawBody();
-    rnote.innerHTML = S.edit ? `<textarea class="kx-rnote" rows="3"
+    rnote.innerHTML = S.edit ? `<div class="kx-ceil" title="the best tier a picture can reach for this radical">ceiling
+      ${CEILINGS.map(([v, label]) => `<button data-ceil="${v}" class="${R.ceiling === v ? 'on' : ''}">${label}</button>`).join('')}</div>
+      <textarea class="kx-rnote" rows="3"
       placeholder="注 notes on ${esc(glyph)} (radical ${n}) — private">${esc(R.note)}</textarea>` : '';
     if (lb.classList.contains('on')) { show(S.at); }
   };
   // Typing in a note box: save, refresh only the edit count (the box keeps its focus).
   const counted = () => { const l = tools.querySelector('.kx-tools-l'); if (l) { l.textContent = editCount(D); } };
   rnote.oninput = e => { setRadical(D, n, { note: e.target.value }); counted(); };
+  rnote.onclick = e => {
+    const b = e.target.closest('button[data-ceil]');
+    if (b) { setRadical(D, n, { ceiling: b.dataset.ceil }); draw(); }
+  };
   body.oninput = e => {
     if (e.target.classList.contains('kx-inote')) { annotate(D, n, e.target.dataset.id, { note: e.target.value }); counted(); }
   };
