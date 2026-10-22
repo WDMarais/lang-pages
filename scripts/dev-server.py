@@ -7,10 +7,16 @@ static server can't, so this mirrors those rules: a path matching a ROUTE that i
 a real file gets the route's template. Everything else is served as http.server
 would. No auth: /draft/ is open locally, as before.
 
+One write, local only (nginx has no such route, so the live page falls back to a
+download): POST /draft/kangxi/notes saves the draft gallery's notes to the review
+inbox (paths.INBOX, outside the repo). It never touches draft/kangxi/notes.json —
+that is merged after review, by data/draft-notes.py.
+
     python3 scripts/dev-server.py            # :8765, the repo root
     python3 scripts/dev-server.py 9000
 """
 import functools
+import json
 import re
 import sys
 import urllib.parse
@@ -18,6 +24,11 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "data"))
+import paths  # noqa: E402  (data/ isn't a package; the one shared path lives there)
+
+INBOX_FILES = {"/draft/kangxi/notes": "kangxi-notes.json"}
+MAX_BODY = 4 * 1024 * 1024
 
 # (pattern, template) — keep in step with the matching locations in scripts/nginx.conf.
 ROUTES = [
@@ -43,6 +54,31 @@ class Handler(SimpleHTTPRequestHandler):
     def do_HEAD(self):
         self.route()
         super().do_HEAD()
+
+    def do_POST(self):
+        name = INBOX_FILES.get(self.path.partition("?")[0])
+        if not name:
+            return self.send_error(404)
+        size = int(self.headers.get("Content-Length") or 0)
+        if not 0 < size <= MAX_BODY:
+            return self.send_error(413 if size else 400)
+        try:
+            body = json.loads(self.rfile.read(size))
+            if not isinstance(body, dict) or not isinstance(body.get("radicals"), dict):
+                raise ValueError('no "radicals" object')
+        except ValueError as e:
+            return self.send_error(400, str(e))
+        paths.INBOX.mkdir(parents=True, exist_ok=True)
+        dest = paths.INBOX / name
+        tmp = dest.with_suffix(".tmp")
+        paths.write_json(tmp, body)
+        tmp.replace(dest)
+        out = json.dumps({"path": str(dest)}).encode()
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(out)))
+        self.end_headers()
+        self.wfile.write(out)
 
 
 def main():
