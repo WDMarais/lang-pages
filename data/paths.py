@@ -9,11 +9,15 @@ sideways into another script's output. Run the scripts as `python3 data/foo.py`
 `import symbols_io`) resolves with no sys.path juggling.
 """
 import json
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 SYM = DATA / "symbols"
+# Outside the repo: what the owner saves from a local page for review before it's merged
+# (draft/kangxi edit mode → kangxi-notes.json). Never committed, so a fixed absolute path.
+INBOX = Path(os.environ.get("LANG_PAGES_INBOX") or Path.home() / ".lang-pages" / "inbox")
 
 
 def read_json(path):

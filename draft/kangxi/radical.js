@@ -7,8 +7,13 @@
 // Edit mode (✎, or the E key) is the same page with controls: per image a tier
 // (keep / sentence / pool / drop), the lead star, a caption per language (the line
 // saying why it fits), a private note and tags. Annotations layer over the import:
-// notes.json is the committed base, this browser's edits sit on top in localStorage
-// until exported (Export → commit the file as draft/kangxi/notes.json).
+// notes.json is the committed base, this browser's edits sit on top in localStorage.
+// Save hands the merged notes to the dev server's review inbox (~/.lang-pages/inbox/,
+// outside the repo; a download where there's no such route); after review,
+// data/draft-notes.py merges them into notes.json, stamped `merged`. On load the page
+// sheds local edits the base already says, and — once the base carries this browser's
+// last save stamp — every edit that save held, so a reviewer's override can't be undone
+// by a stale local layer.
 //
 // Data (root-absolute, so any page depth works):
 //   /draft/kangxi/gallery.json   data/kangxi-import.py output (gated; never hand-edit)
@@ -29,7 +34,7 @@ const store = {
 };
 
 // ── annotations ──
-// Shape (notes.json, the localStorage layer and Export alike):
+// Shape (notes.json, the localStorage layer and Save alike):
 //   {version: 1, radicals: {"85": {lead: id, note, ceiling, images: {id: {tier, caption: {cn, jp, en}, note, tags}}}}}
 // The radical-level note and the per-image notes are private: shown in edit mode only.
 // `ceiling: "sentence"` marks a radical no stand-alone picture can carry (辰 morning, 香
@@ -41,7 +46,7 @@ const LOCAL = 'kx:notes';
 const emptyNotes = () => ({ version: 1, radicals: {} });
 
 // Field-level overlay: a later layer's value wins, an emptied one ('' / []) included,
-// so clearing a committed caption locally clears it (prune drops the empty on export).
+// so clearing a committed caption locally clears it (prune drops the empty on save).
 function mergeNotes(...layers) {
   const out = emptyNotes();
   layers.forEach(src => Object.entries((src && src.radicals) || {}).forEach(([n, r]) => {
@@ -57,7 +62,7 @@ function mergeNotes(...layers) {
   return out;
 }
 
-// What gets exported: only what differs from the import, empties dropped, trimmed.
+// What gets saved: only what differs from the import, empties dropped, trimmed.
 function prune(notes, byNum) {
   const out = emptyNotes();
   Object.entries(notes.radicals).forEach(([n, r]) => {
@@ -103,6 +108,44 @@ function effective(r, notes) {
 const localEdits = L => Object.values(L.radicals).reduce(
   (k, r) => k + Object.keys(r.images || {}).length + (r.lead !== undefined) + (r.note !== undefined) + (r.ceiling !== undefined), 0);
 
+// The local layer minus every field `ref` already says (an absent tier in `ref` falls
+// back to the import's, when byNum is given). What's left is what this browser adds.
+function dropMatching(local, ref, byNum) {
+  const out = emptyNotes(), same = (a, b) => (a || '') === (b || '');
+  Object.entries(local.radicals).forEach(([n, r]) => {
+    const b = (ref.radicals || {})[n] || {}, bi = b.images || {}, imported = {};
+    ((byNum && byNum[n] && byNum[n].images) || []).forEach(im => (imported[im.id] = im.tier));
+    const o = {}, images = {};
+    ['lead', 'note', 'ceiling'].forEach(f => { if (r[f] !== undefined && !same(r[f], b[f])) { o[f] = r[f]; } });
+    Object.entries(r.images || {}).forEach(([id, a]) => {
+      const p = bi[id] || {}, x = {};
+      if (a.tier !== undefined && a.tier !== (p.tier || imported[id])) { x.tier = a.tier; }
+      const cap = Object.entries(a.caption || {}).filter(([k, v]) => !same(v, (p.caption || {})[k]));
+      if (cap.length) { x.caption = Object.fromEntries(cap); }
+      if (a.note !== undefined && !same(a.note, p.note)) { x.note = a.note; }
+      if (a.tags !== undefined && JSON.stringify(a.tags || []) !== JSON.stringify(p.tags || [])) { x.tags = a.tags; }
+      if (Object.keys(x).length) { images[id] = x; }
+    });
+    if (Object.keys(images).length) { o.images = images; }
+    if (Object.keys(o).length) { out.radicals[n] = o; }
+  });
+  return out;
+}
+
+// This browser's last Save: its stamp + the local layer it held.
+const SAVED = 'kx:saved';
+function reconcile(D) {
+  const snap = store.get(SAVED, null);
+  let L = D.local;
+  if (snap && snap.stamp && D.base.merged === snap.stamp) {
+    L = dropMatching(L, snap.local || emptyNotes());
+    store.del(SAVED);
+  }
+  L = dropMatching(L, D.base, D.byNum);
+  if (localEdits(L)) { store.set(LOCAL, L); } else { store.del(LOCAL); }
+  return L;
+}
+
 function loadAll() {
   const notes = fetch(KX + 'notes.json').then(r => (r.ok ? r.json() : emptyNotes())).catch(emptyNotes);
   return Promise.all([getJSON(KX + 'gallery.json'), getJSON('/kangxi/kangxi.json'), notes])
@@ -112,6 +155,7 @@ function loadAll() {
       const cards = {};
       deck.groups.forEach(g => g.cards.forEach(c => { if (c.kx) { cards[c.kx] = c; } }));
       const D = { byNum, cards, base, local: store.get(LOCAL, emptyNotes()) };
+      D.local = reconcile(D);
       D.notes = mergeNotes(D.base, D.local);
       return D;
     });
@@ -132,15 +176,21 @@ function setRadical(D, n, patch) {
   D.notes = mergeNotes(D.base, D.local);
 }
 
-// ── edit mode + its toolbar (export / import / clear) ──
+// ── edit mode + its toolbar (save / import / clear) ──
 const isEditing = () => store.get('kx:edit', false) === true;
 
-const editCount = D => { const k = localEdits(D.local); return `✎ editing · ${k} unexported edit${k === 1 ? '' : 's'}`; };
+function editCount(D) {
+  const k = localEdits(D.local), snap = store.get(SAVED, null);
+  const saved = snap && JSON.stringify(snap.local) === JSON.stringify(D.local)
+    ? ` · saved for review ${new Date(snap.stamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`
+    : k ? ' · unsaved' : '';
+  return `✎ editing · ${k} local edit${k === 1 ? '' : 's'}${saved}`;
+}
 
 function toolbar(D) {
   const k = localEdits(D.local);
   return `<div class="kx-tools"><span class="kx-tools-l">${editCount(D)}</span>
-    <button data-tool="export" title="download the merged notes → commit as draft/kangxi/notes.json">Export</button>
+    <button data-tool="save" title="hand the notes over for review (~/.lang-pages/inbox/kangxi-notes.json; a download on the live site)">Save</button>
     <button data-tool="import">Import</button>
     <button data-tool="clear"${k ? '' : ' disabled'}>Clear local</button>
     <input type="file" accept="application/json,.json" hidden></div>`;
@@ -149,11 +199,21 @@ function toolbar(D) {
 function wireTools(D, host, redraw) {
   const q = s => host.querySelector(s);
   if (!q('.kx-tools')) { return; }
-  q('[data-tool="export"]').onclick = () => {
-    const blob = new Blob([JSON.stringify(prune(D.notes, D.byNum), null, 2) + '\n'], { type: 'application/json' });
-    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: 'kangxi-notes.json' });
-    a.click();
-    URL.revokeObjectURL(a.href);
+  // The merged notes (pruned to what differs from the import) plus the save stamp and the base they
+  // were built on, so the merge can tell when notes.json moved underneath.
+  q('[data-tool="save"]').onclick = () => {
+    const stamp = new Date().toISOString();
+    const body = JSON.stringify({ ...prune(D.notes, D.byNum), saved: stamp, base: D.base }, null, 2) + '\n';
+    const done = () => { store.set(SAVED, { stamp, local: D.local }); redraw(); };
+    fetch(KX + 'notes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body })
+      .then(r => { if (!r.ok) { throw new Error(r.status); } done(); })
+      .catch(() => {
+        const a = Object.assign(document.createElement('a'),
+          { href: URL.createObjectURL(new Blob([body], { type: 'application/json' })), download: 'kangxi-notes.json' });
+        a.click();
+        URL.revokeObjectURL(a.href);
+        done();
+      });
   };
   const file = q('input[type="file"]');
   q('[data-tool="import"]').onclick = () => file.click();
@@ -170,7 +230,7 @@ function wireTools(D, host, redraw) {
     }).catch(err => alert(`Import failed: ${err.message}`));
   };
   q('[data-tool="clear"]').onclick = () => {
-    if (!confirm('Discard this browser\'s unexported edits?')) { return; }
+    if (!confirm('Discard this browser\'s local edits?')) { return; }
     D.local = emptyNotes();
     store.del(LOCAL);
     D.notes = mergeNotes(D.base, D.local);
