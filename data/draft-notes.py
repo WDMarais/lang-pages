@@ -17,6 +17,7 @@ the local edits the save held once it sees the stamp, so the override sticks.
 Exit: 0 · 1 nothing in the inbox, or notes.json moved underneath (merge without --force).
 """
 import argparse
+import importlib.util
 import sys
 
 import paths
@@ -25,6 +26,14 @@ DRAFT = paths.ROOT / "draft" / "kangxi"
 NOTES = DRAFT / "notes.json"
 SAVE = paths.INBOX / "kangxi-notes.json"
 FIELDS = ("lead", "ceiling", "note")
+
+
+def draft_module():
+    """referents-from-draft.py, for the ★ check it shares with the fold (hyphenated filename)."""
+    spec = importlib.util.spec_from_file_location("draft", paths.DATA / "referents-from-draft.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def body(notes):
@@ -94,6 +103,8 @@ def main():
             lines = changes(save["base"]["radicals"].get(n, {}), current["radicals"].get(n, {}), gallery.get(int(n)))
             if lines:
                 print(f"  {n} " + "\n  ".join(lines), file=sys.stderr)
+    for line in draft_module().lead_problems(save, gallery):
+        print(f"! {line} — fix the tier or the ★ in the page (the fold won't lead with it)", file=sys.stderr)
     if args.action == "show":
         show(save, current, gallery)
         return 0

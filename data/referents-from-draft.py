@@ -38,19 +38,42 @@ def fold_module():
     return mod
 
 
+def tier(im, notes):
+    """An image's tier as annotated: the notes.json override, else the import's."""
+    return notes.get("images", {}).get(im["id"], {}).get("tier", im["tier"])
+
+
+def lead_ok(tier, ceiling):
+    """The ★ is one image of the top tier — a touchstone, or a sentence image under a
+    sentence ceiling — never a tier of its own. Mirrors leadOk in draft/kangxi/radical.js."""
+    return tier == "keep" or (ceiling == "sentence" and tier == "sentence")
+
+
+def lead_problems(notes, gallery):
+    """One line per ★ that is missing from its radical or sits off the top tier."""
+    out = []
+    for n, rn in sorted(notes.get("radicals", {}).items(), key=lambda x: int(x[0])):
+        lead, rad = rn.get("lead"), gallery.get(int(n))
+        if not lead or not rad:
+            continue
+        im = next((im for im in rad["images"] if im["id"] == lead), None)
+        if im is None:
+            out.append(f"{n} {rad['glyph']}: ★ {lead} is not in the gallery")
+        elif not lead_ok(tier(im, rn), rn.get("ceiling")):
+            out.append(f"{n} {rad['glyph']}: ★ {lead} «{im.get('title', '')[:50]}» is {tier(im, rn)}, "
+                       "not on the top tier")
+    return out
+
+
 def candidates(rad, notes, have_sources=()):
     """Every unfolded touchstone of one radical, lead first. A repeat of a picked or
     already-folded image (same source or title, however spelled) is passed over."""
-    over = notes.get("images", {})
-    keep = [im for im in rad["images"]
-            if over.get(im["id"], {}).get("tier", im["tier"]) == "keep"]
-    lead = notes.get("lead")
-    if lead:
-        first = next((im for im in rad["images"] if im["id"] == lead), None)
-    else:
+    keep = [im for im in rad["images"] if tier(im, notes) == "keep"]
+    first = next((im for im in keep if im["id"] == notes.get("lead")), None)
+    if first is None:
         first = keep[0] if keep else None
-        print(f"  {rad['num']} {rad['glyph']}: no ★ lead in notes.json — using the first touchstone",
-              file=sys.stderr)
+        why = "★ is off the top tier" if notes.get("lead") else "no ★ lead in notes.json"
+        print(f"  {rad['num']} {rad['glyph']}: {why} — using the first touchstone", file=sys.stderr)
     order = ([first] if first else []) + [im for im in keep if im is not first]
     seen, out = set(have_sources), []
     for im in order:
