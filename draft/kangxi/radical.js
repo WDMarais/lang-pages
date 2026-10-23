@@ -41,6 +41,9 @@ const store = {
 // fragrance): its best tier is the sentence image, so having no touchstone is not a gap.
 // Keyed by radical first: the same image (same content hash) can sit under two radicals.
 const TIERS = ['keep', 'sentence', 'pool', 'drop'];
+// The ★ lead is one image of the top tier — a touchstone, or a sentence image under a
+// sentence ceiling — never a tier of its own. Mirrored in referents-from-draft.py (lead_ok).
+const leadOk = (tier, ceiling) => tier === 'keep' || (ceiling === 'sentence' && tier === 'sentence');
 const TIER_KEY = { keep: 'K', sentence: 'S', pool: 'P', drop: '✕' };
 const LOCAL = 'kx:notes';
 const emptyNotes = () => ({ version: 1, radicals: {} });
@@ -405,7 +408,12 @@ function renderRadical(D, n) {
   rnote.oninput = e => { setRadical(D, n, { note: e.target.value }); counted(); };
   rnote.onclick = e => {
     const b = e.target.closest('button[data-ceil]');
-    if (b) { setRadical(D, n, { ceiling: b.dataset.ceil }); draw(); }
+    if (!b) { return; }
+    const ceiling = b.dataset.ceil;
+    // Lifting a sentence ceiling unstars a sentence-tier ★: it can't lead a touchstone page.
+    const unstar = R.starred && !leadOk(R.starred.tier, ceiling);
+    setRadical(D, n, unstar ? { ceiling, lead: '' } : { ceiling });
+    draw();
   };
   body.oninput = e => {
     if (e.target.classList.contains('kx-inote')) { annotate(D, n, e.target.dataset.id, { note: e.target.value }); counted(); }
@@ -413,7 +421,16 @@ function renderRadical(D, n) {
 
   // An edit: tier / lead buttons on a tile or in the lightbox.
   const act = (id, what) => {
-    if (what === 'lead') { setRadical(D, n, { lead: R.starred && R.starred.id === id ? '' : id }); } else { annotate(D, n, id, { tier: what }); }
+    const starred = R.starred && R.starred.id === id;
+    if (what === 'lead') {
+      // Starring lifts the image to the top tier; it then sits first in that row.
+      const im = R.images.find(x => x.id === id);
+      if (!starred && im && !leadOk(im.tier, R.ceiling)) { annotate(D, n, id, { tier: R.ceiling === 'sentence' ? 'sentence' : 'keep' }); }
+      setRadical(D, n, { lead: starred ? '' : id });
+    } else {
+      annotate(D, n, id, { tier: what });
+      if (starred && !leadOk(what, R.ceiling)) { setRadical(D, n, { lead: '' }); }   // demoted off the top tier
+    }
     draw();
   };
   body.onclick = e => {

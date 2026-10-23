@@ -45,7 +45,7 @@ def stars(draft, nums):
     for n in nums:
         rad, rn = gallery[n], notes.get(str(n), {})
         im = next((im for im in rad["images"] if im["id"] == rn.get("lead")), None)
-        if im and rn.get("ceiling") != "sentence":
+        if im and rn.get("ceiling") != "sentence" and draft.lead_ok(draft.tier(im, rn), ""):
             rid = d2g.get(rad["glyph"], f"r:{rad['slug']}")
             out.append((n, rad["glyph"], rid[2:], imaging.source_key(im["source"])))
     return out
