@@ -5,10 +5,13 @@ The draft pages (/draft/kangxi/) hold every candidate image per radical with a t
 the public /kangxi/ cards show a referent's images from data/referents.json. This
 bridges the two for an EXPLICIT list of radicals: per radical it takes the lead (the
 ★ in draft/kangxi/notes.json, else the first touchstone — reported, never silent),
-then the following touchstones, until the radical's referent holds --total images.
-Tier overrides from notes.json apply; a radical marked `ceiling: sentence` (no
-stand-alone picture can carry it) is skipped, said on stderr. It writes decision rows only; the fold itself
-(licence guard, dedupe by source, WebP, referents.json) stays referents-from-qc.py's.
+then every other touchstone not yet folded. --total caps the referent at that many
+images, existing included; the keeps it leaves out are named on stderr, and an
+unfolded ★ goes in even past the cap. Tier overrides from notes.json apply; a
+radical marked `ceiling: sentence` (no stand-alone picture can carry it) is skipped,
+said on stderr. It writes decision rows only; the fold itself (licence guard, dedupe
+by source, WebP, referents.json) stays referents-from-qc.py's — data/fold.py runs
+the lot, ★ reorder and build included.
 
     python3 data/referents-from-draft.py 86 85 75 > /tmp/draft-picks.json
     python3 data/referents-from-qc.py /tmp/draft-picks.json --pack draft/kangxi          # dry-run
@@ -35,10 +38,9 @@ def fold_module():
     return mod
 
 
-def picks(rad, notes, room, have_sources=()):
-    """Up to `room` images for one radical: lead first, then the other touchstones. A
-    repeat of a picked or already-folded image (same source or title, however spelled)
-    is passed over, so the next touchstone fills its place."""
+def candidates(rad, notes, have_sources=()):
+    """Every unfolded touchstone of one radical, lead first. A repeat of a picked or
+    already-folded image (same source or title, however spelled) is passed over."""
     over = notes.get("images", {})
     keep = [im for im in rad["images"]
             if over.get(im["id"], {}).get("tier", im["tier"]) == "keep"]
@@ -58,26 +60,36 @@ def picks(rad, notes, room, have_sources=()):
             continue
         seen |= keys
         out.append(im)
-    return out[:max(room, 0)]
+    return out
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("nums", nargs="+", type=int, help="Kangxi radical numbers")
-    ap.add_argument("--total", type=int, default=4, help="images per referent, existing included")
+    ap.add_argument("--total", type=int, help="cap: images per referent, existing included (default: every keep)")
     args = ap.parse_args()
 
+    rows = draft_rows(args.nums, args.total)
+    if rows is None:
+        return 1
+    json.dump({"decisions": rows}, sys.stdout, ensure_ascii=False, indent=2)
+    print()
+    return 0
+
+
+def draft_rows(nums, total):
+    """The decision rows for `nums` (None, said on stderr, when one is not in the gallery)."""
     gallery = {r["num"]: r for r in json.load(open(DRAFT / "gallery.json", encoding="utf-8"))["radicals"]}
     notes = json.load(open(DRAFT / "notes.json", encoding="utf-8")).get("radicals", {})
     referents = json.load(open(paths.DATA / "referents.json", encoding="utf-8"))
     d2g = fold_module().denotes_by_glyph()
 
-    missing = [n for n in args.nums if n not in gallery]
+    missing = [n for n in nums if n not in gallery]
     if missing:
         print(f"not in the draft gallery: {missing}", file=sys.stderr)
-        return 1
+        return None
     rows = []
-    for n in args.nums:
+    for n in nums:
         rad = gallery[n]
         if notes.get(str(n), {}).get("ceiling") == "sentence":
             print(f"  {n} {rad['glyph']}: ceiling = sentence — no touchstone to fold, skipped", file=sys.stderr)
@@ -85,14 +97,20 @@ def main():
         rid = d2g.get(rad["glyph"], f"r:{rad['slug']}")
         folded = referents.get(rid[2:], {}).get("images", [])
         have_sources = {imaging.source_key(im.get("source", "")) for im in folded}
-        for im in picks(rad, notes.get(str(n), {}), args.total - len(folded), have_sources):
+        rn = notes.get(str(n), {})
+        cand = candidates(rad, rn, have_sources)
+        take = cand if total is None else cand[:max(total - len(folded), 0)]
+        if not take and cand and cand[0]["id"] == rn.get("lead"):
+            take = cand[:1]                       # an unfolded ★ beats the cap
+        if len(take) < len(cand):
+            print(f"  {n} {rad['glyph']}: {len(cand) - len(take)} keep(s) over --total {total}, not folded: "
+                  + ", ".join(im["id"] for im in cand[len(take):]), file=sys.stderr)
+        for im in take:
             rows.append({"num": n, "glyph": rad["glyph"], "slug": rad["slug"], "file": im["id"],
                          "path": im["file"], "title": im.get("title", ""),
                          "credit": im["credit"], "license": im["license"],
                          "source": im["source"], "decision": "keep"})
-    json.dump({"decisions": rows}, sys.stdout, ensure_ascii=False, indent=2)
-    print()
-    return 0
+    return rows
 
 
 if __name__ == "__main__":
