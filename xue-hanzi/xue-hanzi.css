@@ -120,3 +120,7 @@ body.show-py .pc-py { display: block; }
   font-size: 0.72rem; color: var(--muted); font-style: italic;
   margin-bottom: 1rem; padding-bottom: 0.6rem; border-bottom: 1px dashed var(--border);
 }
+
+/* ── Section notes and the practice passage ── */
+.sec-note { color: var(--muted); font-size: 0.84rem; margin-bottom: 1.25rem; }
+.passage.practice { max-width: 700px; }

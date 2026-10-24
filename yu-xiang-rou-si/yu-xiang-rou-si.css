@@ -46,3 +46,5 @@ body.show-py .step-py { display:block; }
 .verdict-py { display:none; margin:.3rem 0 0; color:var(--red); font-size:.8rem; }
 body.show-py .verdict-py { display:block; }
 .verdict-en { margin:.4rem 0 0; color:var(--muted); font-size:.88rem; line-height:1.6; }
+.passage.recipe { max-width:760px; }
+#cards-recipe { margin-top:1rem; }
