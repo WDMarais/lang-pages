@@ -20,8 +20,8 @@
 .letter-p.salute { padding-left:0; font-weight:700; color:var(--navy); }
 .letter-p.salute .letter-play { left:auto; right:0; }
 .letter-n { color:var(--red); font-weight:700; margin-right:.3rem; }
-.letter-play { position:absolute; left:0; top:.35rem; margin:0; padding:.1rem .45rem; font-size:.7rem; }
-.letter-en { display:block; color:var(--muted); font-size:.82rem; line-height:1.6; margin-top:.2rem; }
+.letter-play { position:absolute; left:0; top:.35rem; margin:0; padding:.1rem .45rem; font-size:var(--fs-label); }
+.letter-en { display:block; color:var(--muted); font-size:var(--fs-small); line-height:1.6; margin-top:.2rem; }
 .letter-sign { text-align:right; color:var(--navy); font-weight:700; line-height:1.9; margin-top:1.4rem; }
 
 /* ── speaking: the four-panel story ── */
@@ -31,11 +31,11 @@
 .panels img { width:100%; max-width:380px; border:1px solid var(--border); border-radius:8px; background:#fff; }
 .panel-hints { flex:1 1 240px; list-style:none; display:grid; gap:.6rem; counter-reset:pc; }
 .panel-hints li { counter-increment:pc; background:var(--white); border:1px solid var(--border); border-left:3px solid var(--gold);
-  border-radius:6px; padding:.55rem .8rem .55rem 2.3rem; position:relative; }
-.panel-hints li::before { content:counter(pc); position:absolute; left:.7rem; top:.55rem; width:1.15rem; height:1.15rem;
-  border-radius:50%; background:var(--navy); color:#fff; font-size:.7rem; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  border-radius:6px; padding:.55rem .8rem .55rem 2.5rem; position:relative; }
+.panel-hints li::before { content:counter(pc); position:absolute; left:.7rem; top:.55rem; width:1.35rem; height:1.35rem;
+  border-radius:50%; background:var(--navy); color:#fff; font-size:var(--fs-label); font-weight:700; display:flex; align-items:center; justify-content:center; }
 .panel-hints .ph-zh { color:var(--navy); font-weight:700; }
-.panel-hints .ph-py { display:none; color:var(--red); font-size:.75rem; }
+.panel-hints .ph-py { display:none; color:var(--red); font-size:var(--fs-small); }
 body.show-py .panel-hints .ph-py { display:block; }
 .model-text { line-height:2; max-width:760px; }
 
@@ -47,4 +47,4 @@ body.show-py .panel-hints .ph-py { display:block; }
 }
 
 /* ── voiced model answers ── */
-.ans-play { margin:0 .5rem 0 0; padding:.1rem .45rem; font-size:.7rem; vertical-align:.1em; }
+.ans-play { margin:0 .5rem 0 0; padding:.1rem .45rem; font-size:var(--fs-label); vertical-align:.1em; }

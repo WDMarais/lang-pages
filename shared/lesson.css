@@ -14,7 +14,7 @@
 }
 .vplay-group .vplay {
   margin-top: 0;
-  font-size: calc(0.68rem * var(--scale));
+  font-size: max(var(--fs-label), calc(0.68rem * var(--scale)));
   padding: 0.15rem 0.55rem;
 }
 
@@ -32,9 +32,9 @@
 .flow-step.done   { border-top: 3px solid var(--green); }
 .flow-arrow { flex: 0 0 auto; display: flex; align-items: center; padding: 0 0.4rem; color: var(--muted); }
 .fh { font-size: 1.2rem; font-weight: 700; color: var(--navy); }
-.fpy { display: none; font-size: 0.65rem; color: var(--red); margin-top: 0.1rem; }
+.fpy { display: none; font-size: var(--fs-label); color: var(--red); margin-top: 0.1rem; }
 body.show-py .fpy { display: block; }
-.fe { font-size: 0.72rem; color: var(--muted); margin-top: 0.2rem; }
+.fe { font-size: var(--fs-label); color: var(--muted); margin-top: 0.2rem; }
 
 /* ── Comprehension questions ───────────────────── */
 .qlist { list-style: none; counter-reset: qc; }
@@ -53,10 +53,10 @@ body.show-py .fpy { display: block; }
   border-radius: 50%; display: flex; align-items: center; justify-content: center;
   font-weight: 800; font-size: 0.85rem;
 }
-.qzh { font-size: 0.97rem; font-weight: 500; }
-.qpy { display: none; font-size: 0.75rem; color: #FF8FA0; margin-top: 0.2rem; }
+.qzh { font-size: 1.15rem; font-weight: 500; }
+.qpy { display: none; font-size: var(--fs-small); color: #FF8FA0; margin-top: 0.2rem; }
 body.show-py .qpy { display: block; }
-.qhint { font-size: 0.76rem; color: rgba(255,255,255,0.45); margin-top: 0.4rem; font-style: italic; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.4rem; }
+.qhint { font-size: var(--fs-small); color: rgba(255,255,255,0.6); margin-top: 0.4rem; font-style: italic; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.4rem; }
 
 /* ── Pull quote ────────────────────────────────── */
 .pullquote { border-left: 4px solid var(--gold); padding: 0.75rem 1.25rem; color: rgba(255,255,255,0.75); font-style: italic; font-size: 0.95rem; margin: 1.5rem 0; }
@@ -68,7 +68,7 @@ body.show-py .qpy { display: block; }
 .hl::after {
   content: attr(data-t);
   position: absolute; left: 50%; bottom: 135%; transform: translateX(-50%);
-  background: var(--navy); color: white; font-size: 0.72rem; white-space: nowrap;
+  background: var(--navy); color: white; font-size: var(--fs-label); white-space: nowrap;
   padding: 0.25rem 0.5rem; border-radius: 4px; opacity: 0; pointer-events: none;
   transition: opacity 0.15s; z-index: 5;
 }
@@ -78,7 +78,7 @@ body.show-py .qpy { display: block; }
 /* ── Seg passage (renderSeg in lesson.js): ruby pinyin with the toggle,
       glosses carry both languages; .soft = a helpful word, not this lesson's ── */
 .seg ruby { ruby-position: over; }
-.seg rt { display: none; color: var(--red); font-size: .55em; font-weight: 400; letter-spacing: 0; }
+.seg rt { display: none; color: var(--red); font-size: .65em; font-weight: 400; letter-spacing: 0; }
 body.show-py .seg rt { display: revert; }
 body.show-py .seg ruby { margin-right: .3em; }
 .seg .hl::after { content: attr(data-en); }
@@ -122,25 +122,25 @@ body.hide-en .seg .hl::after { content: attr(data-zh); }
 .cook-seq-imgs img:first-child:nth-last-child(3) ~ img { aspect-ratio: 8 / 9; }
 .cook-cap { padding: 0.7rem 0.85rem 0.9rem; }
 .cook-step {
-  font-size: 0.58rem; letter-spacing: 0.28em; text-transform: uppercase;
+  font-size: var(--fs-label); letter-spacing: 0.2em; text-transform: uppercase;
   color: var(--gold); font-weight: 700; margin-bottom: 0.25rem;
 }
 .cook-zh { font-size: 1.15rem; font-weight: 700; color: var(--navy); line-height: 1.2; }
-.cook-py { display: none; font-size: 0.72rem; color: var(--red); margin-top: 0.15rem; }
+.cook-py { display: none; font-size: var(--fs-label); color: var(--red); margin-top: 0.15rem; }
 body.show-py .cook-py { display: block; }
-.cook-en { font-size: 0.76rem; color: var(--muted); margin-top: 0.3rem; }
+.cook-en { font-size: var(--fs-small); color: var(--muted); margin-top: 0.3rem; }
 /* homework furniture: target cards (.targets/.target), a fold-out worksheet, and
    answers folded under a navy question list (.answer details) */
 .targets { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.9rem; margin-top:1.3rem; }
 .target { background:var(--white); border:1px solid var(--border); border-top:3px solid var(--gold); border-radius:10px; padding:1rem 1.1rem; }
 .target h3 { color:var(--navy); font-size:1.08rem; margin:0 0 .45rem; }
-.target p { margin:0; color:var(--muted); font-size:.84rem; line-height:1.6; }
+.target p { margin:0; color:var(--muted); font-size:var(--fs-small); line-height:1.6; }
 .target .model { color:var(--red); font-size:1rem; font-weight:700; margin:.55rem 0 .25rem; }
 .worksheet { max-width:760px; margin-top:1.25rem; border:1px solid var(--border); border-radius:10px; background:var(--white); }
 .worksheet > summary { cursor:pointer; padding:1rem 1.15rem; color:var(--navy); font-weight:700; }
-.worksheet > summary span { color:var(--muted); font-size:.8rem; font-weight:400; margin-left:.45rem; }
+.worksheet > summary span { color:var(--muted); font-size:var(--fs-label); font-weight:400; margin-left:.45rem; }
 .worksheet-body { padding:0 1.15rem 1.15rem; }
-.target ul { margin:.35rem 0 0 1.1rem; color:var(--ink); font-size:.86rem; line-height:1.7; }
+.target ul { margin:.35rem 0 0 1.1rem; color:var(--ink); font-size:var(--fs-small); line-height:1.7; }
 .target ul + p { margin-top:.5rem; }
 .answer details { margin-top:.8rem; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:.7rem .9rem; }
 .answer summary { cursor:pointer; color:var(--gold); }
