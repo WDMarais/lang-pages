@@ -73,21 +73,27 @@ function oneEn(cfg) {
   return `${c.en} ${size ? size.en + ' ' : ''}${COLOR_EN[cfg.color]} ${SHAPE_EN[cfg.shape]}${cfg.count > 1 ? 's' : ''}`;
 }
 
-// 红色的圆在蓝色的正方形上边。 / 蓝色的正方形上边有一个红色的圆。
-function posSentences(p) {
+// 圆在正方形上边。 / 正方形上边有三个圆。 The 在 sentence is about things we
+// already know, so it takes no count; the 有 sentence introduces them, count and all.
+// Short: just enough to tell A from B (the shape, or the colour too when the
+// shapes match). Full: colour and shape on both.
+function posSentences(p, full) {
   const rel = RELATIONS.find(r => r.id === p.rel);
-  const a = [colorWord(p.a.color), shapeWord(p.a.shape)];
-  const b = [colorWord(p.b.color), shapeWord(p.b.shape)];
+  const withColor = full || (p.a.shape === p.b.shape && p.a.color !== p.b.color);
+  const desc = o => withColor ? [colorWord(o.color), shapeWord(o.shape)] : [shapeWord(o.shape)];
+  const descEn = (o, pl) => `${withColor ? COLOR_EN[o.color] + ' ' : ''}${SHAPE_EN[o.shape]}${pl ? 's' : ''}`;
+  const a = desc(p.a), b = desc(p.b), many = p.a.count > 1;
   const relW = { zh: rel.zh, py: rel.py, slot: 'rel' };
-  const an = `the ${COLOR_EN[p.a.color]} ${SHAPE_EN[p.a.shape]}`;
-  const bn = `the ${COLOR_EN[p.b.color]} ${SHAPE_EN[p.b.shape]}`;
+  const bn = `the ${descEn(p.b)}`;
+  const cnt = COUNTS.find(c => c.n === p.a.count);
   return [
     { words: [...a, { zh: '在', py: 'zài', slot: 'verb' }, ...b, relW],
-      en: `${cap(an)} is ${rel.en} ${bn}.` },
-    { words: [...b, relW, { zh: '有', py: 'yǒu', slot: 'verb' }, { zh: '一个', py: 'yí ge', slot: 'count' }, ...a],
-      en: `${rel.id === 'in' ? 'Inside' : cap(rel.en)} ${bn} there is a ${COLOR_EN[p.a.color]} ${SHAPE_EN[p.a.shape]}.` },
+      en: `The ${descEn(p.a, many)} ${many ? 'are' : 'is'} ${rel.en} ${bn}.` },
+    { words: [...b, relW, { zh: '有', py: 'yǒu', slot: 'verb' }, countWord(p.a.count), ...a],
+      en: `${rel.id === 'in' ? 'Inside' : cap(rel.en)} ${bn} there ${many ? 'are' : 'is'} ${cnt.en} ${descEn(p.a, many)}.` },
   ];
 }
+const posCanShorten = p => p.a.shape !== p.b.shape || p.a.color === p.b.color;
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
 function wordsHtml(words, end) {
@@ -107,21 +113,23 @@ function placed(shapeId, colorId, r, [x, y], scale, outline) {
 const EXTENT = { circle: [1, 1], square: [1.3, 1.3], triangle: [1.27, 1.15], rect: [1.75, 0.85],
   diamond: [1, 1.25], star: [0.95, 1] };
 
-// Centres and a shared scale for n shapes on the 160×160 stage. The scale is
-// fitted to the biggest size (r 40), so 小/中/大 still differ at every count.
+// Centres and a shared scale for n shapes in a box { cx, cy, w, h }. The scale
+// is fitted to base radius r (the 大 size on the one-object stage), so 小/中/大
+// still differ at every count. cols overrides the default rows.
 const LG = 40, GAP = 6, EDGE = 6;
-function arrange(n, layout, shape) {
-  if (n === 1) { return { at: [[80, 80]], scale: 1 }; }
-  const [hw, hh] = EXTENT[shape].map(e => e * LG);
+function arrange(n, layout, shape, box, r, cols) {
+  const { cx, cy, w, h } = box;
+  if (n === 1) { return { at: [[cx, cy]], scale: 1 }; }
+  const [hw, hh] = EXTENT[shape].map(e => e * r);
   if (layout === 'ring') {
     // vertices of a regular n-gon (two shapes lie side by side); shrink until
-    // every pair clears and the ring stays on the stage
+    // every pair clears and the ring stays in the box
     const start = n === 2 ? 0 : -Math.PI / 2;
     for (let s = 1; ; s -= 0.02) {
-      const R = 80 - EDGE - Math.max(hw, hh) * s;
+      const R = Math.min(w, h) / 2 - EDGE - Math.max(hw, hh) * s;
       const at = Array.from({ length: n }, (_, i) => {
         const t = start + 2 * Math.PI * i / n;
-        return [80 + R * Math.cos(t), 80 + R * Math.sin(t)];
+        return [cx + R * Math.cos(t), cy + R * Math.sin(t)];
       });
       const clear = at.every((p, i) => at.slice(i + 1).every(q =>
         Math.abs(p[0] - q[0]) >= 2 * hw * s + GAP || Math.abs(p[1] - q[1]) >= 2 * hh * s + GAP));
@@ -129,34 +137,52 @@ function arrange(n, layout, shape) {
     }
   }
   // rows of up to three (wide shapes: two), the last row centred
-  const cols = hw / hh > 1.5 ? Math.min(n, n <= 3 ? 1 : 2) : n === 4 ? 2 : Math.min(n, 3);
+  cols ??= hw / hh > 1.5 ? Math.min(n, n <= 3 ? 1 : 2) : n === 4 ? 2 : Math.min(n, 3);
   const rows = Math.ceil(n / cols);
-  const room = 160 - 2 * EDGE, px = room / cols, py = room / rows;
+  const px = (w - 2 * EDGE) / cols, py = (h - 2 * EDGE) / rows;
   const at = [];
   for (let i = 0; i < n; i++) {
     const row = Math.floor(i / cols), inRow = Math.min(cols, n - row * cols);
     const col = i % cols;
-    at.push([80 + (col - (inRow - 1) / 2) * px, 80 + (row - (rows - 1) / 2) * py]);
+    at.push([cx + (col - (inRow - 1) / 2) * px, cy + (row - (rows - 1) / 2) * py]);
   }
   return { at, scale: Math.min(1, (px - GAP) / (2 * hw), (py - GAP) / (2 * hh)) };
 }
 
+const ONE_BOX = { cx: 80, cy: 80, w: 160, h: 160 };
 function drawOne(svg, cfg) {
-  const { at, scale } = arrange(cfg.count, cfg.layout, cfg.shape);
+  const { at, scale } = arrange(cfg.count, cfg.layout, cfg.shape, ONE_BOX, LG);
   svg.innerHTML = at.map(p => placed(cfg.shape, cfg.color, getSize(cfg.size).r, p, scale, false)).join('');
 }
 
+// The A group's box on the 320×240 stage, and how many columns it gets.
+const A_BOX = {
+  up:    { box: { cx: 160, cy: 62,  w: 300, h: 108 }, cols: n => n },
+  down:  { box: { cx: 160, cy: 172, w: 300, h: 108 }, cols: n => n },
+  left:  { box: { cx: 92,  cy: 120, w: 164, h: 228 }, cols: n => n <= 3 ? 1 : 2 },
+  right: { box: { cx: 228, cy: 120, w: 164, h: 228 }, cols: n => n <= 3 ? 1 : 2 },
+};
+// Room inside B (drawn at scale 3.2), as half-extents in multiples of B's r.
+const IN_SCALE = 3.2;
+const INNER = { circle: [0.7, 0.7], square: [1.15, 1.15], triangle: [0.6, 0.42], rect: [1.55, 0.7],
+  diamond: [0.5, 0.62], star: [0.32, 0.32] };
+
 function drawPos(svg, p) {
-  const at = PLACE[p.rel];
+  const at = PLACE[p.rel], n = p.a.count;
+  const group = (box, r, cols, outline) => {
+    const g = arrange(n, 'grid', p.a.shape, box, r, cols);
+    return g.at.map(c => placed(p.a.shape, p.a.color, r, c, g.scale, outline)).join('');
+  };
   if (p.rel === 'in') {
     // B big, A small; a triangle's open space sits below its bbox centre
     const dy = p.b.shape === 'triangle' ? 16 : 0;
-    svg.innerHTML = placed(p.b.shape, p.b.color, 28, at.b, 3.2, false) +
-                    placed(p.a.shape, p.a.color, 16, [at.a[0], at.a[1] + dy], 1, true);
+    const [iw, ih] = INNER[p.b.shape].map(e => 2 * e * 28 * IN_SCALE);
+    const box = { cx: at.a[0], cy: at.a[1] + dy, w: iw + 2 * EDGE, h: ih + 2 * EDGE };
+    svg.innerHTML = placed(p.b.shape, p.b.color, 28, at.b, IN_SCALE, false) + group(box, 16, undefined, true);
     return;
   }
-  svg.innerHTML = placed(p.b.shape, p.b.color, 28, at.b, 1, false) +
-                  placed(p.a.shape, p.a.color, 28, at.a, 1, false);
+  const a = A_BOX[p.rel];
+  svg.innerHTML = placed(p.b.shape, p.b.color, 28, at.b, 1, false) + group(a.box, 28, a.cols(n), false);
 }
 
 // ── pickers ───────────────────────────────────────
@@ -224,31 +250,43 @@ function initOne() {
 }
 
 // ── section 2: two objects ────────────────────────
-const pos = { rel: 'up', a: { shape: 'circle', color: 'red' }, b: { shape: 'square', color: 'blue' } };
+const pos = { rel: 'up', a: { count: 1, shape: 'circle', color: 'red' }, b: { shape: 'square', color: 'blue' } };
 const posPickers = [];
+const posOpen = new Set();   // cards tapped open (hover opens them too)
 
 function renderPos() {
   drawPos(document.getElementById('pos-svg'), pos);
-  document.getElementById('pos-sents').innerHTML = html`${posSentences(pos).map((s, i) => html`
-    <div class="sent"><div class="sent-n">${i === 0 ? '在' : '有'}</div>
-      <div><div class="phrase">${wordsHtml(s.words, '。')}</div><div class="en sent-en">${s.en}</div></div></div>`)}`;
+  const short = posSentences(pos, false), full = posSentences(pos, true), more = posCanShorten(pos);
+  const line = (s, cls) => html`<div class="${cls}"><div class="phrase">${wordsHtml(s.words, '。')}</div><div class="en sent-en">${s.en}</div></div>`;
+  document.getElementById('pos-sents').innerHTML = html`${short.map((s, i) => html`
+    <div class="sent${more ? ' more' : ''}${posOpen.has(i) ? ' open' : ''}" data-i="${i}"${more ? raw(' tabindex="0"') : ''}>
+      <div class="sent-n">${i === 0 ? '在' : '有'}</div>
+      <div class="sent-body">${line(s, 'sent-short')}${more ? line(full[i], 'sent-full') : ''}</div></div>`)}`;
   posPickers.forEach(p => p.sync());
 }
 
 function initPos() {
   const obj = (k, key) => [() => pos[k][key], v => { pos[k][key] = v; renderPos(); }];
   const bind = (id, fn, gs) => { const el = document.getElementById(id); fn(el, ...gs); posPickers.push(el); };
+  bind('pos-a-count', countPicker, [() => String(pos.a.count), v => { pos.a.count = Number(v); renderPos(); }]);
   bind('pos-a-shape', shapePicker, obj('a', 'shape'));
   bind('pos-a-color', colorPicker, obj('a', 'color'));
   bind('pos-b-shape', shapePicker, obj('b', 'shape'));
   bind('pos-b-color', colorPicker, obj('b', 'color'));
   bind('pos-rel', relPicker, [() => pos.rel, v => { pos.rel = v; renderPos(); }]);
   document.getElementById('pos-rand').addEventListener('click', () => {
-    const a = { shape: pick(SHAPES).id, color: pick(COLORS).id };
+    const a = { count: pick(COUNTS).n, shape: pick(SHAPES).id, color: pick(COLORS).id };
     let b;
     do { b = { shape: pick(SHAPES).id, color: pick(COLORS).id }; } while (b.color === a.color);
     Object.assign(pos, { rel: pick(RELATIONS).id, a, b });
     renderPos();
+  });
+  document.getElementById('pos-sents').addEventListener('click', e => {
+    const card = e.target.closest('.sent.more');
+    if (!card) { return; }
+    const i = Number(card.dataset.i);
+    if (posOpen.has(i)) { posOpen.delete(i); } else { posOpen.add(i); }
+    card.classList.toggle('open', posOpen.has(i));
   });
   renderPos();
 }
