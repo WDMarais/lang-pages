@@ -235,6 +235,7 @@ MODULES = {
     "chao-fan": lambda: lesson_jobs(ROOT / "chao-fan/cards.json"),
     "xue-hanzi": lambda: lesson_jobs(ROOT / "xue-hanzi/cards.json"),
     "yu-xiang-rou-si": lambda: lesson_jobs(ROOT / "yu-xiang-rou-si/cards.json"),
+    "liang-ge-wen-ti": lambda: lesson_jobs(ROOT / "liang-ge-wen-ti/cards.json"),
 }
 
 
