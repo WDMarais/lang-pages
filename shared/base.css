@@ -12,10 +12,18 @@
   --border: #E0DAD0;
 
   --scale: 2;
+
+  /* type floor: nothing smaller than --fs-label; Chinese needs more pixels than Latin.
+     Scaled sizes use max(floor, calc(… * var(--scale))) so --scale only ever grows them. */
+  --fs-label: 0.9rem;   /* section kickers, button text, tooltips (≈16px) */
+  --fs-label-zh: 1.1rem; /* the same jobs in hanzi (≈20px): denser strokes need a notch more than Latin */
+  --fs-small: 1rem;     /* hints, pinyin lines, captions, secondary English (18px) */
+  --fs-sub:   1.3rem;   /* cover subtitle (≈23px) */
 }
 
 /* ── Reset + base ──────────────────────────────── */
 * { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 112.5%; }  /* 1rem = 18px at default browser settings; every rem size follows */
 body {
   background: var(--cream);
   color: var(--ink);
@@ -34,7 +42,7 @@ section { padding: 3rem 0; }
 
 /* ── Section headings ──────────────────────────── */
 .sec-label {
-  font-size: 0.6rem; letter-spacing: 0.38em; text-transform: uppercase;
+  font-size: var(--fs-label); letter-spacing: 0.2em; text-transform: uppercase;
   color: var(--muted); margin-bottom: 0.35rem; font-weight: 600;
 }
 h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--navy); margin-bottom: 0.4rem; }
@@ -53,6 +61,7 @@ body.hide-en .en     { display: none; }
 body.hide-en .vm     { display: none; }
 body.hide-en .vm-zh  { display: block; }
 body.hide-en .zh-alt { display: inline; }
+.sec-label .zh-alt { font-size: var(--fs-label-zh); }
 
 /* ── Controls ──────────────────────────────────── */
 #controls {
@@ -66,7 +75,7 @@ body.hide-en .zh-alt { display: inline; }
 .btn-ctrl {
   background: var(--navy); color: white; border: none;
   padding: 0.45rem 1rem; border-radius: 20px; cursor: pointer;
-  font-size: calc(0.8rem * var(--scale)); transition: background 0.18s;
+  font-size: max(var(--fs-small), calc(0.8rem * var(--scale))); transition: background 0.18s;
 }
 .btn-ctrl:hover { background: var(--red); }
 
@@ -76,7 +85,7 @@ body.hide-en .zh-alt { display: inline; }
   background: rgba(255,255,255,0.12); color: white;
   border: 1px solid rgba(255,255,255,0.2);
   padding: 0.38rem 0.7rem; border-radius: 20px;
-  cursor: pointer; font-family: inherit; font-size: 0.78rem;
+  cursor: pointer; font-family: inherit; font-size: var(--fs-small);
   transition: all 0.15s;
 }
 .btn-voice:hover  { background: rgba(255,255,255,0.25); }
@@ -121,14 +130,14 @@ body.show-py .vp { display: block; }
   background: white; border: 1px solid var(--border);
   border-radius: 20px; padding: 0.18rem 0.65rem;
   cursor: pointer; font-family: inherit;
-  font-size: calc(0.72rem * var(--scale)); color: var(--navy);
+  font-size: max(var(--fs-label), calc(0.72rem * var(--scale))); color: var(--navy);
   transition: all 0.15s;
 }
 .vplay:hover  { background: var(--navy); color: white; border-color: var(--navy); }
 .vplay.playing { background: var(--red);  color: white; border-color: var(--red); }
 
 details.vnote { margin-top: 0.6rem; border-top: 1px solid var(--border); }
-details.vnote > summary { font-size: calc(0.75rem * var(--scale)); color: var(--muted); cursor: pointer; padding: 0.4rem 0; list-style: none; }
+details.vnote > summary { font-size: max(var(--fs-label), calc(0.75rem * var(--scale))); color: var(--muted); cursor: pointer; padding: 0.4rem 0; list-style: none; }
 details.vnote > summary::before        { content: '+ cultural note'; }
 details.vnote[open] > summary::before { content: '− cultural note'; }
 body.hide-en details.vnote > summary::before        { content: '+ 文化注释'; }
@@ -159,7 +168,7 @@ p.lead + p.lead { margin-top: 1rem; }
   display: none; position: absolute;
   bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%);
   background: var(--navy); color: white;
-  font-size: 0.72rem; padding: 0.25rem 0.55rem;
+  font-size: var(--fs-label); padding: 0.25rem 0.55rem;
   border-radius: 4px; white-space: nowrap; z-index: 50;
 }
 .hl:hover::after { display: block; }
@@ -172,15 +181,15 @@ p.lead + p.lead { margin-top: 1rem; }
   color: white; padding: 4rem 2rem 3.5rem; text-align: center;
   position: relative; overflow: hidden;
 }
-.cover-masthead { font-size: calc(0.62rem * var(--scale)); letter-spacing: 0.45em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; font-weight: 600; }
+.cover-masthead { font-size: max(var(--fs-label-zh), calc(0.62rem * var(--scale))); letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; font-weight: 600; }
 .cover-suit  { width: 90px; margin: 0 auto 1.5rem; }
 .cover-title { font-size: clamp(2.4rem, 8vw, 4rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1; margin-bottom: 0.3rem; }
-.cover-py    { font-size: 0.95rem; color: var(--gold); letter-spacing: 0.12em; }
-.cover-sub   { font-size: calc(1rem * var(--scale)); color: rgba(255,255,255,0.6); margin-top: 0.75rem; font-style: italic; }
-.cover-meta  { margin-top: 2.5rem; font-size: calc(0.62rem * var(--scale)); color: rgba(255,255,255,0.3); letter-spacing: 0.28em; text-transform: uppercase; }
+.cover-py    { font-size: 1.15rem; color: var(--gold); letter-spacing: 0.12em; }
+.cover-sub   { font-size: max(var(--fs-sub), calc(1rem * var(--scale))); color: rgba(255,255,255,0.7); margin-top: 0.75rem; font-style: italic; }
+.cover-meta  { margin-top: 2.5rem; font-size: max(var(--fs-label), calc(0.62rem * var(--scale))); color: rgba(255,255,255,0.5); letter-spacing: 0.2em; text-transform: uppercase; }
 
 /* ── Footer ────────────────────────────────────── */
-footer { background: var(--ink); color: rgba(255,255,255,0.3); text-align: center; padding: 2rem 1rem; font-size: calc(0.7rem * var(--scale)); letter-spacing: 0.12em; }
+footer { background: var(--ink); color: rgba(255,255,255,0.3); text-align: center; padding: 2rem 1rem; font-size: max(var(--fs-label), calc(0.7rem * var(--scale))); letter-spacing: 0.12em; }
 footer .credit { margin-top: 0.4rem; letter-spacing: 0.04em; }
 footer .credit a { color: rgba(255,255,255,0.5); }
 
