@@ -13,7 +13,7 @@
 .box-key b { color:var(--navy); }
 .box-key .tag { color:var(--red); font-weight:700; margin-left:.3rem; }
 
-/* ── the letter: ruby pinyin shows with the pinyin toggle ── */
+/* ── the letter (a .seg passage: ruby pinyin and glosses come from lesson.css) ── */
 .letter { max-width:760px; background:var(--white); border:1px solid var(--border); border-radius:4px;
   padding:1.6rem 1.6rem 1.2rem; box-shadow:0 2px 0 var(--border); font-size:1.12rem; line-height:2.2; }
 .letter-p { position:relative; margin:0 0 1.1rem; padding-left:2.2rem; }
@@ -23,15 +23,6 @@
 .letter-play { position:absolute; left:0; top:.35rem; margin:0; padding:.1rem .45rem; font-size:.7rem; }
 .letter-en { display:block; color:var(--muted); font-size:.82rem; line-height:1.6; margin-top:.2rem; }
 .letter-sign { text-align:right; color:var(--navy); font-weight:700; line-height:1.9; margin-top:1.4rem; }
-.letter ruby { ruby-position:over; }
-.letter rt { display:none; color:var(--red); font-size:.55em; font-weight:400; letter-spacing:0; }
-body.show-py .letter rt { display:revert; }
-body.show-py .letter ruby { margin-right:.3em; }
-.letter .hl::after { content:attr(data-en); }
-body.hide-en .letter .hl::after { content:attr(data-zh); }
-.letter .hl.soft { border-bottom:1px dotted var(--muted); }
-.letter .hl:focus { outline:none; background:var(--cream); }
-.letter .hl:focus::after { opacity:1; }
 
 /* ── speaking: the four-panel story ── */
 .speak-h { color:var(--navy); font-size:1.1rem; line-height:1.5; margin:2.2rem 0 .3rem; }
@@ -54,3 +45,6 @@ body.show-py .panel-hints .ph-py { display:block; }
   .letter-p.salute { padding-top:0; padding-right:2.6rem; }
   .letter-play { top:0; }
 }
+
+/* ── voiced model answers ── */
+.ans-play { margin:0 .5rem 0 0; padding:.1rem .45rem; font-size:.7rem; vertical-align:.1em; }
