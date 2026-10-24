@@ -1,12 +1,14 @@
-// Shared scene data and SVG rendering — used by scene-demo.html and scene-grid.html
+// Shared scene data and SVG rendering — used by /scene/ and the ui/ demos.
+// noun = the everyday noun for the shape (一个圆, 一个五角星); cpAdj is the old
+// demos' compound form.
 
 const SHAPES = [
-  { id: 'circle',   zh: '圆形',   py: 'yuánxíng',      cpAdj: '圆',    cpPy: 'yuán' },
-  { id: 'square',   zh: '正方形', py: 'zhèngfāngxíng', cpAdj: '方',    cpPy: 'fāng' },
-  { id: 'triangle', zh: '三角形', py: 'sānjiǎoxíng',   cpAdj: '三角',  cpPy: 'sānjiǎo' },
-  { id: 'rect',     zh: '长方形', py: 'chángfāngxíng', cpAdj: '长方',  cpPy: 'chángfāng' },
-  { id: 'diamond',  zh: '菱形',   py: 'língxíng',      cpAdj: '菱',    cpPy: 'líng' },
-  { id: 'star',     zh: '星形',   py: 'xīngxíng',      cpAdj: '星',    cpPy: 'xīng' },
+  { id: 'circle',   zh: '圆形',   py: 'yuánxíng',      cpAdj: '圆',    cpPy: 'yuán', noun: '圆', nounPy: 'yuán' },
+  { id: 'square',   zh: '正方形', py: 'zhèngfāngxíng', cpAdj: '方',    cpPy: 'fāng', noun: '正方形', nounPy: 'zhèngfāngxíng' },
+  { id: 'triangle', zh: '三角形', py: 'sānjiǎoxíng',   cpAdj: '三角',  cpPy: 'sānjiǎo', noun: '三角形', nounPy: 'sānjiǎoxíng' },
+  { id: 'rect',     zh: '长方形', py: 'chángfāngxíng', cpAdj: '长方',  cpPy: 'chángfāng', noun: '长方形', nounPy: 'chángfāngxíng' },
+  { id: 'diamond',  zh: '菱形',   py: 'língxíng',      cpAdj: '菱',    cpPy: 'líng', noun: '菱形', nounPy: 'língxíng' },
+  { id: 'star',     zh: '星形',   py: 'xīngxíng',      cpAdj: '星',    cpPy: 'xīng', noun: '五角星', nounPy: 'wǔjiǎoxīng' },
 ];
 
 const SIZES = [
