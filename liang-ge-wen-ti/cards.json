@@ -64,32 +64,64 @@
     {
       "slug": "shoudao", "hanzi": "收到", "pinyin": "shōudào", "meaning": "to receive", "meaning_zh": "得到别人寄来、送来的东西", "theme": "t-red",
       "examples": [{"zh": "我们只收到了四十一箱。", "en": "We only received forty-one boxes.", "audio": {"晓晓": "audio/shoudao-xiaoxiao.mp3", "晓伊": "audio/shoudao-xiaoyi.mp3", "云扬": "audio/shoudao-yunyang.mp3", "云希": "audio/shoudao-yunxi.mp3"}}],
-      "note": "收到你的邮件了。——写信、发邮件时常用的第一句。"
+      "note": "收到你的邮件了。——写信、发邮件时常用的第一句。",
+      "noteKind": "usage"
     },
     {
       "slug": "xiang", "hanzi": "箱", "pinyin": "xiāng", "meaning": "box (measure word)", "meaning_zh": "量词，装东西的箱子", "theme": "t-navy",
       "examples": [{"zh": "照合同，一共有四十五箱货。", "en": "Under the contract there are forty-five boxes of goods in all.", "audio": {"晓晓": "audio/xiang-xiaoxiao.mp3", "晓伊": "audio/xiang-xiaoyi.mp3", "云扬": "audio/xiang-yunyang.mp3", "云希": "audio/xiang-yunxi.mp3"}}],
-      "note": "数字＋箱＋东西：一箱货、四箱水果。也是名词：箱子。"
+      "note": "数字＋箱＋东西：一箱货、四箱水果。也是名词：箱子。",
+      "noteKind": "usage"
     },
     {
       "slug": "chu", "hanzi": "出", "pinyin": "chū", "meaning": "to occur (a problem)", "meaning_zh": "发生", "theme": "t-red",
       "examples": [{"zh": "是你们发货的时候出了问题吗？", "en": "Did the problem occur when you shipped the goods?", "audio": {"晓晓": "audio/chu-xiaoxiao.mp3", "晓伊": "audio/chu-xiaoyi.mp3", "云扬": "audio/chu-yunyang.mp3", "云希": "audio/chu-yunxi.mp3"}}],
-      "note": "这里的「出」不是「出去」：出了问题、出事了＝发生了不好的事。"
+      "note": "这里的「出」不是「出去」：出了问题、出事了＝发生了不好的事。",
+      "noteKind": "usage"
     },
     {
       "slug": "wuliu", "hanzi": "物流", "pinyin": "wùliú", "meaning": "logistics", "meaning_zh": "把货从一个地方送到另一个地方", "theme": "t-navy",
       "examples": [{"zh": "可能是物流公司那里出了问题。", "en": "Maybe the problem occurred at the logistics company.", "audio": {"晓晓": "audio/wuliu-xiaoxiao.mp3", "晓伊": "audio/wuliu-xiaoyi.mp3", "云扬": "audio/wuliu-yunyang.mp3", "云希": "audio/wuliu-yunxi.mp3"}}],
-      "note": "物＝东西，流＝流动：东西在路上走。网上买东西时常看到「物流信息」。"
+      "note": "物＝东西，流＝流动：东西在路上走。网上买东西时常看到「物流信息」。",
+      "noteKind": "usage"
     },
     {
       "slug": "yukuai", "hanzi": "愉快", "pinyin": "yúkuài", "meaning": "pleasant", "meaning_zh": "高兴、舒服", "theme": "t-red",
       "examples": [{"zh": "我们一直合作得很愉快。", "en": "Our cooperation has always been pleasant.", "audio": {"晓晓": "audio/yukuai-xiaoxiao.mp3", "晓伊": "audio/yukuai-xiaoyi.mp3", "云扬": "audio/yukuai-yunyang.mp3", "云希": "audio/yukuai-yunxi.mp3"}}],
-      "note": "动词＋得＋很愉快：合作得很愉快、玩得很愉快。也常说「祝你周末愉快！」"
+      "note": "动词＋得＋很愉快：合作得很愉快、玩得很愉快。也常说「祝你周末愉快！」",
+      "noteKind": "usage"
     },
     {
       "slug": "zugou", "hanzi": "足够", "pinyin": "zúgòu", "meaning": "enough", "meaning_zh": "够用，不少", "theme": "t-navy",
       "examples": [{"zh": "这次你们没有足够的时间。", "en": "This time you didn't have enough time.", "audio": {"晓晓": "audio/zugou-xiaoxiao.mp3", "晓伊": "audio/zugou-xiaoyi.mp3", "云扬": "audio/zugou-yunyang.mp3", "云希": "audio/zugou-yunxi.mp3"}}],
-      "note": "足够的＋名词：足够的时间、足够的钱。口语里也常只说「够」。"
+      "note": "足够的＋名词：足够的时间、足够的钱。口语里也常只说「够」。",
+      "noteKind": "usage"
+    }
+  ],
+  "answers": [
+    {
+      "slug": "answer-1",
+      "examples": [{"zh": "因为这次的货有两个问题：少了四箱，还有一箱的颜色比别的都深。他希望张经理查一下儿，尽快换货，给他答复。", "audio": {"晓晓": "audio/answer-1-xiaoxiao.mp3"}}]
+    },
+    {
+      "slug": "answer-2",
+      "examples": [{"zh": "以前很满意，对货的质量一直很放心，合作得很愉快。这次有点儿不满意。", "audio": {"晓晓": "audio/answer-2-xiaoxiao.mp3"}}]
+    },
+    {
+      "slug": "answer-3",
+      "examples": [{"zh": "应该发四十五箱货，可是王经理只收到了四十一箱。", "audio": {"晓晓": "audio/answer-3-xiaoxiao.mp3"}}]
+    },
+    {
+      "slug": "answer-4",
+      "examples": [{"zh": "我觉得张经理应该先查一下儿那四箱货在哪儿，尽快再发四箱；然后给他换那箱颜色太深的货；最后尽快给他答复，说声「对不起」。", "audio": {"晓晓": "audio/answer-4-xiaoxiao.mp3"}}]
+    },
+    {
+      "slug": "speak-1",
+      "examples": [{"zh": "有一次，我在超市买了一盒牛奶，回家以后发现牛奶已经过期了，让我很不高兴。第二天我把牛奶和小票拿回超市，先跟服务员说了这个问题，然后她找来了经理。经理说「对不起」，马上给我换了一盒新的。最后问题解决了，我也不生气了。", "audio": {"晓伊": "audio/speak-1-xiaoyi.mp3"}}]
+    },
+    {
+      "slug": "speak-2",
+      "examples": [{"zh": "有一天，小李去商店买了一双运动鞋。他抱着鞋盒走出商店，很满意。第二天，他穿着新鞋去打网球，打得很高兴。可是打完球，他发现鞋已经坏了，才穿了一次！他有点儿不满意，就把鞋拿回商店，给售货员看。售货员看了以后说：「对不起，这是质量问题。」她马上给小李换了一双新的。这下小李又满意了。", "audio": {"云希": "audio/speak-2-yunxi.mp3"}}]
     }
   ]
 }
