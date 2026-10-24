@@ -27,6 +27,20 @@ const PLACE = {
   in:    { a: [160, 120], b: [160, 120] },
 };
 
+// How many: 两, not 二, before a measure word; 一 is yí before the 4th tone of 个.
+const COUNTS = [
+  { n: 1, zh: '一', py: 'yí',   en: 'a' },
+  { n: 2, zh: '两', py: 'liǎng', en: 'two' },
+  { n: 3, zh: '三', py: 'sān',  en: 'three' },
+  { n: 4, zh: '四', py: 'sì',   en: 'four' },
+  { n: 5, zh: '五', py: 'wǔ',   en: 'five' },
+  { n: 6, zh: '六', py: 'liù',  en: 'six' },
+];
+const LAYOUTS = [
+  { id: 'grid', zh: '排成行', py: 'pái chéng háng', en: 'in rows' },
+  { id: 'ring', zh: '围成圈', py: 'wéi chéng quān', en: 'in a ring' },
+];
+
 const pick = arr => arr[Math.floor(Math.random() * arr.length)];
 
 // ── words ─────────────────────────────────────────
@@ -40,10 +54,14 @@ function shapeWord(id) {
   const s = getShape(id);
   return { zh: s.noun, py: s.nounPy, slot: 'shape' };
 }
+function countWord(n) {
+  const c = COUNTS.find(c => c.n === n);
+  return { zh: c.zh + '个', py: c.py + ' ge', slot: 'count' };
+}
 function onePhrase(cfg) {
   const size = SIZE_WORD[cfg.size];
   return [
-    { zh: '一个', py: 'yí ge', slot: 'count' },
+    countWord(cfg.count),
     colorWord(cfg.color),
     size ? { ...size, slot: 'size' } : null,
     shapeWord(cfg.shape),
@@ -51,7 +69,8 @@ function onePhrase(cfg) {
 }
 function oneEn(cfg) {
   const size = SIZE_WORD[cfg.size];
-  return `a ${size ? size.en + ' ' : ''}${COLOR_EN[cfg.color]} ${SHAPE_EN[cfg.shape]}`;
+  const c = COUNTS.find(c => c.n === cfg.count);
+  return `${c.en} ${size ? size.en + ' ' : ''}${COLOR_EN[cfg.color]} ${SHAPE_EN[cfg.shape]}${cfg.count > 1 ? 's' : ''}`;
 }
 
 // 红色的圆在蓝色的正方形上边。 / 蓝色的正方形上边有一个红色的圆。
@@ -84,8 +103,47 @@ function placed(shapeId, colorId, r, [x, y], scale, outline) {
   return `<g transform="translate(${x} ${y}) scale(${scale}) translate(-50 -50)">${shapeEl(shapeId, r, c.hex, stroke, sw / scale)}</g>`;
 }
 
+// Half-width and half-height of each shape as multiples of r (see shapeEl).
+const EXTENT = { circle: [1, 1], square: [1.3, 1.3], triangle: [1.27, 1.15], rect: [1.75, 0.85],
+  diamond: [1, 1.25], star: [0.95, 1] };
+
+// Centres and a shared scale for n shapes on the 160×160 stage. The scale is
+// fitted to the biggest size (r 40), so 小/中/大 still differ at every count.
+const LG = 40, GAP = 6, EDGE = 6;
+function arrange(n, layout, shape) {
+  if (n === 1) { return { at: [[80, 80]], scale: 1 }; }
+  const [hw, hh] = EXTENT[shape].map(e => e * LG);
+  if (layout === 'ring') {
+    // vertices of a regular n-gon (two shapes lie side by side); shrink until
+    // every pair clears and the ring stays on the stage
+    const start = n === 2 ? 0 : -Math.PI / 2;
+    for (let s = 1; ; s -= 0.02) {
+      const R = 80 - EDGE - Math.max(hw, hh) * s;
+      const at = Array.from({ length: n }, (_, i) => {
+        const t = start + 2 * Math.PI * i / n;
+        return [80 + R * Math.cos(t), 80 + R * Math.sin(t)];
+      });
+      const clear = at.every((p, i) => at.slice(i + 1).every(q =>
+        Math.abs(p[0] - q[0]) >= 2 * hw * s + GAP || Math.abs(p[1] - q[1]) >= 2 * hh * s + GAP));
+      if (clear || s <= 0.2) { return { at, scale: s }; }
+    }
+  }
+  // rows of up to three (wide shapes: two), the last row centred
+  const cols = hw / hh > 1.5 ? Math.min(n, n <= 3 ? 1 : 2) : n === 4 ? 2 : Math.min(n, 3);
+  const rows = Math.ceil(n / cols);
+  const room = 160 - 2 * EDGE, px = room / cols, py = room / rows;
+  const at = [];
+  for (let i = 0; i < n; i++) {
+    const row = Math.floor(i / cols), inRow = Math.min(cols, n - row * cols);
+    const col = i % cols;
+    at.push([80 + (col - (inRow - 1) / 2) * px, 80 + (row - (rows - 1) / 2) * py]);
+  }
+  return { at, scale: Math.min(1, (px - GAP) / (2 * hw), (py - GAP) / (2 * hh)) };
+}
+
 function drawOne(svg, cfg) {
-  svg.innerHTML = placed(cfg.shape, cfg.color, getSize(cfg.size).r, [80, 80], 1, false);
+  const { at, scale } = arrange(cfg.count, cfg.layout, cfg.shape);
+  svg.innerHTML = at.map(p => placed(cfg.shape, cfg.color, getSize(cfg.size).r, p, scale, false)).join('');
 }
 
 function drawPos(svg, p) {
@@ -114,10 +172,15 @@ function sizePicker(el, get, set) {
   el.innerHTML = html`${SIZES.map(s => html`<button class="pk pk-size" data-v="${s.id}" title="${s.zh}"><span style="--d:${s.btn - 10}px"></span></button>`)}`;
   bindPicker(el, get, set);
 }
-function relPicker(el, get, set) {
-  el.innerHTML = html`${RELATIONS.map(r => html`<button class="pk pk-rel" data-v="${r.id}"><span class="wz">${r.zh}</span><span class="wp">${r.py}</span></button>`)}`;
-  bindPicker(el, get, set);
+function wordPicker(items, key) {
+  return (el, get, set) => {
+    el.innerHTML = html`${items.map(r => html`<button class="pk pk-word" data-v="${r[key]}"><span class="wz">${r.zh}</span><span class="wp">${r.py}</span></button>`)}`;
+    bindPicker(el, get, set);
+  };
 }
+const relPicker = wordPicker(RELATIONS, 'id');
+const countPicker = wordPicker(COUNTS, 'n');
+const layoutPicker = wordPicker(LAYOUTS, 'id');
 function bindPicker(el, get, set) {
   el.addEventListener('click', e => {
     const b = e.target.closest('.pk');
@@ -127,7 +190,7 @@ function bindPicker(el, get, set) {
 }
 
 // ── section 1: one object ─────────────────────────
-const one = { shape: 'triangle', size: 'lg', color: 'red' };
+const one = { count: 1, layout: 'grid', shape: 'triangle', size: 'lg', color: 'red' };
 const onePickers = [];
 
 function renderOne() {
@@ -135,19 +198,26 @@ function renderOne() {
   document.getElementById('one-phrase').innerHTML = wordsHtml(onePhrase(one));
   document.getElementById('one-en').textContent = oneEn(one);
   document.getElementById('one-size-note').hidden = one.size !== 'md';
+  document.getElementById('one-liang-note').hidden = one.count !== 2;
+  document.getElementById('one-plural-note').hidden = one.count === 1;
+  document.getElementById('one-layout-row').classList.toggle('dim', one.count < 3);
   onePickers.forEach(p => p.sync());
 }
 
 function initOne() {
   const setter = key => v => { one[key] = v; renderOne(); };
   const g = key => () => one[key];
-  const s = document.getElementById('one-shape'), z = document.getElementById('one-size'), c = document.getElementById('one-color');
+  const el = id => document.getElementById(id);
+  const n = el('one-count'), l = el('one-layout'), s = el('one-shape'), z = el('one-size'), c = el('one-color');
+  countPicker(n, () => String(one.count), v => { one.count = Number(v); renderOne(); });
+  layoutPicker(l, g('layout'), setter('layout'));
   shapePicker(s, g('shape'), setter('shape'));
   sizePicker(z, g('size'), setter('size'));
   colorPicker(c, g('color'), setter('color'));
-  onePickers.push(s, z, c);
-  document.getElementById('one-rand').addEventListener('click', () => {
-    Object.assign(one, { shape: pick(SHAPES).id, size: pick(SIZES).id, color: pick(COLORS).id });
+  onePickers.push(n, l, s, z, c);
+  el('one-rand').addEventListener('click', () => {
+    Object.assign(one, { count: pick(COUNTS).n, layout: pick(LAYOUTS).id,
+      shape: pick(SHAPES).id, size: pick(SIZES).id, color: pick(COLORS).id });
     renderOne();
   });
   renderOne();

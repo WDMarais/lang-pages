@@ -25,11 +25,12 @@
 <!-- ── 1. one object ───────────────────────────────── -->
 <section class="bg-white">
   <div class="wrap">
-    <div class="sec-label"><span class="en">One thing</span><span class="zh-alt">一个东西</span></div>
+    <div class="sec-label"><span class="en">One kind of thing</span><span class="zh-alt">一种东西</span></div>
     <h2>一个红色的大三角形</h2>
-    <p class="lead"><span class="en">Pick a shape, a size and a colour. The words come in a fixed
-      order: how many, colour, size, shape. The middle size has no word: Chinese just leaves it out.</span>
-      <span class="zh-alt">选形状、大小、颜色。顺序是：数量 → 颜色 → 大小 → 形状。中等大小不用说。</span></p>
+    <p class="lead"><span class="en">Pick how many, a shape, a size and a colour. The words come in a fixed
+      order: how many, colour, size, shape. The middle size has no word: Chinese just leaves it out.
+      More than one changes only the count: the noun stays the same.</span>
+      <span class="zh-alt">选数量、形状、大小、颜色。顺序是：数量 → 颜色 → 大小 → 形状。中等大小不用说。名词没有复数。</span></p>
 
     <div class="stage-row">
       <svg id="one-svg" class="stage stage-one" viewBox="0 0 160 160" role="img" aria-label="shape"></svg>
@@ -37,8 +38,12 @@
         <div class="phrase big" id="one-phrase"></div>
         <div class="en phrase-en" id="one-en"></div>
         <p class="note" id="one-size-note" hidden>中等大小 → 不说 <span class="en">(medium size → no word)</span></p>
+        <p class="note" id="one-liang-note" hidden>两个，不说「二个」 <span class="en">(两 before a measure word, not 二)</span></p>
+        <p class="note" id="one-plural-note" hidden>名词不变 <span class="en">(the noun has no plural: no -s)</span></p>
         <div class="slots"><span class="slot s-count">数量</span><span class="slot s-color">颜色</span><span class="slot s-size">大小</span><span class="slot s-shape">形状</span></div>
 
+        <div class="pick-row"><span class="pick-label">数量</span><div class="picker" id="one-count"></div></div>
+        <div class="pick-row" id="one-layout-row"><span class="pick-label">排列</span><div class="picker" id="one-layout"></div></div>
         <div class="pick-row"><span class="pick-label">形状</span><div class="picker" id="one-shape"></div></div>
         <div class="pick-row"><span class="pick-label">大小</span><div class="picker" id="one-size"></div></div>
         <div class="pick-row"><span class="pick-label">颜色</span><div class="picker" id="one-color"></div></div>
