@@ -118,3 +118,19 @@ body.show-py .qpy { display: block; }
 .cook-py { display: none; font-size: 0.72rem; color: var(--red); margin-top: 0.15rem; }
 body.show-py .cook-py { display: block; }
 .cook-en { font-size: 0.76rem; color: var(--muted); margin-top: 0.3rem; }
+/* homework furniture: target cards (.targets/.target), a fold-out worksheet, and
+   answers folded under a navy question list (.answer details) */
+.targets { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.9rem; margin-top:1.3rem; }
+.target { background:var(--white); border:1px solid var(--border); border-top:3px solid var(--gold); border-radius:10px; padding:1rem 1.1rem; }
+.target h3 { color:var(--navy); font-size:1.08rem; margin:0 0 .45rem; }
+.target p { margin:0; color:var(--muted); font-size:.84rem; line-height:1.6; }
+.target .model { color:var(--red); font-size:1rem; font-weight:700; margin:.55rem 0 .25rem; }
+.worksheet { max-width:760px; margin-top:1.25rem; border:1px solid var(--border); border-radius:10px; background:var(--white); }
+.worksheet > summary { cursor:pointer; padding:1rem 1.15rem; color:var(--navy); font-weight:700; }
+.worksheet > summary span { color:var(--muted); font-size:.8rem; font-weight:400; margin-left:.45rem; }
+.worksheet-body { padding:0 1.15rem 1.15rem; }
+.target ul { margin:.35rem 0 0 1.1rem; color:var(--ink); font-size:.86rem; line-height:1.7; }
+.target ul + p { margin-top:.5rem; }
+.answer details { margin-top:.8rem; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:.7rem .9rem; }
+.answer summary { cursor:pointer; color:var(--gold); }
+.answer p { line-height:1.75; margin:.65rem 0 0; }

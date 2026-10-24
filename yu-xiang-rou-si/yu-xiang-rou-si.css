@@ -1,15 +1,6 @@
 /* 鱼香肉丝: sentence ordering is the active layer; lesson.css owns card and passage furniture. */
 .myth { max-width: 680px; border-left: 4px solid var(--red); padding: 1rem 1.25rem; background: #FFF8F7; color: var(--ink); line-height: 1.75; }
 .myth b { color: var(--red); }
-.targets { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:.9rem; margin-top:1.3rem; }
-.target { background:var(--white); border:1px solid var(--border); border-top:3px solid var(--gold); border-radius:10px; padding:1rem 1.1rem; }
-.target h3 { color:var(--navy); font-size:1.08rem; margin:0 0 .45rem; }
-.target p { margin:0; color:var(--muted); font-size:.84rem; line-height:1.6; }
-.target .model { color:var(--red); font-size:1rem; font-weight:700; margin:.55rem 0 .25rem; }
-.worksheet { max-width:760px; margin-top:1.25rem; border:1px solid var(--border); border-radius:10px; background:var(--white); }
-.worksheet > summary { cursor:pointer; padding:1rem 1.15rem; color:var(--navy); font-weight:700; }
-.worksheet > summary span { color:var(--muted); font-size:.8rem; font-weight:400; margin-left:.45rem; }
-.worksheet-body { padding:0 1.15rem 1.15rem; }
 .builder { max-width: 760px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; margin: 1rem 0 1.5rem; }
 .builder-top { display:flex; justify-content:space-between; gap:.75rem; align-items:baseline; color:var(--muted); font-size:.8rem; }
 .builder-num { color:var(--red); font-weight:700; }
@@ -45,8 +36,6 @@ body.show-py .step-py { display:block; }
 .plan-table .ours { background:var(--cream); color:var(--ink); }
 .plan-table thead .ours { color:var(--red); }
 .plan-table .ours small { color:var(--muted); font-size:.74rem; white-space:nowrap; }
-.target ul { margin:.35rem 0 0 1.1rem; color:var(--ink); font-size:.86rem; line-height:1.7; }
-.target ul + p { margin-top:.5rem; }
 .plan-phase { color:var(--gold); font-size:.68rem; letter-spacing:.14em; font-weight:700; text-transform:uppercase; margin:1.1rem 0 .3rem; }
 .plan-steps { max-width:760px; padding-left:1.6rem; line-height:1.75; font-size:.95rem; }
 .plan-note { max-width:760px; margin-top:1.3rem; color:var(--muted); font-size:.88rem; line-height:1.7; }
@@ -57,6 +46,3 @@ body.show-py .step-py { display:block; }
 .verdict-py { display:none; margin:.3rem 0 0; color:var(--red); font-size:.8rem; }
 body.show-py .verdict-py { display:block; }
 .verdict-en { margin:.4rem 0 0; color:var(--muted); font-size:.88rem; line-height:1.6; }
-.answer details { margin-top:.8rem; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:.7rem .9rem; }
-.answer summary { cursor:pointer; color:var(--gold); }
-.answer p { line-height:1.75; margin:.65rem 0 0; }

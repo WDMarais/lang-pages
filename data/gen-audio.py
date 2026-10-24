@@ -62,11 +62,15 @@ Job = namedtuple("Job", "voice text outfile")
 
 def lesson_jobs(path):
     """Bespoke lesson (xi-zhuang, cha-cai): one clip per (example sentence × synthetic
-    voice), read from the lesson's cards.json. 录音, if present, is human — never a job."""
+    voice), read from the lesson's cards.json. 录音, if present, is human — never a job.
+    Only list groups carry examples (as in lesson.js); other top-level keys, e.g. a
+    page's gloss map, are page data and skipped."""
     base = path.parent
     d = read_json(path)
     jobs = []
     for category in d.values():
+        if not isinstance(category, list):
+            continue
         for entry in category:
             for ex in entry.get("examples", []):
                 for label, rel in (ex.get("audio") or {}).items():
