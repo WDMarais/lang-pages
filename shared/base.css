@@ -133,7 +133,16 @@ details.vnote > summary::before        { content: '+ cultural note'; }
 details.vnote[open] > summary::before { content: '− cultural note'; }
 body.hide-en details.vnote > summary::before        { content: '+ 文化注释'; }
 body.hide-en details.vnote[open] > summary::before { content: '− 文化注释'; }
+/* a card with "noteKind": "usage" — how the word is used, not culture */
+details.vnote.usage > summary::before        { content: '+ usage note'; }
+details.vnote.usage[open] > summary::before { content: '− usage note'; }
+body.hide-en details.vnote.usage > summary::before        { content: '+ 用法'; }
+body.hide-en details.vnote.usage[open] > summary::before { content: '− 用法'; }
 .vn { font-size: calc(0.88rem * var(--scale)); color: var(--muted); line-height: 1.6; padding-top: 0.35rem; }
+
+/* ── Lead: the intro paragraph under a section heading ── */
+p.lead { font-size: 1.02rem; line-height: 1.75; color: var(--ink); max-width: 60ch; }
+p.lead + p.lead { margin-top: 1rem; }
 
 /* ── Passage ───────────────────────────────────── */
 .passage {

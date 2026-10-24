@@ -24,7 +24,7 @@ function renderCard(card) {
   }).join('');
 
   const noteHtml = card.note ? `
-          <details class="vnote">
+          <details class="vnote${card.noteKind ? ` ${card.noteKind}` : ''}">
             <summary></summary>
             <div class="vn">${card.note}</div>
           </details>` : '';
@@ -45,6 +45,26 @@ function renderCard(card) {
       </div>`;
 }
 
+// A passage stored as `seg`: space-separated "hanzi|pinyin" tokens (bare punctuation
+// has no pinyin). Words become ruby (pinyin shows with the toggle, see .seg in
+// lesson.css); words in glossOf ({zh, en, vocab?}) get a tap/hover gloss, once per seg.
+function renderSeg(seg, glossOf = {}) {
+  const seen = new Set();
+  return seg.split(' ').map(t => {
+    const [hz, py] = t.split('|');
+    const word = py ? html`<ruby>${hz}<rt>${py}</rt></ruby>` : hz;
+    const g = glossOf[hz];
+    if (!g || seen.has(hz)) { return word; }
+    seen.add(hz);
+    return html`<span class="hl${g.vocab ? '' : ' soft'}" tabindex="0" data-zh="${g.zh}" data-en="${g.en}">${word}</span>`;
+  });
+}
+
+// The plain text a seg spells, to check it against the sentence it was cut from.
+function segText(seg) {
+  return seg.split(' ').map(t => t.split('|')[0]).join('');
+}
+
 function renderSection(containerId, cards) {
   const el = document.getElementById(containerId);
   if (!el || !cards) { return; }
@@ -58,3 +78,6 @@ fetch('cards.json')
       if (Array.isArray(cards)) { renderSection(`cards-${group}`, cards); }
     });
   });
+
+// Glosses open on tap as well as hover: a focused .hl shows its gloss (lesson.css).
+document.querySelectorAll('.hl:not([tabindex])').forEach(el => { el.tabIndex = 0; });

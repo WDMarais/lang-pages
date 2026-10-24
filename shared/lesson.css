@@ -61,7 +61,7 @@ body.show-py .qpy { display: block; }
 /* ── Pull quote ────────────────────────────────── */
 .pullquote { border-left: 4px solid var(--gold); padding: 0.75rem 1.25rem; color: rgba(255,255,255,0.75); font-style: italic; font-size: 0.95rem; margin: 1.5rem 0; }
 
-/* ── Passage highlight (hover for gloss) ───────── */
+/* ── Passage highlight (hover or tap for gloss) ── */
 .passage { font-size: 1.05rem; line-height: 2.1; color: var(--ink); }
 .passage p { margin-bottom: 1.25rem; }
 .hl { border-bottom: 2px solid var(--gold); cursor: help; position: relative; }
@@ -72,7 +72,18 @@ body.show-py .qpy { display: block; }
   padding: 0.25rem 0.5rem; border-radius: 4px; opacity: 0; pointer-events: none;
   transition: opacity 0.15s; z-index: 5;
 }
-.hl:hover::after { opacity: 1; }
+.hl:hover::after, .hl:focus::after { opacity: 1; }
+.hl:focus { outline: none; background: var(--cream); }
+
+/* ── Seg passage (renderSeg in lesson.js): ruby pinyin with the toggle,
+      glosses carry both languages; .soft = a helpful word, not this lesson's ── */
+.seg ruby { ruby-position: over; }
+.seg rt { display: none; color: var(--red); font-size: .55em; font-weight: 400; letter-spacing: 0; }
+body.show-py .seg rt { display: revert; }
+body.show-py .seg ruby { margin-right: .3em; }
+.seg .hl::after { content: attr(data-en); }
+body.hide-en .seg .hl::after { content: attr(data-zh); }
+.seg .hl.soft { border-bottom: 1px dotted var(--muted); }
 
 /* ── The cook, in real photos (step strip) ───────── */
 .cook-strip {
