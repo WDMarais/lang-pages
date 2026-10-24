@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>场景 · Shapes and places</title>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="scene.css">
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="pyBtn" onclick="togglePy()">显示拼音</button>
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover">
+  <div class="cover-masthead">场景 · Scene</div>
+  <div class="cover-title">说说你看到的</div>
+  <div class="cover-py">shuōshuo nǐ kàndào de</div>
+  <div class="cover-sub"><span class="en">Say what you see</span><span class="zh-alt">看图说话</span></div>
+  <div class="cover-meta"><span class="en">Shape · size · colour · position — the picture first, the words follow</span><span class="zh-alt">形状 · 大小 · 颜色 · 位置</span></div>
+</header>
+
+<!-- ── 1. one object ───────────────────────────────── -->
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">One thing</span><span class="zh-alt">一个东西</span></div>
+    <h2>一个红色的大三角形</h2>
+    <p class="lead"><span class="en">Pick a shape, a size and a colour. The words come in a fixed
+      order: how many, colour, size, shape. The middle size has no word: Chinese just leaves it out.</span>
+      <span class="zh-alt">选形状、大小、颜色。顺序是：数量 → 颜色 → 大小 → 形状。中等大小不用说。</span></p>
+
+    <div class="stage-row">
+      <svg id="one-svg" class="stage stage-one" viewBox="0 0 160 160" role="img" aria-label="shape"></svg>
+      <div class="side">
+        <div class="phrase big" id="one-phrase"></div>
+        <div class="en phrase-en" id="one-en"></div>
+        <p class="note" id="one-size-note" hidden>中等大小 → 不说 <span class="en">(medium size → no word)</span></p>
+        <div class="slots"><span class="slot s-count">数量</span><span class="slot s-color">颜色</span><span class="slot s-size">大小</span><span class="slot s-shape">形状</span></div>
+
+        <div class="pick-row"><span class="pick-label">形状</span><div class="picker" id="one-shape"></div></div>
+        <div class="pick-row"><span class="pick-label">大小</span><div class="picker" id="one-size"></div></div>
+        <div class="pick-row"><span class="pick-label">颜色</span><div class="picker" id="one-color"></div></div>
+        <button class="rand" id="one-rand">随机 <span class="en">random</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── 2. two objects: position ────────────────────── -->
+<section>
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Where is it?</span><span class="zh-alt">在哪儿？</span></div>
+    <h2>在 · 有</h2>
+    <p class="lead"><span class="en">Two things and where one is. Every picture gets two sentences:
+      <b>A 在 B 上边</b> (A is above B) starts from the thing, and <b>B 上边有一个 A</b>
+      (above B there is an A) starts from the place.</span>
+      <span class="zh-alt">两个东西，一个在哪儿？每张图说两句：「A在B上边」从东西说起，「B上边有一个A」从地方说起。</span></p>
+
+    <div class="stage-row">
+      <svg id="pos-svg" class="stage stage-pos" viewBox="0 0 320 240" role="img" aria-label="two shapes"></svg>
+      <div class="side">
+        <div class="pick-row"><span class="pick-label">位置</span><div class="picker rel" id="pos-rel"></div></div>
+        <div class="pick-row"><span class="pick-label tag-a">A</span><div class="picker" id="pos-a-shape"></div></div>
+        <div class="pick-row"><span class="pick-label"></span><div class="picker" id="pos-a-color"></div></div>
+        <div class="pick-row"><span class="pick-label tag-b">B</span><div class="picker" id="pos-b-shape"></div></div>
+        <div class="pick-row"><span class="pick-label"></span><div class="picker" id="pos-b-color"></div></div>
+        <button class="rand" id="pos-rand">随机 <span class="en">random</span></button>
+      </div>
+    </div>
+    <div class="sents" id="pos-sents"></div>
+  </div>
+</section>
+
+<footer class="scene-foot">
+  <a href="/">← 首页 <span class="en">home</span></a>
+</footer>
+
+<script src="../shared/base.js"></script>
+<script src="../shared/scene.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
