@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>两个问题 · 一封投诉信</title>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="../shared/lesson.css">
+<link rel="stylesheet" href="liang-ge-wen-ti.css">
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="pyBtn" onclick="togglePy()">显示拼音</button>
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover">
+  <div class="cover-masthead">阅读 · 回答问题 · 说一说</div>
+  <svg class="cover-suit" viewBox="0 0 120 96" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <rect x="12" y="22" width="96" height="62" rx="4" fill="#2C3E6B" stroke="#B8963E" stroke-width="2"/>
+    <path d="M12 26 L60 60 L108 26" fill="none" stroke="#B8963E" stroke-width="2"/>
+    <path d="M12 82 L48 52 M108 82 L72 52" fill="none" stroke="#364E80" stroke-width="2"/>
+    <circle cx="60" cy="60" r="11" fill="#C41E3A"/>
+    <text x="60" y="65" text-anchor="middle" font-size="14" font-weight="700" fill="#F8F6F1">2</text>
+  </svg>
+  <div class="cover-title">两个问题</div>
+  <div class="cover-py">liǎng ge wèntí</div>
+  <div class="cover-sub">读一封投诉信 · 回答问题 · 说一说</div>
+  <div class="cover-meta">
+    <span class="en">A polite complaint letter · Chinese-first practice</span>
+    <span class="zh-alt">客气地说「不满意」</span>
+  </div>
+</header>
+
+<!-- ── What went wrong, before the words: the order as boxes ── -->
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">What went wrong</span><span class="zh-alt">先看货</span></div>
+    <h2>四十五箱，到了四十一箱</h2>
+    <div class="sec-rule"></div>
+    <div class="boxes">
+      <svg id="box-grid" viewBox="0 0 280 160" role="img" aria-label="45 boxes: 41 arrived, one of them darker; 4 missing"></svg>
+      <ul class="box-key">
+        <li><i class="k-got"></i><span><b>合同：四十五箱</b> <span class="en">· the contract: 45 boxes</span></span></li>
+        <li><i class="k-got"></i><span><b>收到：四十一箱</b> <span class="en">· received: 41</span></span></li>
+        <li><i class="k-lost"></i><span><b>不见了：四箱</b><span class="tag">问题一</span></span></li>
+        <li><i class="k-dark"></i><span><b>颜色比别的都深：一箱</b><span class="tag">问题二</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── The letter: rendered from cards.json "letter" (tokens hanzi|pinyin; audio via gen-audio) ── -->
+<section>
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Reading · Wang Jindong's email</span><span class="zh-alt">阅读：王劲东的邮件</span></div>
+    <h2>张经理，您好</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">Tap or hover an underlined word for a gloss; ▶ reads the paragraph aloud. Gold underlines are this lesson's new words.</span>
+      <span class="zh-alt">点一下有线的词看意思；▶ 听这一段。金色的线是这课的生词。</span>
+    </p>
+    <div class="letter" id="letter"></div>
+  </div>
+</section>
+
+<!-- ── How the letter is built: the reusable moves of a polite complaint ── -->
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">How the letter works</span><span class="zh-alt">这封信是怎么写的</span></div>
+    <h2>不高兴，也要客气</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">The writer is unhappy, yet the letter never sounds angry. These are the moves, in order; each one carries over to any complaint.</span>
+      <span class="zh-alt">写信的人不满意，可是信一点儿也不生气。下面是他一步一步的说法，以后投诉什么都能用。</span>
+    </p>
+    <div class="targets">
+      <article class="target">
+        <h3>① 先问好</h3>
+        <div class="model">很久没有联系。最近怎么样？</div>
+        <p>先拉近关系，再说事情。</p>
+      </article>
+      <article class="target">
+        <h3>② 先说谢谢</h3>
+        <div class="model">谢谢你们给我们加急发货。</div>
+        <p>对方做得好的地方，先说出来。</p>
+      </article>
+      <article class="target">
+        <h3>③ 肯定，然后转折</h3>
+        <div class="model">一直很放心。不过这次……</div>
+        <p>「一直」说以前，「不过这次」说现在。</p>
+      </article>
+      <article class="target">
+        <h3>④ 用数字说事实</h3>
+        <div class="model">一共……可是只……还有……不见了</div>
+        <p>四十五箱 → 四十一箱 → 四箱不见了。不说「你们错了」，数字自己会说话。</p>
+      </article>
+      <article class="target">
+        <h3>⑤ 比较，再说标准</h3>
+        <div class="model">比别的都深 · 不符合要求</div>
+        <p>A 比 B 都＋形容词；这箱货不符合我们的要求。</p>
+      </article>
+      <article class="target">
+        <h3>⑥ 替对方想原因</h3>
+        <div class="model">可能因为……所以……</div>
+        <p>可能因为时间不够，所以结果让我们<b>有点儿</b>不满意，不是「很不满意」。</p>
+      </article>
+      <article class="target">
+        <h3>⑦ 最后提希望</h3>
+        <div class="model">希望你能尽快……</div>
+        <p>希望你能查一下儿 · 希望你们能尽快换货 · 希望你能尽快给我答复。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label"><span class="en">New words</span><span class="zh-alt">生词</span></div>
+    <h2>收到 · 箱 · 出</h2>
+    <div class="sec-rule"></div>
+    <div class="grid" id="cards-vocab"></div>
+  </div>
+</section>
+
+<section class="bg-navy answer">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Answer questions</span><span class="zh-alt">回答问题</span></div>
+    <h2>不看原文，试着说</h2>
+    <div class="sec-rule"></div>
+    <ol class="qlist">
+      <li class="qitem">
+        <div class="qzh">王经理为什么给张经理发邮件？</div>
+        <div class="qpy">Wáng jīnglǐ wèishénme gěi Zhāng jīnglǐ fā yóujiàn?</div>
+        <details><summary>看参考答案</summary>
+          <p>因为这次的货有两个问题：少了四箱，还有一箱的颜色太深。他希望张经理尽快解决。</p>
+        </details>
+      </li>
+      <li class="qitem">
+        <div class="qzh">以前王经理对张经理公司的货满意吗？这次呢？</div>
+        <div class="qpy">Yǐqián Wáng jīnglǐ duì Zhāng jīnglǐ gōngsī de huò mǎnyì ma? Zhè cì ne?</div>
+        <details><summary>看参考答案</summary>
+          <p>以前很满意，对货的质量一直很放心，合作得很愉快。这次有点儿不满意。</p>
+        </details>
+      </li>
+      <li class="qitem">
+        <div class="qzh">照合同张经理的公司应该给王经理的公司发多少货？王经理收到了多少货？</div>
+        <div class="qpy">Zhào hétong Zhāng jīnglǐ de gōngsī yīnggāi gěi Wáng jīnglǐ de gōngsī fā duōshao huò? Wáng jīnglǐ shōudào le duōshao huò?</div>
+        <details><summary>看参考答案</summary>
+          <p>应该发四十五箱货，可是王经理只收到了四十一箱。</p>
+        </details>
+      </li>
+      <li class="qitem">
+        <div class="qzh">你觉得张经理做什么可以让王经理满意？</div>
+        <div class="qpy">Nǐ juéde Zhāng jīnglǐ zuò shénme kěyǐ ràng Wáng jīnglǐ mǎnyì?</div>
+        <div class="qhint">没有唯一的答案，说说你自己的想法。</div>
+        <details><summary>参考句型</summary>
+          <p>我觉得张经理应该先查一下儿那四箱货在哪儿，尽快再发四箱；然后给他换那箱颜色太深的货；最后尽快给他答复，说声「对不起」。</p>
+        </details>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ── Speaking: the letter's 换货 again, as a story in pictures ── -->
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Speaking</span><span class="zh-alt">说一说</span></div>
+    <h2>你遇到过吗？</h2>
+    <div class="sec-rule"></div>
+
+    <h3 class="speak-h">一 · 你在公共场所遇到过让你不高兴的事情吗？你是怎么处理的？</h3>
+    <p class="lead"><span class="en">Have you ever met with something upsetting in a public place? How did you deal with it?</span></p>
+    <div class="targets">
+      <article class="target">
+        <h3>在哪儿</h3>
+        <div class="model">有一次，我在……</div>
+        <p>超市 · 饭馆 · 地铁上 · 医院 · 银行</p>
+      </article>
+      <article class="target">
+        <h3>发生了什么</h3>
+        <div class="model">……，让我很不高兴。</div>
+        <p>等了很久 · 有人排队不排好 · 我买的东西坏了</p>
+      </article>
+      <article class="target">
+        <h3>怎么处理</h3>
+        <div class="model">我先……，然后……</div>
+        <p>跟服务员说 · 找经理 · 要求换货 · 要求退钱</p>
+      </article>
+      <article class="target">
+        <h3>结果</h3>
+        <div class="model">最后……</div>
+        <p>问题解决了 · 他们给我道歉了 · 我再也不去那儿了</p>
+      </article>
+    </div>
+    <details class="worksheet">
+      <summary>参考回答<span>先自己说，再打开</span></summary>
+      <div class="worksheet-body">
+        <p class="model-text">有一次，我在超市买了一盒牛奶，回家以后发现牛奶已经过期了，让我很不高兴。第二天我把牛奶和小票拿回超市，先跟服务员说了这个问题，然后她找来了经理。经理说「对不起」，马上给我换了一盒新的。最后问题解决了，我也不生气了。</p>
+      </div>
+    </details>
+
+    <h3 class="speak-h">二 · 根据下面的图片，描述一下这件事情</h3>
+    <p class="lead"><span class="en">Describe what happens in the pictures.</span></p>
+    <div class="panels">
+      <img src="img/panels.jpg" alt="Four panels: a man buys sports shoes from a shop assistant; plays tennis in them; brings the broken shoes back in their box; the assistant hands him a new pair" loading="lazy">
+      <ol class="panel-hints">
+        <li><div class="ph-zh">买运动鞋 · 售货员</div><div class="ph-py">mǎi yùndòngxié · shòuhuòyuán</div></li>
+        <li><div class="ph-zh">穿着新鞋打网球</div><div class="ph-py">chuānzhe xīn xié dǎ wǎngqiú</div></li>
+        <li><div class="ph-zh">鞋坏了 · 拿回商店</div><div class="ph-py">xié huài le · ná huí shāngdiàn</div></li>
+        <li><div class="ph-zh">换了一双新的</div><div class="ph-py">huàn le yì shuāng xīn de</div></li>
+      </ol>
+    </div>
+    <details class="worksheet">
+      <summary>参考描述<span>先自己说，再打开</span></summary>
+      <div class="worksheet-body">
+        <p class="model-text">有一天，小李去商店买了一双运动鞋。售货员很热情，帮他把鞋放进盒子里。第二天，他穿着新鞋去打网球，打得很高兴。可是打完球，他发现鞋已经坏了，才穿了一次！他有点儿不满意，就把鞋拿回商店，给售货员看。售货员看了以后说：「对不起，这是质量问题。」她马上给小李换了一双新的。小李很满意。</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div>两个问题 · 一封投诉信 · 阅读与口语</div>
+</footer>
+
+<script src="../shared/base.js"></script>
+<script src="../shared/lesson.js"></script>
+<script>
+// What went wrong: 45 slots, the last four never arrived, one of the 41 is too dark.
+(function drawBoxes() {
+  const svg = document.getElementById('box-grid'), cols = 9, w = 26, h = 22, gap = 5, DARK = 17;
+  let out = '';
+  for (let i = 0; i < 45; i++) {
+    const x = 6 + (i % cols) * (w + gap), y = 6 + Math.floor(i / cols) * (h + 8);
+    if (i >= 41) {
+      out += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="none" stroke="#C41E3A" stroke-width="1.5" stroke-dasharray="3,2"/>`
+        + `<text x="${x + w / 2}" y="${y + 16}" text-anchor="middle" font-size="12" fill="#C41E3A">?</text>`;
+    } else {
+      const [fill, edge] = i === DARK ? ['#5E4220', '#3B2912'] : ['#D8B57A', '#9A7440'];
+      out += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="${fill}" stroke="${edge}"/>`
+        + `<path d="M${x + w / 2} ${y}v${h}" stroke="${edge}" stroke-opacity=".6"/>`;
+    }
+  }
+  svg.innerHTML = out;
+})();
+
+// The letter: each paragraph's `seg` is space-separated tokens, "hanzi|pinyin" (bare
+// punctuation has no pinyin). Gloss words get a tap/hover gloss, once per paragraph.
+fetch('cards.json').then(r => r.json()).then(({ letter, gloss: glossOf }) => {
+  const paras = letter.map((p, i) => {
+    const seen = new Set();
+    const toks = p.seg.split(' ').map(t => {
+      const [hz, py] = t.split('|');
+      const word = py ? html`<ruby>${hz}<rt>${py}</rt></ruby>` : hz;
+      const g = glossOf[hz];
+      if (!g || seen.has(hz)) { return word; }
+      seen.add(hz);
+      return html`<span class="hl${g.vocab ? '' : ' soft'}" tabindex="0" data-zh="${g.zh}" data-en="${g.en}">${word}</span>`;
+    });
+    if (p.sign) {
+      return html`<div class="letter-sign">${toks.slice(0, 2)}<br>${toks.slice(2)}</div>`;
+    }
+    const ex = p.examples[0];
+    if (p.seg.split(' ').map(t => t.split('|')[0]).join('') !== ex.zh) {
+      console.warn(`letter ${p.slug}: tokens don't spell its zh`);
+    }
+    const play = Object.values(ex.audio).map(src => html`<button class="vplay letter-play" data-src="${src}" aria-label="play">▶</button>`);
+    return html`<p class="letter-p${i === 0 ? ' salute' : ''}">${play}${p.n ? html`<span class="letter-n">${p.n}</span>` : ''}${toks}<span class="en letter-en">${ex.en}</span></p>`;
+  });
+  document.getElementById('letter').innerHTML = html`${paras}`;
+});
+</script>
+</body>
+</html>
