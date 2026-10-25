@@ -57,7 +57,8 @@ XZ_VOICES = {
     "云希": "zh-CN-YunxiNeural",
 }
 
-Job = namedtuple("Job", "voice text outfile")
+# rate: an edge-tts speaking rate ("-30%"), or None for the voice's own pace.
+Job = namedtuple("Job", "voice text outfile rate", defaults=(None,))
 
 
 def lesson_jobs(path):
@@ -260,6 +261,8 @@ def run(jobs, dry_run):
         rel = j.outfile.relative_to(ROOT)
         man = manifests[j.outfile.parent]
         said = {"text": j.text, "voice": j.voice}
+        if j.rate:  # only when set, so clips voiced at the default pace keep their manifest
+            said["rate"] = j.rate
         # a 0-byte file is a partial write from an aborted run — regenerate it
         present = j.outfile.exists() and j.outfile.stat().st_size > 0
         recorded = man.get(j.outfile.name)
@@ -285,7 +288,8 @@ def run(jobs, dry_run):
         print(f"{why:5} {rel}")
         j.outfile.parent.mkdir(parents=True, exist_ok=True)
         try:
-            subprocess.run(["edge-tts", "--voice", j.voice, "--text", j.text,
+            rate = [f"--rate={j.rate}"] if j.rate else []  # "=": "-30%" would parse as a flag
+            subprocess.run(["edge-tts", "--voice", j.voice, "--text", j.text, *rate,
                             "--write-media", str(j.outfile)], check=True,
                            capture_output=True)
             made += 1
