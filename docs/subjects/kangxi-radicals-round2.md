@@ -161,8 +161,10 @@ DECIDED 2026-10-25: Kangxi cards show the original sense, with a note on modern 
 the modern senses get their own pass later. APPLIED to the 14 radicals below that have a
 separate modern sense (又 自 而 止 疋 豆 歹 方 文 干 隶 艮 辛 儿), as `senses.cn` entries the
 spine points at ([sense model](../sense-model.md)). Their photos of the modern sense stay,
-as a second section on the card. Still to do: the plain relabels (豸 金 幺 冂), which move
-images to a renamed referent. Where the sources agree with our label (尢 lame
+as a second section on the card. The rest, APPLIED the same day: 豸 is a plain relabel
+(r:badger renamed to r:long-backed-beast, its 11 photos moved with it); 金 metal and 幺 tiny
+are original senses like the 14 (the gold and thread photos stay, as the second section; 幺
+rejoins 小小's r:tiny); 冂 keeps its shape label and gains a 說文 note. Where the sources agree with our label (尢 lame
 is 說文's 曲脛, 彐 snout is 豕之頭, 禸 track is 獸足蹂地), it is not listed.
 
 **The label is a borrowed or later sense, and the original is a concrete thing.** These move out

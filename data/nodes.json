@@ -8165,7 +8165,41 @@
       "cnAudioKey": "yao1",
       "cnExAudioKey": "xiang1",
       "jpAudioKey": "itogashira",
-      "jpExAudioKey": "you"
+      "jpExAudioKey": "you",
+      "senses": [
+        {
+          "gloss": "short thread",
+          "denotes": "short-thread",
+          "cn": {
+            "readings": [
+              "yāo"
+            ],
+            "audioKeys": [
+              "yao1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "いとがしら"
+            ],
+            "audioKeys": [
+              "itogashira"
+            ]
+          }
+        },
+        {
+          "gloss": "tiny",
+          "denotes": "tiny",
+          "cn": {
+            "readings": [
+              "yāo"
+            ],
+            "audioKeys": [
+              "yao1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:short-thread",
@@ -8215,6 +8249,11 @@
           "source": "https://commons.wikimedia.org/wiki/File:A_needle_with_thread.jpg"
         }
       ]
+    },
+    {
+      "id": "r:tiny",
+      "kind": "referent",
+      "label": "tiny"
     },
     {
       "id": "g:乡",
@@ -16757,72 +16796,72 @@
       "jpAudioKey": "mujinahen"
     },
     {
-      "id": "r:badger",
+      "id": "r:long-backed-beast",
       "kind": "referent",
-      "label": "badger",
+      "label": "long-backed beast",
       "images": [
         {
-          "file": "badger-01.webp",
+          "file": "long-backed-beast-01.webp",
           "credit": "Matěj Baťha",
           "license": "CC BY-SA 2.5",
           "source": "https://commons.wikimedia.org/wiki/File:Prague_ZOO_-_Mellivora_capensis_2.jpg"
         },
         {
-          "file": "badger-02.webp",
+          "file": "long-backed-beast-02.webp",
           "credit": "BadgerHero",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Badger-badger.jpg"
         },
         {
-          "file": "badger-03.webp",
+          "file": "long-backed-beast-03.webp",
           "credit": "Ed Bierman",
           "license": "CC BY 2.0",
           "source": "https://www.flickr.com/photos/edbierman/3262397324/"
         },
         {
-          "file": "badger-04.webp",
+          "file": "long-backed-beast-04.webp",
           "credit": "cazalegg",
           "license": "CC BY 2.0",
           "source": "https://www.flickr.com/photos/128941223@N02/48173751702/"
         },
         {
-          "file": "badger-05.webp",
+          "file": "long-backed-beast-05.webp",
           "credit": "Charles J. Sharp",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:European_badger_%28Meles_meles_taxus%29_Drenthe_2.jpg"
         },
         {
-          "file": "badger-06.webp",
+          "file": "long-backed-beast-06.webp",
           "credit": "Charles J. Sharp",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:European_pine_marten_%28Martes_martes%29_Drenthe_2.jpg"
         },
         {
-          "file": "badger-07.webp",
+          "file": "long-backed-beast-07.webp",
           "credit": "Franco Atirador",
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Beech_Marten.jpg"
         },
         {
-          "file": "badger-08.webp",
+          "file": "long-backed-beast-08.webp",
           "credit": "Charles J. Sharp",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Stone_marten_%28Martes_foina%29_Drenthe.jpg"
         },
         {
-          "file": "badger-09.webp",
+          "file": "long-backed-beast-09.webp",
           "credit": "NH53",
           "license": "CC BY 2.0",
           "source": "https://www.flickr.com/photos/nh53/27103539947/"
         },
         {
-          "file": "badger-10.webp",
+          "file": "long-backed-beast-10.webp",
           "credit": "Andy Morffew",
           "license": "CC BY-SA 4.0",
           "source": "https://www.flickr.com/photos/andymorffew/51280963704/"
         },
         {
-          "file": "badger-11.webp",
+          "file": "long-backed-beast-11.webp",
           "credit": "cazalegg",
           "license": "CC BY 2.0",
           "source": "https://www.flickr.com/photos/128941223@N02/48715356993/"
@@ -17763,7 +17802,41 @@
       "cnAudioKey": "jin1",
       "cnExAudioKey": "cuo4",
       "jpAudioKey": "kin",
-      "jpExAudioKey": "gin"
+      "jpExAudioKey": "gin",
+      "senses": [
+        {
+          "gloss": "gold",
+          "denotes": "gold",
+          "cn": {
+            "readings": [
+              "jīn"
+            ],
+            "audioKeys": [
+              "jin1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "きん"
+            ],
+            "audioKeys": [
+              "kin"
+            ]
+          }
+        },
+        {
+          "gloss": "metal",
+          "denotes": "metal",
+          "cn": {
+            "readings": [
+              "jīn"
+            ],
+            "audioKeys": [
+              "jin1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:gold",
@@ -17807,6 +17880,11 @@
           "source": "https://www.flickr.com/photos/theredproject/3442925763/"
         }
       ]
+    },
+    {
+      "id": "r:metal",
+      "kind": "referent",
+      "label": "metal"
     },
     {
       "id": "g:错",
@@ -24883,11 +24961,6 @@
       "reading": "xiǎoxiǎo",
       "gloss": "tiny; very small; little",
       "cnAudioKey": "xiao3xiao3"
-    },
-    {
-      "id": "r:tiny",
-      "kind": "referent",
-      "label": "tiny"
     },
     {
       "id": "w:不见@cn",
