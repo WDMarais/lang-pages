@@ -137,7 +137,8 @@ these get their meaning from [informational sentences](../anchoring.md), one tru
 sentence each.
 
 厶 private · 又 again · 己 oneself · 无 not · 毋 do not · 氏 clan · 而 and-then · 自 self · 艮 stopping ·
-釆 distinguish · 非 wrong · 用 use — already set: 言 · 辰 · 鬯.
+釆 distinguish · 非 wrong · 用 use — already set: 言 · 辰 · 鬯. (Section H: 又, 自 and 而 began as
+hand, nose and beard; they may come out of this list.)
 
 Sound referents (音 sound, 曰 say, 言 speech) want an audio clip more than a picture; that's the
 `sound` representation, for later.
@@ -151,3 +152,48 @@ Keep them out of the referent sets; they're the seed corpus for the sentence sur
 ([scene sentence-mining](../anchoring.md)).
 
 ~930 **pool** images: never tiered. Only the C rows are worth reviewing; the rest can stay.
+
+## H. Our labels against the sources
+
+Run `python3 data/refs-report.py` (sources: `python3 data/fetch-refs.py`). It sets each radical's
+`meaning` beside Wiktionary's senses, the 說文解字 entry and GF 0011. The list below is
+a proposal: nothing in `kangxi.json` has changed. Where the sources agree with our label (尢 lame
+is 說文's 曲脛, 彐 snout is 豕之頭, 禸 track is 獸足蹂地), it is not listed.
+
+**The label is a borrowed or later sense, and the original is a concrete thing.** These move out
+of F (or out of "abstract") and want pictures of the original:
+
+| # | | ours | the original (source) |
+|---|---|---|---|
+| 29 | 又 | again | right hand (說文 手也) |
+| 132 | 自 | self | nose (說文 鼻也) |
+| 126 | 而 | and then | beard, cheek hair (說文 頰毛也) |
+| 77 | 止 | stop | foot (說文 以止爲足; Wiktionary's first sense) |
+| 103 | 疋 | bolt of cloth | foot, lower leg (說文 足也; Wiktionary "foot") |
+| 151 | 豆 | bean | stemmed food vessel (說文 古食肉器也; Wiktionary's ritual bowl) |
+| 78 | 歹 | death | bone remains (說文 𠛱骨之殘; Wiktionary's first sense) |
+| 70 | 方 | square | two boats lashed side by side (說文 併船也) |
+| 67 | 文 | script | pattern, tattoo (Wiktionary: original form of 紋; 說文 錯畫也) |
+| 51 | 干 | dry | shield; to offend (說文 犯也; Wiktionary). "Dry" is 乾, merged in simplification |
+
+**The label is wrong or too narrow:**
+
+| # | | ours | the sources |
+|---|---|---|---|
+| 153 | 豸 | badger | long-backed beast, ready to pounce (說文 獸長脊…; Wiktionary). The radical of 豹 貓 豺 貂 |
+| 160 | 辛 | bitter | pungent, spicy (說文 味辛; Wiktionary). Bitter is 苦 |
+| 167 | 金 | gold | copper, metal (Wiktionary's first senses) |
+| 171 | 隶 | slave | to reach, catch up from behind (說文 及也). "Slave" is 隸, which borrowed it |
+| 138 | 艮 | stopping | defiant, glaring back (說文 很也); the trigram "mountain/stillness" is the *I Ching* sense |
+| 10 | 儿 | legs | person, as the lower form (說文 古文奇字人也); modern 儿 is the child of 兒 |
+| 52 | 幺 | short thread | tiny (說文 小也) |
+| 13 | 冂 | open enclosure | the far borderland (說文 林外謂之冂…象遠界也); keep the shape label, note the sense |
+
+**The label is an ordinal or cyclical sign, and the origin is unclear:** 乙 second (說文: a sprout
+pushing out crookedly), 辰 morning (an earthly branch; 說文 震). Keep them as sentence-only.
+
+**GF 0011 status.** The report's GF column checks the glyph and its simplified form only. A "—"
+does not always mean "not a modern radical": several Kangxi radicals are main radicals under
+another spelling (乙 → 乛 #5, 爿 → 丬 #45, 辵 → 辶 #49, 艸 → 艹 #30, 网 → 罒 #107, 襾 → 覀 #126,
+玉 → 王 #61). The rest (二 入 匸 士 夊 曰 爻 玄 用 禸 行 鬯 黹) have no radical of their own in GF 0011; their
+characters are indexed under other radicals.
