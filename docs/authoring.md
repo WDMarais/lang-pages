@@ -240,6 +240,12 @@ These are the self-checks that make a batch safe to trust:
 - **`fetch-kanjidic.py`** — extracts our characters' on/kun from KANJIDIC2 (EDRDG,
   CC BY-SA 4.0; full file cached in `data/.cache/`) into the committed
   `data/kanjidic.json`, which build-graph stamps onto JP bindings as `yomi`.
+- **`fetch-refs.py`** — reference lenses for analysis passes: extracts our glyphs'
+  entries from 說文解字 (Wikisource), Wiktionary (kaikki.org), Unihan, and GF 0011-2009's
+  201 modern radicals into the committed `data/refs/*.json` (raw downloads cached in
+  `data/.cache/refs/`). Nothing builds from them; **`refs-report.py`** lines our Kangxi
+  meanings up against them for a human to judge. Check a sense against these before
+  trusting recall or a traditional English label (豸 is not "badger").
 - **`triage.py`** — read-only batch triage: where each pasted item already stands
   (card/frontier/new glyph, existing word) before anything is written.
 

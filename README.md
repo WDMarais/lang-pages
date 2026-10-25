@@ -81,6 +81,8 @@ Shared, dependency-light front end under `shared/`:
 - `fetch-decomp.py` — suggests a glyph's parts from a locally cached
   Make-Me-a-Hanzi dictionary (an authoring aid; the authored `composes` wins).
 - `fetch-kanjidic.py` — extracts our characters' JP on/kun readings from KANJIDIC2.
+- `fetch-refs.py` / `refs-report.py` — reference sources (說文解字, Wiktionary, Unihan,
+  GF 0011-2009) for checking senses; read by people, not by the build.
 - `shared/hanzi-data/fetch.py` — lifts stroke data into `shared/hanzi-data/`.
 
 The full runbook is `docs/authoring.md`.
@@ -111,3 +113,7 @@ Then visit `http://localhost:8000/`.
 - HanziWriter (`shared/vendor/hanzi-writer.min.js`): **MIT**.
 - JP on/kun readings (`data/kanjidic.json`): extracted from **KANJIDIC2**, © EDRDG,
   **CC BY-SA 4.0**.
+- Reference extracts (`data/refs/`): 說文解字 (public domain; Wikisource transcription
+  CC BY-SA 4.0), Wiktionary via kaikki.org (**CC BY-SA 4.0**), Unicode Unihan (Unicode
+  License v3), GF 0011-2009 radical list via Wikipedia (CC BY-SA 4.0). Each file's
+  `_note` carries its attribution.
