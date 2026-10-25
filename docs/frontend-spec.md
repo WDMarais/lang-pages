@@ -63,7 +63,7 @@ The oldest pages, predating cards3; own vcard schema, hand-authored.
 |------|----|----------|
 | `/` (root) | site TOC / landing (static anchor grid) | **keep**; make graph-driven later (live counts, composes links) — see `landing-interlinking-static` |
 | `/credits/` | referent-image attribution (fetches `referents.json`) | **keep** (utility) |
-| `/ui/` | component kitchen-sink + design tokens | **keep as dev reference**; **move** the stray `scene-demo.html`/`scene-grid.html`/`fit-slider.html` demos into a clearly-marked `/ui/experiments/` or delete |
+| `/ui/` | component kitchen-sink + design tokens | **keep as dev reference**; **move** the stray `fit-slider.html` demo into a clearly-marked `/ui/experiments/` or delete (the scene demos were replaced by `/scene/`) |
 | `/radicals/` | retired redirect → `/kangxi/` | **keep as tombstone** (or delete once no inbound links) |
 
 ## The one thing to consolidate: the card contract

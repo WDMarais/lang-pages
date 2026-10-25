@@ -81,7 +81,7 @@ PRIVATE = ["addons/*"]
 ADDONS = ROOT / "addons"
 # Served, but only behind the owner-only login (the add-on pages, scripts/nginx.conf):
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
-GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json",
+GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json", "class/", "class/l06-bu-man/cards.json",
          "draft/kangxi/", "draft/kangxi/gallery.json", "draft/kangxi/85/"]
 # Page routes nginx serves from one template (scripts/nginx.conf rewrites): each must
 # answer 200 with exactly the template's bytes. A number, a glyph, and a glyph without
