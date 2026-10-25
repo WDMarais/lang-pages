@@ -82,6 +82,17 @@ so with `"denotes": {"jp": "<slug>"}` — 这 → `{"jp": "crawl"}`, 还 → `{"
 and every referent lookup (Kangxi spine, referent images, grounding) keys on that, so a
 CN override would fork the glyph's identity — re-gloss instead.
 
+**A Kangxi radical can point at a non-primary sense** (2026-10-25). Kangxi is a
+historical index, so its card shows the radical's original sense, from 說文 and
+Wiktionary (`data/refs/`), when that differs from modern use: 又 "right hand" (primary
+"again"), 自 "nose", 止 "foot". The original is an ordinary `senses.cn` entry; the spine
+row's `referent` (data/kangxi.json) names it, and `kangxiNote` carries the modern use.
+Only the /kangxi/ deck reads it (build-pages' `attach_kangxi_senses`): the card's CN
+gloss becomes the original, and its images are one block per CN sense, the original
+first. Character cards, words and the graph keep the primary. An original sense may
+share a referent with another radical (自 and 鼻 both r:nose); two primaries still may
+not.
+
 ## Reading ↔ sense coupling
 
 A non-primary sense may **omit its reading**; it then inherits its own language's
