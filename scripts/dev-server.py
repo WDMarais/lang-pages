@@ -5,7 +5,8 @@ Some pages are one template serving many URLs (/kangxi/9/ and /kangxi/人/ both 
 kangxi/radical.html), which nginx does with a rewrite (scripts/nginx.conf). A plain
 static server can't, so this mirrors those rules: a path matching a ROUTE that isn't
 a real file gets the route's template. Everything else is served as http.server
-would. No auth: /draft/ is open locally, as before.
+would. No auth: /draft/ is open locally, as before. Every response says `no-cache`,
+like nginx, so an edited file shows on a plain reload.
 
 One write, local only (nginx has no such route, so the live page falls back to a
 download): POST /draft/kangxi/notes saves the draft gallery's notes to the review
@@ -46,6 +47,13 @@ class Handler(SimpleHTTPRequestHandler):
             if pattern.match(local) and not (ROOT / local.lstrip("/")).is_file():
                 self.path = template + sep + query
                 return
+
+    def end_headers(self):
+        # Revalidate every file, as nginx's `no-cache` does live. Without a Cache-Control
+        # header the browser guesses a freshness window from Last-Modified and keeps
+        # serving an old shared/lesson.js after an edit, until a hard reload.
+        self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
 
     def do_GET(self):
         self.route()
