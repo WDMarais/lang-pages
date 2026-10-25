@@ -55,13 +55,13 @@ Thin (under 4 after B), but the draft already has candidates nobody promoted. Op
 | 65 | 支 | branch | 2 | 9 | 11 |
 | 66 | 攴 | tap | 2 | 8 | 1 |
 | 68 | 斗 | dipper | 2 | 8 | 6 |
-| 77 | 止 | stop | 2 | 5 | 5 |
+| 77 | 止 | foot (was: stop) | 2 | 5 | 5 |
 | 113 | 示 | altar | 3 | 8 | 2 |
 | 127 | 耒 | plow | 3 | 8 | 8 |
-| 138 | 艮 | stopping | 0 | 5 | 0 |
+| 138 | 艮 | defiant (was: stopping) | 0 | 5 | 0 |
 | 155 | 赤 | red | 3 | 11 | 7 |
 | 159 | 車 | cart | 2 | **13** | 0 |
-| 160 | 辛 | bitter | 2 | 9 | 5 |
+| 160 | 辛 | pungent (was: bitter) | 2 | 9 | 5 |
 | 162 | 辵 | walk | 3 | 5 | 3 |
 | 165 | 釆 | distinguish | 0 | 8 | 0 |
 | 166 | 里 | village | 3 | 10 | 0 |
@@ -77,7 +77,7 @@ Same process and licence rules as round 1 ([`../referent-sourcing-brief.md`](../
 
 | # | | meaning | what to look for | traps |
 |---|---|---|---|---|
-| 67 | 文 | writing | a page of handwriting or calligraphy mid-writing | a printed book page (that's 書) |
+| 67 | 文 | pattern; tattoo (H) | a woven or painted pattern, a tattoo | a page of writing (the modern sense) |
 | 177 | 革 | leather | raw hide, a tannery, a leather offcut | finished shoes and bags (that's the product) |
 | 189 | 高 | tall | a tall person beside a short one, a giraffe, a tall tree | more buildings |
 | 32 | 土 | earth; soil | a handful of soil, a ploughed furrow | the planet |
@@ -111,9 +111,9 @@ comparison serve any teaching set, and the radicals are just their first users.
    冖 cover, 宀 roof, 亠 lid, 勹 wrap, 襾 cap. One box whose open side (or covering) is the
    setting, with something inside. A fixed page plane is the point: "open on the right" only means
    something on a diagram (your 匚 note).
-3. **Motion** — 入 enter, 夂 go, 夊 go slowly, 廴 stride, 彳 step, 辵 walk, 癶 footsteps, 止 stop,
-   至 arrive (走 run, 行 go have photos). One animated walker on a path, varied by: through a
-   doorway (入), to a line and halt (止), an arrow landing on a mark (至), slow (夊), long steps
+3. **Motion** — 入 enter, 夂 go, 夊 go slowly, 廴 stride, 彳 step, 辵 walk, 癶 footsteps,
+   至 arrive (走 run, 行 go have photos; 止 is a foot now, section H). One animated walker on a
+   path, varied by: through a doorway (入), an arrow landing on a mark (至), slow (夊), long steps
    (廴). This is the one place a diagram beats photos outright: the movement radicals overlap,
    and only a shared drawing can show the differences side by side.
 4. **Comparison** — 比 compare, 大/小, 高 tall, 長 long. Two of one thing differing in one
@@ -125,7 +125,7 @@ One-offs (briefs from the 10-22 review, in `notes.json` private notes):
 - 舛 — two feet pointing apart / a tug-of-war.
 - 辰 — sunrise, with a clock or rooster.
 - 鬯 — an altar with a wine vessel.
-- 方 — a plain square (and a compass rose for "direction").
+- (方 moved to photos: its original sense is two boats lashed together, section H.)
 
 **Strokes** 丨 丶 丿 乙 亅: no SVG needed. The card already animates the stroke, and the stroke
 *is* the referent. The calligraphy keeps (亅 14, 丶 3, 乙 3, 丨 1) can fold as extras; 丿 has none.
@@ -136,9 +136,9 @@ Grammar words and abstractions. Set `ceiling: sentence` in edit mode and stop lo
 these get their meaning from [informational sentences](../anchoring.md), one true checkable
 sentence each.
 
-厶 private · 又 again · 己 oneself · 无 not · 毋 do not · 氏 clan · 而 and-then · 自 self · 艮 stopping ·
-釆 distinguish · 非 wrong · 用 use — already set: 言 · 辰 · 鬯. (Section H: 又, 自 and 而 began as
-hand, nose and beard; they may come out of this list.)
+厶 private · 己 oneself · 无 not · 毋 do not · 氏 clan · 艮 defiant ·
+釆 distinguish · 非 wrong · 用 use — already set: 言 · 辰 · 鬯. (Section H moved 又, 自 and 而 out:
+they are a hand, a nose and a beard now, and want photos.)
 
 Sound referents (音 sound, 曰 say, 言 speech) want an audio clip more than a picture; that's the
 `sound` representation, for later.
@@ -157,7 +157,12 @@ Keep them out of the referent sets; they're the seed corpus for the sentence sur
 
 Run `python3 data/refs-report.py` (sources: `python3 data/fetch-refs.py`). It sets each radical's
 `meaning` beside Wiktionary's senses, the 說文解字 entry and GF 0011. The list below is
-a proposal: nothing in `kangxi.json` has changed. Where the sources agree with our label (尢 lame
+DECIDED 2026-10-25: Kangxi cards show the original sense, with a note on modern use;
+the modern senses get their own pass later. APPLIED to the 14 radicals below that have a
+separate modern sense (又 自 而 止 疋 豆 歹 方 文 干 隶 艮 辛 儿), as `senses.cn` entries the
+spine points at ([sense model](../sense-model.md)). Their photos of the modern sense stay,
+as a second section on the card. Still to do: the plain relabels (豸 金 幺 冂), which move
+images to a renamed referent. Where the sources agree with our label (尢 lame
 is 說文's 曲脛, 彐 snout is 豕之頭, 禸 track is 獸足蹂地), it is not listed.
 
 **The label is a borrowed or later sense, and the original is a concrete thing.** These move out

@@ -1339,7 +1339,41 @@
       "cnAudioKey": "zhi3",
       "cnExAudioKey": "zheng4",
       "jpAudioKey": "shi",
-      "jpExAudioKey": "sei"
+      "jpExAudioKey": "sei",
+      "senses": [
+        {
+          "gloss": "stop",
+          "denotes": "stop",
+          "cn": {
+            "readings": [
+              "zhǐ"
+            ],
+            "audioKeys": [
+              "zhi3"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "シ"
+            ],
+            "audioKeys": [
+              "shi"
+            ]
+          }
+        },
+        {
+          "gloss": "foot",
+          "denotes": "foot",
+          "cn": {
+            "readings": [
+              "zhǐ"
+            ],
+            "audioKeys": [
+              "zhi3"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:stop",
@@ -1357,6 +1391,49 @@
           "credit": "verkeorg",
           "license": "CC BY-SA 2.0",
           "source": "https://www.flickr.com/photos/verkeorg/24501783363/"
+        }
+      ]
+    },
+    {
+      "id": "r:foot",
+      "kind": "referent",
+      "label": "foot",
+      "images": [
+        {
+          "file": "foot-01.webp",
+          "credit": "Shixart1985",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cute_baby_feet_peeking_from_a_car_seat_during_a_fun_family_outing_in_the_afternoon.jpg"
+        },
+        {
+          "file": "foot-02.webp",
+          "credit": "Barefootboy2005",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Male_barefooter_letting_his_feet_rest_on_a_patch_of_moss_(20628).jpg"
+        },
+        {
+          "file": "foot-03.webp",
+          "credit": "Carel Nel",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/carelnel/382631225/"
+        },
+        {
+          "file": "foot-04.webp",
+          "credit": "Unknown.446899",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Feet_boy.jpg"
+        },
+        {
+          "file": "foot-05.webp",
+          "credit": "Garaolaza",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Foot_measurement_using_a_MAM_foot_measurement_tool.jpg"
+        },
+        {
+          "file": "foot-06.webp",
+          "credit": "Dietmar Rabich",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster%2C_Skulptur_%22%C3%9Cberfrau%22_--_2020_--_3344.jpg"
         }
       ]
     },
@@ -2431,7 +2508,41 @@
             "glyph": "兒"
           }
         ]
-      }
+      },
+      "senses": [
+        {
+          "gloss": "legs (walking-person radical)",
+          "denotes": "legs",
+          "cn": {
+            "readings": [
+              "ér"
+            ],
+            "audioKeys": [
+              "er2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ひとあし"
+            ],
+            "audioKeys": [
+              "hitoashi"
+            ]
+          }
+        },
+        {
+          "gloss": "person (lower form)",
+          "denotes": "person",
+          "cn": {
+            "readings": [
+              "ér"
+            ],
+            "audioKeys": [
+              "er2"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:legs",
@@ -5950,7 +6061,46 @@
       "cnAudioKey": "you4",
       "cnExAudioKey": "you3",
       "jpAudioKey": "mata",
-      "jpExAudioKey": "shu"
+      "jpExAudioKey": "shu",
+      "senses": [
+        {
+          "gloss": "again; also; anyway",
+          "denotes": "again",
+          "cn": {
+            "readings": [
+              "yòu"
+            ],
+            "audioKeys": [
+              "you4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "また"
+            ],
+            "audioKeys": [
+              "mata"
+            ]
+          }
+        },
+        {
+          "gloss": "right hand",
+          "denotes": "right-hand",
+          "cn": {
+            "readings": [
+              "yòu"
+            ],
+            "audioKeys": [
+              "you4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:right-hand",
+      "kind": "referent",
+      "label": "right hand"
     },
     {
       "id": "g:及",
@@ -7851,7 +8001,41 @@
       "cnAudioKey": "gan1",
       "cnExAudioKey": "nian2",
       "jpAudioKey": "kan",
-      "jpExAudioKey": "toshi"
+      "jpExAudioKey": "toshi",
+      "senses": [
+        {
+          "gloss": "dry",
+          "denotes": "dry",
+          "cn": {
+            "readings": [
+              "gān"
+            ],
+            "audioKeys": [
+              "gan1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "カン"
+            ],
+            "audioKeys": [
+              "kan"
+            ]
+          }
+        },
+        {
+          "gloss": "shield",
+          "denotes": "shield",
+          "cn": {
+            "readings": [
+              "gān"
+            ],
+            "audioKeys": [
+              "gan1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:dry",
@@ -7901,6 +8085,11 @@
           "source": "https://commons.wikimedia.org/wiki/File:Dry_earth.jpg"
         }
       ]
+    },
+    {
+      "id": "r:shield",
+      "kind": "referent",
+      "label": "shield"
     },
     {
       "id": "g:平",
@@ -9282,7 +9471,41 @@
       "cnAudioKey": "wen2",
       "cnExAudioKey": "ban1",
       "jpAudioKey": "bun",
-      "jpExAudioKey": "sai"
+      "jpExAudioKey": "sai",
+      "senses": [
+        {
+          "gloss": "writing; script; language",
+          "denotes": "writing",
+          "cn": {
+            "readings": [
+              "wén"
+            ],
+            "audioKeys": [
+              "wen2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ブン"
+            ],
+            "audioKeys": [
+              "bun"
+            ]
+          }
+        },
+        {
+          "gloss": "pattern; tattoo",
+          "denotes": "pattern",
+          "cn": {
+            "readings": [
+              "wén"
+            ],
+            "audioKeys": [
+              "wen2"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:writing",
@@ -9308,6 +9531,11 @@
           "source": "https://www.flickr.com/photos/contri/2369655955/"
         }
       ]
+    },
+    {
+      "id": "r:pattern",
+      "kind": "referent",
+      "label": "pattern"
     },
     {
       "id": "g:斑",
@@ -9430,7 +9658,41 @@
       "cnAudioKey": "fang1",
       "cnExAudioKey": "pang2",
       "jpAudioKey": "hou",
-      "jpExAudioKey": "shi"
+      "jpExAudioKey": "shi",
+      "senses": [
+        {
+          "gloss": "square",
+          "denotes": "square",
+          "cn": {
+            "readings": [
+              "fāng"
+            ],
+            "audioKeys": [
+              "fang1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ホウ"
+            ],
+            "audioKeys": [
+              "hou"
+            ]
+          }
+        },
+        {
+          "gloss": "two boats lashed together",
+          "denotes": "two-boats-lashed-together",
+          "cn": {
+            "readings": [
+              "fāng"
+            ],
+            "audioKeys": [
+              "fang1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:square",
@@ -9456,6 +9718,11 @@
           "source": "https://www.flickr.com/photos/mikecogh/28145450624/"
         }
       ]
+    },
+    {
+      "id": "r:two-boats-lashed-together",
+      "kind": "referent",
+      "label": "two boats lashed together"
     },
     {
       "id": "g:旁",
@@ -10184,7 +10451,41 @@
       "cnAudioKey": "dai3",
       "cnExAudioKey": "si3",
       "jpAudioKey": "gatsuhen",
-      "jpExAudioKey": "shi"
+      "jpExAudioKey": "shi",
+      "senses": [
+        {
+          "gloss": "death",
+          "denotes": "death",
+          "cn": {
+            "readings": [
+              "dǎi"
+            ],
+            "audioKeys": [
+              "dai3"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "がつへん"
+            ],
+            "audioKeys": [
+              "gatsuhen"
+            ]
+          }
+        },
+        {
+          "gloss": "bone remains",
+          "denotes": "bone-remains",
+          "cn": {
+            "readings": [
+              "dǎi"
+            ],
+            "audioKeys": [
+              "dai3"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:death",
@@ -10216,6 +10517,11 @@
           "source": "https://commons.wikimedia.org/wiki/File:Capybara_skeleton.jpg"
         }
       ]
+    },
+    {
+      "id": "r:bone-remains",
+      "kind": "referent",
+      "label": "bone remains"
     },
     {
       "id": "g:死",
@@ -11857,7 +12163,41 @@
       "cnAudioKey": "pi3",
       "cnExAudioKey": "yi2",
       "jpAudioKey": "hiki",
-      "jpExAudioKey": "gi"
+      "jpExAudioKey": "gi",
+      "senses": [
+        {
+          "gloss": "bolt of cloth",
+          "denotes": "bolt-of-cloth",
+          "cn": {
+            "readings": [
+              "pǐ"
+            ],
+            "audioKeys": [
+              "pi3"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ヒキ"
+            ],
+            "audioKeys": [
+              "hiki"
+            ]
+          }
+        },
+        {
+          "gloss": "foot",
+          "denotes": "foot",
+          "cn": {
+            "readings": [
+              "pǐ"
+            ],
+            "audioKeys": [
+              "pi3"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:bolt-of-cloth",
@@ -13839,12 +14179,51 @@
       "cnAudioKey": "er2",
       "cnExAudioKey": "shua3",
       "jpAudioKey": "ji",
-      "jpExAudioKey": "tai"
+      "jpExAudioKey": "tai",
+      "senses": [
+        {
+          "gloss": "and then; and yet",
+          "denotes": "and-then",
+          "cn": {
+            "readings": [
+              "ér"
+            ],
+            "audioKeys": [
+              "er2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ジ"
+            ],
+            "audioKeys": [
+              "ji"
+            ]
+          }
+        },
+        {
+          "gloss": "beard",
+          "denotes": "beard",
+          "cn": {
+            "readings": [
+              "ér"
+            ],
+            "audioKeys": [
+              "er2"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:and-then",
       "kind": "referent",
       "label": "and then"
+    },
+    {
+      "id": "r:beard",
+      "kind": "referent",
+      "label": "beard"
     },
     {
       "id": "g:耍",
@@ -14138,7 +14517,41 @@
       "cnAudioKey": "zi4",
       "cnExAudioKey": "chou4",
       "jpAudioKey": "ji",
-      "jpExAudioKey": "shuu"
+      "jpExAudioKey": "shuu",
+      "senses": [
+        {
+          "gloss": "self; oneself; from, since",
+          "denotes": "self",
+          "cn": {
+            "readings": [
+              "zì"
+            ],
+            "audioKeys": [
+              "zi4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ジ"
+            ],
+            "audioKeys": [
+              "ji"
+            ]
+          }
+        },
+        {
+          "gloss": "nose",
+          "denotes": "nose",
+          "cn": {
+            "readings": [
+              "zì"
+            ],
+            "audioKeys": [
+              "zi4"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:self",
@@ -14156,6 +14569,103 @@
           "credit": "roseoftimothywoods",
           "license": "CC BY 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Mirror_baby.jpg"
+        }
+      ]
+    },
+    {
+      "id": "r:nose",
+      "kind": "referent",
+      "label": "nose",
+      "images": [
+        {
+          "file": "nose-01.webp",
+          "credit": "jurek d. (Jerzy Durczak)",
+          "license": "CC BY 4.0",
+          "source": "https://www.flickr.com/photos/jurek_durczak/54827895278/"
+        },
+        {
+          "file": "nose-02.webp",
+          "credit": "jurek d. (Jerzy Durczak)",
+          "license": "CC BY 4.0",
+          "source": "https://www.flickr.com/photos/jurek_durczak/53950013504/"
+        },
+        {
+          "file": "nose-03.webp",
+          "credit": "Teleyinex",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/teleyinex/3694187480/"
+        },
+        {
+          "file": "nose-04.webp",
+          "credit": "montillon.a",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/montillona/15549529232/"
+        },
+        {
+          "file": "nose-05.webp",
+          "credit": "Fil.Al",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/fbohac/4828427383/"
+        },
+        {
+          "file": "nose-06.webp",
+          "credit": "QuinnDombrowski",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/quinndombrowski/6819745128/"
+        },
+        {
+          "file": "nose-07.webp",
+          "credit": "TheNoseKnows2Much",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nose_Example.jpg"
+        },
+        {
+          "file": "nose-08.webp",
+          "credit": "Genusfotografen (Tommas Gunnarsson) / Wikimedia Sverige",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nose_%E2%80%93_Tiger.jpg"
+        },
+        {
+          "file": "nose-09.webp",
+          "credit": "Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nose_%E2%80%93_Caisa.jpg"
+        },
+        {
+          "file": "nose-10.webp",
+          "credit": "LHOON",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Neus1.jpg"
+        },
+        {
+          "file": "nose-11.webp",
+          "credit": "Metography",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Canine_Nose_Macro_Photo.png"
+        },
+        {
+          "file": "nose-12.webp",
+          "credit": "Dietmar Rabich",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen%2C_Merfeld%2C_D%C3%BClmener_Pferde_im_Merfelder_Bruch_--_2018_--_1618.jpg"
+        },
+        {
+          "file": "nose-13.webp",
+          "credit": "Anja",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Horse_nose_03.jpg"
+        },
+        {
+          "file": "nose-14.webp",
+          "credit": "Kuebi = Armin Kübelbeck",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Human_Nostrils_01.JPG"
+        },
+        {
+          "file": "nose-15.webp",
+          "credit": "Ruth and Dave",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/ruthanddave/16517769867/"
         }
       ]
     },
@@ -14559,12 +15069,51 @@
       "cnAudioKey": "gen4",
       "cnExAudioKey": "liang2",
       "jpAudioKey": "konzukuri",
-      "jpExAudioKey": "ryou"
+      "jpExAudioKey": "ryou",
+      "senses": [
+        {
+          "gloss": "stopping",
+          "denotes": "stopping",
+          "cn": {
+            "readings": [
+              "gèn"
+            ],
+            "audioKeys": [
+              "gen4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "こんづくり"
+            ],
+            "audioKeys": [
+              "konzukuri"
+            ]
+          }
+        },
+        {
+          "gloss": "defiant",
+          "denotes": "defiant",
+          "cn": {
+            "readings": [
+              "gèn"
+            ],
+            "audioKeys": [
+              "gen4"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:stopping",
       "kind": "referent",
       "label": "stopping"
+    },
+    {
+      "id": "r:defiant",
+      "kind": "referent",
+      "label": "defiant"
     },
     {
       "id": "g:良",
@@ -15918,7 +16467,41 @@
       },
       "cnAudioKey": "dou4",
       "jpAudioKey": "mame",
-      "jpExAudioKey": "hou"
+      "jpExAudioKey": "hou",
+      "senses": [
+        {
+          "gloss": "bean",
+          "denotes": "bean",
+          "cn": {
+            "readings": [
+              "dòu"
+            ],
+            "audioKeys": [
+              "dou4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "まめ"
+            ],
+            "audioKeys": [
+              "mame"
+            ]
+          }
+        },
+        {
+          "gloss": "stemmed food vessel",
+          "denotes": "stemmed-food-vessel",
+          "cn": {
+            "readings": [
+              "dòu"
+            ],
+            "audioKeys": [
+              "dou4"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:bean",
@@ -16016,6 +16599,11 @@
           "source": "https://commons.wikimedia.org/wiki/File:Broad_bean_pile.jpg"
         }
       ]
+    },
+    {
+      "id": "r:stemmed-food-vessel",
+      "kind": "referent",
+      "label": "stemmed food vessel"
     },
     {
       "id": "g:豊",
@@ -16532,49 +17120,6 @@
       "jpExAudioKey": "soku"
     },
     {
-      "id": "r:foot",
-      "kind": "referent",
-      "label": "foot",
-      "images": [
-        {
-          "file": "foot-01.webp",
-          "credit": "Shixart1985",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cute_baby_feet_peeking_from_a_car_seat_during_a_fun_family_outing_in_the_afternoon.jpg"
-        },
-        {
-          "file": "foot-02.webp",
-          "credit": "Barefootboy2005",
-          "license": "CC0",
-          "source": "https://commons.wikimedia.org/wiki/File:Male_barefooter_letting_his_feet_rest_on_a_patch_of_moss_(20628).jpg"
-        },
-        {
-          "file": "foot-03.webp",
-          "credit": "Carel Nel",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/carelnel/382631225/"
-        },
-        {
-          "file": "foot-04.webp",
-          "credit": "Unknown.446899",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Feet_boy.jpg"
-        },
-        {
-          "file": "foot-05.webp",
-          "credit": "Garaolaza",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Foot_measurement_using_a_MAM_foot_measurement_tool.jpg"
-        },
-        {
-          "file": "foot-06.webp",
-          "credit": "Dietmar Rabich",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster%2C_Skulptur_%22%C3%9Cberfrau%22_--_2020_--_3344.jpg"
-        }
-      ]
-    },
-    {
       "id": "g:跑",
       "kind": "glyph",
       "glyph": "跑",
@@ -16705,7 +17250,41 @@
       "cnAudioKey": "xin1",
       "cnExAudioKey": "bian4",
       "jpAudioKey": "karai",
-      "jpExAudioKey": "ji"
+      "jpExAudioKey": "ji",
+      "senses": [
+        {
+          "gloss": "bitter",
+          "denotes": "bitter",
+          "cn": {
+            "readings": [
+              "xīn"
+            ],
+            "audioKeys": [
+              "xin1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "からい"
+            ],
+            "audioKeys": [
+              "karai"
+            ]
+          }
+        },
+        {
+          "gloss": "pungent",
+          "denotes": "pungent",
+          "cn": {
+            "readings": [
+              "xīn"
+            ],
+            "audioKeys": [
+              "xin1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:bitter",
@@ -16725,6 +17304,11 @@
           "source": "https://commons.wikimedia.org/wiki/File:Chili_pepper_picture.jpg"
         }
       ]
+    },
+    {
+      "id": "r:pungent",
+      "kind": "referent",
+      "label": "pungent"
     },
     {
       "id": "g:辨",
@@ -17594,7 +18178,41 @@
       },
       "cnAudioKey": "li4",
       "jpAudioKey": "tai",
-      "jpExAudioKey": "rei"
+      "jpExAudioKey": "rei",
+      "senses": [
+        {
+          "gloss": "slave",
+          "denotes": "slave",
+          "cn": {
+            "readings": [
+              "lì"
+            ],
+            "audioKeys": [
+              "li4"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "タイ"
+            ],
+            "audioKeys": [
+              "tai"
+            ]
+          }
+        },
+        {
+          "gloss": "to catch up with",
+          "denotes": "catch-up-with",
+          "cn": {
+            "readings": [
+              "lì"
+            ],
+            "audioKeys": [
+              "li4"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:slave",
@@ -17626,6 +18244,11 @@
           "source": "https://commons.wikimedia.org/wiki/File:%28Venice%29_Statuette_of_Kneeling_Gaul_-_Museo_archeologico_nazionale.jpg"
         }
       ]
+    },
+    {
+      "id": "r:catch-up-with",
+      "kind": "referent",
+      "label": "to catch up with"
     },
     {
       "id": "g:隷",
@@ -20678,103 +21301,6 @@
       },
       "cnAudioKey": "bi2",
       "jpAudioKey": "hana"
-    },
-    {
-      "id": "r:nose",
-      "kind": "referent",
-      "label": "nose",
-      "images": [
-        {
-          "file": "nose-01.webp",
-          "credit": "jurek d. (Jerzy Durczak)",
-          "license": "CC BY 4.0",
-          "source": "https://www.flickr.com/photos/jurek_durczak/54827895278/"
-        },
-        {
-          "file": "nose-02.webp",
-          "credit": "jurek d. (Jerzy Durczak)",
-          "license": "CC BY 4.0",
-          "source": "https://www.flickr.com/photos/jurek_durczak/53950013504/"
-        },
-        {
-          "file": "nose-03.webp",
-          "credit": "Teleyinex",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/teleyinex/3694187480/"
-        },
-        {
-          "file": "nose-04.webp",
-          "credit": "montillon.a",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/montillona/15549529232/"
-        },
-        {
-          "file": "nose-05.webp",
-          "credit": "Fil.Al",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/fbohac/4828427383/"
-        },
-        {
-          "file": "nose-06.webp",
-          "credit": "QuinnDombrowski",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/quinndombrowski/6819745128/"
-        },
-        {
-          "file": "nose-07.webp",
-          "credit": "TheNoseKnows2Much",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Nose_Example.jpg"
-        },
-        {
-          "file": "nose-08.webp",
-          "credit": "Genusfotografen (Tommas Gunnarsson) / Wikimedia Sverige",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Nose_%E2%80%93_Tiger.jpg"
-        },
-        {
-          "file": "nose-09.webp",
-          "credit": "Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Nose_%E2%80%93_Caisa.jpg"
-        },
-        {
-          "file": "nose-10.webp",
-          "credit": "LHOON",
-          "license": "CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Neus1.jpg"
-        },
-        {
-          "file": "nose-11.webp",
-          "credit": "Metography",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Canine_Nose_Macro_Photo.png"
-        },
-        {
-          "file": "nose-12.webp",
-          "credit": "Dietmar Rabich",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen%2C_Merfeld%2C_D%C3%BClmener_Pferde_im_Merfelder_Bruch_--_2018_--_1618.jpg"
-        },
-        {
-          "file": "nose-13.webp",
-          "credit": "Anja",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Horse_nose_03.jpg"
-        },
-        {
-          "file": "nose-14.webp",
-          "credit": "Kuebi = Armin Kübelbeck",
-          "license": "CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Human_Nostrils_01.JPG"
-        },
-        {
-          "file": "nose-15.webp",
-          "credit": "Ruth and Dave",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/ruthanddave/16517769867/"
-        }
-      ]
     },
     {
       "id": "g:齊",
@@ -28127,11 +28653,6 @@
       "reading": "みぎて",
       "gloss": "right hand",
       "jpAudioKey": "migite"
-    },
-    {
-      "id": "r:right-hand",
-      "kind": "referent",
-      "label": "right hand"
     },
     {
       "id": "w:四日@jp",

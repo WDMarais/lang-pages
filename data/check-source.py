@@ -451,11 +451,16 @@ def check_kangxi(rep, syms):
       * UNIQUE across the 214. A shared referent asserts that two radicals denote the
         same thing. That was silently true for 冖/襾 and 行/辵 (both glossed 'cover'
         and 'walk'), which would have pooled their contributed photos into one drawer
-        and shown each radical the other's images.
-      * EQUAL to referent_slug() of the symbol's own gloss, because the gloss is what
-        actually mints the referent (build-graph's denotes edge, build-pages'
-        attach_referents). If the two drift, the worklist solicits photos under a key
-        no glyph resolves, and they land nowhere."""
+        and shown each radical the other's images. The exception is an ORIGINAL sense
+        (a `senses.cn` the row points at): 自 was a nose, so it shares 鼻's r:nose,
+        and pooling those photos is right. Two radicals' primary glosses still may
+        not meet.
+      * MINTED by the symbol: referent_slug() of its own gloss, or the `denotes` of
+        one of its `senses.cn` — the radical's original sense when it differs from
+        modern use (又 right-hand, primary "again"; build-pages'
+        attach_kangxi_senses). The symbol is what actually mints the referent
+        (build-graph's denotes edges). If the two drift, the worklist solicits photos
+        under a key no glyph resolves, and they land nowhere."""
     path = DATA / "kangxi.json"
     if not path.exists():
         return
@@ -478,17 +483,22 @@ def check_kangxi(rep, syms):
             rep.err(where, f"referent {ref!r} must be a non-empty slug "
                            f"(lower-case ASCII, hyphen-separated)")
             continue
-        if ref in seen:
-            rep.err(where, f"referent {ref!r} is already #{seen[ref]}'s — a shared "
-                           f"referent says the two radicals denote the same thing")
-        seen[ref] = r.get("num")
         sym = by_num.get(r.get("num"))
+        primary = True
         if sym:
             v = sym["readings"]
             want = referent_slug(v["cn"].get("gloss") or v["jp"].get("gloss", ""))
-            if want != ref:
-                rep.err(where, f"referent {ref!r} != r:{want} minted by {sym['glyph']}'s "
-                               f"gloss — the gloss is the source of truth")
+            kx_senses = {s.get("denotes") for s in (sym.get("senses") or {}).get("cn") or []}
+            primary = ref == want
+            if not primary and ref not in kx_senses:
+                rep.err(where, f"referent {ref!r} is neither r:{want} minted by "
+                               f"{sym['glyph']}'s gloss nor one of its senses.cn — the "
+                               f"symbol is the source of truth")
+        if ref in seen and primary and seen[ref][1]:
+            rep.err(where, f"referent {ref!r} is already #{seen[ref][0]}'s — a shared "
+                           f"referent says the two radicals denote the same thing")
+        if ref not in seen or primary:
+            seen[ref] = (r.get("num"), primary)
 
 
 def check_sourcing_status(rep):
