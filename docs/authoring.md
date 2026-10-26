@@ -163,7 +163,13 @@ Then, per routed item:
      what `/jp/` shows; the symbol's own `jp.reading` stays the one reading the card voices.
 
 2. **Curate side-inputs as needed:**
-   - new **words** → `data/words.json`
+   - new **words** → `data/words.json`, via **`python3 data/add-words.py`**: one
+     `surface reading gloss [=slug]` line per word (or `太太(tai4tai wife)`; tone-numbered
+     pinyin is converted). It plans by default: rejoin vs mint per word, with near
+     referents (same sense, a later sense's slug, same surface in the other language,
+     shared gloss words) so a better rejoin can be named with `=slug` and re-run.
+     `--tag pandanese:7` adds the course tag, `--jp` takes kana readings, `--apply`
+     writes and builds. Existing words are skipped and only gain a missing tag.
    - **PD tags** (tiers, word `program`) → `addons/pandanese/tags.json`, never the
      symbol or word file. **WK tags need nothing** — they derive from the manifest; only
      a mismatched character, image-only radical, or radical `kind`/`icon` goes in
@@ -248,6 +254,8 @@ These are the self-checks that make a batch safe to trust:
   trusting recall or a traditional English label (豸 is not "badger").
 - **`triage.py`** — read-only batch triage: where each pasted item already stands
   (card/frontier/new glyph, existing word) before anything is written.
+- **`add-words.py`** — the word half of an ingest: plan, rejoin-hunt, write the words
+  and their course tags, build. Glyph cards and glyph tags stay by hand (step 1).
 
 ---
 

@@ -13,6 +13,8 @@ left out, the core builds the same public site without it. Contract, all module-
   check(rep, syms, words)   optional — the add-on's own source checks, for check-source
   MENTIONS optional regex — the course's names; check-source errors if any authored
            symbol/word text matches (the public core never names a course)
+  TAGS     optional path — the hand-authored overlay file overlay() reads; ingest
+           tools (add-words.py --tag) append to it. Absent = derived, never written
   DECK     optional path — build-pages writes the add-on's level-grouped card deck
            there (its web/ page, served only behind the private login)
 """
