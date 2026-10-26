@@ -29,6 +29,11 @@ is the short list of things that are easy to get wrong.
   stroke data (or `shared/hanzi-data/assemble.py` to lift + place parts for glyphs the
   CDN lacks, e.g. JP shinjitai), then `python3 data/build.py`.
 - **Word reusing existing glyphs:** append to `data/words.json`, then `python3 data/build.py`.
+- **A batch of words (PD/WK lists):** `python3 data/add-words.py batch.txt --tag pandanese:N`
+  (one `surface reading gloss [=slug]` per line; `--jp` for kana readings). It only plans,
+  showing rejoin/mint and near referents; review, add `=slug` where a rejoin fits, then
+  re-run with `--apply` to write words + tags and build. Glyph cards and radical/character
+  tags still go by hand.
   Before minting a `denotes` referent, hunt for an existing one to rejoin (see graph-api below).
 
 ## Git
