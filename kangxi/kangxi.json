@@ -3917,7 +3917,40 @@
           "cnAudioKey": "gan1",
           "cnExAudioKey": "nian2",
           "jpAudioKey": "kan",
-          "jpExAudioKey": "toshi"
+          "jpExAudioKey": "toshi",
+          "referents": [
+            {
+              "label": "shield",
+              "role": "original",
+              "images": [
+                {
+                  "src": "../shared/referents/shield-01.webp",
+                  "credit": "Luc Viatour",
+                  "license": "CC BY-SA 3.0"
+                },
+                {
+                  "src": "../shared/referents/shield-02.webp",
+                  "credit": "Noah Wulf",
+                  "license": "CC BY-SA 4.0"
+                },
+                {
+                  "src": "../shared/referents/shield-03.webp",
+                  "credit": "Ji-Elle",
+                  "license": "CC BY-SA 4.0"
+                },
+                {
+                  "src": "../shared/referents/shield-04.webp",
+                  "credit": "met museum",
+                  "license": "CC BY-SA 4.0"
+                },
+                {
+                  "src": "../shared/referents/shield-05.webp",
+                  "credit": "Ivan.Petrović.Poljak.001",
+                  "license": "CC BY-SA 4.0"
+                }
+              ]
+            }
+          ]
         },
         {
           "glyph": "幺",
@@ -5879,7 +5912,35 @@
           "cnAudioKey": "dai3",
           "cnExAudioKey": "si3",
           "jpAudioKey": "gatsuhen",
-          "jpExAudioKey": "shi"
+          "jpExAudioKey": "shi",
+          "referents": [
+            {
+              "label": "bone remains",
+              "role": "original",
+              "images": [
+                {
+                  "src": "../shared/referents/bone-remains-01.webp",
+                  "credit": "Muséum de Toulouse",
+                  "license": "CC BY-SA 4.0"
+                },
+                {
+                  "src": "../shared/referents/bone-remains-02.webp",
+                  "credit": "Acroterion",
+                  "license": "CC BY-SA 4.0"
+                },
+                {
+                  "src": "../shared/referents/bone-remains-03.webp",
+                  "credit": "Mr Khubaib Sani",
+                  "license": "CC BY-SA 4.0"
+                },
+                {
+                  "src": "../shared/referents/bone-remains-04.webp",
+                  "credit": "Museum of Veterinary Anatomy FMVZ USP",
+                  "license": "CC BY-SA 4.0"
+                }
+              ]
+            }
+          ]
         },
         {
           "glyph": "殳",
@@ -12360,7 +12421,25 @@
           "cnAudioKey": "xin1",
           "cnExAudioKey": "bian4",
           "jpAudioKey": "karai",
-          "jpExAudioKey": "ji"
+          "jpExAudioKey": "ji",
+          "referents": [
+            {
+              "label": "pungent",
+              "role": "original",
+              "images": [
+                {
+                  "src": "../shared/referents/pungent-01.webp",
+                  "credit": "MOs810",
+                  "license": "CC BY-SA 3.0"
+                },
+                {
+                  "src": "../shared/referents/pungent-02.webp",
+                  "credit": "Mgmoscatello",
+                  "license": "CC BY-SA 3.0"
+                }
+              ]
+            }
+          ]
         },
         {
           "glyph": "辰",
