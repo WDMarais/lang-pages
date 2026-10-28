@@ -11,8 +11,8 @@ rasters re-encoded as WebP, short edge ≤ 800px (data/imaging.py)
     python3 data/referents-from-qc.py ~/Downloads/qc-decisions.json --apply    # write it
 
 Resolution: each kept image is attached to the referent its radical GLYPH denotes
-(edges.json `g:<glyph> → r:<slug>`, sense 0), falling back to a referent whose slug
-equals the pack slug. Unresolved radicals (glyph not authored yet, no matching
+(the Kangxi spine's original sense, else edges.json `g:<glyph> → r:<slug>`, sense 0),
+falling back to a referent whose slug equals the pack slug. Unresolved radicals (glyph not authored yet, no matching
 referent) are reported and skipped — author the glyph, re-run.
 
 Guardrails mirror referents-from-toml.py: only PD / CC0 / CC BY / CC BY-SA licenses
@@ -50,7 +50,10 @@ def license_ok(lic):
 
 
 def denotes_by_glyph():
-    """glyph → r:<slug> for the FIRST (sense-0) denotes edge, the referent bridge."""
+    """glyph → r:<slug>, the referent bridge: a Kangxi radical's ORIGINAL sense (the
+    spine's `referent` in data/kangxi.json — what its card shows), else the glyph's
+    FIRST (sense-0) denotes edge. Sense 0 is the modern gloss, so without the spine
+    干's shields would land under r:dry and 歹's skulls under r:death."""
     edges = json.load(open(DATA / "edges.json", encoding="utf-8"))
     edges = edges if isinstance(edges, list) else edges.get("edges", [])
     out = {}
@@ -58,6 +61,9 @@ def denotes_by_glyph():
         if e.get("kind") == "denotes" and str(e.get("from", "")).startswith("g:"):
             g = e["from"][2:]
             out.setdefault(g, e["to"])  # first edge = sense 0
+    for r in json.load(open(DATA / "kangxi.json", encoding="utf-8"))["radicals"]:
+        if r.get("referent"):
+            out[r["glyph"]] = f"r:{r['referent']}"
     return out
 
 
