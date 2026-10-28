@@ -283,10 +283,13 @@ const refTitle = im => `${im.label} · ${im.credit || 'unknown author'}${im.lice
 // sits, rotates per load (see shuffled): deal round-robin across the senses, each
 // sense shuffled, so a multi-sense radical still shows every sense it can. A clean
 // diagram (SVG), when the radical has one, is always among the 4 — its slot rotates.
+const isSvg = im => /\.svg(\?|$)/.test(im.src);
+const refCell = im => html`<img class="rk-cell ${isSvg(im) ? 'rk-cell-svg' : 'rk-cell-photo'}" src="${im.src}" alt="${im.label}" title="${refTitle(im)}">`;
+
 function refCollage(referents) {
-  const isSvg = im => /\.svg(\?|$)/.test(im.src);
   const piles = (referents || []).map(r =>
     shuffled((r.images || []).map(im => ({ ...im, label: r.label })))).filter(p => p.length);
+  if (piles.length > 1) { return senseCollage(piles); }
   const diagram = shuffled(piles.flat().filter(isSvg))[0];
   const dealt = diagram ? [diagram] : [];
   if (diagram) { piles.forEach((p, i) => { piles[i] = p.filter(im => im !== diagram); }); }
@@ -295,11 +298,24 @@ function refCollage(referents) {
   }
   const imgs = shuffled(dealt);
   if (!imgs.length) { return null; }
-  const cells = imgs.map(im => {
-    const svg = isSvg(im);
-    return html`<img class="rk-cell ${svg ? 'rk-cell-svg' : 'rk-cell-photo'}" src="${im.src}" alt="${im.label}" title="${refTitle(im)}">`;
+  return html`<div class="rk-hero rk-hero-n${imgs.length}">${imgs.map(refCell)}</div>`;
+}
+
+// A multi-sense radical (止 foot / stop): one band per sense, side by side with a
+// seam and the sense's number, so two senses never read as one mixed meaning. The 4
+// cells are dealt round-robin (Kangxi sense first: 2+2, 2+1+1, 1+1+1+1); images
+// shuffle only within their own band, a band's diagram (SVG) always among its cells.
+function senseCollage(piles) {
+  const bands = piles.slice(0, 4).map(p => {
+    const svg = p.find(isSvg);
+    return { pile: svg ? [svg, ...p.filter(im => im !== svg)] : p, cells: [] };
   });
-  return html`<div class="rk-hero rk-hero-n${imgs.length}">${cells}</div>`;
+  for (let k = 0, n = 0; n < 4 && bands.some(b => k < b.pile.length); k++) {
+    bands.forEach(b => { if (k < b.pile.length && n < 4) { b.cells.push(b.pile[k]); n++; } });
+  }
+  return html`<div class="rk-hero rk-hero-split" style="grid-template-columns: repeat(${bands.length}, 1fr)">${
+    bands.map((b, i) => html`<div class="rk-band" style="grid-template-rows: repeat(${b.cells.length}, 1fr)" title="${i + 1} · ${b.cells[0].label}">${
+      shuffled(b.cells).map(refCell)}<span class="rk-band-n">${i + 1}</span></div>`)}</div>`;
 }
 
 // /kangxi/ tile. Two states along one gradient: a card WITH referents leads with
