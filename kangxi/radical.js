@@ -70,11 +70,15 @@ function everyday(c, lang) {
   return rows + note;
 }
 
-// One section per sense that has images; numbered and labelled only when there are
+// A section's badge: its role (KX_ROLE in cards3.js: original / shape) in the
+// toggled language, else its number.
+const roleBadge = (r, i, lang) => (KX_ROLE[r.role] || {})[lang] || String(i + 1);
+
+// One section per sense that has images; badged and labelled only when there are
 // several, so a single-sense radical is just its pictures. Fills `order` for the lightbox.
 // Images within a sense come in a fresh order each load (cards3 shuffled: no fixed
 // position to memorise); the senses themselves keep their authored order.
-function senses(c, order) {
+function senses(c, order, lang) {
   const live = (c.referents || []).filter(r => (r.images || []).length);
   const many = live.length > 1;
   return live.map((r, i) => {
@@ -83,7 +87,7 @@ function senses(c, order) {
       return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}" title="${esc(r.label)}">
         <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}"></button></figure>`;
     }).join('');
-    const head = many ? `<h2 class="kx-sense-h"><span class="kx-sense-n">${i + 1}</span>${esc(r.label)}</h2>` : '';
+    const head = many ? `<h2 class="kx-sense-h"><span class="kx-sense-n" data-i="${i}">${esc(roleBadge(r, i, lang))}</span>${esc(r.label)}</h2>` : '';
     return `<section class="kx-sense">${head}<div class="kx-gal">${cells}</div></section>`;
   }).join('');
 }
@@ -103,7 +107,7 @@ function render(cards, n) {
     <div class="kx-sound">${sound(c, lang)}</div>
     <div class="kx-toggle" role="group" aria-label="language">${toggle}</div>
     <div class="kx-about">${about(c, lang)}</div></section>
-    <div class="kx-senses">${senses(c, order)}</div>
+    <div class="kx-senses">${senses(c, order, lang)}</div>
     <p class="kx-more"><a href="/graph/#${encodeURIComponent(c.glyph)}">${esc(c.glyph)} → 字图 graph</a>
       · <a href="/credits/">图片来源 credits</a></p>` + nav;
 
@@ -114,6 +118,8 @@ function render(cards, n) {
     setLang(lang);
     document.querySelector('.kx-sound').innerHTML = sound(c, lang);
     document.querySelector('.kx-about').innerHTML = about(c, lang);
+    const live = (c.referents || []).filter(r => (r.images || []).length);
+    document.querySelectorAll('.kx-sense-n').forEach(n => { n.textContent = roleBadge(live[+n.dataset.i], +n.dataset.i, lang); });
     document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   };
 

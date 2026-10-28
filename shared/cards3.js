@@ -288,7 +288,7 @@ const refCell = im => html`<img class="rk-cell ${isSvg(im) ? 'rk-cell-svg' : 'rk
 
 function refCollage(referents) {
   const piles = (referents || []).map(r =>
-    shuffled((r.images || []).map(im => ({ ...im, label: r.label })))).filter(p => p.length);
+    shuffled((r.images || []).map(im => ({ ...im, label: r.label, role: r.role })))).filter(p => p.length);
   if (piles.length > 1) { return senseCollage(piles); }
   const diagram = shuffled(piles.flat().filter(isSvg))[0];
   const dealt = diagram ? [diagram] : [];
@@ -301,11 +301,25 @@ function refCollage(referents) {
   return html`<div class="rk-hero rk-hero-n${imgs.length}">${imgs.map(refCell)}</div>`;
 }
 
-// A multi-sense radical (止 foot / stop): one band per sense, side by side with a
-// seam and the sense's number, so two senses never read as one mixed meaning. The 4
-// cells are dealt round-robin (Kangxi sense first: 2+2, 2+1+1, 1+1+1+1); images
-// shuffle only within their own band, a band's diagram (SVG) always among its cells.
+// What a Kangxi image block shows, named in the page's language (build-pages'
+// attach_kangxi_senses sets `role`): the radical's original sense, or its shape as a
+// component (儿: the legs 人 takes at the bottom). Shared with /kangxi/<n>/.
+const KX_ROLE = {
+  original: { cn: '本义', jp: '原義', en: 'original' },
+  shape: { cn: '字形', jp: '字形', en: 'shape' },
+};
+
+// A multi-sense radical (儿 person / legs): one band per sense, side by side, each
+// badged with its role in the page's language (its number when it has none), so two
+// senses never read as one mixed meaning. The 4 cells are dealt round-robin (first
+// sense first: 2+2, 2+1+1, 1+1+1+1); images shuffle only within their own band, a
+// band's diagram (SVG) always among its cells.
 function senseCollage(piles) {
+  const badge = (b, i) => {
+    const r = KX_ROLE[b.cells[0].role];
+    return r ? html`<span class="rk-band-n"><span class="rk-role-cn">${r.cn}</span><span class="rk-role-jp">${r.jp}</span></span>`
+      : html`<span class="rk-band-n">${i + 1}</span>`;
+  };
   const bands = piles.slice(0, 4).map(p => {
     const svg = p.find(isSvg);
     return { pile: svg ? [svg, ...p.filter(im => im !== svg)] : p, cells: [] };
@@ -315,7 +329,7 @@ function senseCollage(piles) {
   }
   return html`<div class="rk-hero rk-hero-split" style="grid-template-columns: repeat(${bands.length}, 1fr)">${
     bands.map((b, i) => html`<div class="rk-band" style="grid-template-rows: repeat(${b.cells.length}, 1fr)" title="${i + 1} · ${b.cells[0].label}">${
-      shuffled(b.cells).map(refCell)}<span class="rk-band-n">${i + 1}</span></div>`)}</div>`;
+      shuffled(b.cells).map(refCell)}${badge(b, i)}</div>`)}</div>`;
 }
 
 // /kangxi/ tile. Two states along one gradient: a card WITH referents leads with

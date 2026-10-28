@@ -71,25 +71,28 @@ def attach_referents(card, refmap):
         card["referents"] = [{"label": gloss, "images": imgs}]
 
 
-def attach_kangxi_senses(card, sym, ref, refmap):
+def attach_kangxi_senses(card, sym, ref, refmap, shape=None):
     """A radical's card shows its KANGXI sense: the CN sense the spine's `referent`
     names (data/kangxi.json). Usually that is the primary gloss; for a radical whose
     original sense differs from modern use (又 a right hand, now "again") it is one of
     the symbol's `senses.cn`, and the card's CN gloss becomes that sense's, so the
     radical pages read the original. The glyph's own gloss is untouched everywhere
-    else (character cards, words, graph). Images: one block per CN sense that has
-    any, the Kangxi sense first, the rest in authored order."""
+    else (character cards, words, graph).
+
+    Images show only what the Kangxi scheme assigns, never modern use (止's "stop"
+    photos stay on character cards): the original sense (role "original") and, when
+    the spine names one, the radical's shape as a component (role "shape": 儿's legs)."""
     primary = card["cn"].get("gloss", "")
     cn = [(primary, referent_slug(primary))]
     cn += [(s["gloss"], s["denotes"]) for s in (sym.get("senses") or {}).get("cn") or []]
     cn.sort(key=lambda s: s[1] != ref)
     if cn[0][1] == ref and cn[0][0] != primary:
         card["cn"] = {**card["cn"], "gloss": cn[0][0]}
-    blocks, seen = [], set()
+    gloss_of = {}
     for gloss, slug in cn:
-        if slug not in seen and refmap.get(slug):
-            blocks.append({"label": gloss, "images": refmap[slug]})
-        seen.add(slug)
+        gloss_of.setdefault(slug, gloss)
+    blocks = [{"label": gloss_of.get(slug, slug), "role": role, "images": refmap[slug]}
+              for role, slug in (("original", ref), ("shape", shape)) if slug and refmap.get(slug)]
     if blocks:
         card["referents"] = blocks
 
@@ -152,7 +155,7 @@ def build_kangxi_page(syms):
             if by_num[e["num"]].get("kangxiNote"):   # one-line note on the radical's modern use
                 c["kxNote"] = by_num[e["num"]]["kangxiNote"]
             stamp_audio(c)                    # CN + JP audio → /audio/{cn,jp}/ banks
-            attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap)
+            attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"))
             real += 1
         else:
             c = {"stub": True, "glyph": e["glyph"], "kx": e["num"],

@@ -494,6 +494,13 @@ def check_kangxi(rep, syms):
                 rep.err(where, f"referent {ref!r} is neither r:{want} minted by "
                                f"{sym['glyph']}'s gloss nor one of its senses.cn — the "
                                f"symbol is the source of truth")
+        shape = r.get("shape")
+        if shape is not None and sym:
+            # the radical's shape as a component (儿: the legs 人 takes at the bottom)
+            refs = {want} | kx_senses
+            if not _str(shape) or shape not in refs or shape == ref:
+                rep.err(where, f"shape {shape!r} must be another of {sym['glyph']}'s "
+                               f"referents ({', '.join(sorted(refs - {ref}))})")
         if ref in seen and primary and seen[ref][1]:
             rep.err(where, f"referent {ref!r} is already #{seen[ref][0]}'s — a shared "
                            f"referent says the two radicals denote the same thing")
