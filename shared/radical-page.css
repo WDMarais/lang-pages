@@ -41,8 +41,13 @@
 .kx-senses { margin-top: 28px; }
 .kx-sense { padding: 0; margin-top: 24px; }  /* base.css pads every <section> 3rem */
 .kx-sense-h { font-size: 17px; font-weight: 600; color: var(--navy); margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
-.kx-sense-n { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px;
-  border-radius: 50%; background: var(--navy); color: var(--white); font-size: 12px; }
+/* a pill: the role (本义 / original …) or a number; tinted like the sense's band on
+   the /kangxi/ tile (cards3.css .rk-band: gold, navy, green, red) */
+.kx-sense-n { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px;
+  padding: 0 8px; border-radius: 999px; background: var(--gold); color: var(--white); font-size: 12px; white-space: nowrap; }
+.kx-sense:nth-child(2) .kx-sense-n { background: var(--navy); }
+.kx-sense:nth-child(3) .kx-sense-n { background: var(--green); }
+.kx-sense:nth-child(4) .kx-sense-n { background: var(--red); }
 .kx-more { margin-top: 28px; text-align: center; font-size: 14px; }
 .kx-more a { color: var(--navy); }
 
