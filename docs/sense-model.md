@@ -93,6 +93,54 @@ first. Character cards, words and the graph keep the primary. An original sense 
 share a referent with another radical (自 and 鼻 both r:nose); two primaries still may
 not.
 
+## Naming a sense in each language (proposed 2026-10-28)
+
+**Problem.** A sense's only label is its English `gloss`. The /kangxi/<n>/ page heads
+each image section with it in every language view, and the "now: …" `kangxiNote` is
+English too, so the 中 and 日 views can't show it. Per-sense fields per language
+(`original-cn`, `jp-meaning-en`, …) would multiply meanings × languages × views, per
+glyph.
+
+**Model: names live on the referent; a sense contributes only its role.**
+
+- **Referent names**: each referent gets a name per language, `r:foot → {cn: 脚, jp: 足,
+  en: foot}`. It is written once, and every glyph, sense and word that denotes the
+  referent reuses it. The cost grows with referents, not with glyphs × senses × languages.
+- **Derived first, authored where needed.** A name defaults to a word of that language
+  that denotes the referent: its bare-glyph sense 0, else a single word (脚 → r:foot).
+  An authored override wins. Today only about a quarter of Kangxi sense blocks have a
+  derivable name (57/216 CN, 63/216 JP), but the share grows with every ingest
+  (monotonic enrichment). Where a name is missing, the view falls back to English and
+  the gate reports the gap as a warning.
+- **The role is derived, not stored.** For a radical:
+  - **original**: the spine's `referent` when it is not the CN primary;
+  - **now in CN**: CN sense 0;
+  - **now in JP**: JP sense 0, or `denotes.jp`.
+
+  One referent can hold several roles (門 gate: now in CN and JP). Role tags are one
+  fixed 3×3 table: original = 本义 / 原義 / original, now = 今 / 現在 / now.
+- **A heading = name[view] + role tags[view].** For 止:
+  - 中 view: 脚（本义）· 停止（今）;
+  - 日 view: 足（原義）· 止まる（現在）;
+  - E view: foot (original) · stop (now, CN + JP).
+
+  "Show the etymology in all three" and "each view shows its own language's meaning"
+  are then two renderings of the same data, so the choice between them needs no data
+  change.
+- **`kangxiNote`** splits in two:
+  - its "now: …" part is the now-role names, so it is derived;
+  - commentary (豸 "the radical of 豹 貓 豺 貂 (說文 獸長脊)") stays authored. For now
+    the E view shows it; it can gain `{cn, jp}` text later.
+
+**Where the names live** (decided 2026-10-28): a new authored file,
+`data/referent-names.json`, keyed by referent slug (`"foot": {"cn": "脚", "jp": "足"}`),
+holding only the overrides. It is not `data/referents.json`, which is the image overlay
+and covers only the 197 referents that have images, out of about 970.
+
+**Same data, other uses.** Interactive surfaces (scene cells, diagrams) can label
+themselves with `name[view language]`. The site's chrome could switch to the
+target-language name once the learner knows the word.
+
 ## Reading ↔ sense coupling
 
 A non-primary sense may **omit its reading**; it then inherits its own language's
