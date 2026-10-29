@@ -74,6 +74,10 @@ function everyday(c, lang) {
 // toggled language, else its number.
 const roleBadge = (r, i, lang) => (KX_ROLE[r.role] || {})[lang] || String(i + 1);
 
+// An image's caption in the toggled language (data/clips.py CAPTIONS, or authored on
+// a photo in referents.json); '' when it has none.
+const capText = (im, lang) => (im.caption || {})[lang] || '';
+
 // One section per sense that has images; badged and labelled only when there are
 // several, so a single-sense radical is just its pictures. Fills `order` for the lightbox.
 // Images within a sense come in a fresh order each load (cards3 shuffled: no fixed
@@ -85,7 +89,8 @@ function senses(c, order, lang) {
     const cells = shuffled(r.images).map(im => {
       order.push({ ...im, label: r.label });
       return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}" title="${esc(r.label)}">
-        <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}"></button></figure>`;
+        <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}"></button>${
+        im.caption ? `<figcaption data-k="${order.length - 1}">${esc(capText(im, lang))}</figcaption>` : ''}</figure>`;
     }).join('');
     const head = many ? `<h2 class="kx-sense-h"><span class="kx-sense-n" data-i="${i}">${esc(roleBadge(r, i, lang))}</span>${esc(r.label)}</h2>` : '';
     return `<section class="kx-sense">${head}<div class="kx-gal">${cells}</div></section>`;
@@ -120,6 +125,7 @@ function render(cards, n) {
     document.querySelector('.kx-about').innerHTML = about(c, lang);
     const live = (c.referents || []).filter(r => (r.images || []).length);
     document.querySelectorAll('.kx-sense-n').forEach(n => { n.textContent = roleBadge(live[+n.dataset.i], +n.dataset.i, lang); });
+    document.querySelectorAll('.kx-cell figcaption').forEach(f => { f.textContent = capText(order[+f.dataset.k], lang); });
     document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
   };
 
@@ -130,7 +136,9 @@ function render(cards, n) {
     at = (k + order.length) % order.length;
     const im = order[at];
     lb.querySelector('img').src = deckUrl(im.src);
-    lb.querySelector('.lb-cap').innerHTML = `<div class="lb-credit">${esc(im.label)} · ${esc(im.credit || 'unknown author')}`
+    const cap = capText(im, lang);
+    lb.querySelector('.lb-cap').innerHTML = (cap ? `<div class="lb-caption">${esc(cap)}</div>` : '')
+      + `<div class="lb-credit">${esc(im.label)} · ${esc(im.credit || 'unknown author')}`
       + `${im.license ? ` · ${esc(im.license)}` : ''} · <a href="/credits/#${encodeURIComponent(im.src.split('/').pop())}">credits</a></div>`;
     lb.classList.add('on');
   };
