@@ -210,6 +210,10 @@ a.sc-kx:hover { color: var(--navy); border-color: var(--navy); }
 .rk-sorted { display: none; }
 body.rk-by-imgs .rk-sorted { display: block; }
 body.rk-by-imgs #cards > .sc-group { display: none; }
+/* drawings only, swapped in by body.rk-svg-only (toggleDrawings) */
+.rk-drawn { display: none; }
+body.rk-svg-only .rk-drawn { display: block; }
+body.rk-svg-only #cards > .sc-group { display: none; }
 .rk-hero {
   display: grid; gap: 6px; width: 100%; aspect-ratio: 3 / 2;
   border-radius: 10px; overflow: hidden;
