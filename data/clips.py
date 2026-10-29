@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
-"""Our own clip art: the source for every shared/referents/<slug>-clip.svg.
+"""Our own clip art: the source for every shared/referents/<slug>-clip[-variant].svg.
 
-A clip is house-style flat art: a 100×100 viewBox, a rounded background tile, a few
-flat colours and no text. It is credited "lang-pages", CC0. A clip covers a referent
-that has no honest photo (隶's hand catching a tail, the counting rods of 一 二 十),
-or reduces one to its essentials beside the photos. Families share helpers so they
-stay consistent: rod() for counting rods, stroke() on a 田字格 grid, foot(), paw().
+A clip is house-style flat art: a 100×100 viewBox, a rounded background tile and a
+few flat colours. It is credited "lang-pages", CC0. A clip covers a referent that has
+no honest photo (隶's hand catching a tail, the counting rods of 一 二 十), reduces one
+to its essentials beside the photos, or shows it in other guises (八: an octopus, an
+octagon, the eight trigrams). Families share helpers so they stay consistent: rod()
+for counting rods, stroke() on a 田字格 grid, foot(), paw().
 
-The SVG files are generated (shared/referents/ is not in git); this file is the
-source. Each run rewrites them and lists any clip that data/referents.json lacks as
-its referent's FIRST image, creating the referent if needed.
+Text in a clip is language-neutral only (the glyph itself, digits), drawn as outlines
+by text() from a system font (楷 AR PL KaitiM GB, 宋 Noto Serif CJK, 黑 Noto Sans CJK),
+so it looks the same with no font installed. Sentences go in CAPTIONS instead: one
+per language, shown under the image and switched by the page's 中/日/E toggle.
+
+CLIPS keys are a referent slug ("eight" → eight-clip.svg) or slug/variant
+("eight/octopus" → eight-clip-octopus.svg). The SVG files are generated
+(shared/referents/ is not in git); this file is the source. Each run rewrites them and
+syncs data/referents.json: a referent's clips come first, in CLIPS order, before its
+photos (the referent is created if needed), and each clip's caption follows CAPTIONS.
 
   python3 data/clips.py            # write the SVGs, plan the referents.json changes
   python3 data/clips.py --apply    # ... and write data/referents.json
@@ -19,6 +27,13 @@ Then python3 data/build.py.
 """
 import argparse
 import json
+import logging
+import math
+
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.ttLib import TTFont
 
 import paths
 
@@ -40,6 +55,38 @@ BRONZE, BRONZE_D = "#5E8C78", "#3F6655"
 grid = (f'  <g fill="none" stroke="{GRID}" stroke-width="1.5">\n'
         f'    <rect x="12" y="12" width="76" height="76"/>\n'
         f'    <path d="M50 12 V88 M12 50 H88" stroke-dasharray="4 3"/>\n  </g>')
+
+# Type styles for text(): name → (font file, index in a .ttc collection, size factor).
+# The factor evens out how much of the em box a font's glyphs fill (Arphic's 楷 is small).
+FONTS = {
+    "kai": ("/usr/share/fonts/truetype/arphic-gkai00mp/gkai00mp.ttf", 0, 1.3),   # 楷 AR PL KaitiM GB
+    "song": ("/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc", 2, 1),  # 宋 Noto Serif CJK SC
+    "hei": ("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", 2, 1),    # 黑 Noto Sans CJK SC
+}
+_fonts = {}
+
+
+def text(s, font, cx, cy, size, fill=INK):
+    """`s` as filled outlines, its ink centred on (cx, cy), so the clip needs no font to view."""
+    path, index, factor = FONTS[font]
+    if font not in _fonts:
+        logging.getLogger("fontTools").setLevel(logging.ERROR)  # Arphic's glyf table is 4 bytes long
+        _fonts[font] = TTFont(path, fontNumber=index, lazy=True)
+    f = _fonts[font]
+    glyphs, cmap = f.getGlyphSet(), f.getBestCmap()
+    k = size * factor / f["head"].unitsPerEm
+    names = [cmap[ord(ch)] for ch in s]
+    bounds, advance = BoundsPen(glyphs), 0
+    for n in names:
+        glyphs[n].draw(TransformPen(bounds, (1, 0, 0, 1, advance, 0)))
+        advance += glyphs[n].width
+    x0, y0, x1, y1 = bounds.bounds
+    x, y = cx - (x0 + x1) / 2 * k, cy + (y0 + y1) / 2 * k  # font y runs up, SVG y down
+    pen = SVGPathPen(glyphs, ntos=lambda v: f"{v:.1f}".rstrip("0").rstrip("."))
+    for n in names:
+        glyphs[n].draw(TransformPen(pen, (k, 0, 0, -k, x, y)))
+        x += glyphs[n].width * k
+    return f'  <path d="{pen.getCommands()}" fill="{fill}"/>'
 
 
 def stroke(d, filled=True):
@@ -189,6 +236,154 @@ CLIPS.update({
 })
 
 
+# ── 八 in other guises: things that come in eights, each with 八 in a different type ──
+
+def badges(pts, r=4.5):
+    """Numbered discs 1, 2, … on the things to count, so the eight reads without words."""
+    return "\n".join(f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#FFFFFF" stroke="{INK}" stroke-width="1"/>\n'
+                     + text(str(i + 1), "hei", x, y, r * 1.5) for i, (x, y) in enumerate(pts))
+
+
+def ring(rad, start, step=45, n=8):
+    """n points on a circle about the centre, clockwise from `start` degrees (0 = right)."""
+    return [(50 + rad * math.cos(math.radians(start + step * i)), 50 + rad * math.sin(math.radians(start + step * i)))
+            for i in range(n)]
+
+
+def octopus():
+    arms = "".join(
+        f'<path d="M{30 + i * 40 / 7:.1f} 46 Q{24 + i * 52 / 7:.1f} {70 + (i % 2) * 6} {14 + i * 72 / 7:.1f} {80 + (i % 2) * 8}'
+        f' q{-3 if i < 4 else 3} 4 {-7 if i < 4 else 7} 0"/>' for i in range(8))
+    return svg("#CFE4EF", f'  <g fill="none" stroke="#D9655B" stroke-width="6" stroke-linecap="round">{arms}</g>\n'
+               '  <ellipse cx="50" cy="32" rx="22" ry="20" fill="#D9655B"/>\n'
+               '  <g fill="#FFFFFF"><circle cx="42" cy="38" r="4.5"/><circle cx="58" cy="38" r="4.5"/></g>\n'
+               f'  <g fill="{INK}"><circle cx="43" cy="39" r="2.2"/><circle cx="59" cy="39" r="2.2"/></g>\n'
+               + text("八", "kai", 86, 14, 18) + "\n"
+               + badges([(14 + i * 72 / 7, 80 + (i % 2) * 8) for i in range(8)]))
+
+
+def spider():
+    """Hanging on its thread, four legs a side; legs numbered round the body."""
+    knees = [(30, 24), (24, 38), (24, 52), (30, 66)]
+    feet = [(16, 30), (11, 46), (11, 62), (18, 80)]
+    hips = [(46, 42), (44, 45), (44, 48), (46, 51)]
+    legs = "".join(f'<path d="M{h[0]} {h[1]} L{k[0]} {k[1]} L{f[0]} {f[1]}"/><path d="M{100 - h[0]} {h[1]} L{100 - k[0]} {k[1]} L{100 - f[0]} {f[1]}"/>'
+                   for h, k, f in zip(hips, knees, feet))
+    return svg("#EEF0E6", f'  <path d="M50 0 V40" stroke="#9A9A8E" stroke-width="1"/>\n'
+               f'  <g fill="none" stroke="#3B3430" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">{legs}</g>\n'
+               '  <ellipse cx="50" cy="64" rx="12" ry="14" fill="#3B3430"/>\n  <circle cx="50" cy="46" r="9" fill="#3B3430"/>\n'
+               '  <ellipse cx="50" cy="62" rx="4" ry="6" fill="#6E625A"/>\n'
+               '  <g fill="#FFFFFF"><circle cx="47" cy="43" r="1.6"/><circle cx="53" cy="43" r="1.6"/></g>\n'
+               + text("八", "hei", 86, 11, 13) + "\n"
+               + badges(feet + [(100 - x, y) for x, y in reversed(feet)]))
+
+
+def octagon():
+    pts = " ".join(f"{50 + 36 * math.cos(math.radians(22.5 + 45 * i)):.1f},{50 + 36 * math.sin(math.radians(22.5 + 45 * i)):.1f}"
+                   for i in range(8))
+    return svg(PAPER, f'  <polygon points="{pts}" fill="#F5D27A" stroke="{NODE}" stroke-width="3" stroke-linejoin="round"/>\n'
+               + text("八", "song", 50, 50, 36) + "\n" + badges(ring(43, -90)))  # just outside each side
+
+
+# Trigrams clockwise from the top in the Fuxi (先天) order, lines listed inner → outer
+# (bottom → top): 1 a solid yang line, 0 a broken yin line.
+TRIGRAMS = ["111", "011", "010", "001", "000", "100", "101", "110"]  # 乾 巽 坎 艮 坤 震 离 兑
+
+
+def bagua():
+    bars = []
+    for i, lines in enumerate(TRIGRAMS):
+        g = []
+        for j, yang in enumerate(lines):
+            y = 50 - 23 - j * 5.5
+            g.append(f'<rect x="41" y="{y:.1f}" width="18" height="3.4"/>' if yang == "1" else
+                     f'<rect x="41" y="{y:.1f}" width="7.5" height="3.4"/><rect x="51.5" y="{y:.1f}" width="7.5" height="3.4"/>')
+        bars.append(f'<g transform="rotate({45 * i} 50 50)">{"".join(g)}</g>')
+    taiji = (f'  <circle cx="50" cy="50" r="13" fill="#FFFFFF" stroke="{INK}" stroke-width="1.5"/>\n'
+             f'  <path d="M50 37 A13 13 0 0 1 50 63 A6.5 6.5 0 0 1 50 50 A6.5 6.5 0 0 0 50 37 Z" fill="{INK}"/>\n'
+             f'  <circle cx="50" cy="43.5" r="2" fill="{INK}"/><circle cx="50" cy="56.5" r="2" fill="#FFFFFF"/>')
+    return svg("#F1EBDD", f'  <g fill="{INK}">{"".join(bars)}</g>\n{taiji}\n' + text("八", "hei", 88, 12, 14))
+
+
+def die():
+    top, right, bottom, left, c = (50, 8), (88, 50), (50, 92), (12, 50), (42, 54)
+
+    def face(a, z, fill):
+        return f'<path d="M{a[0]} {a[1]} L{z[0]} {z[1]} L{c[0]} {c[1]} Z" fill="{fill}"/>'
+    return svg(PAPER, '  <g stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round">'
+               + face(top, left, "#5B9BC4") + face(top, right, "#3A7CA5") + face(left, bottom, "#2E6688")
+               + face(right, bottom, "#24557A") + '</g>\n'
+               + text("8", "hei", 60, 37, 20, "#FFFFFF") + "\n" + text("3", "hei", 59, 67, 11, "#B7D3E6"))
+
+
+def star_anise():
+    pod = ('<path d="M50 50 Q60 33 50 13 Q40 33 50 50 Z" fill="#8A4B2A"/>'
+           '<ellipse cx="50" cy="30" rx="3.2" ry="6" fill="#D9A066"/>')
+    pods = "".join(f'<g transform="rotate({45 * i} 50 50)">{pod}</g>' for i in range(8))
+    return svg("#F3EBDD", f'  {pods}\n  <circle cx="50" cy="50" r="5" fill="#6B3A20"/>\n' + text("八", "kai", 91, 91, 11) + "\n"
+               + badges(ring(43, -90)))  # just past each pod tip
+
+
+def rod_board():
+    """Rod numerals 1–9 (縦式: n upright rods; from 6, one rod across the top stands
+    for five), 8 highlighted."""
+    cells = []
+    for n in range(1, 10):
+        x0, y0 = 11 + (n - 1) % 3 * 27, 11 + (n - 1) // 3 * 27
+        on = n == 8
+        fill = BAMBOO if on else "#C9BFA9"
+        cells.append(f'<rect x="{x0}" y="{y0}" width="24" height="24" rx="3" fill="{"#F5D27A" if on else "#EEE6D4"}"/>')
+        ups = n if n <= 5 else n - 5
+        w = ups * 3 + (ups - 1) * 1.6
+        top = y0 + (8 if n > 5 else 5)
+        cells += [f'<rect x="{x0 + 12 - w / 2 + k * 4.6:.1f}" y="{top}" width="3" height="{19 - (top - y0) + 2}" rx="1.5" fill="{fill}"/>'
+                  for k in range(ups)]
+        if n > 5:
+            cells.append(f'<rect x="{x0 + 4}" y="{y0 + 4}" width="16" height="3" rx="1.5" fill="{fill}"/>')
+    return svg(PAPER, "  " + "".join(cells))
+
+
+def type_styles():
+    """八 in the three everyday type styles: 楷, 宋, 黑."""
+    return svg(PAPER, f'  <path d="M36 22 V78 M64 22 V78" stroke="{GRID}" stroke-width="1" stroke-dasharray="3 3"/>\n'
+               + "\n".join(text("八", f, x, 50, 26) for f, x in [("kai", 19), ("song", 50), ("hei", 81)]))
+
+
+CLIPS.update({
+    "eight/rods": rod_board(),
+    "eight/octopus": octopus(),
+    "eight/spider": spider(),
+    "eight/octagon": octagon(),
+    "eight/trigrams": bagua(),
+    "eight/die": die(),
+    "eight/star-anise": star_anise(),
+    "eight/type": type_styles(),
+})
+
+# One fact-laden sentence per clip and language (the page shows the toggled one):
+# it says what the picture shows and points at the feature that matters.
+CAPTIONS = {
+    "one": {"cn": "一根算筹", "jp": "算木一本", "en": "one counting rod"},
+    "two": {"cn": "两根算筹", "jp": "算木二本", "en": "two counting rods"},
+    "eight": {"cn": "八根算筹", "jp": "算木八本", "en": "eight counting rods"},
+    "eight/rods": {"cn": "算筹记数：八是一横三竖", "jp": "算木の八は横一本と縦三本",
+                   "en": "rod numerals: 8 is one rod across, three upright"},
+    "eight/octopus": {"cn": "章鱼（八爪鱼）有八条腿", "jp": "タコの足は八本",
+                      "en": "an octopus (CN 八爪鱼, “eight-claw fish”) has eight arms"},
+    "eight/spider": {"cn": "蜘蛛有八条腿", "jp": "クモの脚は八本", "en": "a spider has eight legs"},
+    "eight/octagon": {"cn": "八边形有八条边", "jp": "八角形には辺が八つある", "en": "an octagon has eight sides"},
+    "eight/trigrams": {"cn": "八卦一共有八个卦", "jp": "八卦は八つの卦からなる", "en": "the eight trigrams of the Yijing"},
+    "eight/die": {"cn": "这个骰子有八个面", "jp": "このサイコロには面が八つある", "en": "this die has eight faces"},
+    "eight/star-anise": {"cn": "八角有八个角", "jp": "八角（スターアニス）は角が八つ", "en": "star anise (八角) has eight points"},
+    "eight/type": {"cn": "楷体、宋体、黑体的“八”", "jp": "楷書体・明朝体・ゴシック体の「八」", "en": "八 in kai, song and hei type"},
+}
+
+
+def clip_file(key):
+    slug, _, variant = key.partition("/")
+    return slug, f"{slug}-clip{'-' + variant if variant else ''}.svg"
+
+
 
 
 def main():
@@ -196,23 +391,30 @@ def main():
     ap.add_argument("--apply", action="store_true", help="write data/referents.json (default: plan only)")
     args = ap.parse_args()
 
-    for slug, svg_text in CLIPS.items():
-        (IMG / f"{slug}-clip.svg").write_text(svg_text)
+    clips = {}  # slug → [(file, caption)], in CLIPS order
+    for key, svg_text in CLIPS.items():
+        slug, file = clip_file(key)
+        (IMG / file).write_text(svg_text)
+        clips.setdefault(slug, []).append((file, CAPTIONS.get(key)))
     print(f"wrote {len(CLIPS)} clips to {IMG.relative_to(paths.ROOT)}/")
 
     refs = json.loads(REFS.read_text())
-    added = 0
-    for slug in sorted(CLIPS):
-        file = f"{slug}-clip.svg"
+    before = json.dumps(refs, sort_keys=True)
+    for slug, files in sorted(clips.items()):
         entry = refs.setdefault(slug, {"label": slug, "images": []})
-        images = entry.setdefault("images", [])
-        if any(im["file"] == file for im in images):
-            continue
-        images.insert(0, {"file": file, "credit": "lang-pages", "license": "CC0", "source": ""})
-        added += 1
-        print(f"  {slug}: + {file}" + (" (new referent)" if len(images) == 1 else f" before {len(images) - 1} photo(s)"))
-    if not added:
-        print("referents.json already lists every clip")
+        old = {im["file"]: im for im in entry.get("images", [])}
+        ours = []
+        for file, caption in files:
+            im = old.pop(file, None) or {"file": file, "credit": "lang-pages", "license": "CC0", "source": ""}
+            im.pop("caption", None)
+            if caption:
+                im["caption"] = caption
+            ours.append(im)
+            if file not in {i["file"] for i in entry.get("images", [])}:
+                print(f"  {slug}: + {file}")
+        entry["images"] = ours + [im for im in entry.get("images", []) if im["file"] in old]
+    if json.dumps(refs, sort_keys=True) == before:
+        print("referents.json already matches")
     elif not args.apply:
         print("plan only; re-run with --apply")
     else:
