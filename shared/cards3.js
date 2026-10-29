@@ -388,12 +388,35 @@ function renderByImages(groups) {
   const g = { title: '按图片数', sub: 'most images first', cards };
   return html`<div class="rk-sorted">${raw(renderGroup(g))}</div>`;
 }
+
+// /kangxi/ third view: only the radicals with a drawing (any SVG: our *-clip.svg and
+// Commons diagrams), each tile showing just its drawing(s), in Kangxi order.
+function renderDrawings(groups) {
+  const cards = groups.flatMap(g => g.cards).filter(c => c.kx)
+    .map(c => ({ ...c, referents: (c.referents || [])
+      .map(r => ({ ...r, images: (r.images || []).filter(isSvg) })).filter(r => r.images.length) }))
+    .filter(c => c.referents.length);
+  const g = { title: '只看图示', sub: 'drawings only', cards };
+  return html`<div class="rk-drawn">${raw(renderGroup(g))}</div>`;
+}
+
+// The three /kangxi/ views are exclusive: by stroke count (no class), most images
+// first, drawings only. One saved key remembers which, per viewer.
 const SORT_KEY = 'kx:sort';
+const VIEWS = { imgs: 'rk-by-imgs', svg: 'rk-svg-only' };
+function setView(v) {
+  for (const [k, cls] of Object.entries(VIEWS)) { document.body.classList.toggle(cls, k === v); }
+  try { localStorage.setItem(SORT_KEY, v || ''); } catch { /* per-viewer only */ }
+  const s = document.getElementById('sortBtn');
+  if (s) { s.textContent = v === 'imgs' ? '按笔画' : '按图片'; }
+  const d = document.getElementById('svgBtn');
+  if (d) { d.textContent = v === 'svg' ? '全部' : '图示'; }
+}
 function toggleSort(force) {
-  const on = document.body.classList.toggle('rk-by-imgs', force);
-  try { localStorage.setItem(SORT_KEY, on ? 'imgs' : ''); } catch { /* per-viewer only */ }
-  const b = document.getElementById('sortBtn');
-  if (b) { b.textContent = on ? '按笔画' : '按图片'; }
+  setView((force ?? !document.body.classList.contains('rk-by-imgs')) ? 'imgs' : '');
+}
+function toggleDrawings() {
+  setView(document.body.classList.contains('rk-svg-only') ? '' : 'svg');
 }
 
 // A click anywhere on a radical tile opens its page — except on its own controls.
@@ -494,12 +517,12 @@ if (host) {
     .then(r => r.json())
     .then(d => {
       host.innerHTML = d.groups.map(renderGroup).join('')
-        + (LAYOUT === 'radical' ? renderByImages(d.groups) : '');
+        + (LAYOUT === 'radical' ? renderByImages(d.groups) + renderDrawings(d.groups) : '');
       if (LAYOUT === 'radical') {
         host.addEventListener('click', kxOpen);
         let saved = '';
         try { saved = localStorage.getItem(SORT_KEY) || ''; } catch { /* per-viewer only */ }
-        toggleSort(saved === 'imgs');
+        setView(saved in VIEWS ? saved : '');
       }
       initHanzi();
     });
