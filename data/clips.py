@@ -15,7 +15,8 @@ per language, shown under the image and switched by the page's 中/日/E toggle.
 
 CLIPS keys are a referent slug ("eight" → eight-clip.svg) or slug/variant
 ("eight/octopus" → eight-clip-octopus.svg). The SVG files are generated
-(shared/referents/ is not in git); this file is the source. Each run rewrites them and
+(shared/referents/ is not in git); this file is the source. Each run rewrites the ones
+whose content changed (so deploy's rsync sends only those) and
 syncs data/referents.json: a referent's clips come first, in CLIPS order, before its
 photos (the referent is created if needed), and each clip's caption follows CAPTIONS.
 
@@ -537,11 +538,17 @@ def main():
     args = ap.parse_args()
 
     clips = {}  # slug → [(file, caption)], in CLIPS order
+    written = 0
     for key, svg_text in CLIPS.items():
         slug, file = clip_file(key)
-        (IMG / file).write_text(svg_text)
+        path = IMG / file
+        # Only rewrite a clip whose content changed: an untouched mtime keeps rsync
+        # (size+mtime) from re-sending it on deploy.
+        if not path.exists() or path.read_text() != svg_text:
+            path.write_text(svg_text)
+            written += 1
         clips.setdefault(slug, []).append((file, CAPTIONS.get(key)))
-    print(f"wrote {len(CLIPS)} clips to {IMG.relative_to(paths.ROOT)}/")
+    print(f"wrote {written} of {len(CLIPS)} clips to {IMG.relative_to(paths.ROOT)}/ (the rest unchanged)")
 
     refs = json.loads(REFS.read_text())
     before = json.dumps(refs, sort_keys=True)
