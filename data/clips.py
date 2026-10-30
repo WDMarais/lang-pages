@@ -18,7 +18,8 @@ CLIPS keys are a referent slug ("eight" → eight-clip.svg) or slug/variant
 (shared/referents/ is not in git); this file is the source. Each run rewrites the ones
 whose content changed (so deploy's rsync sends only those) and
 syncs data/referents.json: a referent's clips come first, in CLIPS order, before its
-photos (the referent is created if needed), and each clip's caption follows CAPTIONS.
+photos (the referent is created if needed), and each clip's caption follows CAPTIONS. A
+clip dropped from CLIPS leaves referents.json, and with --apply the disk too.
 
   python3 data/clips.py            # write the SVGs, plan the referents.json changes
   python3 data/clips.py --apply    # ... and write data/referents.json
@@ -396,10 +397,9 @@ def ten_fingers():
                + badges(lt[::-1] + rt, 3.6))
 
 
-def die_face(pips, glyph, font):
-    """One face of a die. The one is a big red pip, as on Chinese and Japanese dice."""
-    dots = ('<circle cx="50" cy="50" r="11" fill="#C8102E"/>' if pips == 1 else
-            f'<g fill="{INK}"><circle cx="36" cy="36" r="7"/><circle cx="64" cy="64" r="7"/></g>')
+def die_face(glyph, font):
+    """The one face of a die: a big red pip, as on Chinese and Japanese dice."""
+    dots = '<circle cx="50" cy="50" r="11" fill="#C8102E"/>'
     return svg(PAPER, '  <rect x="18" y="20" width="66" height="66" rx="12" fill="#D9D2C2"/>\n'
                f'  <rect x="16" y="16" width="66" height="66" rx="12" fill="#FFFFFF" stroke="#BDB4A2" stroke-width="1.5"/>\n'
                f'  <g transform="translate(-1 -1)">{dots}</g>\n' + text(glyph, font, 90, 92, 11))
@@ -460,16 +460,79 @@ def bowling():
                + text("十", "hei", 88, 12, 14) + "\n" + badges(pins, 4.2))
 
 
+# One scene, a different focus per number: the counted group in colour, the rest
+# greyed and blurred, so you count what you look at, not everything in view. The "two"
+# group is two different members of a kind (a red and a green apple), so it reads as
+# two, never as a matched pair (双).
+DIM = ('  <defs><filter id="dim"><feColorMatrix type="saturate" values="0"/>'
+       '<feGaussianBlur stdDeviation="1.3"/></filter></defs>')
+
+
+def focus_scene(bg, ground, groups, focus, glyph, font):
+    """`groups` maps a name to (svg, badge points); `focus` names the one in colour."""
+    out = [DIM, f"  {ground}"]
+    for name, (g, _) in groups.items():
+        out.append(f"  <g{'' if name == focus else ' filter=\"url(#dim)\" opacity=\".55\"'}>{g}</g>")
+    return svg(bg, "\n".join(out) + "\n" + text(glyph, font, 86, 14, 16) + "\n" + badges(groups[focus][1], 4.5))
+
+
+def apple(cx, cy, fill, dark):
+    body = (f"M{cx} {cy - 11} C{cx + 6} {cy - 16} {cx + 15} {cy - 12} {cx + 15} {cy - 1} "
+            f"C{cx + 15} {cy + 10} {cx + 7} {cy + 15} {cx} {cy + 12} C{cx - 7} {cy + 15} {cx - 15} {cy + 10} "
+            f"{cx - 15} {cy - 1} C{cx - 15} {cy - 12} {cx - 6} {cy - 16} {cx} {cy - 11} Z")
+    return (f'<path d="{body}" fill="{fill}" stroke="{dark}" stroke-width="1"/>'
+            f'<path d="M{cx} {cy - 11} q0 -6 3 -9" fill="none" stroke="#6B4423" stroke-width="2" stroke-linecap="round"/>'
+            f'<ellipse cx="{cx + 7}" cy="{cy - 16}" rx="4.5" ry="2.2" fill="#5E8C3A" transform="rotate(-25 {cx + 7} {cy - 16})"/>'
+            f'<ellipse cx="{cx - 7}" cy="{cy - 4}" rx="3" ry="5" fill="#FFFFFF" opacity=".3"/>')
+
+
+def pear(cx, cy):
+    body = (f"M{cx} {cy - 21} C{cx + 5} {cy - 21} {cx + 6} {cy - 13} {cx + 8} {cy - 6} "
+            f"C{cx + 16} {cy + 2} {cx + 15} {cy + 17} {cx} {cy + 17} C{cx - 15} {cy + 17} {cx - 16} {cy + 2} "
+            f"{cx - 8} {cy - 6} C{cx - 6} {cy - 13} {cx - 5} {cy - 21} {cx} {cy - 21} Z")
+    return (f'<path d="{body}" fill="#D4C64A" stroke="#9C9030" stroke-width="1"/>'
+            f'<path d="M{cx} {cy - 21} q1 -5 4 -7" fill="none" stroke="#6B4423" stroke-width="2" stroke-linecap="round"/>'
+            f'<ellipse cx="{cx - 6}" cy="{cy + 4}" rx="3" ry="6" fill="#FFFFFF" opacity=".3"/>')
+
+
+def fruit(focus, glyph, font):
+    """One pear, two apples (one red, one green) on a table."""
+    groups = {"one": (pear(23, 55), [(23, 21)]),
+              "two": (apple(53, 60, "#C8302E", "#8E1F1C") + apple(82, 60, "#8CBF4A", "#5E8C3A"), [(53, 40), (82, 40)])}
+    return focus_scene("#EAF2EC", '<rect x="0" y="72" width="100" height="28" rx="0" fill="#C9A77C"/>'
+                       '<rect x="0" y="72" width="100" height="3" fill="#B08D62"/>', groups, focus, glyph, font)
+
+
+def balls(focus, glyph, font):
+    """One oval rugby ball (CN 橄榄球, "olive ball"), two round ones: tennis and football."""
+    rugby = ('<g transform="rotate(-20 25 62)"><ellipse cx="25" cy="62" rx="17" ry="10.5" fill="#A0522D" stroke="#6E3519" stroke-width="1"/>'
+             '<path d="M13 62 H37" stroke="#FFFFFF" stroke-width="1.6"/>'
+             '<path d="M19 59.5 V64.5 M23 59.5 V64.5 M27 59.5 V64.5 M31 59.5 V64.5" stroke="#FFFFFF" stroke-width="1.2"/></g>')
+    tennis = ('<circle cx="55" cy="65" r="9" fill="#D4E03A" stroke="#A5AE24" stroke-width="1"/>'
+              '<path d="M49.5 58.5 Q55 65 49.5 71.5 M60.5 58.5 Q55 65 60.5 71.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>')
+    pent = "l4.3 3.1 -1.6 5 h-5.4 l-1.6 -5 Z"
+    football = (f'<circle cx="80" cy="60" r="14" fill="#FFFFFF" stroke="{INK}" stroke-width="1.2"/>'
+                f'<g fill="{INK}"><path d="M80 54.5 {pent}"/><path d="M68.5 52 l3.5 2.6 -1.3 4.2 h-3.1 Z"/>'
+                '<path d="M91.5 52 l-3.5 2.6 1.3 4.2 h3.1 Z"/><path d="M74.5 71.5 l2 -3.8 h4 l-0.8 5.5 Z"/>'
+                '<path d="M85.5 71.5 l-2 -3.8 h-4 l0.8 5.5 Z"/></g>')
+    groups = {"one": (rugby, [(25, 44)]), "two": (tennis + football, [(55, 50), (80, 40)])}
+    return focus_scene("#E3EEF6", '<rect x="0" y="74" width="100" height="26" fill="#7DB35A"/>'
+                       '<path d="M0 74 H100" stroke="#5E9A3E" stroke-width="2"/>', groups, focus, glyph, font)
+
+
 CLIPS.update({
     "one/rods": rod_board(1),
     "one/finger": raised(1, "一", "kai"),
-    "one/die": die_face(1, "一", "hei"),
+    "one/die": die_face("一", "hei"),
+    "one/fruit": fruit("one", "一", "kai"),
+    "one/balls": balls("one", "一", "hei"),
     "one/unicycle": unicycle(),
     "one/type": type_styles("一"),
     "two/rods": rod_board(2),
     "two/chopsticks": chopsticks(),
     "two/fingers": raised(2, "二", "song"),
-    "two/die": die_face(2, "二", "kai"),
+    "two/fruit": fruit("two", "二", "kai"),
+    "two/balls": balls("two", "二", "hei"),
     "two/bicycle": bicycle(),
     "two/type": type_styles("二"),
     "ten/rods": ten_rods(),
@@ -499,12 +562,18 @@ CAPTIONS = {
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
                 "en": "the one on a Chinese or Japanese die is a big red pip"},
+    "one/fruit": {"cn": "一个梨", "jp": "梨が一つ", "en": "one pear"},
+    "one/balls": {"cn": "一个橄榄球", "jp": "ラグビーボールが一つ",
+                  "en": "one rugby ball (CN 橄榄球, “olive ball”, for its shape)"},
     "one/unicycle": {"cn": "独轮车只有一个轮子", "jp": "一輪車は車輪が一つ", "en": "a unicycle (JP 一輪車) has one wheel"},
     "one/type": {"cn": "楷体、宋体、黑体的“一”", "jp": "楷書体・明朝体・ゴシック体の「一」", "en": "一 in kai, song and hei type"},
     "two/rods": {"cn": "算筹记数：二是两根竖筹", "jp": "算木の二は縦二本", "en": "rod numerals: 2 is two upright rods"},
     "two/chopsticks": {"cn": "一双筷子有两根", "jp": "箸は二本で一膳", "en": "chopsticks: two sticks make one pair"},
     "two/fingers": {"cn": "伸出两根手指表示二", "jp": "指二本で「二」", "en": "two fingers up: 2"},
-    "two/die": {"cn": "骰子的两点", "jp": "サイコロの二の目", "en": "two pips on a die"},
+    "two/fruit": {"cn": "两个苹果：数东西说“两个”，不说“二个”", "jp": "りんごが二つ",
+                  "en": "two apples: counting things, Chinese says 两个, not 二个"},
+    "two/balls": {"cn": "两个圆球：网球和足球", "jp": "丸いボールが二つ：テニスボールとサッカーボール",
+                  "en": "two round balls: a tennis ball and a football"},
     "two/bicycle": {"cn": "自行车有两个轮子", "jp": "自転車は車輪が二つ", "en": "a bicycle has two wheels"},
     "two/type": {"cn": "楷体、宋体、黑体的“二”", "jp": "楷書体・明朝体・ゴシック体の「二」", "en": "二 in kai, song and hei type"},
     "ten/rods": {"cn": "算筹记数：十是十位上一根横筹，个位空着", "jp": "算木の十は十の位に横一本、一の位は空き",
@@ -557,6 +626,7 @@ def main():
 
     refs = json.loads(REFS.read_text())
     before = json.dumps(refs, sort_keys=True)
+    gone = set()  # stale clip files, removed from disk with --apply
     for slug, files in sorted(clips.items()):
         entry = refs.setdefault(slug, {"label": slug, "images": []})
         old = {im["file"]: im for im in entry.get("images", [])}
@@ -572,13 +642,20 @@ def main():
             ours.append(im)
             if file not in {i["file"] for i in entry.get("images", [])}:
                 print(f"  {slug}: + {file}")
-        entry["images"] = ours + [im for im in entry.get("images", []) if im["file"] in old]
+        # A clip of ours no longer in CLIPS (dropped, like two/die) goes; photos stay.
+        stale = {f for f in old if f.startswith(f"{slug}-clip") and old[f].get("credit") == "lang-pages"}
+        for f in sorted(stale):
+            print(f"  {slug}: - {f}")
+        entry["images"] = ours + [im for im in entry.get("images", []) if im["file"] in old and im["file"] not in stale]
+        gone.update(stale)
     if json.dumps(refs, sort_keys=True) == before:
         print("referents.json already matches")
     elif not args.apply:
         print("plan only; re-run with --apply")
     else:
         REFS.write_text(json.dumps(dict(sorted(refs.items())), ensure_ascii=False, indent=2) + "\n")
+        for f in gone:
+            (IMG / f).unlink(missing_ok=True)
 
 
 if __name__ == "__main__":
