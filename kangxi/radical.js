@@ -88,8 +88,11 @@ function senses(c, order, lang) {
   return live.map((r, i) => {
     const cells = shuffled(r.images).map(im => {
       order.push({ ...im, label: r.label });
-      return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}" title="${esc(r.label)}">
-        <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}"></button>${
+      // A solid (data/clips.py SOLIDS) shows its flat clip badged "3D" until clicked.
+      const solid = im.solid ? ` data-solid="${esc(im.solid)}"` : '';
+      return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}"${solid} title="${esc(r.label)}">
+        <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}">${
+        im.solid ? '<span class="kx-3d">3D</span>' : ''}</button>${
         im.caption ? `<figcaption data-k="${order.length - 1}">${esc(capText(im, lang))}</figcaption>` : ''}</figure>`;
     }).join('');
     const head = many ? `<h2 class="kx-sense-h"><span class="kx-sense-n" data-i="${i}">${esc(roleBadge(r, i, lang))}</span>${esc(r.label)}</h2>` : '';
@@ -143,8 +146,9 @@ function render(cards, n) {
     lb.classList.add('on');
   };
   document.querySelector('.kx-senses').onclick = e => {
-    const b = e.target.closest('.kx-img');
-    if (b) { show(+b.dataset.k); }
+    const b = e.target.closest('button.kx-img');
+    if (!b) { return; }
+    if (b.dataset.solid) { liven(b); } else { show(+b.dataset.k); }
   };
   lb.onclick = e => { if (!e.target.closest('a')) { lb.classList.remove('on'); } };
   document.addEventListener('keydown', e => {
@@ -167,6 +171,24 @@ function render(cards, n) {
       loop();
     }
   } else { hw.innerHTML = `<span class="kx-static">${esc(c.glyph)}</span>`; }
+}
+
+// A solid's clip → the solid itself, turned by dragging (shared/solid.js, fetched on the
+// first click only, so pages without one never load it). If it can't load, the
+// clip opens in the lightbox like any other image.
+let solidJs;
+function liven(b) {
+  solidJs = solidJs || new Promise((ok, no) => {
+    const s = Object.assign(document.createElement('script'), { src: '/shared/solid.js', onload: ok, onerror: no });
+    document.head.append(s);
+  });
+  solidJs.then(() => {
+    const live = Object.assign(document.createElement('div'), { className: 'kx-img kx-live' });
+    live.innerHTML = '<span class="kx-3d">3D</span>';
+    b.replaceWith(live);
+    window.kxSolid(live, b.dataset.solid);
+    live.querySelector('svg').focus({ preventScroll: true });
+  }, () => { delete b.dataset.solid; b.click(); });
 }
 
 const fail = msg => { document.getElementById('kx').innerHTML = `<p class="kx-empty">${esc(msg)} · <a href="${KX}">部首</a></p>`; };
