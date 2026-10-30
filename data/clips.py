@@ -314,7 +314,7 @@ def die():
     return svg(PAPER, '  <g stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round">'
                + face(top, left, "#5B9BC4") + face(top, right, "#3A7CA5") + face(left, bottom, "#2E6688")
                + face(right, bottom, "#24557A") + '</g>\n'
-               + text("8", "hei", 60, 37, 20, "#FFFFFF") + "\n" + text("3", "hei", 59, 67, 11, "#B7D3E6"))
+               + text("8", "hei", 60, 37, 20, "#FFFFFF") + "\n" + text("4", "hei", 59, 67, 11, "#B7D3E6"))  # 4 borders 8 on the live d8
 
 
 def star_anise():
@@ -524,6 +524,11 @@ CAPTIONS = {
     "eight/type": {"cn": "楷体、宋体、黑体的“八”", "jp": "楷書体・明朝体・ゴシック体の「八」", "en": "八 in kai, song and hei type"},
 }
 
+# Clips whose point is faces a flat view hides: the one-radical page shows the clip
+# with a "3D" badge, and a click swaps in a solid you drag to turn (shared/solid.js
+# draws it; the value names its model there).
+SOLIDS = {"eight/die": "d8"}
+
 
 def clip_file(key):
     slug, _, variant = key.partition("/")
@@ -547,7 +552,7 @@ def main():
         if not path.exists() or path.read_text() != svg_text:
             path.write_text(svg_text)
             written += 1
-        clips.setdefault(slug, []).append((file, CAPTIONS.get(key)))
+        clips.setdefault(slug, []).append((file, CAPTIONS.get(key), SOLIDS.get(key)))
     print(f"wrote {written} of {len(CLIPS)} clips to {IMG.relative_to(paths.ROOT)}/ (the rest unchanged)")
 
     refs = json.loads(REFS.read_text())
@@ -556,11 +561,14 @@ def main():
         entry = refs.setdefault(slug, {"label": slug, "images": []})
         old = {im["file"]: im for im in entry.get("images", [])}
         ours = []
-        for file, caption in files:
+        for file, caption, solid in files:
             im = old.pop(file, None) or {"file": file, "credit": "lang-pages", "license": "CC0", "source": ""}
             im.pop("caption", None)
+            im.pop("solid", None)
             if caption:
                 im["caption"] = caption
+            if solid:
+                im["solid"] = solid
             ours.append(im)
             if file not in {i["file"] for i in entry.get("images", [])}:
                 print(f"  {slug}: + {file}")

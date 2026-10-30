@@ -59,6 +59,15 @@
 .kx-gal .kx-img:hover img { transform: scale(1.04); }
 /* our square clips (and Commons diagrams) show whole, never cropped to 4:3 */
 .kx-img img[src$=".svg"] { object-fit: contain; }
+/* a solid (shared/solid.js): its clip badged "3D", then, once clicked, the live solid
+   you drag to turn */
+.kx-img { position: relative; }
+.kx-3d { position: absolute; top: 6px; right: 6px; padding: 1px 7px; border-radius: 999px; background: var(--navy);
+  color: var(--white); font-size: 12px; font-weight: 600; letter-spacing: .04em; pointer-events: none; }
+.kx-live { cursor: grab; }
+.kx-live:active { cursor: grabbing; }
+.kx-solid { width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+.kx-solid:focus-visible { outline: 2px solid var(--navy); outline-offset: -2px; border-radius: 6px; }
 .kx-empty { color: var(--muted); padding: 32px 0; }
 .kx-cell { margin: 0; }
 .kx-cell figcaption { font-family: 'LXGW WenKai', serif; font-size: 14px; color: var(--ink); padding: 4px 2px 0; line-height: 1.4; }

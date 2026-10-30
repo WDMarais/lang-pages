@@ -57,10 +57,12 @@ def load_referents():
     if not path.exists():
         return {}
     raw = read_json(path)
-    # An image's optional caption ({cn, jp, en}: a sentence about what it shows) rides along.
+    # An image's optional caption ({cn, jp, en}: a sentence about what it shows) rides
+    # along, and so does its solid (data/clips.py SOLIDS: a model shared/solid.js turns).
     return {slug: [{"src": f"../shared/referents/{im['file']}",
                     "credit": im.get("credit", ""), "license": im.get("license", ""),
-                    **({"caption": im["caption"]} if im.get("caption") else {})}
+                    **({"caption": im["caption"]} if im.get("caption") else {}),
+                    **({"solid": im["solid"]} if im.get("solid") else {})}
                    for im in ent.get("images", [])]
             for slug, ent in raw.items()}
 
