@@ -324,13 +324,13 @@ def star_anise():
                + badges(ring(43, -90)))  # just past each pod tip
 
 
-def rod_board():
+def rod_board(hi):
     """Rod numerals 1–9 (縦式: n upright rods; from 6, one rod across the top stands
-    for five), 8 highlighted."""
+    for five), `hi` highlighted."""
     cells = []
     for n in range(1, 10):
         x0, y0 = 11 + (n - 1) % 3 * 27, 11 + (n - 1) // 3 * 27
-        on = n == 8
+        on = n == hi
         fill = BAMBOO if on else "#C9BFA9"
         cells.append(f'<rect x="{x0}" y="{y0}" width="24" height="24" rx="3" fill="{"#F5D27A" if on else "#EEE6D4"}"/>')
         ups = n if n <= 5 else n - 5
@@ -343,21 +343,149 @@ def rod_board():
     return svg(PAPER, "  " + "".join(cells))
 
 
-def type_styles():
-    """八 in the three everyday type styles: 楷, 宋, 黑."""
+def type_styles(glyph):
+    """`glyph` in the three everyday type styles: 楷, 宋, 黑."""
     return svg(PAPER, f'  <path d="M36 22 V78 M64 22 V78" stroke="{GRID}" stroke-width="1" stroke-dasharray="3 3"/>\n'
-               + "\n".join(text("八", f, x, 50, 26) for f, x in [("kai", 19), ("song", 50), ("hei", 81)]))
+               + "\n".join(text(glyph, f, x, 50, 26) for f, x in [("kai", 19), ("song", 50), ("hei", 81)]))
+
+
+# ── 一 二 十 in other guises, the same way ──
+
+FINGERS = [(-8.6, 19), (-2.9, 21), (2.9, 19), (8.6, 15)]  # index → little: x, length
+
+
+def hand(x, y, up, s=1.0, flip=False, fan=0):
+    """A raised hand, wrist at (x, y), thumb on the left (flip: on the right). `up` is
+    the set of raised fingers, 0 = thumb … 4 = little; the others fold down. `fan`
+    spreads the raised fingers by that many degrees apiece. Returns (svg, tips): the
+    raised fingertips in absolute coordinates, thumb first."""
+    sx = -s if flip else s
+    parts = [f'<rect x="-10" y="-2" width="20" height="14" fill="{SKIN_D}"/>',
+             '<path d="M-13 -22 Q-13 -26 -9 -26 H9 Q13 -26 13 -22 V-6 Q13 0 6 0 H-6 Q-13 0 -13 -6 Z"/>']
+    tips = []
+    if 0 in up:
+        parts.append('<rect x="-15" y="-26" width="6" height="16" rx="3" transform="rotate(-35 -12 -10)"/>')
+        tips.append((-19.5, -20.7))
+    else:
+        parts.append(f'<rect x="-11" y="-17" width="13" height="6" rx="3" stroke="{SKIN_D}" stroke-width="1"/>')
+    for i, (fx, n) in enumerate(FINGERS, 1):
+        if i in up:
+            a = fan * (i - 2.5)
+            t = f' transform="rotate({a} {fx} -22)"' if a else ""
+            parts.append(f'<rect x="{fx - 2.7}" y="{-24 - n}" width="5.4" height="{n + 2}" rx="2.7"{t}/>')
+            reach = n + 2 - 3
+            tips.append((fx + reach * math.sin(math.radians(a)), -22 - reach * math.cos(math.radians(a))))
+        else:
+            parts.append(f'<rect x="{fx - 2.7}" y="-29" width="5.4" height="8" rx="2.7" stroke="{SKIN_D}" stroke-width="1"/>')
+    g = f'  <g transform="translate({x} {y}) scale({sx} {s})" fill="{SKIN}">{"".join(parts)}</g>'
+    return g, [(x + sx * tx, y + s * ty) for tx, ty in tips]
+
+
+def raised(n, glyph, font):
+    """n fingers up (index first), each numbered."""
+    g, tips = hand(50, 90, set(range(1, n + 1)), 1.8, fan=10 if n > 1 else 0)
+    return svg("#EAF2FA", g + "\n" + text(glyph, font, 86, 14, 16) + "\n" + badges(tips, 5))
+
+
+def ten_fingers():
+    """Both hands open, thumbs in; counted little finger to little finger."""
+    left, lt = hand(24, 90, {0, 1, 2, 3, 4}, 1.1, flip=True, fan=8)
+    right, rt = hand(76, 90, {0, 1, 2, 3, 4}, 1.1, fan=8)
+    return svg("#EAF2FA", left + "\n" + right + "\n" + text("十", "kai", 50, 14, 18) + "\n"
+               + badges(lt[::-1] + rt, 3.6))
+
+
+def die_face(pips, glyph, font):
+    """One face of a die. The one is a big red pip, as on Chinese and Japanese dice."""
+    dots = ('<circle cx="50" cy="50" r="11" fill="#C8102E"/>' if pips == 1 else
+            f'<g fill="{INK}"><circle cx="36" cy="36" r="7"/><circle cx="64" cy="64" r="7"/></g>')
+    return svg(PAPER, '  <rect x="18" y="20" width="66" height="66" rx="12" fill="#D9D2C2"/>\n'
+               f'  <rect x="16" y="16" width="66" height="66" rx="12" fill="#FFFFFF" stroke="#BDB4A2" stroke-width="1.5"/>\n'
+               f'  <g transform="translate(-1 -1)">{dots}</g>\n' + text(glyph, font, 90, 92, 11))
+
+
+def wheel(cx, cy, r):
+    spokes = "".join(f'<path d="M{cx} {cy} L{cx + r * math.cos(math.radians(a)):.1f} {cy + r * math.sin(math.radians(a)):.1f}"/>'
+                     for a in range(0, 360, 30))
+    return (f'  <g stroke="#9A9A8E" stroke-width="0.8">{spokes}</g>\n'
+            f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="4"/>')
+
+
+def unicycle():
+    return svg("#E6EEF2", wheel(50, 70, 20) + "\n"
+               '  <path d="M50 70 V30" stroke="#C0504D" stroke-width="4" stroke-linecap="round"/>\n'
+               f'  <ellipse cx="50" cy="26" rx="11" ry="4" fill="{INK}"/>\n'
+               f'  <path d="M42 76 L58 64" stroke="{INK}" stroke-width="2.5" stroke-linecap="round"/>\n'
+               + text("一", "song", 14, 14, 14) + "\n" + badges([(50, 70)], 4.5))
+
+
+def bicycle():
+    frame = "M26 66 L46 68 L40 38 Z M40 38 L68 40 L46 68 M68 40 L74 66"
+    return svg("#E6EEF2", wheel(26, 66, 17) + "\n" + wheel(74, 66, 17) + "\n"
+               f'  <path d="{frame}" fill="none" stroke="#3A7CA5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>\n'
+               f'  <ellipse cx="39" cy="34" rx="8" ry="3" fill="{INK}"/>\n'
+               f'  <path d="M68 40 L67 32 L76 30" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>\n'
+               + text("二", "hei", 14, 14, 14) + "\n" + badges([(26, 66), (74, 66)], 4.5))
+
+
+def chopsticks():
+    def stick(x1, y1, x2, y2, w1, w2):
+        dx, dy = x2 - x1, y2 - y1
+        n = math.hypot(dx, dy)
+        px, py = -dy / n, dx / n
+        pts = [(x1 + px * w1 / 2, y1 + py * w1 / 2), (x2 + px * w2 / 2, y2 + py * w2 / 2),
+               (x2 - px * w2 / 2, y2 - py * w2 / 2), (x1 - px * w1 / 2, y1 - py * w1 / 2)]
+        return '<polygon points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b in pts) + '"/>'
+    return svg("#F3EBDD", '  <rect x="62" y="58" width="16" height="7" rx="3.5" fill="#B7C9D6"/>\n'
+               f'  <g fill="#8A4B2A">{stick(14, 28, 88, 68, 5.5, 2.5)}{stick(10, 40, 86, 74, 5.5, 2.5)}</g>\n'
+               + text("二", "kai", 86, 16, 16) + "\n" + badges([(14, 28), (10, 40)], 4.5))
+
+
+def ten_rods():
+    """10 as rod numerals: one rod across in the tens place (tens are 横式), the
+    units place left empty, since rods had no zero."""
+    return svg(PAPER, '  <rect x="14" y="33" width="34" height="34" rx="4" fill="#F5D27A"/>\n'
+               '  <rect x="52" y="33" width="34" height="34" rx="4" fill="none" stroke="#B9AE98" stroke-width="1.5" stroke-dasharray="4 3"/>\n'
+               f'  <rect x="19" y="48" width="24" height="4" rx="2" fill="{BAMBOO}"/>')
+
+
+def bowling():
+    """Ten pins from above, numbered as bowlers do: 1 at the front, 7–10 at the back."""
+    pins = [(50 + (j - k / 2) * 13, 76 - 14 * k) for k in range(4) for j in range(k + 1)]
+    rings = "".join(f'<circle cx="{x:.1f}" cy="{y}" r="6"/>' for x, y in pins)
+    return svg("#E9D3A6", '  <g stroke="#D4B97F" stroke-width="1"><path d="M20 0 V100 M35 0 V100 M65 0 V100 M80 0 V100"/></g>\n'
+               f'  <g fill="#C0504D">{rings}</g>\n'
+               '  <circle cx="50" cy="98" r="9" fill="#2B3A55"/>\n'
+               + text("十", "hei", 88, 12, 14) + "\n" + badges(pins, 4.2))
 
 
 CLIPS.update({
-    "eight/rods": rod_board(),
+    "one/rods": rod_board(1),
+    "one/finger": raised(1, "一", "kai"),
+    "one/die": die_face(1, "一", "hei"),
+    "one/unicycle": unicycle(),
+    "one/type": type_styles("一"),
+    "two/rods": rod_board(2),
+    "two/chopsticks": chopsticks(),
+    "two/fingers": raised(2, "二", "song"),
+    "two/die": die_face(2, "二", "kai"),
+    "two/bicycle": bicycle(),
+    "two/type": type_styles("二"),
+    "ten/rods": ten_rods(),
+    "ten/fingers": ten_fingers(),
+    "ten/bowling": bowling(),
+    "ten/type": type_styles("十"),
+})
+
+CLIPS.update({
+    "eight/rods": rod_board(8),
     "eight/octopus": octopus(),
     "eight/spider": spider(),
     "eight/octagon": octagon(),
     "eight/trigrams": bagua(),
     "eight/die": die(),
     "eight/star-anise": star_anise(),
-    "eight/type": type_styles(),
+    "eight/type": type_styles("八"),
 })
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
@@ -366,6 +494,23 @@ CAPTIONS = {
     "one": {"cn": "一根算筹", "jp": "算木一本", "en": "one counting rod"},
     "two": {"cn": "两根算筹", "jp": "算木二本", "en": "two counting rods"},
     "eight": {"cn": "八根算筹", "jp": "算木八本", "en": "eight counting rods"},
+    "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
+    "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
+    "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
+                "en": "the one on a Chinese or Japanese die is a big red pip"},
+    "one/unicycle": {"cn": "独轮车只有一个轮子", "jp": "一輪車は車輪が一つ", "en": "a unicycle (JP 一輪車) has one wheel"},
+    "one/type": {"cn": "楷体、宋体、黑体的“一”", "jp": "楷書体・明朝体・ゴシック体の「一」", "en": "一 in kai, song and hei type"},
+    "two/rods": {"cn": "算筹记数：二是两根竖筹", "jp": "算木の二は縦二本", "en": "rod numerals: 2 is two upright rods"},
+    "two/chopsticks": {"cn": "一双筷子有两根", "jp": "箸は二本で一膳", "en": "chopsticks: two sticks make one pair"},
+    "two/fingers": {"cn": "伸出两根手指表示二", "jp": "指二本で「二」", "en": "two fingers up: 2"},
+    "two/die": {"cn": "骰子的两点", "jp": "サイコロの二の目", "en": "two pips on a die"},
+    "two/bicycle": {"cn": "自行车有两个轮子", "jp": "自転車は車輪が二つ", "en": "a bicycle has two wheels"},
+    "two/type": {"cn": "楷体、宋体、黑体的“二”", "jp": "楷書体・明朝体・ゴシック体の「二」", "en": "二 in kai, song and hei type"},
+    "ten/rods": {"cn": "算筹记数：十是十位上一根横筹，个位空着", "jp": "算木の十は十の位に横一本、一の位は空き",
+                 "en": "rod numerals: 10 is one rod across in the tens place, the units place left empty"},
+    "ten/fingers": {"cn": "两只手有十个手指", "jp": "両手の指は十本", "en": "two hands, ten fingers"},
+    "ten/bowling": {"cn": "保龄球有十个球瓶", "jp": "ボウリングのピンは十本", "en": "ten-pin bowling: ten pins"},
+    "ten/type": {"cn": "楷体、宋体、黑体的“十”", "jp": "楷書体・明朝体・ゴシック体の「十」", "en": "十 in kai, song and hei type"},
     "eight/rods": {"cn": "算筹记数：八是一横三竖", "jp": "算木の八は横一本と縦三本",
                    "en": "rod numerals: 8 is one rod across, three upright"},
     "eight/octopus": {"cn": "章鱼（八爪鱼）有八条腿", "jp": "タコの足は八本",
