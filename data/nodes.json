@@ -6702,6 +6702,24 @@
       "label": "behind"
     },
     {
+      "id": "g:吐",
+      "kind": "glyph",
+      "glyph": "吐",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tu3",
+      "jpAudioKey": "to"
+    },
+    {
+      "id": "r:spit-out",
+      "kind": "referent",
+      "label": "spit out"
+    },
+    {
       "id": "g:员",
       "kind": "glyph",
       "glyph": "员",
@@ -9292,6 +9310,24 @@
       "label": "to think"
     },
     {
+      "id": "g:愚",
+      "kind": "glyph",
+      "glyph": "愚",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yu2",
+      "jpAudioKey": "gu"
+    },
+    {
+      "id": "r:foolish",
+      "kind": "referent",
+      "label": "foolish"
+    },
+    {
       "id": "g:感",
       "kind": "glyph",
       "glyph": "感",
@@ -9584,6 +9620,24 @@
       "id": "r:hit",
       "kind": "referent",
       "label": "to hit"
+    },
+    {
+      "id": "g:投",
+      "kind": "glyph",
+      "glyph": "投",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tou2",
+      "jpAudioKey": "tou"
+    },
+    {
+      "id": "r:throw",
+      "kind": "referent",
+      "label": "throw"
     },
     {
       "id": "g:报",
@@ -10674,6 +10728,24 @@
       "id": "r:appearance",
       "kind": "referent",
       "label": "appearance"
+    },
+    {
+      "id": "g:槽",
+      "kind": "glyph",
+      "glyph": "槽",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "cao2",
+      "jpAudioKey": "sou"
+    },
+    {
+      "id": "r:trough",
+      "kind": "referent",
+      "label": "trough"
     },
     {
       "id": "g:欠",
@@ -12668,6 +12740,24 @@
       "glyph": "病",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:痴",
+      "kind": "glyph",
+      "glyph": "痴",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chi1",
+      "jpAudioKey": "chi"
+    },
+    {
+      "id": "r:silly",
+      "kind": "referent",
+      "label": "silly"
     },
     {
       "id": "g:癶",
@@ -15700,6 +15790,24 @@
       "label": "flower"
     },
     {
+      "id": "g:苦",
+      "kind": "glyph",
+      "glyph": "苦",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ku3",
+      "jpAudioKey": "ku"
+    },
+    {
+      "id": "r:bitter",
+      "kind": "referent",
+      "label": "bitter"
+    },
+    {
       "id": "g:草",
       "kind": "glyph",
       "glyph": "草",
@@ -16739,6 +16847,31 @@
       "label": "discuss"
     },
     {
+      "id": "g:诉",
+      "kind": "glyph",
+      "glyph": "诉",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "su4",
+      "jpAudioKey": "so",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "訴"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:tell",
+      "kind": "referent",
+      "label": "tell"
+    },
+    {
       "id": "g:话",
       "kind": "glyph",
       "glyph": "话",
@@ -17684,11 +17817,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "r:bitter",
-      "kind": "referent",
-      "label": "bitter"
     },
     {
       "id": "r:pungent",
@@ -22913,9 +23041,23 @@
       "frontier": true
     },
     {
+      "id": "g:禺",
+      "kind": "glyph",
+      "glyph": "禺",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:孝",
       "kind": "glyph",
       "glyph": "孝",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:曹",
+      "kind": "glyph",
+      "glyph": "曹",
       "tier": null,
       "frontier": true
     },
@@ -22979,6 +23121,13 @@
       "id": "g:仑",
       "kind": "glyph",
       "glyph": "仑",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:斥",
+      "kind": "glyph",
+      "glyph": "斥",
       "tier": null,
       "frontier": true
     },
@@ -32726,6 +32875,72 @@
       "id": "r:fair",
       "kind": "referent",
       "label": "fair"
+    },
+    {
+      "id": "w:投诉@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "投诉",
+      "reading": "tóusù",
+      "gloss": "to lodge a complaint (with a company or authority)",
+      "cnAudioKey": "tou2su4"
+    },
+    {
+      "id": "r:complain",
+      "kind": "referent",
+      "label": "to lodge a complaint",
+      "images": [
+        {
+          "file": "complain-clip-shop-chat.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:吐槽@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "吐槽",
+      "reading": "tǔcáo",
+      "gloss": "to vent; to rant about something to friends",
+      "cnAudioKey": "tu3cao2"
+    },
+    {
+      "id": "r:vent",
+      "kind": "referent",
+      "label": "to vent",
+      "images": [
+        {
+          "file": "vent-clip-shop.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:苦情@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "苦情",
+      "reading": "くじょう",
+      "gloss": "a complaint (to a company or authority)",
+      "jpAudioKey": "kujou"
+    },
+    {
+      "id": "w:愚痴@jp",
+      "kind": "word",
+      "tier": "word",
+      "audience": "jp",
+      "glyph": "愚痴",
+      "reading": "ぐち",
+      "gloss": "grumbling; venting to friends",
+      "jpAudioKey": "guchi"
     }
   ]
 }

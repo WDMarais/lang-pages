@@ -676,6 +676,131 @@ def carton(n, glyph, font):
     return svg("#F3ECE0", tray + eggs + text(glyph, font, 86, 14, 16))
 
 
+# Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
+# through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
+# venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
+SHOP, SHOP_D = "#FF7A1A", "#D95F08"
+BUBBLE_GREY = "#C9C5BF"
+
+
+def lines(x, y, widths, gap=3, colour=BUBBLE_GREY):
+    """Grey bars standing in for text in a bubble: language-neutral, like a mock-up."""
+    return "".join(f'<rect x="{x}" y="{y + i * gap}" width="{w}" height="1.6" rx=".8" fill="{colour}"/>'
+                   for i, w in enumerate(widths))
+
+
+def mug(cx, cy, s=1, broken=True):
+    """A white mug (handle right); `broken` adds a crack and a chip off the rim."""
+    crack = (f'<path d="M1 -5 L-1 -2 L1.5 0.5 L-0.5 3.5" fill="none" stroke="{INK}" stroke-width=".7"/>'
+             f'<path d="M-4.6 -5 L-2.5 -5 L-3.6 -3.4 Z" fill="#9FC3D9"/>') if broken else ""
+    return (f'<g transform="translate({cx} {cy}) scale({s})">'
+            f'<path d="M6 -2.5 Q9.5 -2.5 9.5 0.5 Q9.5 3.5 6 3.5" fill="none" stroke="#B9B2A6" stroke-width="2.6"/>'
+            f'<path d="M6 -2.5 Q9.5 -2.5 9.5 0.5 Q9.5 3.5 6 3.5" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>'
+            f'<rect x="-6" y="-5.5" width="12" height="11" rx="1.5" fill="#FFFFFF" stroke="#B9B2A6" stroke-width=".6"/>'
+            f'<rect x="-6" y="-1" width="12" height="2.2" fill="{SHOP}" opacity=".8"/>{crack}</g>')
+
+
+def robot(cx, cy):
+    return (f'<circle cx="{cx}" cy="{cy}" r="3.4" fill="#5B8DEF"/>'
+            f'<rect x="{cx - 2.2}" y="{cy - 1.4}" width="4.4" height="3" rx="1" fill="#FFFFFF"/>'
+            f'<circle cx="{cx - 1}" cy="{cy + .1}" r=".5" fill="{INK}"/><circle cx="{cx + 1}" cy="{cy + .1}" r=".5" fill="{INK}"/>'
+            f'<path d="M{cx} {cy - 3.4} V{cy - 4.6}" stroke="#5B8DEF" stroke-width=".7"/><circle cx="{cx}" cy="{cy - 4.9}" r=".6" fill="#5B8DEF"/>')
+
+
+def headset(cx, cy, colour):
+    """A person in a headset: the 'talk to a human agent' (转人工) icon."""
+    return (f'<circle cx="{cx}" cy="{cy - .6}" r="1.7" fill="{colour}"/>'
+            f'<path d="M{cx - 3.2} {cy + 3.6} Q{cx} {cy + .6} {cx + 3.2} {cy + 3.6} Z" fill="{colour}"/>'
+            f'<path d="M{cx - 2.6} {cy - .4} Q{cx - 2.6} {cy - 3.4} {cx} {cy - 3.4} Q{cx + 2.6} {cy - 3.4} {cx + 2.6} {cy - .4}" '
+            f'fill="none" stroke="{colour}" stroke-width=".7"/>'
+            f'<rect x="{cx - 3.1}" y="{cy - 1.2}" width="1.2" height="2" rx=".5" fill="{colour}"/>'
+            f'<rect x="{cx + 1.9}" y="{cy - 1.2}" width="1.2" height="2" rx=".5" fill="{colour}"/>')
+
+
+def shop_chat():
+    """The shop's in-app chat, top to bottom as it happens: the order pinned at the top,
+    your photo of the broken mug, the bot's numbered menu, then the 转人工 button."""
+    phone = ('  <rect x="23" y="4" width="54" height="92" rx="8" fill="#2B2B2B"/>\n'
+             '  <rect x="26" y="9" width="48" height="83" rx="3" fill="#F2F1EE"/>\n'
+             f'  <path d="M26 12 Q26 9 29 9 H71 Q74 9 74 12 V18 H26 Z" fill="{SHOP}"/>\n'
+             '  <path d="M30.5 11.5 L28.5 13.5 L30.5 15.5" fill="none" stroke="#FFFFFF" stroke-width=".9" stroke-linecap="round"/>\n'
+             # the shop's own icon: a storefront with an awning
+             '  <path d="M45.5 12 H54.5 L55.5 14 H44.5 Z" fill="#FFFFFF"/><rect x="45.5" y="14" width="9" height="2.5" fill="#FFFFFF" opacity=".75"/>\n'
+             '  <rect x="44" y="5.8" width="12" height="1.6" rx=".8" fill="#111"/>')
+    order = ('  <rect x="28" y="20.5" width="44" height="12" rx="2" fill="#FFFFFF"/>\n'
+             '  <rect x="29.5" y="22" width="9" height="9" rx="1" fill="#EFE9DF"/>\n'
+             f'  {mug(33.5, 26.7, .55, broken=False)}\n'
+             f'  {lines(41, 23.5, [22, 15])}\n'
+             f'  <rect x="41" y="28.5" width="7" height="1.8" rx=".9" fill="{SHOP}"/>')
+    photo = (f'  <rect x="50" y="36" width="20" height="17" rx="2.5" fill="{SHOP}"/>\n'
+             '  <rect x="51.5" y="37.5" width="17" height="14" rx="1.5" fill="#E9E4DA"/>\n'
+             f'  {mug(60, 45, .85)}\n'
+             '  <path d="M56 49.5 l1.5 -.8 M62 49.8 l1.2 .6 M64 49 l.8 -.9" stroke="#FFFFFF" stroke-width=".9" stroke-linecap="round"/>')
+    menu_rows = "\n".join(f'  {text(str(i), "hei", 39.5, 61.2 + (i - 1) * 4.6, 2.8, "#5B8DEF")}\n'
+                          f'  {lines(42, 60.4 + (i - 1) * 4.6, [w])}' for i, w in [(1, 16), (2, 19), (3, 13)])
+    bot = (f'  {robot(30.8, 59)}\n'
+           '  <rect x="36" y="55.5" width="27" height="17" rx="2.5" fill="#FFFFFF"/>\n'
+           f'  {lines(38, 57, [20])}\n{menu_rows}')
+    human = (f'  <rect x="42" y="77" width="31" height="9" rx="4.5" fill="#FFFFFF" stroke="{SHOP}" stroke-width="1.2"/>\n'
+             f'  {headset(47, 81.6, SHOP)}\n'
+             f'  {lines(51.5, 80.7, [12], colour="#F2B48A")}\n'
+             f'  <path d="M66.5 79.5 L68.5 81.5 L66.5 83.5" fill="none" stroke="{SHOP}" stroke-width="1" stroke-linecap="round"/>\n'
+             # a fingertip tapping it, with a ripple
+             f'  <circle cx="60" cy="84" r="4.5" fill="none" stroke="{SHOP}" stroke-width=".6" opacity=".6"/>\n'
+             f'  <path d="M58 98 L58.5 87 Q60 83.5 61.5 87 L62.5 98 Z" fill="{SKIN}" stroke="{SKIN_D}" stroke-width=".6"/>')
+    return svg("#FCE3CF", "\n".join([phone, order, photo, bot, human]))
+
+
+def face(cx, cy, hair, mood):
+    """A round head, hair behind; mood 'cross' (brows down, mouth open) or 'sorry'
+    (brows up in the middle, small frown)."""
+    if mood == "cross":
+        brows = f"M{cx - 5.2} {cy - 2.8} L{cx - 1.6} {cy - 1.2} M{cx + 5.2} {cy - 2.8} L{cx + 1.6} {cy - 1.2}"
+        mouth = f'<ellipse cx="{cx}" cy="{cy + 4.6}" rx="2.4" ry="1.6" fill="#7A2E2E"/>'
+    else:
+        brows = f"M{cx - 5} {cy - 1.4} L{cx - 1.6} {cy - 2.9} M{cx + 5} {cy - 1.4} L{cx + 1.6} {cy - 2.9}"
+        mouth = f'<path d="M{cx - 2.2} {cy + 5.2} Q{cx} {cy + 3.8} {cx + 2.2} {cy + 5.2}" fill="none" stroke="{INK}" stroke-width=".9" stroke-linecap="round"/>'
+    return (f'<circle cx="{cx}" cy="{cy - 1.6}" r="9.6" fill="{hair}"/>'
+            f'<circle cx="{cx}" cy="{cy + .8}" r="8.4" fill="{SKIN}"/>'
+            f'<path d="M{cx - 8.6} {cy - 1} Q{cx - 6} {cy - 7.5} {cx + 3} {cy - 6.6} Q{cx + 7} {cy - 5} {cx + 8.6} {cy - 1} '
+            f'Q{cx + 9} {cy - 10.6} {cx} {cy - 10.8} Q{cx - 9} {cy - 10.6} {cx - 8.6} {cy - 1} Z" fill="{hair}"/>'
+            f'<circle cx="{cx - 3.2}" cy="{cy + .6}" r="1.1" fill="{INK}"/><circle cx="{cx + 3.2}" cy="{cy + .6}" r="1.1" fill="{INK}"/>'
+            f'<path d="{brows}" stroke="{INK}" stroke-width="1.1" stroke-linecap="round"/>{mouth}')
+
+
+def bubble_tea(cx, b):
+    return (f'<path d="M{cx - 4.2} {b - 13} H{cx + 4.2} L{cx + 3.2} {b} H{cx - 3.2} Z" fill="#D9B98F" opacity=".95"/>'
+            f'<g fill="#3B2A20"><circle cx="{cx - 1.8}" cy="{b - 1.6}" r="1"/><circle cx="{cx + .4}" cy="{b - 1.4}" r="1"/>'
+            f'<circle cx="{cx + 2}" cy="{b - 2.4}" r=".9"/><circle cx="{cx - .8}" cy="{b - 3.2}" r=".9"/></g>'
+            f'<path d="M{cx - 4.6} {b - 13} Q{cx} {b - 17.5} {cx + 4.6} {b - 13} Z" fill="#FFFFFF" opacity=".85"/>'
+            f'<path d="M{cx + 1} {b - 15} L{cx + 2.6} {b - 21}" stroke="#E8577A" stroke-width="1.4" stroke-linecap="round"/>')
+
+
+def shop_vent():
+    """Afterwards, at a milk-tea table: one friend holds up the chat on her phone and
+    rants (a spiky bubble of grawlix), the other listens, sympathetic."""
+    speech = ('  <path d="M10 8 L16 4 L21 8 L28 3 L33 8 L40 4 L44 9 L50 7 L49 13 L54 17 L48 19 L49 25 L42 23 '
+              'L38 28 L35 24 L31 31 L29 25 L22 28 L21 23 L13 25 L15 19 L7 18 L12 14 L6 10 Z" '
+              'fill="#FFFFFF" stroke="#D84A3A" stroke-width="1.2" stroke-linejoin="round"/>\n'
+              f'  {text("#@!", "hei", 27, 15, 10, "#D84A3A")}')
+    a = ('  <path d="M14 82 Q14 52 28 52 Q42 52 42 82 Z" fill="#3E8E86"/>\n'
+         f'  <g>{face(28, 41, "#2A2320", "cross")}</g>\n'
+         '  <path d="M37 59 Q43 57 46 51" fill="none" stroke="#3E8E86" stroke-width="5" stroke-linecap="round"/>\n'
+         # her phone, screen out: the shop chat in miniature
+         '  <g transform="rotate(12 48 44)"><rect x="43" y="34" width="10" height="17" rx="1.8" fill="#2B2B2B"/>'
+         '<rect x="44" y="35.5" width="8" height="14" rx=".8" fill="#F2F1EE"/>'
+         f'<rect x="44" y="35.5" width="8" height="2.4" fill="{SHOP}"/>'
+         f'<rect x="47.5" y="39.5" width="4" height="3" rx=".6" fill="{SHOP}"/><rect x="45" y="43.5" width="5" height="3" rx=".6" fill="#FFFFFF"/></g>\n'
+         f'  <circle cx="46.5" cy="50" r="2.6" fill="{SKIN}"/>')
+    b = ('  <path d="M58 82 Q58 52 72 52 Q86 52 86 82 Z" fill="#E0A63A"/>\n'
+         f'  <g>{face(72, 41, "#5A3A28", "sorry")}</g>\n'
+         '  <path d="M80.5 41 l1.3 3.4 a1.4 1.4 0 1 1 -2.6 0 Z" fill="#8FC4E8"/>')
+    table = ('  <rect x="6" y="70" width="88" height="5" rx="2" fill="#B07A4B"/>\n'
+             '  <rect x="10" y="75" width="80" height="17" fill="#946238"/>\n'
+             f'  {bubble_tea(46, 70)}\n  {bubble_tea(58, 70)}')
+    return svg("#F3E7D3", "\n".join([a, b, table, speech]))
+
+
 NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 NUMERALS = "零一二三四五六七八九十"
 
@@ -712,6 +837,7 @@ CLIPS.update({
 # For the /numerals/ cards (and the 一 二 八 十 radical pages).
 CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, NUMERALS[n], "kai") for n in range(1, 6)})
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
+CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
@@ -754,6 +880,11 @@ CAPTIONS = {
     "zero/carton": {"cn": "空盒子：一个鸡蛋也没有（零个）", "jp": "空っぽ：卵が一個もない（ゼロ個）",
                     "en": "empty: not one egg (zero eggs)"},
     "ten/carton": {"cn": "十个鸡蛋，一盒装满了", "jp": "卵が十個で一パック", "en": "ten eggs: a full box"},
+    "complain/shop-chat": {"cn": "网上买的杯子碎了：先发照片给客服机器人，再点“转人工”",
+                           "jp": "通販のマグが割れていた：写真をチャットボットに送って、「オペレーターにつなぐ」をタップ",
+                           "en": "the mug came broken: send the shop's chat bot a photo, then tap “talk to a person” (转人工)"},
+    "vent/shop": {"cn": "然后跟朋友吐槽：“那个客服太气人了！”", "jp": "あとで友だちに愚痴る：「あのサポート、ほんとひどくない？」",
+                  "en": "afterwards, venting to a friend (吐槽): “that customer service was useless!”"},
 }
 CAPTIONS.update({f"{NUMBERS[n]}/shelves": count_caption(n) for n in range(1, 6)})
 CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 else NUMERALS[n]}个鸡蛋",

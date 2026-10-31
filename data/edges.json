@@ -1406,6 +1406,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:吐",
+      "to": "r:spit-out",
+      "kind": "denotes"
+    },
+    {
       "from": "g:员",
       "to": "r:member",
       "kind": "denotes"
@@ -1976,6 +1981,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:愚",
+      "to": "r:foolish",
+      "kind": "denotes"
+    },
+    {
       "from": "g:感",
       "to": "r:feel",
       "kind": "denotes"
@@ -2054,6 +2064,11 @@
     {
       "from": "g:打",
       "to": "r:hit",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:投",
+      "to": "r:throw",
       "kind": "denotes"
     },
     {
@@ -2285,6 +2300,11 @@
     {
       "from": "g:样",
       "to": "r:appearance",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:槽",
+      "to": "r:trough",
       "kind": "denotes"
     },
     {
@@ -2691,6 +2711,11 @@
       "from": "g:疒",
       "to": "g:病",
       "kind": "composes"
+    },
+    {
+      "from": "g:痴",
+      "to": "r:silly",
+      "kind": "denotes"
     },
     {
       "from": "g:癶",
@@ -3293,6 +3318,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:苦",
+      "to": "r:bitter",
+      "kind": "denotes"
+    },
+    {
       "from": "g:草",
       "to": "r:grass",
       "kind": "denotes"
@@ -3490,6 +3520,11 @@
     {
       "from": "g:论",
       "to": "r:discuss",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:诉",
+      "to": "r:tell",
       "kind": "denotes"
     },
     {
@@ -6116,6 +6151,16 @@
     },
     {
       "from": "g:口",
+      "to": "g:吐",
+      "kind": "composes"
+    },
+    {
+      "from": "g:土",
+      "to": "g:吐",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
       "to": "g:员",
       "kind": "composes"
     },
@@ -6811,6 +6856,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:禺",
+      "to": "g:愚",
+      "kind": "composes"
+    },
+    {
+      "from": "g:心",
+      "to": "g:愚",
+      "kind": "composes"
+    },
+    {
       "from": "g:咸",
       "to": "g:感",
       "kind": "composes"
@@ -6898,6 +6953,16 @@
     {
       "from": "g:㇀",
       "to": "g:扌",
+      "kind": "composes"
+    },
+    {
+      "from": "g:扌",
+      "to": "g:投",
+      "kind": "composes"
+    },
+    {
+      "from": "g:殳",
+      "to": "g:投",
       "kind": "composes"
     },
     {
@@ -7143,6 +7208,16 @@
     {
       "from": "g:羊",
       "to": "g:样",
+      "kind": "composes"
+    },
+    {
+      "from": "g:木",
+      "to": "g:槽",
+      "kind": "composes"
+    },
+    {
+      "from": "g:曹",
+      "to": "g:槽",
       "kind": "composes"
     },
     {
@@ -7653,6 +7728,16 @@
     {
       "from": "g:冫",
       "to": "g:疒",
+      "kind": "composes"
+    },
+    {
+      "from": "g:疒",
+      "to": "g:痴",
+      "kind": "composes"
+    },
+    {
+      "from": "g:知",
+      "to": "g:痴",
       "kind": "composes"
     },
     {
@@ -8278,6 +8363,16 @@
     },
     {
       "from": "g:艸",
+      "to": "g:苦",
+      "kind": "composes"
+    },
+    {
+      "from": "g:古",
+      "to": "g:苦",
+      "kind": "composes"
+    },
+    {
+      "from": "g:艸",
       "to": "g:草",
       "kind": "composes"
     },
@@ -8454,6 +8549,16 @@
     {
       "from": "g:仑",
       "to": "g:论",
+      "kind": "composes"
+    },
+    {
+      "from": "g:讠",
+      "to": "g:诉",
+      "kind": "composes"
+    },
+    {
+      "from": "g:斥",
+      "to": "g:诉",
       "kind": "composes"
     },
     {
@@ -19424,6 +19529,66 @@
     {
       "from": "w:公平@cn",
       "to": "r:fair",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:投",
+      "to": "w:投诉@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:诉",
+      "to": "w:投诉@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:投诉@cn",
+      "to": "r:complain",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:吐",
+      "to": "w:吐槽@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:槽",
+      "to": "w:吐槽@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:吐槽@cn",
+      "to": "r:vent",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:苦",
+      "to": "w:苦情@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:情",
+      "to": "w:苦情@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:苦情@jp",
+      "to": "r:complain",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:愚",
+      "to": "w:愚痴@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:痴",
+      "to": "w:愚痴@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:愚痴@jp",
+      "to": "r:vent",
       "kind": "denotes"
     },
     {
