@@ -464,16 +464,23 @@ def bowling():
 # greyed and blurred, so you count what you look at, not everything in view. The "two"
 # group is two different members of a kind (a red and a green apple), so it reads as
 # two, never as a matched pair (双).
+# Out of focus = washed toward pale grey, solid (not see-through), barely blurred: still
+# clearly a pear, just not the one being counted.
 DIM = ('  <defs><filter id="dim"><feColorMatrix type="saturate" values="0"/>'
-       '<feGaussianBlur stdDeviation="1.3"/></filter></defs>')
+       '<feComponentTransfer><feFuncR type="linear" slope=".45" intercept=".5"/>'
+       '<feFuncG type="linear" slope=".45" intercept=".5"/><feFuncB type="linear" slope=".45" intercept=".5"/>'
+       '</feComponentTransfer><feGaussianBlur stdDeviation=".5"/></filter></defs>')
 
 
-def focus_scene(bg, ground, groups, focus, glyph, font):
-    """`groups` maps a name to (svg, badge points); `focus` names the one in colour."""
+def focus_scene(bg, ground, groups, focus, glyph, font, r=4.5):
+    """`groups` maps a name to (svg, badge points); `focus` names the one in colour, or
+    lists several (each group's badges count from 1)."""
+    lit = [focus] if isinstance(focus, str) else focus
     out = [DIM, f"  {ground}"]
     for name, (g, _) in groups.items():
-        out.append(f"  <g{'' if name == focus else ' filter=\"url(#dim)\" opacity=\".55\"'}>{g}</g>")
-    return svg(bg, "\n".join(out) + "\n" + text(glyph, font, 86, 14, 16) + "\n" + badges(groups[focus][1], 4.5))
+        out.append(f"  <g{'' if name in lit else ' filter=\"url(#dim)\"'}>{g}</g>")
+    return svg(bg, "\n".join(out) + "\n" + text(glyph, font, 86, 14, 16) + "\n"
+               + "\n".join(badges(groups[name][1], r) for name in lit))
 
 
 def apple(cx, cy, fill, dark):
@@ -495,14 +502,6 @@ def pear(cx, cy):
             f'<ellipse cx="{cx - 6}" cy="{cy + 4}" rx="3" ry="6" fill="#FFFFFF" opacity=".3"/>')
 
 
-def fruit(focus, glyph, font):
-    """One pear, two apples (one red, one green) on a table."""
-    groups = {"one": (pear(23, 55), [(23, 21)]),
-              "two": (apple(53, 60, "#C8302E", "#8E1F1C") + apple(82, 60, "#8CBF4A", "#5E8C3A"), [(53, 40), (82, 40)])}
-    return focus_scene("#EAF2EC", '<rect x="0" y="72" width="100" height="28" rx="0" fill="#C9A77C"/>'
-                       '<rect x="0" y="72" width="100" height="3" fill="#B08D62"/>', groups, focus, glyph, font)
-
-
 def balls(focus, glyph, font):
     """One oval rugby ball (CN 橄榄球, "olive ball"), two round ones: tennis and football."""
     rugby = ('<g transform="rotate(-20 25 62)"><ellipse cx="25" cy="62" rx="17" ry="10.5" fill="#A0522D" stroke="#6E3519" stroke-width="1"/>'
@@ -520,18 +519,176 @@ def balls(focus, glyph, font):
                        '<path d="M0 74 H100" stroke="#5E9A3E" stroke-width="2"/>', groups, focus, glyph, font)
 
 
+# Scene A's goods, each about 11 wide and 12 tall, standing on a shelf at y `b`.
+def shrunk(g, cx, cy, s):
+    return f'<g transform="translate({cx} {cy}) scale({s})">{g}</g>'
+
+
+def orange(cx, b):
+    return (f'<circle cx="{cx}" cy="{b - 5.5}" r="5.5" fill="#F28C28" stroke="#C26A12" stroke-width=".6"/>'
+            f'<ellipse cx="{cx + 1.5}" cy="{b - 11}" rx="2" ry="1" fill="#5E8C3A"/>')
+
+
+def small_tin(cx, b, band):
+    return (f'<rect x="{cx - 5}" y="{b - 12}" width="10" height="12" fill="#B8BEC4" stroke="#868D95" stroke-width=".6"/>'
+            f'<rect x="{cx - 5}" y="{b - 9}" width="10" height="6" fill="{band}"/>'
+            f'<ellipse cx="{cx}" cy="{b - 12}" rx="5" ry="1.4" fill="#D5DADF" stroke="#868D95" stroke-width=".6"/>')
+
+
+def eggplant(cx, b):
+    return (f'<ellipse cx="{cx}" cy="{b - 5}" rx="4.6" ry="5.2" fill="#5B2A6E" stroke="#3D1A4A" stroke-width=".6"/>'
+            f'<path d="M{cx - 3.5} {b - 9.5} Q{cx} {b - 7} {cx + 3.5} {b - 9.5} L{cx} {b - 11.5} Z" fill="#5E8C3A"/>'
+            f'<path d="M{cx} {b - 11.5} v-1.8" stroke="#5E8C3A" stroke-width="1.2"/>')
+
+
+def onion(cx, b):
+    return (f'<path d="M{cx} {b - 12} Q{cx + 1} {b - 9} {cx + 5} {b - 6} Q{cx + 6} {b - 1} {cx} {b} '
+            f'Q{cx - 6} {b - 1} {cx - 5} {b - 6} Q{cx - 1} {b - 9} {cx} {b - 12} Z" fill="#9C3D6B" stroke="#6E2649" stroke-width=".6"/>'
+            f'<path d="M{cx - 2.5} {b - 6} Q{cx} {b - 2} {cx + 2.5} {b - 6}" fill="none" stroke="#C77399" stroke-width=".6"/>')
+
+
+def lemon(cx, b):
+    return (f'<ellipse cx="{cx}" cy="{b - 4}" rx="5.2" ry="4" fill="#F2D43A" stroke="#C2A41A" stroke-width=".6"/>'
+            f'<circle cx="{cx - 5.4}" cy="{b - 4}" r="1" fill="#F2D43A"/><circle cx="{cx + 5.4}" cy="{b - 4}" r="1" fill="#F2D43A"/>')
+
+
+def bottle(cx, b, glass, label):
+    return (f'<path d="M{cx - 3.5} {b} V{b - 7} Q{cx - 3.5} {b - 9} {cx - 1.5} {b - 10} V{b - 13} H{cx + 1.5} '
+            f'V{b - 10} Q{cx + 3.5} {b - 9} {cx + 3.5} {b - 7} V{b} Z" fill="{glass}"/>'
+            f'<rect x="{cx - 3.5}" y="{b - 6}" width="7" height="3.5" fill="{label}"/>'
+            f'<rect x="{cx - 1.8}" y="{b - 14}" width="3.6" height="1.6" fill="#C0504D"/>')
+
+
+def potato(cx, b):
+    return (f'<path d="M{cx - 5.5} {b - 3} Q{cx - 6} {b - 8} {cx - 1} {b - 8} Q{cx + 5.5} {b - 9} {cx + 5.5} {b - 4} '
+            f'Q{cx + 5.5} {b} {cx} {b} Q{cx - 5} {b + .3} {cx - 5.5} {b - 3} Z" fill="#C49A5A" stroke="#8C6A2E" stroke-width=".6"/>'
+            f'<g fill="#8C6A2E"><circle cx="{cx - 2}" cy="{b - 5}" r=".5"/><circle cx="{cx + 2}" cy="{b - 3}" r=".5"/></g>')
+
+
+# Scene A (1–5): one fixed pantry, five shelves of five slots. A gap splits each shelf
+# into groups, so there are two groups each of 1–4 and one of 5, all different goods;
+# the card for n lights every group of n. Two groups lit, of different things, say "n of
+# something" rather than "this pear".
+#
+# The scene is data, a clip one view of it: PANTRY lists the objects, a focus is a
+# filter over them, and shelves() draws the scene with the matching groups lit. The
+# same scene can then serve other foci (a kind, a colour, a shelf) without new art.
+
+# kind → draw(x, shelf y, colour); colour is None for goods that come in one colour.
+GOODS = {
+    "orange": lambda x, b, c: orange(x, b),
+    "tin": small_tin,
+    "pear": lambda x, b, c: shrunk(pear(0, 0), x, b - 5.2, .3),
+    "eggplant": lambda x, b, c: eggplant(x, b),
+    "onion": lambda x, b, c: onion(x, b),
+    "lemon": lambda x, b, c: lemon(x, b),
+    "apple": lambda x, b, c: shrunk(apple(0, 0, *c), x, b - 5.6, .38),
+    "bottle": lambda x, b, c: bottle(x, b, *c),
+    "potato": lambda x, b, c: potato(x, b),
+}
+
+# (group, kind, shelf, colours or a count), groups left to right along each shelf.
+PANTRY_GROUPS = [
+    ("5", "orange", 0, 5),
+    ("4a", "tin", 1, ["#C0504D", "#3A7CA5", "#E0A43A", "#5E8C3A"]),
+    ("1a", "pear", 1, 1),
+    ("1b", "eggplant", 2, 1),
+    ("4b", "onion", 2, 4),
+    ("3a", "lemon", 3, 3),
+    ("2a", "apple", 3, [("#C8302E", "#8E1F1C"), ("#8CBF4A", "#5E8C3A")]),  # red, green
+    ("2b", "bottle", 4, [("#4A2A1A", "#F6F1E6"), ("#3E6B3A", "#F2D43A")]),  # soy sauce, vinegar
+    ("3b", "potato", 4, 3),
+]
+SHELF_Y = [37, 52, 67, 82, 97]
+
+# kind → its words: CN noun (counted with 个), JP noun and counter, EN singular / plural,
+# and an optional EN note for when it is lit.
+WORDS = {
+    "orange": ("橙子", "オレンジ", "つ", "orange", "oranges"),
+    "tin": ("罐头", "缶詰", "つ", "tin", "tins"),
+    "pear": ("梨", "梨", "つ", "pear", "pears"),
+    "eggplant": ("茄子", "ナス", "つ", "aubergine", "aubergines"),
+    "onion": ("洋葱", "玉ねぎ", "つ", "onion", "onions"),
+    "lemon": ("柠檬", "レモン", "つ", "lemon", "lemons"),
+    "apple": ("苹果", "りんご", "つ", "apple", "apples"),
+    "bottle": ("瓶子", "瓶", "本", "bottle", "bottles", "Japanese counts bottles with 本"),
+    "potato": ("土豆", "じゃがいも", "つ", "potato", "potatoes"),
+}
+
+
+def count_caption(n):
+    """'n of each lit kind' in all three languages, for the count-n focus."""
+    kinds = list(dict.fromkeys(o["kind"] for o in PANTRY if o["count"] == n))
+    cn_n = "两" if n == 2 else NUMERALS[n]
+    cn = "，".join(f"{cn_n}个{WORDS[k][0]}" for k in kinds)
+    jp = "、".join(f"{WORDS[k][1]}が{NUMERALS[n]}{WORDS[k][2]}" for k in kinds)
+    en = ", ".join(f"{NUMBERS[n]} {WORDS[k][3 if n == 1 else 4]}" for k in kinds)
+    notes = [WORDS[k][5] for k in kinds if len(WORDS[k]) > 5]
+    if n == 2:
+        cn += "：数东西说“两个”，不说“二个”"
+        notes.insert(0, "counting things, Chinese says 两个, not 二个")
+    return {"cn": cn, "jp": jp, "en": en + (f" ({'; '.join(notes)})" if notes else "")}
+
+
+def pantry_objects(slot=14.5, gap=9):
+    """Every object in the pantry, with its group, kind, colour, shelf, slot and place."""
+    objs = []
+    for shelf, b in enumerate(SHELF_Y):
+        row = [g for g in PANTRY_GROUPS if g[2] == shelf]
+        x = 50 - (5 * slot + gap * (len(row) - 1)) / 2 + slot / 2
+        slot_no = 0
+        for group, kind, _, colours in row:
+            colours = colours if isinstance(colours, list) else [None] * colours
+            for i, c in enumerate(colours):
+                objs.append({"group": group, "count": len(colours), "kind": kind, "colour": c, "shelf": shelf,
+                             "slot": slot_no, "x": round(x + slot * i, 2), "b": b})
+                slot_no += 1
+            x += slot * len(colours) + gap
+    return objs
+
+
+PANTRY = pantry_objects()
+
+
+def shelves(focus, glyph, font):
+    """The pantry with every group that holds an object matching `focus` lit."""
+    groups = {}
+    for o in PANTRY:
+        g, pts = groups.setdefault(o["group"], ("", []))
+        groups[o["group"]] = (g + GOODS[o["kind"]](o["x"], o["b"], o["colour"]), pts + [(o["x"] + 4, o["b"] - 11)])
+    lit = list(dict.fromkeys(o["group"] for o in PANTRY if focus(o)))
+    boards = "".join(f'<rect x="5" y="{b}" width="90" height="2.5"/>' for b in SHELF_Y)
+    rack = ('<g fill="#B08D62"><rect x="5" y="24" width="2.5" height="76"/><rect x="92.5" y="24" width="2.5" height="76"/></g>'
+            f'<g fill="#C9A77C">{boards}</g>')
+    return focus_scene("#EAF2EC", rack, groups, lit, glyph, font, r=2.8)
+
+
+def carton(n, glyph, font):
+    """A 10-egg carton (the standard pack in Japan), 2 rows of 5, seen from above. The
+    top row fills first, so 6 = a full row + 1, as on a ten-frame, and reads without
+    numbers; 0 is the empty box."""
+    cells = [(18 + 16 * (i % 5), 49 + 22 * (i // 5)) for i in range(10)]
+    tray = ('  <rect x="5" y="34" width="90" height="52" rx="5" fill="#C9C2B4" stroke="#9A9282" stroke-width="1"/>\n'
+            '  <path d="M5 60 H95" stroke="#A9A190" stroke-width="1.5"/>\n'
+            + "".join(f'  <ellipse cx="{x}" cy="{y}" rx="7" ry="8.5" fill="#B3AB9B"/>\n' for x, y in cells))
+    eggs = "".join(f'  <ellipse cx="{x}" cy="{y - .8}" rx="6.2" ry="7.8" fill="#F8F2E6" stroke="#B8AC94" stroke-width=".7"/>'
+                   f'<ellipse cx="{x - 2}" cy="{y - 3.5}" rx="1.8" ry="2.6" fill="#FFFFFF"/>\n' for x, y in cells[:n])
+    return svg("#F3ECE0", tray + eggs + text(glyph, font, 86, 14, 16))
+
+
+NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+NUMERALS = "零一二三四五六七八九十"
+
 CLIPS.update({
     "one/rods": rod_board(1),
     "one/finger": raised(1, "一", "kai"),
     "one/die": die_face("一", "hei"),
-    "one/fruit": fruit("one", "一", "kai"),
     "one/balls": balls("one", "一", "hei"),
     "one/unicycle": unicycle(),
     "one/type": type_styles("一"),
     "two/rods": rod_board(2),
     "two/chopsticks": chopsticks(),
     "two/fingers": raised(2, "二", "song"),
-    "two/fruit": fruit("two", "二", "kai"),
     "two/balls": balls("two", "二", "hei"),
     "two/bicycle": bicycle(),
     "two/type": type_styles("二"),
@@ -552,6 +709,10 @@ CLIPS.update({
     "eight/type": type_styles("八"),
 })
 
+# For the /numerals/ cards (and the 一 二 八 十 radical pages).
+CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, NUMERALS[n], "kai") for n in range(1, 6)})
+CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
+
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
 CAPTIONS = {
@@ -562,7 +723,6 @@ CAPTIONS = {
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
                 "en": "the one on a Chinese or Japanese die is a big red pip"},
-    "one/fruit": {"cn": "一个梨", "jp": "梨が一つ", "en": "one pear"},
     "one/balls": {"cn": "一个橄榄球", "jp": "ラグビーボールが一つ",
                   "en": "one rugby ball (CN 橄榄球, “olive ball”, for its shape)"},
     "one/unicycle": {"cn": "独轮车只有一个轮子", "jp": "一輪車は車輪が一つ", "en": "a unicycle (JP 一輪車) has one wheel"},
@@ -570,8 +730,6 @@ CAPTIONS = {
     "two/rods": {"cn": "算筹记数：二是两根竖筹", "jp": "算木の二は縦二本", "en": "rod numerals: 2 is two upright rods"},
     "two/chopsticks": {"cn": "一双筷子有两根", "jp": "箸は二本で一膳", "en": "chopsticks: two sticks make one pair"},
     "two/fingers": {"cn": "伸出两根手指表示二", "jp": "指二本で「二」", "en": "two fingers up: 2"},
-    "two/fruit": {"cn": "两个苹果：数东西说“两个”，不说“二个”", "jp": "りんごが二つ",
-                  "en": "two apples: counting things, Chinese says 两个, not 二个"},
     "two/balls": {"cn": "两个圆球：网球和足球", "jp": "丸いボールが二つ：テニスボールとサッカーボール",
                   "en": "two round balls: a tennis ball and a football"},
     "two/bicycle": {"cn": "自行车有两个轮子", "jp": "自転車は車輪が二つ", "en": "a bicycle has two wheels"},
@@ -591,7 +749,16 @@ CAPTIONS = {
     "eight/die": {"cn": "这个骰子有八个面", "jp": "このサイコロには面が八つある", "en": "this die has eight faces"},
     "eight/star-anise": {"cn": "八角有八个角", "jp": "八角（スターアニス）は角が八つ", "en": "star anise (八角) has eight points"},
     "eight/type": {"cn": "楷体、宋体、黑体的“八”", "jp": "楷書体・明朝体・ゴシック体の「八」", "en": "八 in kai, song and hei type"},
+    # Nobody calls an empty box "zero eggs" in passing; 零个 / ゼロ個 is the answer to
+    # "how many?", 空 the everyday word.
+    "zero/carton": {"cn": "空盒子：一个鸡蛋也没有（零个）", "jp": "空っぽ：卵が一個もない（ゼロ個）",
+                    "en": "empty: not one egg (zero eggs)"},
+    "ten/carton": {"cn": "十个鸡蛋，一盒装满了", "jp": "卵が十個で一パック", "en": "ten eggs: a full box"},
 }
+CAPTIONS.update({f"{NUMBERS[n]}/shelves": count_caption(n) for n in range(1, 6)})
+CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 else NUMERALS[n]}个鸡蛋",
+                                          "jp": f"卵が{NUMERALS[n]}個", "en": f"{NUMBERS[n]} egg{'s' * (n > 1)}"}
+                 for n in range(1, 10)})
 
 # Clips whose point is faces a flat view hides: the one-radical page shows the clip
 # with a "3D" badge, and a click swaps in a solid you drag to turn (shared/solid.js
