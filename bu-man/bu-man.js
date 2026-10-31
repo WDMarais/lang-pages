@@ -47,6 +47,91 @@ function beat(b, words, captions) {
   </figure>`;
 }
 
+// ── Dialogues: the chat with 客服, then the same story told to a friend ──────────
+// cards.json holds the lines (`chat`, `vent`): who, zh / jp / en, one clip per language,
+// and an optional `show` for a line that is more than text (a photo, a menu, a rating).
+// A player reveals one line at a time and plays it; 自动 runs the whole thing.
+const WHO = {
+  me: { cn: '我', jp: '私' }, friend: { cn: '朋友', jp: '友だち' },
+  bot: { cn: '智能助手', jp: 'AIアシスタント' }, agent: { cn: '人工客服', jp: 'オペレーター' },
+};
+const MUG = raw('<svg viewBox="-8 -8 20 16" class="photo-mug" aria-hidden="true">'
+  + '<path d="M6 -2.5 Q9.5 -2.5 9.5 0.5 Q9.5 3.5 6 3.5" fill="none" stroke="#B9B2A6" stroke-width="2.6"/>'
+  + '<path d="M6 -2.5 Q9.5 -2.5 9.5 0.5 Q9.5 3.5 6 3.5" fill="none" stroke="#fff" stroke-width="1.4"/>'
+  + '<rect x="-6" y="-5.5" width="12" height="11" rx="1.5" fill="#fff" stroke="#B9B2A6" stroke-width=".6"/>'
+  + '<rect x="-6" y="-1" width="12" height="2.2" fill="#FF7A1A" opacity=".8"/>'
+  + '<path d="M1 -5 L-1 -2 L1.5 .5 L-.5 3.5" fill="none" stroke="#24211F" stroke-width=".7"/></svg>');
+
+function clipOf(row, lang) {
+  return Object.values(row.examples[0].audio).find(src => src.endsWith(`-${lang}.mp3`));
+}
+
+function bubble(row, lang) {
+  const ex = row.examples[0], said = lang === 'cn' ? ex.zh : ex.jp;
+  const photo = row.show === 'photo' ? html`<div class="photo">${MUG}</div>` : '';
+  const stars = row.show === 'rate' ? html`<div class="stars">★★★★★</div>` : '';
+  if (row.show === 'system') {
+    return html`<div class="line line-system"><span>${said}</span><span class="en"> ${ex.en}</span></div>`;
+  }
+  return html`<div class="line line-${row.who}">
+    <div class="who">${WHO[row.who][lang]}</div>
+    <div class="say">${photo}<span lang="${lang === 'cn' ? 'zh-CN' : 'ja'}">${said}</span>${stars}
+      <button class="vplay line-play" data-src="${clipOf(row, lang)}" aria-label="play">▶</button>
+      <div class="en">${ex.en}</div></div>
+  </div>`;
+}
+
+function player(host, rows, kind) {
+  let lang = 'cn', shown = 0, auto = false, audio = null, timer = null;
+  host.innerHTML = html`<div class="dlg-bar">
+      <button class="btn-ctrl dlg-next">▶ 下一句</button>
+      <button class="btn-ctrl dlg-auto">自动播放</button>
+      <button class="btn-ctrl dlg-all">全部显示</button>
+      <button class="btn-ctrl dlg-reset">重来</button>
+      <button class="btn-ctrl dlg-lang">日本語</button>
+    </div>
+    <div class="dlg dlg-${kind}">${kind === 'chat' ? html`<div class="dlg-head"></div>` : ''}<div class="dlg-scroll"></div></div>`;
+  const $ = s => host.querySelector(s), scroll = $('.dlg-scroll');
+
+  function stop() {
+    if (audio) { audio.pause(); audio = null; }
+    clearTimeout(timer);
+  }
+  function render() {
+    scroll.innerHTML = html`${rows.slice(0, shown).map(r => bubble(r, lang))}`;
+    scroll.scrollTo({ top: scroll.scrollHeight, behavior: 'smooth' });
+    $('.dlg-next').disabled = shown >= rows.length;
+    $('.dlg-auto').textContent = auto ? '暂停' : '自动播放';
+  }
+  function next() {
+    stop();
+    if (shown >= rows.length) { auto = false; render(); return; }
+    shown++;
+    render();
+    audio = new Audio(clipOf(rows[shown - 1], lang));
+    audio.addEventListener('ended', () => { if (auto) { timer = setTimeout(next, 600); } });
+    audio.play().catch(() => {});
+  }
+  $('.dlg-next').onclick = () => { auto = false; next(); };
+  $('.dlg-auto').onclick = () => {
+    auto = !auto;
+    if (auto) { if (shown >= rows.length) { shown = 0; } next(); } else { stop(); render(); }
+  };
+  $('.dlg-all').onclick = () => { stop(); auto = false; shown = rows.length; render(); };
+  $('.dlg-reset').onclick = () => { stop(); auto = false; shown = 0; render(); };
+  $('.dlg-lang').onclick = () => {
+    lang = lang === 'cn' ? 'jp' : 'cn';
+    $('.dlg-lang').textContent = lang === 'cn' ? '日本語' : '中文';
+    render();
+  };
+  render();
+}
+
+fetch('cards.json').then(r => r.json()).then(d => {
+  player(document.getElementById('dlg-chat'), d.chat, 'chat');
+  player(document.getElementById('dlg-vent'), d.vent, 'talk');
+});
+
 Promise.all([
   fetch('../data/nodes.json').then(r => r.json()),
   fetch('../data/edges.json').then(r => r.json()),
