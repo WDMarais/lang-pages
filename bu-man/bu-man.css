@@ -1,0 +1,32 @@
+/* 不满: each situation is a pair of clips (channel → friend), words as chips under each. */
+
+.situation { margin-top: 2rem; }
+.situation h3 { color: var(--navy); font-size: 1.35rem; line-height: 1.5; margin-bottom: .8rem; }
+.sit-jp { color: var(--muted); font-weight: 400; font-size: var(--fs-small); margin-left: .5rem; }
+.sit-en { display: block; color: var(--muted); font-weight: 400; font-size: var(--fs-small); }
+
+.beats { display: flex; flex-wrap: wrap; gap: 1rem; align-items: stretch; }
+.beat { flex: 1 1 260px; max-width: 380px; margin: 0; background: var(--white); border: 1px solid var(--border);
+  border-radius: 8px; padding: .8rem; display: flex; flex-direction: column; gap: .6rem; }
+.beat img { width: 100%; height: auto; border-radius: 6px; }
+.beat-kind { font-size: var(--fs-label-zh); color: var(--red); font-weight: 700; }
+.beat-kind .en { font-size: var(--fs-label); color: var(--muted); font-weight: 400; }
+.beat-arrow { align-self: center; font-size: 2rem; color: var(--gold); }
+.cap-cn { color: var(--navy); font-size: 1.1rem; line-height: 1.6; }
+.cap-jp, .cap-en { color: var(--muted); font-size: var(--fs-small); line-height: 1.5; }
+
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .2rem; }
+.chip { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--border); border-radius: 999px;
+  padding: .2rem .7rem .2rem .3rem; font-size: 1.1rem; background: #FBF8F2; }
+.chip-jp { background: #F2F5FB; }
+.chip-rd { color: var(--muted); font-size: var(--fs-small); }
+.chip-play { margin: 0; padding: .1rem .45rem; font-size: var(--fs-label); }
+
+.coming { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; }
+.coming li { border: 1.5px dashed var(--border); border-radius: 8px; padding: .5rem .8rem; color: var(--muted); }
+.see-also { margin-top: 1.6rem; }
+
+@media (max-width: 600px) {
+  .beat-arrow { transform: rotate(90deg); width: 100%; text-align: center; }
+  .beat { max-width: none; }
+}
