@@ -56,6 +56,11 @@ XZ_VOICES = {
     "云扬": "zh-CN-YunyangNeural",
     "云希": "zh-CN-YunxiNeural",
 }
+# Japanese voice labels: a clip under one of these reads the example's `jp` text.
+JP_VOICES = {
+    "七海": "ja-JP-NanamiNeural",
+    "圭太": "ja-JP-KeitaNeural",
+}
 
 # rate: an edge-tts speaking rate ("-30%"), or None for the voice's own pace.
 Job = namedtuple("Job", "voice text outfile rate", defaults=(None,))
@@ -75,9 +80,10 @@ def lesson_jobs(path):
         for entry in category:
             for ex in entry.get("examples", []):
                 for label, rel in (ex.get("audio") or {}).items():
-                    voice = XZ_VOICES.get(label)
-                    if voice:  # skip 录音 and anything unrecognized
-                        jobs.append(Job(voice, ex["zh"], base / rel))
+                    if label in JP_VOICES:
+                        jobs.append(Job(JP_VOICES[label], ex["jp"], base / rel))
+                    elif label in XZ_VOICES:  # skip 录音 and anything unrecognized
+                        jobs.append(Job(XZ_VOICES[label], ex["zh"], base / rel))
     return jobs
 
 
@@ -237,6 +243,7 @@ MODULES = {
     "xue-hanzi": lambda: lesson_jobs(ROOT / "xue-hanzi/cards.json"),
     "yu-xiang-rou-si": lambda: lesson_jobs(ROOT / "yu-xiang-rou-si/cards.json"),
     "liang-ge-wen-ti": lambda: lesson_jobs(ROOT / "liang-ge-wen-ti/cards.json"),
+    "bu-man": lambda: lesson_jobs(ROOT / "bu-man/cards.json"),
 }
 
 

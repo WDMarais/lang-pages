@@ -30,3 +30,34 @@
   .beat-arrow { transform: rotate(90deg); width: 100%; text-align: center; }
   .beat { max-width: none; }
 }
+
+/* ── dialogues: a phone chat, then a face-to-face talk ── */
+.dialogues { display: flex; flex-wrap: wrap; gap: 1.6rem; margin-top: 1.2rem; align-items: flex-start; }
+.dlg-col { flex: 1 1 320px; max-width: 460px; }
+.dlg-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0; }
+.dlg-bar .btn-ctrl { position: static; font-size: var(--fs-label); padding: .3rem .7rem; color: var(--navy);
+  background: var(--white); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+.dlg-bar .btn-ctrl:disabled { opacity: .4; cursor: default; }
+.dlg { border-radius: 18px; overflow: hidden; }
+.dlg-chat { border: 8px solid #2B2B2B; background: #F2F1EE; }
+.dlg-chat .dlg-head { height: 2.2rem; background: #FF7A1A; }
+.dlg-talk { border: 1px solid var(--border); background: #F3E7D3; }
+.dlg-scroll { height: 30rem; overflow-y: auto; padding: .8rem; display: flex; flex-direction: column; gap: .7rem; }
+
+.line { display: flex; flex-direction: column; max-width: 85%; }
+.line .who { font-size: var(--fs-label); color: var(--muted); margin: 0 .3rem .15rem; }
+.line .say { position: relative; background: var(--white); border-radius: 12px; padding: .5rem 2.2rem .5rem .75rem;
+  font-size: 1.1rem; line-height: 1.6; box-shadow: 0 1px 0 rgba(0,0,0,.06); }
+.line .say .en { font-size: var(--fs-small); color: var(--muted); line-height: 1.4; margin-top: .2rem; }
+.line-play { position: absolute; right: .35rem; top: .4rem; margin: 0; padding: 0 .35rem; font-size: .8rem; }
+.line-me { align-self: flex-end; align-items: flex-end; }
+.dlg-chat .line-me .say { background: #FFD9B8; }
+.dlg-talk .line-me .say { background: #CFE6E2; }
+.dlg-talk .line-friend .say { background: #F7DFA6; }
+.line-bot .say { background: #E3ECFD; }
+.line-system { align-self: center; text-align: center; font-size: var(--fs-small); color: var(--muted); max-width: 90%; }
+.line-system .en { display: block; }
+.photo { background: #E9E4DA; border-radius: 8px; padding: .4rem; margin-bottom: .3rem; width: 7rem; }
+.photo-mug { width: 100%; height: auto; display: block; }
+.stars { color: #FF7A1A; font-size: 1.5rem; letter-spacing: .15rem; }
+body.hide-en .line .en { display: none; }

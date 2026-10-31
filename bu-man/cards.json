@@ -1,0 +1,305 @@
+{
+  "chat": [
+    {
+      "who": "bot",
+      "examples": [
+        {
+          "zh": "亲，您好！我是智能助手，请问有什么可以帮您？",
+          "jp": "お問い合わせありがとうございます。AIアシスタントです。ご用件をどうぞ。",
+          "en": "Hi dear! I'm the smart assistant. How can I help you?",
+          "audio": {
+            "云扬": "audio/chat-01-cn.mp3",
+            "圭太": "audio/chat-01-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "我买的杯子收到的时候是碎的。",
+          "jp": "届いたマグカップが割れていました。",
+          "en": "The mug I bought arrived broken.",
+          "audio": {
+            "晓晓": "audio/chat-02-cn.mp3",
+            "七海": "audio/chat-02-jp.mp3"
+          }
+        }
+      ],
+      "show": "photo"
+    },
+    {
+      "who": "bot",
+      "examples": [
+        {
+          "zh": "亲，请选择您的问题：一，退货退款；二，换货；三，其他问题。",
+          "jp": "ご用件をお選びください。1、返品・返金。2、交換。3、その他。",
+          "en": "Please choose your issue: 1 return and refund; 2 exchange; 3 something else.",
+          "audio": {
+            "云扬": "audio/chat-03-cn.mp3",
+            "圭太": "audio/chat-03-jp.mp3"
+          }
+        }
+      ],
+      "show": "menu"
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "转人工。",
+          "jp": "オペレーターと話したいです。",
+          "en": "Talk to a person.",
+          "audio": {
+            "晓晓": "audio/chat-04-cn.mp3",
+            "七海": "audio/chat-04-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "bot",
+      "examples": [
+        {
+          "zh": "正在为您转接人工客服，请稍候……",
+          "jp": "オペレーターにおつなぎします。少々お待ちください。",
+          "en": "Transferring you to a human agent, please wait…",
+          "audio": {
+            "云扬": "audio/chat-05-cn.mp3",
+            "圭太": "audio/chat-05-jp.mp3"
+          }
+        }
+      ],
+      "show": "system"
+    },
+    {
+      "who": "agent",
+      "examples": [
+        {
+          "zh": "亲，您好，我是客服小王。非常抱歉给您带来不便！麻烦您发一下照片好吗？",
+          "jp": "お待たせいたしました。担当の佐藤です。ご不便をおかけして申し訳ございません。お手数ですが、写真を送っていただけますか。",
+          "en": "Hello, I'm Xiao Wang from customer service. So sorry for the trouble! Could you send a photo?",
+          "audio": {
+            "晓伊": "audio/chat-06-cn.mp3",
+            "圭太": "audio/chat-06-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "照片刚才已经发过了。",
+          "jp": "写真はさっき送りました。",
+          "en": "I already sent the photo just now.",
+          "audio": {
+            "晓晓": "audio/chat-07-cn.mp3",
+            "七海": "audio/chat-07-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "agent",
+      "examples": [
+        {
+          "zh": "好的，看到了。您是想退款还是换货呢？",
+          "jp": "確認いたしました。返金と交換、どちらをご希望ですか。",
+          "en": "OK, I see it. Would you like a refund or an exchange?",
+          "audio": {
+            "晓伊": "audio/chat-08-cn.mp3",
+            "圭太": "audio/chat-08-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "换一个新的吧。",
+          "jp": "交換でお願いします。",
+          "en": "Send me a new one, please.",
+          "audio": {
+            "晓晓": "audio/chat-09-cn.mp3",
+            "七海": "audio/chat-09-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "agent",
+      "examples": [
+        {
+          "zh": "好的，已经给您申请补发了，工单号是0457，三到五天内发出。还有什么可以帮您的吗？",
+          "jp": "かしこまりました。代わりの品を手配しました。受付番号は0457です。3日から5日以内に発送いたします。ほかにご用件はございますか。",
+          "en": "Done: a replacement is requested, ticket number 0457, shipping within three to five days. Anything else I can help with?",
+          "audio": {
+            "晓伊": "audio/chat-10-cn.mp3",
+            "圭太": "audio/chat-10-jp.mp3"
+          }
+        }
+      ],
+      "show": "ticket"
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "没有了，谢谢。",
+          "jp": "大丈夫です。ありがとうございました。",
+          "en": "No, that's all, thanks.",
+          "audio": {
+            "晓晓": "audio/chat-11-cn.mp3",
+            "七海": "audio/chat-11-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "bot",
+      "examples": [
+        {
+          "zh": "请您对本次服务进行评价。",
+          "jp": "今回の対応を評価してください。",
+          "en": "Please rate this service.",
+          "audio": {
+            "云扬": "audio/chat-12-cn.mp3",
+            "圭太": "audio/chat-12-jp.mp3"
+          }
+        }
+      ],
+      "show": "rate"
+    }
+  ],
+  "vent": [
+    {
+      "who": "friend",
+      "examples": [
+        {
+          "zh": "怎么了？脸色这么难看。",
+          "jp": "どうしたの？顔、こわいよ。",
+          "en": "What's up? You look awful.",
+          "audio": {
+            "云希": "audio/vent-01-cn.mp3",
+            "圭太": "audio/vent-01-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "别提了！我在网上买了个杯子，收到的时候是碎的。",
+          "jp": "聞いてよ！ネットでマグカップ買ったら、割れて届いたの。",
+          "en": "Don't get me started! I bought a mug online and it arrived broken.",
+          "audio": {
+            "晓晓": "audio/vent-02-cn.mp3",
+            "七海": "audio/vent-02-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "friend",
+      "examples": [
+        {
+          "zh": "啊？那你找客服了吗？",
+          "jp": "えー！サポートに連絡した？",
+          "en": "What? Did you contact customer service?",
+          "audio": {
+            "云希": "audio/vent-03-cn.mp3",
+            "圭太": "audio/vent-03-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "找了。先是机器人，问来问去，我只好转人工。",
+          "jp": "したよ。最初はチャットボットで話が進まなくて、オペレーターにつないでもらった。",
+          "en": "I did. First a bot, round and round, so I had to ask for a person.",
+          "audio": {
+            "晓晓": "audio/vent-04-cn.mp3",
+            "七海": "audio/vent-04-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "人工客服又让我发照片，我早就发过了！",
+          "jp": "そしたらまた写真を送ってって。もう送ったのに！",
+          "en": "And the agent asked me for a photo again. I'd already sent it!",
+          "audio": {
+            "晓晓": "audio/vent-05-cn.mp3",
+            "七海": "audio/vent-05-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "friend",
+      "examples": [
+        {
+          "zh": "哈哈，客服都这样。最后怎么样？",
+          "jp": "あるある。で、どうなったの？",
+          "en": "Ha, they're all like that. So how did it end?",
+          "audio": {
+            "云希": "audio/vent-06-cn.mp3",
+            "圭太": "audio/vent-06-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "说给我补发一个，三到五天。还让我给他们好评呢！",
+          "jp": "代わりのを3日から5日で送ってくれるって。しかも評価してくださいだって！",
+          "en": "They'll send another one in three to five days. And they asked me for a good review!",
+          "audio": {
+            "晓晓": "audio/vent-07-cn.mp3",
+            "七海": "audio/vent-07-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "friend",
+      "examples": [
+        {
+          "zh": "那你给了吗？",
+          "jp": "で、評価したの？",
+          "en": "So did you give one?",
+          "audio": {
+            "云希": "audio/vent-08-cn.mp3",
+            "圭太": "audio/vent-08-jp.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "who": "me",
+      "examples": [
+        {
+          "zh": "给了个中评。",
+          "jp": "星三つにしといた。",
+          "en": "I gave it a so-so review (中评).",
+          "audio": {
+            "晓晓": "audio/vent-09-cn.mp3",
+            "七海": "audio/vent-09-jp.mp3"
+          }
+        }
+      ]
+    }
+  ]
+}
