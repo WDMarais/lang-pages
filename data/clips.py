@@ -757,6 +757,12 @@ def face(cx, cy, hair, mood):
     if mood == "cross":
         brows = f"M{cx - 5.2} {cy - 2.8} L{cx - 1.6} {cy - 1.2} M{cx + 5.2} {cy - 2.8} L{cx + 1.6} {cy - 1.2}"
         mouth = f'<ellipse cx="{cx}" cy="{cy + 4.6}" rx="2.4" ry="1.6" fill="#7A2E2E"/>'
+    elif mood == "happy":
+        brows = f"M{cx - 5} {cy - 2.2} Q{cx - 3.3} {cy - 3.6} {cx - 1.6} {cy - 2.2} M{cx + 5} {cy - 2.2} Q{cx + 3.3} {cy - 3.6} {cx + 1.6} {cy - 2.2}"
+        mouth = f'<path d="M{cx - 3} {cy + 3.6} Q{cx} {cy + 7} {cx + 3} {cy + 3.6} Z" fill="#7A2E2E"/>'
+    elif mood == "flat":
+        brows = f"M{cx - 5} {cy - 2.2} H{cx - 1.8} M{cx + 5} {cy - 2.2} H{cx + 1.8}"
+        mouth = f'<path d="M{cx - 2.2} {cy + 4.6} H{cx + 2.2}" stroke="{INK}" stroke-width=".9" stroke-linecap="round"/>'
     else:
         brows = f"M{cx - 5} {cy - 1.4} L{cx - 1.6} {cy - 2.9} M{cx + 5} {cy - 1.4} L{cx + 1.6} {cy - 2.9}"
         mouth = f'<path d="M{cx - 2.2} {cy + 5.2} Q{cx} {cy + 3.8} {cx + 2.2} {cy + 5.2}" fill="none" stroke="{INK}" stroke-width=".9" stroke-linecap="round"/>'
@@ -801,6 +807,111 @@ def shop_vent():
     return svg("#F3E7D3", "\n".join([a, b, table, speech]))
 
 
+# The film in 第六课's 听力二, told in the dialogue: a man and a woman are happy together;
+# one day she leaves without saying why; he keeps looking for her. Around it, the couple
+# who saw it: he thought it was 还可以, she liked it; he'd rather forget; she'd be unhappy.
+HIM, HIM_HAIR = "#4A6FA5", "#2A2320"
+HER, HER_HAIR = "#D9534F", "#5A3A28"
+
+
+def person(cx, mood, she=False, s=1, alpha=1):
+    """A head-and-shoulders figure centred on cx, shoulders at y 82 (before scaling about
+    (cx, 82)). `she` gives long hair and the red top; `alpha` fades the whole figure."""
+    hair, top = (HER_HAIR, HER) if she else (HIM_HAIR, HIM)
+    long_hair = (f'<path d="M{cx - 9.4} 39 Q{cx - 11.5} 54 {cx - 7} 57 H{cx + 7} Q{cx + 11.5} 54 {cx + 9.4} 39 Z" '
+                 f'fill="{hair}"/>') if she else ""
+    return (f'<g transform="translate({cx} 82) scale({s}) translate({-cx} -82)" opacity="{alpha}">'
+            f'{long_hair}<path d="M{cx - 14} 82 Q{cx - 14} 52 {cx} 52 Q{cx + 14} 52 {cx + 14} 82 Z" fill="{top}"/>'
+            f'{face(cx, 41, hair, mood)}</g>')
+
+
+def heart(cx, cy, s=1, fill="#E8577A"):
+    return (f'<path transform="translate({cx} {cy}) scale({s})" '
+            f'd="M0 3.2 C-6.5 -1.5 -3.6 -7.4 0 -4 C3.6 -7.4 6.5 -1.5 0 3.2 Z" fill="{fill}"/>')
+
+
+def suitcase(x, y):
+    return (f'<rect x="{x}" y="{y}" width="11" height="13" rx="1.6" fill="#8C6A2E"/>'
+            f'<path d="M{x + 3.5} {y} V{y - 2.6} H{x + 7.5} V{y}" fill="none" stroke="#5C4520" stroke-width="1.2"/>'
+            f'<path d="M{x} {y + 5} H{x + 11}" stroke="#5C4520" stroke-width=".8"/>')
+
+
+def film_strip(y):
+    """A strip of film across the top of a clip: the marquee for 'at the cinema'."""
+    holes = "".join(f'<rect x="{x}" y="{y + 1.2}" width="3" height="2" rx=".5" fill="#F3E7D3"/>'
+                    f'<rect x="{x}" y="{y + 10.8}" width="3" height="2" rx=".5" fill="#F3E7D3"/>' for x in range(6, 94, 7))
+    frames = "".join(f'<rect x="{x}" y="{y + 4.2}" width="15" height="5.6" rx=".6" fill="#6B6B72"/>' for x in range(7, 90, 17))
+    return f'<rect x="2" y="{y}" width="96" height="14" fill="{INK}"/>{holes}{frames}'
+
+
+def film_together():
+    """在一起很开心: the two of them side by side, hands joined, a heart above."""
+    return svg("#FBE0E0", "\n".join([
+        f'  {heart(50, 18, 1.6)}',
+        f'  {person(31, "happy")}', f'  {person(69, "happy", she=True)}',
+        f'  <path d="M42 70 Q50 64 58 70" fill="none" stroke="{SKIN_D}" stroke-width="5" stroke-linecap="round"/>',
+        f'  <circle cx="50" cy="66.5" r="3.4" fill="{SKIN}"/>']))
+
+
+def film_leave():
+    """离开: she steps out through the doorway, half gone past its frame, suitcase first;
+    he is left asking why."""
+    door = ('  <clipPath id="doorway"><rect x="64" y="14" width="24" height="70"/></clipPath>'
+            '<rect x="64" y="14" width="24" height="70" rx="1.5" fill="#2C3E6B"/>')
+    leaf = '  <path d="M88 14 L97 8 V92 L88 84 Z" fill="#B07A4B"/><circle cx="94" cy="50" r="1.2" fill="#F7DFA6"/>'
+    return svg("#E3ECFD", "\n".join([
+        door,
+        f'  <g clip-path="url(#doorway)">{person(84, "flat", she=True, s=.72)}{suitcase(84, 70)}</g>', leaf,
+        f'  {person(28, "sorry")}',
+        '  <path d="M52 60 h7 M50 66 h9 M52 72 h7" stroke="#9FB2D6" stroke-width="1.6" stroke-linecap="round"/>',
+        '  <circle cx="44" cy="18" r="9" fill="#FFFFFF"/><path d="M37 24 L33 29 L40 26 Z" fill="#FFFFFF"/>',
+        f'  {text("?", "hei", 44, 18, 12, "#C41E3A")}']))
+
+
+def film_look_for():
+    """找: he holds up her photo, asking everyone; his footprints go round and round."""
+    photo = ('  <g transform="rotate(-6 70 36)"><rect x="57" y="22" width="26" height="30" rx="1.5" fill="#FFFFFF" stroke="#B9B2A6" stroke-width=".6"/>'
+             f'<rect x="59.5" y="24.5" width="21" height="21" fill="#E9E4DA"/>'
+             f'<g transform="translate(70 36) scale(.62) translate(-70 -41)">'
+             f'<path d="M60.6 39 Q58.5 54 63 57 H77 Q81.5 54 79.4 39 Z" fill="{HER_HAIR}"/>{face(70, 41, HER_HAIR, "happy")}</g></g>')
+    arm = f'  <path d="M46 64 Q58 60 62 50" fill="none" stroke="{HIM}" stroke-width="5" stroke-linecap="round"/><circle cx="62" cy="49" r="2.8" fill="{SKIN}"/>'
+    steps = "".join(foot(x, y, .45, .35, r) for x, y, r in [(10, 92, -70), (18, 88, -40), (82, 90, 60), (90, 84, 30)])
+    return svg("#E8E4F2", "\n".join([f'  {steps}', f'  {person(34, "sorry")}', arm, photo,
+                                     f'  {text("?", "hei", 88, 14, 11, "#C41E3A")}']))
+
+
+def film_forget():
+    """忘: her face fading in his thought bubble, half rubbed out."""
+    bubble = ('  <circle cx="44" cy="30" r="2" fill="#FFFFFF"/><circle cx="50" cy="24" r="3" fill="#FFFFFF"/>'
+              '<ellipse cx="70" cy="24" rx="22" ry="18" fill="#FFFFFF"/>')
+    ghost = (f'  <g transform="translate(70 24) scale(.62) translate(-70 -45)" opacity=".38">'
+             f'<path d="M60.6 39 Q58.5 54 63 57 H77 Q81.5 54 79.4 39 Z" fill="{HER_HAIR}"/>{face(70, 41, HER_HAIR, "happy")}</g>'
+             '  <path d="M74 12 L86 22" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".9"/>')
+    return svg("#EEF2E6", "\n".join([bubble, ghost, f'  {person(30, "flat")}']))
+
+
+def film_unhappy():
+    """不高兴: arms folded, brows down, a small cloud over her."""
+    arms = ('  <rect x="36" y="60" width="28" height="7.5" rx="3.75" fill="#B8403C"/>'
+            f'<rect x="36" y="66" width="28" height="7.5" rx="3.75" fill="{HER}"/>'
+            f'<circle cx="62" cy="63.6" r="3" fill="{SKIN}"/><circle cx="38" cy="69.8" r="3" fill="{SKIN}"/>')
+    cloud = ('  <g fill="#9AA3AE"><circle cx="66" cy="16" r="6"/><circle cx="74" cy="13" r="7.5"/><circle cx="82" cy="17" r="5.5"/>'
+             '<rect x="62" y="15" width="24" height="7" rx="3.5"/></g>'
+             '<path d="M70 25 l-2 4 h3 l-2 4 M78 25 l-2 4 h3 l-2 4" fill="none" stroke="#E0A63A" stroke-width="1.1" stroke-linejoin="round"/>')
+    return svg("#F7E6C4", "\n".join([cloud, f'  {person(50, "cross", she=True)}', arms]))
+
+
+def film_reaction():
+    """还可以 / 挺喜欢: after the film, he shrugs, so-so; she loved it."""
+    wobble = ('  <path d="M8 58 q2 -3 4 0 q2 3 4 0" fill="none" stroke="#6B6B72" stroke-width="1" stroke-linecap="round"/>'
+              f'<circle cx="12" cy="66" r="3" fill="{SKIN}"/><path d="M18 70 Q12 72 12 68" fill="none" stroke="{HIM}" stroke-width="4" stroke-linecap="round"/>')
+    return svg("#F3E7D3", "\n".join([
+        f'  {film_strip(4)}',
+        f'  {person(30, "flat")}', wobble,
+        f'  {person(70, "happy", she=True)}',
+        f'  {heart(86, 30, .9)}', f'  {heart(90, 42, .6)}', f'  {heart(82, 24, .5, "#F28BA8")}']))
+
+
 NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 NUMERALS = "零一二三四五六七八九十"
 
@@ -838,6 +949,8 @@ CLIPS.update({
 CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, NUMERALS[n], "kai") for n in range(1, 6)})
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
+CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
+              "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
@@ -886,6 +999,16 @@ CAPTIONS = {
     "vent/shop": {"cn": "然后跟朋友吐槽：“那个客服太气人了！”", "jp": "あとで友だちに愚痴る：「あのサポート、ほんとひどくない？」",
                   "en": "afterwards, venting to a friend (吐槽): “that customer service was useless!”"},
 }
+CAPTIONS.update({
+    "together/film": {"cn": "他们在一起很开心", "jp": "二人は一緒にいて幸せだった", "en": "they're happy together"},
+    "leave/film": {"cn": "有一天她离开了，没有告诉他为什么", "jp": "ある日、彼女は理由も言わずに去った",
+                   "en": "one day she leaves, without telling him why"},
+    "look-for/film": {"cn": "他一直在找她", "jp": "彼はずっと彼女を探している", "en": "he keeps looking for her"},
+    "forget/film": {"cn": "我会尽量忘了她", "jp": "できるだけ彼女を忘れるようにする", "en": "I'd do my best to forget her"},
+    "unhappy/film": {"cn": "她一定很不高兴", "jp": "彼女はきっと怒るよ", "en": "she'd certainly be unhappy"},
+    "so-so/film": {"cn": "他觉得还可以，女朋友挺喜欢的", "jp": "彼はまあまあ、彼女はけっこう気に入った",
+                   "en": "he thought it was OK; his girlfriend quite liked it"},
+})
 CAPTIONS.update({f"{NUMBERS[n]}/shelves": count_caption(n) for n in range(1, 6)})
 CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 else NUMERALS[n]}个鸡蛋",
                                           "jp": f"卵が{NUMERALS[n]}個", "en": f"{NUMBERS[n]} egg{'s' * (n > 1)}"}
