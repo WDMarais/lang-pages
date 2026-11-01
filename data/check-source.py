@@ -535,6 +535,49 @@ def check_sourcing_status(rep):
             rep.err(where, "note must be a string")
 
 
+CLAIM_GRADES = ("official", "secondary")
+REFERENT_CATEGORIES = ("org", "place", "hotline", "law", "rule", "event", "person")
+
+
+def check_claims(rep):
+    """data/claims.json (docs/claims.md): each claim is a short true sentence about
+    referents, with the source it was checked against. A claim with no source, or
+    about a referent that doesn't exist, is an authoring error: the point of a claim
+    is that it can be checked."""
+    rpath, cpath = DATA / "referents.json", DATA / "claims.json"
+    refs = json.loads(rpath.read_text(encoding="utf-8")) if rpath.exists() else {}
+    for slug, r in refs.items():
+        if isinstance(r, dict) and "category" in r and r["category"] not in REFERENT_CATEGORIES:
+            rep.err(f"referents.json {slug}", f"category must be one of {list(REFERENT_CATEGORIES)}")
+    if not cpath.exists():
+        return
+    seen = set()
+    for i, c in enumerate(json.loads(cpath.read_text(encoding="utf-8")).get("claims", [])):
+        cid = c.get("id")
+        where = f"claims.json {cid or f'#{i}'}"
+        if not _str(cid):
+            rep.err(where, "needs an id")
+        elif cid in seen:
+            rep.err(where, "duplicate id")
+        seen.add(cid)
+        about = c.get("about")
+        if not isinstance(about, list) or not about:
+            rep.err(where, "`about` must be a non-empty list of referent slugs")
+        else:
+            for slug in about:
+                if slug not in refs:
+                    rep.err(where, f"about names no referent: {slug}")
+        if not _str(c.get("cn")):
+            rep.err(where, "needs a cn sentence")
+        src = c.get("source") or {}
+        if not str(src.get("url", "")).startswith("https://"):
+            rep.err(where, "source.url must be an https URL")
+        if not _str(src.get("quote")):
+            rep.err(where, "source.quote must give the wording checked against")
+        if src.get("grade") not in CLAIM_GRADES:
+            rep.err(where, f"source.grade must be one of {list(CLAIM_GRADES)}")
+
+
 def check_kanjidic(rep, syms):
     """data/kanjidic.json (fetch-kanjidic.py) must cover every character: a char
     with no entry was added since the last fetch, so /jp/ shows it without 音/訓.
@@ -639,6 +682,7 @@ def main():
     check_stroke_counts(rep, syms)
     check_kangxi(rep, syms)
     check_sourcing_status(rep)
+    check_claims(rep)
     check_kanjidic(rep, syms)
 
     for where, msg in rep.warns:

@@ -31,6 +31,39 @@
   .beat { max-width: none; }
 }
 
+/* ── atlas: one card per real institution, hotline, law or person ── */
+.atlas { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; margin-top: 1.2rem; }
+.atlas-card { background: var(--white); border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+  display: flex; flex-direction: column; }
+.atlas-pic { display: block; width: 100%; padding: 0; border: 0; background: #E9E4DA; cursor: pointer; }
+.atlas-pic img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.atlas-credit { display: flex; flex-wrap: wrap; gap: .2rem .6rem; padding: .3rem .8rem; font-size: var(--fs-label);
+  color: var(--muted); border-bottom: 1px solid var(--border); }
+.atlas-credit a { color: var(--muted); }
+.atlas-cap { color: var(--navy); font-size: var(--fs-label-zh); flex-basis: 100%; }
+.atlas-count { margin-left: auto; }
+.atlas-emblem { aspect-ratio: 2 / 1; display: flex; align-items: center; justify-content: center;
+  font-size: clamp(2.6rem, 9vw, 3.6rem); font-weight: 700; color: var(--navy); background: #F3E7D3;
+  border-bottom: 1px solid var(--border); letter-spacing: .05em; }
+.atlas-emblem-hotline { background: #E3ECFD; font-variant-numeric: tabular-nums; }
+.atlas-emblem-law, .atlas-emblem-rule { background: #F7EEDC; color: var(--red); }
+.atlas-emblem-event { background: #FFE3CC; color: var(--red); }
+.atlas-emblem-person { background: #E8E4F2; }
+.atlas-body { padding: .8rem; display: flex; flex-direction: column; gap: .6rem; }
+.atlas-body .chip { flex-wrap: wrap; border-radius: 16px; }
+.atlas-body .chip b { white-space: nowrap; }
+.atlas-body .chip-rd { word-break: break-all; }
+.atlas-cat { font-size: var(--fs-label-zh); color: var(--red); font-weight: 700; }
+.atlas-cat .en { font-size: var(--fs-label); color: var(--muted); font-weight: 400; }
+.claims { list-style: none; display: flex; flex-direction: column; gap: .7rem; margin: 0; padding: 0; }
+.claim { display: flex; gap: .5rem; align-items: flex-start; font-size: 1.1rem; line-height: 1.6; }
+.claim-play { margin: .2rem 0 0; padding: .1rem .45rem; font-size: var(--fs-label); flex: none; }
+.claim-text .en { font-size: var(--fs-small); color: var(--muted); line-height: 1.4; }
+.grade { display: inline-block; margin-top: .15rem; font-size: var(--fs-label); padding: 0 .5rem; border-radius: 999px;
+  text-decoration: none; border: 1px solid var(--border); color: var(--muted); }
+.grade-official { color: var(--navy); border-color: var(--navy); }
+body.hide-en .claim-text .en { display: none; }
+
 /* ── dialogues: a phone chat, then a face-to-face talk ── */
 .dialogues { display: flex; flex-wrap: wrap; gap: 1.6rem; margin-top: 1.2rem; align-items: flex-start; }
 .dlg-col { flex: 1 1 320px; max-width: 460px; }

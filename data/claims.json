@@ -1,0 +1,247 @@
+{
+  "_doc": "Claims: short, true, checkable sentences about real things (docs/claims.md). `about` names referents in referents.json; `source.grade` is official (read in an official text) or secondary (agreed across reputable secondary sources). Sentences are voiced into the sent bank by gen-audio.",
+  "claims": [
+    {
+      "id": "samr-in-beijing",
+      "about": [
+        "samr"
+      ],
+      "cn": "国家市场监督管理总局在北京。",
+      "en": "The State Administration for Market Regulation is in Beijing.",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/State_Administration_for_Market_Regulation",
+        "quote": "8 East Sanlihe Rd, Xicheng District, Beijing",
+        "grade": "secondary"
+      }
+    },
+    {
+      "id": "samr-founded-2018",
+      "about": [
+        "samr"
+      ],
+      "cn": "市场监管总局是二〇一八年成立的。",
+      "en": "SAMR was set up in 2018.",
+      "source": {
+        "url": "https://www.xinhuanet.com/politics/2018lh/2018-03/13/c_137035541.htm",
+        "quote": "组建国家市场监督管理总局，作为国务院直属机构。",
+        "grade": "secondary"
+      }
+    },
+    {
+      "id": "samr-runs-12315",
+      "about": [
+        "samr",
+        "hotline-12315"
+      ],
+      "cn": "12315是市场监管部门的投诉电话。",
+      "en": "12315 is the market regulator's complaint line.",
+      "source": {
+        "url": "https://zh.wikisource.org/wiki/国务院办公厅关于进一步优化地方政务服务便民热线的指导意见",
+        "quote": "12315市场监管投诉举报热线",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "12315-inside-12345",
+      "about": [
+        "hotline-12315",
+        "hotline-12345"
+      ],
+      "cn": "12315还在，可是现在由12345热线统一管理。",
+      "en": "12315 still exists, but its calls are now managed by the 12345 hotline.",
+      "source": {
+        "url": "https://zh.wikisource.org/wiki/国务院办公厅关于进一步优化地方政务服务便民热线的指导意见",
+        "quote": "话务量大、社会知晓度高的政务服务便民热线，保留号码，将话务座席并入12345热线统一管理。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "12345-one-number",
+      "about": [
+        "hotline-12345"
+      ],
+      "cn": "12345是政府的便民热线，二十四小时有人接。",
+      "en": "12345 is the government service hotline, answered by a person around the clock.",
+      "source": {
+        "url": "https://zh.wikisource.org/wiki/国务院办公厅关于进一步优化地方政务服务便民热线的指导意见",
+        "quote": "语音呼叫号码为“12345”，提供“7×24小时”全天候人工服务。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "return-seven-days",
+      "about": [
+        "return-no-reason",
+        "consumer-law"
+      ],
+      "cn": "网上买的东西，七天以内可以无理由退货。",
+      "en": "Goods bought online can be returned within seven days, no reason needed.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "经营者采用网络、电视、电话、邮购等方式销售商品，消费者有权自收到商品之日起七日内退货，且无需说明理由",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "return-not-made-to-order",
+      "about": [
+        "return-no-reason",
+        "consumer-law"
+      ],
+      "cn": "定做的东西不能无理由退货。",
+      "en": "Made-to-order goods can't be returned without a reason.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "但下列商品除外：（一）消费者定作的；（二）鲜活易腐的；",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "return-not-perishable",
+      "about": [
+        "return-no-reason",
+        "consumer-law"
+      ],
+      "cn": "容易坏的新鲜东西也不能无理由退货。",
+      "en": "Fresh goods that spoil easily can't be returned without a reason either.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "（二）鲜活易腐的；",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "return-buyer-pays-postage",
+      "about": [
+        "return-no-reason",
+        "consumer-law"
+      ],
+      "cn": "无理由退货，运费一般是买家付。",
+      "en": "For a no-reason return, the buyer usually pays the postage.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "退回商品的运费由消费者承担；经营者和消费者另有约定的，按照约定。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "faulty-seller-pays-postage",
+      "about": [
+        "consumer-law"
+      ],
+      "cn": "东西有质量问题，退货的运费由商家付。",
+      "en": "If the goods are faulty, the seller pays the return postage.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "依照前款规定进行退货、更换、修理的，经营者应当承担运输等必要费用。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "non-returnable-must-be-marked",
+      "about": [
+        "consumer-law-regs",
+        "return-no-reason"
+      ],
+      "cn": "不能退的东西，商家要写清楚，不能替买家先勾上。",
+      "en": "If an item can't be returned, the seller must say so clearly, and can't pre-tick that box for the buyer.",
+      "source": {
+        "url": "https://app.www.gov.cn/govdata/gov/202403/19/513111/article.html",
+        "quote": "不得将不适用无理由退货作为消费者默认同意的选项",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "five-routes",
+      "about": [
+        "consumer-law",
+        "cca"
+      ],
+      "cn": "有问题，可以先和商家协商，也可以找消费者协会，向政府投诉，或者去法院。",
+      "en": "With a dispute you can negotiate with the seller, go to the consumers' association, complain to the government, or go to court.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "（一）与经营者协商和解；（二）请求消费者协会或者依法成立的其他调解组织调解；（三）向有关行政部门投诉；（四）根据与经营者达成的仲裁协议提请仲裁机构仲裁；（五）向人民法院提起诉讼。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "fraud-three-times",
+      "about": [
+        "consumer-law"
+      ],
+      "cn": "商家骗人，要多赔三倍，最少五百块。",
+      "en": "A seller who cheats pays three times the price on top, at least 500 yuan.",
+      "source": {
+        "url": "https://amr.sz.gov.cn/xxgk/zcwj/scjgfg/content/post_12816850.html",
+        "quote": "增加赔偿的金额为消费者购买商品的价款或者接受服务的费用的三倍；增加赔偿的金额不足五百元的，为五百元。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "food-ten-times",
+      "about": [
+        "food-safety-law"
+      ],
+      "cn": "食品不安全，可以要价钱十倍的赔偿，最少一千块。",
+      "en": "For unsafe food you can claim ten times the price, at least 1000 yuan.",
+      "source": {
+        "url": "https://sft.hubei.gov.cn/sfxz/ztzl/pfyfzlzdgz/yasf/202312/t20231204_4986232.shtml",
+        "quote": "还可以向生产者或者经营者要求支付价款十倍或者损失三倍的赔偿金；增加赔偿的金额不足一千元的，为一千元。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "cockroach-79",
+      "about": [
+        "food-safety-law"
+      ],
+      "cn": "一份七十九块的套餐里有蟑螂，饭店退了钱，还赔了一千块。",
+      "en": "A 79-yuan set meal had a cockroach in it; the restaurant refunded it and paid 1000 yuan on top.",
+      "source": {
+        "url": "https://sft.hubei.gov.cn/sfxz/ztzl/pfyfzlzdgz/yasf/202312/t20231204_4986232.shtml",
+        "quote": "李女士此次消费79元，价款十倍不足1000元，赔偿金额为1000元，故餐厅应向李女士退还79元餐费并支付赔偿金1000元。",
+        "grade": "official"
+      }
+    },
+    {
+      "id": "cca-founded-1984",
+      "about": [
+        "cca"
+      ],
+      "cn": "中国消费者协会是一九八四年成立的。",
+      "en": "The China Consumers Association was founded in 1984.",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/China_Consumers_Association",
+        "quote": "founded in December 1984",
+        "grade": "secondary"
+      }
+    },
+    {
+      "id": "gala-since-1991",
+      "about": [
+        "gala-315"
+      ],
+      "cn": "中央电视台从一九九一年开始办3·15晚会。",
+      "en": "CCTV has held the 3·15 gala since 1991.",
+      "source": {
+        "url": "https://finance.ifeng.com/a/20180316/16031344_0.shtml",
+        "quote": "1991年3月15日，中央电视台经济部推出了现场直播的“3·15国际消费者权益日消费者之友专题晚会”",
+        "grade": "secondary"
+      }
+    },
+    {
+      "id": "wang-hai-earphones",
+      "about": [
+        "wang-hai"
+      ],
+      "cn": "一九九五年，王海在北京买了假的索尼耳机，然后要求赔偿。",
+      "en": "In 1995 Wang Hai bought fake Sony earphones in Beijing and then claimed compensation.",
+      "source": {
+        "url": "https://www.huxiu.com/article/414849.html",
+        "quote": "1995年3月25日，王海在北京隆福大厦购买了一两幅售价85元的假索尼耳机，通过索赔退一赔一，获得170元的赔偿。",
+        "grade": "secondary"
+      }
+    }
+  ]
+}
