@@ -28,6 +28,8 @@ integration surfaces (dialogues, reading paragraphs), not here.
 - `id`: stable kebab-case, never renamed.
 - `about`: referent slugs in `data/referents.json`.
 - `cn`: the sentence. `en`: a gloss for the English toggle only.
+- `say` (optional): what the voice reads, when TTS would misread `cn` (3·15 is read
+  三一五, not 三 十五). The audio key comes from `say` when it is present.
 - `source.grade`:
   - `official`: read in an official text, such as a law reproduced on a government site.
   - `secondary`: agreed across reputable secondary sources (news, Wikipedia).

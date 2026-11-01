@@ -503,7 +503,7 @@ def build():
     for c in (read_json(cpath).get("claims", []) if cpath.exists() else []):
         cid = f"c:{c['id']}"
         nodes[cid] = {"id": cid, "kind": "claim", "cn": c["cn"], "en": c.get("en", ""),
-                      "source": c["source"], "audioKey": sentence_key("cn", c["cn"])}
+                      "source": c["source"], "audioKey": sentence_key("cn", c.get("say") or c["cn"])}
         for slug in c["about"]:
             rid = f"r:{slug}"
             entry = refs.get(slug, {})

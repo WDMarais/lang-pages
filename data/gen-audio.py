@@ -209,11 +209,13 @@ def sent_bank_jobs():
                 continue
             text.setdefault(sentence_key(lang, ex["text"]), (lang, ex["text"]))
     # Claims (data/claims.json, docs/claims.md): each CN sentence goes in the same bank,
-    # so a page plays /audio/sent/<sentence_key("cn", claim.cn)>.mp3.
+    # voiced from `say` when the written form would be misread (3·15 → 三一五), so a page
+    # plays /audio/sent/<sentence_key("cn", claim.say or claim.cn)>.mp3.
     p = DATA / "claims.json"
     for c in (read_json(p).get("claims", []) if p.exists() else []):
-        if c.get("cn"):
-            text.setdefault(sentence_key("cn", c["cn"]), ("cn", c["cn"]))
+        said = c.get("say") or c.get("cn")
+        if said:
+            text.setdefault(sentence_key("cn", said), ("cn", said))
     return [Job(voices[lang], t, AUDIO / "sent" / f"{k}.mp3")
             for k, (lang, t) in sorted(text.items())]
 
