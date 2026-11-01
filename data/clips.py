@@ -912,6 +912,136 @@ def film_reaction():
         f'  {heart(86, 30, .9)}', f'  {heart(90, 42, .6)}', f'  {heart(82, 24, .5, "#F28BA8")}']))
 
 
+# 第七课 在餐厅: one fish carries half the lesson's words. Picked live from the tank,
+# weighed by the 斤, cut into 头 / 中间 / 尾 in 段, and eaten 清蒸, as 鱼片 and as 汤
+# (一鱼三吃, one fish three ways). The fish faces left; x 30 and 66 are the cuts.
+FISH, FISH_D, BELLY = "#7E9DA8", "#55717B", "#DCE6E2"
+FISH_PARTS = {"head": (0, 30), "middle": (30, 66), "tail": (66, 100)}
+FISH_OUTLINE = "M8 52 Q12 38 28 34 Q48 29 66 38 Q74 43 79 50 Q74 57 66 62 Q48 71 28 66 Q12 62 8 52 Z"
+
+
+def fish_body():
+    scales = "".join(f'<path d="M{x} {y} q3 3 0 6" fill="none" stroke="{FISH_D}" stroke-width=".7" opacity=".55"/>'
+                     for x in range(36, 64, 7) for y in (41, 49))
+    return (f'<path d="M77 50 L95 34 Q90 50 95 66 Z" fill="{FISH_D}"/>'
+            f'<path d="M36 34 Q48 20 62 36 Z" fill="{FISH_D}"/><path d="M40 65 Q46 76 54 65 Z" fill="{FISH_D}"/>'
+            f'<path d="{FISH_OUTLINE}" fill="{FISH}" stroke="{FISH_D}" stroke-width=".8"/>'
+            f'<path d="M10 55 Q14 63 28 66 Q48 71 66 62 Q72 58 76 53 Q60 60 44 60 Q24 60 10 55 Z" fill="{BELLY}"/>'
+            f'{scales}<path d="M27 38 Q32 50 27 63" fill="none" stroke="{FISH_D}" stroke-width="1.2"/>'
+            f'<circle cx="18" cy="47" r="2.8" fill="#FFFFFF"/><circle cx="17.6" cy="47" r="1.5" fill="{INK}"/>'
+            f'<path d="M8.6 53 q3 1 5 0" fill="none" stroke="{FISH_D}" stroke-width=".8"/>')
+
+
+def fish_at(x, y, s, flip=False):
+    """The fish scaled by s with its centre (50, 50) moved to (x, y); flip turns it to face right."""
+    return f'<g transform="translate({x} {y}) scale({-s if flip else s} {s}) translate(-50 -50)">{fish_body()}</g>'
+
+
+def fish_cut(focus=None, gap=0):
+    """The fish in its three parts: `focus` lights one and dims the rest; `gap` pulls the
+    段 apart, otherwise the cuts show as dashed lines."""
+    clips = "".join(f'<clipPath id="fp-{n}"><rect x="{x0}" y="0" width="{x1 - x0}" height="100"/></clipPath>'
+                    for n, (x0, x1) in FISH_PARTS.items())
+    out = [DIM, f"  <defs>{clips}</defs>"]
+    for i, n in enumerate(FISH_PARTS):
+        dim = ' filter="url(#dim)"' if focus and n != focus else ""
+        out.append(f'  <g transform="translate({(i - 1) * gap} 0)"><g clip-path="url(#fp-{n})"{dim}>{fish_body()}</g></g>')
+    if not gap:
+        out.append('  <path d="M30 22 V78 M66 22 V78" stroke="#C41E3A" stroke-width="1.2" stroke-dasharray="3 2"/>')
+    return "\n".join(out)
+
+
+BOARD = '  <rect x="4" y="26" width="92" height="50" rx="8" fill="#D9B27C"/><rect x="4" y="70" width="92" height="6" rx="3" fill="#B98F58"/>'
+
+
+def fish_tank():
+    water = ('  <rect x="10" y="16" width="80" height="68" rx="3" fill="#A8D8EA" stroke="#5E8FA3" stroke-width="2"/>'
+             '<rect x="12" y="74" width="76" height="8" fill="#C9B18A"/><path d="M12 24 H88" stroke="#7FC0D9" stroke-width="1"/>')
+    weeds = '<path d="M20 74 q-4 -8 0 -16 q4 -8 0 -14 M80 74 q4 -10 0 -18" fill="none" stroke="#5E9A3E" stroke-width="2.2"/>'
+    bubbles = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="#FFFFFF" stroke-width=".8"/>'
+                      for x, y, r in [(30, 34, 1.6), (33, 28, 1.2), (31, 23, .9), (70, 60, 1.4), (72, 54, 1)])
+    return svg("#EAF2F4", "\n".join([water, f"  {weeds}", f"  {fish_at(44, 42, .42)}", f"  {fish_at(60, 62, .36, flip=True)}",
+                                     f"  {bubbles}", '  <rect x="6" y="84" width="88" height="6" rx="2" fill="#6B6B72"/>']))
+
+
+def fish_scale():
+    """On the scale: 2 斤, a kilo. Fish are priced by the 斤."""
+    scale = ('  <path d="M18 70 L82 70 L88 88 H12 Z" fill="#E6E2DA" stroke="#9C968C" stroke-width="1"/>'
+             '<rect x="14" y="62" width="72" height="8" rx="2" fill="#B9B2A6"/>'
+             '<rect x="34" y="74" width="32" height="11" rx="1.5" fill="#2B3A2E"/>')
+    return svg("#F3E7D3", "\n".join([scale, f"  {fish_at(50, 48, .78)}", text("2斤", "hei", 50, 79.5, 7.5, "#8EF0A0")]))
+
+
+def fish_part(name):
+    return svg("#E6F0EE", BOARD + "\n" + fish_cut(focus=name))
+
+
+def plate(cx, cy, rx, ry):
+    return (f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/>'
+            f'<ellipse cx="{cx}" cy="{cy}" rx="{rx - 5}" ry="{ry - 4}" fill="none" stroke="#5E8FC4" stroke-width="1"/>')
+
+
+def steam(xs, y):
+    return "".join(f'<path d="M{x} {y} q-3 -4 0 -8 q3 -4 0 -8" fill="none" stroke="#B9B2A6" stroke-width="1.4" '
+                   f'stroke-linecap="round" opacity=".8"/>' for x in xs)
+
+
+def steamed_fish_body():
+    shreds = "".join(f'<path d="M{x} {y} l7 -2" stroke="{c}" stroke-width="1.3" stroke-linecap="round"/>'
+                     for x, y, c in [(30, 44, "#5E9A3E"), (40, 42, "#E0C040"), (48, 45, "#5E9A3E"), (56, 43, "#5E9A3E"),
+                                     (44, 48, "#E0C040"), (62, 46, "#5E9A3E"), (34, 49, "#5E9A3E")])
+    return "\n".join([f"  {plate(50, 60, 44, 22)}", '  <ellipse cx="50" cy="62" rx="34" ry="12" fill="#7A4A2A" opacity=".55"/>',
+                      f"  {fish_at(50, 56, .7)}", f"  {shreds}", f"  {steam([36, 50, 64], 32)}"])
+
+
+def sliced_fish_body():
+    slices = "".join(f'<g transform="rotate({r} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="9" ry="4.2" fill="#F4ECE4" '
+                     f'stroke="#E2B8A8" stroke-width="1"/></g>'
+                     for x, y, r in [(26, 58, -20), (36, 54, -12), (46, 52, -4), (56, 52, 4), (66, 54, 12)])
+    cleaver = ('<path d="M60 22 H90 V38 Q76 42 60 38 Z" fill="#C9CED3" stroke="#8C949C" stroke-width="1"/>'
+               '<rect x="86" y="25" width="10" height="5" rx="2" fill="#6B4423" transform="rotate(0)"/>'
+               '<circle cx="66" cy="27" r="1.6" fill="#8C949C"/>')
+    return "\n".join([BOARD, f"  {slices}", f"  {cleaver}"])
+
+
+def chunk(x0, x1, cx, cy, s, rot, cid):
+    """A 段 of the fish between x0 and x1, lying flat: grey skin, and a pale cut face at
+    each cut end. The cut face is what says "a piece of fish", not a pink slab."""
+    faces = "".join(f'<rect x="{x - 1.4}" y="30" width="2.8" height="40" fill="#F3E9DF"/>' for x in (x0, x1) if 0 < x < 100)
+    return (f'<defs><clipPath id="{cid}"><rect x="{x0}" y="0" width="{x1 - x0}" height="100"/></clipPath>'
+            f'<clipPath id="{cid}-b"><path d="{FISH_OUTLINE}"/></clipPath></defs>'
+            f'<g transform="translate({cx} {cy}) rotate({rot}) scale({s}) translate({-(x0 + x1) / 2} -50)">'
+            f'<g clip-path="url(#{cid})">{fish_body()}<g clip-path="url(#{cid}-b)">{faces}</g></g></g>')
+
+
+def fish_soup_body():
+    """Seen from above, the usual view of a soup: the head and two 段 lying in milky broth,
+    tofu cubes, scallion rings, a china spoon on the rim."""
+    bowl = ('<circle cx="50" cy="52" r="41" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/>'
+            '<circle cx="50" cy="52" r="37" fill="none" stroke="#5E8FC4" stroke-width="1"/>'
+            '<circle cx="50" cy="52" r="33" fill="#EDD49A"/>')
+    pieces = (chunk(0, 30, 36, 44, .9, -12, "soup-a") + chunk(30, 48, 66, 44, .8, 24, "soup-b")
+              + chunk(48, 66, 54, 68, .8, -10, "soup-c"))
+    broth = '<circle cx="50" cy="52" r="33" fill="#F2DCA8" opacity=".4"/>'  # the pieces sit half under the surface
+    tofu = "".join(f'<rect x="{x}" y="{y}" width="7" height="7" rx="1" fill="#FBF6E8" stroke="#D8CFB8" stroke-width=".6"/>'
+                   for x, y in [(26, 60), (36, 70), (70, 60)])
+    rings = "".join(f'<circle cx="{x}" cy="{y}" r="1.7" fill="none" stroke="#5E9A3E" stroke-width="1.1"/>'
+                    for x, y in [(30, 32), (48, 30), (74, 38), (46, 56), (62, 76), (24, 50)])
+    spoon = ('<g transform="rotate(-35 84 80)"><ellipse cx="78" cy="80" rx="7" ry="5" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/>'
+             '<path d="M84 79 L97 77 Q98 80 97 82 L84 81 Z" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/></g>')
+    return "\n".join([f"  {bowl}", f"  {pieces}", f"  {broth}", f"  {tofu}{rings}", f"  {spoon}", f"  {steam([40, 54, 68], 20)}"])
+
+
+def one_fish_three_ways():
+    """The three 段 above, each one's dish below: head → soup, middle → slices, tail → steamed."""
+    top = f'  <g transform="translate(5 -14) scale(.9)">{fish_cut(gap=5)}</g>'
+    dishes = [(2, fish_soup_body()), (35, sliced_fish_body()), (68, steamed_fish_body())]
+    below = "\n".join(f'  <g transform="translate({x} 62) scale(.3)">{d}</g>' for x, d in dishes)
+    arrows = "".join(f'<path d="M{x} 50 V60 m-2.5 -3 l2.5 3 2.5 -3" fill="none" stroke="{GRID}" stroke-width="1.4" '
+                     f'stroke-linecap="round" stroke-linejoin="round"/>' for x in (17, 50, 83))
+    return svg("#F3E7D3", "\n".join([top, f"  {arrows}", below]))
+
+
 NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 NUMERALS = "零一二三四五六七八九十"
 
@@ -951,6 +1081,11 @@ CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in ran
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
+CLIPS.update({"live-fish/tank": fish_tank(), "jin-weight/fish": fish_scale(),
+              "fish-head/board": fish_part("head"), "fish-middle/board": fish_part("middle"),
+              "fish-tail/board": fish_part("tail"), "fish-pieces/board": svg("#E6F0EE", BOARD + '\n  <g transform="translate(5 5) scale(.9)">' + fish_cut(gap=5) + "</g>"),
+              "steamed-fish/plate": svg("#F7EFE2", steamed_fish_body()), "sliced-fish/board": svg("#E6F0EE", sliced_fish_body()),
+              "fish-soup/bowl": svg("#E9CDBF", fish_soup_body()), "one-fish-three-ways": one_fish_three_ways()})
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
@@ -1008,6 +1143,24 @@ CAPTIONS.update({
     "unhappy/film": {"cn": "她一定很不高兴", "jp": "彼女はきっと怒るよ", "en": "she'd certainly be unhappy"},
     "so-so/film": {"cn": "他觉得还可以，女朋友挺喜欢的", "jp": "彼はまあまあ、彼女はけっこう気に入った",
                    "en": "he thought it was OK; his girlfriend quite liked it"},
+})
+CAPTIONS.update({
+    "live-fish/tank": {"cn": "餐厅的鱼缸：客人可以自己挑一条活鱼", "jp": "店の生け簀：客が自分で魚を選ぶ",
+                       "en": "the restaurant's fish tank: you pick your own live fish"},
+    "jin-weight/fish": {"cn": "这条鱼两斤，就是一公斤。鱼按斤卖", "jp": "この魚は二斤、つまり一キロ。魚は斤で売る",
+                        "en": "this fish weighs 2 jin, which is 1 kg; fish are sold by the jin"},
+    "fish-head/board": {"cn": "鱼头", "jp": "魚の頭", "en": "the head (头) of the fish"},
+    "fish-middle/board": {"cn": "鱼的中间", "jp": "魚の真ん中", "en": "the middle (中间) of the fish"},
+    "fish-tail/board": {"cn": "鱼尾", "jp": "魚の尾", "en": "the tail (尾) of the fish"},
+    "fish-pieces/board": {"cn": "一条鱼切成三段", "jp": "魚を三つにぶつ切り", "en": "one fish cut into three pieces (段)"},
+    "steamed-fish/plate": {"cn": "清蒸鱼：上面放葱丝和姜丝", "jp": "清蒸魚：ネギと生姜を載せて蒸す",
+                           "en": "steamed fish (清蒸), topped with shredded scallion and ginger"},
+    "sliced-fish/board": {"cn": "把鱼肉切成薄薄的鱼片", "jp": "魚の身を薄く切る（魚片）", "en": "the flesh cut into thin slices (鱼片)"},
+    "fish-soup/bowl": {"cn": "鱼头豆腐汤：鱼头、鱼块和豆腐", "jp": "魚の頭と豆腐のスープ：頭と切り身と豆腐",
+                       "en": "fish-head and tofu soup: the head, chunks of fish and tofu"},
+    "one-fish-three-ways": {"cn": "一鱼三吃：比如鱼头做汤，中间切片，鱼尾清蒸",
+                            "jp": "一魚三食：たとえば頭はスープ、真ん中は切り身、尾は蒸し物に",
+                            "en": "one fish, three dishes (一鱼三吃): say, the head in soup, the middle sliced, the tail steamed"},
 })
 CAPTIONS.update({f"{NUMBERS[n]}/shelves": count_caption(n) for n in range(1, 6)})
 CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 else NUMERALS[n]}个鸡蛋",
