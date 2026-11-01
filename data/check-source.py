@@ -569,6 +569,8 @@ def check_claims(rep):
                     rep.err(where, f"about names no referent: {slug}")
         if not _str(c.get("cn")):
             rep.err(where, "needs a cn sentence")
+        if "say" in c and not _str(c["say"]):
+            rep.err(where, "`say` (what the voice reads) must be a non-empty string")
         src = c.get("source") or {}
         if not str(src.get("url", "")).startswith("https://"):
             rep.err(where, "source.url must be an https URL")
