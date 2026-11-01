@@ -981,8 +981,8 @@ def plate(cx, cy, rx, ry):
             f'<ellipse cx="{cx}" cy="{cy}" rx="{rx - 5}" ry="{ry - 4}" fill="none" stroke="#5E8FC4" stroke-width="1"/>')
 
 
-def steam(xs, y):
-    return "".join(f'<path d="M{x} {y} q-3 -4 0 -8 q3 -4 0 -8" fill="none" stroke="#B9B2A6" stroke-width="1.4" '
+def steam(xs, y, colour="#B9B2A6"):
+    return "".join(f'<path d="M{x} {y} q-3 -4 0 -8 q3 -4 0 -8" fill="none" stroke="{colour}" stroke-width="1.4" '
                    f'stroke-linecap="round" opacity=".8"/>' for x in xs)
 
 
@@ -1014,6 +1014,15 @@ def chunk(x0, x1, cx, cy, s, rot, cid):
             f'<g clip-path="url(#{cid})">{fish_body()}<g clip-path="url(#{cid}-b)">{faces}</g></g></g>')
 
 
+# A wooden tabletop under a dish: the tile's colour plus wavy grain, kept inside the
+# tile's rounded corners.
+WOOD, WOOD_GRAIN = "#B98A5E", "#9A6B42"
+GRAIN = ('  <defs><clipPath id="tile"><rect width="100" height="100" rx="12"/></clipPath></defs>'
+         f'<g clip-path="url(#tile)" fill="none" stroke="{WOOD_GRAIN}" stroke-width=".9" opacity=".6">'
+         + "".join(f'<path d="M-2 {y} q14 {d} 28 0 t28 0 t28 0 t28 0"/>' for y, d in
+                   [(8, 2), (19, -1.5), (31, 2.5), (44, -2), (57, 1.5), (68, -2.5), (81, 2), (93, -1.5)]) + '</g>')
+
+
 def fish_soup_body():
     """Seen from above, the usual view of a soup: the head and two 段 lying in milky broth,
     tofu cubes, scallion rings, a china spoon on the rim."""
@@ -1029,7 +1038,7 @@ def fish_soup_body():
                     for x, y in [(30, 32), (48, 30), (74, 38), (46, 56), (62, 76), (24, 50)])
     spoon = ('<g transform="rotate(-35 84 80)"><ellipse cx="78" cy="80" rx="7" ry="5" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/>'
              '<path d="M84 79 L97 77 Q98 80 97 82 L84 81 Z" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/></g>')
-    return "\n".join([f"  {bowl}", f"  {pieces}", f"  {broth}", f"  {tofu}{rings}", f"  {spoon}", f"  {steam([40, 54, 68], 20)}"])
+    return "\n".join([f"  {bowl}", f"  {pieces}", f"  {broth}", f"  {tofu}{rings}", f"  {spoon}", f"  {steam([40, 54, 68], 20, '#F4EEE4')}"])
 
 
 def one_fish_three_ways():
@@ -1085,7 +1094,7 @@ CLIPS.update({"live-fish/tank": fish_tank(), "jin-weight/fish": fish_scale(),
               "fish-head/board": fish_part("head"), "fish-middle/board": fish_part("middle"),
               "fish-tail/board": fish_part("tail"), "fish-pieces/board": svg("#E6F0EE", BOARD + '\n  <g transform="translate(5 5) scale(.9)">' + fish_cut(gap=5) + "</g>"),
               "steamed-fish/plate": svg("#F7EFE2", steamed_fish_body()), "sliced-fish/board": svg("#E6F0EE", sliced_fish_body()),
-              "fish-soup/bowl": svg("#E9CDBF", fish_soup_body()), "one-fish-three-ways": one_fish_three_ways()})
+              "fish-soup/bowl": svg(WOOD, GRAIN + "\n" + fish_soup_body()), "one-fish-three-ways": one_fish_three_ways()})
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
