@@ -1051,6 +1051,127 @@ def one_fish_three_ways():
     return svg("#F3E7D3", "\n".join([top, f"  {arrows}", below]))
 
 
+# 第七课's room: the smoking and non-smoking halves behind a glass screen, the menu
+# with its 招牌菜, the waiter's 推荐, and a booking (预定) for 7 pm, four people.
+def cigarette(x, y, smoke=True):
+    wisp = (f'<path d="M{x + 7} {y - 1} q-3 -4 0 -8 q3 -4 0 -8 q-3 -4 0 -7" fill="none" stroke="#9AA3AE" '
+            f'stroke-width="1.2" stroke-linecap="round" opacity=".8"/>') if smoke else ""
+    return (f'<rect x="{x}" y="{y - 1}" width="7" height="2" fill="#FFFFFF" stroke="#B9B2A6" stroke-width=".3"/>'
+            f'<rect x="{x}" y="{y - 1}" width="2.2" height="2" fill="#D9A55B"/><rect x="{x + 6.4}" y="{y - 1}" width="1" height="2" fill="#E8603C"/>{wisp}')
+
+
+def smoking_sign(cx, cy, allowed):
+    """The pictogram: a cigarette in a green square, or crossed out in a red ring."""
+    if allowed:
+        return (f'<rect x="{cx - 8}" y="{cy - 8}" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#3E8E4E" stroke-width="1.6"/>'
+                f'{cigarette(cx - 5, cy + 2, smoke=False)}<path d="M{cx + 3} {cy} q-2 -2 0 -4 q2 -2 0 -4" fill="none" stroke="#3E8E4E" stroke-width="1"/>')
+    return (f'<circle cx="{cx}" cy="{cy}" r="8" fill="#FFFFFF" stroke="#C41E3A" stroke-width="1.8"/>'
+            f'{cigarette(cx - 4, cy, smoke=False)}<path d="M{cx - 5.6} {cy - 5.6} L{cx + 5.6} {cy + 5.6}" stroke="#C41E3A" stroke-width="1.8"/>')
+
+
+def diner_table(x0, x1):
+    return (f'<rect x="{x0}" y="66" width="{x1 - x0}" height="4" rx="1" fill="#8C5A3A"/>'
+            f'<rect x="{x0 + 3}" y="70" width="2.5" height="14" fill="#6E4329"/><rect x="{x1 - 5.5}" y="70" width="2.5" height="14" fill="#6E4329"/>')
+
+
+def seat(cx):
+    """A stool with a cushion, under a seated diner: it hides the torso's bottom edge."""
+    return (f'<rect x="{cx - 4}" y="75" width="1.8" height="9" fill="#6E4329"/><rect x="{cx + 2.2}" y="75" width="1.8" height="9" fill="#6E4329"/>'
+            f'<rect x="{cx - 9}" y="72.5" width="18" height="3.4" rx="1.6" fill="#B5473A"/>')
+
+
+def smoking_room(focus):
+    """The two halves of the room; `focus` ("smoking" or "non-smoking") is in colour."""
+    smoke = (f'<g transform="translate(0 -8)">{person(25, "flat", s=.55)}</g>{seat(25)}'
+             f'<circle cx="34" cy="55" r="2" fill="{SKIN}"/>{cigarette(35, 54)}'
+             f'{diner_table(6, 44)}<ellipse cx="14" cy="65" rx="4" ry="1.4" fill="#6B6B72"/>{smoking_sign(25, 24, True)}')
+    non = (f'<g transform="translate(0 -8)">{person(76, "happy", she=True, s=.55)}</g>{seat(76)}'
+           f'{diner_table(56, 94)}<path d="M80 65 h10 q-1 -4 -5 -4 q-4 0 -5 4 Z" fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".6"/>'
+           f'<path d="M64 64 l8 -5 M65 65 l8 -5" stroke="#8C5A3A" stroke-width=".8"/>{smoking_sign(75, 24, False)}')
+    out = [DIM, '  <rect x="0" y="84" width="100" height="16" fill="#C9A77C"/>']
+    for name, g in (("smoking", smoke), ("non-smoking", non)):
+        out.append(f"  <g{'' if name == focus else ' filter=\"url(#dim)\"'}>{g}</g>")
+    out.append('  <rect x="48" y="10" width="4" height="74" fill="#BFE0EE" opacity=".7" stroke="#7FA9BC" stroke-width=".6"/>'
+               '<path d="M49 20 v14 M49 40 v6" stroke="#FFFFFF" stroke-width=".8"/>')
+    return svg("#F3E7D3", "\n".join(out))
+
+
+def mini_dish(kind, cx, cy):
+    """A menu photo in miniature: a dish seen from above."""
+    rim = f'<circle cx="{cx}" cy="{cy}" r="7" fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".6"/>'
+    if kind == "fish":
+        return rim + fish_at(cx, cy, .15)
+    if kind == "soup":
+        return rim + f'<circle cx="{cx}" cy="{cy}" r="5.2" fill="#EDD49A"/><circle cx="{cx - 1.5}" cy="{cy}" r="1.2" fill="#FBF6E8"/>'
+    if kind == "greens":
+        return rim + "".join(f'<ellipse cx="{cx + dx}" cy="{cy + dy}" rx="2.6" ry="1.4" fill="#5E9A3E" transform="rotate({r} {cx + dx} {cy + dy})"/>'
+                             for dx, dy, r in [(-2, -1.5, 30), (2, -1, -20), (0, 2, 10), (-2.5, 2, -40)])
+    if kind == "dumplings":
+        return rim + "".join(f'<path d="M{cx + dx - 2.6} {cy + dy} q2.6 -3.4 5.2 0 Z" fill="#FBF6E8" stroke="#D8CFB8" stroke-width=".4"/>'
+                             for dx, dy in [(-2, -1), (2.4, -1.4), (0, 2.6)])
+    if kind == "rice":
+        return rim + f'<circle cx="{cx}" cy="{cy}" r="5" fill="#FBFAF5"/>' + "".join(
+            f'<ellipse cx="{cx + dx}" cy="{cy + dy}" rx=".9" ry=".5" fill="#E6E1D3"/>' for dx, dy in [(-2, -1), (1, -2), (2, 1), (-1, 2)])
+    return rim + "".join(f'<ellipse cx="{cx + dx}" cy="{cy + dy}" rx="3" ry="1.3" fill="#F4ECE4" stroke="#E2B8A8" stroke-width=".4"/>'
+                         for dx, dy in [(-1.5, -2.4), (1, 0), (-1, 2.4)])
+
+
+def star(cx, cy, r, fill="#E0A63A"):
+    pts = " ".join(f"{cx + (r if i % 2 == 0 else r * .45) * math.sin(math.pi * i / 5):.1f},"
+                   f"{cy - (r if i % 2 == 0 else r * .45) * math.cos(math.pi * i / 5):.1f}" for i in range(10))
+    return f'<polygon points="{pts}" fill="{fill}"/>'
+
+
+MENU_ROWS = [("fish", 14, 30, "88"), ("soup", 14, 50, "36"), ("greens", 14, 70, "18"),
+             ("dumplings", 54, 30, "22"), ("rice", 54, 50, "3"), ("slices", 54, 70, "48")]
+
+
+def menu(focus=None):
+    """An open menu, each dish a photo, a name line and a price. The steamed fish has the
+    star: the 招牌菜. With `focus`, only that row is in colour."""
+    book = ('  <rect x="6" y="12" width="88" height="78" rx="3" fill="#8E2A2A"/>'
+            '<rect x="9" y="15" width="40" height="72" rx="1.5" fill="#FBF6E8"/><rect x="51" y="15" width="40" height="72" rx="1.5" fill="#FBF6E8"/>'
+            '<path d="M50 15 V87" stroke="#6E1F1F" stroke-width="1"/>')
+    out = [DIM, book]
+    for kind, x, y, price in MENU_ROWS:
+        row = (mini_dish(kind, x + 6, y) + f'<rect x="{x + 15}" y="{y - 3}" width="14" height="2" rx="1" fill="#9C968C"/>'
+               f'<rect x="{x + 15}" y="{y + 1}" width="9" height="1.6" rx=".8" fill="#C9C5BF"/>' + text(price, "hei", x + 31, y + 2, 4.5, "#8E2A2A"))
+        if kind == "fish":
+            row += star(x + 1, y - 6, 3.6) + '<rect x="10" y="22" width="38" height="16" rx="2" fill="none" stroke="#E0A63A" stroke-width="1"/>'
+        lit = focus is None or kind == focus
+        out.append(f"  <g{'' if lit else ' filter=\"url(#dim)\"'}>{row}</g>")
+    return svg("#E9CDBF", "\n".join(out))
+
+
+def waiter(cx):
+    """White shirt, black waistcoat, red bow tie."""
+    return (f'<path d="M{cx - 14} 82 Q{cx - 14} 52 {cx} 52 Q{cx + 14} 52 {cx + 14} 82 Z" fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".6"/>'
+            f'<path d="M{cx - 13} 82 Q{cx - 13} 58 {cx - 6} 54 L{cx} 66 L{cx + 6} 54 Q{cx + 13} 58 {cx + 13} 82 Z" fill="{INK}"/>'
+            f'<path d="M{cx - 4} 52.5 L{cx} 55 L{cx + 4} 52.5 V57.5 L{cx} 55 L{cx - 4} 57.5 Z" fill="#C41E3A"/>'
+            f'{face(cx, 41, "#2A2320", "happy")}')
+
+
+def recommend():
+    """推荐: the waiter's open hand presents the starred dish, the steamed fish."""
+    arm = (f'<path d="M36 64 Q46 62 54 58" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>'
+           f'<path d="M36 64 Q46 62 54 58" fill="none" stroke="#C9C5BF" stroke-width=".5"/>'
+           f'<ellipse cx="57" cy="57" rx="3.6" ry="2.4" fill="{SKIN}" transform="rotate(-20 57 57)"/>')
+    dish = f'<g transform="translate(46 22) scale(.55)">{steamed_fish_body()}</g>'
+    return svg("#F3E7D3", "\n".join([f"  {dish}", f"  {star(84, 24, 6)}", f"  {waiter(26)}", f"  {arm}"]))
+
+
+def reservation():
+    """预定: a call booked a table: the round table seen from above, four chairs, and a
+    reserved card saying 19:00."""
+    phone = ('<rect x="10" y="30" width="20" height="36" rx="3" fill="#2B2B2B"/><rect x="12" y="34" width="16" height="27" rx="1" fill="#DCEFF7"/>'
+             '<circle cx="20" cy="47" r="5" fill="#3E8E4E"/><path d="M17.6 45.2 q0 4.2 4.6 4.6 l1 -1.2 -1.4 -1 -.8 .6 q-1.6 -.4 -2 -2 l.6 -.8 -1 -1.4 Z" fill="#FFFFFF"/>'
+             '<path d="M33 40 q3 4 0 8 M36 37 q5 7 0 14" fill="none" stroke="#3E8E4E" stroke-width="1.2" stroke-linecap="round"/>')
+    chairs = "".join(f'<circle cx="{68 + 22 * dx}" cy="{50 + 22 * dy}" r="6" fill="#B07A4B"/>' for dx, dy in [(-1, 0), (1, 0), (0, -1), (0, 1)])
+    table = ('<circle cx="68" cy="50" r="17" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/>'
+             '<path d="M58 54 L60 44 H76 L78 54 Z" fill="#E0A63A"/>')
+    return svg("#E3ECFD", "\n".join([f"  {phone}", f"  {chairs}", f"  {table}", text("19:00", "hei", 68, 49.5, 5.5, INK)]))
+
+
 NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 NUMERALS = "零一二三四五六七八九十"
 
@@ -1095,6 +1216,9 @@ CLIPS.update({"live-fish/tank": fish_tank(), "jin-weight/fish": fish_scale(),
               "fish-tail/board": fish_part("tail"), "fish-pieces/board": svg("#E6F0EE", BOARD + '\n  <g transform="translate(5 5) scale(.9)">' + fish_cut(gap=5) + "</g>"),
               "steamed-fish/plate": svg("#F7EFE2", steamed_fish_body()), "sliced-fish/board": svg("#E6F0EE", sliced_fish_body()),
               "fish-soup/bowl": svg(WOOD, GRAIN + "\n" + fish_soup_body()), "one-fish-three-ways": one_fish_three_ways()})
+CLIPS.update({"smoking-area/restaurant": smoking_room("smoking"), "non-smoking-area/restaurant": smoking_room("non-smoking"),
+              "menu/restaurant": menu(), "signature-dish/menu": menu("fish"), "recommend/waiter": recommend(),
+              "reservation/table": reservation()})
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
@@ -1170,6 +1294,17 @@ CAPTIONS.update({
     "one-fish-three-ways": {"cn": "一鱼三吃：比如鱼头做汤，中间切片，鱼尾清蒸",
                             "jp": "一魚三食：たとえば頭はスープ、真ん中は切り身、尾は蒸し物に",
                             "en": "one fish, three dishes (一鱼三吃): say, the head in soup, the middle sliced, the tail steamed"},
+})
+CAPTIONS.update({
+    "smoking-area/restaurant": {"cn": "吸烟区：这边可以吸烟", "jp": "喫煙席：こちらはタバコを吸える", "en": "the smoking area (吸烟区): smoking allowed on this side"},
+    "non-smoking-area/restaurant": {"cn": "非吸烟区：这边不能吸烟", "jp": "禁煙席：こちらは禁煙", "en": "the non-smoking area (非吸烟区); 非 means “non-”"},
+    "menu/restaurant": {"cn": "菜单：每个菜都有照片和价钱", "jp": "メニュー：料理ごとに写真と値段", "en": "the menu (菜单): a photo and a price for every dish"},
+    "signature-dish/menu": {"cn": "招牌菜：这家餐厅最有名的菜", "jp": "看板料理：この店でいちばん有名な料理",
+                            "en": "the signature dish (招牌菜): what the restaurant is known for"},
+    "recommend/waiter": {"cn": "服务员推荐招牌菜：清蒸鱼", "jp": "店員のおすすめは看板料理の清蒸魚",
+                         "en": "the waiter recommends (推荐) the signature dish: steamed fish"},
+    "reservation/table": {"cn": "打电话预定：晚上七点，四个人", "jp": "電話で予約：夜七時、四人",
+                          "en": "booking a table by phone (预定): 7 pm, four people"},
 })
 CAPTIONS.update({f"{NUMBERS[n]}/shelves": count_caption(n) for n in range(1, 6)})
 CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 else NUMERALS[n]}个鸡蛋",
