@@ -493,6 +493,31 @@ def build():
                                    "license": im.get("license", ""), "source": im.get("source", "")}
                                   for im in imgs if im.get("file")]
 
+    # Claims (data/claims.json, docs/claims.md): a short sourced sentence about one or
+    # more referents. Each becomes a `claim` node with an `about` edge to every referent
+    # it names. A real-world entity (an org, a law, a hotline) may have no word denoting
+    # it yet, so its referent node is minted here from referents.json. Not in `to_card`,
+    # so the round-trip proof is untouched.
+    refs = read_json(refpath) if refpath.exists() else {}
+    cpath = DATA / "claims.json"
+    for c in (read_json(cpath).get("claims", []) if cpath.exists() else []):
+        cid = f"c:{c['id']}"
+        nodes[cid] = {"id": cid, "kind": "claim", "cn": c["cn"], "en": c.get("en", ""),
+                      "source": c["source"], "audioKey": sentence_key("cn", c["cn"])}
+        for slug in c["about"]:
+            rid = f"r:{slug}"
+            entry = refs.get(slug, {})
+            if rid not in nodes:
+                nodes[rid] = {"id": rid, "kind": "referent", "label": entry.get("label", slug)}
+                if entry.get("images"):
+                    nodes[rid]["images"] = [{"file": im["file"], "credit": im.get("credit", ""),
+                                             "license": im.get("license", ""),
+                                             "source": im.get("source", "")}
+                                            for im in entry["images"] if im.get("file")]
+            if entry.get("category"):
+                nodes[rid]["category"] = entry["category"]
+            edges.append({"from": cid, "to": rid, "kind": "about"})
+
     return list(nodes.values()), bindings, edges, clusters
 
 
@@ -552,13 +577,15 @@ def main():
           f"{sum(1 for n in glyphs if n.get('frontier'))} frontier, "
           f"{sum(1 for n in nodes if n['kind']=='referent')} referent, "
           f"{sum(1 for n in nodes if n['kind']=='word')} word"
-          + (f", {entities} entity" if entities else "") + ")")
+          + (f", {entities} entity" if entities else "")
+          + f", {sum(1 for n in nodes if n['kind']=='claim')} claim)")
     print(f"bindings: {len(bindings)}")
     composes = [e for e in edges if e["kind"] == "composes"]
     print(f"edges:    {len(edges)}  "
           f"({len(composes)} composes [{sum(1 for e in composes if e.get('role'))} typed], "
           f"{sum(1 for e in edges if e['kind']=='denotes')} denotes, "
           f"{sum(1 for e in edges if e['kind']=='variant')} variant, "
+          f"{sum(1 for e in edges if e['kind']=='about')} about, "
           f"{sum(1 for e in edges if e.get('type')=='confusable')} confusable, "
           f"{sum(1 for e in edges if e.get('type')=='cognate')} cognate "
           f"association in {len(clusters)} cluster{'' if len(clusters)==1 else 's'})")

@@ -127,6 +127,87 @@ function player(host, rows, kind) {
   render();
 }
 
+// ── Atlas: the real institutions, hotlines and laws behind a complaint ───────────
+// One card per referent: a photo (tap for the next), the words that name it, and the
+// claims about it (data/claims.json via the graph), each voiced and linked to its
+// source. A claim about several referents sits under the first one it names. A
+// referent with no photo gets a typographic emblem instead.
+const ATLAS = [
+  { ref: 'samr', emblem: '总局' },
+  { ref: 'market-regulation-office', emblem: '局' },
+  { ref: 'hotline-12315', emblem: '12315' },
+  { ref: 'hotline-12345', emblem: '12345' },
+  { ref: 'consumer-law', emblem: '《消法》' },
+  { ref: 'return-no-reason', emblem: '7天' },
+  { ref: 'consumer-law-regs', emblem: '条例' },
+  { ref: 'food-safety-law', emblem: '×10' },
+  { ref: 'cca', emblem: '消协' },
+  { ref: 'gala-315', emblem: '3·15' },
+  { ref: 'wang-hai', emblem: '1995' },
+];
+const CATEGORY = {
+  org: '机构', place: '地方', hotline: '热线', law: '法律', rule: '规定', event: '活动', person: '人物',
+};
+const GRADE = { official: '官方', secondary: '二手' };
+
+function claimLine(c) {
+  return html`<li class="claim">
+    <button class="vplay claim-play" data-src="../audio/sent/${c.audioKey}.mp3" aria-label="play">▶</button>
+    <div class="claim-text"><span lang="zh-CN">${c.cn}</span>
+      <div class="en">${c.en}</div>
+      <a class="grade grade-${c.source.grade}" href="${c.source.url}" target="_blank" rel="noopener"
+        title="${c.source.quote}">${GRADE[c.source.grade]}</a></div>
+  </li>`;
+}
+
+function atlasCard(a, ref, words, claims) {
+  const imgs = ref.images || [];
+  const pic = imgs.length
+    ? html`<button class="atlas-pic" data-ref="${a.ref}" data-i="0" aria-label="next photo">
+        <img src="../shared/referents/${imgs[0].file}" alt="${imgs[0].caption?.en || ref.label}"></button>
+        <div class="atlas-credit"><span class="atlas-cap">${imgs[0].caption?.cn || ''}</span>
+          <a href="${imgs[0].source}" target="_blank" rel="noopener">${imgs[0].credit} · ${imgs[0].license}</a>
+          ${imgs.length > 1 ? html`<span class="atlas-count">1/${imgs.length}</span>` : ''}</div>`
+    : html`<div class="atlas-emblem atlas-emblem-${ref.category}">${a.emblem}</div>`;
+  return html`<article class="atlas-card">
+    ${pic}
+    <div class="atlas-body">
+      <div class="atlas-cat">${CATEGORY[ref.category] || ''}<span class="en"> · ${ref.label}</span></div>
+      <div class="chips">${words.filter(w => w.audience === 'cn').map(wordChip)}</div>
+      <ul class="claims">${claims.map(claimLine)}</ul>
+    </div>
+  </article>`;
+}
+
+function nextPhoto(btn, refs) {
+  const imgs = refs[btn.dataset.ref].images, i = (Number(btn.dataset.i) + 1) % imgs.length, im = imgs[i];
+  btn.dataset.i = i;
+  btn.querySelector('img').src = `../shared/referents/${im.file}`;
+  btn.querySelector('img').alt = im.caption?.en || '';
+  const cred = btn.nextElementSibling;
+  cred.querySelector('.atlas-cap').textContent = im.caption?.cn || '';
+  cred.querySelector('a').href = im.source;
+  cred.querySelector('a').textContent = `${im.credit} · ${im.license}`;
+  cred.querySelector('.atlas-count').textContent = `${i + 1}/${imgs.length}`;
+}
+
+function renderAtlas(byId, ed, refs, words) {
+  const claims = {}, placed = new Set();  // r:… → claims whose first `about` is that referent
+  ed.edges.forEach(e => {
+    if (e.kind === 'about' && !placed.has(e.from)) {
+      placed.add(e.from);
+      (claims[e.to] = claims[e.to] || []).push(byId[e.from]);
+    }
+  });
+  const host = document.getElementById('atlas');
+  host.innerHTML = html`${ATLAS.filter(a => refs[a.ref]).map(a =>
+    atlasCard(a, refs[a.ref], words[`r:${a.ref}`] || [], claims[`r:${a.ref}`] || []))}`;
+  host.addEventListener('click', e => {
+    const btn = e.target.closest('.atlas-pic');
+    if (btn && refs[btn.dataset.ref].images.length > 1) { nextPhoto(btn, refs); }
+  });
+}
+
 fetch('cards.json').then(r => r.json()).then(d => {
   player(document.getElementById('dlg-chat'), d.chat, 'chat');
   player(document.getElementById('dlg-vent'), d.vent, 'talk');
@@ -152,6 +233,7 @@ Promise.all([
       <h3>${s.title.cn} <span class="sit-jp" lang="ja">${s.title.jp}</span><span class="en sit-en">${s.title.en}</span></h3>
       <div class="beats">${beat(s.beats[0], words, captions)}<div class="beat-arrow" aria-hidden="true">→</div>${beat(s.beats[1], words, captions)}</div>
     </article>`)}`;
+  renderAtlas(byId, ed, refs, words);
   document.getElementById('coming').innerHTML = html`${COMING.map(c => html`
     <li>${c.cn}<span class="en"> · ${c.en}</span></li>`)}`;
 });
