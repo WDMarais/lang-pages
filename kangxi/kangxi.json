@@ -13467,6 +13467,14 @@
               "text": "長い ながい"
             }
           },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "长"
+              }
+            ]
+          },
           "kx": 168,
           "cnAudioKey": "chang2",
           "jpAudioKey": "nagai",
@@ -14369,6 +14377,14 @@
               "gloss": "Korea"
             }
           },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "韦"
+              }
+            ]
+          },
           "kx": 178,
           "cnAudioKey": "wei2",
           "jpAudioKey": "nameshigawa",
@@ -14571,6 +14587,14 @@
               "reading": "ダイ",
               "gloss": "topic"
             }
+          },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "页"
+              }
+            ]
           },
           "kx": 181,
           "kxNote": "originally a head",
@@ -15999,6 +16023,14 @@
               "text": "塩 しお"
             }
           },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "卤"
+              }
+            ]
+          },
           "kx": 197,
           "cnAudioKey": "lu3",
           "jpAudioKey": "ro",
@@ -16334,6 +16366,14 @@
               "form": "黄",
               "text": "黄色 きいろ"
             }
+          },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "黄"
+              }
+            ]
           },
           "kx": 201,
           "cnAudioKey": "huang2",
@@ -16753,6 +16793,14 @@
               "kind": "H",
               "text": "蛙 かえる"
             }
+          },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "黾"
+              }
+            ]
           },
           "kx": 205,
           "cnAudioKey": "min3",
@@ -17212,6 +17260,14 @@
               "text": "一斉 いっせい"
             }
           },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "齐"
+              }
+            ]
+          },
           "kx": 210,
           "cnAudioKey": "qi2",
           "jpAudioKey": "sei",
@@ -17305,6 +17361,14 @@
               "reading": "レイ",
               "gloss": "age"
             }
+          },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "齿"
+              }
+            ]
           },
           "kx": 211,
           "cnAudioKey": "chi3",
@@ -17427,6 +17491,14 @@
               "text": "竜 りゅう"
             }
           },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "龙"
+              }
+            ]
+          },
           "kx": 212,
           "cnAudioKey": "long2",
           "jpAudioKey": "ryuu",
@@ -17539,6 +17611,14 @@
               "form": "亀",
               "text": "亀 かめ"
             }
+          },
+          "script": {
+            "keyed": "traditional",
+            "simplified": [
+              {
+                "glyph": "龟"
+              }
+            ]
           },
           "kx": 213,
           "cnAudioKey": "gui1",
@@ -19056,15 +19136,27 @@
           "cn": {
             "name": "讠",
             "reading": "",
-            "gloss": "speech radical (言字旁)",
+            "gloss": "speech (radical form)",
             "extra": "訁/言(康熙 149)的简体旁·言字旁 · 见于 说 话 语 请 谢"
           },
           "jp": {
             "name": "讠",
             "reading": "",
-            "gloss": "speech radical (simplified 言)",
+            "gloss": "speech (radical form)",
             "extra": "言(149)の簡体旁·ごんべん相当 · 中文简体 说・话・语 の左（日本語は 言/訁）"
-          }
+          },
+          "referents": [
+            {
+              "label": "speech (radical form)",
+              "images": [
+                {
+                  "src": "../shared/referents/speech-clip.svg",
+                  "credit": "lang-pages",
+                  "license": "CC0"
+                }
+              ]
+            }
+          ]
         },
         {
           "glyph": "辶",
