@@ -16819,7 +16819,10 @@
       "cnAudioKey": "yan2",
       "cnExAudioKey": "ren4",
       "jpAudioKey": "gen",
-      "jpExAudioKey": "gi"
+      "jpExAudioKey": "gi",
+      "variants": [
+        "讠"
+      ]
     },
     {
       "id": "r:speech",
@@ -16851,11 +16854,6 @@
         "animated": true,
         "image": ""
       }
-    },
-    {
-      "id": "r:speech-radical",
-      "kind": "referent",
-      "label": "speech radical"
     },
     {
       "id": "g:计",
@@ -18444,6 +18442,9 @@
             ]
           }
         }
+      ],
+      "variants": [
+        "钅"
       ]
     },
     {
@@ -18527,7 +18528,15 @@
         "image": ""
       },
       "cnAudioKey": "chang2",
-      "jpAudioKey": "nagai"
+      "jpAudioKey": "nagai",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "长"
+          }
+        ]
+      }
     },
     {
       "id": "r:long",
@@ -19568,7 +19577,15 @@
       },
       "cnAudioKey": "wei2",
       "jpAudioKey": "nameshigawa",
-      "jpExAudioKey": "kan"
+      "jpExAudioKey": "kan",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "韦"
+          }
+        ]
+      }
     },
     {
       "id": "r:tanned-leather",
@@ -19737,7 +19754,15 @@
       "cnAudioKey": "ye4",
       "cnExAudioKey": "ding3",
       "jpAudioKey": "oogai",
-      "jpExAudioKey": "dai"
+      "jpExAudioKey": "dai",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "页"
+          }
+        ]
+      }
     },
     {
       "id": "r:page",
@@ -20011,7 +20036,10 @@
       "cnAudioKey": "shi2",
       "cnExAudioKey": "fan4",
       "jpAudioKey": "taberu",
-      "jpExAudioKey": "kan"
+      "jpExAudioKey": "kan",
+      "variants": [
+        "饣"
+      ]
     },
     {
       "id": "r:eat",
@@ -21032,7 +21060,15 @@
         "image": ""
       },
       "cnAudioKey": "lu3",
-      "jpAudioKey": "ro"
+      "jpAudioKey": "ro",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "卤"
+          }
+        ]
+      }
     },
     {
       "id": "r:salt",
@@ -21352,7 +21388,15 @@
         "image": ""
       },
       "cnAudioKey": "huang2",
-      "jpAudioKey": "kou"
+      "jpAudioKey": "kou",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "黄"
+          }
+        ]
+      }
     },
     {
       "id": "r:yellow",
@@ -21754,7 +21798,15 @@
         "image": ""
       },
       "cnAudioKey": "min3",
-      "jpAudioKey": "bou"
+      "jpAudioKey": "bou",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "黾"
+          }
+        ]
+      }
     },
     {
       "id": "r:frog",
@@ -22081,7 +22133,15 @@
         "image": ""
       },
       "cnAudioKey": "qi2",
-      "jpAudioKey": "sei"
+      "jpAudioKey": "sei",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "齐"
+          }
+        ]
+      }
     },
     {
       "id": "r:even",
@@ -22151,7 +22211,15 @@
       "cnAudioKey": "chi3",
       "cnExAudioKey": "ling2",
       "jpAudioKey": "ha",
-      "jpExAudioKey": "rei"
+      "jpExAudioKey": "rei",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "齿"
+          }
+        ]
+      }
     },
     {
       "id": "r:tooth",
@@ -22275,7 +22343,15 @@
         "image": ""
       },
       "cnAudioKey": "long2",
-      "jpAudioKey": "ryuu"
+      "jpAudioKey": "ryuu",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "龙"
+          }
+        ]
+      }
     },
     {
       "id": "r:dragon",
@@ -22385,7 +22461,15 @@
         "image": ""
       },
       "cnAudioKey": "gui1",
-      "jpAudioKey": "kame"
+      "jpAudioKey": "kame",
+      "script": {
+        "keyed": "traditional",
+        "simplified": [
+          {
+            "glyph": "龟"
+          }
+        ]
+      }
     },
     {
       "id": "r:turtle",
