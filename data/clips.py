@@ -1172,6 +1172,154 @@ def reservation():
     return svg("#E3ECFD", "\n".join([f"  {phone}", f"  {chairs}", f"  {table}", text("19:00", "hei", 68, 49.5, 5.5, INK)]))
 
 
+# 过敏: the common allergens, each a food on a ringed disc (the menu-key style), all
+# eight together, and a diner who breaks out in spots after a peanut.
+def peanut(cx=50, cy=50, s=1):
+    shell = ("M50 22 C64 22 66 36 60 44 C56 49 56 51 60 56 C66 64 64 78 50 78 "
+             "C36 78 34 64 40 56 C44 51 44 49 40 44 C34 36 36 22 50 22 Z")
+    pits = "".join(f'<circle cx="{x}" cy="{y}" r="1.1" fill="#B88E5A"/>' for x, y in
+                   [(46, 32), (54, 34), (50, 40), (46, 62), (54, 64), (50, 70), (44, 47), (56, 53)])
+    return (f'<g transform="translate({cx} {cy}) scale({s}) rotate(-35) translate(-50 -50)">'
+            f'<path d="{shell}" fill="#D9B27C" stroke="#A9814F" stroke-width="1.4"/>{pits}</g>')
+
+
+def allergen(kind):
+    """The food alone, drawn about the centre (50, 50)."""
+    if kind == "peanut":
+        return peanut()
+    if kind == "shrimp":
+        segs = "".join(f'<path d="M{50 + 10 * math.cos(a):.1f} {52 + 10 * math.sin(a):.1f} L{50 + 22 * math.cos(a):.1f} {52 + 22 * math.sin(a):.1f}" '
+                       f'stroke="#F9C7A8" stroke-width="1.2"/>' for a in (math.radians(d) for d in range(-90, -290, -40)))
+        return ('<path d="M60.3 39.7 A16 16 0 1 0 60.3 64.3" fill="none" stroke="#EF8A5B" stroke-width="13" stroke-linecap="round"/>'
+                f'{segs}<path d="M60 63 L74 70 L70 74 L64 76 Z" fill="#E06A3A"/>'
+                '<ellipse cx="64" cy="37" rx="8" ry="6" fill="#E06A3A"/><circle cx="67" cy="35" r="1.4" fill="#24211F"/>'
+                '<path d="M70 33 Q78 24 86 20 M69 36 Q80 32 88 30" fill="none" stroke="#E06A3A" stroke-width="1" stroke-linecap="round"/>')
+    if kind == "egg":
+        return ('<ellipse cx="42" cy="48" rx="13" ry="17" fill="#FBF6E8" stroke="#D8CFB8" stroke-width="1.2"/>'
+                '<ellipse cx="38" cy="42" rx="3" ry="5" fill="#FFFFFF"/>'
+                '<path d="M54 62 A12 10 0 0 0 78 62 Z" fill="#FBF6E8" stroke="#D8CFB8" stroke-width="1.2"/>'
+                '<path d="M54 62 L58 58 L62 62 L66 58 L70 62 L74 58 L78 62" fill="none" stroke="#D8CFB8" stroke-width="1"/>'
+                '<circle cx="66" cy="63" r="5" fill="#F2B632"/>')
+    if kind == "milk":
+        return ('<path d="M37 26 H63 L59 78 H41 Z" fill="#DCEFF7" stroke="#7FA9BC" stroke-width="1.4"/>'
+                '<path d="M38.2 38 H61.8 L59 76.6 H41 Z" fill="#FFFFFF"/>'
+                '<path d="M38.2 38 Q44 35 50 38 T61.8 38" fill="#FFFFFF"/>'
+                '<path d="M70 44 Q74 50 70 53 Q66 50 70 44 Z" fill="#FFFFFF" stroke="#C9D6DC" stroke-width=".8"/>')
+    if kind == "wheat":
+        grains = "".join(f'<ellipse cx="{50 + side * 4.5}" cy="{y}" rx="3.4" ry="6" fill="#E0B860" stroke="#B88E3A" stroke-width=".8" '
+                         f'transform="rotate({side * 30} {50 + side * 4.5} {y})"/>'
+                         f'<path d="M{50 + side * 6} {y - 5} L{50 + side * 12} {y - 15}" stroke="#C9A15B" stroke-width=".7"/>'
+                         for y in range(34, 70, 8) for side in (-1, 1))
+        return ('<path d="M50 84 Q49 60 50 26" fill="none" stroke="#B88E3A" stroke-width="2" stroke-linecap="round"/>'
+                f'{grains}<ellipse cx="50" cy="26" rx="3.2" ry="6" fill="#E0B860" stroke="#B88E3A" stroke-width=".8"/>'
+                '<path d="M50 20 V8" stroke="#C9A15B" stroke-width=".7"/>')
+    if kind == "soy":
+        pod = "".join(f'<circle cx="{x}" cy="{y}" r="9" fill="#7FAE4E"/>' for x, y in [(34, 46), (50, 42), (66, 38)])
+        return ('<g transform="rotate(-8 50 44)">'
+                f'<path d="M26 47 Q50 32 76 37 Q50 54 26 47 Z" fill="#7FAE4E"/>{pod}'
+                '<path d="M30 52 Q50 50 72 44" fill="none" stroke="#5E8C3A" stroke-width="1"/>'
+                '<path d="M74 37 q6 -3 8 -8" fill="none" stroke="#5E8C3A" stroke-width="1.4" stroke-linecap="round"/></g>'
+                + "".join(f'<ellipse cx="{x}" cy="{y}" rx="5" ry="4.2" fill="#E8C86A" stroke="#C4A040" stroke-width=".8"/>'
+                          f'<path d="M{x - 1.4} {y - 1.4} q1.4 1 2.8 0" fill="none" stroke="#C4A040" stroke-width=".6"/>'
+                          for x, y in [(40, 70), (52, 73), (63, 68)]))
+    if kind == "sesame":
+        seeds = [(38, 34, 20, 0), (50, 30, -30, 0), (62, 36, 60, 1), (32, 48, -50, 0), (45, 45, 10, 1), (58, 48, -20, 0),
+                 (70, 50, 40, 0), (38, 60, 70, 0), (51, 59, -60, 0), (64, 62, 15, 1), (44, 72, -10, 0), (58, 72, 50, 0)]
+        return "".join(f'<path transform="translate({x} {y}) rotate({r}) scale(1.6)" d="M0 -4 Q3 0 0 4 Q-3 0 0 -4 Z" '
+                       f'fill="{"#2B2B2B" if dark else "#F3E9D2"}" stroke="{"#2B2B2B" if dark else "#CBB994"}" stroke-width=".4"/>'
+                       for x, y, r, dark in seeds)
+    return fish_at(50, 50, .6)
+
+
+ALLERGENS = ["peanut", "shrimp", "egg", "milk", "wheat", "soy", "sesame", "fish"]
+
+
+def allergen_disc(kind):
+    return ('<circle cx="50" cy="50" r="36" fill="#FFFFFF" stroke="#E0A63A" stroke-width="3"/>'
+            f'<g transform="translate(50 50) scale(.82) translate(-50 -50)">{allergen(kind)}</g>')
+
+
+def allergen_set():
+    """All eight on one card, four by two."""
+    cells = "".join(f'<g transform="translate({14.5 + 23.6 * (i % 4) - 18} {34 + 32 * (i // 4) - 18}) scale(.36)">{allergen_disc(k)}</g>'
+                    for i, k in enumerate(ALLERGENS))
+    return svg("#FDF1E4", f"  {cells}")
+
+
+def allergy_reaction():
+    """过敏: a peanut, and the diner breaks out in red spots and scratches."""
+    spots = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#E05A5A" opacity=".85"/>' for x, y, r in
+                    [(34, 45, 1.3), (45, 46, 1.2), (37, 49, 1), (43, 50, 1.1), (36, 58, 1.4), (44, 60, 1.2), (31, 64, 1.3),
+                     (48, 66, 1.4), (40, 70, 1.2), (34, 74, 1.1), (46, 76, 1.3)])
+    itch = '<path d="M24 46 l-4 -2 M23 50 l-5 0 M24 54 l-4 2" stroke="#E05A5A" stroke-width="1.2" stroke-linecap="round"/>'
+    nut = (f'{peanut(76, 32, .32)}<circle cx="76" cy="32" r="12" fill="none" stroke="#C41E3A" stroke-width="2"/>'
+           '<path d="M67.5 23.5 L84.5 40.5" stroke="#C41E3A" stroke-width="2"/>')
+    return svg("#FDF1E4", "\n".join([f"  {person(40, 'sorry')}", f"  {spots}{itch}", f"  {nut}"]))
+
+
+# 第七课's grammar as pictures: 跟 (跟我来, following; 跟朋友一起, together), 所有…都
+# (every member of the set ticked), and 来 standing in for the verb (来一条鱼).
+def scaled(cx, s, body):
+    """Scale a figure about its feet line (cx, 82), as person() does."""
+    return f'<g transform="translate({cx} 82) scale({s}) translate({-cx} -82)">{body}</g>'
+
+
+def tick(cx, cy, r=3.2):
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#3E8E4E"/>'
+            f'<path d="M{cx - r * .45} {cy} l{r * .3} {r * .35} l{r * .55} {-r * .65}" fill="none" stroke="#FFFFFF" '
+            f'stroke-width="{r * .32:.2f}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def follow_me():
+    """跟我来: the waiter leads, an open hand pointing the way; the guests follow along
+    the footsteps to the table."""
+    steps = "".join(f'<ellipse cx="{x}" cy="{91 + (2 if i % 2 else -1)}" rx="2" ry="1.1" fill="#A88458"/>'
+                    for i, x in enumerate(range(10, 78, 7)))
+    arrow = '<path d="M80 90 H90 M86 86.5 L90 90 L86 93.5" fill="none" stroke="#A88458" stroke-width="1.4" stroke-linecap="round"/>'
+    hand = (f'<path d="M66 64 Q76 60 84 56" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>'
+            f'<path d="M66 64 Q76 60 84 56" fill="none" stroke="#C9C5BF" stroke-width=".4"/>'
+            f'<ellipse cx="86" cy="55" rx="3" ry="2" fill="{SKIN}" transform="rotate(-25 86 55)"/>')
+    return svg("#F3E7D3", "\n".join([
+        '  <rect x="0" y="84" width="100" height="16" fill="#C9A77C"/>',
+        f"  {scaled(18, .55, person(18, 'happy', she=True))}", f"  {scaled(34, .6, person(34, 'happy'))}",
+        f"  {scaled(58, .72, waiter(58))}", f"  {hand}", f"  {steps}{arrow}"]))
+
+
+def eat_together():
+    """跟朋友一起吃饭: two friends side by side at one table, sharing the dishes."""
+    dishes = (f'<ellipse cx="50" cy="65" rx="10" ry="2.2" fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".6"/>'
+              f'<g transform="translate(50 63) scale(.16 .07) translate(-50 -50)">{fish_body()}</g>'
+              '<path d="M27 66 h9 q-1 -3.5 -4.5 -3.5 q-3.5 0 -4.5 3.5 Z" fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".6"/>'
+              '<path d="M64 66 h9 q-1 -3.5 -4.5 -3.5 q-3.5 0 -4.5 3.5 Z" fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".6"/>')
+    return svg("#F3E7D3", "\n".join([
+        '  <rect x="0" y="84" width="100" height="16" fill="#C9A77C"/>',
+        f'  <g transform="translate(0 -8)">{scaled(32, .6, person(32, "happy"))}{scaled(68, .6, person(68, "happy", she=True))}</g>',
+        f"  {seat(32)}{seat(68)}", f"  {diner_table(14, 86)}", f"  {dishes}"]))
+
+
+def all_served():
+    """所有的菜都上齐了: the table from above, every dish there and every one ticked."""
+    chairs = "".join(f'<circle cx="{50 + 38 * dx}" cy="{50 + 38 * dy}" r="6" fill="#B07A4B"/>' for dx, dy in [(-1, 0), (1, 0), (0, -1), (0, 1)])
+    spots = [(50 + 19 * math.cos(math.radians(a)), 50 + 19 * math.sin(math.radians(a))) for a in range(-90, 270, 60)]
+    kinds = ["fish", "soup", "greens", "dumplings", "rice", "slices"]
+    dishes = "".join(mini_dish(k, x, y) + tick(x + 5.5, y - 5.5) for k, (x, y) in zip(kinds, spots))
+    return svg("#E3ECFD", "\n".join([f"  {chairs}", '  <circle cx="50" cy="50" r="30" fill="#FFFFFF" stroke="#C9C5BF" stroke-width="1"/>',
+                                     f"  {dishes}"]))
+
+
+def order_fish():
+    """来一条鱼: the diner points at the tank and asks for one: 来 standing in for 要 / 点."""
+    tank = ('<rect x="58" y="38" width="36" height="40" rx="2" fill="#BFE0EE" stroke="#7FA9BC" stroke-width="1.2"/>'
+            '<rect x="58" y="38" width="36" height="5" fill="#E3F2F8"/>'
+            + fish_at(70, 56, .2) + fish_at(83, 66, .18, flip=True) + fish_at(80, 50, .16))
+    bubble = ('<path d="M10 8 H50 Q54 8 54 12 V28 Q54 32 50 32 H30 L24 38 L25 32 H10 Q6 32 6 28 V12 Q6 8 10 8 Z" '
+              'fill="#FFFFFF" stroke="#C9C5BF" stroke-width=".8"/>'
+              + fish_at(22, 20, .22) + text("×1", "hei", 42, 22, 9, INK))
+    arm = (f'<path d="M40 66 Q50 60 60 56" fill="none" stroke="{HIM}" stroke-width="5.5" stroke-linecap="round"/>'
+           f'<circle cx="62" cy="55" r="2.4" fill="{SKIN}"/><path d="M63 54 l4 -1.6" stroke="{SKIN}" stroke-width="1.6" stroke-linecap="round"/>')
+    return svg("#F3E7D3", "\n".join([f"  {tank}", f"  {person(30, 'happy')}", f"  {arm}", f"  {bubble}"]))
+
+
 NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 NUMERALS = "零一二三四五六七八九十"
 
@@ -1219,6 +1367,10 @@ CLIPS.update({"live-fish/tank": fish_tank(), "jin-weight/fish": fish_scale(),
 CLIPS.update({"smoking-area/restaurant": smoking_room("smoking"), "non-smoking-area/restaurant": smoking_room("non-smoking"),
               "menu/restaurant": menu(), "signature-dish/menu": menu("fish"), "recommend/waiter": recommend(),
               "reservation/table": reservation()})
+CLIPS.update({f"allergy/{k}": svg("#FDF1E4", allergen_disc(k)) for k in ALLERGENS})
+CLIPS.update({"allergy/set": allergen_set(), "allergy/reaction": allergy_reaction()})
+CLIPS.update({"follow-me/waiter": follow_me(), "eat-together/table": eat_together(),
+              "all-served/table": all_served(), "order-fish/tank": order_fish()})
 
 # One fact-laden sentence per clip and language (the page shows the toggled one):
 # it says what the picture shows and points at the feature that matters.
@@ -1305,6 +1457,25 @@ CAPTIONS.update({
                          "en": "the waiter recommends (推荐) the signature dish: steamed fish"},
     "reservation/table": {"cn": "打电话预定：晚上七点，四个人", "jp": "電話で予約：夜七時、四人",
                           "en": "booking a table by phone (预定): 7 pm, four people"},
+})
+ALLERGEN_NAMES = {"peanut": ("花生", "ピーナッツ", "peanuts"), "shrimp": ("虾", "エビ", "shrimp"),
+                  "egg": ("鸡蛋", "卵", "eggs"), "milk": ("牛奶", "牛乳", "milk"), "wheat": ("小麦", "小麦", "wheat"),
+                  "soy": ("大豆", "大豆", "soybeans"), "sesame": ("芝麻", "ごま", "sesame"), "fish": ("鱼", "魚", "fish")}
+CAPTIONS.update({f"allergy/{k}": {"cn": f"常见的过敏原：{cn}", "jp": f"よくあるアレルゲン：{jp}", "en": f"a common allergen: {en} ({cn})"}
+                 for k, (cn, jp, en) in ALLERGEN_NAMES.items()})
+CAPTIONS.update({
+    "allergy/set": {"cn": "常见的过敏原：花生、虾、鸡蛋、牛奶、小麦、大豆、芝麻、鱼",
+                    "jp": "よくあるアレルゲン：ピーナッツ・エビ・卵・牛乳・小麦・大豆・ごま・魚",
+                    "en": "common allergens: peanuts, shrimp, eggs, milk, wheat, soy, sesame, fish"},
+    "allergy/reaction": {"cn": "他对花生过敏，一吃就起红疹", "jp": "彼はピーナッツアレルギーで、食べるとすぐ発疹が出る",
+                         "en": "he's allergic to peanuts (对花生过敏): one bite and he comes out in a red rash"},
+})
+CAPTIONS.update({
+    "follow-me/waiter": {"cn": "服务员说：“请跟我来。”", "jp": "店員：「こちらへどうぞ」", "en": "the waiter: “follow me, please” (跟我来)"},
+    "eat-together/table": {"cn": "我跟朋友一起吃饭", "jp": "友だちと一緒にご飯を食べる", "en": "eating with a friend (跟朋友一起)"},
+    "all-served/table": {"cn": "所有的菜都上齐了", "jp": "料理が全部そろった", "en": "every dish has arrived (所有的菜都…)"},
+    "order-fish/tank": {"cn": "“来一条鱼！”这里的“来”就是“要”", "jp": "「魚を一匹ください！」中国語の「来」は「ください」の意味",
+                        "en": "“one fish for us!” (来一条鱼): here 来 just means “I'll have”"},
 })
 CAPTIONS.update({f"{NUMBERS[n]}/shelves": count_caption(n) for n in range(1, 6)})
 CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 else NUMERALS[n]}个鸡蛋",
