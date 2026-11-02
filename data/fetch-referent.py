@@ -12,6 +12,9 @@ Multipass by design: cheap-to-fetch-and-check now, curate/replace later.
 Usage:
     python3 data/fetch-referent.py <slug> "<search query>" [--label "<label>"] [-n N]
     e.g. python3 data/fetch-referent.py tree "tree isolated white background" -n 2
+
+One chosen file (no search), shipped as WebP, with an optional "cn|jp|en" caption:
+    python3 data/fetch-referent.py menu "File:Some menu.jpg" --title --caption "菜单|メニュー|a menu"
 """
 import json, os, sys, time, urllib.parse, urllib.request
 from paths import ROOT, read_json, write_json
@@ -118,13 +121,54 @@ def fetch(slug, query, label, n):
     print(f"{slug}: added {added} (total {len(ent['images'])})")
 
 
+def fetch_title(slug, title, label, caption):
+    """Add ONE chosen Commons file (picked by eye, e.g. from a search contact sheet) to
+    `slug`, shipped as WebP via imaging.to_shipped. `caption` is "cn|jp|en"."""
+    import tempfile
+    import imaging
+    title = title if title.startswith("File:") else f"File:{title}"
+    pages = api(action="query", titles=title, prop="imageinfo", iiprop="url|extmetadata|mime",
+                iiurlwidth=1200)["query"]["pages"]       # room for to_shipped's 800px edge
+    ii = (next(iter(pages.values()), {}).get("imageinfo") or [None])[0]
+    if not ii:
+        sys.exit(f"not found on Commons: {title}")
+    meta = ii.get("extmetadata", {})
+    lic = (meta.get("LicenseShortName") or {}).get("value", "")
+    if not is_free(lic):
+        sys.exit(f"not a free licence ({lic!r}): {title}")
+    store = read_json(REF_JSON) if REF_JSON.exists() else {}
+    ent = store.setdefault(slug, {"label": label or slug, "images": []})
+    src_url = ii.get("descriptionurl", "")
+    if any(im.get("source") == src_url for im in ent["images"]):
+        print(f"{slug}: already has {title}")
+        return
+    photos = [im for im in ent["images"] if not im["file"].endswith(".svg")]
+    fname = f"{slug}-{len(photos) + 1:02d}.webp"
+    url = ii.get("thumburl") or ii.get("url")
+    with tempfile.TemporaryDirectory() as tmp:
+        raw = os.path.join(tmp, "src")
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            open(raw, "wb").write(r.read())
+        IMG_DIR.mkdir(parents=True, exist_ok=True)
+        imaging.to_shipped(raw, IMG_DIR / fname)
+    entry = {"file": fname,
+             "credit": plain((meta.get("Artist") or {}).get("value", "")) or "Wikimedia Commons",
+             "license": lic, "source": src_url}
+    if caption:
+        cn, jp, en = (caption.split("|") + ["", "", ""])[:3]
+        entry["caption"] = {"cn": cn, "jp": jp, "en": en}
+    ent["images"].append(entry)
+    write_json(REF_JSON, store)
+    print(f"  + {fname}  «{plain(title)}»  [{lic}]")
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
         return 1
     require_contact()
     slug, query = argv[0], argv[1]
-    label, n = None, 1
+    label, n, title, caption = None, 1, None, None
     i = 2
     while i < len(argv):
         if argv[i] == "--label":
@@ -133,9 +177,18 @@ def main(argv):
         elif argv[i] == "-n":
             n = int(argv[i + 1])
             i += 2
+        elif argv[i] == "--title":
+            title = True
+            i += 1
+        elif argv[i] == "--caption":
+            caption = argv[i + 1]
+            i += 2
         else:
             i += 1
-    fetch(slug, query, label, n)
+    if title:
+        fetch_title(slug, query, label, caption)
+    else:
+        fetch(slug, query, label, n)
     return 0
 
 

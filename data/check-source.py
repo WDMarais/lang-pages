@@ -351,6 +351,10 @@ def check_words(rep, syms):
     if not path.exists():
         return
     words = json.loads(path.read_text(encoding="utf-8")).get("words", [])
+    # A part that folds onto a card (鱼 → 魚 via its script.simplified, 覀 → 西 via
+    # variants) composes AS that card in the graph, so it is not a frontier.
+    from triage import load_variant_map
+    folds_to, _ = load_variant_map()(syms)
     seen = {}
     for i, w in enumerate(words):
         surface = w.get("surface", f"#{i}")
@@ -377,7 +381,7 @@ def check_words(rep, syms):
             seen[key] = i
 
         for p in parts:
-            if p not in syms:
+            if p not in syms and p not in folds_to:
                 rep.warn(where, f"part {p!r} has no symbol (becomes a frontier node)")
         # A word that IS the bare glyph (surface == its one part: 中, 手) should
         # rejoin that glyph's referent. Derived lexemes (上げる, 〜円) legitimately
