@@ -10018,7 +10018,41 @@
       "cnAudioKey": "jin1",
       "cnExAudioKey": "xin1",
       "jpAudioKey": "kin",
-      "jpExAudioKey": "shin"
+      "jpExAudioKey": "shin",
+      "senses": [
+        {
+          "gloss": "axe",
+          "denotes": "axe",
+          "cn": {
+            "readings": [
+              "jīn"
+            ],
+            "audioKeys": [
+              "jin1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "キン"
+            ],
+            "audioKeys": [
+              "kin"
+            ]
+          }
+        },
+        {
+          "gloss": "jin (half a kilo)",
+          "denotes": "jin-weight",
+          "cn": {
+            "readings": [
+              "jīn"
+            ],
+            "audioKeys": [
+              "jin1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:axe",
@@ -10048,6 +10082,19 @@
           "credit": "Beherdolf",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Anika.jpg"
+        }
+      ]
+    },
+    {
+      "id": "r:jin-weight",
+      "kind": "referent",
+      "label": "jin",
+      "images": [
+        {
+          "file": "jin-weight-clip-fish.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
         }
       ]
     },
@@ -11551,12 +11598,51 @@
             "glyph": "點"
           }
         ]
-      }
+      },
+      "senses": [
+        {
+          "gloss": "dot; point; o'clock",
+          "denotes": "dot",
+          "cn": {
+            "readings": [
+              "diǎn"
+            ],
+            "audioKeys": [
+              "dian3"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "テン"
+            ],
+            "audioKeys": [
+              "ten"
+            ]
+          }
+        },
+        {
+          "gloss": "to order (food)",
+          "denotes": "order-food",
+          "cn": {
+            "readings": [
+              "diǎn"
+            ],
+            "audioKeys": [
+              "dian3"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:dot",
       "kind": "referent",
       "label": "dot"
+    },
+    {
+      "id": "r:order-food",
+      "kind": "referent",
+      "label": "to order"
     },
     {
       "id": "g:然",
@@ -19245,7 +19331,41 @@
       },
       "cnAudioKey": "fei1",
       "cnExAudioKey": "kao4",
-      "jpAudioKey": "hi"
+      "jpAudioKey": "hi",
+      "senses": [
+        {
+          "gloss": "wrong",
+          "denotes": "wrong",
+          "cn": {
+            "readings": [
+              "fēi"
+            ],
+            "audioKeys": [
+              "fei1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ヒ"
+            ],
+            "audioKeys": [
+              "hi"
+            ]
+          }
+        },
+        {
+          "gloss": "non-; not",
+          "denotes": "non",
+          "cn": {
+            "readings": [
+              "fēi"
+            ],
+            "audioKeys": [
+              "fei1"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:wrong",
@@ -19259,6 +19379,11 @@
           "source": ""
         }
       ]
+    },
+    {
+      "id": "r:non",
+      "kind": "referent",
+      "label": "non-"
     },
     {
       "id": "g:靠",
@@ -20664,7 +20789,10 @@
             "glyph": "鱼"
           }
         ]
-      }
+      },
+      "variants": [
+        "鱼"
+      ]
     },
     {
       "id": "r:fish",
@@ -33190,6 +33318,625 @@
       "kind": "referent",
       "label": "Wang Hai",
       "category": "person"
+    },
+    {
+      "id": "w:预定@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "预定",
+      "reading": "yùdìng",
+      "gloss": "to book; to reserve",
+      "cnAudioKey": "yu4ding4"
+    },
+    {
+      "id": "g:预",
+      "kind": "glyph",
+      "glyph": "预",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:定",
+      "kind": "glyph",
+      "glyph": "定",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:reservation",
+      "kind": "referent",
+      "label": "to book",
+      "images": [
+        {
+          "file": "reservation-clip-table.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:吸烟区@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "吸烟区",
+      "reading": "xīyānqū",
+      "gloss": "smoking area",
+      "cnAudioKey": "xi1yan1qu1"
+    },
+    {
+      "id": "g:吸",
+      "kind": "glyph",
+      "glyph": "吸",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:烟",
+      "kind": "glyph",
+      "glyph": "烟",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:smoking-area",
+      "kind": "referent",
+      "label": "smoking area",
+      "images": [
+        {
+          "file": "smoking-area-clip-restaurant.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:非吸烟区@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "非吸烟区",
+      "reading": "fēixīyānqū",
+      "gloss": "non-smoking area",
+      "cnAudioKey": "fei1xi1yan1qu1"
+    },
+    {
+      "id": "r:non-smoking-area",
+      "kind": "referent",
+      "label": "non-smoking area",
+      "images": [
+        {
+          "file": "non-smoking-area-clip-restaurant.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:吸@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "吸",
+      "reading": "xī",
+      "gloss": "to inhale; to smoke",
+      "cnAudioKey": "xi1"
+    },
+    {
+      "id": "r:inhale",
+      "kind": "referent",
+      "label": "to inhale"
+    },
+    {
+      "id": "w:烟@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "烟",
+      "reading": "yān",
+      "gloss": "smoke; cigarette",
+      "cnAudioKey": "yan1"
+    },
+    {
+      "id": "r:smoke",
+      "kind": "referent",
+      "label": "smoke"
+    },
+    {
+      "id": "w:区@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "区",
+      "reading": "qū",
+      "gloss": "area; district",
+      "cnAudioKey": "qu1"
+    },
+    {
+      "id": "r:area",
+      "kind": "referent",
+      "label": "area"
+    },
+    {
+      "id": "w:非@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "非",
+      "reading": "fēi",
+      "gloss": "non-; not",
+      "cnAudioKey": "fei1"
+    },
+    {
+      "id": "w:跟@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "跟",
+      "reading": "gēn",
+      "gloss": "to follow; with",
+      "cnAudioKey": "gen1"
+    },
+    {
+      "id": "g:跟",
+      "kind": "glyph",
+      "glyph": "跟",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:follow-me",
+      "kind": "referent",
+      "label": "to follow",
+      "images": [
+        {
+          "file": "follow-me-clip-waiter.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:菜单@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "菜单",
+      "reading": "càidān",
+      "gloss": "menu",
+      "cnAudioKey": "cai4dan1"
+    },
+    {
+      "id": "g:菜",
+      "kind": "glyph",
+      "glyph": "菜",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:单",
+      "kind": "glyph",
+      "glyph": "单",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:menu",
+      "kind": "referent",
+      "label": "menu",
+      "images": [
+        {
+          "file": "menu-clip-restaurant.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:点@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "点",
+      "reading": "diǎn",
+      "gloss": "to order (food)",
+      "cnAudioKey": "dian3"
+    },
+    {
+      "id": "w:招牌菜@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "招牌菜",
+      "reading": "zhāopáicài",
+      "gloss": "signature dish",
+      "cnAudioKey": "zhao1pai2cai4"
+    },
+    {
+      "id": "g:招",
+      "kind": "glyph",
+      "glyph": "招",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:signature-dish",
+      "kind": "referent",
+      "label": "signature dish",
+      "images": [
+        {
+          "file": "signature-dish-clip-menu.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:推荐@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "推荐",
+      "reading": "tuījiàn",
+      "gloss": "to recommend",
+      "cnAudioKey": "tui1jian4"
+    },
+    {
+      "id": "g:推",
+      "kind": "glyph",
+      "glyph": "推",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:荐",
+      "kind": "glyph",
+      "glyph": "荐",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:recommend",
+      "kind": "referent",
+      "label": "to recommend",
+      "images": [
+        {
+          "file": "recommend-clip-waiter.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:鱼@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鱼",
+      "reading": "yú",
+      "gloss": "fish",
+      "cnAudioKey": "yu2"
+    },
+    {
+      "id": "w:斤@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "斤",
+      "reading": "jīn",
+      "gloss": "jin (half a kilo)",
+      "cnAudioKey": "jin1"
+    },
+    {
+      "id": "w:鱼头@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鱼头",
+      "reading": "yútóu",
+      "gloss": "fish head",
+      "cnAudioKey": "yu2tou2"
+    },
+    {
+      "id": "r:fish-head",
+      "kind": "referent",
+      "label": "fish head",
+      "images": [
+        {
+          "file": "fish-head-clip-board.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:尾@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "尾",
+      "reading": "wěi",
+      "gloss": "tail",
+      "cnAudioKey": "wei3"
+    },
+    {
+      "id": "g:尾",
+      "kind": "glyph",
+      "glyph": "尾",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:tail",
+      "kind": "referent",
+      "label": "tail"
+    },
+    {
+      "id": "w:鱼尾@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鱼尾",
+      "reading": "yúwěi",
+      "gloss": "fish tail",
+      "cnAudioKey": "yu2wei3"
+    },
+    {
+      "id": "r:fish-tail",
+      "kind": "referent",
+      "label": "fish tail",
+      "images": [
+        {
+          "file": "fish-tail-clip-board.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:汤@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "汤",
+      "reading": "tāng",
+      "gloss": "soup",
+      "cnAudioKey": "tang1"
+    },
+    {
+      "id": "g:汤",
+      "kind": "glyph",
+      "glyph": "汤",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:soup",
+      "kind": "referent",
+      "label": "soup"
+    },
+    {
+      "id": "w:鱼头汤@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鱼头汤",
+      "reading": "yútóutāng",
+      "gloss": "fish-head soup",
+      "cnAudioKey": "yu2tou2tang1"
+    },
+    {
+      "id": "r:fish-soup",
+      "kind": "referent",
+      "label": "fish-head soup",
+      "images": [
+        {
+          "file": "fish-soup-clip-bowl.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:段@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "段",
+      "reading": "duàn",
+      "gloss": "section; piece",
+      "cnAudioKey": "duan4"
+    },
+    {
+      "id": "r:fish-pieces",
+      "kind": "referent",
+      "label": "section",
+      "images": [
+        {
+          "file": "fish-pieces-clip-board.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:清蒸@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "清蒸",
+      "reading": "qīngzhēng",
+      "gloss": "steamed (plain)",
+      "cnAudioKey": "qing1zheng1"
+    },
+    {
+      "id": "g:清",
+      "kind": "glyph",
+      "glyph": "清",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:蒸",
+      "kind": "glyph",
+      "glyph": "蒸",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:steamed-fish",
+      "kind": "referent",
+      "label": "steamed",
+      "images": [
+        {
+          "file": "steamed-fish-clip-plate.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:鱼片@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鱼片",
+      "reading": "yúpiàn",
+      "gloss": "fish slices",
+      "cnAudioKey": "yu2pian4"
+    },
+    {
+      "id": "r:sliced-fish",
+      "kind": "referent",
+      "label": "fish slices",
+      "images": [
+        {
+          "file": "sliced-fish-clip-board.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:所有@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "所有",
+      "reading": "suǒyǒu",
+      "gloss": "all; every",
+      "cnAudioKey": "suo3you3"
+    },
+    {
+      "id": "r:all-served",
+      "kind": "referent",
+      "label": "all",
+      "images": [
+        {
+          "file": "all-served-clip-table.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "w:过敏@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "过敏",
+      "reading": "guòmǐn",
+      "gloss": "to be allergic; allergy",
+      "cnAudioKey": "guo4min3"
+    },
+    {
+      "id": "g:敏",
+      "kind": "glyph",
+      "glyph": "敏",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:allergy",
+      "kind": "referent",
+      "label": "to be allergic",
+      "images": [
+        {
+          "file": "allergy-clip-peanut.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-shrimp.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-egg.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-milk.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-wheat.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-soy.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-sesame.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-fish.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-set.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "allergy-clip-reaction.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
     },
     {
       "id": "c:samr-in-beijing",

@@ -2163,6 +2163,11 @@
     },
     {
       "from": "g:斤",
+      "to": "r:jin-weight",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:斤",
       "to": "g:新",
       "kind": "composes"
     },
@@ -2495,6 +2500,11 @@
     {
       "from": "g:点",
       "to": "r:dot",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:点",
+      "to": "r:order-food",
       "kind": "denotes"
     },
     {
@@ -3970,6 +3980,11 @@
     {
       "from": "g:非",
       "to": "r:wrong",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:非",
+      "to": "r:non",
       "kind": "denotes"
     },
     {
@@ -19804,6 +19819,336 @@
     {
       "from": "w:王海@cn",
       "to": "r:wang-hai",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:预",
+      "to": "w:预定@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:定",
+      "to": "w:预定@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:预定@cn",
+      "to": "r:reservation",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:吸",
+      "to": "w:吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:烟",
+      "to": "w:吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:区",
+      "to": "w:吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:吸烟区@cn",
+      "to": "r:smoking-area",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:非",
+      "to": "w:非吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:吸",
+      "to": "w:非吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:烟",
+      "to": "w:非吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:区",
+      "to": "w:非吸烟区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:非吸烟区@cn",
+      "to": "r:non-smoking-area",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:吸",
+      "to": "w:吸@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:吸@cn",
+      "to": "r:inhale",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:烟",
+      "to": "w:烟@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:烟@cn",
+      "to": "r:smoke",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:区",
+      "to": "w:区@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:区@cn",
+      "to": "r:area",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:非",
+      "to": "w:非@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:非@cn",
+      "to": "r:non",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:跟",
+      "to": "w:跟@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:跟@cn",
+      "to": "r:follow-me",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:菜",
+      "to": "w:菜单@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:单",
+      "to": "w:菜单@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:菜单@cn",
+      "to": "r:menu",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:点",
+      "to": "w:点@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:点@cn",
+      "to": "r:order-food",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:招",
+      "to": "w:招牌菜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:牌",
+      "to": "w:招牌菜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:菜",
+      "to": "w:招牌菜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:招牌菜@cn",
+      "to": "r:signature-dish",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:推",
+      "to": "w:推荐@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:荐",
+      "to": "w:推荐@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:推荐@cn",
+      "to": "r:recommend",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:魚",
+      "to": "w:鱼@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鱼@cn",
+      "to": "r:fish",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:斤",
+      "to": "w:斤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:斤@cn",
+      "to": "r:jin-weight",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:魚",
+      "to": "w:鱼头@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:头",
+      "to": "w:鱼头@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鱼头@cn",
+      "to": "r:fish-head",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:尾",
+      "to": "w:尾@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:尾@cn",
+      "to": "r:tail",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:魚",
+      "to": "w:鱼尾@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:尾",
+      "to": "w:鱼尾@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鱼尾@cn",
+      "to": "r:fish-tail",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:汤",
+      "to": "w:汤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:汤@cn",
+      "to": "r:soup",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:魚",
+      "to": "w:鱼头汤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:头",
+      "to": "w:鱼头汤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:汤",
+      "to": "w:鱼头汤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鱼头汤@cn",
+      "to": "r:fish-soup",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:段",
+      "to": "w:段@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:段@cn",
+      "to": "r:fish-pieces",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:清",
+      "to": "w:清蒸@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蒸",
+      "to": "w:清蒸@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:清蒸@cn",
+      "to": "r:steamed-fish",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:魚",
+      "to": "w:鱼片@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:片",
+      "to": "w:鱼片@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鱼片@cn",
+      "to": "r:sliced-fish",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:所",
+      "to": "w:所有@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:有",
+      "to": "w:所有@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:所有@cn",
+      "to": "r:all-served",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:过",
+      "to": "w:过敏@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:敏",
+      "to": "w:过敏@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:过敏@cn",
+      "to": "r:allergy",
       "kind": "denotes"
     },
     {
