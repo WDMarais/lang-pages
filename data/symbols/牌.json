@@ -1,0 +1,30 @@
+{
+  "glyph": "牌",
+  "cp": "U+724C",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "片",
+    "卑"
+  ],
+  "readings": {
+    "cn": {
+      "name": "牌",
+      "reading": "pái",
+      "gloss": "signboard; plaque; card",
+      "extra": "招牌、门牌、扑克牌 · 片(木板) + 卑(声)"
+    },
+    "jp": {
+      "name": "牌",
+      "reading": "ハイ",
+      "gloss": "tablet; plaque; tile",
+      "extra": "漢字「牌」(ハイ) · 位牌(いはい)、麻雀牌"
+    }
+  },
+  "script": {
+    "same": true
+  }
+}

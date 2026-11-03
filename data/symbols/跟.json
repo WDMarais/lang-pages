@@ -1,0 +1,41 @@
+{
+  "glyph": "跟",
+  "cp": "U+8DDF",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "足",
+    "艮"
+  ],
+  "readings": {
+    "cn": {
+      "name": "跟",
+      "reading": "gēn",
+      "gloss": "to follow; with; heel",
+      "extra": "跟我来、跟朋友一起、脚后跟 · 足 + 艮(声)"
+    },
+    "jp": {
+      "name": "跟",
+      "reading": "コン",
+      "gloss": "heel",
+      "extra": "漢字「跟」(コン · かかと) · 日本語ではまれ · 普通は「踵」(かかと)"
+    }
+  },
+  "script": {
+    "same": true
+  },
+  "senses": {
+    "cn": [
+      {
+        "gloss": "follow (跟我来)",
+        "denotes": "follow-me"
+      }
+    ]
+  },
+  "denotes": {
+    "jp": "heel"
+  }
+}
