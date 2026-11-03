@@ -33,7 +33,8 @@ from symbols_io import (
 )
 TIER = {"stroke": "stroke", "comp": "component", "char": "char"}
 TAG = {v: k for k, v in TIER.items()}
-ROLE_VALUES = {"semantic", "phonetic", "form"}  # functional role of a part in a whole
+ROLE_VALUES = {"semantic", "semantic:orig", "phonetic", "form"}  # functional role of a part in a whole
+# (semantic:orig = meaning fitted only the original sense; docs/content-graph-schema.md)
 HANZI_DATA = ROOT / "shared/hanzi-data"               # self-hosted stroke data, one <glyph>.json each
 AUDIO_LANGS = {"cn", "jp"}                        # languages the sentence bank can voice
 # Authored enrichment edges all share ONE graph kind, `association` (soft, symmetric,

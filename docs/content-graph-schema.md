@@ -157,9 +157,13 @@ srs-tool's type-based slots (see Projection).
 - **`composes`** — the resolution ladder; acyclic (a part is always "smaller"). Maps
   to srs-tool composite slots. Reverse traversal gives a glyph's examples.
   - **`role`** *(optional)* — the part's FUNCTIONAL role in this specific whole:
-    `semantic` (义符, contributes meaning), `phonetic` (声符, contributes sound), or
-    `form` (记号, shape-only residue incl. stroke-level parts). Absent = not yet
-    typed. Per-EDGE, not per-node (丁 is phonetic in 打 but can be semantic elsewhere).
+    `semantic` (义符, contributes meaning that still fits the modern sense: 烟 ← 火),
+    `semantic:orig` (义符 whose meaning fitted only the ORIGINAL sense: 预 ← 頁 head,
+    荐 ← 艸 a straw mat, now "recommend"), `phonetic` (声符, contributes sound), or
+    `form` (记号, shape-only residue incl. stroke-level parts, and parts that only look
+    like a meaningful one: 馬 ← 灬 legs). Absent = not yet typed. Pages show a part's
+    picture beside a character only on a `semantic` edge; `semantic:orig` shows the old
+    meaning as a note, without the picture. Per-EDGE, not per-node (丁 is phonetic in 打 but can be semantic elsewhere).
     Lets the SRS scheduler propagate credit by channel; `form` transfers nothing.
     Source of truth is the hand-curated `data/composition-roles.json` overlay
     (WHAT each part does — kept separate from the symbol's `composes`, WHICH parts);

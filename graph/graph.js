@@ -111,10 +111,17 @@ function spiral(n, cx = 50, cy = 50) {
 
 function facts(glyph) { return gdFacts(G, glyph); }
 
-function nb(glyph, x, y, cls) {
+// what a part does in a char (ROLES, graphdata.js) as a corner mark: 义 古 声 形.
+// Untyped edges get no mark, so nothing claims a meaning family that isn't one.
+function roleMark(part, char) {
+  const r = ROLES[G.roleOf[`${part}>${char}`]];
+  return r ? html`<span class="role-mark ${r.cls}" title="${r.zh} · ${r.en}">${r.mark}</span>` : '';
+}
+
+function nb(glyph, x, y, cls, mark = '') {
   const fr = byGlyph[glyph] && byGlyph[glyph].frontier ? ' frontier' : '';
   return html`<button class="egonode nb ${cls}${fr}" data-key="${glyph}" data-glyph="${glyph}"
-            style="left:${x}%;top:${y}%">${glyph}</button>`;
+            style="left:${x}%;top:${y}%">${glyph}${mark}</button>`;
 }
 
 function renderEgo(glyph) {
@@ -137,14 +144,14 @@ function renderEgo(glyph) {
     const varsRow = vs.length ? html`<div class="ec-vars">${vs.map(v => byGlyph[v]
       ? html`<button class="ec-var" data-glyph="${v}" title="variant form of ${g}">${v}</button>`
       : html`<span class="ec-var ghost" title="variant form of ${g}">${v}</span>`)}</div>` : '';
-    return html`<span class="ec-part-wrap"><button class="ec-part" data-glyph="${g}">${g}</button>${varsRow}</span>`;
+    return html`<span class="ec-part-wrap"><button class="ec-part" data-glyph="${g}">${g}${roleMark(g, glyph)}</button>${varsRow}</span>`;
   })}</div>` : '';
   const nodes = [html`<div class="${center}" data-key="center">
       <span class="ec-glyph">${glyph}</span>
       ${(f.py || f.kana) ? html`<span class="ec-facts">${[f.py, f.kana].filter(Boolean).join(' · ')}</span>` : ''}
       ${partStrip}
     </div>`];
-  Ashow.forEach((g, i) => { const p = R.pos[i]; nodes.push(nb(g, p.x, p.y, `whole ring${p.ring}`)); });
+  Ashow.forEach((g, i) => { const p = R.pos[i]; nodes.push(nb(g, p.x, p.y, `whole ring${p.ring}`, roleMark(glyph, g))); });
   if (overflow) {
     const p = R.pos[R.shown - 1]; // last outer slot → swap to sorted list
     nodes.push(html`<button class="egonode more overflow" data-more="1" style="left:${p.x}%;top:${p.y}%">+${A.length - nReal}</button>`);

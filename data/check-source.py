@@ -630,12 +630,68 @@ def check_cross(rep, syms):
                          f"variant {tw} denotes r:{ref_of(tw)} but canonical {g} is "
                          f"r:{ref_of(g)} — shape-only fold, or should it be a confusable?")
 
+    check_implicit_shares(rep, syms, ref_of)
+
     # A spine entry with no symbol file is a dangling reference. The reverse (a file
     # not in the spine) is NOT flagged — load_symbols appends those sorted by design,
     # which is exactly how the promoted-but-unsequenced Kangxi radicals ride along.
     spine = set(json.loads((SYM / "_spine.json").read_text(encoding="utf-8"))["order"])
     for g in spine - set(syms):
         rep.warn("_spine.json", f"{g} listed but has no symbol file")
+
+
+def check_implicit_shares(rep, syms, ref_of):
+    """Two glyphs whose English glosses slug alike share one referent without anyone
+    having said so: 辛 'bitter' lands on 苦's r:bitter, 蒸 'to steam' once joined 气's
+    vapour. The slug is only a handle; whether two words name the same thing is a
+    claim about the thing, so each such share must be confirmed in
+    data/shared-referents.json (or the gloss changed). Only the PRIMARY referent is
+    implicit — senses[].denotes and denotes.jp are typed on purpose. Variant twins and
+    script forms fold onto one node anyway, so they never count as a share. Warn, not
+    fail: the call is editorial."""
+    path = DATA / "shared-referents.json"
+    confirmed = {k: set(v) for k, v in json.loads(path.read_text(encoding="utf-8")).items()
+                 if not k.startswith("_")} if path.exists() else {}
+
+    # fold twins (variants, script forms) into one group each: union-find
+    root = {}
+    def find(g):
+        while root.get(g, g) != g:
+            g = root[g]
+        return g
+    def join(a, b):
+        root[find(a)] = find(b)
+    for g, s in syms.items():
+        for t in s.get("variants") or []:
+            join(t, g)
+        for k in ("simplified", "traditional"):
+            for e in (s.get("script") or {}).get(k) or []:
+                if isinstance(e, dict) and _str(e.get("glyph")):
+                    join(e["glyph"], g)
+
+    by_ref = {}
+    for g in syms:
+        by_ref.setdefault(ref_of(g), []).append(g)
+    for ref, gs in sorted(by_ref.items()):
+        ok = confirmed.get(ref, set())
+        groups = {}
+        for g in gs:
+            groups.setdefault(find(g), []).append(g)
+        # a fold group counts as confirmed if any of its members is listed
+        reps = list(groups.values())
+        if len(reps) < 2:
+            continue
+        open_ = [m for m in reps if not ok & set(m)]
+        if open_:
+            rep.warn("shared-referents.json",
+                     f"r:{ref} is shared by {' '.join(m[0] for m in reps)} only because their "
+                     f"glosses slug alike; unconfirmed: {' '.join(m[0] for m in open_)} "
+                     f"(confirm here, or re-gloss / split)")
+    for ref, gs in confirmed.items():
+        stale = sorted(g for g in gs if g not in syms or ref_of(g) != ref)
+        if stale:
+            rep.warn("shared-referents.json", f"r:{ref} lists {' '.join(stale)}, which "
+                     f"no longer denote it")
 
 
 def check_stroke_counts(rep, syms):
