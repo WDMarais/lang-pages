@@ -11693,7 +11693,7 @@
     {
       "id": "r:steam",
       "kind": "referent",
-      "label": "to steam",
+      "label": "steam",
       "images": [
         {
           "file": "steam-01.webp",
@@ -12090,6 +12090,11 @@
       "script": {
         "same": true
       }
+    },
+    {
+      "id": "r:steam-cook",
+      "kind": "referent",
+      "label": "to steam-cook"
     },
     {
       "id": "g:烟",

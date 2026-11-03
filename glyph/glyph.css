@@ -71,6 +71,21 @@
 }
 .gl-chip:hover { border-color: var(--gold, #B08D57); transform: translateY(-1px); }
 .gl-chip.frontier { border-style: dashed; color: #9A8A6A; }
+
+/* a part chip with its role in this char: 予 over "声 yǔ" */
+.gl-chip-noted { display: inline-flex; flex-direction: column; align-items: center; gap: .3rem; }
+.gl-chip-note {
+  display: inline-flex; align-items: center; gap: .25rem;
+  font-family: system-ui, sans-serif; font-size: .78rem; color: #6B6455; white-space: nowrap;
+}
+.gl-role {
+  font-family: var(--zh, 'LXGW WenKai', serif); font-size: .8rem; line-height: 1;
+  padding: .12rem .22rem; border-radius: 2px; color: #fff;
+}
+.gl-role.semantic { background: #4F7A5A; }
+.gl-role.phonetic { background: #B5523B; }
+.gl-role.form     { background: #8E8676; }
+.gl-role-key { font-size: .8rem; color: #6B6455; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; }
 .gl-none { font-size: .78rem; color: #B5AE9F; font-style: italic; }
 .gl-ref  { font-size: .95rem; color: var(--navy, #1E2A4A); }
 
