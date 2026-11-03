@@ -2436,7 +2436,8 @@
     {
       "from": "g:殳",
       "to": "g:段",
-      "kind": "composes"
+      "kind": "composes",
+      "role": "semantic:orig"
     },
     {
       "from": "g:段",
@@ -8812,7 +8813,7 @@
       "from": "g:艸",
       "to": "g:荐",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic:orig"
     },
     {
       "from": "g:存",
@@ -8836,7 +8837,7 @@
       "from": "g:艸",
       "to": "g:蒸",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic:orig"
     },
     {
       "from": "g:烝",
@@ -9603,7 +9604,7 @@
       "from": "g:頁",
       "to": "g:预",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic:orig"
     },
     {
       "from": "g:几",

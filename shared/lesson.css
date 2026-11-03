@@ -145,3 +145,42 @@ body.show-py .cook-py { display: block; }
 .answer details { margin-top:.8rem; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:.7rem .9rem; }
 .answer summary { cursor:pointer; color:var(--gold); }
 .answer p { line-height:1.75; margin:.65rem 0 0; }
+
+/* ── 字 panel (shared/lesson-glyphs.js): meaning-part groups + sound-part pairs ── */
+.lg-half { margin-top: 1.4rem; }
+.lg-h { font-size: var(--fs-sub); color: var(--navy); margin: 0 0 .7rem; }
+.lg-h .en { font-size: var(--fs-label); color: var(--muted); font-weight: 400; }
+.lg-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .7rem; }
+.lg-group { display: flex; gap: .8rem; align-items: center; background: var(--white);
+            border: 1px solid var(--border); border-radius: 10px; padding: .6rem .7rem; }
+section.bg-white .lg-group, section.bg-white .lg-pair { background: var(--cream); }
+.lg-part { flex: 0 0 4.6rem; display: flex; flex-direction: column; align-items: center; gap: .2rem;
+           text-decoration: none; color: var(--green); text-align: center; }
+.lg-part img { width: 4.2rem; height: 3.2rem; object-fit: cover; border-radius: 6px; }
+.lg-part-g { font-size: 1.7rem; line-height: 1.3; }
+.lg-part-gloss { font-size: var(--fs-label); color: var(--muted); }
+.lg-q { color: var(--muted); }
+/* a meaning part that fitted only an older sense: no picture, dashed, muted */
+.lg-group.lg-orig { border-style: dashed; }
+.lg-orig .lg-part { color: var(--muted); }
+.lg-members { display: flex; flex-wrap: wrap; gap: .4rem; }
+.lg-glyph { display: inline-flex; flex-direction: column; align-items: center; min-width: 2.8rem;
+            padding: .3rem .45rem; border: 1px solid var(--border); border-radius: 6px;
+            background: var(--white); color: var(--navy); text-decoration: none; }
+.lg-glyph:hover { border-color: var(--gold); }
+.lg-g { font-size: 1.6rem; line-height: 1.1; }
+.lg-py { font-size: var(--fs-label); color: var(--red); }
+.lg-pairs { display: grid; gap: .45rem; }
+.lg-pair { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; background: var(--white);
+           border: 1px solid var(--border); border-left: 4px solid var(--border); border-radius: 10px; padding: .45rem .7rem; }
+.lg-arrow { color: var(--muted); }
+.lg-grade { font-size: var(--fs-label-zh); margin-left: auto; }
+.lg-grade .en { font-size: var(--fs-label); color: var(--muted); }
+.lg-same, .lg-tone { border-left-color: var(--green); }
+.lg-same .lg-grade, .lg-tone .lg-grade { color: var(--green); }
+.lg-near { border-left-color: var(--gold); }
+.lg-near .lg-grade { color: var(--gold); }
+.lg-drifted { border-left-color: var(--muted); }
+.lg-drifted .lg-grade { color: var(--muted); }
+.lg-play { cursor: pointer; border: 1px solid var(--border); background: var(--white); color: var(--navy);
+           border-radius: 50%; width: 2rem; height: 2rem; font-size: .8rem; }

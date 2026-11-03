@@ -277,3 +277,16 @@ body.visitor .graph-cols > .graph-right { position: static; margin: 0; }
   .band-label { flex-basis: 3.2rem; }
   .chip { width: 2.6rem; height: 2.6rem; font-size: 1.4rem; }
 }
+
+/* role mark (ROLES in graphdata.js): what the part does in that char, top-right corner.
+   Same colours as /glyph/'s chips; 古 = meaning of an older sense only. */
+.ec-part { position: relative; }  /* .egonode is already absolute, a containing block */
+.role-mark {
+  position: absolute; top: -.42rem; right: -.42rem;
+  font-family: "LXGW WenKai", serif; font-size: .58rem; line-height: 1;
+  padding: .08rem .14rem; border-radius: 3px; color: #fff; pointer-events: none;
+}
+.role-mark.semantic { background: #4F7A5A; }
+.role-mark.phonetic { background: #B5523B; }
+.role-mark.form     { background: #8E8676; }
+.role-mark.orig     { background: #fff; color: #4F7A5A; box-shadow: inset 0 0 0 1px #4F7A5A; }

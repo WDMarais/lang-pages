@@ -5,6 +5,17 @@
 
 const TAGMAP = { stroke: 'stroke', component: 'comp', char: 'char' };
 
+// A part's job in one char (composes `role`, data/composition-roles.json), in display
+// order. `live` marks the only role whose part may show its PICTURE beside the char:
+// 火 really is the fire in 烟, but 頁 "head" no longer explains 预 "in advance" (orig),
+// 青 only gives 清 its sound, and the 灬 in 馬 is legs, not fire (form).
+const ROLES = {
+  'semantic':      { mark: '义', zh: '表义',   en: 'gives the meaning', cls: 'semantic', live: true },
+  'semantic:orig': { mark: '古', zh: '原义',   en: 'gave the meaning of an older sense', cls: 'orig' },
+  'phonetic':      { mark: '声', zh: '表音',   en: 'gives the sound', cls: 'phonetic' },
+  'form':          { mark: '形', zh: '记号',   en: 'shape only', cls: 'form' },
+};
+
 // loadGraph() → Promise<G>. G is the whole read model a page needs:
 //   byGlyph     glyph        → node            (real + frontier)
 //   byId        node id      → node            (glyphs, words, referents, entities)
@@ -13,18 +24,19 @@ const TAGMAP = { stroke: 'stroke', component: 'comp', char: 'char' };
 //   denotesOf   glyph        → r:… id
 //   parts       glyph        → [glyphs it is built from]
 //   appears     glyph        → [glyphs it appears in]
-//   roleOf      'part>char'  → 'semantic' | 'phonetic' | 'form'  (composition-roles.json;
-//                               absent = not typed yet)
+//   roleOf      'part>char'  → a ROLES key (composition-roles.json; absent = not typed yet)
 //   vocabOf     node id      → [word nodes the glyph composes into]  (語彙, JP view)
 //   refOf       node id      → referent node the glyph denotes       (the meaning)
 //   clusters    cf:…/cg: id  → cluster record (authored association; n-ary payload)
 //   confusOf    node id      → [clusters] the node is in, type=confusable (look-alikes)
 //   cognateOf   node id      → [clusters] the node is in, type=cognate (shared origin)
-function loadGraph() {
+// `base` is the site root as seen from the page: '..' for a page one dir deep (the
+// default), '' (absolute /data/…) for pages deeper than that, e.g. the class lessons.
+function loadGraph(base = '..') {
   return Promise.all([
-    fetch('../data/nodes.json').then(r => r.json()),
-    fetch('../data/edges.json').then(r => r.json()),
-    fetch('../data/bindings.json').then(r => r.json()),
+    fetch(`${base}/data/nodes.json`).then(r => r.json()),
+    fetch(`${base}/data/edges.json`).then(r => r.json()),
+    fetch(`${base}/data/bindings.json`).then(r => r.json()),
   ]).then(([nd, ed, bd]) => {
     const G = {
       nodes: nd.nodes, byGlyph: {}, byId: {}, bindById: {}, refLabel: {},
@@ -39,7 +51,7 @@ function loadGraph() {
         G.refLabel[n.id] = n.label;
         // referent's own curated picture (data/referents.json → node.images), the
         // 义 bay's concrete anchor. First entry wins; pages are one dir deep.
-        if (n.images && n.images.length) { G.refImg[n.id] = `../shared/referents/${n.images[0].file}`; }
+        if (n.images && n.images.length) { G.refImg[n.id] = `${base}/shared/referents/${n.images[0].file}`; }
       }
     });
     ed.edges.forEach(e => {

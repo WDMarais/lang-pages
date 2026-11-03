@@ -85,6 +85,12 @@
 .gl-role.semantic { background: #4F7A5A; }
 .gl-role.phonetic { background: #B5523B; }
 .gl-role.form     { background: #8E8676; }
+/* meaning that fitted only an older sense: the 义 green, washed out */
+.gl-role.orig     { background: #fff; color: #4F7A5A; box-shadow: inset 0 0 0 1px #4F7A5A; }
+/* 出现于 split by role: one line per role, its mark leading */
+.gl-by-role { flex-direction: column; align-items: flex-start; gap: .55rem; }
+.gl-role-group { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.gl-role-group-h { font-size: .8rem; color: #6B6455; min-width: 4.2rem; display: inline-flex; align-items: center; gap: .3rem; }
 .gl-role-key { font-size: .8rem; color: #6B6455; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem; }
 .gl-none { font-size: .78rem; color: #B5AE9F; font-style: italic; }
 .gl-ref  { font-size: .95rem; color: var(--navy, #1E2A4A); }
