@@ -13,6 +13,8 @@ const TAGMAP = { stroke: 'stroke', component: 'comp', char: 'char' };
 //   denotesOf   glyph        → r:… id
 //   parts       glyph        → [glyphs it is built from]
 //   appears     glyph        → [glyphs it appears in]
+//   roleOf      'part>char'  → 'semantic' | 'phonetic' | 'form'  (composition-roles.json;
+//                               absent = not typed yet)
 //   vocabOf     node id      → [word nodes the glyph composes into]  (語彙, JP view)
 //   refOf       node id      → referent node the glyph denotes       (the meaning)
 //   clusters    cf:…/cg: id  → cluster record (authored association; n-ary payload)
@@ -27,7 +29,7 @@ function loadGraph() {
     const G = {
       nodes: nd.nodes, byGlyph: {}, byId: {}, bindById: {}, refLabel: {},
       denotesOf: {}, parts: {}, appears: {}, vocabOf: {}, refOf: {},
-      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {},
+      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {},
     };
     bd.bindings.forEach(b => (G.bindById[b.id] = b));
     nd.nodes.forEach(n => {
@@ -54,6 +56,7 @@ function loadGraph() {
         const f = e.from.slice(2), t = e.to.slice(2);
         (G.appears[f] = G.appears[f] || []).push(t);
         (G.parts[t] = G.parts[t] || []).push(f);
+        if (e.role) { G.roleOf[`${f}>${t}`] = e.role; }
       } else if (e.kind === 'denotes' && e.from.startsWith('g:')) {
         // keep the FIRST denotes edge — that is sense 0 (the readings-block referent).
         // A polysemous glyph emits one edge per sense (生 → r:life, then r:raw); the 义

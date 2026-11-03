@@ -216,13 +216,37 @@ function glyphBody(n, surface) {
   const P = G.parts[surface] || [];
   const A = G.appears[surface] || [];
   const vars = n.variants || [];
+  // a part's job in THIS char (composition-roles.json): its chip says 义 + what it means,
+  // 声 + how it sounds, or 形 (shape only). 预 is not "spear + head": 予 gives yù.
+  const partNote = p => roleNote(G.roleOf[`${p}>${surface}`], p);
+  const usedNote = c => roleNote(G.roleOf[`${surface}>${c}`], c, surface);
+  const typed = P.some(p => G.roleOf[`${p}>${surface}`]) || A.some(c => G.roleOf[`${surface}>${c}`]);
 
   return html`
     <div class="gl-rels">
-      ${relRow('部件', 'built from', P, 'nothing decomposes it — it is a primitive here')}
-      ${relRow('出现于', 'appears in', A, 'nothing in the graph is built from it yet')}
+      ${relRow('部件', 'built from', P, 'nothing decomposes it — it is a primitive here', partNote)}
+      ${relRow('出现于', 'appears in', A, 'nothing in the graph is built from it yet', usedNote)}
       ${vars.length ? relRow('异体', 'variant forms', vars, '') : ''}
+      ${typed ? html`<div class="gl-role-key">
+        <span><span class="gl-role semantic">义</span> 表义<span class="en"> gives the meaning</span></span> ·
+        <span><span class="gl-role phonetic">声</span> 表音<span class="en"> gives the sound</span></span> ·
+        <span><span class="gl-role form">形</span> 记号<span class="en"> shape only</span></span></div>` : ''}
     </div>`;
+}
+
+// The caption under a part chip. `part` plays `role` in some char; on the parts row we
+// say what the part brings (its meaning or its sound), on the appears-in row (`asPart`
+// set) we say what this glyph does in the char it builds, plus that char's sound.
+function roleNote(role, g, asPart) {
+  if (!role) { return ''; }
+  const f = gdFacts(G, g);
+  const short = s => (s || '').split(/[;,]/)[0].replace(/\s*\(.*?\)\s*/g, '').replace(/^to /, '').trim();
+  if (role === 'phonetic') { return html`<span class="gl-role phonetic">声</span>${f.py}`; }
+  if (role === 'semantic') {
+    return asPart ? html`<span class="gl-role semantic">义</span>`
+      : html`<span class="gl-role semantic">义</span><span class="en">${short(f.gloss)}</span>`;
+  }
+  return html`<span class="gl-role form">形</span>`;
 }
 
 function wordBody(n) {
@@ -238,14 +262,21 @@ function wordBody(n) {
     </div>`;
 }
 
-function relRow(zh, en, glyphs, emptyNote) {
+function relRow(zh, en, glyphs, emptyNote, noteOf) {
   if (!glyphs.length && !emptyNote) { return ''; }
+  const chip = g => {
+    const note = noteOf ? noteOf(g) : '';
+    const fr = G.byGlyph[g] && G.byGlyph[g].frontier ? ' frontier' : '';
+    return note
+      ? html`<button class="gl-chip gl-chip-noted${fr}" data-goto="${g}">${g}<span class="gl-chip-note">${note}</span></button>`
+      : html`<button class="gl-chip${fr}" data-goto="${g}">${g}</button>`;
+  };
   return html`
     <div class="gl-rel">
       <div class="gl-rel-label"><span>${zh}</span><span class="en">${en}</span></div>
       <div class="gl-rel-body">
         ${glyphs.length
-          ? glyphs.map(g => html`<button class="gl-chip${G.byGlyph[g] && G.byGlyph[g].frontier ? ' frontier' : ''}" data-goto="${g}">${g}</button>`)
+          ? glyphs.map(chip)
           : html`<span class="gl-none en">${emptyNote}</span>`}
       </div>
     </div>`;
