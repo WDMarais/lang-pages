@@ -284,6 +284,10 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 .title-row{display:flex;align-items:center;gap:8px}
 .navitem .who{font-size:10px;color:#5f6775;letter-spacing:.03em}
 .hint{color:var(--mut);font-size:12px;margin-left:4px}
+.cmt{width:100%;min-height:2.2em;margin-top:8px;background:#0f1218;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:5px 8px;font:inherit;font-size:13px;resize:vertical}
+.cmt:focus{outline:none;border-color:var(--acc)}
+.cmt.has{border-color:var(--warn)}
+.navitem .cm{font-size:11px;color:var(--warn)}
 </style></head><body>
 <div id="nav">
   <h1>__PACK__ · <span id="navcount">__NR__</span></h1>
@@ -294,7 +298,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
   <div id="navlist"></div>
 </div>
 <div id="main"></div>
-<div id="bar"><span>Kept <b id="nk">0</b> · Sentence <span id="nsent">0</span> · Pool <span id="npool">0</span> · Rejected <span class="r" id="nrj">0</span> · Undecided <span id="nu">0</span> <span class="hint" id="scope"></span></span>
+<div id="bar"><span>Kept <b id="nk">0</b> · Sentence <span id="nsent">0</span> · Pool <span id="npool">0</span> · Rejected <span class="r" id="nrj">0</span> · Undecided <span id="nu">0</span> · Commented <span id="ncm">0</span> <span class="hint" id="scope"></span></span>
 <span class="hint">j/k move · / filter</span>
 <span id="storage" class="storage" title="Browser local-storage used by your Keep/Reject decisions."><span id="sLabel">storage: —</span><span class="sbar"><span class="sfill" id="sFill"></span></span></span>
 <button onclick="exportQC()">Export decisions</button></div>
@@ -339,6 +343,12 @@ function loadDecisions(){
 }
 const dec=loadDecisions();
 function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(dec));}catch(e){alert('Could not save — storage may be full. Export your decisions now.');}counts();}
+// Free-text comments per image (questions for Claude, why a reject, a better crop…),
+// kept beside the decisions and carried in the export as `comment`.
+const CM_KEY='qcnote:'+PACK;
+const cmt=(()=>{try{return JSON.parse(localStorage.getItem(CM_KEY)||'{}');}catch(e){return {};}})();
+function saveCmt(p,v){v=v.trim();if(v)cmt[p]=v;else delete cmt[p];
+  try{localStorage.setItem(CM_KEY,JSON.stringify(cmt));}catch(e){alert('Could not save the comment — storage may be full. Export now.');}counts();}
 const LS_QUOTA=5*1024*1024;   // ~5 MB per-origin cap (common browser default)
 function storageBytes(){let n=0;try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);n+=k.length+(localStorage.getItem(k)||'').length;}}catch(e){}return n*2;}
 function fmtMB(b){return (b/1048576).toFixed(b<104857?2:1)+' MB';}
@@ -389,6 +399,7 @@ function counts(){
   let k=0,r=0,u=0,s=0,pl=0;
   DATA.forEach(rad=>imagesOf(rad).forEach(im=>{const d=dec[im.path];if(d==='keep')k++;else if(d==='rej')r++;else if(d==='sentence')s++;else if(d==='pool')pl++;else u++;}));
   nk.textContent=k;nrj.textContent=r;nu.textContent=u;nsent.textContent=s;npool.textContent=pl;
+  ncm.textContent=DATA.reduce((n,rad)=>n+imagesOf(rad).filter(im=>cmt[im.path]).length,0);
   document.getElementById('scope').textContent=who?`(${who} only)`:'';
   document.querySelectorAll('.navitem').forEach(el=>{
     const rad=DATA[+el.dataset.i];const ims=imagesOf(rad);
@@ -443,7 +454,11 @@ function card(im){
       <button class="${state==='pool'?'on-pool':''}" onclick="setD('${im.path}','pool')" title="striking image with no tie to this radical — free sentence pool (the fold skips it)">Pool</button>
       <button class="${state==='rej'?'on-rej':''}" onclick="setD('${im.path}','rej')">Reject</button>
     </div>
+    <textarea class="cmt" rows="1" placeholder="comment (goes in the export)"></textarea>
   </div>`;
+  const ta=c.querySelector('.cmt');ta.value=cmt[im.path]||'';ta.classList.toggle('has',!!ta.value);
+  ta.oninput=()=>ta.classList.toggle('has',!!ta.value.trim());
+  ta.onchange=()=>saveCmt(im.path,ta.value);   // on blur: no re-render, so typing isn't lost
   c.querySelector('.imgwrap').onclick=e=>{if(e.target.tagName==='IMG'){lb.querySelector('img').src=shown(im.path);lb.style.display='flex';}};
   return c;
 }
@@ -474,7 +489,7 @@ function exportQC(){
   // Always the WHOLE pack, never the current filter — a partial export silently
   // reverts to 'undecided' downstream, which reads as a reject.
   const out={generated:new Date().toISOString(),pack:PACK,decisions:[]};
-  DATA.forEach(rad=>rad.images.forEach(im=>out.decisions.push({num:rad.num,slug:rad.slug,glyph:rad.glyph,by:im.by||'',ourRef:rad.ourRef||'',kmean:rad.kmean||'',reps:rad.reps||[],imageAnchor:rad.imageAnchor!==false,keyword:rad.keyword||'',file:im.file,path:im.path,declared:im.declared,drift:im.drift||'',missing:!!im.missing,license:im.license,licenseOk:licOk(im.license),decision:dec[im.path]||'undecided',title:im.title||'',credit:im.credit,source:im.source,notes:im.notes||''})));
+  DATA.forEach(rad=>rad.images.forEach(im=>out.decisions.push({num:rad.num,slug:rad.slug,glyph:rad.glyph,by:im.by||'',ourRef:rad.ourRef||'',kmean:rad.kmean||'',reps:rad.reps||[],imageAnchor:rad.imageAnchor!==false,keyword:rad.keyword||'',file:im.file,path:im.path,declared:im.declared,drift:im.drift||'',missing:!!im.missing,license:im.license,licenseOk:licOk(im.license),decision:dec[im.path]||'undecided',title:im.title||'',credit:im.credit,source:im.source,notes:im.notes||'',comment:cmt[im.path]||''})));
   const b=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='qc-decisions.json';a.click();
 }
