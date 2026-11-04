@@ -1,0 +1,1955 @@
+{
+  "_doc": "Sentences, one record per language; see data/sentences_io.py.",
+  "sentences": [
+    {
+      "id": "box-01-cn",
+      "lang": "cn",
+      "text": "小鸟飞进木头鸟箱",
+      "en": "a small bird flying into a nest box",
+      "seg": [
+        {
+          "t": "小鸟",
+          "w": "小鸟"
+        },
+        {
+          "t": "飞",
+          "g": "飞"
+        },
+        {
+          "t": "进",
+          "g": "进"
+        },
+        {
+          "t": "木头",
+          "w": "木头"
+        },
+        {
+          "t": "鸟箱",
+          "w": "鸟箱"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "box-01-jp",
+      "lang": "jp",
+      "text": "巣箱に入る小鳥",
+      "en": "a small bird flying into a nest box",
+      "seg": [
+        {
+          "t": "巣箱",
+          "w": "巣箱"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "入る",
+          "w": "入る"
+        },
+        {
+          "t": "小鳥",
+          "w": "小鳥"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cinema-01-cn",
+      "lang": "cn",
+      "text": "电影院里：红色的座位，前面是大银幕",
+      "en": "inside a cinema: red seats facing the big screen",
+      "seg": [
+        {
+          "t": "电影院",
+          "w": "电影院"
+        },
+        {
+          "t": "里",
+          "g": "里"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "红色",
+          "w": "红色"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "座位",
+          "w": "座位"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "前面",
+          "w": "前面"
+        },
+        {
+          "t": "是",
+          "w": "是"
+        },
+        {
+          "t": "大",
+          "g": "大"
+        },
+        {
+          "t": "银幕",
+          "w": "银幕"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cinema-02-cn",
+      "lang": "cn",
+      "text": "灯关了，电影快开始了",
+      "en": "lights down, the film is about to start",
+      "seg": [
+        {
+          "t": "灯",
+          "w": "灯"
+        },
+        {
+          "t": "关",
+          "w": "关"
+        },
+        {
+          "t": "了，"
+        },
+        {
+          "t": "电影",
+          "w": "电影"
+        },
+        {
+          "t": "快",
+          "w": "快"
+        },
+        {
+          "t": "开始",
+          "w": "开始"
+        },
+        {
+          "t": "了"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cinema-03-cn",
+      "lang": "cn",
+      "text": "上海的老电影院：大上海电影院",
+      "en": "an old Shanghai cinema: the Metropol (大上海)",
+      "seg": [
+        {
+          "t": "上海",
+          "w": "上海"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "老",
+          "g": "老"
+        },
+        {
+          "t": "电影院",
+          "w": "电影院"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "大",
+          "g": "大"
+        },
+        {
+          "t": "上海",
+          "w": "上海"
+        },
+        {
+          "t": "电影院",
+          "w": "电影院"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cliff-01-cn",
+      "lang": "cn",
+      "text": "海边的悬崖",
+      "en": "a sea cliff",
+      "seg": [
+        {
+          "t": "海边",
+          "w": "海边"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "悬崖",
+          "w": "悬崖"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cliff-01-jp",
+      "lang": "jp",
+      "text": "海辺の崖",
+      "en": "a sea cliff",
+      "seg": [
+        {
+          "t": "海辺",
+          "w": "海辺"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "崖",
+          "w": "崖"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cover-01-cn",
+      "lang": "cn",
+      "text": "黑鹭用翅膀盖住水面",
+      "en": "a black heron covering the water with its wings",
+      "seg": [
+        {
+          "t": "黑鹭",
+          "w": "黑鹭"
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "翅膀",
+          "w": "翅膀"
+        },
+        {
+          "t": "盖住",
+          "w": "盖住"
+        },
+        {
+          "t": "水面",
+          "w": "水面"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "cover-01-jp",
+      "lang": "jp",
+      "text": "翼で水面をおおうサギ",
+      "en": "a black heron covering the water with its wings",
+      "seg": [
+        {
+          "t": "翼",
+          "w": "翼"
+        },
+        {
+          "t": "で"
+        },
+        {
+          "t": "水面",
+          "w": "水面"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "おおう",
+          "w": "おおう"
+        },
+        {
+          "t": "サギ",
+          "w": "サギ"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "divination-02-cn",
+      "lang": "cn",
+      "text": "刻着卜辞的龟甲",
+      "en": "a turtle shell carved with divination inscriptions",
+      "seg": [
+        {
+          "t": "刻",
+          "w": "刻"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "卜辞",
+          "w": "卜辞"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "龟甲",
+          "w": "龟甲"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "divination-02-jp",
+      "lang": "jp",
+      "text": "占いの文字が刻まれた亀の甲羅",
+      "en": "a turtle shell carved with divination inscriptions",
+      "seg": [
+        {
+          "t": "占い",
+          "w": "占い"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "文字",
+          "w": "文字"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "刻ま",
+          "w": "刻む"
+        },
+        {
+          "t": "れた"
+        },
+        {
+          "t": "亀",
+          "w": "亀"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "甲羅",
+          "w": "甲羅"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "down-box-01-cn",
+      "lang": "cn",
+      "text": "一个石头门框",
+      "en": "a stone doorway frame",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "石头",
+          "w": "石头"
+        },
+        {
+          "t": "门框",
+          "w": "门框"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "down-box-01-jp",
+      "lang": "jp",
+      "text": "石の門枠",
+      "en": "a stone doorway frame",
+      "seg": [
+        {
+          "t": "石",
+          "w": "石"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "門",
+          "g": "門"
+        },
+        {
+          "t": "枠",
+          "w": "枠"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "earth-01-cn",
+      "lang": "cn",
+      "text": "田边的一堆土",
+      "en": "a heap of earth beside a field",
+      "seg": [
+        {
+          "t": "田边",
+          "w": "田边"
+        },
+        {
+          "t": "的一堆"
+        },
+        {
+          "t": "土",
+          "g": "土"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "earth-01-jp",
+      "lang": "jp",
+      "text": "畑のそばの土の山",
+      "en": "a heap of earth beside a field",
+      "seg": [
+        {
+          "t": "畑",
+          "w": "畑"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "そば",
+          "w": "そば"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "土",
+          "g": "土"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "山",
+          "g": "山"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "enclosure-01-cn",
+      "lang": "cn",
+      "text": "用围栏围起来的园子",
+      "en": "a fenced enclosure",
+      "seg": [
+        {
+          "t": "用"
+        },
+        {
+          "t": "围栏",
+          "w": "围栏"
+        },
+        {
+          "t": "围起来",
+          "w": "围起来"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "园子",
+          "w": "园子"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "enclosure-01-jp",
+      "lang": "jp",
+      "text": "柵で囲まれた場所",
+      "en": "a fenced enclosure",
+      "seg": [
+        {
+          "t": "柵",
+          "w": "柵"
+        },
+        {
+          "t": "で"
+        },
+        {
+          "t": "囲ま",
+          "w": "囲む"
+        },
+        {
+          "t": "れた"
+        },
+        {
+          "t": "場所",
+          "w": "場所"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "enter-01-cn",
+      "lang": "cn",
+      "text": "从旋转门出入的人",
+      "en": "people going in and out through a revolving door",
+      "seg": [
+        {
+          "t": "从"
+        },
+        {
+          "t": "旋转门",
+          "w": "旋转门"
+        },
+        {
+          "t": "出入",
+          "w": "出入"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "人",
+          "g": "人"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "enter-01-jp",
+      "lang": "jp",
+      "text": "回転ドアを出入りする人たち",
+      "en": "people going in and out through a revolving door",
+      "seg": [
+        {
+          "t": "回転",
+          "w": "回転"
+        },
+        {
+          "t": "ドア",
+          "w": "ドア"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "出入り",
+          "w": "出入り"
+        },
+        {
+          "t": "する",
+          "w": "する"
+        },
+        {
+          "t": "人",
+          "g": "人"
+        },
+        {
+          "t": "たち",
+          "w": "たち"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "evening-01-cn",
+      "lang": "cn",
+      "text": "傍晚的月亮",
+      "en": "the moon at dusk",
+      "seg": [
+        {
+          "t": "傍晚",
+          "w": "傍晚"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "月亮",
+          "w": "月亮"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "evening-01-jp",
+      "lang": "jp",
+      "text": "夕方の月",
+      "en": "the moon at dusk",
+      "seg": [
+        {
+          "t": "夕方",
+          "w": "夕方"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "月",
+          "g": "月"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "follow-behind-01-cn",
+      "lang": "cn",
+      "text": "五个人在雪地里一个跟着一个走",
+      "en": "five people walking in single file across the snow",
+      "seg": [
+        {
+          "t": "五个"
+        },
+        {
+          "t": "人",
+          "g": "人"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "雪地",
+          "w": "雪地"
+        },
+        {
+          "t": "里",
+          "g": "里"
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "跟着",
+          "w": "跟着"
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "走",
+          "g": "走"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "follow-behind-01-jp",
+      "lang": "jp",
+      "text": "一列になって雪の上を歩く五人",
+      "en": "five people walking in single file across the snow",
+      "seg": [
+        {
+          "t": "一",
+          "g": "一"
+        },
+        {
+          "t": "列",
+          "w": "列"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "なっ",
+          "w": "なる"
+        },
+        {
+          "t": "て"
+        },
+        {
+          "t": "雪",
+          "w": "雪"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "上",
+          "g": "上"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "歩く",
+          "w": "歩く"
+        },
+        {
+          "t": "五",
+          "g": "五"
+        },
+        {
+          "t": "人",
+          "g": "人"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "hiding-enclosure-01-cn",
+      "lang": "cn",
+      "text": "一只猫藏在毯子下面",
+      "en": "a cat hiding under a blanket",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "猫",
+          "w": "猫"
+        },
+        {
+          "t": "藏",
+          "w": "藏"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "毯子",
+          "w": "毯子"
+        },
+        {
+          "t": "下面",
+          "w": "下面"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "hiding-enclosure-01-jp",
+      "lang": "jp",
+      "text": "毛布の下に隠れる猫",
+      "en": "a cat hiding under a blanket",
+      "seg": [
+        {
+          "t": "毛布",
+          "w": "毛布"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "下",
+          "g": "下"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "隠れる",
+          "w": "隠れる"
+        },
+        {
+          "t": "猫",
+          "w": "猫"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "ice-01-cn",
+      "lang": "cn",
+      "text": "水边结的冰",
+      "en": "ice at the water's edge",
+      "seg": [
+        {
+          "t": "水边",
+          "w": "水边"
+        },
+        {
+          "t": "结",
+          "w": "结"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "冰",
+          "w": "冰"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "ice-01-jp",
+      "lang": "jp",
+      "text": "水辺の氷",
+      "en": "ice at the water's edge",
+      "seg": [
+        {
+          "t": "水辺",
+          "w": "水辺"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "氷",
+          "w": "氷"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "knife-01-cn",
+      "lang": "cn",
+      "text": "石头上的一把刀",
+      "en": "a kitchen knife lying on a stone",
+      "seg": [
+        {
+          "t": "石头",
+          "w": "石头"
+        },
+        {
+          "t": "上",
+          "g": "上"
+        },
+        {
+          "t": "的一把"
+        },
+        {
+          "t": "刀",
+          "g": "刀"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "knife-01-jp",
+      "lang": "jp",
+      "text": "石の上に置かれた包丁",
+      "en": "a kitchen knife lying on a stone",
+      "seg": [
+        {
+          "t": "石",
+          "w": "石"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "上",
+          "g": "上"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "置か",
+          "w": "置く"
+        },
+        {
+          "t": "れた"
+        },
+        {
+          "t": "包丁",
+          "w": "包丁"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "lid-01-cn",
+      "lang": "cn",
+      "text": "一个锅盖",
+      "en": "a pot lid",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "锅盖",
+          "w": "锅盖"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "lid-01-jp",
+      "lang": "jp",
+      "text": "鍋のふた",
+      "en": "a pot lid",
+      "seg": [
+        {
+          "t": "鍋",
+          "w": "鍋"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "ふた",
+          "w": "ふた"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "live-fish-01-cn",
+      "lang": "cn",
+      "text": "香港一家餐厅的鱼缸：活的石斑鱼",
+      "en": "a Hong Kong restaurant's tank of live groupers",
+      "seg": [
+        {
+          "t": "香港",
+          "w": "香港"
+        },
+        {
+          "t": "一家"
+        },
+        {
+          "t": "餐厅",
+          "w": "餐厅"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "鱼缸",
+          "w": "鱼缸"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "活",
+          "g": "活"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "石斑鱼",
+          "w": "石斑鱼"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "live-fish-01-jp",
+      "lang": "jp",
+      "text": "香港の料理店の生け簀：生きたハタ",
+      "en": "a Hong Kong restaurant's tank of live groupers",
+      "seg": [
+        {
+          "t": "香港",
+          "w": "香港"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "料理",
+          "w": "料理"
+        },
+        {
+          "t": "店",
+          "w": "店"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "生け簀",
+          "w": "生け簀"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "生き",
+          "w": "生きる"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "ハタ",
+          "w": "ハタ"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "market-regulation-office-01-cn",
+      "lang": "cn",
+      "text": "深圳市市场监督管理局",
+      "en": "Shenzhen's market regulator",
+      "seg": [
+        {
+          "t": "深圳市",
+          "w": "深圳市"
+        },
+        {
+          "t": "市场",
+          "w": "市场"
+        },
+        {
+          "t": "监督",
+          "w": "监督"
+        },
+        {
+          "t": "管理局",
+          "w": "管理局"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "market-regulation-office-02-cn",
+      "lang": "cn",
+      "text": "重庆市市场监督管理局",
+      "en": "Chongqing's market regulator",
+      "seg": [
+        {
+          "t": "重庆市",
+          "w": "重庆市"
+        },
+        {
+          "t": "市场",
+          "w": "市场"
+        },
+        {
+          "t": "监督",
+          "w": "监督"
+        },
+        {
+          "t": "管理局",
+          "w": "管理局"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "market-regulation-office-03-cn",
+      "lang": "cn",
+      "text": "云南祥云县市场监督管理局",
+      "en": "the county office in Xiangyun, Yunnan",
+      "seg": [
+        {
+          "t": "云南",
+          "w": "云南"
+        },
+        {
+          "t": "祥云县",
+          "w": "祥云县"
+        },
+        {
+          "t": "市场",
+          "w": "市场"
+        },
+        {
+          "t": "监督",
+          "w": "监督"
+        },
+        {
+          "t": "管理局",
+          "w": "管理局"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "market-regulation-office-04-cn",
+      "lang": "cn",
+      "text": "山东临朐县市场监督管理局",
+      "en": "the county office in Linqu, Shandong",
+      "seg": [
+        {
+          "t": "山东",
+          "w": "山东"
+        },
+        {
+          "t": "临朐县",
+          "w": "临朐县"
+        },
+        {
+          "t": "市场",
+          "w": "市场"
+        },
+        {
+          "t": "监督",
+          "w": "监督"
+        },
+        {
+          "t": "管理局",
+          "w": "管理局"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "market-regulation-office-05-cn",
+      "lang": "cn",
+      "text": "鲁村市场监督管理所（乡镇）",
+      "en": "a township office, Lucun",
+      "seg": [
+        {
+          "t": "鲁村",
+          "w": "鲁村"
+        },
+        {
+          "t": "市场",
+          "w": "市场"
+        },
+        {
+          "t": "监督管理",
+          "w": "监督管理"
+        },
+        {
+          "t": "所（"
+        },
+        {
+          "t": "乡镇",
+          "w": "乡镇"
+        },
+        {
+          "t": "）"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "menu-01-cn",
+      "lang": "cn",
+      "text": "台湾小吃店的点菜单：在要的菜旁边写数量",
+      "en": "a Taiwanese eatery's order sheet: write how many next to each dish",
+      "seg": [
+        {
+          "t": "台湾",
+          "w": "台湾"
+        },
+        {
+          "t": "小吃店",
+          "w": "小吃店"
+        },
+        {
+          "t": "的点"
+        },
+        {
+          "t": "菜单",
+          "w": "菜单"
+        },
+        {
+          "t": "：在"
+        },
+        {
+          "t": "要",
+          "g": "要"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "菜",
+          "g": "菜"
+        },
+        {
+          "t": "旁边",
+          "w": "旁边"
+        },
+        {
+          "t": "写",
+          "g": "写"
+        },
+        {
+          "t": "数量",
+          "w": "数量"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "menu-01-jp",
+      "lang": "jp",
+      "text": "台湾の食堂の注文票：欲しい料理に数を書く",
+      "en": "a Taiwanese eatery's order sheet: write how many next to each dish",
+      "seg": [
+        {
+          "t": "台湾",
+          "w": "台湾"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "食堂",
+          "w": "食堂"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "注文",
+          "w": "注文"
+        },
+        {
+          "t": "票",
+          "w": "票"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "欲しい",
+          "w": "欲しい"
+        },
+        {
+          "t": "料理",
+          "w": "料理"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "数",
+          "g": "数"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "書く",
+          "w": "書く"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "menu-02-cn",
+      "lang": "cn",
+      "text": "上海菜馆的菜单，旁边是一笼小笼包",
+      "en": "a Shanghai restaurant's menu, next to a basket of dumplings",
+      "seg": [
+        {
+          "t": "上海",
+          "w": "上海"
+        },
+        {
+          "t": "菜馆",
+          "w": "菜馆"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "菜单",
+          "w": "菜单"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "旁边",
+          "w": "旁边"
+        },
+        {
+          "t": "是",
+          "w": "是"
+        },
+        {
+          "t": "一"
+        },
+        {
+          "t": "笼",
+          "w": "笼"
+        },
+        {
+          "t": "小笼包",
+          "w": "小笼包"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "menu-02-jp",
+      "lang": "jp",
+      "text": "上海料理店のメニューと小籠包",
+      "en": "a Shanghai restaurant's menu, next to a basket of dumplings",
+      "seg": [
+        {
+          "t": "上海",
+          "w": "上海"
+        },
+        {
+          "t": "料理",
+          "w": "料理"
+        },
+        {
+          "t": "店",
+          "w": "店"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "メニュー",
+          "w": "メニュー"
+        },
+        {
+          "t": "と"
+        },
+        {
+          "t": "小籠包",
+          "w": "小籠包"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "mouth-01-cn",
+      "lang": "cn",
+      "text": "鳄鱼张开大口",
+      "en": "an alligator with its mouth wide open",
+      "seg": [
+        {
+          "t": "鳄鱼",
+          "w": "鳄鱼"
+        },
+        {
+          "t": "张开",
+          "w": "张开"
+        },
+        {
+          "t": "大",
+          "g": "大"
+        },
+        {
+          "t": "口",
+          "g": "口"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "mouth-01-jp",
+      "lang": "jp",
+      "text": "大きな口を開けたワニ",
+      "en": "an alligator with its mouth wide open",
+      "seg": [
+        {
+          "t": "大きな",
+          "w": "大きな"
+        },
+        {
+          "t": "口",
+          "g": "口"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "開け",
+          "w": "開ける"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "ワニ",
+          "w": "ワニ"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "open-box-01-cn",
+      "lang": "cn",
+      "text": "一个打开的纸箱",
+      "en": "an open cardboard box",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "打开",
+          "w": "打开"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "纸箱",
+          "w": "纸箱"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "open-box-01-jp",
+      "lang": "jp",
+      "text": "ふたの開いた段ボール箱",
+      "en": "an open cardboard box",
+      "seg": [
+        {
+          "t": "ふた",
+          "w": "ふた"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "開い",
+          "w": "開く"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "段ボール",
+          "w": "段ボール"
+        },
+        {
+          "t": "箱",
+          "w": "箱"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "person-01-cn",
+      "lang": "cn",
+      "text": "很多人的脸",
+      "en": "the faces of many people",
+      "seg": [
+        {
+          "t": "很多"
+        },
+        {
+          "t": "人",
+          "g": "人"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "脸",
+          "w": "脸"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "person-01-jp",
+      "lang": "jp",
+      "text": "たくさんの人の顔",
+      "en": "the faces of many people",
+      "seg": [
+        {
+          "t": "たくさん",
+          "w": "たくさん"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "人",
+          "g": "人"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "顔",
+          "w": "顔"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "power-01-cn",
+      "lang": "cn",
+      "text": "很有力气的手臂",
+      "en": "a man flexing a strong arm",
+      "seg": [
+        {
+          "t": "很",
+          "g": "很"
+        },
+        {
+          "t": "有",
+          "g": "有"
+        },
+        {
+          "t": "力气",
+          "w": "力气"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "手臂",
+          "w": "手臂"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "power-01-jp",
+      "lang": "jp",
+      "text": "力こぶを見せる男の人",
+      "en": "a man flexing a strong arm",
+      "seg": [
+        {
+          "t": "力こぶ",
+          "w": "力こぶ"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "見せる",
+          "w": "見せる"
+        },
+        {
+          "t": "男の人",
+          "w": "男の人"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "right-hand-01-cn",
+      "lang": "cn",
+      "text": "一只张开的手",
+      "en": "an open hand",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "张开",
+          "w": "张开"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "手",
+          "g": "手"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "right-hand-01-jp",
+      "lang": "jp",
+      "text": "開いた手",
+      "en": "an open hand",
+      "seg": [
+        {
+          "t": "開い",
+          "w": "開く"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "手",
+          "w": "手"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "samr-01-cn",
+      "lang": "cn",
+      "text": "国家市场监督管理总局 大门（北京）",
+      "en": "the SAMR entrance, Beijing",
+      "seg": [
+        {
+          "t": "国家",
+          "w": "国家"
+        },
+        {
+          "t": "市场",
+          "w": "市场"
+        },
+        {
+          "t": "监督管理",
+          "w": "监督管理"
+        },
+        {
+          "t": "总局",
+          "w": "总局"
+        },
+        {
+          "t": " "
+        },
+        {
+          "t": "大门",
+          "w": "大门"
+        },
+        {
+          "t": "（"
+        },
+        {
+          "t": "北京",
+          "w": "北京"
+        },
+        {
+          "t": "）"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "scholar-01-cn",
+      "lang": "cn",
+      "text": "一位学者的铜像",
+      "en": "a bronze statue of a scholar",
+      "seg": [
+        {
+          "t": "一位"
+        },
+        {
+          "t": "学者",
+          "w": "学者"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "铜像",
+          "w": "铜像"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "scholar-01-jp",
+      "lang": "jp",
+      "text": "学者の銅像",
+      "en": "a bronze statue of a scholar",
+      "seg": [
+        {
+          "t": "学者",
+          "w": "学者"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "銅像",
+          "w": "銅像"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "seal-01-cn",
+      "lang": "cn",
+      "text": "一个旧印和一个红色蜡印",
+      "en": "an old seal and a red wax seal",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "旧印",
+          "w": "旧印"
+        },
+        {
+          "t": "和一个"
+        },
+        {
+          "t": "红色",
+          "w": "红色"
+        },
+        {
+          "t": "蜡印",
+          "w": "蜡印"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "seal-01-jp",
+      "lang": "jp",
+      "text": "古い印と赤い封蝋の印",
+      "en": "an old seal and a red wax seal",
+      "seg": [
+        {
+          "t": "古い",
+          "w": "古い"
+        },
+        {
+          "t": "印",
+          "w": "印"
+        },
+        {
+          "t": "と"
+        },
+        {
+          "t": "赤い",
+          "w": "赤い"
+        },
+        {
+          "t": "封蝋",
+          "w": "封蝋"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "印",
+          "w": "印"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "signboard-01-cn",
+      "lang": "cn",
+      "text": "招牌：店门上面的大字“龙津美食”",
+      "en": "a shop sign (招牌): the big neon name over a food shop",
+      "seg": [
+        {
+          "t": "招牌",
+          "w": "招牌"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "店门",
+          "w": "店门"
+        },
+        {
+          "t": "上面",
+          "w": "上面"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "大字",
+          "w": "大字"
+        },
+        {
+          "t": "“"
+        },
+        {
+          "t": "龙津",
+          "w": "龙津"
+        },
+        {
+          "t": "美食",
+          "w": "美食"
+        },
+        {
+          "t": "”"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "signboard-01-jp",
+      "lang": "jp",
+      "text": "看板：店の上の大きな字「龍津美食」",
+      "en": "a shop sign (招牌): the big neon name over a food shop",
+      "seg": [
+        {
+          "t": "看板",
+          "w": "看板"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "店",
+          "w": "店"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "上",
+          "g": "上"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "大きな",
+          "w": "大きな"
+        },
+        {
+          "t": "字",
+          "w": "字"
+        },
+        {
+          "t": "「"
+        },
+        {
+          "t": "龍",
+          "g": "龍"
+        },
+        {
+          "t": "津",
+          "w": "津"
+        },
+        {
+          "t": "美食",
+          "w": "美食"
+        },
+        {
+          "t": "」"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "spoon-01-cn",
+      "lang": "cn",
+      "text": "一排小汤匙",
+      "en": "a row of spoons",
+      "seg": [
+        {
+          "t": "一排"
+        },
+        {
+          "t": "小",
+          "g": "小"
+        },
+        {
+          "t": "汤匙",
+          "w": "汤匙"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "spoon-01-jp",
+      "lang": "jp",
+      "text": "並んだスプーン",
+      "en": "a row of spoons",
+      "seg": [
+        {
+          "t": "並ん",
+          "w": "並ぶ"
+        },
+        {
+          "t": "だ"
+        },
+        {
+          "t": "スプーン",
+          "w": "スプーン"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "table-01-cn",
+      "lang": "cn",
+      "text": "一张木头小桌子",
+      "en": "a small wooden table",
+      "seg": [
+        {
+          "t": "一张"
+        },
+        {
+          "t": "木头",
+          "w": "木头"
+        },
+        {
+          "t": "小桌子",
+          "w": "小桌子"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "table-01-jp",
+      "lang": "jp",
+      "text": "木の小さな机",
+      "en": "a small wooden table",
+      "seg": [
+        {
+          "t": "木",
+          "w": "木"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "小さな",
+          "w": "小さな"
+        },
+        {
+          "t": "机",
+          "g": "机"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "wrap-01-cn",
+      "lang": "cn",
+      "text": "用毛线包起来的自行车",
+      "en": "a bicycle wrapped in knitting",
+      "seg": [
+        {
+          "t": "用"
+        },
+        {
+          "t": "毛线",
+          "w": "毛线"
+        },
+        {
+          "t": "包",
+          "w": "包"
+        },
+        {
+          "t": "起来",
+          "w": "起来"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "自行车",
+          "w": "自行车"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "wrap-01-jp",
+      "lang": "jp",
+      "text": "毛糸で包まれた自転車",
+      "en": "a bicycle wrapped in knitting",
+      "seg": [
+        {
+          "t": "毛糸",
+          "w": "毛糸"
+        },
+        {
+          "t": "で"
+        },
+        {
+          "t": "包ま",
+          "w": "包む"
+        },
+        {
+          "t": "れた"
+        },
+        {
+          "t": "自転車",
+          "w": "自転車"
+        }
+      ],
+      "checked": false
+    }
+  ]
+}
