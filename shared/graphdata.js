@@ -117,8 +117,11 @@ function gdFacts(G, glyph) {
   const cn = G.bindById[`b:${glyph}@cn`], jp = G.bindById[`b:${glyph}@jp`];
   const py = (cn && cn.readings[0]) || '';
   const kana = (jp && jp.readings[0]) || '';
+  // a Kangxi radical's original sense when it isn't the primary (頁 head, now "page")
+  const orig = ((G.byGlyph[glyph] || {}).senses || []).find(s => s.original);
   return {
     py, kana,
     gloss: (cn && cn.gloss) || (jp && jp.gloss) || '',
+    origGloss: orig ? orig.gloss : '',
   };
 }

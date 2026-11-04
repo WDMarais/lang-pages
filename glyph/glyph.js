@@ -265,7 +265,9 @@ function roleNote(role, g, asPart) {
   const mark = html`<span class="gl-role ${r.cls}">${r.mark}</span>`;
   if (role === 'phonetic') { return html`${mark}${f.py}`; }
   if (role === 'semantic' || role === 'semantic:orig') {
-    return asPart ? mark : html`${mark}<span class="en">${short(f.gloss)}</span>`;
+    // 古: the part as it meant when it gave the char its sense (预 ← 頁 head, not page)
+    const gloss = role === 'semantic:orig' ? (f.origGloss || f.gloss) : f.gloss;
+    return asPart ? mark : html`${mark}<span class="en">${short(gloss)}</span>`;
   }
   return mark;
 }
