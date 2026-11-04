@@ -100,8 +100,10 @@ def main():
     return 0
 
 
-def draft_rows(nums, total):
-    """The decision rows for `nums` (None, said on stderr, when one is not in the gallery)."""
+def draft_rows(nums, total, referent=None):
+    """The decision rows for `nums` (None, said on stderr, when one is not in the gallery).
+    `referent` (a slug) sends them to that referent instead of the glyph's — for a radical
+    whose gallery holds a modern-sense set (疋's bolts of cloth, not its original foot)."""
     gallery = {r["num"]: r for r in json.load(open(DRAFT / "gallery.json", encoding="utf-8"))["radicals"]}
     notes = json.load(open(DRAFT / "notes.json", encoding="utf-8")).get("radicals", {})
     referents = json.load(open(paths.DATA / "referents.json", encoding="utf-8"))
@@ -117,7 +119,7 @@ def draft_rows(nums, total):
         if notes.get(str(n), {}).get("ceiling") == "sentence":
             print(f"  {n} {rad['glyph']}: ceiling = sentence — no touchstone to fold, skipped", file=sys.stderr)
             continue
-        rid = d2g.get(rad["glyph"], f"r:{rad['slug']}")
+        rid = f"r:{referent}" if referent else d2g.get(rad["glyph"], f"r:{rad['slug']}")
         folded = referents.get(rid[2:], {}).get("images", [])
         have_sources = {imaging.source_key(im.get("source", "")) for im in folded}
         rn = notes.get(str(n), {})
@@ -132,7 +134,8 @@ def draft_rows(nums, total):
             rows.append({"num": n, "glyph": rad["glyph"], "slug": rad["slug"], "file": im["id"],
                          "path": im["file"], "title": im.get("title", ""),
                          "credit": im["credit"], "license": im["license"],
-                         "source": im["source"], "decision": "keep"})
+                         "source": im["source"], "decision": "keep",
+                         **({"referent": referent} if referent else {})})
     return rows
 
 
