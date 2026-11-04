@@ -25,6 +25,7 @@ import json, sys
 from collections import defaultdict
 from pathlib import Path
 
+import sentences_io
 from addons import discover
 from paths import ROOT, DATA, read_json
 from symbols_io import (
@@ -57,11 +58,15 @@ def load_referents():
     if not path.exists():
         return {}
     raw = read_json(path)
-    # An image's optional caption ({cn, jp, en}: a sentence about what it shows) rides
-    # along, and so does its solid (data/clips.py SOLIDS: a model shared/solid.js turns).
+    store, lex = sentences_io.load(), sentences_io.lexicon()
+    # An image's optional caption ({cn, jp, en}: a sentence about what it shows; inline
+    # for a clip, else resolved from its data/sentences.json ids) rides along, with the
+    # sentence's linked tokens (`seg`) when it has them, and so does its solid
+    # (data/clips.py SOLIDS: a model shared/solid.js turns).
     return {slug: [{"src": f"../shared/referents/{im['file']}",
                     "credit": im.get("credit", ""), "license": im.get("license", ""),
-                    **({"caption": im["caption"]} if im.get("caption") else {}),
+                    **({"caption": cap} if (cap := sentences_io.caption(im, store)) else {}),
+                    **({"seg": sg} if (sg := sentences_io.segs(im, store, lex)) else {}),
                     **({"solid": im["solid"]} if im.get("solid") else {})}
                    for im in ent.get("images", [])]
             for slug, ent in raw.items()}
@@ -99,6 +104,33 @@ def attach_kangxi_senses(card, sym, ref, refmap, shape=None):
               for role, slug in (("original", ref), ("shape", shape)) if slug and refmap.get(slug)]
     if blocks:
         card["referents"] = blocks
+
+
+def containers(syms, forms):
+    """Every glyph whose authored `composes` reaches one of `forms` (the radical and
+    its variant shapes, 水 + 氵), transitively. A glyph with no card yet (包 before it
+    is carded) can't be known, so it isn't marked: card it to light it up."""
+    memo = {}
+
+    def has(g, seen=()):
+        if g in forms:
+            return True
+        if g not in memo:
+            memo[g] = g not in seen and any(has(p, seen + (g,)) for p in (syms.get(g) or {}).get("composes") or [])
+        return memo[g]
+    return has
+
+
+def mark_radical(card, has):
+    """Per sentenced image: `hit`, the characters in its sentences that contain this
+    card's radical, for the page's highlight toggle. Copies each image, because
+    refmap's image dicts are shared between cards."""
+    for block in card.get("referents", []):
+        imgs = []
+        for im in block["images"]:
+            hit = sorted({ch for toks in (im.get("seg") or {}).values() for t in toks for ch in t["t"] if has(ch)})
+            imgs.append({**im, "hit": hit} if hit else im)
+        block["images"] = imgs
 
 
 def s(v):
@@ -160,6 +192,7 @@ def build_kangxi_page(syms):
                 c["kxNote"] = by_num[e["num"]]["kangxiNote"]
             stamp_audio(c)                    # CN + JP audio → /audio/{cn,jp}/ banks
             attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"))
+            mark_radical(c, containers(syms, {e["glyph"], *e.get("variants", [])}))
             real += 1
         else:
             c = {"stub": True, "glyph": e["glyph"], "kx": e["num"],

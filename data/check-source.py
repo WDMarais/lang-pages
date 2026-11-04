@@ -719,6 +719,42 @@ def check_stroke_counts(rep, syms):
                      f"{sum(got)} of {own} strokes — a part is missing")
 
 
+def check_sentences(rep):
+    """data/sentences.json (docs: data/sentences_io.py) and the photos that point at it.
+    The cut must spell the text back exactly, and every id a photo names must exist in
+    that language. Links to words the graph lacks are the ingest queue, not errors:
+    `uv run data/sentences.py --report` lists them."""
+    spath, rpath = DATA / "sentences.json", DATA / "referents.json"
+    if not spath.exists():
+        return
+    recs, seen = json.loads(spath.read_text(encoding="utf-8")).get("sentences", []), {}
+    for r in recs:
+        where = f"sentences.json {r.get('id')!r}"
+        if not _str(r.get("id")) or r["id"] in seen:
+            rep.err(where, "id missing or duplicated")
+            continue
+        seen[r["id"]] = r
+        if r.get("lang") not in ("cn", "jp"):
+            rep.err(where, f"lang {r.get('lang')!r} not cn / jp")
+        if not _str(r.get("text")):
+            rep.err(where, "text missing or empty")
+        seg = r.get("seg")
+        if seg is not None:
+            if "".join(t.get("t", "") for t in seg) != r.get("text"):
+                rep.err(where, "seg tokens don't spell the text back")
+            if any("w" in t and "g" in t for t in seg):
+                rep.err(where, "a token links both a word (w) and a glyph (g)")
+    if not rpath.exists():
+        return
+    for slug, e in json.loads(rpath.read_text(encoding="utf-8")).items():
+        for im in e.get("images", []):
+            for lang, sid in (im.get("sentence") or {}).items():
+                if sid not in seen or seen[sid].get("lang") != lang:
+                    rep.err(f"referents.json {im.get('file')}", f"sentence.{lang} {sid!r} is not a {lang} record in sentences.json")
+            if im.get("sentence") and im.get("caption"):
+                rep.err(f"referents.json {im.get('file')}", "has both an inline caption and sentence ids (keep one)")
+
+
 def main():
     syms, bad = {}, []
     for f in sorted(SYM.glob("*.json")):
@@ -745,6 +781,7 @@ def main():
     check_kangxi(rep, syms)
     check_sourcing_status(rep)
     check_claims(rep)
+    check_sentences(rep)
     check_kanjidic(rep, syms)
 
     for where, msg in rep.warns:

@@ -1,0 +1,76 @@
+"""Sentences (data/sentences.json): the store's loader and its link to images.
+
+A sentence is its own record, one per language: the CN and the JP sentence about
+the same photo are two sentences, each natural in its language, not a translation
+pair. A referent photo points at them by id:
+
+    referents.json image: {"file": "wrap-01.webp", ..., "sentence": {"cn": "wrap-01-cn", "jp": "wrap-01-jp"}}
+    sentences.json:       {"id": "wrap-01-cn", "lang": "cn", "text": "用毛线包起来的自行车",
+                           "en": "a bicycle wrapped in knitting", "seg": [...]}
+
+`en` is a gloss for the English toggle only. `seg` (filled by data/sentences.py, then
+checked by hand) splits `text` into tokens; a token may link to a word (`w`, a
+words.json surface for that language, or a JP dictionary form) or, failing a word,
+to a glyph (`g`). Links are page-independent; a page derives its own highlights
+from them (e.g. "contains this page's radical").
+
+Ids are opaque handles. Stdlib only: the build imports this; segmenting (jieba,
+fugashi) lives in data/sentences.py, run with uv.
+"""
+from paths import DATA, read_json
+
+PATH = DATA / "sentences.json"
+LANGS = ("cn", "jp")
+
+
+def load():
+    """{id: record}; {} when the store doesn't exist yet."""
+    if not PATH.exists():
+        return {}
+    return {s["id"]: s for s in read_json(PATH)["sentences"]}
+
+
+def lexicon():
+    """What a link can land on: {lang: word surfaces} and the glyph cards."""
+    have = {lang: set() for lang in LANGS}
+    for w in read_json(DATA / "words.json")["words"]:
+        have[w["audience"]].add(w["surface"])
+    return have, {p.stem for p in (DATA / "symbols").glob("*.json")}
+
+
+def tokens(rec, lex):
+    """A record's `seg` for a page: [{t, id?, miss?}]. `id` is the /glyph/ dossier id
+    (w:毛线@cn, g:包); `miss` marks a link to a word or glyph the graph lacks yet."""
+    have, glyphs = lex
+    out = []
+    for t in rec.get("seg") or [{"t": rec["text"]}]:
+        if "w" in t:
+            out.append({"t": t["t"], "id": f"w:{t['w']}@{rec['lang']}",
+                        **({} if t["w"] in have[rec["lang"]] else {"miss": 1})})
+        elif "g" in t:
+            out.append({"t": t["t"], "id": f"g:{t['g']}", **({} if t["g"] in glyphs else {"miss": 1})})
+        else:
+            out.append({"t": t["t"]})
+    return out
+
+
+def segs(im, store, lex):
+    """{lang: tokens} for an image's sentences; None for a clip or an unsentenced photo."""
+    ref = im.get("sentence")
+    return {lang: tokens(store[sid], lex) for lang, sid in ref.items()} if ref else None
+
+
+def caption(im, store):
+    """An image's caption {cn, jp, en}: authored inline (clips), else resolved from its
+    `sentence` ids. en is the CN sentence's gloss (the toggle's one English line)."""
+    if im.get("caption"):
+        return im["caption"]
+    ref = im.get("sentence")
+    if not ref:
+        return None
+    recs = {lang: store[sid] for lang, sid in ref.items()}
+    out = {lang: recs[lang]["text"] for lang in LANGS if lang in recs}
+    gloss = (recs.get("cn") or recs.get("jp") or {}).get("en")
+    if gloss:
+        out["en"] = gloss
+    return out

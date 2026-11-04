@@ -74,26 +74,47 @@ function everyday(c, lang) {
 // toggled language, else its number.
 const roleBadge = (r, i, lang) => (KX_ROLE[r.role] || {})[lang] || String(i + 1);
 
-// An image's caption in the toggled language (data/clips.py CAPTIONS, or authored on
-// a photo in referents.json); '' when it has none.
+// An image's caption in the toggled language (data/clips.py CAPTIONS, or a photo's
+// sentence from data/sentences.json); '' when it has none.
 const capText = (im, lang) => (im.caption || {})[lang] || '';
+
+// The caption as linked tokens, when its sentence is segmented (im.seg[lang]): a
+// token that names a word or glyph links to its /glyph/ dossier (`miss`: not in the
+// graph yet, so it links to the dossier's "absent" answer), and each character that
+// contains this page's radical (im.hit, from the build) is marked. Both only show
+// while the highlight toggle is on (.kx-hl): off, it reads as a plain sentence.
+function capHtml(im, lang) {
+  const toks = (im.seg || {})[lang];
+  if (!toks) { return esc(capText(im, lang)); }
+  const hit = new Set(im.hit || []);
+  const chars = t => [...t].map(ch => hit.has(ch) ? `<mark class="kx-hit">${esc(ch)}</mark>` : esc(ch)).join('');
+  return toks.map(t => t.id
+    ? `<a class="kx-w${t.miss ? ' kx-miss' : ''}" href="/glyph/#${encodeURIComponent(t.id)}" tabindex="-1">${chars(t.t)}</a>`
+    : chars(t.t)).join('');
+}
+const HL = { cn: '标注', jp: '注目', en: 'highlight' };
+const getHl = () => { try { return localStorage.getItem('kx:hl') === '1'; } catch { return false; } };
+const setHl = on => { try { localStorage.setItem('kx:hl', on ? '1' : '0'); } catch { /* per-viewer only */ } };
+const hasSeg = c => (c.referents || []).some(r => (r.images || []).some(im => im.seg));
 
 // One section per sense that has images; badged and labelled only when there are
 // several, so a single-sense radical is just its pictures. Fills `order` for the lightbox.
 // Images within a sense come in a fresh order each load (cards3 shuffled: no fixed
-// position to memorise); the senses themselves keep their authored order.
+// position to memorise), except that a photo with a sentence leads: it carries the
+// sense's example sentence. The senses themselves keep their authored order.
 function senses(c, order, lang) {
   const live = (c.referents || []).filter(r => (r.images || []).length);
   const many = live.length > 1;
   return live.map((r, i) => {
-    const cells = shuffled(r.images).map(im => {
+    const lead = r.images.filter(im => im.seg), rest = r.images.filter(im => !im.seg);
+    const cells = [...lead, ...shuffled(rest)].map(im => {
       order.push({ ...im, label: r.label });
       // A solid (data/clips.py SOLIDS) shows its flat clip badged "3D" until clicked.
       const solid = im.solid ? ` data-solid="${esc(im.solid)}"` : '';
-      return `<figure class="kx-cell"><button class="kx-img" data-k="${order.length - 1}"${solid} title="${esc(r.label)}">
+      return `<figure class="kx-cell${im.seg ? ' kx-lead' : ''}"><button class="kx-img" data-k="${order.length - 1}"${solid} title="${esc(r.label)}">
         <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}">${
         im.solid ? '<span class="kx-3d">3D</span>' : ''}</button>${
-        im.caption ? `<figcaption data-k="${order.length - 1}">${esc(capText(im, lang))}</figcaption>` : ''}</figure>`;
+        im.caption ? `<figcaption data-k="${order.length - 1}">${capHtml(im, lang)}</figcaption>` : ''}</figure>`;
     }).join('');
     const head = many ? `<h2 class="kx-sense-h"><span class="kx-sense-n" data-i="${i}">${esc(roleBadge(r, i, lang))}</span>${esc(r.label)}</h2>` : '';
     return `<section class="kx-sense">${head}<div class="kx-gal">${cells}</div></section>`;
@@ -110,12 +131,14 @@ function render(cards, n) {
   const toggle = Object.entries(LANGS).map(([k, L]) =>
     `<button class="kx-tog" data-lang="${k}" aria-pressed="${k === lang}">${L.tag}</button>`).join('');
   const order = [];
+  let hl = getHl();
+  const hlBtn = hasSeg(c) ? `<button class="kx-hl-tog" aria-pressed="${hl}" title="mark the words in the sentences, and the characters that contain ${esc(c.glyph)}">${HL[lang]}</button>` : '';
   document.getElementById('kx').innerHTML = nav + `<section class="kx-hero">
     <div class="kx-hw" data-char="${esc(c.glyph)}"></div>
     <div class="kx-sound">${sound(c, lang)}</div>
-    <div class="kx-toggle" role="group" aria-label="language">${toggle}</div>
+    <div class="kx-tools"><div class="kx-toggle" role="group" aria-label="language">${toggle}</div>${hlBtn}</div>
     <div class="kx-about">${about(c, lang)}</div></section>
-    <div class="kx-senses">${senses(c, order, lang)}</div>
+    <div class="kx-senses${hl ? ' kx-hl' : ''}">${senses(c, order, lang)}</div>
     <p class="kx-more"><a href="/graph/#${encodeURIComponent(c.glyph)}">${esc(c.glyph)} → 字图 graph</a>
       · <a href="/credits/">图片来源 credits</a></p>` + nav;
 
@@ -128,9 +151,22 @@ function render(cards, n) {
     document.querySelector('.kx-about').innerHTML = about(c, lang);
     const live = (c.referents || []).filter(r => (r.images || []).length);
     document.querySelectorAll('.kx-sense-n').forEach(n => { n.textContent = roleBadge(live[+n.dataset.i], +n.dataset.i, lang); });
-    document.querySelectorAll('.kx-cell figcaption').forEach(f => { f.textContent = capText(order[+f.dataset.k], lang); });
+    document.querySelectorAll('.kx-cell figcaption').forEach(f => { f.innerHTML = capHtml(order[+f.dataset.k], lang); });
     document.querySelectorAll('.kx-tog').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    const hb = document.querySelector('.kx-hl-tog');
+    if (hb) { hb.textContent = HL[lang]; }
   };
+  const hb = document.querySelector('.kx-hl-tog');
+  if (hb) {
+    hb.onclick = () => {
+      hl = !hl;
+      setHl(hl);
+      hb.setAttribute('aria-pressed', String(hl));
+      document.querySelector('.kx-senses').classList.toggle('kx-hl', hl);
+      document.querySelectorAll('.kx-w').forEach(a => { a.tabIndex = hl ? 0 : -1; });
+    };
+    if (hl) { document.querySelectorAll('.kx-w').forEach(a => { a.tabIndex = 0; }); }
+  }
 
   // Lightbox: the image at full size + its attribution (CC BY needs it).
   const lb = document.getElementById('lb');
@@ -140,7 +176,7 @@ function render(cards, n) {
     const im = order[at];
     lb.querySelector('img').src = deckUrl(im.src);
     const cap = capText(im, lang);
-    lb.querySelector('.lb-cap').innerHTML = (cap ? `<div class="lb-caption">${esc(cap)}</div>` : '')
+    lb.querySelector('.lb-cap').innerHTML = (cap ? `<div class="lb-caption${hl ? ' kx-hl' : ''}">${capHtml(im, lang)}</div>` : '')
       + `<div class="lb-credit">${esc(im.label)} · ${esc(im.credit || 'unknown author')}`
       + `${im.license ? ` · ${esc(im.license)}` : ''} · <a href="/credits/#${encodeURIComponent(im.src.split('/').pop())}">credits</a></div>`;
     lb.classList.add('on');
