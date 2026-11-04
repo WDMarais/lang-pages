@@ -4213,12 +4213,14 @@
     {
       "from": "g:頁",
       "to": "g:顶",
-      "kind": "composes"
+      "kind": "composes",
+      "role": "semantic:orig"
     },
     {
       "from": "g:頁",
       "to": "g:題",
-      "kind": "composes"
+      "kind": "composes",
+      "role": "semantic:orig"
     },
     {
       "from": "g:预",
