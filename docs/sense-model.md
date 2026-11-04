@@ -89,7 +89,9 @@ Wiktionary (`data/refs/`), when that differs from modern use: 又 "right hand" (
 row's `referent` (data/kangxi.json) names it, and `kangxiNote` carries the modern use.
 Only the /kangxi/ deck reads it (build-pages' `attach_kangxi_senses`): the card's CN
 gloss becomes the original, and its images are one block per CN sense, the original
-first. Character cards, words and the graph keep the primary. An original sense may
+first. Character cards, words and the graph keep the primary; the graph node only flags
+that sense `"original": true` (build-graph), so a 古 `semantic:orig` part shows what it
+meant when it gave the char its sense (预 ← 頁 "head", not "page"). An original sense may
 share a referent with another radical (自 and 鼻 both r:nose); two primaries still may
 not.
 

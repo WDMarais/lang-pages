@@ -72,6 +72,18 @@ def load_authored():
     return {"edges": d.get("edges", []), "nodes": d.get("nodes", [])}
 
 
+def load_original_senses():
+    """{radical glyph: referent slug} from the Kangxi spine. When the slug isn't the
+    radical's primary (又 right-hand, 頁 head), the node marks that sense `original`,
+    so a part that once gave a char its meaning (预 ← 頁) can be shown with what it
+    meant then, not what it means now ("page")."""
+    p = DATA / "kangxi.json"
+    if not p.exists():
+        return {}
+    return {r["glyph"]: r["referent"] for r in read_json(p).get("radicals", [])
+            if r.get("glyph") and r.get("referent")}
+
+
 def load_kanjidic():
     """Our characters' on/kun readings from KANJIDIC2 (data/kanjidic.json, written by
     fetch-kanjidic.py) — {glyph: {"on": […], "kun": […]} | None}. The open-dictionary
@@ -206,6 +218,7 @@ def build():
             e["role"] = role
         return e
     kanjidic = load_kanjidic()
+    originals = load_original_senses()
     cards_by_source = {"radicals": [], "strokes": []}
     for sym in symbols.values():
         cards_by_source[source_of(sym)].append(to_card(sym))
@@ -285,9 +298,12 @@ def build():
                         "audioKeys": [k for r in sense["readings"] if (k := keyf(r))],
                     }
             if len(views) > 1:
-                # emit cn before jp inside each view, whatever order the langs arrived in
+                # emit cn before jp inside each view, whatever order the langs arrived in.
+                # The Kangxi spine's non-primary sense is the radical's original one.
+                orig = originals.get(g)
                 nodes[f"g:{g}"]["senses"] = [
-                    {k: v[k] for k in ("gloss", "denotes", "cn", "jp") if k in v}
+                    {**{k: v[k] for k in ("gloss", "denotes", "cn", "jp") if k in v},
+                     **({"original": True} if v["denotes"] == orig and orig != rid[2:] else {})}
                     for v in views.values()]
 
             # composes ← example chars (union CN+JP, dedup); seed frontier stubs.

@@ -94,7 +94,7 @@ function lgPanel(G, glyphs) {
                 ${img ? html`<img src="${img}" alt="" loading="lazy">` : ''}
                 <span class="lg-part-g">${shown(p)}</span>
                 ${live ? '' : html`<span class="lg-part-gloss">古 · 原义<span class="en"> · fitted an older sense</span></span>`}
-                <span class="lg-part-gloss en">${gdFacts(G, p).gloss.split(';')[0]}</span>
+                <span class="lg-part-gloss en">${((!live && gdFacts(G, p).origGloss) || gdFacts(G, p).gloss).split(';')[0]}</span>
               </a>
               <div class="lg-members">${gs.map(chip)}</div>
             </div>`;
