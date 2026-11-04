@@ -10,6 +10,7 @@ batch behind other images.
 
     python3 data/fold.py 25 131 186            # dry-run: the fold plan, nothing written
     python3 data/fold.py 25 131 186 --apply    # fold, put ★ first, build
+    python3 data/fold.py 103 --as bolt-of-cloth --apply   # a modern-sense set, not 疋's foot
 
 Exit: 0 · 1 a radical is not in the gallery, or the fold needs attention
 (unresolved referent / refused licence — referents-from-qc.py says which).
@@ -36,7 +37,7 @@ def draft_module():
     return mod
 
 
-def stars(draft, nums):
+def stars(draft, nums, referent=None):
     """(num, glyph, referent slug, ★ source key) for each radical in `nums` with a ★."""
     gallery = {r["num"]: r for r in paths.read_json(draft.DRAFT / "gallery.json")["radicals"]}
     notes = paths.read_json(draft.DRAFT / "notes.json").get("radicals", {})
@@ -46,7 +47,7 @@ def stars(draft, nums):
         rad, rn = gallery[n], notes.get(str(n), {})
         im = next((im for im in rad["images"] if im["id"] == rn.get("lead")), None)
         if im and rn.get("ceiling") != "sentence" and draft.lead_ok(draft.tier(im, rn), ""):
-            rid = d2g.get(rad["glyph"], f"r:{rad['slug']}")
+            rid = f"r:{referent}" if referent else d2g.get(rad["glyph"], f"r:{rad['slug']}")
             out.append((n, rad["glyph"], rid[2:], imaging.source_key(im["source"])))
     return out
 
@@ -79,11 +80,15 @@ def main():
     ap.add_argument("nums", nargs="+", type=int, help="Kangxi radical numbers")
     ap.add_argument("--total", type=int, help="cap: images per referent, existing included (default: every keep)")
     ap.add_argument("--apply", action="store_true", help="write the fold and build (default: dry-run)")
+    ap.add_argument("--as", dest="referent", metavar="SLUG",
+                    help="fold into this referent instead of the glyph's (one radical only)")
     ap.add_argument("--no-audio", action="store_true", help="pass --no-audio to build.py")
     args = ap.parse_args()
 
+    if args.referent and len(args.nums) != 1:
+        ap.error("--as takes exactly one radical")
     draft = draft_module()
-    rows = draft.draft_rows(args.nums, args.total)
+    rows = draft.draft_rows(args.nums, args.total, args.referent)
     if rows is None:
         return 1
     with tempfile.NamedTemporaryFile("w", suffix=".json", encoding="utf-8", delete=False) as f:
@@ -93,7 +98,7 @@ def main():
     rc = subprocess.run(qc + (["--apply"] if args.apply else []), cwd=paths.ROOT).returncode
     os.unlink(f.name)
     print("\n★ leads:")
-    star_first(stars(draft, args.nums), args.apply)
+    star_first(stars(draft, args.nums, args.referent), args.apply)
     if not args.apply:
         return rc
     build = [sys.executable, str(paths.DATA / "build.py")] + (["--no-audio"] if args.no_audio else [])

@@ -140,7 +140,10 @@ def main():
         if not license_ok(d.get("license")):
             rejected.append(d)
             continue
-        rid = d2g.get(glyph) or (f"r:{slug}" if f"r:{slug}" in known_ref_ids else None)
+        if d.get("referent"):   # an explicit row referent wins (fold.py --as: a modern-sense set)
+            rid = f"r:{d['referent']}" if f"r:{d['referent']}" in known_ref_ids else None
+        else:
+            rid = d2g.get(glyph) or (f"r:{slug}" if f"r:{slug}" in known_ref_ids else None)
         if not rid:
             unresolved.append(d)
             continue
