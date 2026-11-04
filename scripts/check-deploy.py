@@ -83,6 +83,10 @@ ADDONS = ROOT / "addons"
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
 GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json", "class/", "class/l06-bu-man/cards.json",
          "draft/kangxi/", "draft/kangxi/gallery.json", "draft/kangxi/85/"]
+# Bare route names that must answer 301 to the slashed route (nginx `location =` for the
+# alias routes; nginx's own directory redirect for the rest). A 404 here is a typed URL
+# that dead-ends.
+SLASHLESS = ["wk", "pd", "class", "draft", "author"]
 # Page routes nginx serves from one template (scripts/nginx.conf rewrites): each must
 # answer 200 with exactly the template's bytes. A number, a glyph, and a glyph without
 # the trailing slash — so a missing or broken rewrite shows as MISSING / STALE.
@@ -235,6 +239,28 @@ def probe_gated(scheme, host, route):
     return [] if code == 401 else [f"UNGATED    /{route}  (HTTP {code}, must be 401)"]
 
 
+def probe_slashless(scheme, host, route):
+    """A SLASHLESS route must redirect (301) to `/<route>/`, not 404."""
+    try:
+        conn = _connection(scheme, host)
+        conn.request("GET", "/" + route, headers={"User-Agent": UA})
+        resp = conn.getresponse()
+        resp.read()
+        code, loc = resp.status, resp.getheader("Location", "")
+    except (OSError, http.client.HTTPException):
+        _drop()
+        code, loc = "000", ""
+    if code == 301 and urllib.parse.urlsplit(loc).path == f"/{route}/":
+        return []
+    return [f"NOSLASH    /{route}  (HTTP {code}{' → ' + loc if loc else ''}, must be 301 → /{route}/)"]
+
+
+def probe_routes(pool, scheme, host):
+    """The GATED and SLASHLESS route probes, as problem lines."""
+    out = [p for res in pool.map(lambda r: probe_gated(scheme, host, r), GATED) for p in res]
+    return out + [p for res in pool.map(lambda r: probe_slashless(scheme, host, r), SLASHLESS) for p in res]
+
+
 def disk_hashes():
     """{path: sha1} for every shipped-from-disk file here (DISK_GLOBS)."""
     return {f.relative_to(ROOT).as_posix(): hashlib.sha1(f.read_bytes()).hexdigest()
@@ -308,10 +334,10 @@ def fast(host, ref, ssh_host, key, jobs):
     n_git = len(tracked(ref))
     print(f"==> box {head[:10]} vs {ref}: {n_git} git-shipped files (by HEAD + clean status);"
           f" {len(local)} disk-shipped files hashed; HTTP sample of {len(probes)} files"
-          f" (+{len(GATED)} gated routes) on {host}")
+          f" (+{len(GATED)} gated, {len(SLASHLESS)} slashless routes) on {host}")
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         problems += [p for res in pool.map(lambda it: probe("https", host, ref, it), probes) for p in res]
-        problems += [p for res in pool.map(lambda r: probe_gated("https", host, r), GATED) for p in res]
+        problems += probe_routes(pool, "https", host)
     return problems, n_git + len(local)
 
 
@@ -335,10 +361,10 @@ def sweep(host, ref, patterns, jobs):
         sys.exit(2)
     items += routed_items(ref) + private_items()
     print(f"==> checking {len(items)} files on {host} against {ref}"
-          f" (+{len(GATED)} gated routes)")
+          f" (+{len(GATED)} gated, {len(SLASHLESS)} slashless routes)")
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         problems = [p for res in pool.map(lambda it: probe(scheme, host, ref, it), items) for p in res]
-        problems += [p for res in pool.map(lambda r: probe_gated(scheme, host, r), GATED) for p in res]
+        problems += probe_routes(pool, scheme, host)
     return problems, len(items)
 
 
@@ -387,7 +413,12 @@ def main(argv):
     if exposed:
         print(f"==> {len(exposed)} private path(s) served -- re-apply the nginx config "
               "(scripts/nginx.conf: location ^~ /addons/, /wk/, /pd/)")
-    return 1 if (drift or dirty or cache or exposed) else 0
+    if noslash := [p for p in problems if p.startswith("NOSLASH")]:
+        print(f"==> {len(noslash)} bare route(s) don't redirect to their slashed page -- the box needs:")
+        print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
+    # Anything but PROTECTED fails — including a problem class added later and not
+    # sorted above (we only get here when some non-PROTECTED line exists).
+    return 1
 
 
 if __name__ == "__main__":
