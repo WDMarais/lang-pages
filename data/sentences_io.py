@@ -30,25 +30,47 @@ def load():
     return {s["id"]: s for s in read_json(PATH)["sentences"]}
 
 
+def forms(symbols):
+    """{other form: card glyph} for the shapes a sentence may write a carded glyph in:
+    its JP name (囲 on 围's card), its unconditional script forms (冰 on 氷's) and its
+    variant twins. A form that is a card itself, or that two cards claim, stays put."""
+    claims = {}
+    for g, sym in symbols.items():
+        alts = set(sym.get("variants") or [])
+        name = ((sym.get("readings") or {}).get("jp") or {}).get("name", "")
+        if len(name) == 1 and name != g:
+            alts.add(name)
+        script = sym.get("script") or {}
+        for axis in ("simplified", "traditional", "shinjitai"):
+            alts |= {f["glyph"] for f in script.get(axis) or [] if not f.get("when")}
+        for a in alts - {g}:
+            claims.setdefault(a, set()).add(g)
+    return {a: next(iter(o)) for a, o in claims.items() if a not in symbols and len(o) == 1}
+
+
 def lexicon():
-    """What a link can land on: {lang: word surfaces} and the glyph cards."""
+    """What a link can land on: {lang: word surfaces}, the glyph cards, and the
+    other forms that resolve onto a card (forms)."""
     have = {lang: set() for lang in LANGS}
     for w in read_json(DATA / "words.json")["words"]:
         have[w["audience"]].add(w["surface"])
-    return have, {p.stem for p in (DATA / "symbols").glob("*.json")}
+    symbols = {p.stem: read_json(p) for p in (DATA / "symbols").glob("*.json") if not p.stem.startswith("_")}
+    return have, set(symbols), forms(symbols)
 
 
 def tokens(rec, lex):
     """A record's `seg` for a page: [{t, id?, miss?}]. `id` is the /glyph/ dossier id
-    (w:毛线@cn, g:包); `miss` marks a link to a word or glyph the graph lacks yet."""
-    have, glyphs = lex
+    (w:毛线@cn, g:包; a glyph written in another form links to its card, 囲 → g:围);
+    `miss` marks a link to a word or glyph the graph lacks yet."""
+    have, glyphs, alias = lex
     out = []
     for t in rec.get("seg") or [{"t": rec["text"]}]:
         if "w" in t:
             out.append({"t": t["t"], "id": f"w:{t['w']}@{rec['lang']}",
                         **({} if t["w"] in have[rec["lang"]] else {"miss": 1})})
         elif "g" in t:
-            out.append({"t": t["t"], "id": f"g:{t['g']}", **({} if t["g"] in glyphs else {"miss": 1})})
+            g = alias.get(t["g"], t["g"])
+            out.append({"t": t["t"], "id": f"g:{g}", **({} if g in glyphs else {"miss": 1})})
         else:
             out.append({"t": t["t"]})
     return out

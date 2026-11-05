@@ -206,3 +206,6 @@ footer .credit a { color: rgba(255,255,255,0.5); }
 .rk-evk-H { color: var(--gold); }
 .rk-evk-M { color: var(--muted); }
 .rk-evw { color: var(--red); }
+
+/* a Private Use glyph drawn from its strokes (base.js glyphFace): sits in text like a character */
+svg.g-pua { width: 1em; height: 1em; vertical-align: -0.12em; fill: currentColor; }

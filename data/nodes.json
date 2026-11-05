@@ -802,13 +802,6 @@
       ]
     },
     {
-      "id": "g:包",
-      "kind": "glyph",
-      "glyph": "包",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:口",
       "kind": "glyph",
       "glyph": "口",
@@ -6080,6 +6073,19 @@
       "label": "move"
     },
     {
+      "id": "g:包",
+      "kind": "glyph",
+      "glyph": "包",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bao1",
+      "jpAudioKey": "hou"
+    },
+    {
       "id": "g:匕",
       "kind": "glyph",
       "glyph": "匕",
@@ -6181,6 +6187,19 @@
       "id": "r:north",
       "kind": "referent",
       "label": "north"
+    },
+    {
+      "id": "g:匙",
+      "kind": "glyph",
+      "glyph": "匙",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chi2",
+      "jpAudioKey": "saji"
     },
     {
       "id": "g:匚",
@@ -6515,6 +6534,19 @@
       "glyph": "危",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:印",
+      "kind": "glyph",
+      "glyph": "印",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yin4",
+      "jpAudioKey": "shirushi"
     },
     {
       "id": "g:厶",
@@ -7297,6 +7329,31 @@
       "label": "cause"
     },
     {
+      "id": "g:园",
+      "kind": "glyph",
+      "glyph": "园",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yuan2",
+      "jpAudioKey": "en",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "園"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:garden",
+      "kind": "referent",
+      "label": "garden"
+    },
+    {
       "id": "g:図",
       "kind": "glyph",
       "glyph": "図",
@@ -7326,6 +7383,31 @@
       "id": "r:diagram",
       "kind": "referent",
       "label": "diagram"
+    },
+    {
+      "id": "g:围",
+      "kind": "glyph",
+      "glyph": "围",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wei2",
+      "jpAudioKey": "kakomu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "圍"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:surround",
+      "kind": "referent",
+      "label": "surround"
     },
     {
       "id": "g:国",
@@ -7412,6 +7494,24 @@
       "id": "r:place",
       "kind": "referent",
       "label": "place"
+    },
+    {
+      "id": "g:堆",
+      "kind": "glyph",
+      "glyph": "堆",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dui1",
+      "jpAudioKey": "tai"
+    },
+    {
+      "id": "r:heap",
+      "kind": "referent",
+      "label": "heap"
     },
     {
       "id": "g:士",
@@ -8426,6 +8526,19 @@
       "glyph": "屯",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:崖",
+      "kind": "glyph",
+      "glyph": "崖",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ya2",
+      "jpAudioKey": "gake"
     },
     {
       "id": "g:巛",
@@ -20663,7 +20776,10 @@
             "glyph": "韦"
           }
         ]
-      }
+      },
+      "variants": [
+        "韦"
+      ]
     },
     {
       "id": "r:tanned-leather",
@@ -23844,6 +23960,24 @@
       "label": "\"study\" top component"
     },
     {
+      "id": "g:",
+      "kind": "glyph",
+      "glyph": "",
+      "tier": "component",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnExAudioKey": "yin4",
+      "jpExAudioKey": "in"
+    },
+    {
+      "id": "r:pressing-hand",
+      "kind": "referent",
+      "label": "pressing hand"
+    },
+    {
       "id": "g:𠆢",
       "kind": "glyph",
       "glyph": "𠆢",
@@ -24408,6 +24542,13 @@
       "frontier": true
     },
     {
+      "id": "g:是",
+      "kind": "glyph",
+      "glyph": "是",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:丂",
       "kind": "glyph",
       "glyph": "丂",
@@ -24418,6 +24559,13 @@
       "id": "g:丬",
       "kind": "glyph",
       "glyph": "丬",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:圭",
+      "kind": "glyph",
+      "glyph": "圭",
       "tier": null,
       "frontier": true
     },

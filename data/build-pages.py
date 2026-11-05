@@ -106,13 +106,16 @@ def attach_kangxi_senses(card, sym, ref, refmap, shape=None):
         card["referents"] = blocks
 
 
-def containers(syms, forms):
+def containers(syms, forms, alias=None):
     """Every glyph whose authored `composes` reaches one of `forms` (the radical and
     its variant shapes, 水 + 氵), transitively. A glyph with no card yet (包 before it
-    is carded) can't be known, so it isn't marked: card it to light it up."""
+    is carded) can't be known, so it isn't marked: card it to light it up. A glyph
+    written in another of a card's forms (囲, on 围's card) is checked as that card."""
     memo = {}
+    alias = alias or {}
 
     def has(g, seen=()):
+        g = alias.get(g, g)
         if g in forms:
             return True
         if g not in memo:
@@ -181,6 +184,7 @@ def build_kangxi_page(syms):
     ref = read_json(DATA / "kangxi.json")["radicals"]
     by_num = {sym["kangxi"]: sym for sym in syms.values() if sym.get("kangxi")}
     refmap = load_referents()
+    alias = sentences_io.forms(syms)
 
     by_strokes = defaultdict(list)
     real = 0
@@ -192,7 +196,7 @@ def build_kangxi_page(syms):
                 c["kxNote"] = by_num[e["num"]]["kangxiNote"]
             stamp_audio(c)                    # CN + JP audio → /audio/{cn,jp}/ banks
             attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"))
-            mark_radical(c, containers(syms, {e["glyph"], *e.get("variants", [])}))
+            mark_radical(c, containers(syms, {e["glyph"], *e.get("variants", [])}, alias))
             real += 1
         else:
             c = {"stub": True, "glyph": e["glyph"], "kx": e["num"],
