@@ -2343,7 +2343,10 @@
                         "miss": 1
                       }
                     ]
-                  }
+                  },
+                  "hit": [
+                    "包"
+                  ]
                 },
                 {
                   "src": "../shared/referents/wrap-02.webp",
@@ -2483,7 +2486,10 @@
                         "miss": 1
                       }
                     ]
-                  }
+                  },
+                  "hit": [
+                    "匙"
+                  ]
                 },
                 {
                   "src": "../shared/referents/spoon-02.webp",
@@ -3110,7 +3116,10 @@
                         "miss": 1
                       }
                     ]
-                  }
+                  },
+                  "hit": [
+                    "印"
+                  ]
                 },
                 {
                   "src": "../shared/referents/seal-02.webp",
@@ -3232,7 +3241,10 @@
                         "miss": 1
                       }
                     ]
-                  }
+                  },
+                  "hit": [
+                    "崖"
+                  ]
                 },
                 {
                   "src": "../shared/referents/cliff-02.webp",
@@ -3782,7 +3794,12 @@
                         "miss": 1
                       }
                     ]
-                  }
+                  },
+                  "hit": [
+                    "园",
+                    "囲",
+                    "围"
+                  ]
                 },
                 {
                   "src": "../shared/referents/enclosure-02.webp",
@@ -3929,6 +3946,7 @@
                   },
                   "hit": [
                     "土",
+                    "堆",
                     "田"
                   ]
                 },
@@ -21038,6 +21056,36 @@
             "gloss": "\"study\" top component (学/覚 top)",
             "extra": "独立字なし · 学・覚・単・栄・営・常・堂・党 の上部"
           }
+        },
+        {
+          "glyph": "",
+          "tag": "comp",
+          "image": "",
+          "animated": true,
+          "cn": {
+            "name": "印左",
+            "reading": "",
+            "gloss": "pressing hand (left of 印)",
+            "extra": "无 Unicode 编码 · 手形：印 = 手按跪人（卩）· 撇 + 竖提 + 横 · 私用区 U+F5FF（BabelStone {72}）",
+            "appearsIn": {
+              "char": "印",
+              "reading": "yìn",
+              "gloss": "seal; stamp"
+            }
+          },
+          "jp": {
+            "name": "印の左",
+            "reading": "",
+            "gloss": "pressing hand (left of 印)",
+            "extra": "「印」の左部 · 手の形（ひざまずく人「卩」を押さえる手）· 未符号化 · 私用領域 U+F5FF",
+            "appearsIn": {
+              "char": "印",
+              "reading": "イン",
+              "gloss": "seal; mark"
+            }
+          },
+          "cnExAudioKey": "yin4",
+          "jpExAudioKey": "in"
         },
         {
           "glyph": "𠆢",

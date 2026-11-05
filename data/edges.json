@@ -1211,6 +1211,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:包",
+      "to": "r:wrap",
+      "kind": "denotes"
+    },
+    {
       "from": "g:匕",
       "to": "r:spoon",
       "kind": "denotes"
@@ -1233,6 +1238,11 @@
     {
       "from": "g:北",
       "to": "r:north",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:匙",
+      "to": "r:spoon",
       "kind": "denotes"
     },
     {
@@ -1320,6 +1330,11 @@
       "from": "g:卩",
       "to": "g:危",
       "kind": "composes"
+    },
+    {
+      "from": "g:印",
+      "to": "r:seal",
+      "kind": "denotes"
     },
     {
       "from": "g:厶",
@@ -1497,8 +1512,18 @@
       "kind": "denotes"
     },
     {
+      "from": "g:园",
+      "to": "r:garden",
+      "kind": "denotes"
+    },
+    {
       "from": "g:図",
       "to": "r:diagram",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:围",
+      "to": "r:surround",
       "kind": "denotes"
     },
     {
@@ -1519,6 +1544,11 @@
     {
       "from": "g:场",
       "to": "r:place",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:堆",
+      "to": "r:heap",
       "kind": "denotes"
     },
     {
@@ -1735,6 +1765,11 @@
       "from": "g:屮",
       "to": "g:屯",
       "kind": "composes"
+    },
+    {
+      "from": "g:崖",
+      "to": "r:cliff",
+      "kind": "denotes"
     },
     {
       "from": "g:巛",
@@ -4513,6 +4548,16 @@
       "kind": "denotes"
     },
     {
+      "from": "g:",
+      "to": "r:pressing-hand",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:",
+      "to": "g:印",
+      "kind": "composes"
+    },
+    {
       "from": "g:𠆢",
       "to": "r:hat-shape-component",
       "kind": "denotes"
@@ -6145,6 +6190,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:是",
+      "to": "g:匙",
+      "kind": "composes"
+    },
+    {
+      "from": "g:匕",
+      "to": "g:匙",
+      "kind": "composes"
+    },
+    {
       "from": "g:一",
       "to": "g:匚",
       "kind": "composes"
@@ -6228,6 +6283,11 @@
     {
       "from": "g:丨",
       "to": "g:卩",
+      "kind": "composes"
+    },
+    {
+      "from": "g:卩",
+      "to": "g:印",
       "kind": "composes"
     },
     {
@@ -6511,6 +6571,16 @@
     },
     {
       "from": "g:囗",
+      "to": "g:园",
+      "kind": "composes"
+    },
+    {
+      "from": "g:元",
+      "to": "g:园",
+      "kind": "composes"
+    },
+    {
+      "from": "g:囗",
       "to": "g:図",
       "kind": "composes"
     },
@@ -6522,6 +6592,16 @@
     {
       "from": "g:乂",
       "to": "g:図",
+      "kind": "composes"
+    },
+    {
+      "from": "g:囗",
+      "to": "g:围",
+      "kind": "composes"
+    },
+    {
+      "from": "g:韋",
+      "to": "g:围",
       "kind": "composes"
     },
     {
@@ -6547,6 +6627,16 @@
     {
       "from": "g:丿",
       "to": "g:场",
+      "kind": "composes"
+    },
+    {
+      "from": "g:土",
+      "to": "g:堆",
+      "kind": "composes"
+    },
+    {
+      "from": "g:隹",
+      "to": "g:堆",
       "kind": "composes"
     },
     {
@@ -6850,6 +6940,21 @@
     {
       "from": "g:丨",
       "to": "g:屮",
+      "kind": "composes"
+    },
+    {
+      "from": "g:山",
+      "to": "g:崖",
+      "kind": "composes"
+    },
+    {
+      "from": "g:厂",
+      "to": "g:崖",
+      "kind": "composes"
+    },
+    {
+      "from": "g:圭",
+      "to": "g:崖",
       "kind": "composes"
     },
     {
@@ -10256,6 +10361,21 @@
     {
       "from": "g:冖",
       "to": "g:龸",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丿",
+      "to": "g:",
+      "kind": "composes"
+    },
+    {
+      "from": "g:㇙",
+      "to": "g:",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:",
       "kind": "composes"
     },
     {

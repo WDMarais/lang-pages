@@ -148,7 +148,7 @@ function render(r) {
         <p class="en">No node carries this. It isn't authored, and nothing composes it.</p>
         ${r.glyphs && r.glyphs.length ? html`
           <div class="gl-try en">its glyphs are in the graph:
-            ${r.glyphs.map(g => html` <button class="gl-chip" data-goto="${g}">${g}</button>`)}
+            ${r.glyphs.map(g => html` <button class="gl-chip" data-goto="${g}">${glyphFace(g)}</button>`)}
           </div>` : ''}
       </div>`;
     bindGoto(host);
@@ -289,8 +289,8 @@ function chipFor(g, noteOf) {
   const note = noteOf ? noteOf(g) : '';
   const fr = G.byGlyph[g] && G.byGlyph[g].frontier ? ' frontier' : '';
   return note
-    ? html`<button class="gl-chip gl-chip-noted${fr}" data-goto="${g}">${g}<span class="gl-chip-note">${note}</span></button>`
-    : html`<button class="gl-chip${fr}" data-goto="${g}">${g}</button>`;
+    ? html`<button class="gl-chip gl-chip-noted${fr}" data-goto="${g}">${glyphFace(g)}<span class="gl-chip-note">${note}</span></button>`
+    : html`<button class="gl-chip${fr}" data-goto="${g}">${glyphFace(g)}</button>`;
 }
 
 function relRow(zh, en, glyphs, emptyNote, noteOf) {

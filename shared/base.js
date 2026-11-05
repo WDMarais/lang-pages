@@ -19,6 +19,25 @@ function html(strings, ...vals) {
   return new Html(out);
 }
 
+// ── glyphFace: a glyph as text, or drawn when no font has it ──
+// A part with no Unicode codepoint (印's left hand) is carded at a Private Use
+// codepoint (U+F5FF, after BabelStone's IDS). Fonts draw whatever they keep in that
+// slot (or nothing), so a PUA glyph is drawn from its stroke data instead: an inline
+// SVG, filled once shared/hanzi-data/<g>.json loads. Everything else stays text.
+const PUA_PATHS = {};
+function isPua(g) { return [...g].length === 1 && /[\uE000-\uF8FF]/.test(g); }
+function glyphFace(g) {
+  if (!isPua(g)) { return g; }
+  if (!(g in PUA_PATHS)) {
+    PUA_PATHS[g] = '';
+    fetch(`/shared/hanzi-data/${encodeURIComponent(g)}.json`).then(r => r.json()).then(d => {
+      PUA_PATHS[g] = d.strokes.map(p => `<path d="${esc(p)}"/>`).join('');
+      document.querySelectorAll('svg.g-pua').forEach(s => { if (s.dataset.g === g) { s.firstChild.innerHTML = PUA_PATHS[g]; } });
+    }).catch(() => {});
+  }
+  return html`<svg class="g-pua" data-g="${g}" viewBox="0 0 1024 1024" role="img" aria-label="U+${g.codePointAt(0).toString(16).toUpperCase()}"><g transform="translate(0,900) scale(1,-1)">${raw(PUA_PATHS[g])}</g></svg>`;
+}
+
 function togglePy() {
   document.body.classList.toggle('show-py');
   const btn = document.getElementById('pyBtn');
