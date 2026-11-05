@@ -87,7 +87,7 @@
 mark.kx-hit { background: none; color: inherit; }
 .kx-hl .kx-w { pointer-events: auto; text-decoration: underline; text-decoration-color: var(--navy2);
   text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.kx-hl .kx-w.kx-miss { text-decoration-style: dashed; text-decoration-color: var(--muted); }
+.kx-hl .kx-miss { text-decoration: underline dashed var(--muted); text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .kx-hl mark.kx-hit { background: rgba(184, 150, 62, .35); border-radius: 3px; padding: 0 1px; }
 #lb .kx-hl .kx-w { text-decoration-color: #9EC1FF; }
 

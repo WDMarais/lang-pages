@@ -61,16 +61,24 @@ def lexicon():
 def tokens(rec, lex):
     """A record's `seg` for a page: [{t, id?, miss?}]. `id` is the /glyph/ dossier id
     (w:毛线@cn, g:包; a glyph written in another form links to its card, 囲 → g:围);
-    `miss` marks a link to a word or glyph the graph lacks yet."""
+    `miss` marks a link to a word or glyph the graph lacks yet; such a token also gets
+    `cards`, one per character: its card's id (蜡印 → [None, "g:印"]) or None."""
     have, glyphs, alias = lex
     out = []
+
+    def cards(text):
+        return [f"g:{alias.get(ch, ch)}" if alias.get(ch, ch) in glyphs else None for ch in text]
+
     for t in rec.get("seg") or [{"t": rec["text"]}]:
+        w = t.get("w")
+        if w and w not in have[rec["lang"]] and len(w) == 1 and alias.get(w, w) in glyphs:
+            t = {"t": t["t"], "g": w}     # a one-glyph word with no entry yet: its card is the link
         if "w" in t:
             out.append({"t": t["t"], "id": f"w:{t['w']}@{rec['lang']}",
-                        **({} if t["w"] in have[rec["lang"]] else {"miss": 1})})
+                        **({} if t["w"] in have[rec["lang"]] else {"miss": 1, "cards": cards(t["t"])})})
         elif "g" in t:
             g = alias.get(t["g"], t["g"])
-            out.append({"t": t["t"], "id": f"g:{g}", **({} if g in glyphs else {"miss": 1})})
+            out.append({"t": t["t"], "id": f"g:{g}", **({} if g in glyphs else {"miss": 1, "cards": cards(t["t"])})})
         else:
             out.append({"t": t["t"]})
     return out

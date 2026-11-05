@@ -79,18 +79,21 @@ const roleBadge = (r, i, lang) => (KX_ROLE[r.role] || {})[lang] || String(i + 1)
 const capText = (im, lang) => (im.caption || {})[lang] || '';
 
 // The caption as linked tokens, when its sentence is segmented (im.seg[lang]): a
-// token that names a word or glyph links to its /glyph/ dossier (`miss`: not in the
-// graph yet, so it links to the dossier's "absent" answer), and each character that
-// contains this page's radical (im.hit, from the build) is marked. Both only show
-// while the highlight toggle is on (.kx-hl): off, it reads as a plain sentence.
+// token that names a word or glyph links to its /glyph/ dossier, and each character
+// that contains this page's radical (im.hit, from the build) is marked. A token the
+// graph lacks yet (`miss`) is no link: its characters that have a card (t.cards) link
+// to that card, the rest are dashed. All of it only shows while the highlight toggle
+// is on (.kx-hl): off, it reads as a plain sentence.
 function capHtml(im, lang) {
   const toks = (im.seg || {})[lang];
   if (!toks) { return esc(capText(im, lang)); }
   const hit = new Set(im.hit || []);
   const chars = t => [...t].map(ch => hit.has(ch) ? `<mark class="kx-hit">${esc(ch)}</mark>` : esc(ch)).join('');
-  return toks.map(t => t.id
-    ? `<a class="kx-w${t.miss ? ' kx-miss' : ''}" href="/glyph/#${encodeURIComponent(t.id)}" tabindex="-1">${chars(t.t)}</a>`
-    : chars(t.t)).join('');
+  const link = (id, inner) => `<a class="kx-w" href="/glyph/#${encodeURIComponent(id)}" tabindex="-1">${inner}</a>`;
+  const missing = t => [...t.t].map((ch, i) => (t.cards || [])[i]
+    ? link(t.cards[i], chars(ch))
+    : `<span class="kx-miss">${chars(ch)}</span>`).join('');
+  return toks.map(t => !t.id ? chars(t.t) : t.miss ? missing(t) : link(t.id, chars(t.t))).join('');
 }
 const HL = { cn: '标注', jp: '注目', en: 'highlight' };
 const getHl = () => { try { return localStorage.getItem('kx:hl') === '1'; } catch { return false; } };
