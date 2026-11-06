@@ -30,6 +30,7 @@ const ROLES = {
 //   clusters    cf:…/cg: id  → cluster record (authored association; n-ary payload)
 //   confusOf    node id      → [clusters] the node is in, type=confusable (look-alikes)
 //   cognateOf   node id      → [clusters] the node is in, type=cognate (shared origin)
+//   sentOf      node id      → [sentence nodes] that use the word or glyph (`uses` edges)
 // `base` is the site root as seen from the page: '..' for a page one dir deep (the
 // default), '' (absolute /data/…) for pages deeper than that, e.g. the class lessons.
 function loadGraph(base = '..') {
@@ -41,7 +42,7 @@ function loadGraph(base = '..') {
     const G = {
       nodes: nd.nodes, byGlyph: {}, byId: {}, bindById: {}, refLabel: {},
       denotesOf: {}, parts: {}, appears: {}, vocabOf: {}, refOf: {},
-      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {},
+      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {}, sentOf: {},
     };
     bd.bindings.forEach(b => (G.bindById[b.id] = b));
     nd.nodes.forEach(n => {
@@ -69,6 +70,8 @@ function loadGraph(base = '..') {
         (G.appears[f] = G.appears[f] || []).push(t);
         (G.parts[t] = G.parts[t] || []).push(f);
         if (e.role) { G.roleOf[`${f}>${t}`] = e.role; }
+      } else if (e.kind === 'uses') {
+        if (G.byId[e.from]) { (G.sentOf[e.to] = G.sentOf[e.to] || []).push(G.byId[e.from]); }
       } else if (e.kind === 'denotes' && e.from.startsWith('g:')) {
         // keep the FIRST denotes edge — that is sense 0 (the readings-block referent).
         // A polysemous glyph emits one edge per sense (生 → r:life, then r:raw); the 义
@@ -95,6 +98,23 @@ function loadGraph(base = '..') {
 }
 
 // ── node → cards3 card (the projection /graph/ and /glyph/ both render) ──
+// A sentence node as HTML, marking where it uses one of `hits`: {node id: true (mark the
+// whole token) | 'x' (mark only that character in it)}. Marking follows the sentence's
+// links, not its text, so 吸烟区 is not marked inside 非吸烟区. `ruby` shows pinyin.
+function gdSentHtml(s, hits, { ruby = false } = {}) {
+  const mk = x => `<mark class="sent-hit">${esc(x)}</mark>`;
+  const word = t => {
+    const h = t.id && hits[t.id];
+    if (h === true) { return mk(t.t); }
+    return [...t.t].map((ch, i) => {
+      const c = (t.cards || [])[i];
+      return (h && ch === h) || (c && hits[c]) ? mk(ch) : esc(ch);
+    }).join('');
+  };
+  return raw((s.seg || [{ t: s.text }]).map(t =>
+    ruby && t.py ? `<ruby>${word(t)}<rt>${esc(t.py)}</rt></ruby>` : word(t)).join(''));
+}
+
 function gdView(b) {
   const v = { name: b.name, reading: b.readings[0] || '', gloss: b.gloss, extra: b.extra };
   if (b.appearsIn) { v.appearsIn = { char: b.appearsIn.glyph, reading: b.appearsIn.reading, gloss: b.appearsIn.gloss }; }

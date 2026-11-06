@@ -164,6 +164,7 @@ function render(r) {
     ${renderRefBay(G, n)}
     ${renderConfusable(G, r.id)}
     ${isWord ? wordBody(n) : glyphBody(n, surface)}
+    ${examples(n, surface, isWord)}
     ${assets(n, r, isWord)}`;
 
   // the full comparison card, for a real glyph only (cards3 needs both bindings)
@@ -282,6 +283,36 @@ function wordBody(n) {
           <div class="gl-rel-label"><span>送假名</span><span class="en">okurigana</span></div>
           <div class="gl-rel-body"><span class="gl-ref">${n.okurigana}</span></div>
         </div>` : ''}
+    </div>`;
+}
+
+// 例句: the sentences (data/sentences.json) that use this node; for a glyph, also those
+// using a word written with it (鱼 → 鱼头做汤). The node's surface is marked in each. A
+// lesson's sentence names its class page.
+const LESSONS = { l07: { href: '/class/l07-can-ting/', zh: '第七课' } };
+const EX_MAX = 8;
+function examples(n, surface, isWord) {
+  const seen = new Set();
+  const via = isWord ? [] : (G.vocabOf[n.id] || []).filter(w => w.audience === 'cn').map(w => w.id);
+  const sents = [n.id, ...via].flatMap(id => G.sentOf[id] || []).filter(s => !seen.has(s.id) && seen.add(s.id));
+  if (!sents.length) { return ''; }
+  // mark by the sentence's links: the node itself whole, a word written with it at the glyph
+  const hits = { [n.id]: true, ...Object.fromEntries(via.map(id => [id, surface])) };
+  const tag = s => {
+    const l = LESSONS[(s.src || '').replace(/^lesson:/, '')];
+    return l ? html` <a class="gl-ex-src" href="${l.href}">${l.zh}</a>` : '';
+  };
+  const row = s => html`
+    <li class="gl-ex gl-ex-${s.lang}"><div class="gl-ex-t">${gdSentHtml(s, hits)}${tag(s)}</div>
+      ${s.en ? html`<div class="gl-ex-en en">${s.en}</div>` : ''}</li>`;
+  return html`
+    <div class="gl-rel gl-examples">
+      <div class="gl-rel-label"><span>例句</span><span class="en">example sentences</span></div>
+      <div class="gl-rel-body">
+        <ul class="gl-ex-list">${sents.slice(0, EX_MAX).map(row)}</ul>
+        ${sents.length > EX_MAX ? html`<details><summary class="en">${sents.length - EX_MAX} more</summary>
+          <ul class="gl-ex-list">${sents.slice(EX_MAX).map(row)}</ul></details>` : ''}
+      </div>
     </div>`;
 }
 

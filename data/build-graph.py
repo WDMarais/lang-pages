@@ -21,6 +21,7 @@ from itertools import combinations
 from paths import DATA, ROOT, read_json, write_json
 from phonetics import cn_key, sentence_key, word_key
 from phonetics_jp import kana_key, yomi_key
+import sentences_io
 from symbols_io import (
     load_symbols,
     load_words,
@@ -535,6 +536,35 @@ def build():
                 nodes[rid]["category"] = entry["category"]
             edges.append({"from": cid, "to": rid, "kind": "about"})
 
+    # Sentences (data/sentences.json, data/sentences_io.py): one `sentence` node per
+    # record, with a `uses` edge to each word or glyph card its tokens link to (a word
+    # not in the graph yet reaches its carded characters instead). Not in `to_card`.
+    lex = sentences_io.lexicon()
+    for rec in sentences_io.load().values():
+        sid = f"s:{rec['id']}"
+        nodes[sid] = {"id": sid, "kind": "sentence", "lang": rec["lang"], "text": rec["text"],
+                      **({"en": rec["en"]} if rec.get("en") else {}),
+                      **({"src": rec["src"]} if rec.get("src") else {})}
+        # the node keeps its tokens, so a page marks the word it was reached by (not a
+        # substring: 吸烟区 inside 非吸烟区) and can show pinyin: {t, id?, cards?, py?}
+        used, seg = [], []
+        raw_seg = rec.get("seg") or [{"t": rec["text"]}]
+        for src, t in zip(raw_seg, sentences_io.tokens(rec, lex)):
+            ids = [t["id"]] if t.get("id") and not t.get("miss") else t.get("cards") or []
+            for tid in ids:
+                if tid and tid in nodes and tid not in used:
+                    used.append(tid)
+            tok = {"t": t["t"]}
+            if t.get("id") and not t.get("miss") and t["id"] in nodes:
+                tok["id"] = t["id"]
+            elif any(c and c in nodes for c in t.get("cards") or []):
+                tok["cards"] = [c if c and c in nodes else None for c in t["cards"]]
+            if src.get("py"):
+                tok["py"] = src["py"]
+            seg.append(tok)
+        nodes[sid]["seg"] = seg
+        edges += [{"from": sid, "to": tid, "kind": "uses"} for tid in used]
+
     return list(nodes.values()), bindings, edges, clusters
 
 
@@ -595,7 +625,8 @@ def main():
           f"{sum(1 for n in nodes if n['kind']=='referent')} referent, "
           f"{sum(1 for n in nodes if n['kind']=='word')} word"
           + (f", {entities} entity" if entities else "")
-          + f", {sum(1 for n in nodes if n['kind']=='claim')} claim)")
+          + f", {sum(1 for n in nodes if n['kind']=='claim')} claim"
+          + f", {sum(1 for n in nodes if n['kind']=='sentence')} sentence)")
     print(f"bindings: {len(bindings)}")
     composes = [e for e in edges if e["kind"] == "composes"]
     print(f"edges:    {len(edges)}  "
@@ -603,6 +634,7 @@ def main():
           f"{sum(1 for e in edges if e['kind']=='denotes')} denotes, "
           f"{sum(1 for e in edges if e['kind']=='variant')} variant, "
           f"{sum(1 for e in edges if e['kind']=='about')} about, "
+          f"{sum(1 for e in edges if e['kind']=='uses')} uses, "
           f"{sum(1 for e in edges if e.get('type')=='confusable')} confusable, "
           f"{sum(1 for e in edges if e.get('type')=='cognate')} cognate "
           f"association in {len(clusters)} cluster{'' if len(clusters)==1 else 's'})")

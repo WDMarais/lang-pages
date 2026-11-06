@@ -75,11 +75,18 @@ function lgPanel(G, glyphs) {
   }));
   pairs.sort((x, y) => (LG_GRADES[x.grade]?.rank ?? 9) - (LG_GRADES[y.grade]?.rank ?? 9));
 
-  const chip = g => html`<a class="lg-glyph" href="/glyph/#${encodeURIComponent(g)}" title="${gdFacts(G, g).gloss}">
-      <span class="lg-g">${shown(g)}</span><span class="lg-py">${py(g)}</span></a>`;
+  // a chip is two targets: the glyph opens its dossier, the pinyin under it says it
+  const srcsOf = (...gs) => gs.map(g => G.byGlyph[g]?.cnAudioKey).filter(Boolean).map(k => `/audio/cn/${k}.mp3`);
+  const chip = g => {
+    const srcs = srcsOf(g);
+    return html`<span class="lg-glyph" title="${gdFacts(G, g).gloss}">
+      <a class="lg-g" href="/glyph/#${encodeURIComponent(g)}">${shown(g)}</a>${srcs.length
+        ? html`<button class="lg-py lg-play" data-srcs="${srcs[0]}" aria-label="say ${py(g)}">${py(g)}</button>`
+        : html`<span class="lg-py">${py(g)}</span>`}</span>`;
+  };
   const play = (...gs) => {
-    const srcs = gs.map(g => G.byGlyph[g]?.cnAudioKey).filter(Boolean).map(k => `/audio/cn/${k}.mp3`);
-    return srcs.length ? html`<button class="lg-play" data-srcs="${srcs.join(' ')}" aria-label="play">▶</button>` : '';
+    const srcs = srcsOf(...gs);
+    return srcs.length ? html`<button class="lg-play lg-pair-play" data-srcs="${srcs.join(' ')}" aria-label="play">▶</button>` : '';
   };
 
   return html`
@@ -123,13 +130,15 @@ function lgPanel(G, glyphs) {
     </div>`;
 }
 
-// ▶ plays the sound part, then the glyph it voices
+// ▶ plays the sound part, then the glyph it voices; a chip's pinyin plays its glyph
 function lgBind(host) {
   let run = 0;
   host.querySelectorAll('.lg-play').forEach(b => b.addEventListener('click', async () => {
     const me = ++run;
+    host.querySelectorAll('.lg-play.playing').forEach(x => x.classList.remove('playing'));
+    b.classList.add('playing');
     for (const src of b.dataset.srcs.split(' ')) {
-      if (me !== run) { return; }
+      if (me !== run) { b.classList.remove('playing'); return; }
       await new Promise(res => {
         const a = new Audio(src);
         a.addEventListener('ended', res); a.addEventListener('error', res);
@@ -137,5 +146,6 @@ function lgBind(host) {
       });
       await new Promise(res => setTimeout(res, 350));
     }
+    if (me === run) { b.classList.remove('playing'); }
   }));
 }

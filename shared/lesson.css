@@ -166,10 +166,16 @@ section.bg-white .lg-group, section.bg-white .lg-pair { background: var(--cream)
 .lg-members { display: flex; flex-wrap: wrap; gap: .4rem; }
 .lg-glyph { display: inline-flex; flex-direction: column; align-items: center; min-width: 2.8rem;
             padding: .3rem .45rem; border: 1px solid var(--border); border-radius: 6px;
-            background: var(--white); color: var(--navy); text-decoration: none; }
+            background: var(--white); color: var(--navy); }
 .lg-glyph:hover { border-color: var(--gold); }
-.lg-g { font-size: 1.6rem; line-height: 1.1; }
+/* two targets per chip: the glyph → dossier, the pinyin → its sound */
+.lg-g { font-size: 1.6rem; line-height: 1.1; color: inherit; text-decoration: none; padding: 0 .2rem; }
+.lg-g:hover { color: var(--gold); }
 .lg-py { font-size: var(--fs-label); color: var(--red); }
+button.lg-py { cursor: pointer; border: 0; border-top: 1px dotted var(--border); background: none;
+               font-family: inherit; padding: .15rem .3rem 0; margin-top: .15rem; }
+button.lg-py::before { content: '▶ '; font-size: .7em; color: var(--muted); }
+button.lg-py:hover, button.lg-py.playing { color: var(--gold); }
 .lg-pairs { display: grid; gap: .45rem; }
 .lg-pair { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; background: var(--white);
            border: 1px solid var(--border); border-left: 4px solid var(--border); border-radius: 10px; padding: .45rem .7rem; }
@@ -182,5 +188,5 @@ section.bg-white .lg-group, section.bg-white .lg-pair { background: var(--cream)
 .lg-near .lg-grade { color: var(--gold); }
 .lg-drifted { border-left-color: var(--muted); }
 .lg-drifted .lg-grade { color: var(--muted); }
-.lg-play { cursor: pointer; border: 1px solid var(--border); background: var(--white); color: var(--navy);
+.lg-pair-play { cursor: pointer; border: 1px solid var(--border); background: var(--white); color: var(--navy);
            border-radius: 50%; width: 2rem; height: 2rem; font-size: .8rem; }
