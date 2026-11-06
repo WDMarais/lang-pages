@@ -291,6 +291,8 @@ function wordBody(n) {
 // lesson's sentence names its class page.
 const LESSONS = { l07: { href: '/class/l07-can-ting/', zh: '第七课' } };
 const EX_MAX = 8;
+// the /graph/sentences/ set a sentence belongs to (lens.js setOf)
+const lensSet = s => (s.src ? s.src.replace(/^lesson:/, '') : `kangxi-${s.lang}`);
 function examples(n, surface, isWord) {
   const seen = new Set();
   const via = isWord ? [] : (G.vocabOf[n.id] || []).filter(w => w.audience === 'cn').map(w => w.id);
@@ -307,7 +309,8 @@ function examples(n, surface, isWord) {
       ${s.en ? html`<div class="gl-ex-en en">${s.en}</div>` : ''}</li>`;
   return html`
     <div class="gl-rel gl-examples">
-      <div class="gl-rel-label"><span>例句</span><span class="en">example sentences</span></div>
+      <div class="gl-rel-label"><span>例句</span><span class="en">example sentences</span>
+        <a class="gl-ex-lens" href="/graph/sentences/#${lensSet(sents[0])}/${encodeURIComponent(n.id)}">句图 →</a></div>
       <div class="gl-rel-body">
         <ul class="gl-ex-list">${sents.slice(0, EX_MAX).map(row)}</ul>
         ${sents.length > EX_MAX ? html`<details><summary class="en">${sents.length - EX_MAX} more</summary>
