@@ -168,3 +168,5 @@
   .gl-rel { flex-direction: column; gap: .3rem; }
   .gl-rel-label { flex-direction: row; gap: .4rem; align-items: baseline; }
 }
+.gl-ex-lens { margin-top: .4rem; font-size: .85rem; color: var(--navy, #24324a); text-decoration: none; }
+.gl-ex-lens:hover { color: var(--gold, #B08D57); }

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>句图 · Sentence Graph</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="../../shared/base.css">
+<link rel="stylesheet" href="lens.css">
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover cover-slim">
+  <div class="cover-title">句图</div>
+  <div class="cover-py">句子 → 词 → 字</div>
+  <div class="cover-sub">一组句子用了哪些词，这些词又是哪些字写的。点一个就只看它的路。
+    <span class="en">A set of sentences, the words they use, and the characters those words are written with. Tap one to see only its paths.</span></div>
+  <div class="cover-meta"><a href="../">字形图 · glyph graph</a></div>
+</header>
+
+<section class="bg-white">
+  <div class="wrap lens-wrap">
+    <div id="lens-pick" class="lens-pick" role="group" aria-label="sentence set"></div>
+    <div id="lens"></div>
+  </div>
+</section>
+
+<footer>
+  <div>句图 · 2026</div>
+</footer>
+
+<script src="../../shared/base.js"></script>
+<script src="../../shared/graphdata.js"></script>
+<script src="lens.js"></script>
+</body>
+</html>
