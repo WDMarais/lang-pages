@@ -7,6 +7,13 @@
     uv run data/sentences.py              # segment records that have no `seg`; report
     uv run data/sentences.py --redo ID…   # re-segment these records (drops their check)
     uv run data/sentences.py --report     # report only: links, and words not yet in the graph
+    uv run data/sentences.py --lesson CARDS.json PREFIX   # a class page's lines as records
+
+--lesson reads a class page's cards.json (addons/lessons/web/<lesson>/) and makes a CN
+record of every dialogue turn and drill line: id PREFIX-<block>-<n>-cn, `src`
+"lesson:PREFIX". The page's own hand cut (汉字|pinyin tokens) is kept as the seg, with
+each token's pinyin as `py`; only the links are made here. Re-running replaces that
+lesson's unchecked records and keeps any already checked.
 
 CN text is cut with jieba, JP with fugashi (UniDic lite). A content token links to a
 word (`w`): the surface for CN, the dictionary form for JP (包ま → 包む), so a
@@ -117,10 +124,46 @@ def report(recs, have):
         print(f"{lang}: {len(ws)} linked words not in words.json yet: {' '.join(ws)}")
 
 
+def lesson_records(cards_path, prefix, have, glyphs):
+    """A class page's dialogue turns and drill lines as CN records, keeping its hand cut."""
+    import jieba.posseg as pseg
+    cards = json.loads(Path(cards_path).read_text(encoding="utf-8"))
+    lines = [(d["id"], t[1], t[2]) for d in cards.get("dialogues", []) for t in d["turns"]]
+    lines += [(d["id"], ln[0], ln[1]) for d in cards.get("drills", []) for ln in d["lines"]]
+    gloss = cards.get("gloss", {})
+    out, n = [], Counter()
+    for block, seg, en in lines:
+        toks = []
+        for tok in seg.split(" "):
+            hz, _, py = tok.partition("|")
+            flags = [p.flag for p in pseg.cut(hz)]
+            skip = len(flags) == 1 and (flags[0] in CN_SKIP or flags[0].startswith("u"))
+            plain = not py or (skip and hz not in gloss)     # the page's glossed words always link
+            t = {"t": hz} if plain else link(hz, hz, "cn", have, glyphs)
+            if py:
+                t["py"] = py
+            toks.append(t)
+        n[block] += 1
+        out.append({"id": f"{prefix}-{block}-{n[block]:02d}-cn", "lang": "cn",
+                    "text": "".join(t["t"] for t in toks), "en": en, "seg": toks,
+                    "src": f"lesson:{prefix}", "checked": False})
+    return out
+
+
 def main():
     doc = json.loads(PATH.read_text(encoding="utf-8"))
     recs = doc["sentences"]
     have, glyphs = lexicon()
+    if "--lesson" in sys.argv:
+        cards_path, prefix = sys.argv[sys.argv.index("--lesson") + 1:][:2]
+        new = lesson_records(cards_path, prefix, have, glyphs)
+        kept = {r["id"] for r in recs if r.get("src") == f"lesson:{prefix}" and r.get("checked")}
+        recs[:] = [r for r in recs if r.get("src") != f"lesson:{prefix}" or r["id"] in kept]
+        recs += [r for r in new if r["id"] not in kept]
+        PATH.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"lesson {prefix}: {len(new)} lines, {len(new) - len(kept)} written, {len(kept)} checked kept")
+        report(recs, have)
+        return
     redo = set(a for a in sys.argv[1:] if not a.startswith("--")) if "--redo" in sys.argv else set()
     if "--report" not in sys.argv:
         done = 0

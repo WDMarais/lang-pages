@@ -61,6 +61,17 @@
 .gl-rel-label .en { font-size: .68rem; color: #9A9284; }
 .gl-rel-body { flex: 1 1 auto; display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
 
+/* ── 例句 ── */
+.gl-examples { padding: 0 0 1.2rem; }
+.gl-examples .gl-rel-body { display: block; }
+.gl-ex-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .55rem; }
+.gl-ex-t { font-family: var(--zh, 'LXGW WenKai', serif); font-size: 1.4rem; color: var(--navy, #1E2A4A); line-height: 1.5; }
+.gl-ex-en { font-size: .92rem; color: #6E6656; }
+.gl-ex mark.sent-hit { background: rgba(184, 150, 62, .3); color: inherit; border-radius: 3px; padding: 0 1px; }
+.gl-ex-src { font-size: .72rem; color: var(--gold, #B08D57); margin-left: .5rem; text-decoration: none;
+  border: 1px solid currentColor; border-radius: 3px; padding: 0 .3rem; vertical-align: .15em; }
+.gl-examples summary { cursor: pointer; font-size: .8rem; color: #9A9284; margin-top: .4rem; }
+
 .gl-chip {
   font-family: var(--zh, 'LXGW WenKai', serif);
   font-size: 1.25rem; line-height: 1;
