@@ -35,6 +35,10 @@
 .lens-cols:not(.focused) { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.25fr) minmax(0, 1fr); }
 .lens-cols:not(.focused) :is(.lc-w, .lc-g) { flex-direction: row; flex-wrap: wrap; align-content: flex-start; gap: .35rem; }
 .lens-cols:not(.focused) .lc h3 { flex-basis: 100%; }
+/* overview chips stack: character on top, its reading under it, ↗ in the corner */
+.lens-cols:not(.focused) :is(.ln-w, .ln-g) { flex-direction: column; align-items: center; gap: 0;
+  padding: .3rem 1.1rem .25rem .55rem; line-height: 1.2; }
+.lens-cols:not(.focused) .ln-go { right: .25rem; top: .1rem; font-size: .75rem; }
 
 /* wires exist only for a hovered or focused node's paths */
 .lens-wires .w { fill: none; stroke: var(--gold); stroke-width: 1.6; opacity: .85; }
