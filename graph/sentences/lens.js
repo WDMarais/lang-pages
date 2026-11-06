@@ -120,6 +120,12 @@ function render() {
     const n = e.target.closest('.ln');
     if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(n); }
   });
+  // overview: no wires until you point at something; hovering previews that node's paths
+  cols.addEventListener('mouseover', e => {
+    const n = e.target.closest('.ln');
+    if (!focusId && n && n.dataset.id !== L.peekId) { peek(n.dataset.id); }
+  });
+  cols.addEventListener('mouseleave', () => { if (!focusId && L.peekId) { peek(null); } });
   document.querySelector('.lens-all').addEventListener('click', () => focus(null));
   new ResizeObserver(wires).observe(cols);
   document.fonts?.ready.then(wires);
@@ -132,38 +138,62 @@ function reach(starts, step) {
   return seen;
 }
 
-function focus(id, push = true) {
+// A node's paths: the keys it starts from, everything up- and downstream, the wires
+// between them, and the sentence marks. id null (or not in this set) → an empty path.
+function paths(id) {
   const cols = document.querySelector('.lens-cols');
-  if (!cols) { return; }
   const keysOf = x => [...cols.querySelectorAll('.ln')].filter(el => el.dataset.id === x).map(el => el.dataset.k);
   // a one-character word and its character are one thing here: 鱼 the word (used on its
   // own) and 鱼 the character (in 鱼片 鱼头) light together
   const n0 = id && G.byId[id];
   const twin = !n0 ? null : n0.kind === 'glyph' ? `w:${face(n0)}@${L.sents[0]?.lang}`
     : n0.kind === 'word' && [...n0.glyph].length === 1 ? cardFor(n0.glyph) : null;
-  let starts = id ? [...keysOf(id), ...(twin ? keysOf(twin) : [])] : [];
+  const starts = id ? [...keysOf(id), ...(twin ? keysOf(twin) : [])] : [];
   if (twin && !keysOf(id).length && keysOf(twin).length) { id = twin; }
-  focusId = starts.length ? id : null;
+  if (!starts.length) { return { id: null, starts, lit: new Set(), hits: {}, on: () => false }; }
   const down = reach(starts, L.fwd), up = reach(starts, L.back);
   const lit = new Set([...starts, ...down, ...up]);
-  cols.classList.toggle('focused', !!focusId);
-  document.querySelector('.lens-all').hidden = !focusId;
-  cols.querySelectorAll('.ln').forEach(el => {
-    el.classList.toggle('lit', lit.has(el.dataset.k));
-    el.classList.toggle('at', starts.includes(el.dataset.k));
-  });
-  // mark the focused word/glyph in its sentences; a glyph also marks inside its words
-  const n = focusId && G.byId[focusId];
-  const ch = n && n.kind !== 'sentence' && [...face(n)].length === 1 ? face(n) : null;
-  const hits = !n || n.kind === 'sentence' ? {} : { [focusId]: true, ...(twin ? { [twin]: true } : {}),
+  // mark the word/glyph in its sentences; a glyph also marks inside its words
+  const n = G.byId[id];
+  const ch = n.kind !== 'sentence' && [...face(n)].length === 1 ? face(n) : null;
+  const hits = n.kind === 'sentence' ? {} : { [id]: true, ...(twin ? { [twin]: true } : {}),
     ...(ch ? Object.fromEntries([...up].filter(k => k.startsWith('u|')).map(k => [k.slice(2), ch])) : {}) };
+  const S = new Set(starts);
+  const on = e => ((S.has(e.a) || down.has(e.a)) && down.has(e.b)) || ((S.has(e.b) || up.has(e.b)) && up.has(e.a));
+  return { id, starts, lit, hits, on };
+}
+
+// paint a path onto the page: `cls` is the column state (focused | peeking), `p.id` null clears it
+function paint(p, cls) {
+  const cols = document.querySelector('.lens-cols');
+  cols.classList.remove('focused', 'peeking');
+  if (p.id) { cols.classList.add(cls); }
+  cols.querySelectorAll('.ln').forEach(el => {
+    el.classList.toggle('lit', p.lit.has(el.dataset.k));
+    el.classList.toggle('at', p.starts.includes(el.dataset.k));
+  });
   L.sents.forEach(s => {
     const t = cols.querySelector(`.ln-s[data-k="${CSS.escape(`s|${s.id}`)}"] .ln-t`);
-    if (t) { t.innerHTML = gdSentHtml(s, hits); }
+    if (t) { t.innerHTML = gdSentHtml(s, p.hits); }
   });
-  const S = new Set(starts);
-  L.on = e => !!focusId && (((S.has(e.a) || down.has(e.a)) && down.has(e.b)) || ((S.has(e.b) || up.has(e.b)) && up.has(e.a)));
+  L.on = p.id ? p.on : null;
   wires();
+}
+
+function peek(id) {
+  const p = paths(id);
+  L.peekId = p.id;
+  paint(p, 'peeking');
+}
+
+function focus(id, push = true) {
+  const cols = document.querySelector('.lens-cols');
+  if (!cols) { return; }
+  const p = paths(id);
+  focusId = p.id;
+  L.peekId = null;
+  document.querySelector('.lens-all').hidden = !focusId;
+  paint(p, 'focused');
   if (push) {
     setHash();
     if (focusId && cols.getBoundingClientRect().top < 0) { cols.scrollIntoView({ behavior: 'smooth' }); }
@@ -180,15 +210,15 @@ function wires() {
   svg.setAttribute('viewBox', `0 0 ${box.width} ${box.height}`);
   const at = {};
   cols.querySelectorAll('.ln').forEach(el => { if (el.offsetParent) { at[el.dataset.k] = el.getBoundingClientRect(); } });
-  const paths = L.edges.map(e => {
+  // with nothing focused or hovered, no wires: all of them at once is a hairball
+  if (!L.on) { svg.innerHTML = ''; return; }
+  const curves = L.edges.filter(L.on).map(e => {
     const a = at[e.a], b = at[e.b];
     if (!a || !b) { return ''; }
     const x1 = a.right - box.left, y1 = a.top + a.height / 2 - box.top;
     const x2 = b.left - box.left, y2 = b.top + b.height / 2 - box.top;
     const dx = Math.max(24, (x2 - x1) / 2);
-    const on = L.on && L.on(e);
-    return `<path d="M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}" class="w${on ? ' on' : ''}"/>`;
+    return `<path d="M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}" class="w on"/>`;
   });
-  // lit wires last, so they draw over the faint ones
-  svg.innerHTML = paths.filter(p => !p.includes(' on"')).join('') + paths.filter(p => p.includes(' on"')).join('');
+  svg.innerHTML = curves.join('');
 }
