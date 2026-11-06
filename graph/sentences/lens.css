@@ -31,11 +31,18 @@
 .ln-go:hover { color: var(--gold); }
 .ln mark.sent-hit { background: rgba(184, 150, 62, .35); color: inherit; border-radius: 3px; padding: 0 1px; }
 
-/* wires: faint at rest; with a focus, only its paths stay */
-.lens-wires .w { fill: none; stroke: var(--navy2, #3b5b8c); stroke-width: 1; opacity: .16; }
+/* overview (nothing focused): words and characters wrap as compact clouds, no wires */
+.lens-cols:not(.focused) { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.25fr) minmax(0, 1fr); }
+.lens-cols:not(.focused) :is(.lc-w, .lc-g) { flex-direction: row; flex-wrap: wrap; align-content: flex-start; gap: .35rem; }
+.lens-cols:not(.focused) .lc h3 { flex-basis: 100%; }
+
+/* wires exist only for a hovered or focused node's paths */
+.lens-wires .w { fill: none; stroke: var(--gold); stroke-width: 1.6; opacity: .85; }
+/* hover preview: its paths stay bright, the rest fades back */
+.peeking .ln:not(.lit) { opacity: .28; }
+.peeking .ln.lit { border-color: var(--gold); }
 /* focus: only the node's paths stay on the page (tap it again, or 全部, to come back) */
-.focused .lens-wires .w:not(.on) { display: none; }
-.focused .lens-wires .w.on { opacity: .9; stroke: var(--gold); stroke-width: 1.8; }
+.focused .lens-wires .w { stroke-width: 1.8; opacity: .9; }
 .focused .ln:not(.lit) { display: none; }
 .focused .lc { gap: .8rem; }
 .ln.at { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold); }
