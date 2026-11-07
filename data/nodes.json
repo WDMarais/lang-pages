@@ -38710,6 +38710,936 @@
       ]
     },
     {
+      "id": "s:l07-d4-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您好！请问您要预定吗？",
+      "en": "Hello! Would you like to make a booking?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "您好",
+          "cards": [
+            null,
+            "g:好"
+          ],
+          "py": "Nínhǎo"
+        },
+        {
+          "t": "！"
+        },
+        {
+          "t": "请问",
+          "cards": [
+            null,
+            "g:问"
+          ],
+          "py": "Qǐngwèn"
+        },
+        {
+          "t": "您",
+          "py": "nín"
+        },
+        {
+          "t": "要",
+          "id": "g:要",
+          "py": "yào"
+        },
+        {
+          "t": "预定",
+          "id": "w:预定@cn",
+          "py": "yùdìng"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "对，星期六晚上六点，一共六位。你们有没有非吸烟区？",
+      "en": "Yes: Saturday at six in the evening, six of us altogether. Do you have a non-smoking area?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "对",
+          "py": "Duì"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "星期六",
+          "cards": [
+            null,
+            null,
+            "g:六"
+          ],
+          "py": "xīngqīliù"
+        },
+        {
+          "t": "晚上",
+          "cards": [
+            null,
+            "g:上"
+          ],
+          "py": "wǎnshang"
+        },
+        {
+          "t": "六点",
+          "py": "liùdiǎn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "一共",
+          "cards": [
+            "g:一",
+            null
+          ],
+          "py": "yígòng"
+        },
+        {
+          "t": "六",
+          "py": "liù"
+        },
+        {
+          "t": "位",
+          "py": "wèi"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn",
+          "py": "Nǐmen"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            null,
+            "g:有"
+          ],
+          "py": "méiyǒu"
+        },
+        {
+          "t": "非吸烟区",
+          "id": "w:非吸烟区@cn",
+          "py": "fēixīyānqū"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "有。我们的非吸烟区是在二楼的。",
+      "en": "We do. Our non-smoking area is upstairs.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "Yǒu"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "非吸烟区",
+          "id": "w:非吸烟区@cn",
+          "py": "fēixīyānqū"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "二楼",
+          "cards": [
+            "g:二",
+            null
+          ],
+          "py": "èrlóu"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "太好了。这是我第一次请客，你们什么菜做得好？",
+      "en": "Great. It's my first time hosting: what do you do well?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "太",
+          "id": "w:太@cn",
+          "py": "Tài"
+        },
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "hǎo"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "这",
+          "id": "g:这",
+          "py": "Zhè"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "第一",
+          "py": "dìyī"
+        },
+        {
+          "t": "次",
+          "id": "g:次",
+          "py": "cì"
+        },
+        {
+          "t": "请客",
+          "py": "qǐngkè"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn",
+          "py": "nǐmen"
+        },
+        {
+          "t": "什么",
+          "id": "w:什么@cn",
+          "py": "shénme"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜",
+          "py": "cài"
+        },
+        {
+          "t": "做",
+          "id": "g:做",
+          "py": "zuò"
+        },
+        {
+          "t": "得",
+          "py": "de"
+        },
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "hǎo"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-05-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们的红烧肉做得很不错，来的客人都会点的。",
+      "en": "Our braised pork is very good; everyone who comes orders it.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "红烧肉",
+          "cards": [
+            null,
+            null,
+            "g:肉"
+          ],
+          "py": "hóngshāoròu"
+        },
+        {
+          "t": "做",
+          "id": "g:做",
+          "py": "zuò"
+        },
+        {
+          "t": "得",
+          "py": "de"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "不错",
+          "cards": [
+            "g:不",
+            null
+          ],
+          "py": "búcuò"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "客人",
+          "cards": [
+            null,
+            "g:人"
+          ],
+          "py": "kèrén"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "点",
+          "id": "w:点@cn",
+          "py": "diǎn"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "什么叫红烧？",
+      "en": "What does 红烧 mean?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "什么",
+          "id": "w:什么@cn",
+          "py": "Shénme"
+        },
+        {
+          "t": "叫",
+          "py": "jiào"
+        },
+        {
+          "t": "红烧",
+          "py": "hóngshāo"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-07-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "红烧就是用酱油和糖做，颜色是红的。",
+      "en": "It means cooked with soy sauce and sugar; it comes out red.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "红烧",
+          "py": "Hóngshāo"
+        },
+        {
+          "t": "就是",
+          "cards": [
+            "g:就",
+            null
+          ],
+          "py": "jiùshì"
+        },
+        {
+          "t": "用",
+          "py": "yòng"
+        },
+        {
+          "t": "酱油",
+          "py": "jiàngyóu"
+        },
+        {
+          "t": "和",
+          "py": "hé"
+        },
+        {
+          "t": "糖",
+          "py": "táng"
+        },
+        {
+          "t": "做",
+          "id": "g:做",
+          "py": "zuò"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "颜色",
+          "cards": [
+            null,
+            "g:色"
+          ],
+          "py": "yánsè"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "红",
+          "py": "hóng"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-08-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "听起来很好吃，但是我有一个朋友从不吃猪肉。",
+      "en": "Sounds delicious, but one of my friends never eats pork.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "听起来",
+          "cards": [
+            null,
+            null,
+            "g:来"
+          ],
+          "py": "Tīngqǐlai"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "好吃",
+          "cards": [
+            "g:好",
+            null
+          ],
+          "py": "hǎochī"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "但是",
+          "cards": [
+            "g:但",
+            null
+          ],
+          "py": "dànshì"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "一",
+          "py": "yí"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "朋友",
+          "cards": [
+            null,
+            "g:友"
+          ],
+          "py": "péngyou"
+        },
+        {
+          "t": "从不",
+          "id": "w:从不@cn",
+          "py": "cóngbù"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
+        },
+        {
+          "t": "猪肉",
+          "cards": [
+            null,
+            "g:肉"
+          ],
+          "py": "zhūròu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-09-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那您来一条鱼吧。鱼也可以红烧。",
+      "en": "Then have a fish. Fish can be braised too.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "Nà"
+        },
+        {
+          "t": "您",
+          "py": "nín"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "一",
+          "py": "yì"
+        },
+        {
+          "t": "条",
+          "id": "g:条",
+          "py": "tiáo"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "yú"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "Yú"
+        },
+        {
+          "t": "也",
+          "id": "g:也",
+          "py": "yě"
+        },
+        {
+          "t": "可以",
+          "py": "kěyǐ"
+        },
+        {
+          "t": "红烧",
+          "py": "hóngshāo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-10-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好，就来一条红烧鱼。还有，菜里别放花生，因为有一个朋友对花生过敏。",
+      "en": "OK, one braised fish then. And no peanuts in the food: one friend is allergic.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "就",
+          "id": "g:就",
+          "py": "jiù"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "一",
+          "py": "yì"
+        },
+        {
+          "t": "条",
+          "id": "g:条",
+          "py": "tiáo"
+        },
+        {
+          "t": "红烧",
+          "py": "hóngshāo"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "yú"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "还有",
+          "id": "w:还有@cn",
+          "py": "Háiyǒu"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜",
+          "py": "cài"
+        },
+        {
+          "t": "里",
+          "id": "g:里",
+          "py": "li"
+        },
+        {
+          "t": "别",
+          "id": "g:别",
+          "py": "bié"
+        },
+        {
+          "t": "放",
+          "py": "fàng"
+        },
+        {
+          "t": "花生",
+          "cards": [
+            "g:花",
+            "g:生"
+          ],
+          "py": "huāshēng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "因为",
+          "id": "w:因为@cn",
+          "py": "yīnwèi"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "一",
+          "py": "yí"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "朋友",
+          "cards": [
+            null,
+            "g:友"
+          ],
+          "py": "péngyou"
+        },
+        {
+          "t": "对",
+          "py": "duì"
+        },
+        {
+          "t": "花生",
+          "cards": [
+            "g:花",
+            "g:生"
+          ],
+          "py": "huāshēng"
+        },
+        {
+          "t": "过敏",
+          "id": "w:过敏@cn",
+          "py": "guòmǐn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-11-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您放心，我一定会跟厨师说的。请问您贵姓？",
+      "en": "Don't worry, I'll be sure to tell the chef. May I have your name?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "您",
+          "py": "Nín"
+        },
+        {
+          "t": "放心",
+          "cards": [
+            null,
+            "g:心"
+          ],
+          "py": "fàngxīn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "一定",
+          "cards": [
+            "g:一",
+            "g:定"
+          ],
+          "py": "yídìng"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "跟",
+          "id": "w:跟@cn",
+          "py": "gēn"
+        },
+        {
+          "t": "厨师",
+          "py": "chúshī"
+        },
+        {
+          "t": "说",
+          "id": "g:说",
+          "py": "shuō"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "请问",
+          "cards": [
+            null,
+            "g:问"
+          ],
+          "py": "Qǐngwèn"
+        },
+        {
+          "t": "您",
+          "py": "nín"
+        },
+        {
+          "t": "贵姓",
+          "py": "guìxìng"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-12-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我姓李。",
+      "en": "It's Li.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "姓",
+          "py": "xìng"
+        },
+        {
+          "t": "李",
+          "py": "Lǐ"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-d4-13-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好的，李先生，星期六晚上六点见！",
+      "en": "Very good, Mr Li. See you Saturday at six!",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "李",
+          "py": "Lǐ"
+        },
+        {
+          "t": "先生",
+          "cards": [
+            "g:先",
+            "g:生"
+          ],
+          "py": "xiānsheng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "星期六",
+          "cards": [
+            null,
+            null,
+            "g:六"
+          ],
+          "py": "xīngqīliù"
+        },
+        {
+          "t": "晚上",
+          "cards": [
+            null,
+            "g:上"
+          ],
+          "py": "wǎnshang"
+        },
+        {
+          "t": "六点",
+          "py": "liùdiǎn"
+        },
+        {
+          "t": "见",
+          "id": "g:見",
+          "py": "jiàn"
+        },
+        {
+          "t": "！"
+        }
+      ]
+    },
+    {
       "id": "s:l07-gen-01-cn",
       "kind": "sentence",
       "lang": "cn",
@@ -39069,6 +39999,1360 @@
           "t": "汤",
           "id": "w:汤@cn",
           "py": "tāng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-youmei-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您有没有预定？",
+      "en": "Do you have a booking?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "您",
+          "py": "Nín"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            null,
+            "g:有"
+          ],
+          "py": "méiyǒu"
+        },
+        {
+          "t": "预定",
+          "id": "w:预定@cn",
+          "py": "yùdìng"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-youmei-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你们有没有非吸烟区？",
+      "en": "Do you have a non-smoking area?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "你们",
+          "id": "w:你们@cn",
+          "py": "Nǐmen"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            null,
+            "g:有"
+          ],
+          "py": "méiyǒu"
+        },
+        {
+          "t": "非吸烟区",
+          "id": "w:非吸烟区@cn",
+          "py": "fēixīyānqū"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-youmei-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "鱼是不是活的？",
+      "en": "Are the fish live?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "Yú"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "不是",
+          "py": "búshì"
+        },
+        {
+          "t": "活",
+          "id": "g:活",
+          "py": "huó"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-youmei-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你吃不吃辣？",
+      "en": "Do you eat spicy food?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
+        },
+        {
+          "t": "不",
+          "id": "g:不",
+          "py": "bu"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
+        },
+        {
+          "t": "辣",
+          "py": "là"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-shide-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们的桌子是在非吸烟区的。",
+      "en": "Our table is in the non-smoking area.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "桌子",
+          "cards": [
+            null,
+            "g:子"
+          ],
+          "py": "zhuōzi"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "非吸烟区",
+          "id": "w:非吸烟区@cn",
+          "py": "fēixīyānqū"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-shide-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这条鱼是我自己挑的。",
+      "en": "I picked this fish myself.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这",
+          "py": "Zhè"
+        },
+        {
+          "t": "条",
+          "id": "g:条",
+          "py": "tiáo"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "yú"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ],
+          "py": "zìjǐ"
+        },
+        {
+          "t": "挑",
+          "py": "tiāo"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-shide-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我是昨天预定的。",
+      "en": "I booked yesterday.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "昨天",
+          "cards": [
+            null,
+            "g:天"
+          ],
+          "py": "zuótiān"
+        },
+        {
+          "t": "预定",
+          "id": "w:预定@cn",
+          "py": "yùdìng"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-shide-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你是怎么来的？",
+      "en": "How did you get here?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "怎么",
+          "cards": [
+            null,
+            "g:么"
+          ],
+          "py": "zěnme"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-de-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家的鱼做得很好。",
+      "en": "This place does fish really well.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这",
+          "py": "Zhè"
+        },
+        {
+          "t": "家",
+          "id": "g:家",
+          "py": "jiā"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "yú"
+        },
+        {
+          "t": "做",
+          "id": "g:做",
+          "py": "zuò"
+        },
+        {
+          "t": "得",
+          "py": "de"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "hǎo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-de-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "鱼片切得很薄。",
+      "en": "The fish is sliced very thin.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "鱼片",
+          "id": "w:鱼片@cn",
+          "py": "Yúpiàn"
+        },
+        {
+          "t": "切",
+          "id": "g:切",
+          "py": "qiē"
+        },
+        {
+          "t": "得",
+          "py": "de"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "薄",
+          "py": "báo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-de-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他汤做得不太好。",
+      "en": "He doesn't make soup very well.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "汤",
+          "id": "w:汤@cn",
+          "py": "tāng"
+        },
+        {
+          "t": "做",
+          "id": "g:做",
+          "py": "zuò"
+        },
+        {
+          "t": "得",
+          "py": "de"
+        },
+        {
+          "t": "不",
+          "id": "g:不",
+          "py": "bú"
+        },
+        {
+          "t": "太",
+          "id": "w:太@cn",
+          "py": "tài"
+        },
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "hǎo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-de-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你中文说得很不错！",
+      "en": "Your Chinese is really good!",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "中文",
+          "cards": [
+            "g:中",
+            "g:文"
+          ],
+          "py": "Zhōngwén"
+        },
+        {
+          "t": "说",
+          "id": "g:说",
+          "py": "shuō"
+        },
+        {
+          "t": "得",
+          "py": "de"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "不错",
+          "cards": [
+            "g:不",
+            null
+          ],
+          "py": "búcuò"
+        },
+        {
+          "t": "！"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-huide-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "来的客人都会点这个菜的。",
+      "en": "Every guest who comes orders this dish.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "Lái"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "客人",
+          "cards": [
+            null,
+            "g:人"
+          ],
+          "py": "kèrén"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "点",
+          "id": "w:点@cn",
+          "py": "diǎn"
+        },
+        {
+          "t": "这",
+          "id": "g:这",
+          "py": "zhè"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜",
+          "py": "cài"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-huide-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您放心，我会跟厨师说的。",
+      "en": "Don't worry, I'll tell the chef.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "您",
+          "py": "Nín"
+        },
+        {
+          "t": "放心",
+          "cards": [
+            null,
+            "g:心"
+          ],
+          "py": "fàngxīn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "跟",
+          "id": "w:跟@cn",
+          "py": "gēn"
+        },
+        {
+          "t": "厨师",
+          "py": "chúshī"
+        },
+        {
+          "t": "说",
+          "id": "g:说",
+          "py": "shuō"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-huide-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他一定会来的。",
+      "en": "He'll definitely come.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "一定",
+          "cards": [
+            "g:一",
+            "g:定"
+          ],
+          "py": "yídìng"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-ba-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那来一个汤吧。",
+      "en": "Let's have a soup, then.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "Nà"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "一",
+          "py": "yí"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "汤",
+          "id": "w:汤@cn",
+          "py": "tāng"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-ba-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们坐这儿吧。",
+      "en": "Let's sit here.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "坐",
+          "py": "zuò"
+        },
+        {
+          "t": "这儿",
+          "id": "w:这儿@cn",
+          "py": "zhèr"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-ba-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您先看看菜单吧。",
+      "en": "Have a look at the menu first.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "您",
+          "py": "Nín"
+        },
+        {
+          "t": "先",
+          "id": "g:先",
+          "py": "xiān"
+        },
+        {
+          "t": "看看",
+          "id": "w:看看@cn",
+          "py": "kànkan"
+        },
+        {
+          "t": "菜单",
+          "id": "w:菜单@cn",
+          "py": "càidān"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-jiao-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "什么叫一鱼三吃？",
+      "en": "What does 一鱼三吃 mean?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "什么",
+          "id": "w:什么@cn",
+          "py": "Shénme"
+        },
+        {
+          "t": "叫",
+          "py": "jiào"
+        },
+        {
+          "t": "一",
+          "py": "yì"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "yú"
+        },
+        {
+          "t": "三",
+          "py": "sān"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-jiao-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "就是一条鱼做三个菜。",
+      "en": "It means one fish made into three dishes.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "就是",
+          "cards": [
+            "g:就",
+            null
+          ],
+          "py": "Jiùshì"
+        },
+        {
+          "t": "一",
+          "py": "yì"
+        },
+        {
+          "t": "条",
+          "id": "g:条",
+          "py": "tiáo"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn",
+          "py": "yú"
+        },
+        {
+          "t": "做",
+          "id": "g:做",
+          "py": "zuò"
+        },
+        {
+          "t": "三",
+          "py": "sān"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜",
+          "py": "cài"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-jiao-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "什么叫清蒸？",
+      "en": "What does 清蒸 mean?",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "什么",
+          "id": "w:什么@cn",
+          "py": "Shénme"
+        },
+        {
+          "t": "叫",
+          "py": "jiào"
+        },
+        {
+          "t": "清蒸",
+          "id": "w:清蒸@cn",
+          "py": "qīngzhēng"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-jiao-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "清蒸就是蒸，不放酱油。",
+      "en": "清蒸 just means steamed, with no soy sauce.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "清蒸",
+          "id": "w:清蒸@cn",
+          "py": "Qīngzhēng"
+        },
+        {
+          "t": "就是",
+          "cards": [
+            "g:就",
+            null
+          ],
+          "py": "jiùshì"
+        },
+        {
+          "t": "蒸",
+          "id": "g:蒸",
+          "py": "zhēng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "不",
+          "id": "g:不",
+          "py": "bú"
+        },
+        {
+          "t": "放",
+          "py": "fàng"
+        },
+        {
+          "t": "酱油",
+          "py": "jiàngyóu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-di-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我有两个要求。",
+      "en": "I have two requests.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "两",
+          "py": "liǎng"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "要求",
+          "cards": [
+            "g:要",
+            null
+          ],
+          "py": "yāoqiú"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-di-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "第一个，别放花生。",
+      "en": "First: no peanuts.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "第一",
+          "py": "Dìyī"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "别",
+          "id": "g:别",
+          "py": "bié"
+        },
+        {
+          "t": "放",
+          "py": "fàng"
+        },
+        {
+          "t": "花生",
+          "cards": [
+            "g:花",
+            "g:生"
+          ],
+          "py": "huāshēng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-di-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "第二个，别太辣。",
+      "en": "Second: not too spicy.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "第二",
+          "py": "Dì'èr"
+        },
+        {
+          "t": "个",
+          "id": "g:个",
+          "py": "ge"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "别",
+          "id": "g:别",
+          "py": "bié"
+        },
+        {
+          "t": "太",
+          "id": "w:太@cn",
+          "py": "tài"
+        },
+        {
+          "t": "辣",
+          "py": "là"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-di-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这是我第一次来。",
+      "en": "This is my first time here.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这",
+          "py": "Zhè"
+        },
+        {
+          "t": "是",
+          "py": "shì"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "第一",
+          "py": "dìyī"
+        },
+        {
+          "t": "次",
+          "id": "g:次",
+          "py": "cì"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-bie-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "别放猪油。",
+      "en": "No lard, please.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "别",
+          "id": "g:别",
+          "py": "Bié"
+        },
+        {
+          "t": "放",
+          "py": "fàng"
+        },
+        {
+          "t": "猪油",
+          "py": "zhūyóu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-bie-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "菜里别放花生，我朋友过敏。",
+      "en": "No peanuts in the food: my friend is allergic.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "菜",
+          "id": "g:菜",
+          "py": "Cài"
+        },
+        {
+          "t": "里",
+          "id": "g:里",
+          "py": "li"
+        },
+        {
+          "t": "别",
+          "id": "g:别",
+          "py": "bié"
+        },
+        {
+          "t": "放",
+          "py": "fàng"
+        },
+        {
+          "t": "花生",
+          "cards": [
+            "g:花",
+            "g:生"
+          ],
+          "py": "huāshēng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "朋友",
+          "cards": [
+            null,
+            "g:友"
+          ],
+          "py": "péngyou"
+        },
+        {
+          "t": "过敏",
+          "id": "w:过敏@cn",
+          "py": "guòmǐn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-bie-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您别着急，慢慢看。",
+      "en": "No rush, take your time.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "您",
+          "py": "Nín"
+        },
+        {
+          "t": "别",
+          "id": "g:别",
+          "py": "bié"
+        },
+        {
+          "t": "着急",
+          "cards": [
+            "g:着",
+            null
+          ],
+          "py": "zháojí"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "慢慢",
+          "py": "mànmàn"
+        },
+        {
+          "t": "看",
+          "id": "g:看",
+          "py": "kàn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-congbu-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我从不吸烟。",
+      "en": "I never smoke.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "从不",
+          "id": "w:从不@cn",
+          "py": "cóngbù"
+        },
+        {
+          "t": "吸烟",
+          "cards": [
+            "g:吸",
+            "g:烟"
+          ],
+          "py": "xīyān"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-congbu-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他从不吃辣的。",
+      "en": "He never eats spicy food.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "从不",
+          "id": "w:从不@cn",
+          "py": "cóngbù"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
+        },
+        {
+          "t": "辣",
+          "py": "là"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:l07-congbu-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我朋友从不吃猪肉，猪油也不吃。",
+      "en": "My friend never eats pork, and no lard either.",
+      "src": "lesson:l07",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "朋友",
+          "cards": [
+            null,
+            "g:友"
+          ],
+          "py": "péngyou"
+        },
+        {
+          "t": "从不",
+          "id": "w:从不@cn",
+          "py": "cóngbù"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
+        },
+        {
+          "t": "猪肉",
+          "cards": [
+            null,
+            "g:肉"
+          ],
+          "py": "zhūròu"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "猪油",
+          "py": "zhūyóu"
+        },
+        {
+          "t": "也",
+          "id": "g:也",
+          "py": "yě"
+        },
+        {
+          "t": "不",
+          "id": "g:不",
+          "py": "bù"
+        },
+        {
+          "t": "吃",
+          "py": "chī"
         },
         {
           "t": "。"

@@ -190,3 +190,27 @@ button.lg-py:hover, button.lg-py.playing { color: var(--gold); }
 .lg-drifted .lg-grade { color: var(--muted); }
 .lg-pair-play { cursor: pointer; border: 1px solid var(--border); background: var(--white); color: var(--navy);
            border-radius: 50%; width: 2rem; height: 2rem; font-size: .8rem; }
+
+/* ── table of contents (shared/lesson-toc.js): sidebar when wide, 目录 drawer otherwise ── */
+section[data-toc], [data-toc-sub] { scroll-margin-top: 4.5rem; }
+#lesson-toc { position: fixed; z-index: 190; top: 0; left: 0; bottom: 0; width: min(19rem, 85vw);
+  overflow-y: auto; background: var(--white); border-right: 1px solid var(--border);
+  box-shadow: 0 0 2rem rgba(0,0,0,.15); padding: 7rem 1rem 2rem;   /* top: clear of #controls, which can wrap to two rows */
+  transform: translateX(-105%); transition: transform .2s; }
+body.toc-open #lesson-toc { transform: none; }
+#lesson-toc .toc-head { font-size: var(--fs-label-zh); font-weight: 700; color: var(--navy); margin-bottom: .6rem; }
+#lesson-toc .toc-head .en { font-size: var(--fs-label); color: var(--muted); font-weight: 400; }
+#lesson-toc ol { list-style: none; margin: 0; padding: 0; }
+#lesson-toc a { display: block; text-decoration: none; color: var(--ink); font-size: var(--fs-label-zh);
+  padding: .3rem .6rem; border-left: 3px solid transparent; border-radius: 0 6px 6px 0; line-height: 1.35; }
+#lesson-toc a .en { font-size: var(--fs-label); color: var(--muted); }
+#lesson-toc a:hover { background: var(--cream); }
+#lesson-toc li.on > a { border-left-color: var(--red); color: var(--navy); font-weight: 700; background: var(--cream); }
+#lesson-toc .toc-subs { display: none; margin: .1rem 0 .3rem .8rem; }
+#lesson-toc li.on > .toc-subs { display: block; }
+#lesson-toc .toc-subs a { font-size: var(--fs-small); padding: .2rem .6rem; font-weight: 400; }
+#lesson-toc .toc-subs li.on > a { font-weight: 700; }
+/* wide: the sidebar stays put beside the 860px column, and the drawer button goes */
+body.toc-wide #lesson-toc { transform: none; box-shadow: none; top: 4.5rem; width: calc((100vw - 860px) / 2 - 1.5rem);
+  max-width: 19rem; background: transparent; border-right: none; padding-top: 1.2rem; }
+body.toc-wide #tocBtn { display: none; }
