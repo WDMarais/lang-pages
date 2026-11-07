@@ -1,0 +1,37 @@
+{
+  "glyph": "钱",
+  "cp": "U+94B1",
+  "class": "char",
+  "form": {
+    "animated": true,
+    "image": ""
+  },
+  "composes": [
+    "钅",
+    "戋"
+  ],
+  "readings": {
+    "cn": {
+      "name": "钱",
+      "reading": "qián",
+      "gloss": "money",
+      "extra": "多少钱？、钱包、付钱 · 钅 + 戋（戋表声）· 繁体作錢"
+    },
+    "jp": {
+      "name": "銭",
+      "reading": "ぜに",
+      "gloss": "coin; sen",
+      "extra": "漢字「銭」(ぜに · セン) · 銭湯(せんとう) · 旧字「錢」· 中文簡体作「钱」"
+    }
+  },
+  "script": {
+    "traditional": [
+      {
+        "glyph": "錢"
+      }
+    ]
+  },
+  "denotes": {
+    "jp": "coin"
+  }
+}
