@@ -4189,6 +4189,48 @@
       }
     },
     {
+      "id": "b:临@cn",
+      "glyph_id": "g:临",
+      "lang": "cn",
+      "name": "临",
+      "readings": [
+        "lín"
+      ],
+      "gloss": "to be present (polite: 光临); to face; about to",
+      "extra": "欢迎光临、临时、临走 · 繁体作臨"
+    },
+    {
+      "id": "b:临@jp",
+      "glyph_id": "g:临",
+      "lang": "jp",
+      "name": "臨",
+      "readings": [
+        "のぞむ"
+      ],
+      "gloss": "face; attend",
+      "extra": "漢字「臨」(のぞ-む · リン) · 臨む、臨時(りんじ)、臨床(りんしょう) · 中文簡体作「临」",
+      "yomi": {
+        "on": [
+          "リン"
+        ],
+        "kun": [
+          "のぞ.む"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "rin"
+        ],
+        "kun": [
+          "nozomu"
+        ]
+      },
+      "form": {
+        "glyph": "臨",
+        "animated": false
+      }
+    },
+    {
       "id": "b:丷@cn",
       "glyph_id": "g:丷",
       "lang": "cn",
@@ -5564,6 +5606,46 @@
       }
     },
     {
+      "id": "b:位@cn",
+      "glyph_id": "g:位",
+      "lang": "cn",
+      "name": "位",
+      "readings": [
+        "wèi"
+      ],
+      "gloss": "seat; position; polite measure word for people",
+      "extra": "几位？、六位、座位、各位 · 亻 + 立：人站的地方"
+    },
+    {
+      "id": "b:位@jp",
+      "glyph_id": "g:位",
+      "lang": "jp",
+      "name": "位",
+      "readings": [
+        "くらい"
+      ],
+      "gloss": "rank; position",
+      "extra": "漢字「位」(くらい · イ) · 位(くらい)、地位(ちい)、一位(いちい)",
+      "yomi": {
+        "on": [
+          "イ"
+        ],
+        "kun": [
+          "くらい",
+          "ぐらい"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "i"
+        ],
+        "kun": [
+          "kurai",
+          "gurai"
+        ]
+      }
+    },
+    {
       "id": "b:体@cn",
       "glyph_id": "g:体",
       "lang": "cn",
@@ -6170,6 +6252,48 @@
         ],
         "kun": [
           "ooyake"
+        ]
+      }
+    },
+    {
+      "id": "b:共@cn",
+      "glyph_id": "g:共",
+      "lang": "cn",
+      "name": "共",
+      "readings": [
+        "gòng"
+      ],
+      "gloss": "together; altogether",
+      "extra": "一共、公共、共同 · 两只手（八）捧着一个东西"
+    },
+    {
+      "id": "b:共@jp",
+      "glyph_id": "g:共",
+      "lang": "jp",
+      "name": "共",
+      "readings": [
+        "とも"
+      ],
+      "gloss": "together; both",
+      "extra": "漢字「共」(とも · キョウ) · 共に、共同(きょうどう)、公共(こうきょう)",
+      "yomi": {
+        "on": [
+          "キョウ"
+        ],
+        "kun": [
+          "とも",
+          "とも.に",
+          "-ども"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kyou"
+        ],
+        "kun": [
+          "tomo",
+          "tomoni",
+          "domo"
         ]
       }
     },
@@ -6816,7 +6940,7 @@
       "readings": [
         "bié"
       ],
-      "gloss": "other; another; don't",
+      "gloss": "other; another",
       "extra": "别人、别的、特别、别走！· 口 + 力 + 刂（左「另」）"
     },
     {
@@ -8229,6 +8353,44 @@
       }
     },
     {
+      "id": "b:叫@cn",
+      "glyph_id": "g:叫",
+      "lang": "cn",
+      "name": "叫",
+      "readings": [
+        "jiào"
+      ],
+      "gloss": "to call; to be called; to shout",
+      "extra": "我叫……、叫什么名字？、什么叫红烧？· 口 + 丩（丩表声）"
+    },
+    {
+      "id": "b:叫@jp",
+      "glyph_id": "g:叫",
+      "lang": "jp",
+      "name": "叫",
+      "readings": [
+        "さけぶ"
+      ],
+      "gloss": "shout",
+      "extra": "漢字「叫」(さけ-ぶ · キョウ) · 叫ぶ、絶叫(ぜっきょう)",
+      "yomi": {
+        "on": [
+          "キョウ"
+        ],
+        "kun": [
+          "さけ.ぶ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kyou"
+        ],
+        "kun": [
+          "sakebu"
+        ]
+      }
+    },
+    {
       "id": "b:召@cn",
       "glyph_id": "g:召",
       "lang": "cn",
@@ -8389,6 +8551,44 @@
         "kun": [
           "sakebu",
           "yobina"
+        ]
+      }
+    },
+    {
+      "id": "b:吃@cn",
+      "glyph_id": "g:吃",
+      "lang": "cn",
+      "name": "吃",
+      "readings": [
+        "chī"
+      ],
+      "gloss": "to eat",
+      "extra": "吃饭、好吃、一鱼三吃 · 口 + 乞（乞表声）"
+    },
+    {
+      "id": "b:吃@jp",
+      "glyph_id": "g:吃",
+      "lang": "jp",
+      "name": "吃",
+      "readings": [
+        "どもる"
+      ],
+      "gloss": "stammer",
+      "extra": "漢字「吃」(ども-る · キツ) · 表外字 · 吃音(きつおん)、吃驚(びっくり) · 中国語では「食べる」",
+      "yomi": {
+        "on": [
+          "キツ"
+        ],
+        "kun": [
+          "ども.る"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kitsu"
+        ],
+        "kun": [
+          "domoru"
         ]
       }
     },
@@ -8603,6 +8803,84 @@
       }
     },
     {
+      "id": "b:吗@cn",
+      "glyph_id": "g:吗",
+      "lang": "cn",
+      "name": "吗",
+      "readings": [
+        "ma"
+      ],
+      "gloss": "question particle (yes/no)",
+      "extra": "你好吗？、有鱼吗？· 句末加「吗」变成问题 · 口 + 马（马表声）· 繁体作嗎"
+    },
+    {
+      "id": "b:吗@jp",
+      "glyph_id": "g:吗",
+      "lang": "jp",
+      "name": "嗎",
+      "readings": [
+        "マ"
+      ],
+      "gloss": "question particle (Chinese)",
+      "extra": "漢字「嗎」(マ · バ) · 表外字 · 中国語の疑問の助詞、日本語では使わない · 中文簡体作「吗」",
+      "yomi": {
+        "on": [
+          "バ"
+        ],
+        "kun": [
+          "ののし.る"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ba"
+        ],
+        "kun": [
+          "nonoshiru"
+        ]
+      },
+      "form": {
+        "glyph": "嗎",
+        "animated": false
+      }
+    },
+    {
+      "id": "b:吧@cn",
+      "glyph_id": "g:吧",
+      "lang": "cn",
+      "name": "吧",
+      "readings": [
+        "ba"
+      ],
+      "gloss": "particle: suggestion or guess (…OK? / …right?)",
+      "extra": "我们走吧、您来一条鱼吧、是你吧？· 又音 bā（酒吧）· 口 + 巴（巴表声）"
+    },
+    {
+      "id": "b:吧@jp",
+      "glyph_id": "g:吧",
+      "lang": "jp",
+      "name": "吧",
+      "readings": [
+        "ハ"
+      ],
+      "gloss": "particle (Chinese)",
+      "extra": "漢字「吧」(ハ) · 表外字 · 中国語の助詞、日本語では使わない",
+      "yomi": {
+        "on": [
+          "ハ",
+          "ヘ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ha",
+          "he"
+        ],
+        "kun": []
+      }
+    },
+    {
       "id": "b:吸@cn",
       "glyph_id": "g:吸",
       "lang": "cn",
@@ -8676,6 +8954,42 @@
       "form": {
         "glyph": "員",
         "animated": true
+      }
+    },
+    {
+      "id": "b:呢@cn",
+      "glyph_id": "g:呢",
+      "lang": "cn",
+      "name": "呢",
+      "readings": [
+        "ne"
+      ],
+      "gloss": "particle: and…? / what about…?",
+      "extra": "你呢？、他在做什么呢？· 又音 ní（呢子）· 口 + 尼（尼表声）"
+    },
+    {
+      "id": "b:呢@jp",
+      "glyph_id": "g:呢",
+      "lang": "jp",
+      "name": "呢",
+      "readings": [
+        "ジ"
+      ],
+      "gloss": "particle (Chinese)",
+      "extra": "漢字「呢」(ジ · ニ) · 表外字 · 中国語の助詞、日本語では使わない",
+      "yomi": {
+        "on": [
+          "ジ",
+          "ニ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ji",
+          "ni"
+        ],
+        "kun": []
       }
     },
     {
@@ -9236,6 +9550,52 @@
       "form": {
         "glyph": "場",
         "animated": false
+      }
+    },
+    {
+      "id": "b:坐@cn",
+      "glyph_id": "g:坐",
+      "lang": "cn",
+      "name": "坐",
+      "readings": [
+        "zuò"
+      ],
+      "gloss": "to sit",
+      "extra": "请坐、坐下、坐车 · 从（两个人）+ 土：两人坐在地上"
+    },
+    {
+      "id": "b:坐@jp",
+      "glyph_id": "g:坐",
+      "lang": "jp",
+      "name": "坐",
+      "readings": [
+        "すわる"
+      ],
+      "gloss": "sit",
+      "extra": "漢字「坐」(すわ-る · ザ) · 表外字 · 普通は「座る」と書く",
+      "yomi": {
+        "on": [
+          "ザ",
+          "サ"
+        ],
+        "kun": [
+          "すわ.る",
+          "おわす",
+          "そぞろに",
+          "まします"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "za",
+          "sa"
+        ],
+        "kun": [
+          "suwaru",
+          "owasu",
+          "sozoroni",
+          "mashimasu"
+        ]
       }
     },
     {
@@ -10184,6 +10544,42 @@
       "form": {
         "glyph": "実",
         "animated": true
+      }
+    },
+    {
+      "id": "b:客@cn",
+      "glyph_id": "g:客",
+      "lang": "cn",
+      "name": "客",
+      "readings": [
+        "kè"
+      ],
+      "gloss": "guest; customer",
+      "extra": "客人、请客、顾客 · 宀 + 各（各表声）：来家里的人"
+    },
+    {
+      "id": "b:客@jp",
+      "glyph_id": "g:客",
+      "lang": "jp",
+      "name": "客",
+      "readings": [
+        "キャク"
+      ],
+      "gloss": "guest; customer",
+      "extra": "漢字「客」(キャク · カク) · 客(きゃく)、お客さん、乗客(じょうきゃく)",
+      "yomi": {
+        "on": [
+          "キャク",
+          "カク"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kyaku",
+          "kaku"
+        ],
+        "kun": []
       }
     },
     {
@@ -12172,6 +12568,48 @@
       }
     },
     {
+      "id": "b:怎@cn",
+      "glyph_id": "g:怎",
+      "lang": "cn",
+      "name": "怎",
+      "readings": [
+        "zěn"
+      ],
+      "gloss": "how; why",
+      "extra": "怎么、怎么样、怎么做？· 乍（乍表声）+ 心"
+    },
+    {
+      "id": "b:怎@jp",
+      "glyph_id": "g:怎",
+      "lang": "jp",
+      "name": "怎",
+      "readings": [
+        "ソウ"
+      ],
+      "gloss": "how (Chinese)",
+      "extra": "漢字「怎」(ソウ · いかで) · 表外字 · 中国語の「どう」、日本語ではほぼ使わない",
+      "yomi": {
+        "on": [
+          "シン",
+          "ソ"
+        ],
+        "kun": [
+          "いかで",
+          "なんぞ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "shin",
+          "so"
+        ],
+        "kun": [
+          "ikade",
+          "nanzo"
+        ]
+      }
+    },
+    {
       "id": "b:总@cn",
       "glyph_id": "g:总",
       "lang": "cn",
@@ -12215,6 +12653,52 @@
       "form": {
         "glyph": "総",
         "animated": false
+      }
+    },
+    {
+      "id": "b:您@cn",
+      "glyph_id": "g:您",
+      "lang": "cn",
+      "name": "您",
+      "readings": [
+        "nín"
+      ],
+      "gloss": "you (polite)",
+      "extra": "您好、您贵姓？· 你 + 心：对人尊敬的「你」· 服务员对客人常说「您」"
+    },
+    {
+      "id": "b:您@jp",
+      "glyph_id": "g:您",
+      "lang": "jp",
+      "name": "您",
+      "readings": [
+        "ニン"
+      ],
+      "gloss": "you (polite; Chinese)",
+      "extra": "漢字「您」(ニン) · 表外字 · 中国語の丁寧な二人称、日本語ではほぼ使わない",
+      "yomi": {
+        "on": [
+          "ジ",
+          "ニ"
+        ],
+        "kun": [
+          "なんじ",
+          "しかり",
+          "その",
+          "のみ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ji",
+          "ni"
+        ],
+        "kun": [
+          "nanji",
+          "shikari",
+          "sono",
+          "nomi"
+        ]
       }
     },
     {
@@ -13130,6 +13614,54 @@
       }
     },
     {
+      "id": "b:放@cn",
+      "glyph_id": "g:放",
+      "lang": "cn",
+      "name": "放",
+      "readings": [
+        "fàng"
+      ],
+      "gloss": "to put; to add; to let go",
+      "extra": "别放花生、放心、放假 · 方（方表声）+ 攵"
+    },
+    {
+      "id": "b:放@jp",
+      "glyph_id": "g:放",
+      "lang": "jp",
+      "name": "放",
+      "readings": [
+        "はなす"
+      ],
+      "gloss": "release; let go",
+      "extra": "漢字「放」(はな-す · ほう-る · ホウ) · 放す、解放(かいほう)、放送(ほうそう)",
+      "yomi": {
+        "on": [
+          "ホウ"
+        ],
+        "kun": [
+          "はな.す",
+          "-っぱな.し",
+          "はな.つ",
+          "はな.れる",
+          "こ.く",
+          "ほう.る"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "hou"
+        ],
+        "kun": [
+          "hanasu",
+          "ppanashi",
+          "hanatsu",
+          "hanareru",
+          "koku",
+          "houru"
+        ]
+      }
+    },
+    {
       "id": "b:政@cn",
       "glyph_id": "g:政",
       "lang": "cn",
@@ -13746,6 +14278,50 @@
       }
     },
     {
+      "id": "b:是@cn",
+      "glyph_id": "g:是",
+      "lang": "cn",
+      "name": "是",
+      "readings": [
+        "shì"
+      ],
+      "gloss": "to be; yes; right",
+      "extra": "我是学生、是不是？、是的 · 是……的（强调时间、地点、方式）· 日 + 疋"
+    },
+    {
+      "id": "b:是@jp",
+      "glyph_id": "g:是",
+      "lang": "jp",
+      "name": "是",
+      "readings": [
+        "ゼ"
+      ],
+      "gloss": "right; justice",
+      "extra": "漢字「是」(ゼ · これ) · 是非(ぜひ)、是正(ぜせい) · 日本語では「正しい」の意",
+      "yomi": {
+        "on": [
+          "ゼ",
+          "シ"
+        ],
+        "kun": [
+          "これ",
+          "この",
+          "ここ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ze",
+          "shi"
+        ],
+        "kun": [
+          "kore",
+          "kono",
+          "koko"
+        ]
+      }
+    },
+    {
       "id": "b:曰@cn",
       "glyph_id": "g:曰",
       "lang": "cn",
@@ -13988,6 +14564,44 @@
         ],
         "kun": [
           "aru"
+        ]
+      }
+    },
+    {
+      "id": "b:朋@cn",
+      "glyph_id": "g:朋",
+      "lang": "cn",
+      "name": "朋",
+      "readings": [
+        "péng"
+      ],
+      "gloss": "friend",
+      "extra": "朋友 · 两个月并排：像两串贝，指同伴"
+    },
+    {
+      "id": "b:朋@jp",
+      "glyph_id": "g:朋",
+      "lang": "jp",
+      "name": "朋",
+      "readings": [
+        "ホウ"
+      ],
+      "gloss": "companion; friend",
+      "extra": "漢字「朋」(とも · ホウ) · 表外字 · 朋友(ほうゆう)",
+      "yomi": {
+        "on": [
+          "ホウ"
+        ],
+        "kun": [
+          "とも"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "hou"
+        ],
+        "kun": [
+          "tomo"
         ]
       }
     },
@@ -14443,6 +15057,48 @@
           "tsugu",
           "tsugi"
         ]
+      }
+    },
+    {
+      "id": "b:欢@cn",
+      "glyph_id": "g:欢",
+      "lang": "cn",
+      "name": "欢",
+      "readings": [
+        "huān"
+      ],
+      "gloss": "happy; joyful",
+      "extra": "欢迎、喜欢 · 又 + 欠 · 繁体作歡"
+    },
+    {
+      "id": "b:欢@jp",
+      "glyph_id": "g:欢",
+      "lang": "jp",
+      "name": "歓",
+      "readings": [
+        "カン"
+      ],
+      "gloss": "joy; delight",
+      "extra": "漢字「歓」(カン · よろこ-ぶ) · 歓迎(かんげい)、歓声(かんせい) · 旧字「歡」· 中文簡体作「欢」",
+      "yomi": {
+        "on": [
+          "カン"
+        ],
+        "kun": [
+          "よろこ.ぶ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kan"
+        ],
+        "kun": [
+          "yorokobu"
+        ]
+      },
+      "form": {
+        "glyph": "歓",
+        "animated": false
       }
     },
     {
@@ -15227,6 +15883,46 @@
       }
     },
     {
+      "id": "b:求@cn",
+      "glyph_id": "g:求",
+      "lang": "cn",
+      "name": "求",
+      "readings": [
+        "qiú"
+      ],
+      "gloss": "to seek; to ask for; to request",
+      "extra": "要求、请求、求你了 · 本义是皮衣（裘），后来借作「求」"
+    },
+    {
+      "id": "b:求@jp",
+      "glyph_id": "g:求",
+      "lang": "jp",
+      "name": "求",
+      "readings": [
+        "もとめる"
+      ],
+      "gloss": "seek; request",
+      "extra": "漢字「求」(もと-める · キュウ) · 求める、要求(ようきゅう)、請求(せいきゅう)",
+      "yomi": {
+        "on": [
+          "キュウ",
+          "グ"
+        ],
+        "kun": [
+          "もと.める"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kyuu",
+          "gu"
+        ],
+        "kun": [
+          "motomeru"
+        ]
+      }
+    },
+    {
       "id": "b:汤@cn",
       "glyph_id": "g:汤",
       "lang": "cn",
@@ -15266,6 +15962,50 @@
       "form": {
         "glyph": "湯",
         "animated": false
+      }
+    },
+    {
+      "id": "b:没@cn",
+      "glyph_id": "g:没",
+      "lang": "cn",
+      "name": "没",
+      "readings": [
+        "méi"
+      ],
+      "gloss": "not have; did not",
+      "extra": "没有、没关系、还没吃 · 又音 mò（沉没）· 氵 + 殳 · 繁体作沒"
+    },
+    {
+      "id": "b:没@jp",
+      "glyph_id": "g:没",
+      "lang": "jp",
+      "name": "没",
+      "readings": [
+        "ボツ"
+      ],
+      "gloss": "sink; die; disappear",
+      "extra": "漢字「没」(ボツ · しず-む) · 没頭(ぼっとう)、日没(にちぼつ)、沈没(ちんぼつ) · 旧字「沒」",
+      "yomi": {
+        "on": [
+          "ボツ",
+          "モツ"
+        ],
+        "kun": [
+          "おぼ.れる",
+          "しず.む",
+          "ない"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "botsu",
+          "motsu"
+        ],
+        "kun": [
+          "oboreru",
+          "shizumu",
+          "nai"
+        ]
       }
     },
     {
@@ -15637,6 +16377,48 @@
           "shikari",
           "shikashi",
           "sa"
+        ]
+      }
+    },
+    {
+      "id": "b:照@cn",
+      "glyph_id": "g:照",
+      "lang": "cn",
+      "name": "照",
+      "readings": [
+        "zhào"
+      ],
+      "gloss": "to shine; according to; photo",
+      "extra": "照您的要求、照片、拍照 · 昭（昭表声）+ 灬（火）"
+    },
+    {
+      "id": "b:照@jp",
+      "glyph_id": "g:照",
+      "lang": "jp",
+      "name": "照",
+      "readings": [
+        "てらす"
+      ],
+      "gloss": "shine on; illuminate",
+      "extra": "漢字「照」(て-らす · て-る · ショウ) · 照らす、参照(さんしょう)",
+      "yomi": {
+        "on": [
+          "ショウ"
+        ],
+        "kun": [
+          "て.る",
+          "て.らす",
+          "て.れる"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "shou"
+        ],
+        "kun": [
+          "teru",
+          "terasu",
+          "tereru"
         ]
       }
     },
@@ -16095,6 +16877,46 @@
       "readings": [],
       "gloss": "dog radical (けものへん)",
       "extra": "犬(94)の偏旁·けものへん · 狗・猫・狼 の左"
+    },
+    {
+      "id": "b:猪@cn",
+      "glyph_id": "g:猪",
+      "lang": "cn",
+      "name": "猪",
+      "readings": [
+        "zhū"
+      ],
+      "gloss": "pig",
+      "extra": "猪肉、猪油、小猪 · 犭 + 者（者表声）· 繁体作豬"
+    },
+    {
+      "id": "b:猪@jp",
+      "glyph_id": "g:猪",
+      "lang": "jp",
+      "name": "猪",
+      "readings": [
+        "いのしし"
+      ],
+      "gloss": "wild boar",
+      "extra": "漢字「猪」(い · いのしし · チョ) · 猪(いのしし) · 中国語では「ぶた」、日本語は豚(ぶた)",
+      "yomi": {
+        "on": [
+          "チョ"
+        ],
+        "kun": [
+          "い",
+          "いのしし"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "cho"
+        ],
+        "kun": [
+          "i",
+          "inoshishi"
+        ]
+      }
     },
     {
       "id": "b:玄@cn",
@@ -16977,6 +17799,44 @@
         ],
         "kun": [
           "momo"
+        ]
+      }
+    },
+    {
+      "id": "b:的@cn",
+      "glyph_id": "g:的",
+      "lang": "cn",
+      "name": "的",
+      "readings": [
+        "de"
+      ],
+      "gloss": "possessive particle ('s, of)",
+      "extra": "我的、好吃的菜、是……的 · 又音 dí（的确）、dì（目的）· 白 + 勺（勺表声）"
+    },
+    {
+      "id": "b:的@jp",
+      "glyph_id": "g:的",
+      "lang": "jp",
+      "name": "的",
+      "readings": [
+        "まと"
+      ],
+      "gloss": "target; bull's-eye; -ic (suffix)",
+      "extra": "漢字「的」(まと · テキ) · 目的(もくてき)、的(まと)、科学的(かがくてき)",
+      "yomi": {
+        "on": [
+          "テキ"
+        ],
+        "kun": [
+          "まと"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "teki"
+        ],
+        "kun": [
+          "mato"
         ]
       }
     },
@@ -18118,6 +18978,42 @@
         "kun": [
           "take"
         ]
+      }
+    },
+    {
+      "id": "b:第@cn",
+      "glyph_id": "g:第",
+      "lang": "cn",
+      "name": "第",
+      "readings": [
+        "dì"
+      ],
+      "gloss": "ordinal prefix (first, second…)",
+      "extra": "第一、第二个、第七课 · ⺮ + 弟（弟表声）· 数字前加「第」表示顺序"
+    },
+    {
+      "id": "b:第@jp",
+      "glyph_id": "g:第",
+      "lang": "jp",
+      "name": "第",
+      "readings": [
+        "ダイ"
+      ],
+      "gloss": "ordinal prefix; residence",
+      "extra": "漢字「第」(ダイ) · 第一(だいいち)、次第(しだい)",
+      "yomi": {
+        "on": [
+          "ダイ",
+          "テイ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "dai",
+          "tei"
+        ],
+        "kun": []
       }
     },
     {
@@ -21021,6 +21917,54 @@
       }
     },
     {
+      "id": "b:请@cn",
+      "glyph_id": "g:请",
+      "lang": "cn",
+      "name": "请",
+      "readings": [
+        "qǐng"
+      ],
+      "gloss": "please; to invite; to treat (to a meal)",
+      "extra": "请进、请问、请坐 · 请客（I'm paying）· 讠 + 青（青表声）· 繁体作請"
+    },
+    {
+      "id": "b:请@jp",
+      "glyph_id": "g:请",
+      "lang": "jp",
+      "name": "請",
+      "readings": [
+        "こう"
+      ],
+      "gloss": "ask; request",
+      "extra": "漢字「請」(こ-う · う-ける · セイ・シン) · 申請(しんせい)、請求(せいきゅう) · 中文簡体作「请」",
+      "yomi": {
+        "on": [
+          "セイ",
+          "シン",
+          "ショウ"
+        ],
+        "kun": [
+          "こ.う",
+          "う.ける"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sei",
+          "shin",
+          "shou"
+        ],
+        "kun": [
+          "kou",
+          "ukeru"
+        ]
+      },
+      "form": {
+        "glyph": "請",
+        "animated": false
+      }
+    },
+    {
       "id": "b:谷@cn",
       "glyph_id": "g:谷",
       "lang": "cn",
@@ -21925,6 +22869,44 @@
       }
     },
     {
+      "id": "b:迎@cn",
+      "glyph_id": "g:迎",
+      "lang": "cn",
+      "name": "迎",
+      "readings": [
+        "yíng"
+      ],
+      "gloss": "to welcome; to meet",
+      "extra": "欢迎、欢迎光临、迎接 · 辶 + 卬（卬表声）"
+    },
+    {
+      "id": "b:迎@jp",
+      "glyph_id": "g:迎",
+      "lang": "jp",
+      "name": "迎",
+      "readings": [
+        "むかえる"
+      ],
+      "gloss": "welcome; meet",
+      "extra": "漢字「迎」(むか-える · ゲイ) · 迎える、歓迎(かんげい)",
+      "yomi": {
+        "on": [
+          "ゲイ"
+        ],
+        "kun": [
+          "むか.える"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "gei"
+        ],
+        "kun": [
+          "mukaeru"
+        ]
+      }
+    },
+    {
       "id": "b:近@cn",
       "glyph_id": "g:近",
       "lang": "cn",
@@ -22519,6 +23501,46 @@
           "kana",
           "gane"
         ]
+      }
+    },
+    {
+      "id": "b:错@cn",
+      "glyph_id": "g:错",
+      "lang": "cn",
+      "name": "错",
+      "readings": [
+        "cuò"
+      ],
+      "gloss": "mistake; wrong",
+      "extra": "不错（pretty good）、错了、没错 · 钅 + 昔（昔表声）· 繁体作錯"
+    },
+    {
+      "id": "b:错@jp",
+      "glyph_id": "g:错",
+      "lang": "jp",
+      "name": "錯",
+      "readings": [
+        "サク"
+      ],
+      "gloss": "mix up; confused",
+      "extra": "漢字「錯」(サク) · 錯覚(さっかく)、交錯(こうさく) · 中文簡体作「错」",
+      "yomi": {
+        "on": [
+          "サク",
+          "シャク"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "saku",
+          "shaku"
+        ],
+        "kun": []
+      },
+      "form": {
+        "glyph": "錯",
+        "animated": false
       }
     },
     {
@@ -23486,6 +24508,44 @@
       },
       "form": {
         "glyph": "預",
+        "animated": false
+      }
+    },
+    {
+      "id": "b:题@cn",
+      "glyph_id": "g:题",
+      "lang": "cn",
+      "name": "题",
+      "readings": [
+        "tí"
+      ],
+      "gloss": "topic; question; title",
+      "extra": "问题、题目、没问题 · 是（是表声）+ 页 · 繁体作題"
+    },
+    {
+      "id": "b:题@jp",
+      "glyph_id": "g:题",
+      "lang": "jp",
+      "name": "題",
+      "readings": [
+        "ダイ"
+      ],
+      "gloss": "topic; title",
+      "extra": "漢字「題」(ダイ) · 問題(もんだい)、宿題(しゅくだい)、題名(だいめい) · 中文簡体作「题」",
+      "yomi": {
+        "on": [
+          "ダイ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "dai"
+        ],
+        "kun": []
+      },
+      "form": {
+        "glyph": "題",
         "animated": false
       }
     },

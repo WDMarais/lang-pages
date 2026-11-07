@@ -12,11 +12,23 @@ invents a reading is worse than no stub.
   python3 data/scaffold.py 出 右          # write data/symbols/{出,右}.json
   python3 data/scaffold.py 出 --fetch     # also pull HanziWriter stroke data
   python3 data/scaffold.py 出 --force     # overwrite an existing symbol
+  python3 data/scaffold.py 请 --draft     # also draft from the open dictionaries
+
+--draft writes `composes` from MMAH's suggestion and fills drafts from the cached
+open dictionaries (data/.cache, gitignored): the CN reading(s), gloss and
+traditional form from CC-CEDICT, the JP form + on/kun from KANJIDIC2. Every
+drafted value is a candidate, not an answer: a polyphone lists all its readings
+("ba / bā") and the gloss is CEDICT's first sense, so each still needs a human
+pass (pick the reading, write the gloss and `extra`). Fields with no source stay
+"TODO".
 
 Nothing downstream is run. After editing the TODOs, take the normal path:
 fetch-decomp → build-graph → build-pages → gen-audio (docs/authoring.md).
 """
+import gzip
+import importlib.util
 import json
+import re
 import subprocess
 import sys
 
@@ -63,11 +75,79 @@ def fetch_strokes(glyph):
     return r.returncode == 0 and has_strokes(glyph)
 
 
+CEDICT = DATA / ".cache" / "dict" / "cedict" / "cedict_1_0_ts_utf-8_mdbg.txt.gz"
+
+
+def cedict(glyphs):
+    """{simplified glyph: [(traditional, numbered pinyin, [senses])…]} for the
+    single-character CC-CEDICT entries of `glyphs`, in file order. Surname-only
+    entries (capitalised pinyin) are dropped: they are never the card's reading."""
+    out = {g: [] for g in glyphs}
+    if not CEDICT.exists():
+        return out
+    pat = re.compile(r"^(\S+) (\S+) \[([^\]]+)\] /(.*)/$")
+    with gzip.open(CEDICT, "rt", encoding="utf-8") as f:
+        for line in f:
+            m = pat.match(line.strip())
+            if not m or m.group(2) not in out or m.group(3)[0].isupper():
+                continue
+            out[m.group(2)].append((m.group(1), m.group(3), m.group(4).split("/")))
+    return out
+
+
+def _marked(numbered):
+    """tone-numbered → marked, borrowed from add-words.py (one converter, not two)."""
+    spec = importlib.util.spec_from_file_location("add_words", DATA / "add-words.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.numbered_to_marked(numbered)
+
+
+def kanjidic_entry(forms):
+    """(jp form, {"on", "kun"}) for the first of `forms` KANJIDIC2 has, else (None, None).
+    Uses fetch-kanjidic's parser over its cached dictionary (no download here)."""
+    spec = importlib.util.spec_from_file_location("fetch_kanjidic", DATA / "fetch-kanjidic.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    if not mod.CACHE.exists():
+        return None, None
+    kd = kanjidic_entry.cache = getattr(kanjidic_entry, "cache", None) or mod.dictionary()
+    for f in forms:
+        if kd.get(f):
+            return f, kd[f]
+    return None, None
+
+
+def draft(sym, entries):
+    """Fill `sym`'s cn/jp stubs and script.traditional from the dictionaries, as
+    candidates; see --draft in the module docstring."""
+    g = sym["glyph"]
+    # "variant of 歡|欢" entries are other spellings, not the glyph's own form or sense
+    entries = [e for e in entries or [] if not e[2][0].startswith("variant of")] or entries
+    if entries:
+        readings = list(dict.fromkeys(_marked(e[1]) for e in entries))
+        cn = sym["readings"]["cn"]
+        cn["reading"] = " / ".join(readings)
+        cn["gloss"] = "; ".join(s for s in entries[0][2][:3] if s)
+        trads = list(dict.fromkeys(e[0] for e in entries if e[0] != g))
+        if trads:
+            sym["script"] = {"traditional": [{"glyph": t} for t in trads]}
+    else:
+        trads = []
+    form, kd = kanjidic_entry([g, *trads])
+    if form:
+        jp = sym["readings"]["jp"]
+        jp["name"] = form
+        jp["reading"] = " / ".join(kd["kun"][:2] + kd["on"][:2]) or TODO
+        jp["extra"] = f"漢字「{form}」({' · '.join(kd['kun'][:3] + kd['on'][:2])}) · TODO"
+    return sym
+
+
 def reading_stub(name):
     return {"name": name, "reading": TODO, "gloss": TODO, "extra": TODO}
 
 
-def scaffold(glyph, fetch=False):
+def scaffold(glyph, fetch=False, parts=None, entries=None):
     kangxi = kangxi_number(glyph)
     if fetch and not has_strokes(glyph):
         fetch_strokes(glyph)
@@ -81,8 +161,11 @@ def scaffold(glyph, fetch=False):
         "class": "char",
         **({"kangxi": kangxi} if kangxi else {}),
         "form": {"animated": has_strokes(glyph), "image": ""},
+        **({"composes": parts} if parts else {}),
         "readings": {"cn": reading_stub(glyph), "jp": reading_stub(glyph)},
     }
+    if entries is not None:
+        draft(sym, entries)
     write_json(SYM / f"{glyph}.json", sym)
     return sym
 
@@ -90,23 +173,31 @@ def scaffold(glyph, fetch=False):
 def main(argv):
     force = "--force" in argv
     fetch = "--fetch" in argv
+    dodraft = "--draft" in argv
     glyphs = [a for a in argv if not a.startswith("-")]
     if not glyphs:
         sys.exit(__doc__)
+    if dodraft and not CEDICT.exists():
+        print(f"note: no CC-CEDICT at {CEDICT.relative_to(ROOT)}; CN fields stay TODO")
+    dic = cedict(glyphs) if dodraft else {}
 
     for g in glyphs:
         path = SYM / f"{g}.json"
         if path.exists() and not force:
             print(f"skip  {g}  (already carded — --force to overwrite)")
             continue
-        sym = scaffold(g, fetch=fetch)
         parts = decomposition(g)
+        usable = [p for p in parts if len(p) == 1 and p not in "？?" and p != g]
+        sym = scaffold(g, fetch=fetch, parts=usable if dodraft else None,
+                       entries=dic.get(g) if dodraft else None)
         bits = [f"cp {sym['cp']}"]
         if sym.get("kangxi"):
             bits.append(f"kangxi {sym['kangxi']}")
         bits.append("animated " + ("✓" if sym["form"]["animated"] else "✗ (fetch or --lift)"))
         if parts:
             bits.append("parts " + " ".join(parts))
+        if dodraft:
+            bits.append(f"cn {sym['readings']['cn']['reading']} · jp {sym['readings']['jp']['name']}")
         print(f"wrote {g}  ({' · '.join(bits)})")
 
     print("\nreview in each stub:")
