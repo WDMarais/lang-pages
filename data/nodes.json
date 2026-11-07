@@ -4285,6 +4285,34 @@
       "label": "measure word"
     },
     {
+      "id": "g:临",
+      "kind": "glyph",
+      "glyph": "临",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lin2",
+      "jpAudioKey": "nozomu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "臨"
+          }
+        ]
+      },
+      "variants": [
+        "臨"
+      ]
+    },
+    {
+      "id": "r:be-present",
+      "kind": "referent",
+      "label": "to be present"
+    },
+    {
       "id": "g:丷",
       "kind": "glyph",
       "glyph": "丷",
@@ -4976,6 +5004,24 @@
       "label": "but"
     },
     {
+      "id": "g:位",
+      "kind": "glyph",
+      "glyph": "位",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wei4",
+      "jpAudioKey": "kurai"
+    },
+    {
+      "id": "r:seat",
+      "kind": "referent",
+      "label": "seat"
+    },
+    {
       "id": "g:体",
       "kind": "glyph",
       "glyph": "体",
@@ -5349,6 +5395,32 @@
       "id": "r:public",
       "kind": "referent",
       "label": "public"
+    },
+    {
+      "id": "g:共",
+      "kind": "glyph",
+      "glyph": "共",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gong4",
+      "jpAudioKey": "tomo"
+    },
+    {
+      "id": "r:together",
+      "kind": "referent",
+      "label": "together",
+      "images": [
+        {
+          "file": "together-clip-film.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
     },
     {
       "id": "g:关",
@@ -5961,12 +6033,71 @@
         "image": ""
       },
       "cnAudioKey": "bie2",
-      "jpAudioKey": "betsu"
+      "jpAudioKey": "betsu",
+      "senses": [
+        {
+          "gloss": "other; another",
+          "denotes": "other",
+          "cn": {
+            "readings": [
+              "bié"
+            ],
+            "audioKeys": [
+              "bie2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "べつ"
+            ],
+            "audioKeys": [
+              "betsu"
+            ]
+          }
+        },
+        {
+          "gloss": "don't (do something)",
+          "denotes": "do-not",
+          "cn": {
+            "readings": [
+              "bié"
+            ],
+            "audioKeys": [
+              "bie2"
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "r:other",
       "kind": "referent",
       "label": "other"
+    },
+    {
+      "id": "r:do-not",
+      "kind": "referent",
+      "label": "do not",
+      "images": [
+        {
+          "file": "do-not-01.webp",
+          "credit": "Novi Komala",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:My_pregnant_sister_-_19138432790.jpg"
+        },
+        {
+          "file": "do-not-02.webp",
+          "credit": "Philippe Put",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Maternity_shot_with_toddler.jpg"
+        },
+        {
+          "file": "do-not-03.webp",
+          "credit": "Mysteryang",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg"
+        }
+      ]
     },
     {
       "id": "g:制",
@@ -6854,6 +6985,24 @@
       "label": "only"
     },
     {
+      "id": "g:叫",
+      "kind": "glyph",
+      "glyph": "叫",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jiao4",
+      "jpAudioKey": "sakebu"
+    },
+    {
+      "id": "r:call",
+      "kind": "referent",
+      "label": "to call"
+    },
+    {
       "id": "g:召",
       "kind": "glyph",
       "glyph": "召",
@@ -6932,6 +7081,135 @@
       "id": "r:number",
       "kind": "referent",
       "label": "number"
+    },
+    {
+      "id": "g:吃",
+      "kind": "glyph",
+      "glyph": "吃",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chi1",
+      "jpAudioKey": "domoru",
+      "senses": [
+        {
+          "gloss": "to eat",
+          "denotes": "eat",
+          "cn": {
+            "readings": [
+              "chī"
+            ],
+            "audioKeys": [
+              "chi1"
+            ]
+          }
+        },
+        {
+          "gloss": "stammer",
+          "denotes": "stammer",
+          "jp": {
+            "readings": [
+              "どもる"
+            ],
+            "audioKeys": [
+              "domoru"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:eat",
+      "kind": "referent",
+      "label": "to eat",
+      "images": [
+        {
+          "file": "eat-01.webp",
+          "credit": "stoneflower",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/stoneflower/111452655/"
+        },
+        {
+          "file": "eat-02.webp",
+          "credit": "wrumsby",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/wrumsby/64003782/"
+        },
+        {
+          "file": "eat-03.webp",
+          "credit": "cc.photoshare",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/cc_photoshare/10728238955/"
+        },
+        {
+          "file": "eat-04.webp",
+          "credit": "hedera.baltica",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/hedera_baltica/52223833278/"
+        },
+        {
+          "file": "eat-05.webp",
+          "credit": "Bruce Tuten",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/savannahgrandfather/3110488970/"
+        },
+        {
+          "file": "eat-06.webp",
+          "credit": "Robert Stinnett",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/rstinnett/7370851542/"
+        },
+        {
+          "file": "eat-07.webp",
+          "credit": "jpockele",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/jpockele/135539907/"
+        },
+        {
+          "file": "eat-08.webp",
+          "credit": "jpockele",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/jpockele/1424587076/"
+        },
+        {
+          "file": "eat-09.webp",
+          "credit": "Giles Laurent",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:018_Giant_otter_eating_a_fish_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
+        },
+        {
+          "file": "eat-10.webp",
+          "credit": "Frank Schulenburg",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Callospermophilus_lateralis_near_Lake_Almanor.jpg"
+        },
+        {
+          "file": "eat-11.webp",
+          "credit": "Rhododendrites",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Groundhog_eating_a_tulip_poplar_%2857104%29.jpg"
+        },
+        {
+          "file": "eat-12.webp",
+          "credit": "Eric Kilby from Somerville, MA, USA",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Grivet_Monkey_Eating_on_a_Rock_%2819918817201%29.jpg"
+        },
+        {
+          "file": "eat-13.webp",
+          "credit": "hedera.baltica",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/hedera_baltica/52249023060/"
+        }
+      ]
+    },
+    {
+      "id": "r:stammer",
+      "kind": "referent",
+      "label": "stammer"
     },
     {
       "id": "g:各",
@@ -7042,6 +7320,49 @@
       "label": "spit out"
     },
     {
+      "id": "g:吗",
+      "kind": "glyph",
+      "glyph": "吗",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ma5",
+      "jpAudioKey": "ma",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "嗎"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:question-particle",
+      "kind": "referent",
+      "label": "question particle"
+    },
+    {
+      "id": "g:吧",
+      "kind": "glyph",
+      "glyph": "吧",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ba5",
+      "jpAudioKey": "ha"
+    },
+    {
+      "id": "r:particle-suggestion-or-guess",
+      "kind": "referent",
+      "label": "particle: suggestion or guess"
+    },
+    {
       "id": "g:吸",
       "kind": "glyph",
       "glyph": "吸",
@@ -7086,6 +7407,24 @@
       "id": "r:member",
       "kind": "referent",
       "label": "member"
+    },
+    {
+      "id": "g:呢",
+      "kind": "glyph",
+      "glyph": "呢",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ne5",
+      "jpAudioKey": "ji"
+    },
+    {
+      "id": "r:particle-and-what-about",
+      "kind": "referent",
+      "label": "particle: and…? / what about…?"
     },
     {
       "id": "g:命",
@@ -7494,6 +7833,24 @@
       "id": "r:place",
       "kind": "referent",
       "label": "place"
+    },
+    {
+      "id": "g:坐",
+      "kind": "glyph",
+      "glyph": "坐",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zuo4",
+      "jpAudioKey": "suwaru"
+    },
+    {
+      "id": "r:sit",
+      "kind": "referent",
+      "label": "to sit"
     },
     {
       "id": "g:堆",
@@ -8110,6 +8467,24 @@
       "id": "r:real",
       "kind": "referent",
       "label": "real"
+    },
+    {
+      "id": "g:客",
+      "kind": "glyph",
+      "glyph": "客",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ke4",
+      "jpAudioKey": "kyaku"
+    },
+    {
+      "id": "r:guest",
+      "kind": "referent",
+      "label": "guest"
     },
     {
       "id": "g:家",
@@ -9738,6 +10113,24 @@
       "label": "must"
     },
     {
+      "id": "g:怎",
+      "kind": "glyph",
+      "glyph": "怎",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zen3",
+      "jpAudioKey": "sou"
+    },
+    {
+      "id": "r:how",
+      "kind": "referent",
+      "label": "how"
+    },
+    {
       "id": "g:总",
       "kind": "glyph",
       "glyph": "总",
@@ -9761,6 +10154,19 @@
       "id": "r:total",
       "kind": "referent",
       "label": "total"
+    },
+    {
+      "id": "g:您",
+      "kind": "glyph",
+      "glyph": "您",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "nin2",
+      "jpAudioKey": "nin"
     },
     {
       "id": "g:情",
@@ -10290,6 +10696,24 @@
           "source": "https://commons.wikimedia.org/wiki/File:Man_being_hit_with_a_harisen.jpg"
         }
       ]
+    },
+    {
+      "id": "g:放",
+      "kind": "glyph",
+      "glyph": "放",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fang4",
+      "jpAudioKey": "hanasu"
+    },
+    {
+      "id": "r:put",
+      "kind": "referent",
+      "label": "to put"
     },
     {
       "id": "g:政",
@@ -10856,6 +11280,50 @@
       "label": "bright"
     },
     {
+      "id": "g:是",
+      "kind": "glyph",
+      "glyph": "是",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi4",
+      "jpAudioKey": "ze",
+      "senses": [
+        {
+          "gloss": "to be; yes; right",
+          "denotes": "be",
+          "cn": {
+            "readings": [
+              "shì"
+            ],
+            "audioKeys": [
+              "shi4"
+            ]
+          }
+        },
+        {
+          "gloss": "right; justice",
+          "denotes": "right",
+          "jp": {
+            "readings": [
+              "ゼ"
+            ],
+            "audioKeys": [
+              "ze"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:be",
+      "kind": "referent",
+      "label": "to be"
+    },
+    {
       "id": "g:曰",
       "kind": "glyph",
       "glyph": "曰",
@@ -11118,6 +11586,19 @@
       "id": "r:have",
       "kind": "referent",
       "label": "to have"
+    },
+    {
+      "id": "g:朋",
+      "kind": "glyph",
+      "glyph": "朋",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "peng2",
+      "jpAudioKey": "hou"
     },
     {
       "id": "g:机",
@@ -11455,6 +11936,31 @@
       "label": "next"
     },
     {
+      "id": "g:欢",
+      "kind": "glyph",
+      "glyph": "欢",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huan1",
+      "jpAudioKey": "kan",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "歡"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:happy",
+      "kind": "referent",
+      "label": "happy"
+    },
+    {
       "id": "g:正",
       "kind": "glyph",
       "glyph": "正",
@@ -11708,31 +12214,6 @@
       "cnExAudioKey": "mu3",
       "jpAudioKey": "bu",
       "jpExAudioKey": "mai"
-    },
-    {
-      "id": "r:do-not",
-      "kind": "referent",
-      "label": "do not",
-      "images": [
-        {
-          "file": "do-not-01.webp",
-          "credit": "Novi Komala",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:My_pregnant_sister_-_19138432790.jpg"
-        },
-        {
-          "file": "do-not-02.webp",
-          "credit": "Philippe Put",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Maternity_shot_with_toddler.jpg"
-        },
-        {
-          "file": "do-not-03.webp",
-          "credit": "Mysteryang",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg"
-        }
-      ]
     },
     {
       "id": "g:毌",
@@ -12096,6 +12577,24 @@
       "label": "water radical"
     },
     {
+      "id": "g:求",
+      "kind": "glyph",
+      "glyph": "求",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qiu2",
+      "jpAudioKey": "motomeru"
+    },
+    {
+      "id": "r:seek",
+      "kind": "referent",
+      "label": "to seek"
+    },
+    {
       "id": "g:汤",
       "kind": "glyph",
       "glyph": "汤",
@@ -12150,6 +12649,62 @@
       "id": "r:hot-water",
       "kind": "referent",
       "label": "hot water"
+    },
+    {
+      "id": "g:没",
+      "kind": "glyph",
+      "glyph": "没",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mei2",
+      "jpAudioKey": "botsu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "沒"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "not have; did not",
+          "denotes": "not-have",
+          "cn": {
+            "readings": [
+              "méi"
+            ],
+            "audioKeys": [
+              "mei2"
+            ]
+          }
+        },
+        {
+          "gloss": "sink; die; disappear",
+          "denotes": "sink",
+          "jp": {
+            "readings": [
+              "ボツ"
+            ],
+            "audioKeys": [
+              "botsu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:not-have",
+      "kind": "referent",
+      "label": "not have"
+    },
+    {
+      "id": "r:sink",
+      "kind": "referent",
+      "label": "sink"
     },
     {
       "id": "g:法",
@@ -12404,6 +12959,24 @@
       },
       "cnAudioKey": "ran2",
       "jpAudioKey": "zen"
+    },
+    {
+      "id": "g:照",
+      "kind": "glyph",
+      "glyph": "照",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhao4",
+      "jpAudioKey": "terasu"
+    },
+    {
+      "id": "r:shine",
+      "kind": "referent",
+      "label": "to shine"
     },
     {
       "id": "g:爪",
@@ -12989,6 +13562,118 @@
       "id": "r:dog-radical",
       "kind": "referent",
       "label": "dog radical"
+    },
+    {
+      "id": "g:猪",
+      "kind": "glyph",
+      "glyph": "猪",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhu1",
+      "jpAudioKey": "inoshishi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "豬"
+          }
+        ]
+      },
+      "senses": [
+        {
+          "gloss": "pig",
+          "denotes": "pig",
+          "cn": {
+            "readings": [
+              "zhū"
+            ],
+            "audioKeys": [
+              "zhu1"
+            ]
+          }
+        },
+        {
+          "gloss": "wild boar",
+          "denotes": "wild-boar",
+          "jp": {
+            "readings": [
+              "いのしし"
+            ],
+            "audioKeys": [
+              "inoshishi"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:pig",
+      "kind": "referent",
+      "label": "pig",
+      "images": [
+        {
+          "file": "pig-01.webp",
+          "credit": "Alvesgaspar",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pot-bellied_pigs_in_Lisbon_Zoo_2008.jpg"
+        },
+        {
+          "file": "pig-02.webp",
+          "credit": "kallerna",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_9.jpg"
+        },
+        {
+          "file": "pig-03.webp",
+          "credit": "graphiclunarkid",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/zombie/162563703/"
+        },
+        {
+          "file": "pig-04.webp",
+          "credit": "KSRE Photo",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/ksrecomm/27548657802/"
+        },
+        {
+          "file": "pig-05.webp",
+          "credit": "kagawa_ymg",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/7284762@N07/2953005313/"
+        },
+        {
+          "file": "pig-06.webp",
+          "credit": "GATAG",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/gussya/505517869/"
+        },
+        {
+          "file": "pig-07.webp",
+          "credit": "Knowledge and philosophy",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pig_%28Sus_scrofa_domesticus%29.jpg"
+        },
+        {
+          "file": "pig-08.webp",
+          "credit": "Gzen92",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cochon_domestique_%28Sus_scrofa_domesticus%29_%283%29.jpg"
+        },
+        {
+          "file": "pig-09.webp",
+          "credit": "Guido Gerding",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:XN_Sus_domesticus_Animal_husbandry_912.jpg"
+        }
+      ]
+    },
+    {
+      "id": "r:wild-boar",
+      "kind": "referent",
+      "label": "wild boar"
     },
     {
       "id": "g:玄",
@@ -13872,6 +14557,55 @@
       "glyph": "宿",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:的",
+      "kind": "glyph",
+      "glyph": "的",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "de5",
+      "jpAudioKey": "mato",
+      "senses": [
+        {
+          "gloss": "possessive particle ('s, of)",
+          "denotes": "possessive-particle",
+          "cn": {
+            "readings": [
+              "de"
+            ],
+            "audioKeys": [
+              "de5"
+            ]
+          }
+        },
+        {
+          "gloss": "target; bull's-eye; -ic (suffix)",
+          "denotes": "target",
+          "jp": {
+            "readings": [
+              "まと"
+            ],
+            "audioKeys": [
+              "mato"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r:possessive-particle",
+      "kind": "referent",
+      "label": "possessive particle"
+    },
+    {
+      "id": "r:target",
+      "kind": "referent",
+      "label": "target"
     },
     {
       "id": "g:皮",
@@ -14966,8 +15700,19 @@
       "id": "g:第",
       "kind": "glyph",
       "glyph": "第",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "di4",
+      "jpAudioKey": "dai"
+    },
+    {
+      "id": "r:ordinal-prefix",
+      "kind": "referent",
+      "label": "ordinal prefix"
     },
     {
       "id": "g:等",
@@ -16032,13 +16777,6 @@
           "source": "https://commons.wikimedia.org/wiki/File:A_Chinese_Mandarin.jpg"
         }
       ]
-    },
-    {
-      "id": "g:臨",
-      "kind": "glyph",
-      "glyph": "臨",
-      "tier": null,
-      "frontier": true
     },
     {
       "id": "g:自",
@@ -18092,6 +18830,31 @@
       }
     },
     {
+      "id": "g:请",
+      "kind": "glyph",
+      "glyph": "请",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qing3",
+      "jpAudioKey": "kou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "請"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:please",
+      "kind": "referent",
+      "label": "please"
+    },
+    {
       "id": "g:谷",
       "kind": "glyph",
       "glyph": "谷",
@@ -18339,67 +19102,6 @@
       "cnExAudioKey": "xiang4",
       "jpAudioKey": "shi",
       "jpExAudioKey": "buta"
-    },
-    {
-      "id": "r:pig",
-      "kind": "referent",
-      "label": "pig",
-      "images": [
-        {
-          "file": "pig-01.webp",
-          "credit": "Alvesgaspar",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Pot-bellied_pigs_in_Lisbon_Zoo_2008.jpg"
-        },
-        {
-          "file": "pig-02.webp",
-          "credit": "kallerna",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_9.jpg"
-        },
-        {
-          "file": "pig-03.webp",
-          "credit": "graphiclunarkid",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/zombie/162563703/"
-        },
-        {
-          "file": "pig-04.webp",
-          "credit": "KSRE Photo",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/ksrecomm/27548657802/"
-        },
-        {
-          "file": "pig-05.webp",
-          "credit": "kagawa_ymg",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/7284762@N07/2953005313/"
-        },
-        {
-          "file": "pig-06.webp",
-          "credit": "GATAG",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/gussya/505517869/"
-        },
-        {
-          "file": "pig-07.webp",
-          "credit": "Knowledge and philosophy",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Pig_%28Sus_scrofa_domesticus%29.jpg"
-        },
-        {
-          "file": "pig-08.webp",
-          "credit": "Gzen92",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cochon_domestique_%28Sus_scrofa_domesticus%29_%283%29.jpg"
-        },
-        {
-          "file": "pig-09.webp",
-          "credit": "Guido Gerding",
-          "license": "CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:XN_Sus_domesticus_Animal_husbandry_912.jpg"
-        }
-      ]
     },
     {
       "id": "g:象",
@@ -19250,6 +19952,24 @@
       "label": "to pass"
     },
     {
+      "id": "g:迎",
+      "kind": "glyph",
+      "glyph": "迎",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ying2",
+      "jpAudioKey": "mukaeru"
+    },
+    {
+      "id": "r:welcome",
+      "kind": "referent",
+      "label": "to welcome"
+    },
+    {
       "id": "g:近",
       "kind": "glyph",
       "glyph": "近",
@@ -19694,18 +20414,36 @@
       ]
     },
     {
-      "id": "g:错",
-      "kind": "glyph",
-      "glyph": "错",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:銀",
       "kind": "glyph",
       "glyph": "銀",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:错",
+      "kind": "glyph",
+      "glyph": "错",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "cuo4",
+      "jpAudioKey": "saku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "錯"
+          }
+        ]
+      }
+    },
+    {
+      "id": "r:mistake",
+      "kind": "referent",
+      "label": "mistake"
     },
     {
       "id": "g:長",
@@ -20991,6 +21729,9 @@
           },
           "original": true
         }
+      ],
+      "variants": [
+        "页"
       ]
     },
     {
@@ -21062,13 +21803,6 @@
       "frontier": true
     },
     {
-      "id": "g:題",
-      "kind": "glyph",
-      "glyph": "題",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:预",
       "kind": "glyph",
       "glyph": "预",
@@ -21123,6 +21857,34 @@
       "id": "r:deposit",
       "kind": "referent",
       "label": "deposit"
+    },
+    {
+      "id": "g:题",
+      "kind": "glyph",
+      "glyph": "题",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ti2",
+      "jpAudioKey": "dai",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "題"
+          }
+        ]
+      },
+      "variants": [
+        "題"
+      ]
+    },
+    {
+      "id": "r:topic",
+      "kind": "referent",
+      "label": "topic"
     },
     {
       "id": "g:風",
@@ -21327,91 +22089,6 @@
       ]
     },
     {
-      "id": "r:eat",
-      "kind": "referent",
-      "label": "eat",
-      "images": [
-        {
-          "file": "eat-01.webp",
-          "credit": "stoneflower",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/stoneflower/111452655/"
-        },
-        {
-          "file": "eat-02.webp",
-          "credit": "wrumsby",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/wrumsby/64003782/"
-        },
-        {
-          "file": "eat-03.webp",
-          "credit": "cc.photoshare",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/cc_photoshare/10728238955/"
-        },
-        {
-          "file": "eat-04.webp",
-          "credit": "hedera.baltica",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/hedera_baltica/52223833278/"
-        },
-        {
-          "file": "eat-05.webp",
-          "credit": "Bruce Tuten",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/savannahgrandfather/3110488970/"
-        },
-        {
-          "file": "eat-06.webp",
-          "credit": "Robert Stinnett",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/rstinnett/7370851542/"
-        },
-        {
-          "file": "eat-07.webp",
-          "credit": "jpockele",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/jpockele/135539907/"
-        },
-        {
-          "file": "eat-08.webp",
-          "credit": "jpockele",
-          "license": "CC BY 2.0",
-          "source": "https://www.flickr.com/photos/jpockele/1424587076/"
-        },
-        {
-          "file": "eat-09.webp",
-          "credit": "Giles Laurent",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:018_Giant_otter_eating_a_fish_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg"
-        },
-        {
-          "file": "eat-10.webp",
-          "credit": "Frank Schulenburg",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Callospermophilus_lateralis_near_Lake_Almanor.jpg"
-        },
-        {
-          "file": "eat-11.webp",
-          "credit": "Rhododendrites",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Groundhog_eating_a_tulip_poplar_%2857104%29.jpg"
-        },
-        {
-          "file": "eat-12.webp",
-          "credit": "Eric Kilby from Somerville, MA, USA",
-          "license": "CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Grivet_Monkey_Eating_on_a_Rock_%2819918817201%29.jpg"
-        },
-        {
-          "file": "eat-13.webp",
-          "credit": "hedera.baltica",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/hedera_baltica/52249023060/"
-        }
-      ]
-    },
-    {
       "id": "g:饭",
       "kind": "glyph",
       "glyph": "饭",
@@ -21491,7 +22168,10 @@
             "glyph": "马"
           }
         ]
-      }
+      },
+      "variants": [
+        "马"
+      ]
     },
     {
       "id": "r:horse",
@@ -24542,9 +25222,16 @@
       "frontier": true
     },
     {
-      "id": "g:是",
+      "id": "g:龷",
       "kind": "glyph",
-      "glyph": "是",
+      "glyph": "龷",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:丩",
+      "kind": "glyph",
+      "glyph": "丩",
       "tier": null,
       "frontier": true
     },
@@ -24552,6 +25239,20 @@
       "id": "g:丂",
       "kind": "glyph",
       "glyph": "丂",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:乞",
+      "kind": "glyph",
+      "glyph": "乞",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:尼",
+      "kind": "glyph",
+      "glyph": "尼",
       "tier": null,
       "frontier": true
     },
@@ -24598,9 +25299,9 @@
       "frontier": true
     },
     {
-      "id": "g:丩",
+      "id": "g:昭",
       "kind": "glyph",
-      "glyph": "丩",
+      "glyph": "昭",
       "tier": null,
       "frontier": true
     },
@@ -24615,6 +25316,13 @@
       "id": "g:卄",
       "kind": "glyph",
       "glyph": "卄",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:勺",
+      "kind": "glyph",
+      "glyph": "勺",
       "tier": null,
       "frontier": true
     },
@@ -24657,6 +25365,20 @@
       "id": "g:斥",
       "kind": "glyph",
       "glyph": "斥",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:卬",
+      "kind": "glyph",
+      "glyph": "卬",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:昔",
+      "kind": "glyph",
+      "glyph": "昔",
       "tier": null,
       "frontier": true
     },
@@ -31371,11 +32093,6 @@
       "cnAudioKey": "ru2he2"
     },
     {
-      "id": "r:how",
-      "kind": "referent",
-      "label": "how"
-    },
-    {
       "id": "w:反正@cn",
       "kind": "word",
       "tier": "word",
@@ -33719,11 +34436,6 @@
       "cnAudioKey": "kai1xin1"
     },
     {
-      "id": "r:happy",
-      "kind": "referent",
-      "label": "happy"
-    },
-    {
       "id": "w:开口@cn",
       "kind": "word",
       "tier": "word",
@@ -35186,6 +35898,193 @@
       "cnAudioKey": "zhao1pai5"
     },
     {
+      "id": "w:要求@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "要求",
+      "reading": "yāoqiú",
+      "gloss": "request; requirement",
+      "cnAudioKey": "yao1qiu2"
+    },
+    {
+      "id": "r:request",
+      "kind": "referent",
+      "label": "request"
+    },
+    {
+      "id": "w:一共@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "一共",
+      "reading": "yīgòng",
+      "gloss": "altogether; in total",
+      "cnAudioKey": "yi1gong4"
+    },
+    {
+      "id": "r:altogether",
+      "kind": "referent",
+      "label": "altogether"
+    },
+    {
+      "id": "w:不错@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不错",
+      "reading": "búcuò",
+      "gloss": "pretty good; not bad",
+      "cnAudioKey": "bu2cuo4"
+    },
+    {
+      "id": "r:pretty-good",
+      "kind": "referent",
+      "label": "pretty good"
+    },
+    {
+      "id": "w:客人@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "客人",
+      "reading": "kèrén",
+      "gloss": "guest; customer",
+      "cnAudioKey": "ke4ren2"
+    },
+    {
+      "id": "w:请客@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "请客",
+      "reading": "qǐngkè",
+      "gloss": "to treat (pay for others' meal)",
+      "cnAudioKey": "qing3ke4"
+    },
+    {
+      "id": "r:treat",
+      "kind": "referent",
+      "label": "to treat"
+    },
+    {
+      "id": "w:就是@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "就是",
+      "reading": "jiùshì",
+      "gloss": "that is; exactly",
+      "cnAudioKey": "jiu4shi4"
+    },
+    {
+      "id": "r:that-is",
+      "kind": "referent",
+      "label": "that is"
+    },
+    {
+      "id": "w:别@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "别",
+      "reading": "bié",
+      "gloss": "don't (do something)",
+      "cnAudioKey": "bie2"
+    },
+    {
+      "id": "w:猪肉@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "猪肉",
+      "reading": "zhūròu",
+      "gloss": "pork",
+      "cnAudioKey": "zhu1rou4"
+    },
+    {
+      "id": "r:pork",
+      "kind": "referent",
+      "label": "pork"
+    },
+    {
+      "id": "w:猪油@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "猪油",
+      "reading": "zhūyóu",
+      "gloss": "lard",
+      "cnAudioKey": "zhu1you2"
+    },
+    {
+      "id": "r:lard",
+      "kind": "referent",
+      "label": "lard"
+    },
+    {
+      "id": "w:放心@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "放心",
+      "reading": "fàngxīn",
+      "gloss": "to be at ease; rest assured",
+      "cnAudioKey": "fang4xin1"
+    },
+    {
+      "id": "r:be-at-ease",
+      "kind": "referent",
+      "label": "to be at ease"
+    },
+    {
+      "id": "w:一定@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "一定",
+      "reading": "yīdìng",
+      "gloss": "certainly; definitely",
+      "cnAudioKey": "yi1ding4"
+    },
+    {
+      "id": "r:certainly",
+      "kind": "referent",
+      "label": "certainly"
+    },
+    {
+      "id": "w:但是@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "但是",
+      "reading": "dànshì",
+      "gloss": "but; however",
+      "cnAudioKey": "dan4shi4"
+    },
+    {
+      "id": "w:着急@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "着急",
+      "reading": "zháojí",
+      "gloss": "to be anxious; in a hurry",
+      "cnAudioKey": "zhao2ji2"
+    },
+    {
+      "id": "g:急",
+      "kind": "glyph",
+      "glyph": "急",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:be-anxious",
+      "kind": "referent",
+      "label": "to be anxious"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -35517,7 +36416,11 @@
           "t": "的"
         },
         {
-          "t": "座位"
+          "t": "座位",
+          "cards": [
+            null,
+            "g:位"
+          ]
         },
         {
           "t": "，"
@@ -35530,7 +36433,8 @@
           ]
         },
         {
-          "t": "是"
+          "t": "是",
+          "id": "g:是"
         },
         {
           "t": "大",
@@ -36627,7 +37531,12 @@
           ]
         },
         {
-          "t": "临朐县"
+          "t": "临朐县",
+          "cards": [
+            "g:临",
+            null,
+            null
+          ]
         },
         {
           "t": "市场",
@@ -36697,7 +37606,7 @@
           "t": "小吃店",
           "cards": [
             "g:小",
-            null,
+            "g:吃",
             null
           ]
         },
@@ -36834,7 +37743,8 @@
           "t": "旁边"
         },
         {
-          "t": "是"
+          "t": "是",
+          "id": "g:是"
         },
         {
           "t": "一"
@@ -37665,7 +38575,7 @@
         {
           "t": "您好",
           "cards": [
-            null,
+            "g:您",
             "g:好"
           ],
           "py": "Nínhǎo"
@@ -37676,7 +38586,7 @@
         {
           "t": "请问",
           "cards": [
-            null,
+            "g:请",
             "g:问"
           ],
           "py": "qǐngwèn"
@@ -37862,7 +38772,7 @@
         {
           "t": "请问",
           "cards": [
-            null,
+            "g:请",
             "g:问"
           ],
           "py": "Qǐngwèn"
@@ -37980,13 +38890,17 @@
       "seg": [
         {
           "t": "欢迎",
+          "cards": [
+            "g:欢",
+            "g:迎"
+          ],
           "py": "Huānyíng"
         },
         {
           "t": "光临",
           "cards": [
             "g:光",
-            null
+            "g:临"
           ],
           "py": "guānglín"
         },
@@ -37999,6 +38913,7 @@
         },
         {
           "t": "位",
+          "id": "g:位",
           "py": "wèi"
         },
         {
@@ -38067,6 +38982,7 @@
         },
         {
           "t": "请",
+          "id": "g:请",
           "py": "qǐng"
         },
         {
@@ -38094,6 +39010,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -38130,6 +39047,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -38185,6 +39103,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -38295,7 +39214,7 @@
         {
           "t": "怎么",
           "cards": [
-            null,
+            "g:怎",
             "g:么"
           ],
           "py": "Zěnme"
@@ -38327,6 +39246,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
@@ -38450,13 +39370,14 @@
       "seg": [
         {
           "t": "没",
+          "id": "g:没",
           "py": "Méi"
         },
         {
           "t": "问题",
           "cards": [
             "g:问",
-            null
+            "g:题"
           ],
           "py": "wèntí"
         },
@@ -38530,6 +39451,7 @@
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
@@ -38601,7 +39523,7 @@
           "t": "别的",
           "cards": [
             "g:别",
-            null
+            "g:的"
           ],
           "py": "biéde"
         },
@@ -38630,7 +39552,7 @@
         {
           "t": "朋友",
           "cards": [
-            null,
+            "g:朋",
             "g:友"
           ],
           "py": "péngyou"
@@ -38642,6 +39564,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
@@ -38720,7 +39643,7 @@
         {
           "t": "您好",
           "cards": [
-            null,
+            "g:您",
             "g:好"
           ],
           "py": "Nínhǎo"
@@ -38731,7 +39654,7 @@
         {
           "t": "请问",
           "cards": [
-            null,
+            "g:请",
             "g:问"
           ],
           "py": "Qǐngwèn"
@@ -38800,10 +39723,7 @@
         },
         {
           "t": "一共",
-          "cards": [
-            "g:一",
-            null
-          ],
+          "id": "w:一共@cn",
           "py": "yígòng"
         },
         {
@@ -38812,6 +39732,7 @@
         },
         {
           "t": "位",
+          "id": "g:位",
           "py": "wèi"
         },
         {
@@ -38830,7 +39751,7 @@
         {
           "t": "没有",
           "cards": [
-            null,
+            "g:没",
             "g:有"
           ],
           "py": "méiyǒu"
@@ -38877,6 +39798,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -38932,6 +39854,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -38950,6 +39873,7 @@
         },
         {
           "t": "请客",
+          "id": "w:请客@cn",
           "py": "qǐngkè"
         },
         {
@@ -39030,10 +39954,7 @@
         },
         {
           "t": "不错",
-          "cards": [
-            "g:不",
-            null
-          ],
+          "id": "w:不错@cn",
           "py": "búcuò"
         },
         {
@@ -39050,10 +39971,7 @@
         },
         {
           "t": "客人",
-          "cards": [
-            null,
-            "g:人"
-          ],
+          "id": "w:客人@cn",
           "py": "kèrén"
         },
         {
@@ -39095,6 +40013,7 @@
         },
         {
           "t": "叫",
+          "id": "g:叫",
           "py": "jiào"
         },
         {
@@ -39120,10 +40039,7 @@
         },
         {
           "t": "就是",
-          "cards": [
-            "g:就",
-            null
-          ],
+          "id": "w:就是@cn",
           "py": "jiùshì"
         },
         {
@@ -39160,6 +40076,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -39200,7 +40117,7 @@
           "t": "好吃",
           "cards": [
             "g:好",
-            null
+            "g:吃"
           ],
           "py": "hǎochī"
         },
@@ -39209,10 +40126,7 @@
         },
         {
           "t": "但是",
-          "cards": [
-            "g:但",
-            null
-          ],
+          "id": "w:但是@cn",
           "py": "dànshì"
         },
         {
@@ -39237,7 +40151,7 @@
         {
           "t": "朋友",
           "cards": [
-            null,
+            "g:朋",
             "g:友"
           ],
           "py": "péngyou"
@@ -39249,14 +40163,12 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
           "t": "猪肉",
-          "cards": [
-            null,
-            "g:肉"
-          ],
+          "id": "w:猪肉@cn",
           "py": "zhūròu"
         },
         {
@@ -39397,11 +40309,12 @@
         },
         {
           "t": "别",
-          "id": "g:别",
+          "id": "w:别@cn",
           "py": "bié"
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
@@ -39437,7 +40350,7 @@
         {
           "t": "朋友",
           "cards": [
-            null,
+            "g:朋",
             "g:友"
           ],
           "py": "péngyou"
@@ -39478,10 +40391,7 @@
         },
         {
           "t": "放心",
-          "cards": [
-            null,
-            "g:心"
-          ],
+          "id": "w:放心@cn",
           "py": "fàngxīn"
         },
         {
@@ -39494,10 +40404,7 @@
         },
         {
           "t": "一定",
-          "cards": [
-            "g:一",
-            "g:定"
-          ],
+          "id": "w:一定@cn",
           "py": "yídìng"
         },
         {
@@ -39529,7 +40436,7 @@
         {
           "t": "请问",
           "cards": [
-            null,
+            "g:请",
             "g:问"
           ],
           "py": "Qǐngwèn"
@@ -39649,6 +40556,7 @@
       "seg": [
         {
           "t": "请",
+          "id": "g:请",
           "py": "Qǐng"
         },
         {
@@ -39692,7 +40600,7 @@
         {
           "t": "朋友",
           "cards": [
-            null,
+            "g:朋",
             "g:友"
           ],
           "py": "péngyou"
@@ -39703,6 +40611,10 @@
         },
         {
           "t": "吃饭",
+          "cards": [
+            "g:吃",
+            null
+          ],
           "py": "chīfàn"
         },
         {
@@ -39827,6 +40739,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -39882,6 +40795,7 @@
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
@@ -40025,7 +40939,7 @@
         {
           "t": "没有",
           "cards": [
-            null,
+            "g:没",
             "g:有"
           ],
           "py": "méiyǒu"
@@ -40061,7 +40975,7 @@
         {
           "t": "没有",
           "cards": [
-            null,
+            "g:没",
             "g:有"
           ],
           "py": "méiyǒu"
@@ -40091,6 +41005,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -40126,6 +41041,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
@@ -40135,6 +41051,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
@@ -40173,6 +41090,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -40218,6 +41136,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -40261,6 +41180,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -40300,12 +41220,13 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
           "t": "怎么",
           "cards": [
-            null,
+            "g:怎",
             "g:么"
           ],
           "py": "zěnme"
@@ -40492,10 +41413,7 @@
         },
         {
           "t": "不错",
-          "cards": [
-            "g:不",
-            null
-          ],
+          "id": "w:不错@cn",
           "py": "búcuò"
         },
         {
@@ -40522,10 +41440,7 @@
         },
         {
           "t": "客人",
-          "cards": [
-            null,
-            "g:人"
-          ],
+          "id": "w:客人@cn",
           "py": "kèrén"
         },
         {
@@ -40581,10 +41496,7 @@
         },
         {
           "t": "放心",
-          "cards": [
-            null,
-            "g:心"
-          ],
+          "id": "w:放心@cn",
           "py": "fàngxīn"
         },
         {
@@ -40638,10 +41550,7 @@
         },
         {
           "t": "一定",
-          "cards": [
-            "g:一",
-            "g:定"
-          ],
+          "id": "w:一定@cn",
           "py": "yídìng"
         },
         {
@@ -40719,6 +41628,7 @@
         },
         {
           "t": "坐",
+          "id": "g:坐",
           "py": "zuò"
         },
         {
@@ -40786,6 +41696,7 @@
         },
         {
           "t": "叫",
+          "id": "g:叫",
           "py": "jiào"
         },
         {
@@ -40803,6 +41714,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
@@ -40820,10 +41732,7 @@
       "seg": [
         {
           "t": "就是",
-          "cards": [
-            "g:就",
-            null
-          ],
+          "id": "w:就是@cn",
           "py": "Jiùshì"
         },
         {
@@ -40879,6 +41788,7 @@
         },
         {
           "t": "叫",
+          "id": "g:叫",
           "py": "jiào"
         },
         {
@@ -40906,10 +41816,7 @@
         },
         {
           "t": "就是",
-          "cards": [
-            "g:就",
-            null
-          ],
+          "id": "w:就是@cn",
           "py": "jiùshì"
         },
         {
@@ -40927,6 +41834,7 @@
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
@@ -40967,10 +41875,7 @@
         },
         {
           "t": "要求",
-          "cards": [
-            "g:要",
-            null
-          ],
+          "id": "w:要求@cn",
           "py": "yāoqiú"
         },
         {
@@ -41000,11 +41905,12 @@
         },
         {
           "t": "别",
-          "id": "g:别",
+          "id": "w:别@cn",
           "py": "bié"
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
@@ -41042,7 +41948,7 @@
         },
         {
           "t": "别",
-          "id": "g:别",
+          "id": "w:别@cn",
           "py": "bié"
         },
         {
@@ -41074,6 +41980,7 @@
         },
         {
           "t": "是",
+          "id": "g:是",
           "py": "shì"
         },
         {
@@ -41110,15 +42017,17 @@
       "seg": [
         {
           "t": "别",
-          "id": "g:别",
+          "id": "w:别@cn",
           "py": "Bié"
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
           "t": "猪油",
+          "id": "w:猪油@cn",
           "py": "zhūyóu"
         },
         {
@@ -41146,11 +42055,12 @@
         },
         {
           "t": "别",
-          "id": "g:别",
+          "id": "w:别@cn",
           "py": "bié"
         },
         {
           "t": "放",
+          "id": "g:放",
           "py": "fàng"
         },
         {
@@ -41172,7 +42082,7 @@
         {
           "t": "朋友",
           "cards": [
-            null,
+            "g:朋",
             "g:友"
           ],
           "py": "péngyou"
@@ -41201,15 +42111,12 @@
         },
         {
           "t": "别",
-          "id": "g:别",
+          "id": "w:别@cn",
           "py": "bié"
         },
         {
           "t": "着急",
-          "cards": [
-            "g:着",
-            null
-          ],
+          "id": "w:着急@cn",
           "py": "zháojí"
         },
         {
@@ -41280,6 +42187,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
@@ -41311,7 +42219,7 @@
         {
           "t": "朋友",
           "cards": [
-            null,
+            "g:朋",
             "g:友"
           ],
           "py": "péngyou"
@@ -41323,14 +42231,12 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
           "t": "猪肉",
-          "cards": [
-            null,
-            "g:肉"
-          ],
+          "id": "w:猪肉@cn",
           "py": "zhūròu"
         },
         {
@@ -41338,6 +42244,7 @@
         },
         {
           "t": "猪油",
+          "id": "w:猪油@cn",
           "py": "zhūyóu"
         },
         {
@@ -41352,6 +42259,7 @@
         },
         {
           "t": "吃",
+          "id": "g:吃",
           "py": "chī"
         },
         {
