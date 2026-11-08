@@ -21,7 +21,7 @@
   <div class="cover-masthead">content graph · single endpoint</div>
   <div class="cover-title">字</div>
   <div class="cover-py">Glyph dossier</div>
-  <div class="cover-sub">One glyph in, everything the graph knows about it out — shape, confusables, parts, what it builds, meaning, assets. Any node in the graph: a glyph (<code>#月</code>), a word (<code>#可不</code>), or a node id (<code>#g:己</code>) — every dossier is a linkable URL.</div>
+  <div class="cover-sub">Every glyph in the graph, by stroke count. Tap one to open everything the graph knows about it: shape, confusables, parts, what it builds, meaning, assets. Or look up any node: a glyph (<code>#月</code>), a word (<code>#可不</code>), or a node id (<code>#g:己</code>). Every dossier is a linkable URL.</div>
   <div class="cover-meta">glyph · probe</div>
 </header>
 
@@ -31,13 +31,13 @@
       <input id="q" type="text" placeholder="己" autocomplete="off" spellcheck="false" aria-label="glyph">
       <button id="go" class="btn-ctrl" type="button">查 look up</button>
     </div>
-    <div id="dossier"></div>
-  </div>
-</section>
-
-<section class="bg-white">
-  <div class="wrap">
-    <div id="examples"></div>
+    <div class="gl-grid-head" id="grid-head"></div>
+    <div class="gl-grid" id="grid">
+      <div class="gl-open" id="gl-open" hidden>
+        <div id="dossier"></div>
+        <div id="examples"></div>
+      </div>
+    </div>
   </div>
 </section>
 

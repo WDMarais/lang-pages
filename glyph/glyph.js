@@ -19,8 +19,87 @@ loadGraph().then(g => {
     const b = e.target.closest('[data-goto]');
     if (b) { location.hash = encodeURIComponent(b.dataset.goto); }
   });
+  renderGrid();
   route();
 });
+
+// ── the grid ────────────────────────────────────────────────────────────────────
+// Every glyph node as a small cell (glyph + reading), grouped by stroke count. Only one
+// dossier is open at a time: it opens in place, under the row of the cell you tapped,
+// so the grid stays the map and the dossier is the one thing you're looking at. A
+// frontier glyph (no card of its own yet, only named as a part) is shown greyed out.
+const cellOf = {};   // glyph → its cell
+function renderGrid() {
+  const grid = document.getElementById('grid');
+  const glyphs = G.nodes.filter(n => n.kind === 'glyph')
+    .sort((a, b) => (a.strokes || 99) - (b.strokes || 99) || a.glyph.codePointAt(0) - b.glyph.codePointAt(0));
+  const groups = new Map();
+  glyphs.forEach(n => {
+    const k = n.strokes || 0;
+    if (!groups.has(k)) { groups.set(k, []); }
+    groups.get(k).push(n);
+  });
+  const frag = document.createDocumentFragment();
+  for (const [k, ns] of groups) {
+    const h = document.createElement('div');
+    h.className = 'gl-grid-h';
+    h.innerHTML = k ? html`${k} 画<span class="en"> · ${k} stroke${k > 1 ? 's' : ''}</span><span class="gl-grid-n">${ns.length}</span>`
+      : html`画数未知<span class="en"> · no stroke data yet</span><span class="gl-grid-n">${ns.length}</span>`;
+    frag.appendChild(h);
+    for (const n of ns) {
+      const f = n.frontier ? null : gdFacts(G, n.glyph);
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = `gl-cell${n.frontier ? ' frontier' : ''}`;
+      b.dataset.cell = n.glyph;
+      b.title = n.frontier ? `${n.glyph} · frontier (no card yet)` : `${n.glyph} · ${f.gloss}`;
+      b.innerHTML = html`<span class="gl-cell-g">${glyphFace(n.glyph)}</span><span class="gl-cell-r">${f ? (f.py || f.kana) : ''}</span>`;
+      cellOf[n.glyph] = b;
+      frag.appendChild(b);
+    }
+  }
+  grid.appendChild(frag);
+  const real = glyphs.filter(n => !n.frontier).length;
+  document.getElementById('grid-head').innerHTML = html`
+    <span>${glyphs.length} 字</span><span class="en"> · ${real} with a card, ${glyphs.length - real} frontier (greyed: named as a part, no card yet)</span>`;
+  grid.addEventListener('click', e => {
+    const c = e.target.closest('[data-cell]');
+    if (!c) { return; }
+    // tapping the open cell closes it
+    if (c.classList.contains('on')) { history.pushState(null, '', location.pathname); route(); }
+    else { go(`g:${c.dataset.cell}`); }   // the id, not the surface: 鱼 is a word too
+  });
+  let t = 0;
+  addEventListener('resize', () => { clearTimeout(t); t = setTimeout(placeOpen, 120); });
+}
+
+// Put the open dossier after the last cell in the selected cell's row (or at the top of
+// the grid for a word / absent / ambiguous lookup, which has no cell).
+let openGlyph = null;
+function placeOpen() {
+  const panel = document.getElementById('gl-open');
+  const grid = document.getElementById('grid');
+  const cell = openGlyph && cellOf[openGlyph];
+  if (!cell) { grid.prepend(panel); return; }
+  panel.remove();                       // measure the rows without the panel in them
+  let last = cell;
+  for (let s = cell.nextElementSibling; s && s.classList.contains('gl-cell') && s.offsetTop === cell.offsetTop; s = s.nextElementSibling) {
+    last = s;
+  }
+  last.after(panel);
+}
+
+function setOpen(glyph, show) {
+  const panel = document.getElementById('gl-open');
+  if (openGlyph && cellOf[openGlyph]) { cellOf[openGlyph].classList.remove('on'); }
+  openGlyph = glyph;
+  if (glyph && cellOf[glyph]) { cellOf[glyph].classList.add('on'); }
+  panel.hidden = !show;
+  if (!show) { return; }
+  placeOpen();
+  const cell = glyph && cellOf[glyph];
+  (cell || panel).scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
 
 function submit(v) {
   const q = (v || '').trim();
@@ -35,9 +114,11 @@ function go(target) {
 function route() {
   const raw = decodeURIComponent((location.hash || '').replace(/^#/, '')).trim();
   const box = document.getElementById('q');
-  if (!raw) { renderEmpty(); return; }
+  if (!raw) { box.value = ''; setOpen(null, false); return; }
   box.value = raw;
-  render(resolve(raw));
+  const r = resolve(raw);
+  render(r);
+  setOpen(r.node && r.node.kind === 'glyph' ? r.node.glyph : null, true);
 }
 
 // ── resolution ──────────────────────────────────────────────────────────────────
@@ -77,19 +158,6 @@ function nodeState(n) {
 }
 
 // ── render ──────────────────────────────────────────────────────────────────────
-function renderEmpty() {
-  document.getElementById('dossier').innerHTML = html`
-    <div class="gl-empty">
-      <div class="gl-empty-mark">字</div>
-      <p class="en">Enter a single glyph — or a word surface — to open its dossier.</p>
-      <div class="gl-try en">try:
-        ${['己', '已', '巳', '人', '入', '可不', '木'].map(g =>
-          html` <button class="gl-chip" data-goto="${g}">${g}</button>`)}
-      </div>
-    </div>`;
-  document.getElementById('examples').innerHTML = '';
-}
-
 const AUD = { cn: { zh: '中文', en: 'Chinese' }, jp: { zh: '日本語', en: 'Japanese' } };
 const KIND = { glyph: { zh: '字', en: 'glyph' }, word: { zh: '词', en: 'word' } };
 

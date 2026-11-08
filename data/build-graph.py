@@ -399,6 +399,13 @@ def build():
             if v in real:
                 edges.append({"from": f"g:{v}", "to": f"g:{canonical}", "kind": "variant"})
 
+    # stroke count, read off the self-hosted stroke data, for the /glyph/ grid's
+    # sort. Stamped on the node only (not part of the round-tripped card); a glyph
+    # with no stroke data (most frontier nodes) simply has no count.
+    for n in nodes.values():
+        if n["kind"] == "glyph" and (f := HANZI_DATA / f"{n['glyph']}.json").exists():
+            n["strokes"] = len(read_json(f)["strokes"])
+
     # ── authored enrichment layer (docs/authored-edges.md) ──────────────────────
     # Human-asserted relations the substrate cannot derive. Purely ADDITIVE to
     # edges.json — no card projects them, so the round-trip proof is untouched.
