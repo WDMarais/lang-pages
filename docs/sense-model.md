@@ -95,6 +95,12 @@ meant when it gave the char its sense (预 ← 頁 "head", not "page"). An origi
 share a referent with another radical (自 and 鼻 both r:nose); two primaries still may
 not.
 
+A spine row may opt in to showing one more sense after the original with `"also":
+"<slug>"` (block role "now", 今义). It is for a radical whose later sense is about as
+old as writing itself: 八's original is "divide" (說文 別也, now 分), but 八 already
+means "eight" in the oracle bones, so its page shows the divide clip first and the
+eight clips after. 又, 自 and 止 don't opt in: their modern senses stay off the page.
+
 ## Naming a sense in each language (proposed 2026-10-28)
 
 **Problem.** A sense's only label is its English `gloss`. The /kangxi/<n>/ page heads

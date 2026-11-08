@@ -676,6 +676,35 @@ def carton(n, glyph, font):
     return svg("#F3ECE0", tray + eggs + text(glyph, font, 86, 14, 16))
 
 
+def mooncake_divided():
+    """八's original sense, "divide" (說文 別也，象分別相背之形): a mooncake cut in two,
+    the halves leaning apart so the gap between them is 八, a cleaver (刀) below, the
+    way 分 stacks 八 over 刀. Seen from above: scalloped rim, an embossed ring and flower."""
+    cx, cy, r = 50, 42, 25
+    rim = "".join(f'<circle cx="{cx + r * math.cos(math.radians(a)):.1f}" cy="{cy + r * math.sin(math.radians(a)):.1f}" r="3.6"/>'
+                  for a in range(0, 360, 20))
+    petals = "".join(f'<ellipse cx="{cx}" cy="{cy - 6}" rx="3" ry="5.5" transform="rotate({a} {cx} {cy})"/>' for a in range(0, 360, 60))
+    cake = (f'<g fill="#B8732E">{rim}</g><circle cx="{cx}" cy="{cy}" r="{r}" fill="#D4924A"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r - 6}" fill="none" stroke="#B8732E" stroke-width="1.6"/>'
+            f'<g fill="#B8732E">{petals}</g><circle cx="{cx}" cy="{cy}" r="2.6" fill="#D4924A"/>'
+            # the cut face: lotus paste with a slice of salted yolk
+            f'<rect x="{cx - 1.4}" y="{cy - r - 4}" width="2.8" height="{2 * r + 8}" fill="#7A4A26"/>'
+            f'<rect x="{cx - 1.4}" y="{cy - 6}" width="2.8" height="12" fill="#F2B33A"/>')
+    top = cy - r - 4
+
+    def half(side, dx, rot):
+        return (f'  <g transform="translate({dx} 0) rotate({rot} {cx} {top})">'
+                f'<g clip-path="url(#{side})">{cake}</g></g>')
+    defs = (f'  <defs><clipPath id="l"><rect x="0" y="0" width="{cx}" height="100"/></clipPath>'
+            f'<clipPath id="r"><rect x="{cx}" y="0" width="{100 - cx}" height="100"/></clipPath></defs>')
+    knife = ('  <path d="M24 78 H66 V88 Q44 92 26 89 Q22 84 24 78 Z" fill="#B8BEC4"/>'
+             '<path d="M26 89 Q44 92 66 88" fill="none" stroke="#868D95" stroke-width="1"/>'
+             '<rect x="24" y="78" width="42" height="1.6" fill="#D5DADF"/>'
+             '<rect x="66" y="80.5" width="18" height="5.5" rx="2.5" fill="#8A5A3B"/>'
+             '<circle cx="71" cy="83.25" r=".9" fill="#D5DADF"/><circle cx="78" cy="83.25" r=".9" fill="#D5DADF"/>')
+    return svg("#F3ECE0", "\n".join([defs, half("l", -2, 13), half("r", 2, -13), knife]))
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1356,6 +1385,7 @@ CLIPS.update({
 # For the /numerals/ cards (and the 一 二 八 十 radical pages).
 CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, NUMERALS[n], "kai") for n in range(1, 6)})
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
+CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1378,6 +1408,9 @@ CAPTIONS = {
     "one": {"cn": "一根算筹", "jp": "算木一本", "en": "one counting rod"},
     "two": {"cn": "两根算筹", "jp": "算木二本", "en": "two counting rods"},
     "eight": {"cn": "八根算筹", "jp": "算木八本", "en": "eight counting rods"},
+    "divide": {"cn": "月饼切成两半，向两边分开：“八”的本义（今作“分”）",
+               "jp": "月餅を二つに切り分ける：「八」のもとの意味（今は「分」）",
+               "en": "a mooncake cut in two, the halves parting: 八's first meaning (now written 分)"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
