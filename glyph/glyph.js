@@ -17,64 +17,178 @@ loadGraph().then(g => {
   document.getElementById('go').addEventListener('click', () => submit(box.value));
   document.getElementById('examples').addEventListener('click', e => {
     const b = e.target.closest('[data-goto]');
-    if (b) { location.hash = encodeURIComponent(b.dataset.goto); }
+    if (b) { go(b.dataset.goto); }
   });
-  renderGrid();
+  wireGrid();
   route();
 });
 
 // ── the grid ────────────────────────────────────────────────────────────────────
-// Every glyph node as a small cell (glyph + reading), grouped by stroke count. Only one
-// dossier is open at a time: it opens in place, under the row of the cell you tapped,
-// so the grid stays the map and the dossier is the one thing you're looking at. A
-// frontier glyph (no card of its own yet, only named as a part) is shown greyed out.
-const cellOf = {};   // glyph → its cell
-function renderGrid() {
+// Every glyph node as a small cell (glyph + reading). A LENS picks which glyphs show and
+// how they're grouped: all of them by stroke count, a lesson's, the ones built from one
+// part, the 214 Kangxi radicals. Only one dossier is open at a time: it opens in place,
+// under the row of the cell you tapped, so the grid stays the map and the dossier is
+// the one thing you're looking at. A frontier glyph (no card of its own yet, only named
+// as a part) is shown greyed out.
+//
+// URL: #<node> as before (#g:清, #月, #可不), optionally with the lens in front:
+// #lens=part:氵&g:清. Both halves are linkable on their own.
+
+const LESSONS = { l07: { href: '/class/l07-can-ting/', zh: '第七课', en: 'Lesson 7' } };
+const byStrokes = (a, b) => (G.byGlyph[a].strokes || 99) - (G.byGlyph[b].strokes || 99) || a.codePointAt(0) - b.codePointAt(0);
+const band = (n, cuts) => cuts.find(c => n >= c);
+
+// glyphs used by a lesson's lines, with how many lines use each
+function lessonGlyphs(id) {
+  const count = {};
+  for (const n of G.nodes) {
+    if (n.kind !== 'sentence' || n.src !== `lesson:${id}`) { continue; }
+    const seen = new Set();
+    // every character the line writes that the graph has, linked or not (的 吗 are
+    // deliberately left unlinked as words, but they are still characters it uses)
+    for (const t of n.seg || [{ t: n.text }]) {
+      [...t.t].forEach(c => { if (G.byGlyph[c]) { seen.add(c); } });
+    }
+    seen.forEach(g => (count[g] = (count[g] || 0) + 1));
+  }
+  return count;
+}
+
+// lens → { groups: [{ zh, en, cells: [glyph], note?(glyph) }], head: html, part? }
+// `part` marks the part index, whose cells open a part lens instead of a dossier.
+const LENS = {
+  '': () => {
+    const all = G.nodes.filter(n => n.kind === 'glyph').map(n => n.glyph).sort(byStrokes);
+    const real = all.filter(g => !G.byGlyph[g].frontier).length;
+    const groups = new Map();
+    all.forEach(g => { const k = G.byGlyph[g].strokes || 0; groups.set(k, [...(groups.get(k) || []), g]); });
+    return {
+      head: html`${all.length} 字<span class="en"> · ${real} with a card, ${all.length - real} frontier (greyed: named as a part, no card yet)</span>`,
+      groups: [...groups].map(([k, cells]) => k
+        ? { zh: `${k} 画`, en: `${k} stroke${k > 1 ? 's' : ''}`, cells }
+        : { zh: '画数未知', en: 'no stroke data yet', cells }),
+    };
+  },
+  kangxi: () => {
+    const rads = G.nodes.filter(n => n.kind === 'glyph' && n.kangxi).sort((a, b) => a.kangxi - b.kangxi);
+    const groups = new Map();
+    rads.forEach(n => { const k = n.strokes || 0; groups.set(k, [...(groups.get(k) || []), n.glyph]); });
+    return {
+      head: html`康熙部首 ${rads.length}<span class="en"> · the 214 Kangxi radicals in radical order, by the strokes of the form shown; the number is its radical number</span>`,
+      groups: [...groups].sort((a, b) => (a[0] || 99) - (b[0] || 99)).map(([k, cells]) => ({ zh: `${k} 画`, en: `${k} stroke${k > 1 ? 's' : ''}`, cells })),
+      badge: g => G.byGlyph[g].kangxi,
+    };
+  },
+  lesson: id => {
+    const count = lessonGlyphs(id);
+    const l = LESSONS[id] || { zh: id, en: id };
+    const cuts = [5, 2, 1];
+    const label = { 5: ['五句以上', 'in 5 or more lines'], 2: ['两到四句', 'in 2 to 4 lines'], 1: ['一句', 'in one line'] };
+    const all = Object.keys(count).sort((a, b) => count[b] - count[a] || byStrokes(a, b));
+    return {
+      head: html`${l.zh} ${all.length} 字<span class="en"> · every character ${l.en}'s lines use, the most used first</span>
+        ${LESSONS[id] ? html` <a class="gl-lens-link" href="${l.href}">${l.zh} →</a>` : ''}`,
+      groups: cuts.map(c => ({ zh: label[c][0], en: label[c][1], cells: all.filter(g => band(count[g], cuts) === c) })),
+      badge: g => count[g],
+    };
+  },
+  part: p => {
+    if (!p) {   // the index: parts by how many characters they build
+      const cuts = [20, 10, 5, 2];
+      const parts = Object.keys(G.appears).filter(g => G.byGlyph[g] && G.appears[g].length >= 2)
+        .sort((a, b) => G.appears[b].length - G.appears[a].length || byStrokes(a, b));
+      return {
+        head: html`部件 ${parts.length}<span class="en"> · parts that build two or more characters, by how many; tap one to see them</span>`,
+        groups: cuts.map((c, i) => ({ zh: `${c}${i ? `–${cuts[i - 1] - 1}` : '+'} 个字`, en: `builds ${c}${i ? `–${cuts[i - 1] - 1}` : '+'}`,
+          cells: parts.filter(g => band(G.appears[g].length, cuts) === c) })),
+        badge: g => G.appears[g].length, part: true,
+      };
+    }
+    // a folded variant builds what its canonical builds: 清 is recorded as 水 + 青, and
+    // 氵 is 水's variant, so the 氵 lens and the 水 lens show the same family
+    const canon = G.nodes.find(n => n.kind === 'glyph' && (n.variants || []).includes(p));
+    const fam = canon ? [canon.glyph, ...canon.variants] : [p, ...((G.byGlyph[p] || {}).variants || [])];
+    const roleIn = c => fam.map(f => G.roleOf[`${f}>${c}`]).find(Boolean) || '';
+    const A = [...new Set(fam.flatMap(f => G.appears[f] || []))].sort(byStrokes);
+    const groups = [...Object.keys(ROLES), ''].map(k => ({
+      zh: k ? `${ROLES[k].mark} ${ROLES[k].zh}` : '还没标', en: k ? ROLES[k].en : 'role not typed yet',
+      cells: A.filter(c => roleIn(c) === k),
+    }));
+    return {
+      head: html`<span class="gl-lens-part">${glyphFace(p)}</span> 在 ${A.length} 个字里<span class="en"> · the characters built from ${p}, by what it does in each</span>`,
+      groups: [{ zh: '部件', en: fam.length > 1 ? 'the part and its variant forms' : 'the part', cells: fam.filter(f => G.byGlyph[f]) }, ...groups],
+    };
+  },
+};
+
+function lensOf(lens) {
+  const [k, ...rest] = (lens || '').split(':');
+  return (LENS[k] || LENS[''])(rest.join(':'));
+}
+
+// the lens bar: fixed lenses, plus the current part when one is picked
+function renderLensBar(lens) {
+  const chips = [['', '全部', 'all'], ...Object.keys(LESSONS).map(id => [`lesson:${id}`, LESSONS[id].zh, LESSONS[id].en]),
+    ['part', '部件', 'by part'], ['kangxi', '康熙', 'Kangxi radicals']];
+  if (lens.startsWith('part:')) { chips.push([lens, `部件 ${lens.slice(5)}`, 'this part']); }
+  document.getElementById('lens-bar').innerHTML = chips.map(([k, zh, en]) => html`
+    <button type="button" class="gl-lens${k === lens ? ' on' : ''}" data-lens="${k}">${zh}<span class="en"> ${en}</span></button>`).join('');
+}
+
+const cellOf = {};   // glyph → its cell in the current lens
+let curLens = null;
+function renderGrid(lens) {
+  curLens = lens;
+  renderLensBar(lens);
+  const L = lensOf(lens);
   const grid = document.getElementById('grid');
-  const glyphs = G.nodes.filter(n => n.kind === 'glyph')
-    .sort((a, b) => (a.strokes || 99) - (b.strokes || 99) || a.glyph.codePointAt(0) - b.glyph.codePointAt(0));
-  const groups = new Map();
-  glyphs.forEach(n => {
-    const k = n.strokes || 0;
-    if (!groups.has(k)) { groups.set(k, []); }
-    groups.get(k).push(n);
-  });
+  const panel = document.getElementById('gl-open');
+  panel.remove();
+  grid.replaceChildren();
+  Object.keys(cellOf).forEach(k => delete cellOf[k]);
   const frag = document.createDocumentFragment();
-  for (const [k, ns] of groups) {
+  for (const grp of L.groups) {
+    if (!grp.cells.length) { continue; }
     const h = document.createElement('div');
     h.className = 'gl-grid-h';
-    h.innerHTML = k ? html`${k} 画<span class="en"> · ${k} stroke${k > 1 ? 's' : ''}</span><span class="gl-grid-n">${ns.length}</span>`
-      : html`画数未知<span class="en"> · no stroke data yet</span><span class="gl-grid-n">${ns.length}</span>`;
+    h.innerHTML = html`${grp.zh}<span class="en"> · ${grp.en}</span><span class="gl-grid-n">${grp.cells.length}</span>`;
     frag.appendChild(h);
-    for (const n of ns) {
-      const f = n.frontier ? null : gdFacts(G, n.glyph);
+    for (const g of grp.cells) {
+      const n = G.byGlyph[g];
+      const f = n.frontier ? null : gdFacts(G, g);
       const b = document.createElement('button');
       b.type = 'button';
       b.className = `gl-cell${n.frontier ? ' frontier' : ''}`;
-      b.dataset.cell = n.glyph;
-      b.title = n.frontier ? `${n.glyph} · frontier (no card yet)` : `${n.glyph} · ${f.gloss}`;
-      b.innerHTML = html`<span class="gl-cell-g">${glyphFace(n.glyph)}</span><span class="gl-cell-r">${f ? (f.py || f.kana) : ''}</span>`;
-      cellOf[n.glyph] = b;
+      if (L.part) { b.dataset.lens = `part:${g}`; } else { b.dataset.cell = g; }
+      b.title = n.frontier ? `${g} · frontier (no card yet)` : `${g} · ${f.gloss}`;
+      const badge = L.badge ? L.badge(g) : '';
+      b.innerHTML = html`${badge ? html`<span class="gl-cell-b">${badge}</span>` : ''}<span class="gl-cell-g">${glyphFace(g)}</span><span class="gl-cell-r">${f ? (f.py || f.kana) : ''}</span>`;
+      if (!L.part) { cellOf[g] = b; }
       frag.appendChild(b);
     }
   }
-  grid.appendChild(frag);
-  const real = glyphs.filter(n => !n.frontier).length;
-  document.getElementById('grid-head').innerHTML = html`
-    <span>${glyphs.length} 字</span><span class="en"> · ${real} with a card, ${glyphs.length - real} frontier (greyed: named as a part, no card yet)</span>`;
-  grid.addEventListener('click', e => {
+  grid.append(panel, frag);
+  document.getElementById('grid-head').innerHTML = L.head;
+}
+
+function wireGrid() {
+  const onClick = e => {
+    const l = e.target.closest('[data-lens]');
+    if (l) { e.preventDefault(); setHash(l.dataset.lens, openTarget()); return; }
     const c = e.target.closest('[data-cell]');
     if (!c) { return; }
-    // tapping the open cell closes it
-    if (c.classList.contains('on')) { history.pushState(null, '', location.pathname); route(); }
-    else { go(`g:${c.dataset.cell}`); }   // the id, not the surface: 鱼 is a word too
-  });
+    // tapping the open cell closes it; otherwise open by id, not surface (鱼 is a word too)
+    setHash(curLens, c.classList.contains('on') ? '' : `g:${c.dataset.cell}`);
+  };
+  document.getElementById('grid').addEventListener('click', onClick);
+  document.getElementById('lens-bar').addEventListener('click', onClick);
+  document.getElementById('grid-head').addEventListener('click', onClick);
   let t = 0;
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(placeOpen, 120); });
 }
 
 // Put the open dossier after the last cell in the selected cell's row (or at the top of
-// the grid for a word / absent / ambiguous lookup, which has no cell).
+// the grid for a word / absent / ambiguous lookup, or a glyph not in this lens).
 let openGlyph = null;
 function placeOpen() {
   const panel = document.getElementById('gl-open');
@@ -91,7 +205,7 @@ function placeOpen() {
 
 function setOpen(glyph, show) {
   const panel = document.getElementById('gl-open');
-  if (openGlyph && cellOf[openGlyph]) { cellOf[openGlyph].classList.remove('on'); }
+  Object.values(cellOf).forEach(c => c.classList.remove('on'));
   openGlyph = glyph;
   if (glyph && cellOf[glyph]) { cellOf[glyph].classList.add('on'); }
   panel.hidden = !show;
@@ -101,22 +215,42 @@ function setOpen(glyph, show) {
   (cell || panel).scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 
+// ── the hash: [lens=<lens>&]<node> ───────────────────────────────────────────────
+function parseHash() {
+  const raw = decodeURIComponent((location.hash || '').replace(/^#/, '')).trim();
+  const m = raw.match(/^lens=([^&]*)&?(.*)$/);
+  return m ? { lens: m[1], target: m[2].trim() } : { lens: '', target: raw };
+}
+function setHash(lens, target) {
+  const h = [lens ? `lens=${lens}` : '', target].filter(Boolean).join('&');
+  if (h) { location.hash = encodeURIComponent(h); }
+  else { history.pushState(null, '', location.pathname); route(); }
+}
+const openTarget = () => parseHash().target;
+
 function submit(v) {
   const q = (v || '').trim();
-  if (q) { location.hash = encodeURIComponent(q); }
+  if (q) { go(q); }
 }
 
-// go(target) — target is a node id (g:己 / w:可不@cn) or a bare glyph.
+// go(target) — target is a node id (g:己 / w:可不@cn) or a bare glyph; the lens stays.
 function go(target) {
-  location.hash = encodeURIComponent(target);
+  setHash(curLens, target);
 }
 
+let lensWas = null;
 function route() {
-  const raw = decodeURIComponent((location.hash || '').replace(/^#/, '')).trim();
+  const { lens, target } = parseHash();
+  if (lens !== lensWas) {
+    const first = lensWas === null;
+    lensWas = lens;
+    renderGrid(lens);
+    if (!target && !first) { document.getElementById('lens-bar').scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+  }
   const box = document.getElementById('q');
-  if (!raw) { box.value = ''; setOpen(null, false); return; }
-  box.value = raw;
-  const r = resolve(raw);
+  if (!target) { box.value = ''; setOpen(null, false); return; }
+  box.value = target;
+  const r = resolve(target);
   render(r);
   setOpen(r.node && r.node.kind === 'glyph' ? r.node.glyph : null, true);
 }
@@ -298,6 +432,7 @@ function glyphBody(n, surface) {
       ${A.some(usedRole) ? appearsByRole(A, usedRole, usedNote)
         : relRow('出现于', 'appears in', A, 'nothing in the graph is built from it yet', usedNote)}
       ${vars.length ? relRow('异体', 'variant forms', vars, '') : ''}
+      ${A.length ? html`<a class="gl-lens-link" data-lens="part:${surface}" href="#lens=part:${surface}">⊞ 以 ${surface} 为部件的 ${A.length} 个字<span class="en"> · see them all in the grid</span> →</a>` : ''}
       ${typed ? html`<div class="gl-role-key">${Object.values(ROLES).map((r, i) => html`${i ? ' · ' : ''}<span>
         <span class="gl-role ${r.cls}">${r.mark}</span> ${r.zh}<span class="en"> ${r.en}</span></span>`)}</div>` : ''}
     </div>`;
@@ -357,7 +492,6 @@ function wordBody(n) {
 // 例句: the sentences (data/sentences.json) that use this node; for a glyph, also those
 // using a word written with it (鱼 → 鱼头做汤). The node's surface is marked in each. A
 // lesson's sentence names its class page.
-const LESSONS = { l07: { href: '/class/l07-can-ting/', zh: '第七课' } };
 const EX_MAX = 8;
 // the /graph/sentences/ set a sentence belongs to (lens.js setOf)
 const lensSet = s => (s.src ? s.src.replace(/^lesson:/, '') : `kangxi-${s.lang}`);

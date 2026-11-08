@@ -50,6 +50,25 @@
   .gl-open { padding: 0 .7rem .5rem; }
 }
 
+/* lens bar: which glyphs the grid shows, and how they're grouped */
+.gl-lens-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; scroll-margin-top: 4.5rem; }
+.gl-lens {
+  font-family: var(--zh, 'LXGW WenKai', serif); font-size: 1.05rem;
+  padding: .35rem .75rem; border-radius: 999px; cursor: pointer;
+  background: #fff; color: var(--navy, #1E2A4A); border: 1px solid var(--rule, #D8D2C4);
+}
+.gl-lens .en { font-family: system-ui, sans-serif; font-size: .8rem; color: #8A8274; }
+.gl-lens:hover { border-color: var(--gold, #B08D57); }
+.gl-lens.on { background: var(--navy, #1E2A4A); color: #fff; border-color: var(--navy, #1E2A4A); }
+.gl-lens.on .en { color: #D8D2C4; }
+.gl-lens-part { font-family: var(--zh, 'LXGW WenKai', serif); font-size: 1.6rem; color: var(--navy, #1E2A4A); vertical-align: -.15em; }
+.gl-lens-link { font-size: .95rem; color: var(--gold, #B08D57); text-decoration: none; }
+.gl-lens-link:hover { text-decoration: underline; }
+.gl-rels .gl-lens-link { align-self: flex-start; }
+.gl-cell { position: relative; }
+.gl-cell-b { position: absolute; top: .15rem; left: .25rem; font-size: .68rem; color: #B5AE9F; line-height: 1; }
+.gl-cell:has(.gl-cell-b) { padding-top: .9rem; }
+
 /* ── hero ── */
 .gl-hero {
   display: flex; align-items: center; gap: 1.6rem;

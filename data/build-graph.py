@@ -402,9 +402,14 @@ def build():
     # stroke count, read off the self-hosted stroke data, for the /glyph/ grid's
     # sort. Stamped on the node only (not part of the round-tripped card); a glyph
     # with no stroke data (most frontier nodes) simply has no count.
+    # Likewise the Kangxi radical number, for the grid's Kangxi lens.
     for n in nodes.values():
-        if n["kind"] == "glyph" and (f := HANZI_DATA / f"{n['glyph']}.json").exists():
+        if n["kind"] != "glyph":
+            continue
+        if (f := HANZI_DATA / f"{n['glyph']}.json").exists():
             n["strokes"] = len(read_json(f)["strokes"])
+        if kx := symbols.get(n["glyph"], {}).get("kangxi"):
+            n["kangxi"] = kx
 
     # ── authored enrichment layer (docs/authored-edges.md) ──────────────────────
     # Human-asserted relations the substrate cannot derive. Purely ADDITIVE to
