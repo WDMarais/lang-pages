@@ -45,6 +45,17 @@
   scroll-margin-top: 4.5rem;
 }
 .gl-open[hidden] { display: none; }
+/* ‹ n/N › × — top-right of the open panel */
+.gl-nav { display: flex; align-items: center; justify-content: flex-end; gap: .35rem;
+  margin: 0 -.6rem; padding: .45rem 0 0; }
+.gl-nav-b { min-width: 2.4rem; height: 2.4rem; border: 1px solid #E2DACB; border-radius: 4px;
+  background: #FBF8F2; color: var(--ink, #2A2622); font-size: 1.35rem; line-height: 1;
+  cursor: pointer; font-family: inherit; }
+.gl-nav-b:hover:not(:disabled) { border-color: var(--gold, #B08D57); }
+.gl-nav-b:disabled { opacity: .35; cursor: default; }
+.gl-nav-b[hidden] { display: none; }
+.gl-nav-x { margin-left: .4rem; }
+.gl-nav-pos { font-size: .85rem; color: #8A8274; min-width: 4.5em; text-align: center; font-variant-numeric: tabular-nums; }
 @media (max-width: 560px) {
   .gl-grid { grid-template-columns: repeat(auto-fill, minmax(3.4rem, 1fr)); }
   .gl-open { padding: 0 .7rem .5rem; }
