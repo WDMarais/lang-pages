@@ -70,7 +70,7 @@ function everyday(c, lang) {
   return rows + note;
 }
 
-// A section's badge: its role (KX_ROLE in cards3.js: original / shape) in the
+// A section's badge: its role (KX_ROLE in cards3.js: original / shape / now) in the
 // toggled language, else its number.
 const roleBadge = (r, i, lang) => (KX_ROLE[r.role] || {})[lang] || String(i + 1);
 

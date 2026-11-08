@@ -1195,7 +1195,7 @@
           "cn": {
             "name": "八",
             "reading": "bā",
-            "gloss": "eight",
+            "gloss": "divide",
             "extra": "撇 + 捺 · 作部件叫「八字头」",
             "appearsIn": {
               "char": "分",
@@ -1223,14 +1223,31 @@
             }
           },
           "kx": 12,
+          "kxNote": "now: eight (八个); 'divide' is written 分",
           "cnAudioKey": "ba1",
           "cnExAudioKey": "fen1",
           "jpAudioKey": "hachi",
           "jpExAudioKey": "wakeru",
           "referents": [
             {
-              "label": "eight",
+              "label": "divide",
               "role": "original",
+              "images": [
+                {
+                  "src": "../shared/referents/divide-clip.svg",
+                  "credit": "lang-pages",
+                  "license": "CC0",
+                  "caption": {
+                    "cn": "月饼切成两半，向两边分开：“八”的本义（今作“分”）",
+                    "jp": "月餅を二つに切り分ける：「八」のもとの意味（今は「分」）",
+                    "en": "a mooncake cut in two, the halves parting: 八's first meaning (now written 分)"
+                  }
+                }
+              ]
+            },
+            {
+              "label": "eight",
+              "role": "now",
               "images": [
                 {
                   "src": "../shared/referents/eight-clip.svg",

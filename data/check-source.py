@@ -505,6 +505,13 @@ def check_kangxi(rep, syms):
             if not _str(shape) or shape not in refs or shape == ref:
                 rep.err(where, f"shape {shape!r} must be another of {sym['glyph']}'s "
                                f"referents ({', '.join(sorted(refs - {ref}))})")
+        also = r.get("also")
+        if also is not None and sym:
+            # one more of the radical's senses shown after the original (八: eight)
+            refs = {want} | kx_senses
+            if not _str(also) or also not in refs or also in (ref, shape):
+                rep.err(where, f"also {also!r} must be another of {sym['glyph']}'s "
+                               f"referents ({', '.join(sorted(refs - {ref, shape}))})")
         if ref in seen and primary and seen[ref][1]:
             rep.err(where, f"referent {ref!r} is already #{seen[ref][0]}'s — a shared "
                            f"referent says the two radicals denote the same thing")

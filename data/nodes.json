@@ -92,6 +92,41 @@
       "cnExAudioKey": "fen1",
       "jpAudioKey": "hachi",
       "jpExAudioKey": "wakeru",
+      "senses": [
+        {
+          "gloss": "eight",
+          "denotes": "eight",
+          "cn": {
+            "readings": [
+              "bā"
+            ],
+            "audioKeys": [
+              "ba1"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ハチ"
+            ],
+            "audioKeys": [
+              "hachi"
+            ]
+          }
+        },
+        {
+          "gloss": "divide",
+          "denotes": "divide",
+          "cn": {
+            "readings": [
+              "bā"
+            ],
+            "audioKeys": [
+              "ba1"
+            ]
+          },
+          "original": true
+        }
+      ],
       "strokes": 2,
       "kangxi": 12
     },
@@ -156,6 +191,19 @@
         },
         {
           "file": "eight-clip-carton.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        }
+      ]
+    },
+    {
+      "id": "r:divide",
+      "kind": "referent",
+      "label": "to divide",
+      "images": [
+        {
+          "file": "divide-clip.svg",
           "credit": "lang-pages",
           "license": "CC0",
           "source": ""
@@ -6284,11 +6332,6 @@
       "jpAudioKey": "wakeru",
       "jpExAudioKey": "ko",
       "strokes": 4
-    },
-    {
-      "id": "r:divide",
-      "kind": "referent",
-      "label": "to divide"
     },
     {
       "id": "g:粉",

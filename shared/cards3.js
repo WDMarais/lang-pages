@@ -311,6 +311,7 @@ function refCollage(referents) {
 const KX_ROLE = {
   original: { cn: '本义', jp: '原義', en: 'original' },
   shape: { cn: '字形', jp: '字形', en: 'shape' },
+  now: { cn: '今义', jp: '今義', en: 'now' },
 };
 
 // A multi-sense radical (儿 person / legs): one band per sense, side by side, each
