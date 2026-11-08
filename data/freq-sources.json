@@ -1,0 +1,101 @@
+{
+  "_note": "AUTHORED registry of frequency sources — read by data/fetch-freq.py, which caches each download under data/.cache/freq/<id>/ (never committed) and writes data/freq/<id>.json (committed: only the keys our graph has). Add a source by adding an entry here; a new file layout needs only a new `shape`, rarely a new parser. Principles and field meanings: docs/frequency-sources.md.",
+  "sources": [
+    {
+      "id": "subtlex-ch",
+      "label": "SUBTLEX-CH",
+      "lang": "cn",
+      "unit": "char",
+      "corpus": "Film and TV subtitles, 6,243 films/series, 46.8M characters (Cai & Brysbaert 2010).",
+      "why": "The standard modern spoken-Chinese baseline; good predictor of what a listener meets.",
+      "bias": "Mass-audience dialogue: pronouns, particles, everyday talk. Under-represents explanatory and technical vocabulary — the 'cashier' register. Use as the everyday baseline, not as the teaching order.",
+      "url": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch/subtlexchchr.zip",
+      "home": "https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexch",
+      "shape": { "format": "delimited", "member": "SUBTLEX-CH-CHR", "encoding": "gb18030", "delimiter": "\t", "skip": 3, "key": 0, "count": 1 },
+      "licence": {
+        "status": "free, attribution",
+        "evidence": "No licence text on the download page; it asks users to cite the paper. wordfreq reports email permission from M. Brysbaert to redistribute the SUBTLEX lists for any purpose with credit (https://cdn.jsdelivr.net/npm/nodewordfreq@0.2.1/NOTICE.md). Second-hand: confirm before any commercial use.",
+        "checked": "2026-11-08"
+      },
+      "attribution": "Cai, Q., & Brysbaert, M. (2010). SUBTLEX-CH: Chinese word and character frequencies based on film subtitles. PLoS ONE 5(6): e10729. Freely available data."
+    },
+    {
+      "id": "junda-modern",
+      "label": "Jun Da · modern",
+      "lang": "cn",
+      "unit": "char",
+      "corpus": "Jun Da's Modern Chinese character frequency list: written modern Chinese, fiction and non-fiction (2004 version).",
+      "why": "Widely used written-Chinese baseline; the counterpart to SUBTLEX's spoken one.",
+      "bias": "General written mix (news, fiction, web); pre-2005.",
+      "url": "https://lingua.mtsu.edu/chinese-computing/statistics/char/download.php?Which=MO",
+      "home": "https://lingua.mtsu.edu/chinese-computing/statistics/",
+      "shape": { "format": "delimited", "encoding": "gb18030", "delimiter": "\t", "comment": "/*", "key": 1, "count": 2 },
+      "licence": {
+        "status": "research and teaching only; commercial use needs permission",
+        "evidence": "Page carries only 'Copyright. 1998-2026. Jun Da.' (jda@mtsu.edu). The research/teaching-only terms are as restated by CJKFrequencies.jl (https://docs.juliahub.com/General/CJKFrequencies/stable/api_reference/). We ship only ranks for our own glyphs, never the list. Ask the author before any commercial use.",
+        "checked": "2026-11-08"
+      },
+      "attribution": "Da, Jun. Modern Chinese Character Frequency List (现代汉语单字频率列表). https://lingua.mtsu.edu/chinese-computing/"
+    },
+    {
+      "id": "junda-informative",
+      "label": "Jun Da · informative",
+      "lang": "cn",
+      "unit": "char",
+      "corpus": "The informative-texts (信息类, non-fiction) sub-corpus of Jun Da's modern list.",
+      "why": "The nearest ready-made list to an explanatory / encyclopedic register (the user's preference: Britannica, Feynman), and a contrast to SUBTLEX for a 'more common in explanation than in talk' lens.",
+      "bias": "Non-fiction of mixed quality, not curated for clarity. Measured 2026-11-08 against subtlex-ch: its most over-represented characters are PRC news and political economy (革 产 民 政 社 资 业) with some classical spill-over (曰 吾 臣) — an official-prose register, not explanatory prose.",
+      "url": "https://lingua.mtsu.edu/chinese-computing/statistics/char/download.php?Which=IN",
+      "home": "https://lingua.mtsu.edu/chinese-computing/statistics/",
+      "shape": { "format": "delimited", "encoding": "gb18030", "delimiter": "\t", "comment": "/*", "key": 1, "count": 2 },
+      "licence": {
+        "status": "research and teaching only; commercial use needs permission",
+        "evidence": "As junda-modern.",
+        "checked": "2026-11-08"
+      },
+      "attribution": "Da, Jun. Character frequency list of informative texts in Modern Chinese (现代汉语信息类文本单字列表). https://lingua.mtsu.edu/chinese-computing/"
+    },
+    {
+      "id": "hanyu-pinlu",
+      "label": "现代汉语频率词典 (via Unihan)",
+      "lang": "cn",
+      "unit": "char",
+      "corpus": "Counts from 《现代汉语频率词典》 (1986), as Unihan's kHanyuPinlu field (per reading; summed here).",
+      "why": "Already on disk under an open licence; a fallback where the other lists are silent.",
+      "bias": "Old (1980s) and small; no components, no Japanese forms.",
+      "url": "local:data/.cache/refs/Unihan.zip",
+      "shape": { "format": "unihan-field", "member": "Unihan_Readings.txt", "field": "kHanyuPinlu" },
+      "licence": {
+        "status": "open (Unicode License v3)",
+        "evidence": "Unihan database, https://www.unicode.org/license.txt",
+        "checked": "2026-11-08"
+      },
+      "attribution": "Unicode Unihan database (kHanyuPinlu, from 现代汉语频率词典, 1986). © Unicode, Inc."
+    },
+    {
+      "id": "kanjidic-news",
+      "label": "KANJIDIC2 newspaper rank",
+      "lang": "jp",
+      "unit": "char",
+      "corpus": "Rank among the 2,500 most used kanji in Japanese newspapers (KANJIDIC2 <freq>).",
+      "why": "Already on disk; the Japanese side for the 日本 lens.",
+      "bias": "Newspaper register; ranks only (no counts), top 2,500 only.",
+      "url": "local:data/.cache/kanjidic2.xml.gz",
+      "shape": { "format": "kanjidic-rank" },
+      "licence": {
+        "status": "open (CC BY-SA 4.0)",
+        "evidence": "KANJIDIC Project, EDRDG, https://www.edrdg.org/edrdg/licence.html",
+        "checked": "2026-11-08"
+      },
+      "attribution": "KANJIDIC2, © Electronic Dictionary Research and Development Group, CC BY-SA 4.0."
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "bcc",
+      "label": "BCC (BLCU Chinese Corpus) frequency lists",
+      "note": "Per-genre word lists (incl. a technology list) were offered at http://bcc.blcu.edu.cn/downloads/resources/BCC_LEX_Zh.zip; on 2026-11-08 that URL returns a 137-byte HTML page. No licence found. Revisit if a live copy appears.",
+      "checked": "2026-11-08"
+    }
+  ]
+}
