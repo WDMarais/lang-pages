@@ -54,8 +54,15 @@ function lessonGlyphs(id) {
   return count;
 }
 
-// lens → { groups: [{ zh, en, cells: [glyph], note?(glyph) }], head: html, part? }
-// `part` marks the part index, whose cells open a part lens instead of a dossier.
+// a part and its folded variant forms, canonical first (氵 → [水, 氵])
+function famOf(p) {
+  const canon = G.nodes.find(n => n.kind === 'glyph' && (n.variants || []).includes(p));
+  return canon ? [canon.glyph, ...canon.variants] : [p, ...((G.byGlyph[p] || {}).variants || [])];
+}
+
+// lens → { head: html, groups: [{ zh, en, cells: [glyph] }], badge?(glyph), opens?(glyph), jp?(glyph) }
+// `opens` marks an index lens, whose cells open another lens instead of a dossier.
+// `jp` draws a cell as Japanese has it: {face, reading, title} (the 日本 lens).
 const LENS = {
   '': () => {
     const all = G.nodes.filter(n => n.kind === 'glyph').map(n => n.glyph).sort(byStrokes);
@@ -101,13 +108,12 @@ const LENS = {
         head: html`部件 ${parts.length}<span class="en"> · parts that build two or more characters, by how many; tap one to see them</span>`,
         groups: cuts.map((c, i) => ({ zh: `${c}${i ? `–${cuts[i - 1] - 1}` : '+'} 个字`, en: `builds ${c}${i ? `–${cuts[i - 1] - 1}` : '+'}`,
           cells: parts.filter(g => band(G.appears[g].length, cuts) === c) })),
-        badge: g => G.appears[g].length, part: true,
+        badge: g => G.appears[g].length, opens: g => `part:${g}`,
       };
     }
     // a folded variant builds what its canonical builds: 清 is recorded as 水 + 青, and
     // 氵 is 水's variant, so the 氵 lens and the 水 lens show the same family
-    const canon = G.nodes.find(n => n.kind === 'glyph' && (n.variants || []).includes(p));
-    const fam = canon ? [canon.glyph, ...canon.variants] : [p, ...((G.byGlyph[p] || {}).variants || [])];
+    const fam = famOf(p);
     const roleIn = c => fam.map(f => G.roleOf[`${f}>${c}`]).find(Boolean) || '';
     const A = [...new Set(fam.flatMap(f => G.appears[f] || []))].sort(byStrokes);
     const groups = [...Object.keys(ROLES), ''].map(k => ({
@@ -121,6 +127,109 @@ const LENS = {
   },
 };
 
+// ── sound families: a part whose own reading its characters share (青 qīng → 清 请 情) ──
+// Guessed from the readings, not authored: a character that sounds like its part (same
+// syllable, tone aside) or is marked 表音 joins the family; one that only rhymes with it
+// is shown apart, since a rhyme is often a coincidence. A family needs at least one
+// same-sound or marked member. One-stroke parts (一 丨) are left out: their matches are all chance.
+const plainPy = r => /^[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+$/.test(r || '')
+  ? r.replace(/[ǖǘǚǜü]/g, 'v').normalize('NFD').replace(/[̀-ͯ]/g, '') : '';
+function finalOf(s) {
+  let [, i, f] = s.match(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw]?)(.*)$/);
+  if (['z', 'c', 's', 'zh', 'ch', 'sh', 'r'].includes(i) && f === 'i') { return 'ɨ'; }   // zi/shi's -i is not yi's
+  if ('jqxy'.includes(i) && i && f.startsWith('u')) { f = `v${f.slice(1)}`; }           // ju = jü
+  if (i === 'y' && !/^[iv]/.test(f)) { f = `i${f}`; }                                    // ya = ia
+  if (i === 'w' && !f.startsWith('u')) { f = `u${f}`; }                                  // wa = ua
+  return f;
+}
+let soundCache = null;
+function soundFamilies() {
+  if (soundCache) { return soundCache; }
+  const py = g => plainPy(gdFacts(G, g).py);
+  soundCache = {};
+  for (const n of G.nodes) {
+    if (n.kind !== 'glyph' || n.frontier || (n.strokes || 0) < 2) { continue; }
+    const fam = famOf(n.glyph);
+    if (fam[0] !== n.glyph) { continue; }              // a variant's family is its canonical's
+    const s = py(n.glyph);
+    if (!s) { continue; }
+    const A = [...new Set(fam.flatMap(f => G.appears[f] || []))].sort(byStrokes);
+    const marked = c => fam.some(f => G.roleOf[`${f}>${c}`] === 'phonetic');
+    const same = A.filter(c => py(c) === s);
+    const drift = A.filter(c => py(c) !== s && marked(c));   // marked 表音, reading has moved on (丁 → 打)
+    const rhyme = A.filter(c => !same.includes(c) && !drift.includes(c) && py(c) && finalOf(py(c)) === finalOf(s));
+    const size = same.length + drift.length + rhyme.length;
+    if (same.length + drift.length && size >= 2) {
+      const kin = [...same, ...drift, ...rhyme];
+      soundCache[n.glyph] = { py: gdFacts(G, n.glyph).py, same, drift, rhyme, size, other: A.filter(c => !kin.includes(c)) };
+    }
+  }
+  return soundCache;
+}
+
+LENS.sound = p => {
+  const F = soundFamilies();
+  if (!p) {
+    const parts = Object.keys(F).sort((a, b) => F[b].size - F[a].size || byStrokes(a, b));
+    return {
+      head: html`声旁 ${parts.length}<span class="en"> · parts whose characters sound like the part itself, guessed from the readings; tap one to see its family</span>`,
+      groups: [{ zh: '声旁', en: 'sound parts', cells: parts }],
+      badge: g => F[g].size, opens: g => `sound:${g}`,
+    };
+  }
+  const f = F[famOf(p)[0]] || { py: gdFacts(G, p).py, same: [], drift: [], rhyme: [], other: [] };
+  return {
+    head: html`<span class="gl-lens-part">${glyphFace(p)}</span> ${f.py}<span class="en"> · characters built from ${p}, by whether they sound like it (guessed from the readings)</span>
+      <a class="gl-lens-link" data-lens="part:${p}" href="#lens=part:${p}">⊞ 部件 ${p} →</a>`,
+    groups: [
+      { zh: '声旁', en: 'the part', cells: famOf(p).filter(g => G.byGlyph[g]) },
+      { zh: `同音 ${f.py}`, en: 'same syllable, tone aside', cells: f.same },
+      { zh: '标为表音', en: 'marked as taking its sound from the part; the reading has since moved', cells: f.drift },
+      { zh: '同韵', en: 'same rhyme only: may be a coincidence', cells: f.rhyme },
+      { zh: '不同音', en: 'sounds unlike it', cells: f.other },
+    ],
+  };
+};
+
+// ── look-alikes: the authored confusable clusters, one group each ──
+// BASIS (visual / phonetic / semantic → 形近 / 音近 / 义近) comes from shared/confusable.js
+LENS.alike = () => {
+  const cs = Object.values(G.clusters).filter(c => c.type !== 'cognate')
+    .map(c => ({ c, cells: c.members.filter(m => m.startsWith('g:') && G.byId[m]).map(m => m.slice(2)) }))
+    .filter(x => x.cells.length >= 2);
+  const order = Object.keys(BASIS);
+  cs.sort((a, b) => order.indexOf(a.c.basis) - order.indexOf(b.c.basis));
+  return {
+    head: html`易混 ${cs.length} 组<span class="en"> · authored look-alike sets; open one to see how to tell them apart</span>`,
+    groups: cs.map(({ c, cells }) => {
+      const b = BASIS[c.basis] || { zh: '易混', en: 'confusable' };
+      return { zh: `${b.zh} ${cells.join(' ')}`, en: b.en, cells };
+    }),
+  };
+};
+
+// ── differs in Japanese: written another way (两 → 両), or meaning something else (调 → 調べる) ──
+LENS.jp = () => {
+  const jpForm = g => { const b = G.bindById[`b:${g}@jp`]; return b && b.form ? b.form.glyph : ''; };
+  const jpSense = g => ((G.byGlyph[g] || {}).senses || []).some(s => s.jp && !s.cn);
+  const all = G.nodes.filter(n => n.kind === 'glyph' && !n.frontier).map(n => n.glyph).sort(byStrokes);
+  const form = all.filter(jpForm), sense = all.filter(jpSense);
+  return {
+    head: html`日本 ${new Set([...form, ...sense]).size} 字<span class="en"> · characters Japanese writes differently or uses for another meaning; shown as Japanese writes and reads them; the corner shows the Chinese form when it differs</span>`,
+    groups: [
+      { zh: '字形、意思都不同', en: 'both form and meaning differ', cells: form.filter(jpSense) },
+      { zh: '字形不同', en: 'Japanese writes it differently', cells: form.filter(g => !jpSense(g)) },
+      { zh: '意思不同', en: 'same form, another meaning in Japanese', cells: sense.filter(g => !jpForm(g)) },
+    ],
+    // the cell is the Japanese side: its form, its kana, in a Japanese font; 中 in the corner
+    jp: g => {
+      const b = G.bindById[`b:${g}@jp`];
+      return { face: jpForm(g), reading: (b && b.readings[0]) || '', title: b ? `${b.name} · ${b.gloss}` : '' };
+    },
+    badge: g => (jpForm(g) ? g : ''),
+  };
+};
+
 function lensOf(lens) {
   const [k, ...rest] = (lens || '').split(':');
   return (LENS[k] || LENS[''])(rest.join(':'));
@@ -129,10 +238,15 @@ function lensOf(lens) {
 // the lens bar: fixed lenses, plus the current part when one is picked
 function renderLensBar(lens) {
   const chips = [['', '全部', 'all'], ...Object.keys(LESSONS).map(id => [`lesson:${id}`, LESSONS[id].zh, LESSONS[id].en]),
-    ['part', '部件', 'by part'], ['kangxi', '康熙', 'Kangxi radicals']];
+    ['part', '部件', 'by part'], ['sound', '声旁', 'sound families'], ['alike', '易混', 'look-alikes'],
+    ['jp', '日本', 'differs in Japanese'], ['kangxi', '康熙', 'Kangxi radicals']];
   if (lens.startsWith('part:')) { chips.push([lens, `部件 ${lens.slice(5)}`, 'this part']); }
+  if (lens.startsWith('sound:')) { chips.push([lens, `声旁 ${lens.slice(6)}`, 'this family']); }
   document.getElementById('lens-bar').innerHTML = chips.map(([k, zh, en]) => html`
     <button type="button" class="gl-lens${k === lens ? ' on' : ''}" data-lens="${k}">${zh}<span class="en"> ${en}</span></button>`).join('');
+  // on phones the bar is one swipeable row: bring the current chip into it
+  const bar = document.getElementById('lens-bar'), on = bar.querySelector('.on');
+  if (on && bar.scrollWidth > bar.clientWidth) { bar.scrollLeft = on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2; }
 }
 
 const cellOf = {};   // glyph → its cell in the current lens
@@ -159,11 +273,13 @@ function renderGrid(lens) {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = `gl-cell${n.frontier ? ' frontier' : ''}`;
-      if (L.part) { b.dataset.lens = `part:${g}`; } else { b.dataset.cell = g; }
+      if (L.opens) { b.dataset.lens = L.opens(g); } else { b.dataset.cell = g; }
       b.title = n.frontier ? `${g} · frontier (no card yet)` : `${g} · ${f.gloss}`;
       const badge = L.badge ? L.badge(g) : '';
-      b.innerHTML = html`${badge ? html`<span class="gl-cell-b">${badge}</span>` : ''}<span class="gl-cell-g">${glyphFace(g)}</span><span class="gl-cell-r">${f ? (f.py || f.kana) : ''}</span>`;
-      if (!L.part) { cellOf[g] = b; }
+      const jp = L.jp && L.jp(g);
+      if (jp) { b.lang = 'ja'; b.title = jp.title || b.title; }
+      b.innerHTML = html`${badge ? html`<span class="gl-cell-b" lang="zh-CN">${badge}</span>` : ''}<span class="gl-cell-g">${jp && jp.face ? jp.face : glyphFace(g)}</span><span class="gl-cell-r">${jp ? jp.reading : f ? (f.py || f.kana) : ''}</span>`;
+      if (!L.opens) { cellOf[g] = b; }
       frag.appendChild(b);
     }
   }
@@ -245,7 +361,7 @@ function route() {
     const first = lensWas === null;
     lensWas = lens;
     renderGrid(lens);
-    if (!target && !first) { document.getElementById('lens-bar').scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+    if (!target && !first) { document.getElementById('grid-head').scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   }
   const box = document.getElementById('q');
   if (!target) { box.value = ''; setOpen(null, false); return; }
@@ -433,6 +549,7 @@ function glyphBody(n, surface) {
         : relRow('出现于', 'appears in', A, 'nothing in the graph is built from it yet', usedNote)}
       ${vars.length ? relRow('异体', 'variant forms', vars, '') : ''}
       ${A.length ? html`<a class="gl-lens-link" data-lens="part:${surface}" href="#lens=part:${surface}">⊞ 以 ${surface} 为部件的 ${A.length} 个字<span class="en"> · see them all in the grid</span> →</a>` : ''}
+      ${soundFamilies()[surface] ? html`<a class="gl-lens-link" data-lens="sound:${surface}" href="#lens=sound:${surface}">声 读音像 ${surface} 的 ${soundFamilies()[surface].size} 个字<span class="en"> · its sound family</span> →</a>` : ''}
       ${typed ? html`<div class="gl-role-key">${Object.values(ROLES).map((r, i) => html`${i ? ' · ' : ''}<span>
         <span class="gl-role ${r.cls}">${r.mark}</span> ${r.zh}<span class="en"> ${r.en}</span></span>`)}</div>` : ''}
     </div>`;
