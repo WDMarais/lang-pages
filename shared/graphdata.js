@@ -25,6 +25,7 @@ const ROLES = {
 //   parts       glyph        → [glyphs it is built from]
 //   appears     glyph        → [glyphs it appears in]
 //   roleOf      'part>char'  → a ROLES key (composition-roles.json; absent = not typed yet)
+//   drawnAs     'part>char'  → the folded form the char is written with (艸>节 → 艹)
 //   vocabOf     node id      → [word nodes the glyph composes into]  (語彙, JP view)
 //   refOf       node id      → referent node the glyph denotes       (the meaning)
 //   clusters    cf:…/cg: id  → cluster record (authored association; n-ary payload)
@@ -42,7 +43,7 @@ function loadGraph(base = '..') {
     const G = {
       nodes: nd.nodes, byGlyph: {}, byId: {}, bindById: {}, refLabel: {},
       denotesOf: {}, parts: {}, appears: {}, vocabOf: {}, refOf: {},
-      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {}, sentOf: {},
+      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {}, drawnAs: {}, sentOf: {},
     };
     bd.bindings.forEach(b => (G.bindById[b.id] = b));
     nd.nodes.forEach(n => {
@@ -70,6 +71,7 @@ function loadGraph(base = '..') {
         (G.appears[f] = G.appears[f] || []).push(t);
         (G.parts[t] = G.parts[t] || []).push(f);
         if (e.role) { G.roleOf[`${f}>${t}`] = e.role; }
+        if (e.as) { G.drawnAs[`${f}>${t}`] = e.as; }
       } else if (e.kind === 'uses') {
         if (G.byId[e.from]) { (G.sentOf[e.to] = G.sentOf[e.to] || []).push(G.byId[e.from]); }
       } else if (e.kind === 'denotes' && e.from.startsWith('g:')) {

@@ -213,10 +213,12 @@ def build():
             role_used.add((char, comp))
         return r
 
-    def cedge(from_id, to_id, role=None):
+    def cedge(from_id, to_id, role=None, drawn=None):
         e = {"from": from_id, "to": to_id, "kind": "composes"}
         if role:
             e["role"] = role
+        if drawn:                # the folded form as written in this char (节 ← 艹, edge from 艸)
+            e["as"] = drawn
         return e
     kanjidic = load_kanjidic()
     originals = load_original_senses()
@@ -332,7 +334,8 @@ def build():
             csrc = canon(comp)   # fold twin part onto its canonical (覀 → 西)
             if (csrc, char) not in seen_edge:
                 seen_edge.add((csrc, char))
-                edges.append(cedge(f"g:{csrc}", f"g:{char}", role_of(char, csrc)))
+                edges.append(cedge(f"g:{csrc}", f"g:{char}", role_of(char, csrc),
+                                   comp if comp != csrc else None))
             if csrc not in real:
                 nodes.setdefault(f"g:{csrc}", {
                     "id": f"g:{csrc}", "kind": "glyph", "glyph": csrc,
