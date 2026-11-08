@@ -173,10 +173,14 @@ function refSenses(G, node) {
   };
   return [primary];
 }
-function renderRefBay(G, node) {
+// opts.heroReadings: the caller already shows the readings + ▶ (/glyph/'s hero), so a
+// single-sense bay drops its chips; several senses keep them (which reading goes with
+// which referent is the point there).
+function renderRefBay(G, node, opts = {}) {
   const senses = refSenses(G, node).filter(s => s.label);
   if (!senses.length) { return ''; }
   const many = senses.length > 1;
+  const chips = many || !opts.heroReadings;
   // The referent leads each block — its label now, its image when one lands — so the
   // eye catches the MEANING (life vs raw), not the glyph (already huge in the card).
   // The label is NOT `.en`: hide-English must not strip it, or the blocks collapse
@@ -187,7 +191,7 @@ function renderRefBay(G, node) {
           ${s.img ? html`<img class="ref-img" src="${s.img}" alt="">` : ''}
           <div class="ref-info">
             <div class="ref-label">${s.label}</div>
-            ${refReadingChips(s.readings)}
+            ${chips ? refReadingChips(s.readings) : ''}
           </div>
         </div>`);
   return html`

@@ -15,10 +15,6 @@ loadGraph().then(g => {
   const box = document.getElementById('q');
   box.addEventListener('keydown', e => { if (e.key === 'Enter') { submit(box.value); } });
   document.getElementById('go').addEventListener('click', () => submit(box.value));
-  document.getElementById('examples').addEventListener('click', e => {
-    const b = e.target.closest('[data-goto]');
-    if (b) { go(b.dataset.goto); }
-  });
   wireGrid();
   route();
 });
@@ -453,7 +449,6 @@ function render(r) {
 
   if (r.state === 'ambiguous') {
     host.innerHTML = renderAmbiguous(r);
-    document.getElementById('examples').innerHTML = '';
     bindGoto(host);
     return;
   }
@@ -477,52 +472,59 @@ function render(r) {
   const isWord = n.kind === 'word';
   const surface = n.glyph || '';
 
+  const bay = renderRefBay(G, n, { heroReadings: true });
   host.innerHTML = html`
-    ${hero(n, r, isWord, surface)}
-    ${renderRefBay(G, n)}
+    ${hero(n, r, isWord, surface, !bay)}
+    ${bay}
     ${renderConfusable(G, r.id)}
     ${isWord ? wordBody(n) : glyphBody(n, surface)}
     ${examples(n, surface, isWord)}
-    ${assets(n, r, isWord)}`;
-
-  // the full comparison card, for a real glyph only (cards3 needs both bindings)
-  if (!isWord && r.state === 'real') {
-    document.getElementById('examples').innerHTML = renderCard(cardFromNode(G, n));
-  } else {
-    document.getElementById('examples').innerHTML = '';
-  }
+    ${probeData(n, r, isWord)}`;
   bindConfusable(host, go);
   bindGoto(host);
   initHanzi();
 }
 
-function hero(n, r, isWord, surface) {
-  const f = isWord ? null : gdFacts(G, surface);
-  const reading = isWord ? (n.reading || '') : [f.py, f.kana].filter(Boolean).join(' · ');
-  const gloss = isWord ? (n.gloss || '') : f.gloss;
-  const animated = !isWord && n.media && n.media.animated;
-  const tier = isWord ? 'word · 词' : (n.frontier ? 'frontier · 前沿' : `${n.tier} · ${({ stroke: '笔画', component: '部件', char: '字' })[n.tier] || ''}`);
-  // a word plays its whole-word clip from its own bank: JP romaji or CN pinyin base
-  const wordSrc = !isWord ? null
-    : n.jpAudioKey ? `/audio/jp/${n.jpAudioKey}.mp3`
-    : n.cnAudioKey ? `/audio/cn/${n.cnAudioKey}.mp3` : null;
-
+// The hero: the glyph as each language writes it. One form when CN and JP agree (定),
+// two side by side when they don't (节 | 節), each with its own reading and clip.
+const playIf = src => (src ? play(src) : '');   // play() is cards3's ▶ button
+function heroArt(form, animated, lang) {
+  return animated ? html`<div class="gl-hw sc-hw" data-char="${form}" lang="${lang}"></div>`
+    : html`<div class="gl-hero-glyph${[...form].length > 1 ? ' multi' : ''}" lang="${lang}">${form}</div>`;
+}
+// withGloss: only when there is no 义 bay, whose referent label already says it
+function hero(n, r, isWord, surface, withGloss) {
+  if (isWord) {
+    // a word plays its whole-word clip from its own bank: JP romaji or CN pinyin base
+    const src = n.jpAudioKey ? `/audio/jp/${n.jpAudioKey}.mp3` : n.cnAudioKey ? `/audio/cn/${n.cnAudioKey}.mp3` : '';
+    return html`
+      <div class="gl-hero">
+        <figure class="gl-form">${heroArt(surface, false, n.audience === 'jp' ? 'ja' : 'zh-CN')}
+          <figcaption class="gl-form-cap">${n.reading || ''} ${playIf(src)}</figcaption></figure>
+        <div class="gl-hero-facts">${withGloss && n.gloss ? html`<div class="gl-gloss en">${n.gloss}</div>` : ''}</div>
+      </div>`;
+  }
+  const f = gdFacts(G, surface);
+  const jb = G.bindById[`b:${surface}@jp`];
+  const jpForm = jb && jb.form ? jb.form : null;          // 节 → {glyph: 節, animated}
+  const cnSrc = n.cnAudioKey ? `/audio/cn/${n.cnAudioKey}.mp3` : '';
+  const jpSrc = n.jpAudioKey ? `/audio/jp/${n.jpAudioKey}.mp3` : '';
+  const line = (mark, reading, src) => (reading ? html`<span class="gl-form-line"><span class="gl-form-l">${mark}</span> ${reading} ${playIf(src)}</span>` : '');
+  const forms = jpForm
+    ? html`
+      <figure class="gl-form">${heroArt(surface, n.media && n.media.animated, 'zh-CN')}
+        <figcaption class="gl-form-cap">${line('中', f.py, cnSrc)}</figcaption></figure>
+      <figure class="gl-form">${heroArt(jpForm.glyph, jpForm.animated, 'ja')}
+        <figcaption class="gl-form-cap">${line('日', f.kana, jpSrc)}</figcaption></figure>`
+    : html`
+      <figure class="gl-form">${heroArt(surface, n.media && n.media.animated, 'zh-CN')}
+        <figcaption class="gl-form-cap">${line('中', f.py, cnSrc)}${line('日', f.kana, jpSrc)}</figcaption></figure>`;
   return html`
     <div class="gl-hero">
-      <div class="gl-hero-art">
-        ${animated ? html`<div class="gl-hw sc-hw" data-char="${surface}"></div>`
-             : html`<div class="gl-hero-glyph${[...surface].length > 1 ? ' multi' : ''}">${surface}</div>`}
-      </div>
+      <div class="gl-forms">${forms}</div>
       <div class="gl-hero-facts">
-        <div class="gl-state ${r.state}">${r.state === 'frontier'
-          ? html`前沿<span class="en"> · frontier</span>`
-          : html`在图<span class="en"> · in graph</span>`}</div>
-        <div class="gl-tier en">${tier}</div>
-        ${reading ? html`<div class="gl-reading">${reading}${wordSrc
-          ? html`<button class="vplay sc-play" style="margin-left:.5rem" data-src="${wordSrc}" aria-label="play">▶</button>`
-          : ''}</div>` : ''}
-        ${gloss ? html`<div class="gl-gloss en">${gloss}</div>` : ''}
-        <div class="gl-id en">${r.id}</div>
+        ${r.state === 'frontier' ? html`<div class="gl-state frontier">前沿<span class="en"> · frontier: named as a part, no card yet</span></div>` : ''}
+        ${withGloss && f.gloss ? html`<div class="gl-gloss en">${f.gloss}</div>` : ''}
       </div>
     </div>`;
 }
@@ -533,8 +535,13 @@ function hero(n, r, isWord, surface) {
 // here as a plain 所指 text row; it now shares one surface with /graph/'s #referent bay.
 function glyphBody(n, surface) {
   const P = G.parts[surface] || [];
-  const A = G.appears[surface] || [];
+  // a folded variant (艹, 氵) has no edges of its own: it appears where its canonical's
+  // edge records it as the drawn form
+  const canon = G.nodes.find(m => m.kind === 'glyph' && (m.variants || []).includes(surface));
+  const A = canon ? (G.appears[canon.glyph] || []).filter(c => G.drawnAs[`${canon.glyph}>${c}`] === surface)
+    : G.appears[surface] || [];
   const vars = n.variants || [];
+  const drawn = p => G.drawnAs[`${p}>${surface}`] || p;      // 节's part shows (and opens) as 艹, not 艸
   // a part's job in THIS char (composition-roles.json): its chip says 义 + what it means,
   // 声 + how it sounds, or 形 (shape only). 预 is not "spear + head": 予 gives yù.
   const partNote = p => roleNote(G.roleOf[`${p}>${surface}`], p);
@@ -544,11 +551,14 @@ function glyphBody(n, surface) {
 
   return html`
     <div class="gl-rels">
-      ${relRow('部件', 'built from', P, 'nothing decomposes it — it is a primitive here', partNote)}
+      ${relRow('部件', 'built from', P, 'nothing decomposes it — it is a primitive here', partNote, drawn)}
       ${A.some(usedRole) ? appearsByRole(A, usedRole, usedNote)
         : relRow('出现于', 'appears in', A, 'nothing in the graph is built from it yet', usedNote)}
       ${vars.length ? relRow('异体', 'variant forms', vars, '') : ''}
-      ${A.length ? html`<a class="gl-lens-link" data-lens="part:${surface}" href="#lens=part:${surface}">⊞ 以 ${surface} 为部件的 ${A.length} 个字<span class="en"> · see them all in the grid</span> →</a>` : ''}
+      ${canon ? relRow('正体', 'the form it is a variant of', [canon.glyph], '') : ''}
+      ${wordsRow(n)}
+      ${notesRow(surface)}
+      ${A.length ? html`<a class="gl-lens-link" data-lens="part:${surface}" href="#lens=part:${surface}">⊞ 以 ${surface} 为部件的 ${famOf(surface).length > 1 ? '' : A.length + ' 个'}字<span class="en"> · see them all in the grid</span> →</a>` : ''}
       ${soundFamilies()[surface] ? html`<a class="gl-lens-link" data-lens="sound:${surface}" href="#lens=sound:${surface}">声 读音像 ${surface} 的 ${soundFamilies()[surface].size} 个字<span class="en"> · its sound family</span> →</a>` : ''}
       ${typed ? html`<div class="gl-role-key">${Object.values(ROLES).map((r, i) => html`${i ? ' · ' : ''}<span>
         <span class="gl-role ${r.cls}">${r.mark}</span> ${r.zh}<span class="en"> ${r.en}</span></span>`)}</div>` : ''}
@@ -638,19 +648,24 @@ function examples(n, surface, isWord) {
     </div>`;
 }
 
-function chipFor(g, noteOf) {
+function chipFor(g, noteOf, faceOf) {
   const note = noteOf ? noteOf(g) : '';
   const fr = G.byGlyph[g] && G.byGlyph[g].frontier ? ' frontier' : '';
+  const f = faceOf ? faceOf(g) : g;
+  const to = G.byGlyph[f] ? f : g;            // 艹 has its own card; its 正体 row leads on to 艸
+  const face = glyphFace(f);
   return note
-    ? html`<button class="gl-chip gl-chip-noted${fr}" data-goto="${g}">${glyphFace(g)}<span class="gl-chip-note">${note}</span></button>`
-    : html`<button class="gl-chip${fr}" data-goto="${g}">${glyphFace(g)}</button>`;
+    ? html`<button class="gl-chip gl-chip-noted${fr}" data-goto="g:${to}">${face}<span class="gl-chip-note">${note}</span></button>`
+    : html`<button class="gl-chip${fr}" data-goto="g:${to}">${face}</button>`;
 }
 
-function relRow(zh, en, glyphs, emptyNote, noteOf) {
+// An empty row only says so in English ("nothing decomposes it"); with English hidden
+// the whole row goes, rather than leaving a bare label.
+function relRow(zh, en, glyphs, emptyNote, noteOf, faceOf) {
   if (!glyphs.length && !emptyNote) { return ''; }
-  const chip = g => chipFor(g, noteOf);
+  const chip = g => chipFor(g, noteOf, faceOf);
   return html`
-    <div class="gl-rel">
+    <div class="gl-rel${glyphs.length ? '' : ' en'}">
       <div class="gl-rel-label"><span>${zh}</span><span class="en">${en}</span></div>
       <div class="gl-rel-body">
         ${glyphs.length
@@ -660,8 +675,46 @@ function relRow(zh, en, glyphs, emptyNote, noteOf) {
     </div>`;
 }
 
-// assets: what actually exists for this node. An authoring probe wants to see the
-// GAPS (no stroke data, no audio) as plainly as the hits.
+// 词: the words written with this glyph, CN then JP, each opening its own dossier.
+function wordsRow(n) {
+  const ws = (G.vocabOf[n.id] || []).slice().sort((a, b) => (a.audience > b.audience) - (a.audience < b.audience));
+  if (!ws.length) { return ''; }
+  return html`
+    <div class="gl-rel">
+      <div class="gl-rel-label"><span>词</span><span class="en">words</span></div>
+      <div class="gl-rel-body">${ws.map(w => html`
+        <button class="gl-chip gl-chip-noted gl-word" data-goto="${w.id}" lang="${w.audience === 'jp' ? 'ja' : 'zh-CN'}">${w.glyph}<span class="gl-chip-note">${w.reading || ''}</span></button>`)}
+      </div>
+    </div>`;
+}
+
+// 注: each language's authored note on the glyph (common words, origin, the other script).
+function notesRow(surface) {
+  const note = lang => (G.bindById[`b:${surface}@${lang}`] || {}).extra || '';
+  const cn = note('cn'), jp = note('jp');
+  if (!cn && !jp) { return ''; }
+  return html`
+    <div class="gl-rel">
+      <div class="gl-rel-label"><span>注</span><span class="en">notes</span></div>
+      <div class="gl-rel-body gl-notes">
+        ${cn ? html`<p lang="zh-CN"><span class="gl-form-l">中</span> ${cn}</p>` : ''}
+        ${jp ? html`<p lang="ja"><span class="gl-form-l">日</span> ${jp}</p>` : ''}
+      </div>
+    </div>`;
+}
+
+// 数据: the probe's view (tier, id, what exists), collapsed: an authoring probe wants to
+// see the GAPS (no stroke data, no audio) as plainly as the hits; a learner doesn't.
+function probeData(n, r, isWord) {
+  const tier = isWord ? 'word · 词' : (n.frontier ? 'frontier · 前沿' : `${n.tier} · ${({ stroke: '笔画', component: '部件', char: '字' })[n.tier] || ''}`);
+  return html`
+    <details class="gl-data">
+      <summary>数据<span class="en"> · data</span></summary>
+      <div class="gl-data-facts en">${r.id} · ${tier}</div>
+      ${assets(n, r, isWord)}
+    </details>`;
+}
+
 function assets(n, r, isWord) {
   const rows = [];
   if (!isWord) {

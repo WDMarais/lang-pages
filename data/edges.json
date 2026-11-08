@@ -6545,7 +6545,8 @@
     {
       "from": "g:門",
       "to": "g:们",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "门"
     },
     {
       "from": "g:亻",
@@ -6690,7 +6691,8 @@
     {
       "from": "g:攴",
       "to": "g:做",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "攵"
     },
     {
       "from": "g:亻",
@@ -7369,7 +7371,8 @@
     {
       "from": "g:馬",
       "to": "g:吗",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "马"
     },
     {
       "from": "g:口",
@@ -7421,7 +7424,8 @@
     {
       "from": "g:貝",
       "to": "g:员",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "贝"
     },
     {
       "from": "g:口",
@@ -7576,7 +7580,8 @@
     {
       "from": "g:乂",
       "to": "g:図",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "メ"
     },
     {
       "from": "g:囗",
@@ -7586,7 +7591,8 @@
     {
       "from": "g:韋",
       "to": "g:围",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "韦"
     },
     {
       "from": "g:玉",
@@ -8239,7 +8245,8 @@
     {
       "from": "g:長",
       "to": "g:张",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "长"
     },
     {
       "from": "g:㇕",
@@ -8329,7 +8336,8 @@
     {
       "from": "g:心",
       "to": "g:快",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "忄"
     },
     {
       "from": "g:夬",
@@ -8394,7 +8402,8 @@
     {
       "from": "g:心",
       "to": "g:情",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "忄"
     },
     {
       "from": "g:青",
@@ -8404,7 +8413,8 @@
     {
       "from": "g:心",
       "to": "g:惯",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "忄"
     },
     {
       "from": "g:贯",
@@ -8444,7 +8454,8 @@
     {
       "from": "g:心",
       "to": "g:慢",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "忄"
     },
     {
       "from": "g:曼",
@@ -8454,7 +8465,8 @@
     {
       "from": "g:心",
       "to": "g:懂",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "忄"
     },
     {
       "from": "g:董",
@@ -8703,7 +8715,8 @@
     {
       "from": "g:攴",
       "to": "g:放",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "攵"
     },
     {
       "from": "g:毎",
@@ -8735,7 +8748,8 @@
     {
       "from": "g:攴",
       "to": "g:数",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "攵"
     },
     {
       "from": "g:敕",
@@ -9270,7 +9284,8 @@
     {
       "from": "g:乂",
       "to": "g:気",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "メ"
     },
     {
       "from": "g:丶",
@@ -9321,7 +9336,8 @@
       "from": "g:水",
       "to": "g:汤",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic",
+      "as": "氵"
     },
     {
       "from": "g:㇋",
@@ -9336,7 +9352,8 @@
     {
       "from": "g:水",
       "to": "g:没",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "氵"
     },
     {
       "from": "g:殳",
@@ -9346,12 +9363,14 @@
     {
       "from": "g:水",
       "to": "g:油",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "氵"
     },
     {
       "from": "g:水",
       "to": "g:法",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "氵"
     },
     {
       "from": "g:去",
@@ -9361,7 +9380,8 @@
     {
       "from": "g:水",
       "to": "g:活",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "氵"
     },
     {
       "from": "g:舌",
@@ -9371,7 +9391,8 @@
     {
       "from": "g:水",
       "to": "g:海",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "氵"
     },
     {
       "from": "g:毎",
@@ -9382,7 +9403,8 @@
       "from": "g:水",
       "to": "g:清",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic",
+      "as": "氵"
     },
     {
       "from": "g:青",
@@ -9393,7 +9415,8 @@
     {
       "from": "g:水",
       "to": "g:游",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "氵"
     },
     {
       "from": "g:斿",
@@ -9466,7 +9489,8 @@
     {
       "from": "g:肉",
       "to": "g:然",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "⺼"
     },
     {
       "from": "g:犬",
@@ -10088,7 +10112,8 @@
     {
       "from": "g:竹",
       "to": "g:答",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "⺮"
     },
     {
       "from": "g:丷",
@@ -10128,7 +10153,8 @@
     {
       "from": "g:糸",
       "to": "g:组",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "纟"
     },
     {
       "from": "g:且",
@@ -10138,7 +10164,8 @@
     {
       "from": "g:糸",
       "to": "g:细",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "纟"
     },
     {
       "from": "g:田",
@@ -10148,7 +10175,8 @@
     {
       "from": "g:糸",
       "to": "g:经",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "纟"
     },
     {
       "from": "g:又",
@@ -10163,7 +10191,8 @@
     {
       "from": "g:糸",
       "to": "g:给",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "纟"
     },
     {
       "from": "g:合",
@@ -10338,7 +10367,8 @@
     {
       "from": "g:肉",
       "to": "g:肯",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "⺼"
     },
     {
       "from": "g:厶",
@@ -10508,7 +10538,8 @@
     {
       "from": "g:艸",
       "to": "g:节",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "艹"
     },
     {
       "from": "g:卩",
@@ -10523,7 +10554,8 @@
     {
       "from": "g:艸",
       "to": "g:苦",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "艹"
     },
     {
       "from": "g:古",
@@ -10533,7 +10565,8 @@
     {
       "from": "g:艸",
       "to": "g:草",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "艹"
     },
     {
       "from": "g:早",
@@ -10544,7 +10577,8 @@
       "from": "g:艸",
       "to": "g:荐",
       "kind": "composes",
-      "role": "semantic:orig"
+      "role": "semantic:orig",
+      "as": "艹"
     },
     {
       "from": "g:存",
@@ -10556,7 +10590,8 @@
       "from": "g:艸",
       "to": "g:菜",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic",
+      "as": "艹"
     },
     {
       "from": "g:采",
@@ -10568,7 +10603,8 @@
       "from": "g:艸",
       "to": "g:蒸",
       "kind": "composes",
-      "role": "semantic:orig"
+      "role": "semantic:orig",
+      "as": "艹"
     },
     {
       "from": "g:烝",
@@ -10579,7 +10615,8 @@
     {
       "from": "g:艸",
       "to": "g:薄",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "艹"
     },
     {
       "from": "g:溥",
@@ -10754,7 +10791,8 @@
     {
       "from": "g:言",
       "to": "g:计",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:十",
@@ -10769,7 +10807,8 @@
     {
       "from": "g:言",
       "to": "g:让",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:上",
@@ -10779,7 +10818,8 @@
     {
       "from": "g:言",
       "to": "g:论",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:仑",
@@ -10789,7 +10829,8 @@
     {
       "from": "g:言",
       "to": "g:诉",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:斥",
@@ -10799,7 +10840,8 @@
     {
       "from": "g:言",
       "to": "g:词",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:司",
@@ -10809,7 +10851,8 @@
     {
       "from": "g:言",
       "to": "g:试",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:式",
@@ -10819,7 +10862,8 @@
     {
       "from": "g:言",
       "to": "g:话",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:舌",
@@ -10829,7 +10873,8 @@
     {
       "from": "g:言",
       "to": "g:语",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:吾",
@@ -10839,7 +10884,8 @@
     {
       "from": "g:言",
       "to": "g:说",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:兑",
@@ -10849,7 +10895,8 @@
     {
       "from": "g:言",
       "to": "g:请",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:青",
@@ -10859,7 +10906,8 @@
     {
       "from": "g:言",
       "to": "g:读",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:卖",
@@ -10869,7 +10917,8 @@
     {
       "from": "g:言",
       "to": "g:谁",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:隹",
@@ -10879,7 +10928,8 @@
     {
       "from": "g:言",
       "to": "g:调",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:周",
@@ -10889,7 +10939,8 @@
     {
       "from": "g:言",
       "to": "g:谢",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "讠"
     },
     {
       "from": "g:射",
@@ -10939,12 +10990,14 @@
     {
       "from": "g:肉",
       "to": "g:豚",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "⺼"
     },
     {
       "from": "g:爪",
       "to": "g:豸",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "爫"
     },
     {
       "from": "g:犭",
@@ -10974,7 +11027,8 @@
     {
       "from": "g:貝",
       "to": "g:贵",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "贝"
     },
     {
       "from": "g:次",
@@ -11061,7 +11115,8 @@
     {
       "from": "g:車",
       "to": "g:较",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "车"
     },
     {
       "from": "g:交",
@@ -11131,7 +11186,8 @@
     {
       "from": "g:辵",
       "to": "g:迎",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:卬",
@@ -11151,7 +11207,8 @@
     {
       "from": "g:辵",
       "to": "g:还",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:文",
@@ -11161,7 +11218,8 @@
     {
       "from": "g:辵",
       "to": "g:这",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:井",
@@ -11171,12 +11229,14 @@
     {
       "from": "g:辵",
       "to": "g:进",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:辵",
       "to": "g:送",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:关",
@@ -11186,7 +11246,8 @@
     {
       "from": "g:辵",
       "to": "g:选",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:先",
@@ -11196,7 +11257,8 @@
     {
       "from": "g:辵",
       "to": "g:道",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "辶"
     },
     {
       "from": "g:首",
@@ -11292,7 +11354,8 @@
       "from": "g:爪",
       "to": "g:采",
       "kind": "composes",
-      "role": "semantic"
+      "role": "semantic",
+      "as": "爫"
     },
     {
       "from": "g:木",
@@ -11348,7 +11411,8 @@
     {
       "from": "g:金",
       "to": "g:钱",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "钅"
     },
     {
       "from": "g:戋",
@@ -11610,7 +11674,8 @@
     {
       "from": "g:頁",
       "to": "g:颜",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "页"
     },
     {
       "from": "g:几",
@@ -11735,7 +11800,8 @@
     {
       "from": "g:肉",
       "to": "g:骨",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "⺼"
     },
     {
       "from": "g:亠",
@@ -11940,7 +12006,8 @@
     {
       "from": "g:来",
       "to": "g:麥",
-      "kind": "composes"
+      "kind": "composes",
+      "as": "來"
     },
     {
       "from": "g:夂",
