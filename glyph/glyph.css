@@ -3,7 +3,7 @@
 /* ── search ── */
 .gl-search { display: flex; gap: .6rem; margin-bottom: 1.6rem; }
 .gl-search input {
-  flex: 0 1 12rem;
+  flex: 0 1 12rem; width: 12rem; min-width: 0;
   font-family: var(--zh, 'LXGW WenKai', serif);
   font-size: 1.5rem; text-align: center;
   padding: .4rem .7rem;
@@ -11,6 +11,44 @@
   background: #fff; color: var(--navy, #1E2A4A);
 }
 .gl-search input:focus { outline: none; border-color: var(--gold, #B08D57); }
+
+/* ── the grid: every glyph as a cell; one dossier open in place ── */
+.gl-grid-head { font-size: .95rem; color: #6E6656; margin-bottom: .8rem; }
+.gl-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(3.9rem, 1fr));
+  gap: .35rem;
+}
+.gl-grid-h {
+  grid-column: 1 / -1; display: flex; align-items: baseline; gap: .3rem;
+  margin-top: 1rem; padding-bottom: .25rem; border-bottom: 1px solid var(--rule, #D8D2C4);
+  font-family: var(--zh, 'LXGW WenKai', serif); font-size: 1.05rem; color: var(--gold, #B08D57);
+}
+.gl-grid-h .en { font-family: system-ui, sans-serif; font-size: .8rem; color: #9A9284; }
+.gl-grid-n { margin-left: auto; font-family: system-ui, sans-serif; font-size: .8rem; color: #B5AE9F; }
+.gl-cell {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .1rem;
+  padding: .35rem .1rem .3rem; min-width: 0;
+  background: #fff; color: var(--navy, #1E2A4A);
+  border: 1px solid var(--rule, #D8D2C4); border-radius: 3px;
+  cursor: pointer; font: inherit; scroll-margin-top: 4.5rem;
+  transition: border-color .15s, transform .15s;
+}
+.gl-cell:hover { border-color: var(--gold, #B08D57); transform: translateY(-1px); }
+.gl-cell-g { font-family: var(--zh, 'LXGW WenKai', serif); font-size: 1.75rem; line-height: 1.1; }
+.gl-cell-r { font-size: .78rem; color: #8A8274; min-height: 1em; max-width: 100%;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gl-cell.frontier { background: transparent; border-style: dashed; color: #B5AE9F; }
+.gl-cell.on { border-color: var(--gold, #B08D57); background: #FBF5E8; box-shadow: 0 0 0 2px var(--gold, #B08D57); }
+.gl-open {
+  grid-column: 1 / -1; margin: .3rem 0 .6rem; padding: 0 1.1rem .6rem;
+  background: #fff; border: 1px solid var(--gold, #B08D57); border-radius: 4px;
+  scroll-margin-top: 4.5rem;
+}
+.gl-open[hidden] { display: none; }
+@media (max-width: 560px) {
+  .gl-grid { grid-template-columns: repeat(auto-fill, minmax(3.4rem, 1fr)); }
+  .gl-open { padding: 0 .7rem .5rem; }
+}
 
 /* ── hero ── */
 .gl-hero {
