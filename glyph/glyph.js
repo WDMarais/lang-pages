@@ -246,6 +246,7 @@ function renderLensBar(lens) {
 }
 
 const cellOf = {};   // glyph → its cell in the current lens
+let cellOrder = [];  // the lens's openable glyphs, in grid order (‹ › step through these)
 let curLens = null;
 function renderGrid(lens) {
   curLens = lens;
@@ -280,6 +281,7 @@ function renderGrid(lens) {
     }
   }
   grid.append(panel, frag);
+  cellOrder = Object.keys(cellOf);
   document.getElementById('grid-head').innerHTML = L.head;
 }
 
@@ -295,8 +297,40 @@ function wireGrid() {
   document.getElementById('grid').addEventListener('click', onClick);
   document.getElementById('lens-bar').addEventListener('click', onClick);
   document.getElementById('grid-head').addEventListener('click', onClick);
+  document.getElementById('gl-nav').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) { return; }
+    if (b.hasAttribute('data-close')) { closeOpen(); } else { step(+b.dataset.step); }
+  });
+  addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) { return; }
+    if (document.getElementById('gl-open').hidden) { return; }
+    if (e.key === 'ArrowLeft') { step(-1); } else if (e.key === 'ArrowRight') { step(1); } else if (e.key === 'Escape') { closeOpen(); } else { return; }
+    e.preventDefault();
+  });
   let t = 0;
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(placeOpen, 120); });
+}
+
+// ‹ › step to the neighbouring cell in this lens; × closes and returns to the cell
+function step(d) {
+  const i = cellOrder.indexOf(openGlyph);
+  if (i < 0) { return; }
+  const g = cellOrder[i + d];
+  if (g) { setHash(curLens, `g:${g}`); }
+}
+function closeOpen() {
+  const cell = openGlyph && cellOf[openGlyph];
+  setHash(curLens, '');
+  if (cell) { cell.scrollIntoView({ block: 'center' }); cell.focus({ preventScroll: true }); }
+}
+function renderNav() {
+  const i = cellOrder.indexOf(openGlyph);
+  const [prev, next] = document.querySelectorAll('#gl-nav [data-step]');
+  prev.disabled = i <= 0;
+  next.disabled = i < 0 || i >= cellOrder.length - 1;
+  prev.hidden = next.hidden = i < 0;     // a word / lookup outside the lens: just ×
+  document.getElementById('gl-nav-pos').textContent = i < 0 ? '' : `${i + 1} / ${cellOrder.length}`;
 }
 
 // Put the open dossier after the last cell in the selected cell's row (or at the top of
@@ -322,6 +356,7 @@ function setOpen(glyph, show) {
   if (glyph && cellOf[glyph]) { cellOf[glyph].classList.add('on'); }
   panel.hidden = !show;
   if (!show) { return; }
+  renderNav();
   placeOpen();
   const cell = glyph && cellOf[glyph];
   (cell || panel).scrollIntoView({ block: 'start', behavior: 'smooth' });
