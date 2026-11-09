@@ -31,6 +31,7 @@ import argparse
 import json
 import logging
 import math
+import re
 
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -43,9 +44,18 @@ REFS = paths.DATA / "referents.json"
 IMG = paths.ROOT / "shared" / "referents"
 
 
-def svg(bg, body):
-    """A clip: the rounded background tile, then the body."""
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">\n  <rect width="100" height="100" rx="12" fill="{bg}"/>\n{body}\n</svg>\n'
+def svg(bg, body, wide=False):
+    """A clip: the rounded background tile, then the body. Drawn in 0–100 either way; a
+    wide clip (4:3, the radical page's tile shape) adds a margin of WIDE either side for
+    a floor or ground that should run edge to edge (draw those from -WIDE to 100+WIDE)."""
+    if not wide:
+        return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">\n  <rect width="100" height="100" rx="12" fill="{bg}"/>\n{body}\n</svg>\n'
+    x, w = -WIDE, 100 + 2 * WIDE
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x:g} 0 {w:g} 100">\n'
+            f'  <rect x="{x:g}" width="{w:g}" height="100" rx="12" fill="{bg}"/>\n{body}\n</svg>\n')
+
+
+WIDE = 50 / 3   # 133.33 × 100 = 4:3
 
 
 # Palette (beyond these, a clip may use a colour of its own).
@@ -703,6 +713,68 @@ def mooncake_divided():
              '<rect x="66" y="80.5" width="18" height="5.5" rx="2.5" fill="#8A5A3B"/>'
              '<circle cx="71" cy="83.25" r=".9" fill="#D5DADF"/><circle cx="78" cy="83.25" r=".9" fill="#D5DADF"/>')
     return svg("#F3ECE0", "\n".join([defs, half("l", -2, 13), half("r", 2, -13), knife]))
+
+
+# Openings: one box geometry for the whole family (匚 凵 冂 囗 …), seen straight on in the
+# page plane so "open on the right" means something. Only the open side and the dressing
+# change; the walls keep one size and thickness so the family lines up side by side.
+BOX = (24, 26, 76, 78)   # outer x0, y0, x1, y1
+WALL = 7
+
+
+def walls(open_side, fill):
+    """The three (or four) walls of BOX, leaving `open_side` ("top"/"right"/"bottom"/None) out."""
+    x0, y0, x1, y1 = BOX
+    sides = {"top": (x0, y0, x1 - x0, WALL), "bottom": (x0, y1 - WALL, x1 - x0, WALL),
+             "left": (x0, y0, WALL, y1 - y0), "right": (x1 - WALL, y0, WALL, y1 - y0)}
+    return "".join(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}"/>'
+                   for k, (x, y, w, h) in sides.items() if k != open_side)
+
+
+def side_box():
+    """匚's original sense (說文 受物之器，象形): a square container for keeping things, here a
+    wooden crate on its side with its open face to the right, as the glyph draws it. No
+    back panel: the opening shows the wall behind, so the open side reads as open. Two
+    scrolls lie on the floor of the crate, the lower one sticking out of the opening."""
+    x0, y0, x1, y1 = BOX
+    wood, wood_d = "#B9844F", "#8A5A3B"
+    grain = (f'<path d="M{x0 + 4} {y0 + 3.5} H{x1 - 6} M{x0 + 10} {y1 - 3.5} H{x1 - 12} '
+             f'M{x0 + 3.5} {y0 + 12} V{y1 - 14}" stroke="{wood_d}" stroke-width="1" fill="none"/>')
+    # the hollow: a soft shadow under the lid and along the closed end
+    shade = (f'<path d="M{x0 + WALL} {y0 + WALL} H{x1} V{y0 + WALL + 6} H{x0 + WALL + 6} V{y1 - WALL} H{x0 + WALL} Z" '
+             f'fill="#24211F" opacity=".12"/>')
+
+    def scroll(y, x_end, paper, cap):
+        x = x0 + WALL + 3
+        return (f'<rect x="{x}" y="{y}" width="{x_end - x}" height="10" rx="3" fill="{paper}"/>'
+                f'<rect x="{x}" y="{y}" width="5" height="10" rx="2" fill="{cap}"/>'
+                f'<rect x="{x_end - 5}" y="{y}" width="5" height="10" rx="2" fill="{cap}"/>')
+    floor_in = y1 - WALL
+    scrolls = scroll(floor_in - 10, x1 + 12, "#EFE3C4", "#7A4A26") + scroll(floor_in - 20, x1 - 10, "#E4D3A6", "#9E4A3A")
+    floor = f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#D9CDB8"/>'
+    # a cool grey-blue wall behind, so the paper of the scrolls stands off it
+    return svg("#D7E0E6", "\n".join([floor, f'  {shade}{scrolls}', f'  {walls("right", wood)}{grain}']), wide=True)
+
+
+def pit():
+    """凵 (kǎn, cf. 坎 pit; 說文 張口也): an opening in the ground, cut away so the soil
+    walls show 凵's shape: open at the top. A spade stands in the dug-out heap beside it."""
+    x0, y0, x1, y1 = BOX
+    soil, soil_d, hollow, grass = "#9C6B3F", "#7A5030", "#3E2A1C", "#7FA650"
+    gx, gw = f"{-WIDE:g}", f"{100 + 2 * WIDE:g}"
+    ground = (f'  <rect x="{gx}" y="{y0}" width="{gw}" height="{100 - y0}" fill="{soil}"/>'
+              f'<rect x="{gx}" y="{y0}" width="{gw}" height="3" fill="{grass}"/>')
+    hole = f'<rect x="{x0 + WALL}" y="{y0}" width="{x1 - x0 - 2 * WALL}" height="{y1 - y0 - WALL}" fill="{hollow}"/>'
+    # the 凵 walls themselves, a shade darker than the soil around them
+    wall = walls("top", soil_d)
+    pebbles = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#B98A5A"/>'
+                      for x, y, r in [(10, 50, 2), (14, 74, 1.6), (88, 60, 2.2), (90, 86, 1.6), (50, 90, 2),
+                                      (-6, 62, 1.8), (-2, 88, 2.2), (106, 44, 1.8), (110, 76, 2)])
+    heap = '<path d="M74 26 Q84 12 96 26 Z" fill="#B07B4A"/>'
+    spade = ('<path d="M83 8 V20" stroke="#8A5A3B" stroke-width="2.4" stroke-linecap="round"/>'
+             '<rect x="79.5" y="6" width="7" height="2.4" rx="1" fill="#8A5A3B"/>'
+             '<path d="M79 19 H87 V24 Q83 28 79 24 Z" fill="#9AA3AC"/>')
+    return svg("#DCEAF2", "\n".join([ground, f'  {wall}{hole}{pebbles}', f'  {heap}{spade}']), wide=True)
 
 
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
@@ -1386,6 +1458,7 @@ CLIPS.update({
 CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, NUMERALS[n], "kai") for n in range(1, 6)})
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
 CLIPS.update({"divide": mooncake_divided()})
+CLIPS.update({"box": side_box(), "open-box": pit()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1411,6 +1484,12 @@ CAPTIONS = {
     "divide": {"cn": "月饼切成两半，向两边分开：“八”的本义（今作“分”）",
                "jp": "月餅を二つに切り分ける：「八」のもとの意味（今は「分」）",
                "en": "a mooncake cut in two, the halves parting: 八's first meaning (now written 分)"},
+    "box": {"cn": "放东西的方形器具，开口朝右：“匚”的本义（《说文》：受物之器）",
+            "jp": "物をしまう四角い器、口は右向き：「匚」のもとの意味",
+            "en": "a square container for keeping things, open on the right: 匚's first meaning"},
+    "open-box": {"cn": "地上挖开的坑，口朝上：“凵”（音同“坎”）",
+                 "jp": "地面に掘った穴、口は上向き：「凵」",
+                 "en": "a pit dug in the ground, open at the top: 凵 (kǎn, as in 坎 pit)"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1520,6 +1599,10 @@ CAPTIONS.update({f"{NUMBERS[n]}/carton": {"cn": f"盒子里有{'两' if n == 2 e
 # draws it; the value names its model there).
 SOLIDS = {"eight/die": "d8"}
 
+# Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
+# an example sentence leads): where the drawing, not a photo, shows the sense best.
+LEADS = {"box", "open-box"}
+
 
 def clip_file(key):
     slug, _, variant = key.partition("/")
@@ -1533,7 +1616,7 @@ def main():
     ap.add_argument("--apply", action="store_true", help="write data/referents.json (default: plan only)")
     args = ap.parse_args()
 
-    clips = {}  # slug → [(file, caption)], in CLIPS order
+    clips = {}  # slug → [(file, caption, solid, lead, bg)], in CLIPS order
     written = 0
     for key, svg_text in CLIPS.items():
         slug, file = clip_file(key)
@@ -1543,7 +1626,9 @@ def main():
         if not path.exists() or path.read_text() != svg_text:
             path.write_text(svg_text)
             written += 1
-        clips.setdefault(slug, []).append((file, CAPTIONS.get(key), SOLIDS.get(key)))
+        # the tile's colour (its first rect), so a page can fill the space around the clip with it
+        bg = m.group(1) if (m := re.search(r'<rect\b[^>]*\bfill="(#[0-9A-Fa-f]{3,6})"', svg_text)) else None
+        clips.setdefault(slug, []).append((file, CAPTIONS.get(key), SOLIDS.get(key), key in LEADS, bg))
     print(f"wrote {written} of {len(CLIPS)} clips to {IMG.relative_to(paths.ROOT)}/ (the rest unchanged)")
 
     refs = json.loads(REFS.read_text())
@@ -1553,14 +1638,20 @@ def main():
         entry = refs.setdefault(slug, {"label": slug, "images": []})
         old = {im["file"]: im for im in entry.get("images", [])}
         ours = []
-        for file, caption, solid in files:
+        for file, caption, solid, lead, bg in files:
             im = old.pop(file, None) or {"file": file, "credit": "lang-pages", "license": "CC0", "source": ""}
             im.pop("caption", None)
             im.pop("solid", None)
+            im.pop("lead", None)
+            im.pop("bg", None)
             if caption:
                 im["caption"] = caption
             if solid:
                 im["solid"] = solid
+            if lead:
+                im["lead"] = True
+            if bg:
+                im["bg"] = bg
             ours.append(im)
             if file not in {i["file"] for i in entry.get("images", [])}:
                 print(f"  {slug}: + {file}")
