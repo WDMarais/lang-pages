@@ -777,6 +777,85 @@ def pit():
     return svg("#DCEAF2", "\n".join([ground, f'  {wall}{hole}{pebbles}', f'  {heap}{spade}']), wide=True)
 
 
+def far_gate():
+    """冂 (jiōng; 說文 林外謂之冂，象遠界也: beyond the woods is 冂, the far border): a
+    boundary gate out past the trees, posts and lintel on BOX, open at the bottom where
+    the road runs through it."""
+    x0, y0, x1, y1 = BOX
+    gx, gw = -WIDE, 100 + 2 * WIDE
+    field = f'  <rect x="{gx:g}" y="{y1}" width="{gw:g}" height="{100 - y1}" fill="#B8C98A"/>'
+    road = f'<path d="M{x0 + WALL + 4} {y1} H{x1 - WALL - 4} L{x1 + 6} 100 H{x0 - 6} Z" fill="#DCCBA4"/>'
+    # the woods on the horizon, behind the gate and seen through it
+    trees = "".join(f'<rect x="{x - 1}" y="{y1 - 6}" width="2" height="6" fill="#6B5034"/>'
+                    f'<circle cx="{x}" cy="{y1 - 9}" r="{r}" fill="{c}"/>'
+                    for i, (x, r) in enumerate([(-10, 6), (-1, 7.5), (10, 6), (19, 7), (33, 6.5), (45, 7.5), (57, 6),
+                                                (68, 7), (81, 6.5), (91, 7.5), (102, 6), (112, 7)])
+                    for c in [("#5E8A4A", "#4F7A3E")[i % 2]])
+    # plain weathered timber, no overhanging beam (that would read as a torii)
+    gate = walls("bottom", "#8A6A48")
+    grain = (f'<path d="M{x0 + 3.5} {y0 + 10} V{y1 - 6} M{x1 - 3.5} {y0 + 12} V{y1 - 10} M{x0 + 10} {y0 + 3.5} H{x1 - 12}" '
+             f'stroke="#6B5034" stroke-width="1" fill="none"/>')
+    return svg("#DDEAF0", "\n".join([field, f'  {trees}{road}', f'  {gate}{grain}']), wide=True)
+
+
+def covered_basket():
+    """冖 (mì; 說文 覆也, to cover): a cloth thrown over a basket, its top on BOX's lid line
+    and its sides hanging down partway, so the cloth alone makes 冖; the basket shows below."""
+    x0, y0, x1, y1 = BOX
+    table = f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#9C6B3F"/>'
+    basket = f'<rect x="{x0 + 3}" y="{y0 + 6}" width="{x1 - x0 - 6}" height="{y1 - y0 - 6}" rx="3" fill="#D2A764"/>'
+    weave = "".join(f'<path d="M{x0 + 3} {y} H{x1 - 3}" stroke="#A97E3F" stroke-width="1.6"/>' for y in range(y0 + 18, y1, 6))
+    # the cloth: a band over the top and the two sides hanging straight down, the 冖
+    # strokes themselves; the basket's front shows between the hanging sides
+    hem, band, inner = y0 + 36, y0 + 12, 8
+    shape = (f'M{x0 - 2} {hem} V{y0 + 5} Q{x0 - 2} {y0} {x0 + 4} {y0} H{x1 - 4} Q{x1 + 2} {y0} {x1 + 2} {y0 + 5} '
+             f'V{hem} Q{x1 - 1} {hem + 2} {x1 - 3} {hem - 1} Q{x1 - 5} {hem + 2} {x1 - inner} {hem} V{band + 3} '
+             f'Q{x1 - inner} {band} {x1 - inner - 3} {band} H{x0 + inner + 3} Q{x0 + inner} {band} {x0 + inner} {band + 3} '
+             f'V{hem} Q{x0 + 5} {hem + 2} {x0 + 3} {hem - 1} Q{x0 + 1} {hem + 2} {x0 - 2} {hem} Z')
+    cloth = f'<path d="{shape}" fill="#3E5C8A"/>'
+    clip = f'<clipPath id="cloth"><path d="{shape}"/></clipPath>'
+    dots = ('<g clip-path="url(#cloth)" fill="#E8EEF6">' + "".join(
+        f'<circle cx="{x}" cy="{y}" r="1.4"/>' for i, y in enumerate(range(y0 + 4, hem + 4, 7))
+        for x in range(x0 + (i % 2) * 4, x1 + 4, 8)) + '</g>')
+    return svg("#F1E6D8", "\n".join([f'  <defs>{clip}</defs>', table, f'  {basket}{weave}', f'  {cloth}{dots}']), wide=True)
+
+
+def sheepfold():
+    """囗 (wéi; 說文 回也，象回帀之形: to surround): a sheepfold walled on all four sides,
+    seen from above, on BOX with no side open. Bigger than 口, as the radical is drawn.
+    Seen a little from the front, so the walls stand up: the far wall shows its inner
+    face, the near wall its outer face, and the walls cast shadows (light from top left)
+    onto the grass outside and the yard inside."""
+    x0, y0, x1, y1 = BOX
+    h = 6                       # how much of a wall's face shows
+    top, face, face_d, joint = "#B3AEA3", "#8C877D", "#6F6A60", "#7D786E"
+    shadow = 'fill="#24211F" opacity=".22"'
+    # outside: the fold's shadow falls down and right of it
+    cast = f'<path d="M{x1} {y0 + 5} L{x1 + 6} {y0 + 10} V{y1 + h + 6} H{x0 + 6} L{x0} {y1 + h} H{x1} Z" {shadow}/>'
+    yard = f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" fill="#CDBB8E"/>'
+    # inside: the far wall's inner face, then the shadow the far and left walls throw on the yard
+    inner = f'<rect x="{x0 + WALL}" y="{y0 + WALL}" width="{x1 - x0 - 2 * WALL}" height="{h}" fill="{face}"/>'
+    yard_shade = (f'<path d="M{x0 + WALL} {y0 + WALL + h} H{x1 - WALL} V{y0 + WALL + h + 5} H{x0 + WALL + 5} '
+                  f'V{y1 - WALL} H{x0 + WALL} Z" {shadow}/>')
+    stones = walls(None, top)
+    joints = "".join(f'<path d="M{x} {y0} v{WALL} M{x} {y1 - WALL} v{WALL}" stroke="{joint}" stroke-width="1"/>'
+                     for x in range(x0 + 8, x1, 9)) + "".join(
+        f'<path d="M{x0} {y} h{WALL} M{x1 - WALL} {y} h{WALL}" stroke="{joint}" stroke-width="1"/>'
+        for y in range(y0 + 8, y1, 9))
+    # the near wall's outer face, below its top
+    near = (f'<rect x="{x0}" y="{y1}" width="{x1 - x0}" height="{h}" fill="{face_d}"/>' + "".join(
+        f'<path d="M{x} {y1} v{h}" stroke="#5A564D" stroke-width="1"/>' for x in range(x0 + 4, x1, 9)))
+
+    def sheep(x, y, rot):
+        return (f'<g transform="rotate({rot} {x} {y})"><ellipse cx="{x + 1.5}" cy="{y + 2}" rx="6" ry="4.4" {shadow}/>'
+                f'<ellipse cx="{x}" cy="{y}" rx="6" ry="4.4" fill="#F7F4EC"/>'
+                f'<ellipse cx="{x + 6.5}" cy="{y}" rx="2.4" ry="2" fill="#3A3330"/></g>')
+    flock = "".join(sheep(x, y, r) for x, y, r in [(44, 48, 20), (60, 44, -30), (50, 62, 160), (64, 62, 90)])
+    tree = (f'<circle cx="108" cy="27" r="11" {shadow}/>'
+            '<circle cx="104" cy="22" r="11" fill="#5E8A4A"/><circle cx="101" cy="19" r="5" fill="#76A15C"/>')
+    return svg("#A9C47F", "\n".join([f'  {tree}{cast}', f'  {yard}{inner}{yard_shade}{stones}{joints}{near}', f'  {flock}']), wide=True)
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1458,7 +1537,8 @@ CLIPS.update({
 CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, NUMERALS[n], "kai") for n in range(1, 6)})
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
 CLIPS.update({"divide": mooncake_divided()})
-CLIPS.update({"box": side_box(), "open-box": pit()})
+CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
+              "enclosure": sheepfold()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1490,6 +1570,15 @@ CAPTIONS = {
     "open-box": {"cn": "地上挖开的坑，口朝上：“凵”（音同“坎”）",
                  "jp": "地面に掘った穴、口は上向き：「凵」",
                  "en": "a pit dug in the ground, open at the top: 凵 (kǎn, as in 坎 pit)"},
+    "down-box": {"cn": "树林外面远处的界门，下面敞开：“冂”（《说文》：林外谓之冂，象远界也）",
+                 "jp": "森のさらに向こう、遠い境の門。下が開いている：「冂」",
+                 "en": "a boundary gate out past the woods, open below: 冂 (說文: beyond the woods lies 冂, the far border)"},
+    "cover": {"cn": "用布盖住篮子，布从上面垂到两边：“冖”（《说文》：覆也）",
+              "jp": "かごに布をかぶせる、布は両側に垂れる：「冖」（おおう）",
+              "en": "a cloth thrown over a basket, hanging down both sides: 冖 (說文: to cover)"},
+    "enclosure": {"cn": "四面围起来的羊圈（从上往下看）：“囗”（《说文》：回也），写得比“口”大",
+                  "jp": "四方を囲んだ羊の囲い（上から見たところ）：「囗」、「口」より大きく書く",
+                  "en": "a sheepfold walled on all four sides, seen from above: 囗 (說文: to surround), written bigger than 口"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1601,7 +1690,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure"}
 
 
 def clip_file(key):
