@@ -104,17 +104,22 @@ const hasSeg = c => (c.referents || []).some(r => (r.images || []).some(im => im
 // several, so a single-sense radical is just its pictures. Fills `order` for the lightbox.
 // Images within a sense come in a fresh order each load (cards3 shuffled: no fixed
 // position to memorise), except that a photo with a sentence leads: it carries the
-// sense's example sentence. The senses themselves keep their authored order.
+// sense's example sentence. A clip flagged lead (data/clips.py LEADS) leads instead, and
+// the photos all shuffle. The senses themselves keep their authored order.
 function senses(c, order, lang) {
   const live = (c.referents || []).filter(r => (r.images || []).length);
   const many = live.length > 1;
   return live.map((r, i) => {
-    const lead = r.images.filter(im => im.seg), rest = r.images.filter(im => !im.seg);
+    const isLead = r.images.some(im => im.lead) ? (im => im.lead) : (im => im.seg);
+    const lead = r.images.filter(isLead), rest = r.images.filter(im => !isLead(im));
     const cells = [...lead, ...shuffled(rest)].map(im => {
       order.push({ ...im, label: r.label });
       // A solid (data/clips.py SOLIDS) shows its flat clip badged "3D" until clicked.
       const solid = im.solid ? ` data-solid="${esc(im.solid)}"` : '';
-      return `<figure class="kx-cell${im.seg ? ' kx-lead' : ''}"><button class="kx-img" data-k="${order.length - 1}"${solid} title="${esc(r.label)}">
+      // A clip's slot takes the clip's own tile colour, so a square clip in the 4:3
+      // slot has no white bars beside it.
+      const bg = im.bg ? ` style="background:${esc(im.bg)}"` : '';
+      return `<figure class="kx-cell${isLead(im) ? ' kx-lead' : ''}"><button class="kx-img" data-k="${order.length - 1}"${solid}${bg} title="${esc(r.label)}">
         <img loading="lazy" src="${esc(deckUrl(im.src))}" alt="${esc(r.label)}">${
         im.solid ? '<span class="kx-3d">3D</span>' : ''}</button>${
         im.caption ? `<figcaption data-k="${order.length - 1}">${capHtml(im, lang)}</figcaption>` : ''}</figure>`;

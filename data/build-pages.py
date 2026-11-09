@@ -62,12 +62,16 @@ def load_referents():
     # An image's optional caption ({cn, jp, en}: a sentence about what it shows; inline
     # for a clip, else resolved from its data/sentences.json ids) rides along, with the
     # sentence's linked tokens (`seg`) when it has them, and so does its solid
-    # (data/clips.py SOLIDS: a model shared/solid.js turns).
+    # (data/clips.py SOLIDS: a model shared/solid.js turns), and its lead flag
+    # (data/clips.py LEADS: the clip takes the radical page's big slot) and, for a
+    # clip, its tile colour (`bg`), which fills the slot around it.
     return {slug: [{"src": f"../shared/referents/{im['file']}",
                     "credit": im.get("credit", ""), "license": im.get("license", ""),
                     **({"caption": cap} if (cap := sentences_io.caption(im, store)) else {}),
                     **({"seg": sg} if (sg := sentences_io.segs(im, store, lex)) else {}),
-                    **({"solid": im["solid"]} if im.get("solid") else {})}
+                    **({"solid": im["solid"]} if im.get("solid") else {}),
+                    **({"lead": True} if im.get("lead") else {}),
+                    **({"bg": im["bg"]} if im.get("bg") else {})}
                    for im in ent.get("images", [])]
             for slug, ent in raw.items()}
 
