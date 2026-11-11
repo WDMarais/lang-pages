@@ -16,6 +16,8 @@ provenance). Two modes:
   Japanese forms the CDN lacks (shinjitai 様 発 戸 …) come from AnimCJK, which
   ships the same format and coordinates; glyphs after the flag use it:
       python3 fetch.py --animcjk 様 発 戸
+  and --lift after it lifts from the AnimCJK form:
+      python3 fetch.py --animcjk --lift 巣:0,1,2 --as ⺍
 
 Source data is pulled from the hanzi-writer-data CDN (or AnimCJK, as above). Output goes to the
 directory this script lives in, one <glyph>.json per character.
@@ -70,10 +72,11 @@ def translate_path(path, dx, dy):
     return NUM.sub(repl, path)
 
 
-def lift(char, idxs):
+def lift(char, idxs, source=None):
     """Lift strokes[idxs] + medians[idxs] from char, recentre the group to
-    (512, 512), return a one-or-more-stroke {strokes, medians} dict."""
-    d = fetch(char)
+    (512, 512), return a one-or-more-stroke {strokes, medians} dict. `source`
+    is the fetcher (default the CDN; --animcjk before --lift switches it)."""
+    d = (source or fetch)(char)
     strokes = [d["strokes"][i] for i in idxs]
     medians = [d["medians"][i] for i in idxs]
     xs, ys = [], []
@@ -111,7 +114,7 @@ def main(argv):
             src, _, idxspec = argv[i + 1].partition(":")
             idxs = [int(x) for x in idxspec.split(",")]
             assert argv[i + 2] == "--as", "expected --as <glyph> after --lift"
-            write(argv[i + 3], lift(src, idxs))
+            write(argv[i + 3], lift(src, idxs, source))
             i += 4
         else:
             write(a, source(a))

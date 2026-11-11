@@ -2,6 +2,7 @@
   "_note": "Confirmed shared referents: referent slug → the glyphs a human has confirmed really denote it. A glyph's primary referent is minted from its English gloss (referent_slug), so two glyphs whose glosses slug alike land on ONE referent silently (蒸 'to steam' joined 气's vapour). check-source warns on every such implicit share that is not listed here; an explicit `senses[].denotes` / `denotes.jp` is already deliberate and is not checked. Variant twins and script forms (氵 on 水, 飞 on 飛) fold structurally and are exempt. To resolve a warning: list the glyphs here if they truly share the thing, otherwise re-gloss one or split it onto its own referent. One line per referent.",
   "altar": "示礻",
   "arrive": "到至",
+  "box": "匚箱",
   "city": "邑阝",
   "cliff": "厂崖",
   "clothes": "服衣",

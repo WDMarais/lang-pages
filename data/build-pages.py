@@ -196,6 +196,7 @@ def build_kangxi_page(syms):
     alias = sentences_io.forms(syms)
 
     cats = categories()
+    kwords = kind_words()
     by_strokes = defaultdict(list)
     real = 0
     for e in ref:
@@ -208,7 +209,7 @@ def build_kangxi_page(syms):
             attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"), e.get("also"))
             mark_radical(c, containers(syms, {e["glyph"], *e.get("variants", [])}, alias))
             if e["referent"] in cats:         # its original sense has kinds: link /kinds/<slug>/
-                c["kinds"] = {"slug": e["referent"], "title": kinds_title(e["referent"])}
+                c["kinds"] = {"slug": e["referent"], "title": kinds_title(e["referent"], kwords)}
             real += 1
         else:
             c = {"stub": True, "glyph": e["glyph"], "kx": e["num"],
@@ -282,11 +283,31 @@ def categories():
     return dict(out)
 
 
-def kinds_title(cat):
-    """A category page's title per language, from the category's plain-text `word`:
+def kind_words():
+    """{referent slug: {cn|jp: {text, reading?}}}: the first word in data/words.json
+    that `denotes` each referent, per language. A kana-only word (スーツケース) carries
+    no separate reading. Falls back to a referent's plain-text `word` where no word
+    denotes it yet (kind_word)."""
+    out = defaultdict(dict)
+    for w in load_words():
+        lang = w.get("audience")
+        if lang in ("cn", "jp") and w.get("denotes") and lang not in out[w["denotes"]]:
+            out[w["denotes"]][lang] = {"text": w["surface"],
+                                       **({"reading": w["reading"]}
+                                          if w.get("reading") and w["reading"] != w["surface"] else {})}
+    return dict(out)
+
+
+def kind_word(slug, ent, words):
+    """One referent's word per language: the ingested word, else the plain-text `word`."""
+    return {**ent.get("word", {}), **words.get(slug, {})}
+
+
+def kinds_title(cat, words):
+    """A category page's title per language, from the category's word:
     各种箱子 / いろいろな箱 / kinds of box."""
     ent = read_json(DATA / "referents.json").get(cat, {})
-    w, label = ent.get("word", {}), ent.get("label", cat)
+    w, label = kind_word(cat, ent, words), ent.get("label", cat)
     return {"cn": f"各种{w['cn']['text']}" if "cn" in w else label,
             "jp": f"いろいろな{w['jp']['text']}" if "jp" in w else label,
             "en": f"kinds of {label}"}
@@ -323,18 +344,20 @@ def build_kinds_page():
     raw = read_json(path) if path.exists() else {}
     refmap = load_referents()
     by_ref = {e["referent"]: e for e in read_json(DATA / "kangxi.json")["radicals"]}
+    words = kind_words()
     out = {}
     for cat, kinds in categories().items():
         ent = raw.get(cat, {})
         rad = by_ref.get(cat)
-        w = ent.get("word", {})
-        out[cat] = {"label": ent.get("label", cat), "title": kinds_title(cat),
+        w = kind_word(cat, ent, words)
+        out[cat] = {"label": ent.get("label", cat), "title": kinds_title(cat, words),
                     **({"word": w} if w else {}),
                     **({"note": ent["kindsNote"]} if ent.get("kindsNote") else {}),
                     **({"radical": {"glyph": rad["glyph"], "kx": rad["num"]}} if rad else {}),
                     "images": refmap.get(cat, []),
                     "kinds": [{"slug": k, "label": raw[k].get("label", k),
-                               **({"word": raw[k]["word"]} if raw[k].get("word") else {}),
+                               **({"word": kind_word(k, raw[k], words)}
+                                  if kind_word(k, raw[k], words) else {}),
                                "images": refmap.get(k, [])} for k in kinds]}
     root = ROOT / "kinds"
     root.mkdir(exist_ok=True)

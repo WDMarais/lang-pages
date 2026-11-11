@@ -3893,6 +3893,24 @@
       "extra": "独立字なし · 小 の上部変形 · 尚・常・当・堂 の上部"
     },
     {
+      "id": "b:⺍@cn",
+      "glyph_id": "g:⺍",
+      "lang": "cn",
+      "name": "⺍",
+      "readings": [],
+      "gloss": "three-dot top component (ツ-shaped)",
+      "extra": "无独立字义 · 点 + 点 + 撇 · 日本新字体的上部 · 见于 巣 単 営"
+    },
+    {
+      "id": "b:⺍@jp",
+      "glyph_id": "g:⺍",
+      "lang": "jp",
+      "name": "⺍",
+      "readings": [],
+      "gloss": "three-dot top component (ツ-shaped)",
+      "extra": "独立字なし · ツ形の三点 · 巣・単・営 の上部（旧字の「巛」「吅」などを略す）"
+    },
+    {
       "id": "b:⺗@cn",
       "glyph_id": "g:⺗",
       "lang": "cn",
@@ -6589,6 +6607,46 @@
       "form": {
         "glyph": "関",
         "animated": false
+      }
+    },
+    {
+      "id": "b:具@cn",
+      "glyph_id": "g:具",
+      "lang": "cn",
+      "name": "具",
+      "readings": [
+        "jù"
+      ],
+      "gloss": "tool; utensil",
+      "extra": "工具、家具、玩具"
+    },
+    {
+      "id": "b:具@jp",
+      "glyph_id": "g:具",
+      "lang": "jp",
+      "name": "具",
+      "readings": [
+        "ぐ"
+      ],
+      "gloss": "tool; ingredient",
+      "extra": "漢字「具」(グ) · 道具(どうぐ)、家具(かぐ)",
+      "yomi": {
+        "on": [
+          "グ"
+        ],
+        "kun": [
+          "そな.える",
+          "つぶさ.に"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "gu"
+        ],
+        "kun": [
+          "sonaeru",
+          "tsubusani"
+        ]
       }
     },
     {
@@ -10187,6 +10245,42 @@
       }
     },
     {
+      "id": "b:圭@cn",
+      "glyph_id": "g:圭",
+      "lang": "cn",
+      "name": "圭",
+      "readings": [
+        "guī"
+      ],
+      "gloss": "jade tablet",
+      "extra": "古代玉器 · 土 + 土 · 作声符：街、挂、佳、鞋"
+    },
+    {
+      "id": "b:圭@jp",
+      "glyph_id": "g:圭",
+      "lang": "jp",
+      "name": "圭",
+      "readings": [
+        "けい"
+      ],
+      "gloss": "jade tablet",
+      "extra": "漢字「圭」(ケイ) · 人名用漢字（圭子 けいこ）",
+      "yomi": {
+        "on": [
+          "ケイ",
+          "ケ"
+        ],
+        "kun": []
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kei",
+          "ke"
+        ],
+        "kun": []
+      }
+    },
+    {
       "id": "b:地@cn",
       "glyph_id": "g:地",
       "lang": "cn",
@@ -12015,6 +12109,91 @@
       }
     },
     {
+      "id": "b:巢@cn",
+      "glyph_id": "g:巢",
+      "lang": "cn",
+      "name": "巢",
+      "readings": [
+        "cháo"
+      ],
+      "gloss": "nest",
+      "extra": "鸟巢、蜂巢 · 巛 + 果（象鸟在木上之巢）"
+    },
+    {
+      "id": "b:巢@jp",
+      "glyph_id": "g:巢",
+      "lang": "jp",
+      "name": "巢",
+      "readings": [
+        "す"
+      ],
+      "gloss": "nest",
+      "extra": "旧字（新字体「巣」）· 部首「巛」",
+      "everyday": {
+        "kind": "C",
+        "form": "巣",
+        "text": "巣 す"
+      },
+      "yomi": {
+        "on": [
+          "ソウ"
+        ],
+        "kun": [
+          "す",
+          "す.くう"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sou"
+        ],
+        "kun": [
+          "su",
+          "sukuu"
+        ]
+      }
+    },
+    {
+      "id": "b:巣@cn",
+      "glyph_id": "g:巣",
+      "lang": "cn",
+      "name": "巣",
+      "readings": [
+        "cháo"
+      ],
+      "gloss": "nest",
+      "extra": "日本新字体 · 简体・繁体作「巢」·「巣」在中文不用"
+    },
+    {
+      "id": "b:巣@jp",
+      "glyph_id": "g:巣",
+      "lang": "jp",
+      "name": "巣",
+      "readings": [
+        "す"
+      ],
+      "gloss": "nest",
+      "extra": "漢字「巣」(す · ソウ) · 巣箱(すばこ)、古巣(ふるす) · 旧字「巢」",
+      "yomi": {
+        "on": [
+          "ソウ"
+        ],
+        "kun": [
+          "す",
+          "す.くう"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sou"
+        ],
+        "kun": [
+          "su",
+          "sukuu"
+        ]
+      }
+    },
+    {
       "id": "b:差@cn",
       "glyph_id": "g:差",
       "lang": "cn",
@@ -13040,6 +13219,54 @@
       "yomiAudioKeys": {
         "on": [],
         "kun": []
+      }
+    },
+    {
+      "id": "b:弁@cn",
+      "glyph_id": "g:弁",
+      "lang": "cn",
+      "name": "弁",
+      "readings": [
+        "biàn"
+      ],
+      "gloss": "ancient cap",
+      "extra": "古代男子戴的帽子（武弁）· 厶 + 廾 · 现代汉语少用；日本作「辨・辯・瓣」的新字体"
+    },
+    {
+      "id": "b:弁@jp",
+      "glyph_id": "g:弁",
+      "lang": "jp",
+      "name": "弁",
+      "readings": [
+        "べん"
+      ],
+      "gloss": "speech; valve; petal",
+      "extra": "漢字「弁」(ベン) · 弁当(べんとう)、弁護士(べんごし) · 辨・辯・瓣の新字体",
+      "yomi": {
+        "on": [
+          "ベン",
+          "ヘン"
+        ],
+        "kun": [
+          "かんむり",
+          "わきま.える",
+          "わ.ける",
+          "はなびら",
+          "あらそ.う"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ben",
+          "hen"
+        ],
+        "kun": [
+          "kanmuri",
+          "wakimaeru",
+          "wakeru",
+          "hanabira",
+          "arasou"
+        ]
       }
     },
     {
@@ -16948,6 +17175,46 @@
       }
     },
     {
+      "id": "b:柴@cn",
+      "glyph_id": "g:柴",
+      "lang": "cn",
+      "name": "柴",
+      "readings": [
+        "chái"
+      ],
+      "gloss": "firewood",
+      "extra": "火柴、柴火 · 此 + 木（此表声）"
+    },
+    {
+      "id": "b:柴@jp",
+      "glyph_id": "g:柴",
+      "lang": "jp",
+      "name": "柴",
+      "readings": [
+        "しば"
+      ],
+      "gloss": "brushwood",
+      "extra": "漢字「柴」(しば · サイ) · 柴犬(しばいぬ)",
+      "yomi": {
+        "on": [
+          "サイ",
+          "シ"
+        ],
+        "kun": [
+          "しば"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sai",
+          "shi"
+        ],
+        "kun": [
+          "shiba"
+        ]
+      }
+    },
+    {
       "id": "b:样@cn",
       "glyph_id": "g:样",
       "lang": "cn",
@@ -20344,6 +20611,46 @@
       }
     },
     {
+      "id": "b:盒@cn",
+      "glyph_id": "g:盒",
+      "lang": "cn",
+      "name": "盒",
+      "readings": [
+        "hé"
+      ],
+      "gloss": "small lidded box",
+      "extra": "盒子、饭盒、礼盒 · 合 + 皿（合表声，亦表盖合）"
+    },
+    {
+      "id": "b:盒@jp",
+      "glyph_id": "g:盒",
+      "lang": "jp",
+      "name": "盒",
+      "readings": [
+        "ごう"
+      ],
+      "gloss": "lidded container (rare)",
+      "extra": "漢字「盒」(ゴウ) · 表外字、日本語ではまれ · ふつうは箱(はこ)",
+      "yomi": {
+        "on": [
+          "コウ"
+        ],
+        "kun": [
+          "さら",
+          "ふたもの"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "kou"
+        ],
+        "kun": [
+          "sara",
+          "futamono"
+        ]
+      }
+    },
+    {
       "id": "b:目@cn",
       "glyph_id": "g:目",
       "lang": "cn",
@@ -21573,6 +21880,44 @@
       }
     },
     {
+      "id": "b:箱@cn",
+      "glyph_id": "g:箱",
+      "lang": "cn",
+      "name": "箱",
+      "readings": [
+        "xiāng"
+      ],
+      "gloss": "box; chest; case",
+      "extra": "箱子、冰箱、行李箱 · ⺮ + 相（相表声）"
+    },
+    {
+      "id": "b:箱@jp",
+      "glyph_id": "g:箱",
+      "lang": "jp",
+      "name": "箱",
+      "readings": [
+        "はこ"
+      ],
+      "gloss": "box",
+      "extra": "漢字「箱」(はこ · ソウ) · 本箱(ほんばこ)、ゴミ箱(ごみばこ)、弁当箱(べんとうばこ)",
+      "yomi": {
+        "on": [
+          "ソウ"
+        ],
+        "kun": [
+          "はこ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "sou"
+        ],
+        "kun": [
+          "hako"
+        ]
+      }
+    },
+    {
       "id": "b:米@cn",
       "glyph_id": "g:米",
       "lang": "cn",
@@ -21766,6 +22111,48 @@
       "form": {
         "glyph": "紅",
         "animated": false
+      }
+    },
+    {
+      "id": "b:纸@cn",
+      "glyph_id": "g:纸",
+      "lang": "cn",
+      "name": "纸",
+      "readings": [
+        "zhǐ"
+      ],
+      "gloss": "paper",
+      "extra": "纸张、报纸、纸箱 · 纟 + 氏（氏表声）"
+    },
+    {
+      "id": "b:纸@jp",
+      "glyph_id": "g:纸",
+      "lang": "jp",
+      "name": "紙",
+      "readings": [
+        "かみ"
+      ],
+      "gloss": "paper",
+      "extra": "漢字「紙」(かみ · シ) · 手紙(てがみ)、紙袋(かみぶくろ) · 中文簡体作「纸」",
+      "yomi": {
+        "on": [
+          "シ"
+        ],
+        "kun": [
+          "かみ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "shi"
+        ],
+        "kun": [
+          "kami"
+        ]
+      },
+      "form": {
+        "glyph": "紙",
+        "animated": true
       }
     },
     {
@@ -28121,6 +28508,86 @@
       }
     },
     {
+      "id": "b:靴@cn",
+      "glyph_id": "g:靴",
+      "lang": "cn",
+      "name": "靴",
+      "readings": [
+        "xuē"
+      ],
+      "gloss": "boot",
+      "extra": "靴子、雨靴 · 革 + 化（化表声）"
+    },
+    {
+      "id": "b:靴@jp",
+      "glyph_id": "g:靴",
+      "lang": "jp",
+      "name": "靴",
+      "readings": [
+        "くつ"
+      ],
+      "gloss": "shoe",
+      "extra": "漢字「靴」(くつ · カ) · 靴下(くつした)、靴屋(くつや)",
+      "yomi": {
+        "on": [
+          "カ"
+        ],
+        "kun": [
+          "くつ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ka"
+        ],
+        "kun": [
+          "kutsu"
+        ]
+      }
+    },
+    {
+      "id": "b:鞋@cn",
+      "glyph_id": "g:鞋",
+      "lang": "cn",
+      "name": "鞋",
+      "readings": [
+        "xié"
+      ],
+      "gloss": "shoe",
+      "extra": "鞋子、皮鞋、鞋盒 · 革 + 圭（圭表声）"
+    },
+    {
+      "id": "b:鞋@jp",
+      "glyph_id": "g:鞋",
+      "lang": "jp",
+      "name": "鞋",
+      "readings": [
+        "わらじ"
+      ],
+      "gloss": "straw sandal (rare)",
+      "extra": "漢字「鞋」(アイ · カイ · わらじ) · 表外字、日本語ではまれ · 靴は「靴」(くつ)",
+      "yomi": {
+        "on": [
+          "アイ",
+          "カイ"
+        ],
+        "kun": [
+          "わらじ",
+          "くつ"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "ai",
+          "kai"
+        ],
+        "kun": [
+          "waraji",
+          "kutsu"
+        ]
+      }
+    },
+    {
       "id": "b:韋@cn",
       "glyph_id": "g:韋",
       "lang": "cn",
@@ -28762,6 +29229,50 @@
       "form": {
         "glyph": "飯",
         "animated": false
+      }
+    },
+    {
+      "id": "b:饰@cn",
+      "glyph_id": "g:饰",
+      "lang": "cn",
+      "name": "饰",
+      "readings": [
+        "shì"
+      ],
+      "gloss": "ornament; decorate",
+      "extra": "首饰、装饰、服饰 · 饣 + 𠂉 + 巾（食表声）"
+    },
+    {
+      "id": "b:饰@jp",
+      "glyph_id": "g:饰",
+      "lang": "jp",
+      "name": "飾",
+      "readings": [
+        "かざる"
+      ],
+      "gloss": "decorate; ornament",
+      "extra": "漢字「飾」(かざ-る · ショク) · 飾り(かざり)、装飾(そうしょく) · 中文簡体作「饰」",
+      "yomi": {
+        "on": [
+          "ショク"
+        ],
+        "kun": [
+          "かざ.る",
+          "かざ.り"
+        ]
+      },
+      "yomiAudioKeys": {
+        "on": [
+          "shoku"
+        ],
+        "kun": [
+          "kazaru",
+          "kazari"
+        ]
+      },
+      "form": {
+        "glyph": "飾",
+        "animated": true
       }
     },
     {
