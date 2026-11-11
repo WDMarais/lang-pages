@@ -1,0 +1,27 @@
+/* Kinds page (/kinds/<slug>/, kinds/kinds.js), on top of shared/radical-page.css: the
+   category's own picture, its title and note, then a picture + word per kind. */
+.kd-hero { gap: 10px; }
+.kd-lead { width: min(420px, 100%); border-radius: 8px; cursor: zoom-in; }
+.kd-title { margin: 6px 0 0; font-family: 'LXGW WenKai', serif; font-size: 34px; font-weight: 400; color: var(--navy); }
+.kd-note { margin: 4px 0 0; max-width: 640px; text-align: center; font-family: 'LXGW WenKai', serif;
+  font-size: 18px; line-height: 1.6; color: var(--ink); }
+.kd-rad { font-family: 'LXGW WenKai', serif; font-size: 18px; }
+
+/* a group per head character (箱 / 盒), headed by the character itself */
+.kd-group-h { margin: 0 0 10px; }
+.kd-group-h .kd-head { font-family: 'LXGW WenKai', serif; font-size: 40px; font-weight: 400; line-height: 1; }
+.kd-head { font-weight: 400; }
+.kd-h0 { color: var(--navy); }
+.kd-h1 { color: var(--red); }
+.kd-h2 { color: var(--green); }
+
+.kd-cell figcaption { display: flex; flex-direction: column; align-items: center; gap: 2px; padding-top: 6px; text-align: center; }
+.kd-w { font-family: 'LXGW WenKai', serif; font-size: 24px; color: var(--ink); }
+.kd-r { font-size: 15px; color: var(--muted); }
+.kd-en { font-size: 17px; color: var(--ink); }
+.kd-both { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 6px; }
+.kd-both .kd-w, .kd-both .kd-r { white-space: nowrap; }
+.kd-both .kd-w { font-size: 19px; }
+.kd-both .kd-r { font-size: 13px; }
+.kd-none { color: var(--muted); }
+.kd-empty { display: flex; align-items: center; justify-content: center; color: var(--muted); cursor: default; }

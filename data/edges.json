@@ -23352,6 +23352,56 @@
       "source": "authored"
     },
     {
+      "from": "r:cardboard-box",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:crate",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:gift-box",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:jewellery-box",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:lunch-box",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:matchbox",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:nest-box",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:shoebox",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:suitcase",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
+      "from": "r:toolbox",
+      "to": "r:box",
+      "kind": "isa"
+    },
+    {
       "from": "c:samr-in-beijing",
       "to": "r:samr",
       "kind": "about"
@@ -23482,47 +23532,47 @@
       "kind": "about"
     },
     {
-      "from": "s:box-01-cn",
+      "from": "s:nest-box-01-cn",
       "to": "g:小",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-cn",
+      "from": "s:nest-box-01-cn",
       "to": "g:鳥",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-cn",
+      "from": "s:nest-box-01-cn",
       "to": "g:飞",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-cn",
+      "from": "s:nest-box-01-cn",
       "to": "g:进",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-cn",
+      "from": "s:nest-box-01-cn",
       "to": "g:木",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-cn",
+      "from": "s:nest-box-01-cn",
       "to": "g:头",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-jp",
+      "from": "s:nest-box-01-jp",
       "to": "w:入る@jp",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-jp",
+      "from": "s:nest-box-01-jp",
       "to": "g:小",
       "kind": "uses"
     },
     {
-      "from": "s:box-01-jp",
+      "from": "s:nest-box-01-jp",
       "to": "g:鳥",
       "kind": "uses"
     },
@@ -24292,17 +24342,17 @@
       "kind": "uses"
     },
     {
-      "from": "s:open-box-01-cn",
+      "from": "s:cardboard-box-01-cn",
       "to": "w:打开@cn",
       "kind": "uses"
     },
     {
-      "from": "s:open-box-01-jp",
+      "from": "s:cardboard-box-01-jp",
       "to": "g:开",
       "kind": "uses"
     },
     {
-      "from": "s:open-box-01-jp",
+      "from": "s:cardboard-box-01-jp",
       "to": "g:段",
       "kind": "uses"
     },

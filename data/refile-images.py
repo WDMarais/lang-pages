@@ -28,9 +28,14 @@ def stem(f):
 
 
 def renumber(slug, images):
-    """[(old file, entry)] with each entry's file set to slug-NN.ext, in order."""
-    out = []
-    for i, im in enumerate(images, 1):
+    """[(old file, entry)] with each entry's file set to slug-NN.ext, in order. A drawn
+    clip (data/clips.py: <slug>-clip.svg) keeps its name: clips.py owns it."""
+    out, i = [], 0
+    for im in images:
+        if im["file"].endswith("-clip.svg"):
+            out.append((im["file"], im))
+            continue
+        i += 1
         ext = im["file"].rsplit(".", 1)[1]
         out.append((im["file"], {**im, "file": f"{slug}-{i:02d}.{ext}"}))
     return out

@@ -526,6 +526,31 @@ def build():
                                    "license": im.get("license", ""), "source": im.get("source", "")}
                                   for im in imgs if im.get("file")]
 
+    # Kinds (docs/category-referents.md): a referent with `isa` is a kind of another
+    # (a cardboard box `isa` box), so the parent is a category, and /kinds/<parent>/
+    # shows its kinds. A kind may have no glyph or word denoting it yet, so its node is
+    # minted here from referents.json, with its images and its plain-text `word` per
+    # language (until the words are ingested). Not in `to_card`.
+    for slug, entry in (read_json(refpath) if refpath.exists() else {}).items():
+        if not entry.get("isa"):
+            continue
+        rid = f"r:{slug}"
+        if rid not in nodes:
+            nodes[rid] = {"id": rid, "kind": "referent", "label": entry.get("label", slug)}
+            if entry.get("images"):
+                nodes[rid]["images"] = [{"file": im["file"], "credit": im.get("credit", ""),
+                                         "license": im.get("license", ""),
+                                         "source": im.get("source", "")}
+                                        for im in entry["images"] if im.get("file")]
+        if entry.get("word"):
+            nodes[rid]["word"] = entry["word"]
+        for parent in entry["isa"]:
+            pid = f"r:{parent}"
+            if pid not in nodes:
+                nodes[pid] = {"id": pid, "kind": "referent",
+                              "label": read_json(refpath).get(parent, {}).get("label", parent)}
+            edges.append({"from": rid, "to": pid, "kind": "isa"})
+
     # Claims (data/claims.json, docs/claims.md): a short sourced sentence about one or
     # more referents. Each becomes a `claim` node with an `about` edge to every referent
     # it names. A real-world entity (an org, a law, a hotline) may have no word denoting

@@ -6,6 +6,8 @@
         characters/characters.json on_characters
         kangxi/kangxi.json         on_kangxi ⋈ data/kangxi.json (the 214 spine)
         kangxi/radical.html        the one-radical page template (/kangxi/9/, /kangxi/人/)
+        kinds/kinds.json           each category referent's kinds (r:box ← its `isa` kinds)
+        kinds/<slug>/index.html    one page per category (/kinds/box/), all the same shell
         addons/<name>/web/deck.json  each add-on's tagged glyphs + words, by level
 
 The card files are GENERATED (kept committed so deploy stays build-free). Which
@@ -193,6 +195,7 @@ def build_kangxi_page(syms):
     refmap = load_referents()
     alias = sentences_io.forms(syms)
 
+    cats = categories()
     by_strokes = defaultdict(list)
     real = 0
     for e in ref:
@@ -204,6 +207,8 @@ def build_kangxi_page(syms):
             stamp_audio(c)                    # CN + JP audio → /audio/{cn,jp}/ banks
             attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"), e.get("also"))
             mark_radical(c, containers(syms, {e["glyph"], *e.get("variants", [])}, alias))
+            if e["referent"] in cats:         # its original sense has kinds: link /kinds/<slug>/
+                c["kinds"] = {"slug": e["referent"], "title": kinds_title(e["referent"])}
             real += 1
         else:
             c = {"stub": True, "glyph": e["glyph"], "kx": e["num"],
@@ -266,6 +271,82 @@ def build_radical_template():
     print(f"{'kangxi/radical.html':24}   1 template for the 214 radical routes")
 
 
+def categories():
+    """{category slug: [kind slugs]} from data/referents.json `isa` (a kind names the
+    referent it is a kind of: cardboard-box isa box), kinds in file order."""
+    path = DATA / "referents.json"
+    out = defaultdict(list)
+    for slug, ent in (read_json(path) if path.exists() else {}).items():
+        for parent in ent.get("isa") or []:
+            out[parent].append(slug)
+    return dict(out)
+
+
+def kinds_title(cat):
+    """A category page's title per language, from the category's plain-text `word`:
+    各种箱子 / いろいろな箱 / kinds of box."""
+    ent = read_json(DATA / "referents.json").get(cat, {})
+    w, label = ent.get("word", {}), ent.get("label", cat)
+    return {"cn": f"各种{w['cn']['text']}" if "cn" in w else label,
+            "jp": f"いろいろな{w['jp']['text']}" if "jp" in w else label,
+            "en": f"kinds of {label}"}
+
+
+KINDS_SHELL = """<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>各种</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/shared/radical-page.css">
+<link rel="stylesheet" href="/kinds/kinds.css">
+</head>
+<body class="bg-cream">
+<main class="kx-wrap"><div id="kx"></div></main>
+<div id="lb"><img alt=""><div class="lb-cap"></div></div>
+<script src="/shared/base.js"></script>
+<script src="/kinds/kinds.js"></script>
+</body>
+</html>
+"""
+
+
+def build_kinds_page():
+    """/kinds/<slug>/: a category referent (one that other referents are `isa` kinds of)
+    and its kinds, each with its images and plain-text word per language. The Kangxi
+    radicals whose original sense is the category link here (and it back to them).
+    One shell per category (no server rewrite needed) plus /kinds/ listing them all."""
+    path = DATA / "referents.json"
+    raw = read_json(path) if path.exists() else {}
+    refmap = load_referents()
+    by_ref = {e["referent"]: e for e in read_json(DATA / "kangxi.json")["radicals"]}
+    out = {}
+    for cat, kinds in categories().items():
+        ent = raw.get(cat, {})
+        rad = by_ref.get(cat)
+        w = ent.get("word", {})
+        out[cat] = {"label": ent.get("label", cat), "title": kinds_title(cat),
+                    **({"word": w} if w else {}),
+                    **({"note": ent["kindsNote"]} if ent.get("kindsNote") else {}),
+                    **({"radical": {"glyph": rad["glyph"], "kx": rad["num"]}} if rad else {}),
+                    "images": refmap.get(cat, []),
+                    "kinds": [{"slug": k, "label": raw[k].get("label", k),
+                               **({"word": raw[k]["word"]} if raw[k].get("word") else {}),
+                               "images": refmap.get(k, [])} for k in kinds]}
+    root = ROOT / "kinds"
+    root.mkdir(exist_ok=True)
+    (root / "kinds.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n")
+    (root / "index.html").write_text(KINDS_SHELL, encoding="utf-8")
+    for cat in out:
+        (root / cat).mkdir(exist_ok=True)
+        (root / cat / "index.html").write_text(KINDS_SHELL, encoding="utf-8")
+    n = sum(len(c["kinds"]) for c in out.values())
+    print(f"{'kinds.json':24} {len(out):3} categories, {n} kinds")
+
+
 def build_addon_decks(syms):
     """One level-grouped deck per add-on that declares a DECK path (served only behind
     the private login — scripts/nginx.conf): every symbol the add-on tags, under the
@@ -319,6 +400,7 @@ def main():
 
     build_kangxi_page(syms)
     build_radical_template()
+    build_kinds_page()
     build_addon_decks(syms)
 
     char_only = [g for g, sym in syms.items()
