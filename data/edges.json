@@ -720,6 +720,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:⺍",
+      "to": "r:three-dot-top-component",
+      "kind": "denotes"
+    },
+    {
       "from": "g:⺗",
       "to": "r:heart",
       "kind": "denotes"
@@ -1113,6 +1118,11 @@
     {
       "from": "g:关",
       "to": "r:shut",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:具",
+      "to": "r:tool",
       "kind": "denotes"
     },
     {
@@ -1692,6 +1702,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:圭",
+      "to": "r:jade-tablet",
+      "kind": "denotes"
+    },
+    {
       "from": "g:地",
       "to": "r:land",
       "kind": "denotes"
@@ -1967,6 +1982,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:巢",
+      "to": "r:nest",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:巣",
+      "to": "r:nest",
+      "kind": "denotes"
+    },
+    {
       "from": "g:差",
       "to": "r:lack",
       "kind": "denotes"
@@ -2159,6 +2184,11 @@
     {
       "from": "g:开",
       "to": "r:open",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:弁",
+      "to": "r:ancient-cap",
       "kind": "denotes"
     },
     {
@@ -2794,6 +2824,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:柴",
+      "to": "r:firewood",
+      "kind": "denotes"
+    },
+    {
       "from": "g:样",
       "to": "r:appearance",
       "kind": "denotes"
@@ -3401,6 +3436,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:盒",
+      "to": "r:small-lidded-box",
+      "kind": "denotes"
+    },
+    {
       "from": "g:目",
       "to": "r:eye",
       "kind": "denotes"
@@ -3621,6 +3661,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:箱",
+      "to": "r:box",
+      "kind": "denotes"
+    },
+    {
       "from": "g:米",
       "to": "r:rice",
       "kind": "denotes"
@@ -3658,6 +3703,11 @@
     {
       "from": "g:红",
       "to": "r:red",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:纸",
+      "to": "r:paper",
       "kind": "denotes"
     },
     {
@@ -4896,6 +4946,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:靴",
+      "to": "r:boot",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:鞋",
+      "to": "r:shoe",
+      "kind": "denotes"
+    },
+    {
       "from": "g:韋",
       "to": "r:tanned-leather",
       "kind": "denotes"
@@ -5014,6 +5074,11 @@
     {
       "from": "g:饭",
       "to": "r:cooked-rice",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:饰",
+      "to": "r:ornament",
       "kind": "denotes"
     },
     {
@@ -6800,6 +6865,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:目",
+      "to": "g:具",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "g:具",
+      "kind": "composes"
+    },
+    {
+      "from": "g:八",
+      "to": "g:具",
+      "kind": "composes"
+    },
+    {
       "from": "g:人",
       "to": "g:内",
       "kind": "composes"
@@ -7616,6 +7696,11 @@
     },
     {
       "from": "g:土",
+      "to": "g:圭",
+      "kind": "composes"
+    },
+    {
+      "from": "g:土",
       "to": "g:场",
       "kind": "composes"
     },
@@ -8008,6 +8093,26 @@
       "kind": "composes"
     },
     {
+      "from": "g:巛",
+      "to": "g:巢",
+      "kind": "composes"
+    },
+    {
+      "from": "g:果",
+      "to": "g:巢",
+      "kind": "composes"
+    },
+    {
+      "from": "g:⺍",
+      "to": "g:巣",
+      "kind": "composes"
+    },
+    {
+      "from": "g:果",
+      "to": "g:巣",
+      "kind": "composes"
+    },
+    {
       "from": "g:羊",
       "to": "g:差",
       "kind": "composes"
@@ -8200,6 +8305,11 @@
     {
       "from": "g:一",
       "to": "g:开",
+      "kind": "composes"
+    },
+    {
+      "from": "g:厶",
+      "to": "g:弁",
       "kind": "composes"
     },
     {
@@ -9052,6 +9162,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:此",
+      "to": "g:柴",
+      "kind": "composes"
+    },
+    {
+      "from": "g:木",
+      "to": "g:柴",
+      "kind": "composes"
+    },
+    {
       "from": "g:木",
       "to": "g:样",
       "kind": "composes"
@@ -9880,6 +10000,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:合",
+      "to": "g:盒",
+      "kind": "composes"
+    },
+    {
+      "from": "g:皿",
+      "to": "g:盒",
+      "kind": "composes"
+    },
+    {
       "from": "g:口",
       "to": "g:目",
       "kind": "composes"
@@ -10121,6 +10251,17 @@
       "as": "⺮"
     },
     {
+      "from": "g:竹",
+      "to": "g:箱",
+      "kind": "composes",
+      "as": "⺮"
+    },
+    {
+      "from": "g:相",
+      "to": "g:箱",
+      "kind": "composes"
+    },
+    {
       "from": "g:丷",
       "to": "g:米",
       "kind": "composes"
@@ -10153,6 +10294,17 @@
     {
       "from": "g:工",
       "to": "g:红",
+      "kind": "composes"
+    },
+    {
+      "from": "g:糸",
+      "to": "g:纸",
+      "kind": "composes",
+      "as": "纟"
+    },
+    {
+      "from": "g:氏",
+      "to": "g:纸",
       "kind": "composes"
     },
     {
@@ -11600,6 +11752,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:化",
+      "to": "g:靴",
+      "kind": "composes"
+    },
+    {
+      "from": "g:圭",
+      "to": "g:鞋",
+      "kind": "composes"
+    },
+    {
       "from": "g:⺈",
       "to": "g:韋",
       "kind": "composes"
@@ -11750,6 +11912,22 @@
     {
       "from": "g:反",
       "to": "g:饭",
+      "kind": "composes"
+    },
+    {
+      "from": "g:食",
+      "to": "g:饰",
+      "kind": "composes",
+      "as": "饣"
+    },
+    {
+      "from": "g:𠂉",
+      "to": "g:饰",
+      "kind": "composes"
+    },
+    {
+      "from": "g:巾",
+      "to": "g:饰",
       "kind": "composes"
     },
     {
@@ -23030,6 +23208,356 @@
       "kind": "denotes"
     },
     {
+      "from": "g:箱",
+      "to": "w:箱子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:箱子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:箱子@cn",
+      "to": "r:box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:盒",
+      "to": "w:盒子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:盒子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:盒子@cn",
+      "to": "r:small-lidded-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:纸",
+      "to": "w:纸箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:纸箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:纸箱@cn",
+      "to": "r:cardboard-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:木",
+      "to": "w:木箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:木箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:木箱@cn",
+      "to": "r:crate",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:鳥",
+      "to": "w:鸟箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:鸟箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鸟箱@cn",
+      "to": "r:nest-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:行",
+      "to": "w:行李箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:李",
+      "to": "w:行李箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:行李箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:行李箱@cn",
+      "to": "r:suitcase",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:工",
+      "to": "w:工具箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:具",
+      "to": "w:工具箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:工具箱@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:工具箱@cn",
+      "to": "r:toolbox",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:礼",
+      "to": "w:礼盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:盒",
+      "to": "w:礼盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:礼盒@cn",
+      "to": "r:gift-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:首",
+      "to": "w:首饰盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:饰",
+      "to": "w:首饰盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:盒",
+      "to": "w:首饰盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:首饰盒@cn",
+      "to": "r:jewellery-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:饭",
+      "to": "w:饭盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:盒",
+      "to": "w:饭盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:饭盒@cn",
+      "to": "r:lunch-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:火",
+      "to": "w:火柴盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:柴",
+      "to": "w:火柴盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:盒",
+      "to": "w:火柴盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:火柴盒@cn",
+      "to": "r:matchbox",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:鞋",
+      "to": "w:鞋盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:盒",
+      "to": "w:鞋盒@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鞋盒@cn",
+      "to": "r:shoebox",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:箱@jp",
+      "to": "r:box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:段",
+      "to": "w:段ボール箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:段ボール箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:段ボール箱@jp",
+      "to": "r:cardboard-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:木",
+      "to": "w:木箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:木箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:木箱@jp",
+      "to": "r:crate",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:ギフトボックス@jp",
+      "to": "r:gift-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:宝",
+      "to": "w:宝石箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:石",
+      "to": "w:宝石箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:宝石箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:宝石箱@jp",
+      "to": "r:jewellery-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:弁",
+      "to": "w:弁当箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:当",
+      "to": "w:弁当箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:弁当箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:弁当箱@jp",
+      "to": "r:lunch-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:マッチ箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:マッチ箱@jp",
+      "to": "r:matchbox",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:巣",
+      "to": "w:巣箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:巣箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:巣箱@jp",
+      "to": "r:nest-box",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:靴",
+      "to": "w:靴の箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:靴の箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:靴の箱@jp",
+      "to": "r:shoebox",
+      "kind": "denotes"
+    },
+    {
+      "from": "w:スーツケース@jp",
+      "to": "r:suitcase",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:道",
+      "to": "w:道具箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:具",
+      "to": "w:道具箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "g:箱",
+      "to": "w:道具箱@jp",
+      "kind": "composes"
+    },
+    {
+      "from": "w:道具箱@jp",
+      "to": "r:toolbox",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -23559,6 +24087,16 @@
     {
       "from": "s:nest-box-01-cn",
       "to": "g:头",
+      "kind": "uses"
+    },
+    {
+      "from": "s:nest-box-01-cn",
+      "to": "w:鸟箱@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:nest-box-01-jp",
+      "to": "w:巣箱@jp",
       "kind": "uses"
     },
     {
@@ -24347,6 +24885,11 @@
       "kind": "uses"
     },
     {
+      "from": "s:cardboard-box-01-cn",
+      "to": "w:纸箱@cn",
+      "kind": "uses"
+    },
+    {
       "from": "s:cardboard-box-01-jp",
       "to": "g:开",
       "kind": "uses"
@@ -24354,6 +24897,11 @@
     {
       "from": "s:cardboard-box-01-jp",
       "to": "g:段",
+      "kind": "uses"
+    },
+    {
+      "from": "s:cardboard-box-01-jp",
+      "to": "w:箱@jp",
       "kind": "uses"
     },
     {

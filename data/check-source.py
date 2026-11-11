@@ -594,7 +594,8 @@ def check_claims(rep):
 def check_kinds(rep):
     """data/referents.json `isa` (docs/category-referents.md): a kind names the
     referent(s) it is a kind of. Each parent must exist, never the kind itself, and
-    the chain must not loop. A kind's plain-text `word` is {cn|jp: {text, reading?}}.
+    the chain must not loop. A kind's words come from words.json `denotes`; a
+    plain-text `word` {cn|jp: {text, reading?}} stands in until one is ingested.
     A category's `kindsNote` is {cn, jp, en}."""
     rpath = DATA / "referents.json"
     refs = json.loads(rpath.read_text(encoding="utf-8")) if rpath.exists() else {}
@@ -616,6 +617,16 @@ def check_kinds(rep):
         note = r.get("kindsNote")
         if note is not None and not (isinstance(note, dict) and all(_str(note.get(k)) for k in ("cn", "jp", "en"))):
             rep.err(where, "kindsNote needs cn, jp and en")
+    # Every kind and category shows a word per language on /kinds/: a word in
+    # words.json that denotes it, else its plain-text `word` (until that word is ingested).
+    wpath = DATA / "words.json"
+    denoted = {(w.get("denotes"), w.get("audience"))
+               for w in (json.loads(wpath.read_text(encoding="utf-8")).get("words", []) if wpath.exists() else [])}
+    shown = {p for r in refs.values() for p in r.get("isa") or []} | {s for s, r in refs.items() if r.get("isa")}
+    for slug in sorted(shown & set(refs)):
+        for lang in ("cn", "jp"):
+            if (slug, lang) not in denoted and lang not in (refs[slug].get("word") or {}):
+                rep.warn(f"referents.json {slug}", f"kind has no {lang} word (no word denotes it, no plain-text `word`)")
     for slug in refs:   # no loops up the isa chain
         seen, todo = set(), [slug]
         while todo:
