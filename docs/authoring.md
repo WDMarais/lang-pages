@@ -23,13 +23,14 @@ the projection.
 ```
                                      ┌─▶ build-graph.py ─▶ data/{nodes,bindings,edges}.json   (+ round-trip proof)
  data/symbols/*.json  ──────────────┤
-   (+ _spine.json order)            └─▶ build-pages.py ─▶ strokes/  characters/  kangxi/  *.json
+   (+ _spine.json order)            └─▶ build-pages.py ─▶ strokes/  characters/  kangxi/  kinds/  *.json
                                                             │
  side-inputs (hand-curated):                                └─ pages render these + shared/*.js
    data/words.json              (word tier: 七つ ← 七)
    data/composition-roles.json  (edge roles: 打 ← 丁 phonetic)   ─▶ consumed by build-graph
    data/kangxi.json             (214-radical reference spine)    ─▶ consumed by build-pages
-   data/referents.json          (referent → images)              ─▶ consumed by build-pages
+   data/referents.json          (referent → images; `isa` kinds) ─▶ consumed by build-graph + build-pages
+                                 (a kind: `isa: ["box"]` + plain-text `word` → /kinds/box/)
 
  fetched (do NOT hand-edit):
    shared/referents/*           ◀─ fetch-referent.py, referents-from-qc.py   (not in git: deploy.sh rsyncs)

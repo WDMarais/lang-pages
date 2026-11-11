@@ -591,6 +591,45 @@ def check_claims(rep):
             rep.err(where, f"source.grade must be one of {list(CLAIM_GRADES)}")
 
 
+def check_kinds(rep):
+    """data/referents.json `isa` (docs/category-referents.md): a kind names the
+    referent(s) it is a kind of. Each parent must exist, never the kind itself, and
+    the chain must not loop. A kind's plain-text `word` is {cn|jp: {text, reading?}}.
+    A category's `kindsNote` is {cn, jp, en}."""
+    rpath = DATA / "referents.json"
+    refs = json.loads(rpath.read_text(encoding="utf-8")) if rpath.exists() else {}
+    for slug, r in refs.items():
+        where = f"referents.json {slug}"
+        isa = r.get("isa")
+        if isa is not None:
+            if not isinstance(isa, list) or not isa or not all(_str(p) for p in isa):
+                rep.err(where, "isa must be a non-empty list of referent slugs")
+                continue
+            for p in isa:
+                if p == slug:
+                    rep.err(where, "isa names itself")
+                elif p not in refs:
+                    rep.err(where, f"isa {p!r} is not in referents.json")
+        for lang, w in (r.get("word") or {}).items():
+            if lang not in ("cn", "jp") or not isinstance(w, dict) or not _str(w.get("text")):
+                rep.err(where, f"word.{lang} must be {{text, reading?}} under cn or jp")
+        note = r.get("kindsNote")
+        if note is not None and not (isinstance(note, dict) and all(_str(note.get(k)) for k in ("cn", "jp", "en"))):
+            rep.err(where, "kindsNote needs cn, jp and en")
+    for slug in refs:   # no loops up the isa chain
+        seen, todo = set(), [slug]
+        while todo:
+            cur = todo.pop()
+            for p in refs.get(cur, {}).get("isa") or []:
+                if p == slug:
+                    rep.err(f"referents.json {slug}", "isa loops back to itself")
+                    todo = []
+                    break
+                if p not in seen:
+                    seen.add(p)
+                    todo.append(p)
+
+
 def check_kanjidic(rep, syms):
     """data/kanjidic.json (fetch-kanjidic.py) must cover every character: a char
     with no entry was added since the last fetch, so /jp/ shows it without 音/訓.
@@ -788,6 +827,7 @@ def main():
     check_kangxi(rep, syms)
     check_sourcing_status(rep)
     check_claims(rep)
+    check_kinds(rep)
     check_sentences(rep)
     check_kanjidic(rep, syms)
 

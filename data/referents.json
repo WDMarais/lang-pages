@@ -1009,18 +1009,23 @@
         },
         "lead": true,
         "bg": "#D7E0E6"
-      },
-      {
-        "file": "box-01.webp",
-        "credit": "Villy Fink Isaksen",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Mejsene_fodres-4.jpg",
-        "sentence": {
-          "cn": "box-01-cn",
-          "jp": "box-01-jp"
-        }
       }
-    ]
+    ],
+    "kindsNote": {
+      "cn": "大的、用来装东西搬运的多叫“箱”（纸箱、行李箱），小的、带盖子的多叫“盒”（饭盒、火柴盒）。",
+      "jp": "日本語ではたいてい「箱」（はこ）：段ボール箱、弁当箱、マッチ箱。中国語は大きい「箱」と小さい「盒」を分ける。",
+      "en": "Chinese splits boxes by size: 箱 for big ones you pack and carry things in (纸箱, 行李箱), 盒 for small ones with a lid (饭盒, 火柴盒). Japanese calls nearly all of them 箱 (はこ)."
+    },
+    "word": {
+      "cn": {
+        "text": "箱子",
+        "reading": "xiāngzi"
+      },
+      "jp": {
+        "text": "箱",
+        "reading": "はこ"
+      }
+    }
   },
   "branch": {
     "label": "branch",
@@ -1179,6 +1184,34 @@
         "source": "https://commons.wikimedia.org/wiki/File:Heritage_canopy_over_platforms_2_and_3_at_Hawthorn_Station.jpg"
       }
     ]
+  },
+  "cardboard-box": {
+    "label": "cardboard box",
+    "images": [
+      {
+        "file": "cardboard-box-01.webp",
+        "credit": "Meathead Movers",
+        "license": "CC BY-SA 2.0",
+        "source": "https://www.flickr.com/photos/meatheadmovers/5346219239/",
+        "sentence": {
+          "cn": "cardboard-box-01-cn",
+          "jp": "cardboard-box-01-jp"
+        }
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "纸箱",
+        "reading": "zhǐxiāng"
+      },
+      "jp": {
+        "text": "段ボール箱",
+        "reading": "だんボールばこ"
+      }
+    }
   },
   "cart": {
     "label": "cart",
@@ -2143,6 +2176,30 @@
         "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_Bos_taurus_indicus_calf_taken_in_Chugawan_village,_Moga_tehsil,_Moga_district,_Punjab,_India,_April_2023.jpg"
       }
     ]
+  },
+  "crate": {
+    "label": "wooden crate",
+    "images": [
+      {
+        "file": "crate-01.webp",
+        "credit": "Cnordike43",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Wood_crate_sample_picture.jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "木箱",
+        "reading": "mùxiāng"
+      },
+      "jp": {
+        "text": "木箱",
+        "reading": "きばこ"
+      }
+    }
   },
   "deer": {
     "label": "deer",
@@ -4758,6 +4815,29 @@
       }
     ]
   },
+  "gift-box": {
+    "label": "gift box",
+    "images": [
+      {
+        "file": "gift-box-01.webp",
+        "credit": "Praveen from Bangalore, India",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gift_(4344132308).jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "礼盒",
+        "reading": "lǐhé"
+      },
+      "jp": {
+        "text": "ギフトボックス"
+      }
+    }
+  },
   "go": {
     "label": "go",
     "images": [
@@ -5587,6 +5667,30 @@
       }
     ]
   },
+  "jewellery-box": {
+    "label": "jewellery box",
+    "images": [
+      {
+        "file": "jewellery-box-01.webp",
+        "credit": "Neoclassicism Enthusiast",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jewelry_box,_enamelled_metal,_European_workshop,_19th_century.jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "首饰盒",
+        "reading": "shǒushìhé"
+      },
+      "jp": {
+        "text": "宝石箱",
+        "reading": "ほうせきばこ"
+      }
+    }
+  },
   "jin-weight": {
     "label": "jin-weight",
     "images": [
@@ -6215,6 +6319,30 @@
       }
     ]
   },
+  "lunch-box": {
+    "label": "lunch box",
+    "images": [
+      {
+        "file": "lunch-box-01.webp",
+        "credit": "Melissa",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Panda_bento_box_lunch_(8446540806).jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "饭盒",
+        "reading": "fànhé"
+      },
+      "jp": {
+        "text": "弁当箱",
+        "reading": "べんとうばこ"
+      }
+    }
+  },
   "market-regulation-office": {
     "label": "a local market regulation office",
     "category": "place",
@@ -6265,6 +6393,30 @@
         }
       }
     ]
+  },
+  "matchbox": {
+    "label": "matchbox",
+    "images": [
+      {
+        "file": "matchbox-01.webp",
+        "credit": "Rotimi8",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Matchbox_home_object_Rotimi8.jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "火柴盒",
+        "reading": "huǒcháihé"
+      },
+      "jp": {
+        "text": "マッチ箱",
+        "reading": "マッチばこ"
+      }
+    }
   },
   "meat": {
     "label": "meat",
@@ -6816,6 +6968,34 @@
       }
     ]
   },
+  "nest-box": {
+    "label": "nest box",
+    "images": [
+      {
+        "file": "nest-box-01.webp",
+        "credit": "Villy Fink Isaksen",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mejsene_fodres-4.jpg",
+        "sentence": {
+          "cn": "nest-box-01-cn",
+          "jp": "nest-box-01-jp"
+        }
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "巢箱",
+        "reading": "cháoxiāng"
+      },
+      "jp": {
+        "text": "巣箱",
+        "reading": "すばこ"
+      }
+    }
+  },
   "net": {
     "label": "net",
     "images": [
@@ -7245,28 +7425,18 @@
       },
       {
         "file": "open-box-01.webp",
-        "credit": "Meathead Movers",
-        "license": "CC BY-SA 2.0",
-        "source": "https://www.flickr.com/photos/meatheadmovers/5346219239/",
-        "sentence": {
-          "cn": "open-box-01-cn",
-          "jp": "open-box-01-jp"
-        }
-      },
-      {
-        "file": "open-box-02.webp",
         "credit": "Don Graham from Redlands, CA, USA - God bless it!",
         "license": "CC BY-SA 2.0",
         "source": "https://commons.wikimedia.org/wiki/File:Kiva_at_Megalithic_House_-_Far_View_Sites_Complex_-_Mesa_Verde_National_Park_-_27_Aug._2008_-_Photo_by_Don_Graham.jpg"
       },
       {
-        "file": "open-box-03.webp",
+        "file": "open-box-02.webp",
         "credit": "Richard Sutcliffe",
         "license": "CC BY-SA 2.0",
         "source": "https://commons.wikimedia.org/wiki/File:Hole_in_the_ground_-_geograph.org.uk_-_7841963.jpg"
       },
       {
-        "file": "open-box-04.webp",
+        "file": "open-box-03.webp",
         "credit": "Stuart Wilding",
         "license": "CC BY-SA 2.0",
         "source": "https://commons.wikimedia.org/wiki/File:Hole_in_the_ground%2C_Kyrle_Street_-_geograph.org.uk_-_8259980.jpg"
@@ -8645,6 +8815,30 @@
       }
     ]
   },
+  "shoebox": {
+    "label": "shoebox",
+    "images": [
+      {
+        "file": "shoebox-01.webp",
+        "credit": "jim212jim from Kobe, Japan",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shoe_box_(2).jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "鞋盒",
+        "reading": "xiéhé"
+      },
+      "jp": {
+        "text": "靴の箱",
+        "reading": "くつのはこ"
+      }
+    }
+  },
   "shoot": {
     "label": "shoot",
     "images": [
@@ -9698,6 +9892,29 @@
       }
     ]
   },
+  "suitcase": {
+    "label": "suitcase",
+    "images": [
+      {
+        "file": "suitcase-01.webp",
+        "credit": "Sandrine Z",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Belber_Striped_Suitcase.jpg"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "行李箱",
+        "reading": "xínglixiāng"
+      },
+      "jp": {
+        "text": "スーツケース"
+      }
+    }
+  },
   "sun": {
     "label": "sun",
     "images": [
@@ -10321,6 +10538,30 @@
         "source": "https://www.flickr.com/photos/australianshepherds/4761450779/"
       }
     ]
+  },
+  "toolbox": {
+    "label": "toolbox",
+    "images": [
+      {
+        "file": "toolbox-01.webp",
+        "credit": "Rieul Techer",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Caisse_%C3%A0_outils_avec_petit_outillage.JPG"
+      }
+    ],
+    "isa": [
+      "box"
+    ],
+    "word": {
+      "cn": {
+        "text": "工具箱",
+        "reading": "gōngjùxiāng"
+      },
+      "jp": {
+        "text": "道具箱",
+        "reading": "どうぐばこ"
+      }
+    }
   },
   "tooth": {
     "label": "tooth",

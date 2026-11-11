@@ -129,6 +129,11 @@ function senses(c, order, lang) {
   }).join('');
 }
 
+// When the original sense is a category (data/referents.json `isa`: 匚's box has
+// cardboard boxes, crates, lunch boxes …), a link to its /kinds/ page.
+const kindsLink = (c, lang) => c.kinds
+  ? `<p class="kx-kinds"><a href="/kinds/${encodeURIComponent(c.kinds.slug)}/">${esc(c.kinds.title[lang])} →</a></p>` : '';
+
 function render(cards, n) {
   const c = cards[n];
   document.title = `${c.glyph} · ${n} · 康熙部首`;
@@ -147,6 +152,7 @@ function render(cards, n) {
     <div class="kx-tools"><div class="kx-toggle" role="group" aria-label="language">${toggle}</div>${hlBtn}</div>
     <div class="kx-about">${about(c, lang)}</div></section>
     <div class="kx-senses${hl ? ' kx-hl' : ''}">${senses(c, order, lang)}</div>
+    ${kindsLink(c, lang)}
     <p class="kx-more"><a href="/graph/#${encodeURIComponent(c.glyph)}">${esc(c.glyph)} → 字图 graph</a>
       · <a href="/credits/">图片来源 credits</a></p>` + nav;
 
@@ -157,6 +163,8 @@ function render(cards, n) {
     setLang(lang);
     document.querySelector('.kx-sound').innerHTML = sound(c, lang);
     document.querySelector('.kx-about').innerHTML = about(c, lang);
+    const kl = document.querySelector('.kx-kinds');
+    if (kl) { kl.outerHTML = kindsLink(c, lang); }
     const live = (c.referents || []).filter(r => (r.images || []).length);
     document.querySelectorAll('.kx-sense-n').forEach(n => { n.textContent = roleBadge(live[+n.dataset.i], +n.dataset.i, lang); });
     document.querySelectorAll('.kx-cell figcaption').forEach(f => { f.innerHTML = capHtml(order[+f.dataset.k], lang); });

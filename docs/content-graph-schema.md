@@ -152,6 +152,7 @@ srs-tool's type-based slots (see Projection).
 { "from": "g:木", "to": "g:林", "kind": "composes" }                     // 木's example (reverse traversal)
 { "from": "g:學", "to": "g:学", "kind": "variant-of" }                   // form fork
 { "from": "g:木", "to": "r:tree", "kind": "denotes" }                    // → bare referent LABEL stub
+{ "from": "r:crate", "to": "r:box", "kind": "isa" }                      // kind → category (referent↔referent)
 ```
 
 - **`composes`** — the resolution ladder; acyclic (a part is always "smaller"). Maps
@@ -249,6 +250,12 @@ srs-tool's type-based slots (see Projection).
     - Known exception, left alone: 里 keeps `village` (its Kangxi-166 identity) even
       though simplified CN merged 裏 "inside" into it. That is a second *sense*, and
       belongs in `senses.cn` per `docs/sense-model.md`, not in a re-gloss.
+- **`isa`** — referent → the referent that subsumes it (hyponym → hypernym: a crate
+  `isa` box). Authored as `isa: [...]` on the kind in `data/referents.json`, beside an
+  optional plain-text `word: {cn|jp: {text, reading?}}` for kinds whose words aren't
+  ingested yet; the parent may carry `kindsNote: {cn, jp, en}`. A referent with incoming
+  `isa` edges is a category and gets a `/kinds/<slug>/` page. Acyclic; checked by
+  `check-source.py` `check_kinds`. Design and grading rules: `docs/category-referents.md`.
 
 ## Worked cluster: 木
 

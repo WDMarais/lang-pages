@@ -2093,94 +2093,16 @@
                 },
                 {
                   "src": "../shared/referents/open-box-01.webp",
-                  "credit": "Meathead Movers",
-                  "license": "CC BY-SA 2.0",
-                  "caption": {
-                    "cn": "一个打开的纸箱",
-                    "jp": "ふたの開いた段ボール箱",
-                    "en": "an open cardboard box"
-                  },
-                  "seg": {
-                    "cn": [
-                      {
-                        "t": "一个"
-                      },
-                      {
-                        "t": "打开",
-                        "id": "w:打开@cn"
-                      },
-                      {
-                        "t": "的"
-                      },
-                      {
-                        "t": "纸箱",
-                        "id": "w:纸箱@cn",
-                        "miss": 1,
-                        "cards": [
-                          null,
-                          null
-                        ]
-                      }
-                    ],
-                    "jp": [
-                      {
-                        "t": "ふた",
-                        "id": "w:ふた@jp",
-                        "miss": 1,
-                        "cards": [
-                          null,
-                          null
-                        ]
-                      },
-                      {
-                        "t": "の"
-                      },
-                      {
-                        "t": "開い",
-                        "id": "w:開く@jp",
-                        "miss": 1,
-                        "cards": [
-                          "g:开",
-                          null
-                        ]
-                      },
-                      {
-                        "t": "た"
-                      },
-                      {
-                        "t": "段ボール",
-                        "id": "w:段ボール@jp",
-                        "miss": 1,
-                        "cards": [
-                          "g:段",
-                          null,
-                          null,
-                          null
-                        ]
-                      },
-                      {
-                        "t": "箱",
-                        "id": "w:箱@jp",
-                        "miss": 1,
-                        "cards": [
-                          null
-                        ]
-                      }
-                    ]
-                  }
-                },
-                {
-                  "src": "../shared/referents/open-box-02.webp",
                   "credit": "Don Graham from Redlands, CA, USA - God bless it!",
                   "license": "CC BY-SA 2.0"
                 },
                 {
-                  "src": "../shared/referents/open-box-03.webp",
+                  "src": "../shared/referents/open-box-02.webp",
                   "credit": "Richard Sutcliffe",
                   "license": "CC BY-SA 2.0"
                 },
                 {
-                  "src": "../shared/referents/open-box-04.webp",
+                  "src": "../shared/referents/open-box-03.webp",
                   "credit": "Stuart Wilding",
                   "license": "CC BY-SA 2.0"
                 }
@@ -2879,86 +2801,18 @@
                   },
                   "lead": true,
                   "bg": "#D7E0E6"
-                },
-                {
-                  "src": "../shared/referents/box-01.webp",
-                  "credit": "Villy Fink Isaksen",
-                  "license": "CC BY-SA 4.0",
-                  "caption": {
-                    "cn": "小鸟飞进木头鸟箱",
-                    "jp": "巣箱に入る小鳥",
-                    "en": "a small bird flying into a nest box"
-                  },
-                  "seg": {
-                    "cn": [
-                      {
-                        "t": "小鸟",
-                        "id": "w:小鸟@cn",
-                        "miss": 1,
-                        "cards": [
-                          "g:小",
-                          "g:鳥"
-                        ]
-                      },
-                      {
-                        "t": "飞",
-                        "id": "g:飞"
-                      },
-                      {
-                        "t": "进",
-                        "id": "g:进"
-                      },
-                      {
-                        "t": "木头",
-                        "id": "w:木头@cn",
-                        "miss": 1,
-                        "cards": [
-                          "g:木",
-                          "g:头"
-                        ]
-                      },
-                      {
-                        "t": "鸟箱",
-                        "id": "w:鸟箱@cn",
-                        "miss": 1,
-                        "cards": [
-                          "g:鳥",
-                          null
-                        ]
-                      }
-                    ],
-                    "jp": [
-                      {
-                        "t": "巣箱",
-                        "id": "w:巣箱@jp",
-                        "miss": 1,
-                        "cards": [
-                          null,
-                          null
-                        ]
-                      },
-                      {
-                        "t": "に"
-                      },
-                      {
-                        "t": "入る",
-                        "id": "w:入る@jp"
-                      },
-                      {
-                        "t": "小鳥",
-                        "id": "w:小鳥@jp",
-                        "miss": 1,
-                        "cards": [
-                          "g:小",
-                          "g:鳥"
-                        ]
-                      }
-                    ]
-                  }
                 }
               ]
             }
-          ]
+          ],
+          "kinds": {
+            "slug": "box",
+            "title": {
+              "cn": "各种箱子",
+              "jp": "いろいろな箱",
+              "en": "kinds of box"
+            }
+          }
         },
         {
           "glyph": "匸",

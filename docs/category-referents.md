@@ -1,6 +1,8 @@
 # Category referents & directional grading — design memo
 
-**Status: design only, not implemented.** Captures how *superordinate* referents
+**Status: design memo; the `isa` edge is built (2026-11), first user `r:box`** (10
+kinds, shown on `/kinds/box/` and linked from 匚's radical page). Grading and the
+montage renderer are still parked. Captures how *superordinate* referents
 (a meaning that subsumes more specific ones — `person` over `woman`/`child`) should
 be represented, graded, and sourced, so their instance images don't collide with the
 subordinate glyphs that also depict them. Motivated by the 人 referent-image batch
@@ -169,9 +171,17 @@ referent layer, not in CN.
 - Hierarchy is interference **type C**, owned here — a grading+representation problem,
   distinct from A (spacing) and B (co-teach).
 
+**Built:**
+- The `isa` referent→referent edge (2026-11). Authored as `isa: ["<parent slug>"]` on a
+  referent in `data/referents.json`; `build-graph.py` emits the edge, minting a node for a
+  kind no glyph or word denotes yet. The gate (`check_kinds`) refuses a missing parent,
+  a self-`isa` and a cycle. "Category" is derived, not stored: a referent with ≥1
+  incoming `isa`. Each category gets a `/kinds/<slug>/` page (`build-pages.py`), and a
+  Kangxi card whose original sense is a category links to it.
+
 **Parked (build when it bites, per bootstrap-over-monolith):**
-- The `isa` referent→referent edge in the schema + derived `category` flag.
-- The montage renderer.
+- The montage renderer (the /kinds/ page is a grid of kinds, one photo each, with the
+  category's clip on top, which serves for now).
 - Per-card directional referent-sets in the grader (this unifies with the
   `deck-design.md` "Directionality" parked item — implement once, serves both).
 

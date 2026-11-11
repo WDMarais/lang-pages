@@ -103,3 +103,7 @@ mark.kx-hit { background: none; color: inherit; }
 @media (max-width: 760px) {
   .kx-gal { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 }
+
+/* the link to the original sense's kinds page (/kinds/box/), under its pictures */
+.kx-kinds { margin: 16px 0 0; text-align: left; font-family: 'LXGW WenKai', serif; font-size: 18px; }
+.kx-kinds a { color: var(--navy); }
