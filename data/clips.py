@@ -888,6 +888,40 @@ def hiding_nook():
     return svg("#E7DDCF", "\n".join([floor, f'  {dark}{cat}', f'  {ell}{lid}', f'  {yarn}']), wide=True)
 
 
+def deep_house():
+    """宀 (mián; 說文 交覆深屋也，象形: a deep house, its roof covering it from both sides):
+    on BOX, a dark tiled roof across the top with its two sides hanging down like 冖's
+    cloth, and the 丶 as the ornament on the ridge. Pale walls stand under it, the front
+    cut away to show the lit room inside, where a pig sleeps (家 is 宀 over 豕)."""
+    x0, y0, x1, y1 = BOX
+    tile, tile_d, plaster, room = "#4A5560", "#36404A", "#EEE7DA", "#F2C77A"
+    ground = f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#B8C98A"/>'
+    # the house under the roof: plaster end walls, the lit room between them
+    house = (f'<rect x="{x0 + 3}" y="{y0 + WALL}" width="{x1 - x0 - 6}" height="{y1 - y0 - WALL}" fill="{plaster}"/>'
+             f'<rect x="{x0 + 11}" y="{y0 + WALL + 4}" width="{x1 - x0 - 22}" height="{y1 - y0 - WALL - 4}" fill="{room}"/>'
+             f'<rect x="{x0 + 11}" y="{y0 + WALL + 4}" width="{x1 - x0 - 22}" height="5" fill="#24211F" opacity=".12"/>'
+             f'<rect x="{x0 + 3}" y="{y1 - 2}" width="{x1 - x0 - 6}" height="2" fill="#B9AE9A"/>')
+    # the pig asleep on the floor of the room
+    px, py = 50, y1 - 9
+    pig = (f'<ellipse cx="{px}" cy="{py}" rx="11" ry="7" fill="#E9A6A0"/>'
+           f'<ellipse cx="{px + 10}" cy="{py + 1}" rx="5" ry="4.5" fill="#E9A6A0"/>'
+           f'<ellipse cx="{px + 14}" cy="{py + 2}" rx="2" ry="1.6" fill="#D08480"/>'
+           f'<path d="M{px + 8} {py - 3} l2 -4 l2 3.5 Z" fill="#D08480"/>'
+           f'<path d="M{px + 9} {py} q1.5 1 3 0" stroke="#6B3F3A" stroke-width=".8" fill="none"/>'
+           f'<path d="M{px - 11} {py - 2} q-3 -1 -2 -4" stroke="#D08480" stroke-width="1" fill="none"/>'
+           + "".join(f'<rect x="{px + dx}" y="{py + 5}" width="2.4" height="2.6" rx="1" fill="#D08480"/>' for dx in (-7, -2, 3, 7)))
+    # 冖 as roof: the top across BOX, a little proud of the walls, the sides hanging down
+    hang, o = y0 + 28, 4
+    roof = (f'<path d="M{x0 - o} {hang} V{y0 + 3} Q{x0 - o} {y0} {x0} {y0} H{x1} Q{x1 + o} {y0} {x1 + o} {y0 + 3} '
+            f'V{hang} H{x1 + o - WALL} V{y0 + WALL} H{x0 - o + WALL} V{hang} Z" fill="{tile}"/>')
+    rows = "".join(f'<path d="M{x0 - o + 1} {y} H{x1 + o - 1}" stroke="{tile_d}" stroke-width="1"/>' for y in (y0 + 2.5, y0 + 5))
+    eaves = "".join(f'<path d="M{x + 1} {y0 + WALL + 3} V{hang - 1}" stroke="{tile_d}" stroke-width="1"/>'
+                    for x in (x0 - o + 2, x0 - o + 4.5, x1 + o - WALL + 1.5, x1 + o - WALL + 4))
+    # 丶: the ridge ornament, standing on the middle of the roof
+    finial = f'<ellipse cx="50.5" cy="{y0 - 3.6}" rx="2.8" ry="4.4" transform="rotate(-30 50.5 {y0 - 3.6})" fill="{tile_d}"/>'
+    return svg("#DCEAF2", "\n".join([ground, f'  {house}{pig}', f'  {roof}{rows}{eaves}{finial}']), wide=True)
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1570,7 +1604,8 @@ CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, N
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
-              "enclosure": sheepfold(), "hiding-enclosure": hiding_nook()})
+              "enclosure": sheepfold(), "hiding-enclosure": hiding_nook(),
+              "roof": deep_house()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1614,6 +1649,9 @@ CAPTIONS = {
     "hiding-enclosure": {"cn": "藏东西的角落，上面另盖一块板：“匸”（《说文》：有所侠藏也）",
                          "jp": "物を隠す隅、上に板を一枚かぶせる：「匸」（かくしがまえ）",
                          "en": "a nook where something is tucked out of sight, a board laid over the top: 匸 (說文: something hidden away)"},
+    "roof": {"cn": "屋顶从两边盖下来，上面一点是屋脊：“宀”（《说文》：交覆深屋也）；屋里有猪，就是“家”",
+             "jp": "屋根が両側から覆いかぶさる家、上の点は棟の飾り：「宀」（うかんむり）。中に豚がいれば「家」",
+             "en": "a house roofed over from both sides, the dot its ridge ornament: 宀 (說文: a deep house); put a pig 豕 under it and you have 家"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1725,7 +1763,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof"}
 
 
 def clip_file(key):
