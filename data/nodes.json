@@ -6828,6 +6828,28 @@
       "frontier": true
     },
     {
+      "id": "g:匣",
+      "kind": "glyph",
+      "glyph": "匣",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xia2",
+      "jpAudioKey": "kou",
+      "script": {
+        "same": true
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:small-lidded-box",
+      "kind": "referent",
+      "label": "small lidded box"
+    },
+    {
       "id": "g:匸",
       "kind": "glyph",
       "glyph": "匸",
@@ -16353,6 +16375,28 @@
       "strokes": 5
     },
     {
+      "id": "g:甲",
+      "kind": "glyph",
+      "glyph": "甲",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jia3",
+      "jpAudioKey": "kou",
+      "script": {
+        "same": true
+      },
+      "strokes": 5
+    },
+    {
+      "id": "r:armour",
+      "kind": "referent",
+      "label": "armour"
+    },
+    {
       "id": "g:申",
       "kind": "glyph",
       "glyph": "申",
@@ -17029,11 +17073,6 @@
         "same": true
       },
       "strokes": 11
-    },
-    {
-      "id": "r:small-lidded-box",
-      "kind": "referent",
-      "label": "small lidded box"
     },
     {
       "id": "g:目",
@@ -40243,6 +40282,16 @@
       "jpAudioKey": "dougubako"
     },
     {
+      "id": "w:匣子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "匣子",
+      "reading": "xiázi",
+      "gloss": "small box; casket",
+      "cnAudioKey": "xia2zi5"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -40838,7 +40887,7 @@
           "t": "龟甲",
           "cards": [
             "g:龜",
-            null
+            "g:甲"
           ]
         }
       ]
@@ -40881,7 +40930,11 @@
           "t": "の"
         },
         {
-          "t": "甲羅"
+          "t": "甲羅",
+          "cards": [
+            "g:甲",
+            null
+          ]
         }
       ]
     },

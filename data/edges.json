@@ -1326,6 +1326,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:匣",
+      "to": "r:small-lidded-box",
+      "kind": "denotes"
+    },
+    {
       "from": "g:匸",
       "to": "r:hiding-enclosure",
       "kind": "denotes"
@@ -3319,6 +3324,11 @@
       "from": "g:由",
       "to": "g:油",
       "kind": "composes"
+    },
+    {
+      "from": "g:甲",
+      "to": "r:armour",
+      "kind": "denotes"
     },
     {
       "from": "g:申",
@@ -7111,6 +7121,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:匚",
+      "to": "g:匣",
+      "kind": "composes"
+    },
+    {
+      "from": "g:甲",
+      "to": "g:匣",
+      "kind": "composes"
+    },
+    {
       "from": "g:乂",
       "to": "g:区",
       "kind": "composes",
@@ -9871,6 +9891,16 @@
     {
       "from": "g:田",
       "to": "g:由",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
+      "to": "g:甲",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丨",
+      "to": "g:甲",
       "kind": "composes"
     },
     {
@@ -23558,6 +23588,21 @@
       "kind": "denotes"
     },
     {
+      "from": "g:匣",
+      "to": "w:匣子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:匣子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:匣子@cn",
+      "to": "r:small-lidded-box",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -24260,6 +24305,11 @@
       "kind": "uses"
     },
     {
+      "from": "s:divination-02-cn",
+      "to": "g:甲",
+      "kind": "uses"
+    },
+    {
       "from": "s:divination-02-jp",
       "to": "g:占",
       "kind": "uses"
@@ -24272,6 +24322,11 @@
     {
       "from": "s:divination-02-jp",
       "to": "g:龜",
+      "kind": "uses"
+    },
+    {
+      "from": "s:divination-02-jp",
+      "to": "g:甲",
       "kind": "uses"
     },
     {
