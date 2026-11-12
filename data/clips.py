@@ -856,6 +856,38 @@ def sheepfold():
     return svg("#A9C47F", "\n".join([f'  {tree}{cast}', f'  {yard}{inner}{yard_shade}{stones}{joints}{near}', f'  {flock}']), wide=True)
 
 
+def hiding_nook():
+    """匸 (xì; 說文 衺徯，有所俠藏也。从乚，上有一覆之: a nook where something is tucked
+    away, 乚 with a 一 laid over it): on BOX, the back wall and floor are one L (乚) and a
+    separate board lies over the top, overhanging on the left as 匸's top stroke does
+    (匚's is one piece with its wall). Open on the right like 匚, but dark inside: a cat
+    is hidden in there, only its eyes showing, a trail of yarn leading in from outside."""
+    x0, y0, x1, y1 = BOX
+    wall, wall_d, board, board_d = "#A7A096", "#857E74", "#8A5A3B", "#6B4128"
+    floor = f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#C9B89A"/>'
+    dark = f'<rect x="{x0 + WALL}" y="{y0 + WALL}" width="{x1 - x0 - WALL}" height="{y1 - y0 - 2 * WALL}" fill="#2A2420"/>'
+    # 乚: the back wall and the floor in one piece
+    ell = (f'<path d="M{x0} {y0 + WALL + 1} H{x0 + WALL} V{y1 - WALL} H{x1} V{y1} H{x0} Z" fill="{wall}"/>'
+           f'<path d="M{x0 + 3.5} {y0 + 14} V{y1 - 10}" stroke="{wall_d}" stroke-width="1"/>')
+    # 一: the board laid over it, its own piece, overhanging left past the wall
+    lid = (f'<rect x="{x0 - 7}" y="{y0}" width="{x1 - x0 + 7}" height="{WALL}" rx="1" fill="{board}"/>'
+           f'<path d="M{x0 - 4} {y0 + 3.5} H{x1 - 8}" stroke="{board_d}" stroke-width="1"/>'
+           f'<rect x="{x0 - 7}" y="{y0 + WALL}" width="{x1 - x0 + 7}" height="1.6" fill="#24211F" opacity=".25"/>')
+    # the cat: two eyes in the dark, the ears a shade lighter than the shadow
+    cx, cy = x0 + WALL + 15, y1 - WALL - 15
+    cat = (f'<path d="M{cx - 9} {cy - 4} L{cx - 7} {cy - 12} L{cx - 3} {cy - 6} H{cx + 3} L{cx + 7} {cy - 12} L{cx + 9} {cy - 4} Z" fill="#352D28"/>'
+           f'<ellipse cx="{cx}" cy="{cy}" rx="10" ry="7" fill="#352D28"/>'
+           + "".join(f'<ellipse cx="{cx + dx}" cy="{cy - 1}" rx="2.4" ry="1.8" fill="#E8C34A"/>'
+                     f'<ellipse cx="{cx + dx}" cy="{cy - 1}" rx=".7" ry="1.6" fill="#1A1512"/>' for dx in (-4, 4)))
+    # the yarn outside the opening, its thread running into the nook
+    yarn = (f'<path d="M{cx + 10} {y1 - WALL - 2} Q{x1 - 4} {y1 - WALL + 1} {x1 + 4} {y1 + 6} T{x1 + 22} {y1 + 9}" '
+            f'stroke="#C8475A" stroke-width="1.2" fill="none"/>'
+            f'<circle cx="{x1 + 26}" cy="{y1 + 7}" r="6" fill="#C8475A"/>'
+            f'<path d="M{x1 + 21} {y1 + 5} Q{x1 + 26} {y1 + 1} {x1 + 31} {y1 + 6} M{x1 + 21} {y1 + 9} Q{x1 + 26} {y1 + 13} {x1 + 31} {y1 + 8}" '
+            f'stroke="#9E3245" stroke-width="1" fill="none"/>')
+    return svg("#E7DDCF", "\n".join([floor, f'  {dark}{cat}', f'  {ell}{lid}', f'  {yarn}']), wide=True)
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1538,7 +1570,7 @@ CLIPS.update({f"{NUMBERS[n]}/shelves": shelves(lambda o, n=n: o["count"] == n, N
 CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in range(11)})
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
-              "enclosure": sheepfold()})
+              "enclosure": sheepfold(), "hiding-enclosure": hiding_nook()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1579,6 +1611,9 @@ CAPTIONS = {
     "enclosure": {"cn": "四面围起来的羊圈（从上往下看）：“囗”（《说文》：回也），写得比“口”大",
                   "jp": "四方を囲んだ羊の囲い（上から見たところ）：「囗」、「口」より大きく書く",
                   "en": "a sheepfold walled on all four sides, seen from above: 囗 (說文: to surround), written bigger than 口"},
+    "hiding-enclosure": {"cn": "藏东西的角落，上面另盖一块板：“匸”（《说文》：有所侠藏也）",
+                         "jp": "物を隠す隅、上に板を一枚かぶせる：「匸」（かくしがまえ）",
+                         "en": "a nook where something is tucked out of sight, a board laid over the top: 匸 (說文: something hidden away)"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1690,7 +1725,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure"}
 
 
 def clip_file(key):
