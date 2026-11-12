@@ -922,6 +922,45 @@ def deep_house():
     return svg("#DCEAF2", "\n".join([ground, f'  {house}{pig}', f'  {roof}{rows}{eaves}{finial}']), wide=True)
 
 
+def wrapping_person():
+    """勹 (bāo; 說文 裹也。象人曲形，有所包裹: to wrap; a person curled over, wrapping
+    something): a person kneeling in profile, facing left and bowed over a swaddled baby
+    on their lap, as in the oracle-bone form. The bowed head is 勹's short 丿, the back
+    arches along the top and down the right, and the folded legs run forward along the
+    floor as the hook. The arms come down inside the curve and hold the baby."""
+    x0, y0, x1, y1 = BOX
+    coat, coat_d, coat_l = "#C0504D", "#9A3A38", "#D0706A"
+    hair = "#2E2622"
+    floor = f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#D9C7A8"/>'
+    shadow = f'<ellipse cx="54" cy="{y1 + 1.5}" rx="28" ry="2.6" fill="#24211F" opacity=".16"/>'
+    # body: neck front, the back arching over and down, seat on the heels, folded legs
+    # forward along the floor to the knee, then up the thigh and the chest to the neck
+    body = (f'<path d="M37 38 C40 {y0 + 1} 58 {y0 - 1} 68 {y0 + 6} C75 {y0 + 12} 77 48 74 60 '
+            f'C78 66 78 73 75 {y1} L41 {y1} C35 {y1} 35 68 41 67 L58 65 '
+            f'C52 58 46 50 42 44 Z" fill="{coat}"/>'
+            f'<path d="M41 {y1 - 0.6} H74" stroke="{coat_d}" stroke-width="1.2"/>'
+            f'<path d="M43 70.5 Q58 69 70 66" stroke="{coat_d}" stroke-width="1" fill="none" opacity=".7"/>')
+    # the baby, swaddled, lying across the lap, its face to the left under the head
+    bx, by = 49, 60
+    baby = (f'<ellipse cx="{bx}" cy="{by}" rx="12" ry="6.5" fill="#BFD8E8" stroke="#7FA3BC" stroke-width=".9" transform="rotate(-6 {bx} {by})"/>'
+            f'<path d="M{bx - 2} {by - 6} Q{bx + 4} {by} {bx} {by + 6}" stroke="#8FB0C7" stroke-width="1.1" fill="none"/>'
+            f'<circle cx="{bx - 9}" cy="{by - 0.5}" r="4.6" fill="{SKIN}"/>'
+            f'<path d="M{bx - 11.5} {by - 1} q1 .8 2 0" stroke="#6B3F3A" stroke-width=".7" fill="none"/>')
+    # the near arm: from the shoulder down round the baby, the hand under its head
+    arm = (f'<path d="M49 37 C50 46 48 54 44 {by + 4}" stroke="{coat_l}" stroke-width="5.5" '
+           f'stroke-linecap="round" fill="none"/>'
+           f'<ellipse cx="{bx - 8}" cy="{by + 4.5}" rx="3.4" ry="2.4" fill="{SKIN}"/>')
+    # 丿: the head, bowed down to the left, looking at the baby
+    hx, hy = 32, 41
+    head = (f'<path d="M36 38 L{hx + 2} {hy - 1}" stroke="{SKIN_D}" stroke-width="5" stroke-linecap="round"/>'
+            f'<circle cx="{hx}" cy="{hy}" r="6.8" fill="{SKIN}"/>'
+            f'<path d="M{hx - 3} {hy - 6.2} Q{hx + 6} {hy - 9} {hx + 7} {hy - 1} Q{hx + 6} {hy + 4} {hx + 3} {hy + 5} '
+            f'Q{hx + 3} {hy - 2} {hx - 3} {hy - 6.2} Z" fill="{hair}"/>'
+            f'<circle cx="{hx + 7}" cy="{hy - 6}" r="3.2" fill="{hair}"/>'
+            f'<path d="M{hx - 4.5} {hy + 2} q1.4 1 2.8 0" stroke="#6B3F3A" stroke-width=".8" fill="none"/>')
+    return svg("#F1E6D8", "\n".join([floor, f'  {shadow}{body}', f'  {baby}{arm}{head}']), wide=True)
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1605,7 +1644,7 @@ CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in ran
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
               "enclosure": sheepfold(), "hiding-enclosure": hiding_nook(),
-              "roof": deep_house()})
+              "roof": deep_house(), "wrap": wrapping_person()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1652,6 +1691,9 @@ CAPTIONS = {
     "roof": {"cn": "屋顶从两边盖下来，上面一点是屋脊：“宀”（《说文》：交覆深屋也）；屋里有猪，就是“家”",
              "jp": "屋根が両側から覆いかぶさる家、上の点は棟の飾り：「宀」（うかんむり）。中に豚がいれば「家」",
              "en": "a house roofed over from both sides, the dot its ridge ornament: 宀 (說文: a deep house); put a pig 豕 under it and you have 家"},
+    "wrap": {"cn": "人弯下身子，把孩子裹在怀里：“勹”（《说文》：裹也，象人曲形，有所包裹），“包”从它",
+             "jp": "体を丸めて赤ちゃんを包みこむ人：「勹」（つつみがまえ）、「包」の形のもと",
+             "en": "a person curled over, wrapping a baby in their arms: 勹 (說文: to wrap; a person bent round something it holds), the root of 包"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1763,7 +1805,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap"}
 
 
 def clip_file(key):
