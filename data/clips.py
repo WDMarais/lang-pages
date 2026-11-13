@@ -991,6 +991,48 @@ def pot_lid():
     return svg("#F1E6D8", "\n".join([stove, f'  {body}', f'  {steam}{lid_g}']), wide=True)
 
 
+def pavilion_cap():
+    """襾 (yà; 說文 覆也。从冂，上下覆之: to cover): a pavilion seen from the front, its
+    flat roof the cover. The roof slab, overhanging BOX, is the top 一; under it the frame
+    (two outer columns and the lintel) is the 冂, standing on a stone floor; two lanterns
+    hang on cords from the roof, down past the lintel into the frame, as 襾's two inner
+    strokes do.
+    Written 覀 as a top part (要, 票)."""
+    x0, y0, x1, y1 = BOX
+    roof, roof_d = "#3F4A54", "#2B333A"
+    wood, wood_d = "#8A4B2E", "#6A3720"
+    stone, stone_d = "#B9B2A6", "#9A9387"
+    grass = f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#A9BE8A"/>'
+    shadow = f'<ellipse cx="50" cy="{y1 + 2}" rx="32" ry="2.6" fill="#24211F" opacity=".16"/>'
+    # 冂: lintel and the outer columns, on a stone floor
+    top = y0 + 12
+    frame = (f'<rect x="{x0 + 3}" y="{top}" width="{WALL - 1}" height="{y1 - 5 - top}" fill="{wood}"/>'
+             f'<rect x="{x1 - 3 - WALL + 1}" y="{top}" width="{WALL - 1}" height="{y1 - 5 - top}" fill="{wood}"/>'
+             f'<rect x="{x0 + 1}" y="{top}" width="{x1 - x0 - 2}" height="5" fill="{wood_d}"/>'
+             f'<rect x="{x0 - 1}" y="{y1 - 6}" width="{x1 - x0 + 2}" height="6" rx="1" fill="{stone}"/>'
+             f'<path d="M{x0 - 1} {y1 - 3} H{x1 + 1}" stroke="{stone_d}" stroke-width="1"/>')
+    # brackets on the outer columns hold the roof up
+    brackets = (f'<rect x="{x0 + 2}" y="{y0 + 6}" width="{WALL + 1}" height="{top - y0 - 6}" fill="{wood_d}"/>'
+                f'<rect x="{x1 - 3 - WALL}" y="{y0 + 6}" width="{WALL + 1}" height="{top - y0 - 6}" fill="{wood_d}"/>')
+    # the two inner strokes: lanterns on cords from the roof, hanging inside the frame
+    lanterns = ""
+    for lx in (41, 59):
+        ly = y0 + 30
+        lanterns += (f'<path d="M{lx} {y0 + 6} V{ly - 6}" stroke="{roof_d}" stroke-width="1.6"/>'
+                     f'<ellipse cx="{lx}" cy="{ly}" rx="5" ry="6.5" fill="#D6402F"/>'
+                     f'<path d="M{lx} {ly - 6.5} V{ly + 6.5}" stroke="#B02E20" stroke-width=".8"/>'
+                     f'<rect x="{lx - 2.4}" y="{ly - 7.5}" width="4.8" height="2" fill="#E4B04A"/>'
+                     f'<rect x="{lx - 2.4}" y="{ly + 5.5}" width="4.8" height="2" fill="#E4B04A"/>'
+                     f'<path d="M{lx} {ly + 7.5} V{ly + 12}" stroke="#E4B04A" stroke-width="1.2"/>')
+    # 一: the roof, a flat slab overhanging the frame on both sides
+    # (exaggerated: deep and wide, its shadow falling over the top of the frame)
+    roof_g = (f'<rect x="{x0 + 1}" y="{y0 + 6}" width="{x1 - x0 - 2}" height="4" fill="#24211F" opacity=".18"/>'
+              f'<path d="M{x0 - 14} {y0 + 6} H{x1 + 14} L{x1 + 5} {y0 - 5} H{x0 - 5} Z" fill="{roof}"/>'
+              f'<path d="M{x0 - 14} {y0 + 6} H{x1 + 14}" stroke="{roof_d}" stroke-width="2.2"/>'
+              f'<path d="M{x0 - 4} {y0 - 3.5} H{x1 + 4}" stroke="#56626C" stroke-width="1.2"/>')
+    return svg("#E3ECEF", "\n".join([grass, f'  {shadow}{frame}{brackets}', f'  {lanterns}{roof_g}']), wide=True)
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1674,7 +1716,7 @@ CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in ran
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
               "enclosure": sheepfold(), "hiding-enclosure": hiding_nook(),
-              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid()})
+              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid(), "cap": pavilion_cap()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1727,6 +1769,9 @@ CAPTIONS = {
     "lid": {"cn": "锅上平放的盖子，盖上一个把手：“亠”（《说文》没有这个部首，是后来字典查字用的，俗称“点横头”）",
             "jp": "鍋にのせた平らな蓋と、そのつまみ：「亠」（なべぶた）、名前もこの形から",
             "en": "a pot lid laid flat, its knob on top: 亠 (not a 說文 radical: later dictionaries made it a heading; Japanese calls it なべぶた, pot lid)"},
+    "cap": {"cn": "亭子平平的顶从上面盖下来，两盏灯笼从顶上垂到框里：“襾”（《说文》：覆也），在字头写作“覀”，如“要”“票”",
+            "jp": "東屋の平らな屋根が上から覆う、提灯が二つ屋根から下がる：「襾」（おおいかんむり）、上につくと「覀」（「要」「票」）",
+            "en": "a pavilion's flat roof covering it from above, two lanterns hanging from the roof into the frame: 襾 (說文: to cover), written 覀 on top of a character (要, 票)"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1838,7 +1883,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid", "cap"}
 
 
 def clip_file(key):
