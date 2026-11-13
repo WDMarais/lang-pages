@@ -961,6 +961,36 @@ def wrapping_person():
     return svg("#F1E6D8", "\n".join([floor, f'  {shadow}{body}', f'  {baby}{arm}{head}']), wide=True)
 
 
+def pot_lid():
+    """亠 (tóu; not a 說文 radical but a dictionary heading, from 字彙 on): a pot lid, the
+    shape Japanese names it after (なべぶた). On BOX, the lid is a flat 一 laid across the
+    top and its knob, set a little off-centre and slanting, is the 丶. The pot under it is
+    pale and low-contrast so the lid and knob, the 亠 itself, carry the picture; a wisp
+    of steam escapes at the rim."""
+    x0, y0, x1, y1 = BOX
+    pot, pot_d, pot_l = "#D8DEE0", "#B4BEC3", "#EEF2F3"
+    lid, lid_d = "#4C565F", "#323A41"
+    stove = (f'  <rect x="{-WIDE:g}" y="{y1}" width="{100 + 2 * WIDE:g}" height="{100 - y1}" fill="#D9CDBB"/>'
+             f'<rect x="{x0 + 2}" y="{y1 - 1}" width="{x1 - x0 - 4}" height="2.5" rx="1" fill="#BFB29E"/>')
+    # the pot: a squat body under the lid, a handle each side
+    top = y0 + 16
+    body = (f'<path d="M{x0 + 5} {top} H{x1 - 5} V{y1 - 8} Q{x1 - 5} {y1 - 1} {x1 - 12} {y1 - 1} '
+            f'H{x0 + 12} Q{x0 + 5} {y1 - 1} {x0 + 5} {y1 - 8} Z" fill="{pot}" stroke="{pot_d}" stroke-width=".8"/>'
+            f'<path d="M{x0 + 9} {top + 6} V{y1 - 9}" stroke="{pot_l}" stroke-width="2.4" stroke-linecap="round"/>'
+            f'<rect x="{x0 + 5}" y="{top}" width="{x1 - x0 - 10}" height="3.5" fill="{pot_d}"/>'
+            f'<rect x="{x0 - 3}" y="{top + 7}" width="9" height="4.5" rx="2.2" fill="{pot_d}"/>'
+            f'<rect x="{x1 - 6}" y="{top + 7}" width="9" height="4.5" rx="2.2" fill="{pot_d}"/>')
+    # 一: the lid, flat and wider than the pot; 丶: its knob, slanting like the dot
+    ly = top - 6
+    lid_g = (f'<rect x="{x0 - 1}" y="{ly}" width="{x1 - x0 + 2}" height="6" rx="3" fill="{lid}"/>'
+             f'<path d="M{x0 + 3} {ly + 1.6} H{x1 - 6}" stroke="#6E7882" stroke-width="1.1" stroke-linecap="round"/>'
+             f'<ellipse cx="50" cy="{ly - 4.5}" rx="3.4" ry="5.6" fill="#8A5A32" transform="rotate(-35 50 {ly - 4.5})"/>'
+             f'<path d="M47 {ly + 0.2} H53" stroke="{lid_d}" stroke-width="2"/>')
+    steam = (f'<path d="M{x1 - 2} {ly + 2} q4 -4 0 -8 q-4 -4 1 -9" stroke="#B4BEC3" stroke-width="1.6" '
+             f'fill="none" stroke-linecap="round" opacity=".8"/>')
+    return svg("#F1E6D8", "\n".join([stove, f'  {body}', f'  {steam}{lid_g}']), wide=True)
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1644,7 +1674,7 @@ CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in ran
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
               "enclosure": sheepfold(), "hiding-enclosure": hiding_nook(),
-              "roof": deep_house(), "wrap": wrapping_person()})
+              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1694,6 +1724,9 @@ CAPTIONS = {
     "wrap": {"cn": "人弯下身子，把孩子裹在怀里：“勹”（《说文》：裹也，象人曲形，有所包裹），“包”从它",
              "jp": "体を丸めて赤ちゃんを包みこむ人：「勹」（つつみがまえ）、「包」の形のもと",
              "en": "a person curled over, wrapping a baby in their arms: 勹 (說文: to wrap; a person bent round something it holds), the root of 包"},
+    "lid": {"cn": "锅上平放的盖子，盖上一个把手：“亠”（《说文》没有这个部首，是后来字典查字用的，俗称“点横头”）",
+            "jp": "鍋にのせた平らな蓋と、そのつまみ：「亠」（なべぶた）、名前もこの形から",
+            "en": "a pot lid laid flat, its knob on top: 亠 (not a 說文 radical: later dictionaries made it a heading; Japanese calls it なべぶた, pot lid)"},
     "one/rods": {"cn": "算筹记数：一是一根竖筹", "jp": "算木の一は縦一本", "en": "rod numerals: 1 is one upright rod"},
     "one/finger": {"cn": "伸出一根手指表示一", "jp": "指一本で「一」", "en": "one finger up: 1"},
     "one/die": {"cn": "骰子的一点是红色的", "jp": "サイコロの一の目は赤い",
@@ -1805,7 +1838,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid"}
 
 
 def clip_file(key):
