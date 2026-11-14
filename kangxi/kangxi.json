@@ -4607,55 +4607,136 @@
                 {
                   "src": "../shared/referents/earth-01.webp",
                   "credit": "Russel Wills",
-                  "license": "CC BY-SA 2.0",
+                  "license": "CC BY-SA 2.0"
+                },
+                {
+                  "src": "../shared/referents/earth-02.webp",
+                  "credit": "United Soybean Board",
+                  "license": "CC BY 2.0"
+                },
+                {
+                  "src": "../shared/referents/earth-04.webp",
+                  "credit": "Photo by Scott Bauer, USDA Natural Resources Conservation Service.",
+                  "license": "Public domain",
                   "caption": {
-                    "cn": "田边的一堆土",
-                    "jp": "畑のそばの土の山",
-                    "en": "a heap of earth beside a field"
+                    "cn": "双手捧着一把土。植物就是从这样的土里长出来的。",
+                    "jp": "両手にすくった一握りの土。植物はこういう土から生えてくる。",
+                    "en": "A handful of soil in two hands. Plants grow out of soil like this."
                   },
                   "seg": {
                     "cn": [
                       {
-                        "t": "田边",
-                        "id": "w:田边@cn",
+                        "t": "双手",
+                        "id": "w:双手@cn",
                         "miss": 1,
                         "cards": [
-                          "g:田",
+                          null,
+                          "g:手"
+                        ]
+                      },
+                      {
+                        "t": "捧",
+                        "id": "w:捧@cn",
+                        "miss": 1,
+                        "cards": [
                           null
                         ]
+                      },
+                      {
+                        "t": "着"
+                      },
+                      {
+                        "t": "一把",
+                        "id": "w:一把@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "土",
+                        "id": "g:土"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "植物",
+                        "id": "w:植物@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:物"
+                        ]
+                      },
+                      {
+                        "t": "就是",
+                        "id": "w:就是@cn"
+                      },
+                      {
+                        "t": "从",
+                        "id": "g:从"
+                      },
+                      {
+                        "t": "这样",
+                        "id": "w:这样@cn"
                       },
                       {
                         "t": "的"
                       },
                       {
-                        "t": "一"
-                      },
-                      {
-                        "t": "堆",
-                        "id": "g:堆"
-                      },
-                      {
                         "t": "土",
                         "id": "g:土"
+                      },
+                      {
+                        "t": "里",
+                        "id": "g:里"
+                      },
+                      {
+                        "t": "长",
+                        "id": "g:長"
+                      },
+                      {
+                        "t": "出来",
+                        "id": "w:出来@cn"
+                      },
+                      {
+                        "t": "的。"
                       }
                     ],
                     "jp": [
                       {
-                        "t": "畑",
-                        "id": "w:畑@jp",
+                        "t": "両手",
+                        "id": "w:両手@jp",
                         "miss": 1,
                         "cards": [
+                          "g:两",
+                          "g:手"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "すくっ",
+                        "id": "w:すくう@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
                           null
                         ]
                       },
                       {
-                        "t": "の"
+                        "t": "た"
                       },
                       {
-                        "t": "そば",
-                        "id": "w:そば@jp",
+                        "t": "一握り",
+                        "id": "w:一握り@jp",
                         "miss": 1,
                         "cards": [
+                          "g:一",
                           null,
                           null
                         ]
@@ -4668,29 +4749,86 @@
                         "id": "g:土"
                       },
                       {
-                        "t": "の"
+                        "t": "。"
                       },
                       {
-                        "t": "山",
-                        "id": "g:山"
+                        "t": "植物",
+                        "id": "w:植物@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:物"
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "こう",
+                        "id": "w:こう@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "いう",
+                        "id": "w:いう@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "土",
+                        "id": "g:土"
+                      },
+                      {
+                        "t": "から"
+                      },
+                      {
+                        "t": "生え",
+                        "id": "w:生える@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:生",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "くる",
+                        "id": "w:くる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
                       }
                     ]
                   },
                   "hit": [
                     "土",
-                    "堆",
-                    "田"
+                    "生",
+                    "里"
                   ]
                 },
                 {
-                  "src": "../shared/referents/earth-02.webp",
-                  "credit": "United Soybean Board",
-                  "license": "CC BY 2.0"
+                  "src": "../shared/referents/earth-05.webp",
+                  "credit": "LBM1948",
+                  "license": "CC BY-SA 4.0"
                 },
                 {
-                  "src": "../shared/referents/earth-03.webp",
-                  "credit": "Siim Sepp",
-                  "license": "CC BY-SA 3.0"
+                  "src": "../shared/referents/earth-06.webp",
+                  "credit": "Amanda Slater",
+                  "license": "CC BY-SA 2.0"
                 }
               ]
             }

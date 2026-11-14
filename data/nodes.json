@@ -2443,10 +2443,22 @@
           "source": "https://www.flickr.com/photos/95352257@N06/9625489018"
         },
         {
-          "file": "earth-03.webp",
-          "credit": "Siim Sepp",
-          "license": "CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Clay-ss-2005.jpg"
+          "file": "earth-04.webp",
+          "credit": "Photo by Scott Bauer, USDA Natural Resources Conservation Service.",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:NRCSHI07028_-_Hawaii_(716090)(NRCS_Photo_Gallery).jpg"
+        },
+        {
+          "file": "earth-05.webp",
+          "credit": "LBM1948",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:California,_campos_1989_03.jpg"
+        },
+        {
+          "file": "earth-06.webp",
+          "credit": "Amanda Slater",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Furrows,_ploughed_field.jpg"
         }
       ]
     },
@@ -41024,68 +41036,6 @@
       ]
     },
     {
-      "id": "s:earth-01-cn",
-      "kind": "sentence",
-      "lang": "cn",
-      "text": "田边的一堆土",
-      "en": "a heap of earth beside a field",
-      "seg": [
-        {
-          "t": "田边",
-          "cards": [
-            "g:田",
-            null
-          ]
-        },
-        {
-          "t": "的"
-        },
-        {
-          "t": "一"
-        },
-        {
-          "t": "堆",
-          "id": "g:堆"
-        },
-        {
-          "t": "土",
-          "id": "g:土"
-        }
-      ]
-    },
-    {
-      "id": "s:earth-01-jp",
-      "kind": "sentence",
-      "lang": "jp",
-      "text": "畑のそばの土の山",
-      "en": "a heap of earth beside a field",
-      "seg": [
-        {
-          "t": "畑"
-        },
-        {
-          "t": "の"
-        },
-        {
-          "t": "そば"
-        },
-        {
-          "t": "の"
-        },
-        {
-          "t": "土",
-          "id": "g:土"
-        },
-        {
-          "t": "の"
-        },
-        {
-          "t": "山",
-          "id": "g:山"
-        }
-      ]
-    },
-    {
       "id": "s:enclosure-01-cn",
       "kind": "sentence",
       "lang": "cn",
@@ -46881,6 +46831,165 @@
         },
         {
           "t": "だ。"
+        }
+      ]
+    },
+    {
+      "id": "s:earth-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "双手捧着一把土。植物就是从这样的土里长出来的。",
+      "en": "A handful of soil in two hands. Plants grow out of soil like this.",
+      "seg": [
+        {
+          "t": "双手",
+          "cards": [
+            null,
+            "g:手"
+          ]
+        },
+        {
+          "t": "捧"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "一把",
+          "cards": [
+            "g:一",
+            null
+          ]
+        },
+        {
+          "t": "土",
+          "id": "g:土"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "植物",
+          "cards": [
+            null,
+            "g:物"
+          ]
+        },
+        {
+          "t": "就是",
+          "id": "w:就是@cn"
+        },
+        {
+          "t": "从",
+          "id": "g:从"
+        },
+        {
+          "t": "这样",
+          "id": "w:这样@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "土",
+          "id": "g:土"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "长",
+          "id": "g:長"
+        },
+        {
+          "t": "出来",
+          "id": "w:出来@cn"
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:earth-04-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "両手にすくった一握りの土。植物はこういう土から生えてくる。",
+      "en": "A handful of soil in two hands. Plants grow out of soil like this.",
+      "seg": [
+        {
+          "t": "両手",
+          "cards": [
+            "g:两",
+            "g:手"
+          ]
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "すくっ"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "一握り",
+          "cards": [
+            "g:一",
+            null,
+            null
+          ]
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "土",
+          "id": "g:土"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "植物",
+          "cards": [
+            null,
+            "g:物"
+          ]
+        },
+        {
+          "t": "は"
+        },
+        {
+          "t": "こう"
+        },
+        {
+          "t": "いう"
+        },
+        {
+          "t": "土",
+          "id": "g:土"
+        },
+        {
+          "t": "から"
+        },
+        {
+          "t": "生え",
+          "cards": [
+            "g:生",
+            null
+          ]
+        },
+        {
+          "t": "て"
+        },
+        {
+          "t": "くる"
+        },
+        {
+          "t": "。"
         }
       ]
     }
