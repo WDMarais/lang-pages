@@ -7466,10 +7466,16 @@
           "source": "https://commons.wikimedia.org/wiki/File:Male_Right_Hand_-_Kolkata_2011-04-19_2333.JPG"
         },
         {
-          "file": "right-hand-02.webp",
-          "credit": "Tim Green",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Right_hand_man_(4354079399).jpg"
+          "file": "right-hand-03.webp",
+          "credit": "peupleloup",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Quelques_%C3%A9raflures_(4691924332).jpg"
+        },
+        {
+          "file": "right-hand-04.webp",
+          "credit": "MOs810",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rece_do_gory.JPG"
         }
       ]
     },
@@ -42328,55 +42334,6 @@
       ]
     },
     {
-      "id": "s:right-hand-01-cn",
-      "kind": "sentence",
-      "lang": "cn",
-      "text": "一只张开的手",
-      "en": "an open hand",
-      "seg": [
-        {
-          "t": "一只"
-        },
-        {
-          "t": "张开",
-          "cards": [
-            "g:张",
-            "g:开"
-          ]
-        },
-        {
-          "t": "的"
-        },
-        {
-          "t": "手",
-          "id": "g:手"
-        }
-      ]
-    },
-    {
-      "id": "s:right-hand-01-jp",
-      "kind": "sentence",
-      "lang": "jp",
-      "text": "開いた手",
-      "en": "an open hand",
-      "seg": [
-        {
-          "t": "開い",
-          "cards": [
-            "g:开",
-            null
-          ]
-        },
-        {
-          "t": "た"
-        },
-        {
-          "t": "手",
-          "id": "w:手@jp"
-        }
-      ]
-    },
-    {
       "id": "s:samr-01-cn",
       "kind": "sentence",
       "lang": "cn",
@@ -46761,6 +46718,169 @@
         },
         {
           "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:right-hand-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "伸手去拿东西的这只右手，就是“又”字本来画的样子。",
+      "en": "A right hand reaching out to take something: this is what 又 first drew.",
+      "seg": [
+        {
+          "t": "伸手",
+          "cards": [
+            null,
+            "g:手"
+          ]
+        },
+        {
+          "t": "去",
+          "id": "g:去"
+        },
+        {
+          "t": "拿"
+        },
+        {
+          "t": "东西",
+          "cards": [
+            "g:东",
+            "g:西"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "右手",
+          "cards": [
+            "g:右",
+            "g:手"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "就是",
+          "id": "w:就是@cn"
+        },
+        {
+          "t": "“"
+        },
+        {
+          "t": "又",
+          "id": "g:又"
+        },
+        {
+          "t": "”"
+        },
+        {
+          "t": "字",
+          "id": "g:字"
+        },
+        {
+          "t": "本来",
+          "id": "w:本来@cn"
+        },
+        {
+          "t": "画"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "样子",
+          "id": "w:样子@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:right-hand-03-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "物を取ろうと伸ばした右手、それが「又」という字のもとの形だ。",
+      "en": "A right hand reaching out to take something: this is what 又 first drew.",
+      "seg": [
+        {
+          "t": "物",
+          "id": "g:物"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "取ろう",
+          "cards": [
+            "g:取",
+            null,
+            null
+          ]
+        },
+        {
+          "t": "と"
+        },
+        {
+          "t": "伸ばし"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "右手",
+          "id": "w:右手@jp"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "それ",
+          "id": "w:それ@jp"
+        },
+        {
+          "t": "が「"
+        },
+        {
+          "t": "又",
+          "id": "g:又"
+        },
+        {
+          "t": "」と"
+        },
+        {
+          "t": "いう"
+        },
+        {
+          "t": "字",
+          "id": "w:字@jp"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "もと"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "形",
+          "id": "w:形@jp"
+        },
+        {
+          "t": "だ。"
         }
       ]
     }
