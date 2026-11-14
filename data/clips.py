@@ -148,8 +148,6 @@ CLIPS = {
  "left-falling-stroke": svg(PAPER, stroke("M58 16 Q67 18 65 27 Q57 60 26 83 Q20 86 23 79 Q47 57 52 24 Q53 16 58 16 Z")),
  "vertical-hook": svg(PAPER, stroke("M50 20 V76 Q50 82 44 80 L34 72", filled=False)),
  "second": svg(PAPER, stroke("M30 28 H66 L30 70 Q30 78 40 78 H70 V66", filled=False)),
- "private": svg("#EFE8F4", f'  <path d="M72 30 Q44 16 28 46 Q20 74 50 78 L72 72" fill="none" stroke="{SKIN}" stroke-width="12" stroke-linecap="round"/>\n'
-   f'  <circle cx="50" cy="52" r="12" fill="#F5B942"/>\n  <rect x="46" y="48" width="8" height="8" fill="{NODE}"/>'),
  "go-slowly": svg("#F1E7D2", "\n".join([foot(40, 18, 1.1, .3, 180), foot(60, 42, 1.1, .55, 180), foot(42, 60, 1.1, .8, 180), foot(58, 76, 1.1, 1, 180)])),
  "tiny": svg("#EAF2FA", f'  <path d="M100 46 H66 Q58 46 58 54 Q58 62 66 62 H100 Z" fill="{SKIN}"/>\n'
    f'  <path d="M64 50 Q61 54 64 58" fill="none" stroke="{SKIN_D}" stroke-width="1.5"/>\n'
@@ -1033,6 +1031,38 @@ def pavilion_cap():
     return svg("#E3ECEF", "\n".join([grass, f'  {shadow}{frame}{brackets}', f'  {lanterns}{roof_g}']), wide=True)
 
 
+def guarding_arm():
+    """厶 (sī; 說文 姦衺也。韓非曰：蒼頡作字，自營爲厶: Han Feizi says that when Cang Jie
+    made the script, curling round oneself was 厶): someone at a desk, seen from above,
+    one arm curled round a coin to keep it for themselves. The arm is 厶's bent stroke,
+    down and to the left from the shoulder, then right along the bottom; the coin
+    inside the bend is the dot. The root of 私, private."""
+    desk, desk_d = "#E6D3B3", "#D2BC97"
+    top, top_d = "#5B7DB1", "#46659A"
+    hair = "#2E2622"
+    grain = "".join(f'<path d="M-20 {y} Q30 {y - 2} 120 {y + 1}" stroke="{desk_d}" stroke-width=".8" fill="none"/>'
+                    for y in (14, 41, 63, 88))
+    # shoulders and head from above, cut off by the top edge
+    body = (f'<path d="M28 -2 Q28 30 40 32 H84 Q96 30 96 -2 Z" fill="{top}"/>'
+            f'<ellipse cx="88" cy="14" rx="3" ry="4" fill="{SKIN}"/>'
+            f'<ellipse cx="62" cy="14" rx="3" ry="4" fill="{SKIN}"/>'
+            f'<ellipse cx="75" cy="12" rx="12.5" ry="13" fill="{hair}"/>'
+            f'<path d="M75 1 Q73 12 76 23" stroke="#4A3F38" stroke-width="1" fill="none"/>')
+    # the coin: the dot, inside the bend
+    coin = (f'<ellipse cx="57" cy="{58 + 1.5}" rx="9" ry="8.4" fill="#24211F" opacity=".14"/>'
+            f'<circle cx="56" cy="57" r="8.5" fill="#F5B942"/><circle cx="56" cy="57" r="6.6" fill="none" stroke="#D99A22" stroke-width="1"/>'
+            f'<rect x="53.4" y="54.4" width="5.2" height="5.2" fill="#B07818"/>')
+    # 厶's bent stroke: the arm, from the shoulder down-left, then right along the bottom
+    arm_d = "M42 26 C34 40 26 54 25 66 Q24 76 34 76 H66"
+    arm = (f'<path d="{arm_d}" transform="translate(1.5 2)" stroke="#24211F" stroke-opacity=".14" stroke-width="13" '
+           f'stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
+           f'<path d="{arm_d}" stroke="{top}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
+           f'<path d="M30 46 Q27 56 27 64" stroke="{top_d}" stroke-width="1.2" fill="none" stroke-linecap="round"/>'
+           f'<path d="M64 69.5 H70 Q76 69.5 76 74 Q76 80 70 80 H64 Z" fill="{SKIN}"/>'
+           f'<path d="M70 71 Q72.5 70.5 73 73 M70 74 Q73 73.5 73.5 76.5" stroke="{SKIN_D}" stroke-width=".8" fill="none"/>')
+    return svg(desk, "\n".join([f'  {grain}', f'  {coin}', f'  {body}{arm}']))
+
+
 # Complaints (the 不满 theme): each situation is two beats. The complaint itself goes
 # through a channel (the shop's chat, a hotline, a form); the spoken part comes after,
 # venting to a friend. Generic shop look (an orange header), no real app's logo or layout.
@@ -1716,7 +1746,7 @@ CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in ran
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
               "enclosure": sheepfold(), "hiding-enclosure": hiding_nook(),
-              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid(), "cap": pavilion_cap()})
+              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid(), "cap": pavilion_cap(), "private": guarding_arm()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1883,7 +1913,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid", "cap"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid", "cap", "private"}
 
 
 def clip_file(key):

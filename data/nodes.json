@@ -46610,6 +46610,159 @@
           "t": "。"
         }
       ]
+    },
+    {
+      "id": "s:private-clip-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "把东西圈在自己身边，就是“私”：韩非子说，“自环者谓之私”。",
+      "en": "Curling something in close to yourself is 私, private: Han Feizi says \"what curls round itself is called 私\".",
+      "seg": [
+        {
+          "t": "把"
+        },
+        {
+          "t": "东西",
+          "cards": [
+            "g:东",
+            "g:西"
+          ]
+        },
+        {
+          "t": "圈"
+        },
+        {
+          "t": "在",
+          "id": "g:在"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "身边",
+          "cards": [
+            "g:身",
+            null
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "就是",
+          "id": "w:就是@cn"
+        },
+        {
+          "t": "“"
+        },
+        {
+          "t": "私"
+        },
+        {
+          "t": "”："
+        },
+        {
+          "t": "韩非子",
+          "cards": [
+            null,
+            "g:非",
+            "g:子"
+          ]
+        },
+        {
+          "t": "说",
+          "id": "g:说"
+        },
+        {
+          "t": "，“"
+        },
+        {
+          "t": "自",
+          "id": "g:自"
+        },
+        {
+          "t": "环"
+        },
+        {
+          "t": "者",
+          "id": "g:者"
+        },
+        {
+          "t": "谓"
+        },
+        {
+          "t": "之",
+          "id": "g:之"
+        },
+        {
+          "t": "私"
+        },
+        {
+          "t": "”。"
+        }
+      ]
+    },
+    {
+      "id": "s:private-clip-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "自分のまわりを囲いこむのが「私」だと、韓非子は言う。",
+      "en": "Han Feizi says that enclosing what is around yourself is 私, private.",
+      "seg": [
+        {
+          "t": "自分",
+          "id": "w:自分@jp"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "まわり"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "囲いこむ",
+          "cards": [
+            "g:围",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "t": "のが「"
+        },
+        {
+          "t": "私"
+        },
+        {
+          "t": "」だと、"
+        },
+        {
+          "t": "韓非子",
+          "cards": [
+            null,
+            "g:非",
+            "g:子"
+          ]
+        },
+        {
+          "t": "は"
+        },
+        {
+          "t": "言う",
+          "id": "w:言う@jp"
+        },
+        {
+          "t": "。"
+        }
+      ]
     }
   ]
 }
