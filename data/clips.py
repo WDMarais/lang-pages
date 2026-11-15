@@ -1995,6 +1995,14 @@ SOLIDS = {"eight/die": "d8"}
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
 LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid", "cap", "private", "ten", "enter"}
 
+# Family files: data/clip-families/<family>.py, one per drawing family, so that parallel
+# sessions (scripts/worktree.sh) each edit their own file instead of the same
+# CLIPS.update / LEADS lines here. Each file runs in this module's namespace, in name
+# order, after everything above: it uses the helpers directly (walker(), svg(), text() …)
+# and registers with CLIPS.update({...}), CAPTIONS.update({...}), LEADS |= {...}.
+for _family in sorted((paths.DATA / "clip-families").glob("*.py")):
+    exec(compile(_family.read_text(encoding="utf-8"), str(_family), "exec"), globals())
+
 
 def clip_file(key):
     slug, _, variant = key.partition("/")
