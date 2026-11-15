@@ -1,0 +1,17 @@
+# Build outputs (data/build.py writes them; they are committed because deploy is
+# build-free). merge=generated keeps main's copy on a merge or rebase instead of
+# conflicting, and scripts/integrate.sh then rebuilds them from the merged sources.
+# The driver is local git config, set by scripts/dev-setup.sh:
+#   git config merge.generated.name "build output: keep ours, rebuild after"
+#   git config merge.generated.driver true
+# Keep this list in step with what the build writes (strace a build to check).
+data/nodes.json         merge=generated
+data/edges.json         merge=generated
+data/bindings.json      merge=generated
+characters/characters.json merge=generated
+kangxi/kangxi.json      merge=generated
+kangxi/radical.html     merge=generated
+kinds/**                merge=generated
+strokes/strokes.json    merge=generated
+zhuyin/data.json        merge=generated
+audio/*/manifest.json   merge=generated

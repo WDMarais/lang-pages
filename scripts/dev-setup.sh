@@ -25,6 +25,14 @@ fi
 echo "==> git hooks"
 git config core.hooksPath scripts/hooks
 
+echo "==> merge driver for build outputs (.gitattributes: merge=generated)"
+git config merge.generated.name "build output: keep ours, rebuild after"
+git config merge.generated.driver true
+if [[ -d addons/.git ]]; then
+  git -C addons config merge.generated.name "build output: keep ours, rebuild after"
+  git -C addons config merge.generated.driver true
+fi
+
 echo ""
 echo "done — pre-commit lint active:"
 echo "  JS:     eslint (braces-always)   ·  npm run lint / lint:fix"
