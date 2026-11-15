@@ -122,6 +122,85 @@ def foot(x, y, s=1, op=1, rot=0):
             f'<circle cx="6" cy="-12.5" r="1.8"/><circle cx="8.5" cy="-10" r="1.6"/></g>')
 
 
+# The motion family's walker (入 夂 夊 廴 彳 辵 癶 至): one person in profile, facing
+# right, feet at (0, 0), about 34 tall. walker() draws the figure in a static mid-stride
+# pose, the one a still view (a thumbnail, rsvg, prefers-reduced-motion) shows;
+# walk_css() animates it: the legs and arms swing, and the whole figure goes from
+# x0 to x1 over `dur` seconds, then fades and starts again. A clip varies the path, the
+# pace (`step`, seconds per stride) and the scene, never the figure.
+WALK_TOP, WALK_LEGS, WALK_HAIR = "#5B7DB1", "#3E4A5C", "#2E2622"
+
+
+def walker(x, y):
+    def leg(cls, rot):
+        return (f'<g class="{cls}" transform="translate(0 -15) rotate({rot})">'
+                f'<path d="M0 0 V14" stroke="{WALK_LEGS}" stroke-width="4.4" stroke-linecap="round"/>'
+                f'<path d="M-1 14.5 H4" stroke="#2A2A2A" stroke-width="3" stroke-linecap="round"/></g>')
+
+    def arm(cls, rot):
+        return (f'<g class="{cls}" transform="translate(0 -27) rotate({rot})">'
+                f'<path d="M0 0 V11" stroke="{WALK_TOP}" stroke-width="3.6" stroke-linecap="round"/>'
+                f'<circle cy="12" r="1.9" fill="{SKIN}"/></g>')
+
+    shade = '<ellipse cy="0.5" rx="7" ry="1.6" fill="#24211F" opacity=".15"/>'
+    body = (f'<path d="M0 -28 V-15" stroke="{WALK_TOP}" stroke-width="7" stroke-linecap="round"/>'
+            f'<circle cx="0.6" cy="-33" r="4.6" fill="{SKIN}"/>'
+            f'<path d="M-4.4 -33 Q-4 -38.5 1 -38 Q5 -37.6 5 -35 Q1 -35.6 -1.4 -34 Q-1.6 -31 -3.6 -30 Z" fill="{WALK_HAIR}"/>')
+    # far limbs first, near limbs over the body
+    return (f'<g transform="translate({x} {y})"><g class="walker">{shade}{arm("arm-far", 20)}{leg("leg-far", -22)}'
+            f'{body}{leg("leg-near", 22)}{arm("arm-near", -20)}</g></g>')
+
+
+def walk_css(x0, x1, dur=6, step=.9, swing=24):
+    """The walker's animation, relative to its static pose at walker(x, y): it starts
+    x0 - x along and ends x1 - x along, walking for 80% of `dur`, then fades out."""
+    return (f'<style>'
+            f'.walker{{animation:walk {dur}s linear infinite}}'
+            f'@keyframes walk{{0%{{transform:translateX({x0}px);opacity:0}}6%{{opacity:1}}80%{{transform:translateX({x1}px);opacity:1}}'
+            f'92%,100%{{transform:translateX({x1}px);opacity:0}}}}'
+            f'.leg-near,.arm-far{{animation:swingA {step}s ease-in-out infinite alternate}}'
+            f'.leg-far,.arm-near{{animation:swingB {step}s ease-in-out infinite alternate}}'
+            f'@keyframes swingA{{from{{transform:translate(0,var(--y)) rotate({swing}deg)}}to{{transform:translate(0,var(--y)) rotate(-{swing}deg)}}}}'
+            f'@keyframes swingB{{from{{transform:translate(0,var(--y)) rotate(-{swing}deg)}}to{{transform:translate(0,var(--y)) rotate({swing}deg)}}}}'
+            f'.leg-near,.leg-far{{--y:-15px}}.arm-near,.arm-far{{--y:-27px}}'
+            f'@media (prefers-reduced-motion:reduce){{.walker,.leg-near,.leg-far,.arm-near,.arm-far{{animation:none}}}}'
+            f'</style>')
+
+
+def doorway_walk():
+    """入 (rù; 說文 内也: to go in): a house cut away from the side like a section drawing,
+    its front door open, and the walker going through it from the grass outside onto the
+    lit floor inside. The wall above the door and the roof are drawn over the walker, so
+    they pass under them and are inside. The still pose is just over the threshold."""
+    floor_y = 82
+    sky, grass, room, floor_c = "#DCEAF2", "#B8C98A", "#F4D9A2", "#C9A577"
+    cut, roof_c, frame = "#9C8A72", "#4A5560", "#7A5A3A"
+    wx, ww = 46, 5              # the front wall: outer face and thickness, cut through
+    back = 100 + WIDE - 6       # the back wall's inner face
+    door_top, eave = 36, 24
+    outside = f'<rect x="{-WIDE:g}" y="{floor_y}" width="{wx + WIDE:g}" height="{100 - floor_y}" fill="{grass}"/>'
+    inside = (f'<rect x="{wx}" y="{eave}" width="{100 + WIDE - wx:g}" height="{floor_y - eave}" fill="{room}"/>'
+              f'<rect x="{wx}" y="{floor_y}" width="{100 + WIDE - wx:g}" height="{100 - floor_y}" fill="{floor_c}"/>'
+              # lamp light: a pale pool on the floor under a hanging lamp
+              f'<ellipse cx="88" cy="{floor_y + 1}" rx="20" ry="3" fill="#FFF3D6" opacity=".7"/>'
+              f'<path d="M88 {eave} V40" stroke="#5A4A3A" stroke-width=".8"/>'
+              f'<path d="M82 46 Q82 40 88 40 Q94 40 94 46 Z" fill="#3E4A5C"/><ellipse cx="88" cy="46.6" rx="3" ry="1.4" fill="#FFE9A8"/>'
+              # a table by the back wall
+              f'<rect x="96" y="66" width="16" height="2.6" fill="#8C6A44"/><path d="M98 68 V{floor_y} M110 68 V{floor_y}" stroke="#8C6A44" stroke-width="1.8"/>'
+              # the door leaf, swung open inward against the inside of the front wall
+              f'<path d="M{wx + ww} {door_top} L{wx + ww + 11} {door_top + 4} V{floor_y + 3} L{wx + ww} {floor_y}Z" fill="#9A6B42"/>'
+              f'<circle cx="{wx + ww + 9}" cy="{(door_top + floor_y) / 2 + 3}" r="1" fill="#E2C46A"/>'
+              f'<rect x="{back}" y="{eave}" width="6" height="{floor_y - eave}" fill="{cut}"/>')
+    # over the walker: the cut wall above the door with its lintel, the threshold, the roof
+    front = (f'<rect x="{wx}" y="{eave}" width="{ww}" height="{door_top - eave}" fill="{cut}"/>'
+             f'<rect x="{wx - .5}" y="{door_top - 2.2}" width="{ww + 1}" height="2.6" fill="{frame}"/>'
+             f'<rect x="{wx - 1}" y="{floor_y - .6}" width="{ww + 2}" height="2" fill="{frame}"/>'
+             f'<path d="M{wx - 12} {eave} L{wx + 2} {eave - 12} H{100 + WIDE:g} V{eave} Z" fill="{roof_c}"/>'
+             f'<path d="M{wx - 12} {eave} H{100 + WIDE:g}" stroke="#36404A" stroke-width="1.6"/>')
+    w = walker(wx + 12, floor_y)
+    return svg(sky, "\n".join([walk_css(-62, 34), f'  {outside}{inside}', f'  {w}', f'  {front}']), wide=True)
+
+
 def paw(x, y):
     return (f'<g transform="translate({x} {y})"><ellipse cx="0" cy="3" rx="5" ry="4"/>'
             f'<circle cx="-6" cy="-3" r="2"/><circle cx="-2" cy="-6" r="2"/><circle cx="2.5" cy="-6" r="2"/><circle cx="6" cy="-3" r="2"/></g>')
@@ -1746,7 +1825,7 @@ CLIPS.update({f"{NUMBERS[n]}/carton": carton(n, NUMERALS[n], "kai") for n in ran
 CLIPS.update({"divide": mooncake_divided()})
 CLIPS.update({"box": side_box(), "open-box": pit(), "down-box": far_gate(), "cover": covered_basket(),
               "enclosure": sheepfold(), "hiding-enclosure": hiding_nook(),
-              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid(), "cap": pavilion_cap(), "private": guarding_arm()})
+              "roof": deep_house(), "wrap": wrapping_person(), "lid": pot_lid(), "cap": pavilion_cap(), "private": guarding_arm(), "enter": doorway_walk()})
 CLIPS.update({"complain/shop-chat": shop_chat(), "vent/shop": shop_vent()})
 CLIPS.update({"together/film": film_together(), "leave/film": film_leave(), "look-for/film": film_look_for(),
               "forget/film": film_forget(), "unhappy/film": film_unhappy(), "so-so/film": film_reaction()})
@@ -1819,6 +1898,7 @@ CAPTIONS = {
     "two/type": {"cn": "楷体、宋体、黑体的“二”", "jp": "楷書体・明朝体・ゴシック体の「二」", "en": "二 in kai, song and hei type"},
     "ten/rods": {"cn": "算筹记数：十是十位上一根横筹，个位空着", "jp": "算木の十は十の位に横一本、一の位は空き",
                  "en": "rod numerals: 10 is one rod across in the tens place, the units place left empty"},
+    "enter": {"cn": "从门外走进屋里，这就是“入”", "jp": "戸口から家の中へ入っていく", "en": "going through the door from outside into the house: 入"},
     "ten/fingers": {"cn": "两只手有十个手指", "jp": "両手の指は十本", "en": "two hands, ten fingers"},
     "ten/bowling": {"cn": "保龄球有十个球瓶", "jp": "ボウリングのピンは十本", "en": "ten-pin bowling: ten pins"},
     "ten/type": {"cn": "楷体、宋体、黑体的“十”", "jp": "楷書体・明朝体・ゴシック体の「十」", "en": "十 in kai, song and hei type"},
@@ -1913,7 +1993,7 @@ SOLIDS = {"eight/die": "d8"}
 
 # Clips that take a radical page's big slot ahead of the photos (otherwise a photo with
 # an example sentence leads): where the drawing, not a photo, shows the sense best.
-LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid", "cap", "private", "ten"}
+LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure", "roof", "wrap", "lid", "cap", "private", "ten", "enter"}
 
 
 def clip_file(key):
