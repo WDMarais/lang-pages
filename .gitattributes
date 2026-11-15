@@ -15,3 +15,13 @@ kinds/**                merge=generated
 strokes/strokes.json    merge=generated
 zhuyin/data.json        merge=generated
 audio/*/manifest.json   merge=generated
+
+# Shared JSON sources that parallel sessions each add records to: merged record by
+# record (scripts/merge-json.py), so two branches' additions don't conflict. Only the
+# same value changed two ways does, with the usual markers. Set by scripts/dev-setup.sh:
+#   git config merge.keyed.driver "python3 scripts/merge-json.py %O %A %B %P"
+data/sentences.json     merge=keyed
+data/referents.json     merge=keyed
+data/words.json         merge=keyed
+draft/kangxi/notes.json merge=keyed
+draft/kangxi/gallery.json merge=keyed

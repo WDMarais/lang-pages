@@ -7,7 +7,9 @@
 # Run it from the main checkout, on main, with a clean tree. Generated files
 # (.gitattributes: merge=generated) never conflict: git keeps main's copy and this
 # script rebuilds them from the merged sources, so they come out as if one session had
-# done all the work. A conflict anywhere else is a real one: the script stops and names
+# done all the work. The shared JSON sources (merge=keyed: sentences, referents, words,
+# the draft notes and gallery) merge record by record, so two branches' additions don't
+# conflict. A conflict anywhere else is a real one: the script stops and names
 # the files; resolve them, `git add` them, and re-run (the merge stays open meanwhile).
 #
 # The build runs with audio by default (the audio manifests are generated too; a
@@ -33,7 +35,9 @@ ROOT="$(git -C "$(dirname "$0")/.." rev-parse --show-toplevel)"
 cd "$ROOT"
 [[ "$(git worktree list --porcelain | awk 'NR==1{print $2}')" == "$ROOT" ]] || { echo "run this from the main checkout, not a worktree" >&2; exit 1; }
 [[ "$(git branch --show-current)" == main ]] || { echo "not on main" >&2; exit 1; }
-git config merge.generated.driver >/dev/null || { echo "merge driver missing: run bash scripts/dev-setup.sh (or see .gitattributes)" >&2; exit 1; }
+for drv in generated keyed; do
+  git config "merge.$drv.driver" >/dev/null || { echo "merge driver $drv missing: run bash scripts/dev-setup.sh (or see .gitattributes)" >&2; exit 1; }
+done
 
 has_addons=0
 [[ -d addons/.git ]] && git -C addons rev-parse -q --verify "refs/heads/$branch" >/dev/null && has_addons=1
