@@ -56,6 +56,12 @@ is the short list of things that are easy to get wrong.
 ## Local tooling
 
 - **Dev server already runs on :8765** — don't start a duplicate.
+- **Parallel sessions:** `bash scripts/worktree.sh new <name>` makes a worktree on branch
+  `<name>` (core + addons) with the gitignored assets linked and a free port for its
+  own dev server. Merge back from the main checkout with `bash scripts/integrate.sh <name>`:
+  build outputs (`.gitattributes` `merge=generated`) never conflict; it rebuilds them and
+  runs the gate, and commits only with `--commit`. Needs the merge driver from
+  `scripts/dev-setup.sh`.
 - **graph-api** (GraphQL over the graph, for rejoin-hunting): `npm --prefix graph-api run seed`
   then `npm --prefix graph-api run start` (:4000). Query `referents(near:"…"){ id label denotedBy{ id glyph } }`
   to find an existing referent before minting. It's a *lagging* projection rebuilt from the
