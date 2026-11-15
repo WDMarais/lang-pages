@@ -30,9 +30,11 @@ WT_DIR="$MAIN/.claude/worktrees"
 
 usage() { sed -n '2,8p' "$0" | sed 's/^# \{0,1\}//'; exit 2; }
 
+# a port no server listens on and no other worktree was given (its .port file), so
+# worktrees made before their servers start still get one each
 free_port() {
   local p=${1:-8766}
-  while (exec 3<>"/dev/tcp/127.0.0.1/$p") 2>/dev/null; do p=$((p + 1)); done
+  while (exec 3<>"/dev/tcp/127.0.0.1/$p") 2>/dev/null || grep -qxF "$p" "$WT_DIR"/*.port 2>/dev/null; do p=$((p + 1)); done
   echo "$p"
 }
 
@@ -66,6 +68,7 @@ cmd_new() {
   done
 
   port=${port:-$(free_port 8766)}
+  echo "$port" > "$WT_DIR/$name.port"
   cat <<EOF
 worktree  $wt
 branch    $name (core$( [[ -d "$wt/addons" ]] && echo " + addons"))
@@ -91,6 +94,7 @@ cmd_rm() {
   done
   find "$wt/audio" -maxdepth 2 -name '*.mp3' -delete
   git -C "$MAIN" worktree remove "$wt"
+  rm -f "$WT_DIR/$name.port"
   git -C "$MAIN" branch -d "$name" 2>/dev/null || echo "branch $name kept (not merged into main)"
 }
 

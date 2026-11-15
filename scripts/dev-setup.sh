@@ -32,6 +32,9 @@ if [[ -d addons/.git ]]; then
   git -C addons config merge.generated.name "build output: keep ours, rebuild after"
   git -C addons config merge.generated.driver true
 fi
+echo "==> merge driver for shared JSON sources (.gitattributes: merge=keyed)"
+git config merge.keyed.name "JSON sources: merge by record"
+git config merge.keyed.driver "python3 scripts/merge-json.py %O %A %B %P"
 
 echo ""
 echo "done — pre-commit lint active:"
