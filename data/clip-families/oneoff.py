@@ -91,18 +91,22 @@ def back_to_back():
 def from_behind(cx, hair_end, top, hair):
     """A girl from behind, head-and-shoulders down to the tile's foot; her hair falls to
     `hair_end` (y). The head is centred at (cx, 40)."""
-    hy, r = 40, 11.5
-    torso = f'<path d="M{cx - 19} 100 V76 Q{cx - 19} 60 {cx} 60 Q{cx + 19} 60 {cx + 19} 76 V100 Z" fill="{top}"/>'
-    neck = f'<rect x="{cx - 4.5}" y="{hy + 6}" width="9" height="{60 - hy - 4}" rx="3" fill="{SKIN_D}"/>'
+    hy, r = 40, 12
+    # a broad neck that slopes out into the shoulders, so the figure reads as a person
+    # rather than a head on a stalk
+    neck = f'<rect x="{cx - 6.5}" y="{hy + 6}" width="13" height="18" rx="4" fill="{SKIN_D}"/>'
+    torso = (f'<path d="M{cx - 6.5} 59 Q{cx - 8} 64.5 {cx - 18} 66 Q{cx - 26} 68 {cx - 26} 80 V100 '
+             f'H{cx + 26} V80 Q{cx + 26} 68 {cx + 18} 66 Q{cx + 8} 64.5 {cx + 6.5} 59 Z" fill="{top}"/>'
+             f'<path d="M{cx - 7} 62.5 Q{cx} 66 {cx + 7} 62.5" stroke="#00000026" stroke-width="1.4" fill="none"/>')
     ears = "".join(f'<ellipse cx="{cx + d * (r - .5)}" cy="{hy + 2}" rx="2.2" ry="3.2" fill="{SKIN}"/>' for d in (-1, 1))
-    w = r + 1.5 if hair_end > 70 else r + .8
+    w = r + 1.5 if hair_end > 70 else r + 2.6   # the short cut is a full bob
     fall = (f'<path d="M{cx - r} {hy} Q{cx - w - 1.5} {(hy + hair_end) / 2} {cx - w + 2} {hair_end} '
             f'Q{cx} {hair_end + 5} {cx + w - 2} {hair_end} Q{cx + w + 1.5} {(hy + hair_end) / 2} {cx + r} {hy} Z" fill="{hair}"/>')
     strands = (f'<path d="M{cx - 4} {hy + 4} Q{cx - 5} {(hy + hair_end) / 2} {cx - 4.5} {hair_end - 2} '
                f'M{cx + 4} {hy + 4} Q{cx + 5} {(hy + hair_end) / 2} {cx + 4.5} {hair_end - 2}" '
                f'stroke="#00000033" stroke-width="1" fill="none"/>')
     tie = f'<rect x="{cx - 4}" y="{hy + 11}" width="8" height="3" rx="1.5" fill="#E0A63A"/>' if hair_end > 70 else ""
-    return f'<g>{torso}{neck}{ears}<circle cx="{cx}" cy="{hy}" r="{r}" fill="{hair}"/>{fall}{strands}{tie}</g>'
+    return f'<g>{neck}{torso}{ears}<circle cx="{cx}" cy="{hy}" r="{r}" fill="{hair}"/>{fall}{strands}{tie}</g>'
 
 
 def long_hair():
@@ -282,12 +286,42 @@ def altar_wine():
              f'<circle cx="10" cy="{ty - 5.6}" r="4.4" fill="#E08A3A"/><circle cx="18" cy="{ty - 5.6}" r="4.4" fill="#E08A3A"/>'
              f'<circle cx="14" cy="{ty - 11.8}" r="4.4" fill="#E9963F"/>')
     back = f'<g filter="url(#dim)">{tablet}{candles}{fruit}</g>'
-    scent = "".join(f'<path d="M{x} {ty - 46} q-3 -5 0 -10 q3 -5 0 -10" stroke="#C99A3A" stroke-width="1.6" fill="none" '
+    scent = "".join(f'<path d="M{x} {ty - 46} q-3 -5 0 -10 q3 -5 0 -10" stroke="#C9657A" stroke-width="1.6" fill="none" '
                     f'stroke-linecap="round" opacity=".85"/>' for x in (jx + 1, jx + 6))
     return svg(wall, "\n".join([DIM, f'  {ground(floor, "#C9B39A")}', f'  {back}', f'  {table}',
                                 f'  {jue(jx, ty)}', f'  {scent}']), wide=True)
 
 
+def sunrise_field():
+    """The built-in `morning` clip (sun on the horizon over a ploughed field, a tent),
+    redrawn with the dawn in it: a warm band low in the sky, rays, mist on the field,
+    and birds heading out. Replaces CLIPS["morning"] (same key, same file)."""
+    hz = 58
+    sky = (f'<rect x="0" y="0" width="100" height="{hz}" fill="#F3D3C2"/>'
+           f'<rect x="0" y="{hz - 30}" width="100" height="30" fill="#F8DDB4"/>'
+           f'<rect x="0" y="{hz - 14}" width="100" height="14" fill="#FBE6B8"/>')
+    glow = f'<circle cx="50" cy="{hz}" r="27" fill="#FCEBC0"/>'
+    rays = "".join(f'<path d="M{50 + 23 * math.cos(math.radians(a)):.1f} {hz - 23 * math.sin(math.radians(a)):.1f} '
+                   f'L{50 + 33 * math.cos(math.radians(a)):.1f} {hz - 33 * math.sin(math.radians(a)):.1f}" '
+                   f'stroke="#F2A93A" stroke-width="2.4" stroke-linecap="round"/>' for a in range(10, 180, 20))
+    birds = "".join(f'<path d="M{x - 3.2} {y - 1.4} Q{x - 1.4} {y - 2} {x} {y} Q{x + 1.4} {y - 2} {x + 3.2} {y - 1.4}" '
+                    f'stroke="#5A4A44" stroke-width="1.1" fill="none" stroke-linecap="round"/>'
+                    for x, y in [(18, 18), (26, 13), (31, 21)])
+    field = (f'<rect x="0" y="{hz}" width="100" height="{100 - hz}" fill="#8DAA5B"/>'
+             '<g fill="none" stroke="#6E8A43" stroke-width="3"><path d="M50 60 L8 100"/><path d="M50 60 L32 100"/>'
+             '<path d="M50 60 L68 100"/><path d="M50 60 L92 100"/></g>'
+             f'<rect x="0" y="{hz}" width="100" height="5" fill="#F6EEDC" opacity=".55"/>')
+    tent = ('<path d="M68 92 Q80 72 92 92 Z" fill="#EDE5D6"/>'
+            '<path d="M80 92 V78 M74 92 L77 80 M86 92 L83 80" stroke="#B9AE98" stroke-width="1.5"/>')
+    return svg("#F9DDB8", "\n".join([f'  {sky}', f'  {glow}', f'  {rays}', f'  <circle cx="50" cy="{hz}" r="18" fill="#F5B942"/>',
+                                     f'  {birds}', f'  {field}', f'  {tent}']))
+
+
+CLIPS["morning"] = sunrise_field()
+
+
+# 大 and 小 have no lead: the dogs sit among the photos at one size, so the page shows
+# several big (or small) things at once and the shared bigness is what you see.
 CLIPS.update({
     "big/dogs": two_dogs("big"),
     "small/dogs": two_dogs("small"),
@@ -325,5 +359,5 @@ CAPTIONS.update({
                                "en": "scented wine in a bronze jue on the ancestral altar: 鬯 is the fragrant millet wine offered to bring the spirits down (說文)"},
 })
 
-LEADS |= {"big/dogs", "small/dogs", "compare/back-to-back", "long/hair", "tall/sunflowers",
+LEADS |= {"compare/back-to-back", "long/hair", "tall/sunflowers",
           "shoot/corded-arrow", "morning/window", "sacrificial-wine/altar"}
