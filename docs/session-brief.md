@@ -69,7 +69,16 @@ another family's clip), write a log note on the card and leave it for the integr
 - Every card in scope is either committed on your branch or has a log note saying why
   not.
 - `git status` is clean in the worktree and in its `addons/`.
-- Your last message is a **review batch**: one line per card, with its full link on your
-  port, what you did, and what you'd like the user to pick. The user picks, you apply
-  the picks and commit, then tell the integrator the branch is ready (a log note on
-  parallel-run-1.md).
+- Your questions are on the **review page**, http://localhost:8765/review/, not in a list
+  of links. It finds the radicals your branch changed by itself (diffing kangxi.json, the
+  draft gallery and notes, and sentences against main) and shows the new images and
+  sentences inline. You only add the question for each one, with pick buttons:
+
+      python3 scripts/review.py ask 37 "Drawing or a photo as the lead?" -o drawing -o "a photo"
+      python3 scripts/review.py changes    # check what the page will show for your branch
+
+  Your last message is then short: how many cards, and "review at
+  http://localhost:8765/review/ (tab <name>)". When the user says the picks are in,
+  `python3 scripts/review.py picks` prints them (a pick plus an optional note per
+  radical). Apply them and commit, then tell the integrator the branch is ready (a log
+  note on parallel-run-1.md).

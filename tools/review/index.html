@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Branch review</title>
+<style>
+:root {
+  --bg: #f5f2ea; --card: #fffdf8; --ink: #1d1b16; --muted: #5d574b; --line: #d9d2c2;
+  --accent: #9c3d1c; --accent-bg: #f6e3d8; --new: #2f6b2f; --new-bg: #e2f0dc;
+  --gone: #8a2a2a; --gone-bg: #f5dede; --done: #2f6b2f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17150f; --card: #221f18; --ink: #efe9dc; --muted: #b5ad9c; --line: #3b362b;
+    --accent: #f0a07c; --accent-bg: #4a2a1c; --new: #9fd69a; --new-bg: #1f3a1d;
+    --gone: #f0a0a0; --gone-bg: #4a2222; --done: #9fd69a;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 1rem/1.5 system-ui, "Noto Sans CJK SC", "Noto Sans CJK JP", sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: .6rem 1rem; display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; }
+header h1 { font-size: 1.2rem; margin: 0 1rem 0 0; }
+.tab { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
+  padding: .3rem .9rem; font: inherit; cursor: pointer; }
+.tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.tab .n { opacity: .8; font-size: .85em; margin-left: .3em; }
+.hint { color: var(--muted); font-size: .9rem; margin-left: auto; }
+main { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+.wt-head { display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; margin: 1rem 0 .5rem; color: var(--muted); }
+.wt-head b { color: var(--ink); font-size: 1.3rem; }
+.item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 1rem;
+  padding: 1rem 1.2rem; scroll-margin-top: 5rem; }
+.item.cur { outline: 3px solid var(--accent); outline-offset: 2px; }
+.item.answered { border-left: 6px solid var(--done); }
+.item-top { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.glyph { font-size: 3.2rem; line-height: 1; font-family: "Noto Serif CJK SC", "Noto Serif CJK JP", serif; }
+.num { color: var(--muted); font-size: 1rem; }
+.links a { color: var(--accent); margin-right: .9rem; }
+.badges { display: flex; gap: .4rem; flex-wrap: wrap; }
+.badge { font-size: .85rem; padding: .1rem .55rem; border-radius: 6px; background: var(--accent-bg); }
+.question { font-size: 1.15rem; margin: .8rem 0 .4rem; font-weight: 600; }
+h4 { margin: 1rem 0 .4rem; font-size: .95rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; }
+.grid.small { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+figure { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg); }
+figure.new { border: 2px solid var(--new); }
+figure.gone { border: 2px dashed var(--gone); opacity: .7; }
+figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; cursor: zoom-in; background: #fff; }
+figcaption { padding: .4rem .6rem; font-size: .9rem; }
+figcaption .tag { font-size: .75rem; font-weight: 700; padding: 0 .35rem; border-radius: 4px; margin-right: .3rem; }
+.tag.new { background: var(--new-bg); color: var(--new); }
+.tag.gone { background: var(--gone-bg); color: var(--gone); }
+.cap-en { color: var(--muted); }
+details.ctx summary { cursor: pointer; color: var(--muted); margin-top: .8rem; }
+.sent { margin: .3rem 0; padding: .5rem .7rem; background: var(--bg); border-radius: 8px; }
+.sent .t { font-size: 1.2rem; }
+.sent .e { color: var(--muted); font-size: .9rem; }
+.answer { margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--line); }
+.opts { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .6rem; }
+.opt { font: inherit; padding: .45rem 1rem; border-radius: 8px; border: 2px solid var(--line); background: var(--card);
+  color: var(--ink); cursor: pointer; }
+.opt .k { color: var(--muted); font-size: .8rem; margin-right: .4rem; }
+.opt[aria-pressed="true"] { border-color: var(--done); background: var(--new-bg); font-weight: 600; }
+textarea { width: 100%; min-height: 3.2rem; font: inherit; padding: .5rem; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.saved { font-size: .85rem; color: var(--done); min-height: 1.2em; }
+.empty { color: var(--muted); padding: 2rem; text-align: center; }
+#lb { position: fixed; inset: 0; background: rgba(0,0,0,.85); display: none; align-items: center; justify-content: center; z-index: 10; cursor: zoom-out; }
+#lb.on { display: flex; }
+#lb img { max-width: 96vw; max-height: 92vh; background: #fff; }
+@media (max-width: 600px) { .hint { display: none; } .grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Branch review</h1>
+  <div id="tabs"></div>
+  <span class="hint">j / k next · 1–9 pick · n note · r refresh</span>
+</header>
+<main id="main"><p class="empty">Loading…</p></main>
+<div id="lb"><img alt=""></div>
+
+<script>
+// What the worktrees changed, radical by radical (scripts/review.py snapshot via the dev
+// server's /review/api), with each session's question and the user's pick saved back.
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const imgUrl = src => src.startsWith('../') ? src.slice(2) : src.startsWith('img/') ? '/draft/kangxi/' + src : src;
+let data = null;
+let cur = 0;
+const getTab = () => { try { return localStorage.getItem('review:tab'); } catch { return null; } };
+const setTab = t => { try { localStorage.setItem('review:tab', t); } catch { /* per-viewer only */ } };
+
+function fig(im, kind) {
+  const cap = im.caption || {};
+  const tag = kind === 'new' ? '<span class="tag new">NEW</span>' : kind === 'gone' ? '<span class="tag gone">DROPPED</span>' : '';
+  const text = cap.cn || cap.jp || im.title || '';
+  return `<figure class="${kind || ''}"><img loading="lazy" src="${esc(imgUrl(im.src || im.file))}" alt="">
+    <figcaption>${tag}${esc(text)}${cap.en ? `<div class="cap-en">${esc(cap.en)}</div>` : ''}${im.tier ? `<div class="cap-en">tier: ${esc(im.tier)}</div>` : ''}</figcaption></figure>`;
+}
+
+// A radical's draft notes in a line: the ceiling, and the photos' tiers counted.
+function notesText({ before, after }) {
+  const a = after || {}, b = before || {};
+  const tiers = n => Object.values((n || {}).images || {}).reduce((m, im) => (m[im.tier || '?'] = (m[im.tier || '?'] || 0) + 1, m), {});
+  const ta = tiers(a), tb = tiers(b);
+  const bits = [];
+  if (a.ceiling !== b.ceiling) bits.push(`ceiling: ${esc(b.ceiling || '–')} → <b>${esc(a.ceiling || '–')}</b>`);
+  const tierBits = Object.keys({ ...ta, ...tb }).filter(t => ta[t] !== tb[t]).map(t => `${esc(t)} ${tb[t] || 0} → ${ta[t] || 0}`);
+  if (tierBits.length) bits.push('photo tiers: ' + tierBits.join(', '));
+  const rest = Object.keys({ ...a, ...b }).filter(k => k !== 'ceiling' && k !== 'images' && JSON.stringify(a[k]) !== JSON.stringify(b[k]));
+  if (rest.length) bits.push('also changed: ' + rest.map(esc).join(', '));
+  return bits.join('<br>') || 'notes rewritten (same content)';
+}
+
+function itemHtml(w, it, idx) {
+  const port = w.port;
+  const live = port ? `http://localhost:${port}` : '';
+  const q = it.question;
+  const p = it.pick || {};
+  const badges = [
+    it.added?.length && `+${it.added.length} on the page`,
+    it.removed?.length && `−${it.removed.length} dropped`,
+    it.recaptioned?.length && `${it.recaptioned.length} recaptioned`,
+    it.reordered && 'reordered',
+    it.gallery?.length && `+${it.gallery.length} draft photos (${it.gallery_total} in pool)`,
+    it.notes && 'draft notes',
+    it.sentences?.length && `${it.sentences.length} sentence(s)`,
+    it.unchanged && 'no change found',
+  ].filter(Boolean).map(b => `<span class="badge">${esc(b)}</span>`).join('');
+  const opts = (q?.options || []).map((o, i) =>
+    `<button class="opt" data-opt="${esc(o)}" aria-pressed="${p.pick === o}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('');
+  const others = (it.images || []).filter(im => !(it.added || []).some(a => a.src === im.src));
+  return `<article class="item${p.pick || p.note ? ' answered' : ''}" data-idx="${idx}" data-wt="${esc(w.name)}" data-num="${it.num}">
+    <div class="item-top">
+      <span class="glyph">${esc(it.glyph)}</span>
+      <div><div class="num">Kangxi ${it.num}</div>
+        <div class="links">${live ? `<a href="${live}/kangxi/${it.num}/" target="_blank">page</a><a href="${live}/draft/kangxi/${it.num}/" target="_blank">draft</a>` : ''}</div></div>
+      <div class="badges">${badges}</div>
+    </div>
+    ${q ? `<div class="question">${esc(q.q)}</div>` : ''}
+    ${it.added?.length ? `<h4>New on the page</h4><div class="grid">${it.added.map(im => fig(im, 'new')).join('')}</div>` : ''}
+    ${it.recaptioned?.length ? `<h4>Recaptioned</h4><div class="grid">${it.recaptioned.map(im => fig(im)).join('')}</div>` : ''}
+    ${it.removed?.length ? `<h4>Dropped</h4><div class="grid small">${it.removed.map(im => fig(im, 'gone')).join('')}</div>` : ''}
+    ${it.gallery?.length ? `<h4>New in the draft pool</h4><div class="grid small">${it.gallery.map(im => fig(im, 'new')).join('')}</div>` : ''}
+    ${it.sentences?.length ? `<h4>Sentences</h4>${it.sentences.map(s => `<div class="sent"><div class="t">${esc(s.lang?.toUpperCase())} · ${esc(s.text)}</div><div class="e">${esc(s.en)}${s.checked ? '' : ' · unchecked'}</div></div>`).join('')}` : ''}
+    ${it.notes ? `<h4>Draft notes</h4><div class="sent">${notesText(it.notes)}</div>` : ''}
+    ${others.length ? `<details class="ctx"><summary>The rest of the page (${others.length})</summary><div class="grid small">${others.map(im => fig(im)).join('')}</div></details>` : ''}
+    <div class="answer">
+      ${opts ? `<div class="opts">${opts}</div>` : ''}
+      <textarea placeholder="${q ? 'Note for the session (optional)' : 'Anything to change? Leave empty if it’s fine.'}">${esc(p.note)}</textarea>
+      <div class="saved">${p.at ? `saved ${esc(p.at.slice(11, 16))}` : ''}</div>
+    </div>
+  </article>`;
+}
+
+function render() {
+  const wts = data.worktrees;
+  let tab = getTab();
+  if (!wts.some(w => w.name === tab)) {
+    tab = (wts.find(w => w.items.some(it => !it.pick)) || wts[0] || {}).name;
+  }
+  document.getElementById('tabs').innerHTML = wts.map(w => {
+    const open = w.items.filter(it => !it.pick).length;
+    return `<button class="tab" data-tab="${esc(w.name)}" aria-pressed="${w.name === tab}">${esc(w.name)}<span class="n">${open ? open + ' open' : w.items.length ? '✓' : '–'}</span></button>`;
+  }).join(' ');
+  const w = wts.find(x => x.name === tab);
+  const main = document.getElementById('main');
+  if (!w) { main.innerHTML = '<p class="empty">No worktrees.</p>'; return; }
+  const state = [`${w.ahead} commit(s) ahead of main`, w.dirty ? 'uncommitted changes' : 'clean', w.port ? `:${w.port}` : 'no port'].join(' · ');
+  main.innerHTML = `<div class="wt-head"><b>${esc(w.name)}</b><span>${esc(state)}</span>${w.error ? `<span>error: ${esc(w.error)}</span>` : ''}</div>`
+    + (w.items.length ? w.items.map((it, i) => itemHtml(w, it, i)).join('') : '<p class="empty">Nothing changed on this branch yet.</p>');
+  cur = Math.min(cur, w.items.length - 1);
+  mark(false);
+}
+
+async function load() {
+  const r = await fetch('/review/api', { cache: 'no-store' });
+  data = await r.json();
+  render();
+}
+
+async function save(art, patch) {
+  const wt = data.worktrees.find(x => x.name === art.dataset.wt);
+  const it = wt.items.find(x => x.num === +art.dataset.num);
+  const p = { pick: '', note: '', ...(it.pick || {}), ...patch };
+  const r = await fetch('/review/picks', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ worktree: wt.name, num: it.num, pick: p.pick, note: p.note }) });
+  const out = art.querySelector('.saved');
+  if (!r.ok) { out.textContent = 'not saved: ' + r.status; return; }
+  it.pick = p.pick || p.note ? { ...p, at: new Date().toISOString() } : null;
+  art.classList.toggle('answered', !!(p.pick || p.note));
+  out.textContent = 'saved ' + new Date().toTimeString().slice(0, 5);
+  const open = wt.items.filter(x => !x.pick).length;
+  document.querySelector(`.tab[data-tab="${wt.name}"] .n`).textContent = open ? open + ' open' : '✓';
+}
+
+function mark(scroll = true) {
+  const arts = [...document.querySelectorAll('.item')];
+  arts.forEach((a, i) => a.classList.toggle('cur', i === cur));
+  if (scroll && arts[cur]) arts[cur].scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('.tab');
+  if (t) { setTab(t.dataset.tab); cur = 0; render(); window.scrollTo(0, 0); return; }
+  const o = e.target.closest('.opt');
+  if (o) {
+    const art = o.closest('.item');
+    const on = o.getAttribute('aria-pressed') !== 'true';
+    art.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', 'false'));
+    o.setAttribute('aria-pressed', String(on));
+    cur = +art.dataset.idx; mark(false);
+    save(art, { pick: on ? o.dataset.opt : '' });
+    return;
+  }
+  const img = e.target.closest('figure img');
+  if (img) { const lb = document.getElementById('lb'); lb.querySelector('img').src = img.src; lb.classList.add('on'); return; }
+  if (e.target.closest('#lb')) document.getElementById('lb').classList.remove('on');
+});
+
+let timer = null;
+document.addEventListener('input', e => {
+  if (e.target.tagName !== 'TEXTAREA') return;
+  const art = e.target.closest('.item');
+  clearTimeout(timer);
+  timer = setTimeout(() => save(art, { note: e.target.value }), 600);
+});
+
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'TEXTAREA') { if (e.key === 'Escape') e.target.blur(); return; }
+  const arts = document.querySelectorAll('.item');
+  if (e.key === 'Escape') document.getElementById('lb').classList.remove('on');
+  else if (e.key === 'j' && cur < arts.length - 1) { cur++; mark(); }
+  else if (e.key === 'k' && cur > 0) { cur--; mark(); }
+  else if (e.key === 'n' && arts[cur]) { e.preventDefault(); arts[cur].querySelector('textarea').focus(); }
+  else if (e.key === 'r') load();
+  else if (/^[1-9]$/.test(e.key) && arts[cur]) arts[cur].querySelectorAll('.opt')[+e.key - 1]?.click();
+});
+
+load();
+</script>
+</body>
+</html>

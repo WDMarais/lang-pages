@@ -13,6 +13,10 @@ download): POST /draft/kangxi/notes saves the draft gallery's notes to the revie
 inbox (paths.INBOX, outside the repo). It never touches draft/kangxi/notes.json —
 that is merged after review, by data/draft-notes.py.
 
+/review/ (local only too) is the branch review across the parallel worktrees: what each
+one changed, radical by radical, with the session's questions; picks are POSTed to
+/review/picks. The diff and the files are scripts/review.py's.
+
     python3 scripts/dev-server.py            # :8765, the repo root
     python3 scripts/dev-server.py 9000
 """
@@ -28,6 +32,9 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "data"))
 import paths  # noqa: E402  (data/ isn't a package; the one shared path lives there)
 
+sys.path.insert(0, str(ROOT / "scripts"))
+import review  # noqa: E402
+
 INBOX_FILES = {"/draft/kangxi/notes": "kangxi-notes.json"}
 MAX_BODY = 4 * 1024 * 1024
 
@@ -35,6 +42,7 @@ MAX_BODY = 4 * 1024 * 1024
 ROUTES = [
     (re.compile(r"^/kangxi/[^/.]+/?$"), "/kangxi/radical.html"),
     (re.compile(r"^/draft/kangxi/[0-9]+/?$"), "/draft/kangxi/radical.html"),
+    (re.compile(r"^/review/?$"), "/tools/review/index.html"),   # dev only, not in nginx
 ]
 
 
@@ -55,7 +63,17 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Cache-Control", "no-cache")
         super().end_headers()
 
+    def send_json(self, obj, code=200):
+        out = json.dumps(obj, ensure_ascii=False).encode()
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(out)))
+        self.end_headers()
+        self.wfile.write(out)
+
     def do_GET(self):
+        if self.path.partition("?")[0] == "/review/api":
+            return self.send_json(review.snapshot(ROOT))
         self.route()
         super().do_GET()
 
@@ -64,6 +82,8 @@ class Handler(SimpleHTTPRequestHandler):
         super().do_HEAD()
 
     def do_POST(self):
+        if self.path.partition("?")[0] == "/review/picks":
+            return self.post_pick()
         name = INBOX_FILES.get(self.path.partition("?")[0])
         if not name:
             return self.send_error(404)
@@ -87,6 +107,19 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(out)))
         self.end_headers()
         self.wfile.write(out)
+
+
+    def post_pick(self):
+        size = int(self.headers.get("Content-Length") or 0)
+        if not 0 < size <= 64 * 1024:
+            return self.send_error(413 if size else 400)
+        try:
+            b = json.loads(self.rfile.read(size))
+            path = review.save_pick(str(b["worktree"]), int(b["num"]), str(b.get("pick") or ""),
+                                    str(b.get("note") or ""), ROOT)
+        except (ValueError, KeyError, TypeError) as e:
+            return self.send_error(400, str(e))
+        self.send_json({"path": str(path)})
 
 
 def main():
