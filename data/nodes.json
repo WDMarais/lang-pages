@@ -6521,27 +6521,7 @@
     {
       "id": "r:do-not",
       "kind": "referent",
-      "label": "do not",
-      "images": [
-        {
-          "file": "do-not-01.webp",
-          "credit": "Novi Komala",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:My_pregnant_sister_-_19138432790.jpg"
-        },
-        {
-          "file": "do-not-02.webp",
-          "credit": "Philippe Put",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Maternity_shot_with_toddler.jpg"
-        },
-        {
-          "file": "do-not-03.webp",
-          "credit": "Mysteryang",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg"
-        }
-      ]
+      "label": "do not"
     },
     {
       "id": "g:到",
@@ -14301,8 +14281,67 @@
       "cnExAudioKey": "mu3",
       "jpAudioKey": "bu",
       "jpExAudioKey": "mai",
+      "senses": [
+        {
+          "gloss": "do not",
+          "denotes": "do-not",
+          "cn": {
+            "readings": [
+              "wú"
+            ],
+            "audioKeys": [
+              "wu2"
+            ]
+          },
+          "jp": {
+            "readings": [
+              "ブ"
+            ],
+            "audioKeys": [
+              "bu"
+            ]
+          }
+        },
+        {
+          "gloss": "mother (as 母, its form in 每 毒 毓)",
+          "denotes": "mother",
+          "cn": {
+            "readings": [
+              "wú"
+            ],
+            "audioKeys": [
+              "wu2"
+            ]
+          }
+        }
+      ],
       "strokes": 4,
       "kangxi": 80
+    },
+    {
+      "id": "r:mother",
+      "kind": "referent",
+      "label": "mother",
+      "images": [
+        {
+          "file": "do-not-01.webp",
+          "credit": "Novi Komala",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:My_pregnant_sister_-_19138432790.jpg"
+        },
+        {
+          "file": "do-not-02.webp",
+          "credit": "Philippe Put",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Maternity_shot_with_toddler.jpg"
+        },
+        {
+          "file": "do-not-03.webp",
+          "credit": "Mysteryang",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg"
+        }
+      ]
     },
     {
       "id": "g:毌",
@@ -14337,11 +14376,6 @@
       "jpAudioKey": "haha",
       "jpExAudioKey": "umi",
       "strokes": 5
-    },
-    {
-      "id": "r:mother",
-      "kind": "referent",
-      "label": "mother"
     },
     {
       "id": "g:毎",
@@ -47241,7 +47275,7 @@
       ]
     },
     {
-      "id": "s:oneself-01-cn",
+      "id": "s:oneself-analects-01-cn",
       "kind": "sentence",
       "lang": "cn",
       "text": "《论语》说：“己所不欲，勿施于人。”自己不想要的，就不要加给别人。",
@@ -47337,7 +47371,7 @@
       ]
     },
     {
-      "id": "s:oneself-01-jp",
+      "id": "s:oneself-analects-01-jp",
       "kind": "sentence",
       "lang": "jp",
       "text": "『論語』に「己の欲せざる所は人に施すこと勿かれ」とある。自分がされたくないことは、人にもしない。",
@@ -47441,11 +47475,11 @@
       ]
     },
     {
-      "id": "s:nothing-01-cn",
+      "id": "s:not-01-cn",
       "kind": "sentence",
       "lang": "cn",
-      "text": "“无”就是“没有”：无人机就是上面没有人驾驶的飞机。",
-      "en": "无 means \"there is none\": a 无人机 (drone) is an aircraft with no one on board flying it.",
+      "text": "“无”就是“没有”：无人机是上面没有人驾驶的飞机，这块牌子不让无人机飞。",
+      "en": "无 means \"there is none\": a 无人机 (drone) is an aircraft with no one on board flying it, and this sign says no drones.",
       "seg": [
         {
           "t": "“"
@@ -47483,8 +47517,8 @@
           ]
         },
         {
-          "t": "就是",
-          "id": "w:就是@cn"
+          "t": "是",
+          "id": "g:是"
         },
         {
           "t": "上面",
@@ -47518,16 +47552,52 @@
           ]
         },
         {
+          "t": "，"
+        },
+        {
+          "t": "这块",
+          "cards": [
+            "g:这",
+            null
+          ]
+        },
+        {
+          "t": "牌子",
+          "cards": [
+            "g:牌",
+            "g:子"
+          ]
+        },
+        {
+          "t": "不让",
+          "cards": [
+            "g:不",
+            "g:让"
+          ]
+        },
+        {
+          "t": "无人机",
+          "cards": [
+            "g:无",
+            "g:人",
+            "g:机"
+          ]
+        },
+        {
+          "t": "飞",
+          "id": "g:飞"
+        },
+        {
           "t": "。"
         }
       ]
     },
     {
-      "id": "s:nothing-01-jp",
+      "id": "s:not-01-jp",
       "kind": "sentence",
       "lang": "jp",
-      "text": "「无」は「無」の古い別の形で、今の中国では「無」をこう書く。「無人機」は人が乗っていない飛行機のことだ。",
-      "en": "无 is an old variant of 無, and today's China writes 無 this way. A 無人機 is an aircraft with no one aboard.",
+      "text": "「无」は「無」の古い別の形で、今の中国では「無」をこう書く。この看板は、人が乗っていない無人機を飛ばすなと言っている。",
+      "en": "无 is an old variant of 無, and today's China writes 無 this way. This sign says not to fly drones, aircraft with no one aboard.",
       "seg": [
         {
           "t": "「"
@@ -47593,18 +47663,20 @@
           "t": "書く"
         },
         {
-          "t": "。「"
+          "t": "。"
         },
         {
-          "t": "無人機",
+          "t": "この"
+        },
+        {
+          "t": "看板",
           "cards": [
-            null,
-            "g:人",
-            "g:机"
+            "g:看",
+            null
           ]
         },
         {
-          "t": "」は"
+          "t": "は、"
         },
         {
           "t": "人",
@@ -47626,26 +47698,44 @@
           "t": "ない"
         },
         {
-          "t": "飛行機",
+          "t": "無人機",
           "cards": [
-            "g:飛",
-            "g:行",
+            null,
+            "g:人",
             "g:机"
           ]
         },
         {
-          "t": "の"
+          "t": "を"
         },
         {
-          "t": "こと"
+          "t": "飛ばす",
+          "cards": [
+            "g:飛",
+            null,
+            null
+          ]
         },
         {
-          "t": "だ。"
+          "t": "なと"
+        },
+        {
+          "t": "言っ",
+          "id": "w:言う@jp"
+        },
+        {
+          "t": "て"
+        },
+        {
+          "t": "いる"
+        },
+        {
+          "t": "。"
         }
       ]
     },
     {
-      "id": "s:do-not-01-cn",
+      "id": "s:do-not-idiom-01-cn",
       "kind": "sentence",
       "lang": "cn",
       "text": "“毋”就是“不要”，比如成语“宁缺毋滥”：宁可少一点，也不要随便凑数。",
@@ -47742,7 +47832,7 @@
       ]
     },
     {
-      "id": "s:do-not-01-jp",
+      "id": "s:do-not-idiom-01-jp",
       "kind": "sentence",
       "lang": "jp",
       "text": "漢文では「毋」を「なかれ」と読み、「するな」という禁止を表す。「母」と違い、中を一本の線が貫く。",
@@ -47857,7 +47947,7 @@
       ]
     },
     {
-      "id": "s:clan-01-cn",
+      "id": "s:clan-surnames-01-cn",
       "kind": "sentence",
       "lang": "cn",
       "text": "中国人口最多的三个姓氏是王、李、张。",
@@ -47922,7 +48012,7 @@
       ]
     },
     {
-      "id": "s:clan-01-jp",
+      "id": "s:clan-surnames-01-jp",
       "kind": "sentence",
       "lang": "jp",
       "text": "日本の法律では、名字のことを「氏」という。一番多い氏は佐藤だ。",
@@ -48001,8 +48091,8 @@
       "id": "s:use-01-cn",
       "kind": "sentence",
       "lang": "cn",
-      "text": "黑猩猩会用树枝钓白蚁：把细树枝伸进蚁穴，再抽出来吃上面的白蚁。",
-      "en": "Chimpanzees use twigs to fish for termites: they push a thin twig into the nest, pull it out and eat the termites on it.",
+      "text": "黑猩猩会用工具：这只黑猩猩拿方块当锤子，砸石台上的坚果。在野外，它们还会用细树枝钓白蚁。",
+      "en": "Chimpanzees use tools: this one uses a block as a hammer to crack a nut on a stone. In the wild they also fish for termites with thin twigs.",
       "seg": [
         {
           "t": "黑猩猩",
@@ -48020,20 +48110,109 @@
           "t": "用"
         },
         {
-          "t": "树枝"
-        },
-        {
-          "t": "钓"
-        },
-        {
-          "t": "白蚁",
+          "t": "工具",
           "cards": [
-            "g:白",
+            "g:工",
+            "g:具"
+          ]
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "黑猩猩",
+          "cards": [
+            "g:黑",
+            null,
             null
           ]
         },
         {
-          "t": "：把"
+          "t": "拿"
+        },
+        {
+          "t": "方块",
+          "cards": [
+            "g:方",
+            null
+          ]
+        },
+        {
+          "t": "当",
+          "id": "g:当"
+        },
+        {
+          "t": "锤子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "砸"
+        },
+        {
+          "t": "石台",
+          "cards": [
+            "g:石",
+            "g:台"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "坚果",
+          "cards": [
+            null,
+            "g:果"
+          ]
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "野外",
+          "cards": [
+            null,
+            "g:外"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "它们",
+          "id": "w:它们@cn"
+        },
+        {
+          "t": "还",
+          "id": "g:还"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "用"
         },
         {
           "t": "细",
@@ -48043,47 +48222,7 @@
           "t": "树枝"
         },
         {
-          "t": "伸进",
-          "cards": [
-            null,
-            "g:进"
-          ]
-        },
-        {
-          "t": "蚁穴",
-          "cards": [
-            null,
-            "g:穴"
-          ]
-        },
-        {
-          "t": "，"
-        },
-        {
-          "t": "再",
-          "id": "g:再"
-        },
-        {
-          "t": "抽出来",
-          "cards": [
-            null,
-            "g:出",
-            "g:来"
-          ]
-        },
-        {
-          "t": "吃",
-          "id": "g:吃"
-        },
-        {
-          "t": "上面",
-          "cards": [
-            "g:上",
-            "g:面"
-          ]
-        },
-        {
-          "t": "的"
+          "t": "钓"
         },
         {
           "t": "白蚁",
@@ -48101,8 +48240,8 @@
       "id": "s:use-01-jp",
       "kind": "sentence",
       "lang": "jp",
-      "text": "チンパンジーは道具を用いる。細い枝をシロアリの塚に差し込み、シロアリを釣って食べる。",
-      "en": "Chimpanzees use tools: they poke a thin twig into a termite mound and fish the termites out to eat.",
+      "text": "チンパンジーは道具を用いる。このチンパンジーは四角いブロックを金づちがわりにして、石の台の上の木の実を割ろうとしている。",
+      "en": "Chimpanzees use tools: this one is using a square block as a hammer to crack a nut on a stone block.",
       "seg": [
         {
           "t": "チンパンジー"
@@ -48128,61 +48267,96 @@
           "t": "。"
         },
         {
-          "t": "細い",
+          "t": "この"
+        },
+        {
+          "t": "チンパンジー"
+        },
+        {
+          "t": "は"
+        },
+        {
+          "t": "四角い",
           "cards": [
-            "g:细",
+            "g:四",
+            "g:角",
             null
           ]
         },
         {
-          "t": "枝"
+          "t": "ブロック"
         },
         {
           "t": "を"
         },
         {
-          "t": "シロアリ"
+          "t": "金づち",
+          "cards": [
+            "g:金",
+            null,
+            null
+          ]
         },
         {
-          "t": "の"
-        },
-        {
-          "t": "塚"
+          "t": "がわり"
         },
         {
           "t": "に"
         },
         {
-          "t": "差し込み",
+          "t": "し",
+          "id": "w:する@jp"
+        },
+        {
+          "t": "て、"
+        },
+        {
+          "t": "石",
+          "id": "w:石@jp"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "台",
+          "id": "g:台"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "木の実",
           "cards": [
-            "g:差",
+            "g:木",
             null,
-            null,
-            null
+            "g:实"
           ]
-        },
-        {
-          "t": "、"
-        },
-        {
-          "t": "シロアリ"
         },
         {
           "t": "を"
         },
         {
-          "t": "釣っ"
+          "t": "割ろう"
+        },
+        {
+          "t": "と"
+        },
+        {
+          "t": "し",
+          "id": "w:する@jp"
         },
         {
           "t": "て"
         },
         {
-          "t": "食べる",
-          "cards": [
-            "g:食",
-            null,
-            null
-          ]
+          "t": "いる"
         },
         {
           "t": "。"
@@ -48190,7 +48364,7 @@
       ]
     },
     {
-      "id": "s:wrong-01-cn",
+      "id": "s:wrong-clip-cn",
       "kind": "sentence",
       "lang": "cn",
       "text": "《说文》说，“非”画的是鸟垂下的两只翅膀，左右相背，所以是“违背”“不是”的意思。",
@@ -48316,14 +48490,109 @@
       ]
     },
     {
-      "id": "s:wrong-01-jp",
+      "id": "s:wrong-clip-jp",
       "kind": "sentence",
       "lang": "jp",
-      "text": "「非常口」の「非」は「…でない」という意味で、「非常」は「ふだんでない」ということだ。",
-      "en": "The 非 in 非常口 (emergency exit) means \"not\": 非常 is \"not the usual\".",
+      "text": "『説文』によると、「非」は鳥の左右の翼が背中合わせに開いた形で、「…でない」の意味になった。「非常口」の「非」もこれだ。",
+      "en": "The Shuowen says 非 is a bird's two wings spread back to back, hence \"not\". The 非 of 非常口 (emergency exit) is this one.",
       "seg": [
         {
-          "t": "「"
+          "t": "『"
+        },
+        {
+          "t": "説文",
+          "cards": [
+            "g:说",
+            "g:文"
+          ]
+        },
+        {
+          "t": "』に"
+        },
+        {
+          "t": "よる"
+        },
+        {
+          "t": "と、「"
+        },
+        {
+          "t": "非",
+          "id": "g:非"
+        },
+        {
+          "t": "」は"
+        },
+        {
+          "t": "鳥",
+          "id": "g:鳥"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "左右",
+          "id": "w:左右@jp"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "翼"
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "背中合わせ",
+          "cards": [
+            null,
+            "g:中",
+            "g:合",
+            null,
+            null
+          ]
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "開い",
+          "cards": [
+            "g:开",
+            null
+          ]
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "形",
+          "id": "w:形@jp"
+        },
+        {
+          "t": "で、「…で"
+        },
+        {
+          "t": "ない"
+        },
+        {
+          "t": "」の"
+        },
+        {
+          "t": "意味",
+          "cards": [
+            "g:意",
+            "g:味"
+          ]
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "なっ"
+        },
+        {
+          "t": "た。「"
         },
         {
           "t": "非常口",
@@ -48341,54 +48610,11 @@
           "id": "g:非"
         },
         {
-          "t": "」は「…で"
+          "t": "」も"
         },
         {
-          "t": "ない"
-        },
-        {
-          "t": "」と"
-        },
-        {
-          "t": "いう"
-        },
-        {
-          "t": "意味",
-          "cards": [
-            "g:意",
-            "g:味"
-          ]
-        },
-        {
-          "t": "で、「"
-        },
-        {
-          "t": "非常",
-          "cards": [
-            "g:非",
-            "g:常"
-          ]
-        },
-        {
-          "t": "」は「"
-        },
-        {
-          "t": "ふだん"
-        },
-        {
-          "t": "で"
-        },
-        {
-          "t": "ない"
-        },
-        {
-          "t": "」と"
-        },
-        {
-          "t": "いう"
-        },
-        {
-          "t": "こと"
+          "t": "これ",
+          "id": "w:これ@jp"
         },
         {
           "t": "だ。"
@@ -48396,7 +48622,7 @@
       ]
     },
     {
-      "id": "s:stopping-01-cn",
+      "id": "s:stopping-yijing-01-cn",
       "kind": "sentence",
       "lang": "cn",
       "text": "八卦里的“艮”代表山。《易经》说：“艮，止也。”像山一样停住不动。",
@@ -48501,7 +48727,7 @@
       ]
     },
     {
-      "id": "s:stopping-01-jp",
+      "id": "s:stopping-yijing-01-jp",
       "kind": "sentence",
       "lang": "jp",
       "text": "「艮（うしとら）」は北東の方角で、昔から鬼門とされてきた。",
@@ -48575,7 +48801,7 @@
       ]
     },
     {
-      "id": "s:distinguish-01-cn",
+      "id": "s:distinguish-clip-cn",
       "kind": "sentence",
       "lang": "cn",
       "text": "《说文》说，“釆”画的是野兽的脚印：看脚印就能分辨是什么动物，所以是“辨别”的意思。",
@@ -48712,7 +48938,7 @@
       ]
     },
     {
-      "id": "s:distinguish-01-jp",
+      "id": "s:distinguish-clip-jp",
       "kind": "sentence",
       "lang": "jp",
       "text": "『説文』によると、「釆」は獣の足跡の形で、足跡で獣を見分けることから「わける」意味になった。「番」の上にも入っている。",
@@ -48842,6 +49068,830 @@
         },
         {
           "t": "いる"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:oneself-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这是法国画家伯努瓦一七八六年画的自己。画家画自己，叫“自画像”。",
+      "en": "This is the French painter Benoist, painted by herself in 1786. A painter's picture of themselves is a self-portrait.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "法国",
+          "id": "w:法国@cn"
+        },
+        {
+          "t": "画家",
+          "cards": [
+            null,
+            "g:家"
+          ]
+        },
+        {
+          "t": "伯努瓦",
+          "cards": [
+            null,
+            null,
+            "g:瓦"
+          ]
+        },
+        {
+          "t": "一七八六年"
+        },
+        {
+          "t": "画"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "画家",
+          "cards": [
+            null,
+            "g:家"
+          ]
+        },
+        {
+          "t": "画"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "叫",
+          "id": "g:叫"
+        },
+        {
+          "t": "“"
+        },
+        {
+          "t": "自画像",
+          "cards": [
+            "g:自",
+            null,
+            "g:像"
+          ]
+        },
+        {
+          "t": "”。"
+        }
+      ]
+    },
+    {
+      "id": "s:oneself-02-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "フランスの画家ブノワが1786年に描いた自画像。自画像とは、画家が自己の姿を描いた絵だ。",
+      "en": "A self-portrait the French painter Benoist painted in 1786: a painter's picture of themselves.",
+      "seg": [
+        {
+          "t": "フランス"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "画家",
+          "cards": [
+            null,
+            "g:家"
+          ]
+        },
+        {
+          "t": "ブノワ",
+          "cards": [
+            null,
+            "g:𠂉",
+            null
+          ]
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "1786"
+        },
+        {
+          "t": "年",
+          "id": "w:年@jp"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "描い"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "自画像",
+          "cards": [
+            "g:自",
+            null,
+            "g:像"
+          ]
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "自画像",
+          "cards": [
+            "g:自",
+            null,
+            "g:像"
+          ]
+        },
+        {
+          "t": "とは、"
+        },
+        {
+          "t": "画家",
+          "cards": [
+            null,
+            "g:家"
+          ]
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "姿"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "描い"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "絵"
+        },
+        {
+          "t": "だ。"
+        }
+      ]
+    },
+    {
+      "id": "s:clan-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这是苏格兰氏族的地图：在苏格兰高地，每个氏族都有自己的一片土地。",
+      "en": "A map of the Scottish clans: in the Highlands, each clan had its own stretch of land.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "苏格兰"
+        },
+        {
+          "t": "氏族",
+          "cards": [
+            "g:氏",
+            null
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "地图",
+          "cards": [
+            "g:地",
+            "g:図"
+          ]
+        },
+        {
+          "t": "：在"
+        },
+        {
+          "t": "苏格兰"
+        },
+        {
+          "t": "高地",
+          "cards": [
+            "g:高",
+            "g:地"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "每个",
+          "cards": [
+            "g:毎",
+            "g:个"
+          ]
+        },
+        {
+          "t": "氏族",
+          "cards": [
+            "g:氏",
+            null
+          ]
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "一片"
+        },
+        {
+          "t": "土地",
+          "cards": [
+            "g:土",
+            "g:地"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:clan-01-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "スコットランドの氏族の地図。ハイランドでは、氏族ごとに土地が分かれていた。",
+      "en": "A map of the Scottish clans: in the Highlands, the land was divided clan by clan.",
+      "seg": [
+        {
+          "t": "スコットランド",
+          "cards": [
+            null,
+            null,
+            null,
+            "g:ト",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "氏族",
+          "cards": [
+            "g:氏",
+            null
+          ]
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "地図",
+          "cards": [
+            "g:地",
+            "g:図"
+          ]
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "ハイランド"
+        },
+        {
+          "t": "では、"
+        },
+        {
+          "t": "氏族",
+          "cards": [
+            "g:氏",
+            null
+          ]
+        },
+        {
+          "t": "ごと"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "土地",
+          "cards": [
+            "g:土",
+            "g:地"
+          ]
+        },
+        {
+          "t": "が"
+        },
+        {
+          "t": "分かれ",
+          "cards": [
+            "g:分",
+            null,
+            null
+          ]
+        },
+        {
+          "t": "て"
+        },
+        {
+          "t": "い"
+        },
+        {
+          "t": "た。"
+        }
+      ]
+    },
+    {
+      "id": "s:defiant-clip-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "《说文》说：“艮，很也。”两只眼睛互相瞪着，谁也不让谁。",
+      "en": "The Shuowen says 艮 is defiance: two pairs of eyes glaring at each other, neither giving way.",
+      "seg": [
+        {
+          "t": "《"
+        },
+        {
+          "t": "说文",
+          "cards": [
+            "g:说",
+            "g:文"
+          ]
+        },
+        {
+          "t": "》"
+        },
+        {
+          "t": "说",
+          "id": "g:说"
+        },
+        {
+          "t": "：“"
+        },
+        {
+          "t": "艮",
+          "id": "g:艮"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "。”"
+        },
+        {
+          "t": "两只"
+        },
+        {
+          "t": "眼睛"
+        },
+        {
+          "t": "互相",
+          "cards": [
+            null,
+            "g:相"
+          ]
+        },
+        {
+          "t": "瞪"
+        },
+        {
+          "t": "着，"
+        },
+        {
+          "t": "谁",
+          "id": "g:谁"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "不让",
+          "cards": [
+            "g:不",
+            "g:让"
+          ]
+        },
+        {
+          "t": "谁",
+          "id": "g:谁"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:defiant-clip-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "『説文』によると、「艮」は目をむいてにらみ合い、どちらも引かない様子だ。",
+      "en": "The Shuowen says 艮 is glaring at each other, neither side backing down.",
+      "seg": [
+        {
+          "t": "『"
+        },
+        {
+          "t": "説文",
+          "cards": [
+            "g:说",
+            "g:文"
+          ]
+        },
+        {
+          "t": "』に"
+        },
+        {
+          "t": "よる"
+        },
+        {
+          "t": "と、「"
+        },
+        {
+          "t": "艮",
+          "id": "g:艮"
+        },
+        {
+          "t": "」は"
+        },
+        {
+          "t": "目",
+          "id": "w:目@jp"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "むい"
+        },
+        {
+          "t": "て"
+        },
+        {
+          "t": "にらみ合い",
+          "cards": [
+            null,
+            null,
+            null,
+            "g:合",
+            null
+          ]
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "どちら"
+        },
+        {
+          "t": "も"
+        },
+        {
+          "t": "引か",
+          "id": "w:引く@jp"
+        },
+        {
+          "t": "ない"
+        },
+        {
+          "t": "様子",
+          "cards": [
+            "g:样",
+            "g:子"
+          ]
+        },
+        {
+          "t": "だ。"
+        }
+      ]
+    },
+    {
+      "id": "s:mother-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "《说文》说，“母”像怀着孩子的女人。“毋”中间不是两点，而是一笔，意思是“不要”。",
+      "en": "The Shuowen says 母 is a woman carrying a child. 毋 has one stroke in the middle instead of two dots, and means \"do not\".",
+      "seg": [
+        {
+          "t": "《"
+        },
+        {
+          "t": "说文",
+          "cards": [
+            "g:说",
+            "g:文"
+          ]
+        },
+        {
+          "t": "》"
+        },
+        {
+          "t": "说",
+          "id": "g:说"
+        },
+        {
+          "t": "，“"
+        },
+        {
+          "t": "母",
+          "id": "g:母"
+        },
+        {
+          "t": "”"
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "怀着",
+          "cards": [
+            null,
+            "g:着"
+          ]
+        },
+        {
+          "t": "孩子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "女人",
+          "id": "w:女人@cn"
+        },
+        {
+          "t": "。“"
+        },
+        {
+          "t": "毋",
+          "id": "g:毋"
+        },
+        {
+          "t": "”"
+        },
+        {
+          "t": "中间",
+          "id": "w:中间@cn"
+        },
+        {
+          "t": "不是",
+          "cards": [
+            "g:不",
+            "g:是"
+          ]
+        },
+        {
+          "t": "两点"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "而是",
+          "cards": [
+            "g:而",
+            "g:是"
+          ]
+        },
+        {
+          "t": "一笔"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "意思",
+          "cards": [
+            "g:意",
+            "g:思"
+          ]
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "“"
+        },
+        {
+          "t": "不要",
+          "id": "w:不要@cn"
+        },
+        {
+          "t": "”。"
+        }
+      ]
+    },
+    {
+      "id": "s:mother-01-jp",
+      "kind": "sentence",
+      "lang": "jp",
+      "text": "『説文』によると、「母」は子をみごもった女の形だ。中の二つの点を一本の線にした「毋」は、「…するな」という意味になる。",
+      "en": "The Shuowen says 母 is the shape of a woman with child. 毋, with the two dots made one line, means \"don't\".",
+      "seg": [
+        {
+          "t": "『"
+        },
+        {
+          "t": "説文",
+          "cards": [
+            "g:说",
+            "g:文"
+          ]
+        },
+        {
+          "t": "』に"
+        },
+        {
+          "t": "よる"
+        },
+        {
+          "t": "と、「"
+        },
+        {
+          "t": "母",
+          "id": "w:母@jp"
+        },
+        {
+          "t": "」は"
+        },
+        {
+          "t": "子",
+          "id": "g:子"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "みごもっ"
+        },
+        {
+          "t": "た"
+        },
+        {
+          "t": "女",
+          "id": "g:女"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "形",
+          "id": "w:形@jp"
+        },
+        {
+          "t": "だ。"
+        },
+        {
+          "t": "中",
+          "id": "w:中@jp"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "二つ",
+          "id": "w:二つ@jp"
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "点",
+          "id": "g:点"
+        },
+        {
+          "t": "を"
+        },
+        {
+          "t": "一本",
+          "cards": [
+            "g:一",
+            "g:本"
+          ]
+        },
+        {
+          "t": "の"
+        },
+        {
+          "t": "線",
+          "id": "g:線"
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "し",
+          "id": "w:する@jp"
+        },
+        {
+          "t": "た「"
+        },
+        {
+          "t": "毋",
+          "id": "g:毋"
+        },
+        {
+          "t": "」は、「…"
+        },
+        {
+          "t": "する",
+          "id": "w:する@jp"
+        },
+        {
+          "t": "な」と"
+        },
+        {
+          "t": "いう"
+        },
+        {
+          "t": "意味",
+          "cards": [
+            "g:意",
+            "g:味"
+          ]
+        },
+        {
+          "t": "に"
+        },
+        {
+          "t": "なる"
         },
         {
           "t": "。"

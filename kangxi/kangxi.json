@@ -6830,7 +6830,277 @@
                 {
                   "src": "../shared/referents/oneself-02.webp",
                   "credit": "Marie-Guillemine Benoist (1768–1826)",
-                  "license": "Public Domain"
+                  "license": "Public Domain",
+                  "caption": {
+                    "cn": "这是法国画家伯努瓦一七八六年画的自己。画家画自己，叫“自画像”。",
+                    "jp": "フランスの画家ブノワが1786年に描いた自画像。自画像とは、画家が自己の姿を描いた絵だ。",
+                    "en": "This is the French painter Benoist, painted by herself in 1786. A painter's picture of themselves is a self-portrait."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "这",
+                        "id": "g:这"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "法国",
+                        "id": "w:法国@cn"
+                      },
+                      {
+                        "t": "画家",
+                        "id": "w:画家@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:家"
+                        ]
+                      },
+                      {
+                        "t": "伯努瓦",
+                        "id": "w:伯努瓦@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          "g:瓦"
+                        ]
+                      },
+                      {
+                        "t": "一七八六年"
+                      },
+                      {
+                        "t": "画",
+                        "id": "w:画@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "自己",
+                        "id": "w:自己@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          "g:己"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "画家",
+                        "id": "w:画家@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:家"
+                        ]
+                      },
+                      {
+                        "t": "画",
+                        "id": "w:画@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "自己",
+                        "id": "w:自己@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          "g:己"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "叫",
+                        "id": "g:叫"
+                      },
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "自画像",
+                        "id": "w:自画像@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          null,
+                          "g:像"
+                        ]
+                      },
+                      {
+                        "t": "”。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "フランス",
+                        "id": "w:フランス@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "画家",
+                        "id": "w:画家@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:家"
+                        ]
+                      },
+                      {
+                        "t": "ブノワ",
+                        "id": "w:ブノワ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:𠂉",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "1786",
+                        "id": "w:1786@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "年",
+                        "id": "w:年@jp"
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "描い",
+                        "id": "w:描く@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "自画像",
+                        "id": "w:自画像@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          null,
+                          "g:像"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "自画像",
+                        "id": "w:自画像@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          null,
+                          "g:像"
+                        ]
+                      },
+                      {
+                        "t": "とは、"
+                      },
+                      {
+                        "t": "画家",
+                        "id": "w:画家@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:家"
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "自己",
+                        "id": "w:自己@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          "g:己"
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "姿",
+                        "id": "w:姿@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "描い",
+                        "id": "w:描く@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "絵",
+                        "id": "w:絵@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "己"
+                  ]
                 },
                 {
                   "src": "../shared/referents/oneself-04.webp",
@@ -8354,7 +8624,340 @@
                 {
                   "src": "../shared/referents/not-01.webp",
                   "credit": "Bill Kasman",
-                  "license": "CC BY-SA 2.0"
+                  "license": "CC BY-SA 2.0",
+                  "caption": {
+                    "cn": "“无”就是“没有”：无人机是上面没有人驾驶的飞机，这块牌子不让无人机飞。",
+                    "jp": "「无」は「無」の古い別の形で、今の中国では「無」をこう書く。この看板は、人が乗っていない無人機を飛ばすなと言っている。",
+                    "en": "无 means \"there is none\": a 无人机 (drone) is an aircraft with no one on board flying it, and this sign says no drones."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "无",
+                        "id": "g:无"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "就是",
+                        "id": "w:就是@cn"
+                      },
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "没有",
+                        "id": "w:没有@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:没",
+                          "g:有"
+                        ]
+                      },
+                      {
+                        "t": "”："
+                      },
+                      {
+                        "t": "无人机",
+                        "id": "w:无人机@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:无",
+                          "g:人",
+                          "g:机"
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "上面",
+                        "id": "w:上面@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:上",
+                          "g:面"
+                        ]
+                      },
+                      {
+                        "t": "没有",
+                        "id": "w:没有@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:没",
+                          "g:有"
+                        ]
+                      },
+                      {
+                        "t": "人",
+                        "id": "g:人"
+                      },
+                      {
+                        "t": "驾驶",
+                        "id": "w:驾驶@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "飞机",
+                        "id": "w:飞机@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:飞",
+                          "g:机"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "这块",
+                        "id": "w:这块@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:这",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "牌子",
+                        "id": "w:牌子@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:牌",
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "不让",
+                        "id": "w:不让@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:不",
+                          "g:让"
+                        ]
+                      },
+                      {
+                        "t": "无人机",
+                        "id": "w:无人机@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:无",
+                          "g:人",
+                          "g:机"
+                        ]
+                      },
+                      {
+                        "t": "飞",
+                        "id": "g:飞"
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "「"
+                      },
+                      {
+                        "t": "无",
+                        "id": "g:无"
+                      },
+                      {
+                        "t": "」は「"
+                      },
+                      {
+                        "t": "無",
+                        "id": "w:無@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "」の"
+                      },
+                      {
+                        "t": "古い",
+                        "id": "w:古い@jp"
+                      },
+                      {
+                        "t": "別",
+                        "id": "g:别"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "形",
+                        "id": "w:形@jp"
+                      },
+                      {
+                        "t": "で、"
+                      },
+                      {
+                        "t": "今",
+                        "id": "w:今@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "中国",
+                        "id": "w:中国@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:中",
+                          "g:国"
+                        ]
+                      },
+                      {
+                        "t": "では「"
+                      },
+                      {
+                        "t": "無",
+                        "id": "w:無@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "」を"
+                      },
+                      {
+                        "t": "こう",
+                        "id": "w:こう@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "書く",
+                        "id": "w:書く@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "この",
+                        "id": "w:この@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "看板",
+                        "id": "w:看板@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:看",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は、"
+                      },
+                      {
+                        "t": "人",
+                        "id": "g:人"
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "乗っ",
+                        "id": "w:乗る@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "い",
+                        "id": "w:いる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "ない"
+                      },
+                      {
+                        "t": "無人機",
+                        "id": "w:無人機@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:人",
+                          "g:机"
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "飛ばす",
+                        "id": "w:飛ばす@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:飛",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "なと"
+                      },
+                      {
+                        "t": "言っ",
+                        "id": "w:言う@jp"
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "いる",
+                        "id": "w:いる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "无"
+                  ]
                 },
                 {
                   "src": "../shared/referents/not-02.webp",
@@ -9140,13 +9743,315 @@
           "jpExAudioKey": "mai",
           "referents": [
             {
-              "label": "do not",
-              "role": "original",
+              "label": "mother (as 母, its form in 每 毒 毓)",
+              "role": "shape",
               "images": [
                 {
                   "src": "../shared/referents/do-not-01.webp",
                   "credit": "Novi Komala",
-                  "license": "CC BY 2.0"
+                  "license": "CC BY 2.0",
+                  "caption": {
+                    "cn": "《说文》说，“母”像怀着孩子的女人。“毋”中间不是两点，而是一笔，意思是“不要”。",
+                    "jp": "『説文』によると、「母」は子をみごもった女の形だ。中の二つの点を一本の線にした「毋」は、「…するな」という意味になる。",
+                    "en": "The Shuowen says 母 is a woman carrying a child. 毋 has one stroke in the middle instead of two dots, and means \"do not\"."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "《"
+                      },
+                      {
+                        "t": "说文",
+                        "id": "w:说文@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "》"
+                      },
+                      {
+                        "t": "说",
+                        "id": "g:说"
+                      },
+                      {
+                        "t": "，“"
+                      },
+                      {
+                        "t": "母",
+                        "id": "g:母"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "像",
+                        "id": "g:像"
+                      },
+                      {
+                        "t": "怀着",
+                        "id": "w:怀着@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:着"
+                        ]
+                      },
+                      {
+                        "t": "孩子",
+                        "id": "w:孩子@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "女人",
+                        "id": "w:女人@cn"
+                      },
+                      {
+                        "t": "。“"
+                      },
+                      {
+                        "t": "毋",
+                        "id": "g:毋"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "中间",
+                        "id": "w:中间@cn"
+                      },
+                      {
+                        "t": "不是",
+                        "id": "w:不是@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:不",
+                          "g:是"
+                        ]
+                      },
+                      {
+                        "t": "两点"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "而是",
+                        "id": "w:而是@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:而",
+                          "g:是"
+                        ]
+                      },
+                      {
+                        "t": "一笔"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "意思",
+                        "id": "w:意思@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:意",
+                          "g:思"
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "不要",
+                        "id": "w:不要@cn"
+                      },
+                      {
+                        "t": "”。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "『"
+                      },
+                      {
+                        "t": "説文",
+                        "id": "w:説文@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "』に"
+                      },
+                      {
+                        "t": "よる",
+                        "id": "w:よる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と、「"
+                      },
+                      {
+                        "t": "母",
+                        "id": "w:母@jp"
+                      },
+                      {
+                        "t": "」は"
+                      },
+                      {
+                        "t": "子",
+                        "id": "g:子"
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "みごもっ",
+                        "id": "w:みごもる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "女",
+                        "id": "g:女"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "形",
+                        "id": "w:形@jp"
+                      },
+                      {
+                        "t": "だ。"
+                      },
+                      {
+                        "t": "中",
+                        "id": "w:中@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "二つ",
+                        "id": "w:二つ@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "点",
+                        "id": "g:点"
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "一本",
+                        "id": "w:一本@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          "g:本"
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "線",
+                        "id": "g:線"
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "し",
+                        "id": "w:する@jp"
+                      },
+                      {
+                        "t": "た「"
+                      },
+                      {
+                        "t": "毋",
+                        "id": "g:毋"
+                      },
+                      {
+                        "t": "」は、「…"
+                      },
+                      {
+                        "t": "する",
+                        "id": "w:する@jp"
+                      },
+                      {
+                        "t": "な」と"
+                      },
+                      {
+                        "t": "いう",
+                        "id": "w:いう@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "意味",
+                        "id": "w:意味@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:意",
+                          "g:味"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "なる",
+                        "id": "w:なる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "毋"
+                  ]
                 },
                 {
                   "src": "../shared/referents/do-not-02.webp",
@@ -9328,7 +10233,251 @@
                 {
                   "src": "../shared/referents/clan-01.webp",
                   "credit": "Gsl",
-                  "license": "Public Domain"
+                  "license": "Public Domain",
+                  "caption": {
+                    "cn": "这是苏格兰氏族的地图：在苏格兰高地，每个氏族都有自己的一片土地。",
+                    "jp": "スコットランドの氏族の地図。ハイランドでは、氏族ごとに土地が分かれていた。",
+                    "en": "A map of the Scottish clans: in the Highlands, each clan had its own stretch of land."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "这",
+                        "id": "g:这"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "苏格兰",
+                        "id": "w:苏格兰@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "氏族",
+                        "id": "w:氏族@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:氏",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "地图",
+                        "id": "w:地图@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:地",
+                          "g:図"
+                        ]
+                      },
+                      {
+                        "t": "：在"
+                      },
+                      {
+                        "t": "苏格兰",
+                        "id": "w:苏格兰@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "高地",
+                        "id": "w:高地@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:高",
+                          "g:地"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "每个",
+                        "id": "w:每个@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:毎",
+                          "g:个"
+                        ]
+                      },
+                      {
+                        "t": "氏族",
+                        "id": "w:氏族@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:氏",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "都",
+                        "id": "g:都"
+                      },
+                      {
+                        "t": "有",
+                        "id": "g:有"
+                      },
+                      {
+                        "t": "自己",
+                        "id": "w:自己@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:自",
+                          "g:己"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "一片"
+                      },
+                      {
+                        "t": "土地",
+                        "id": "w:土地@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:土",
+                          "g:地"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "スコットランド",
+                        "id": "w:スコットランド@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          "g:ト",
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "氏族",
+                        "id": "w:氏族@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:氏",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "地図",
+                        "id": "w:地図@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:地",
+                          "g:図"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "ハイランド",
+                        "id": "w:ハイランド@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "では、"
+                      },
+                      {
+                        "t": "氏族",
+                        "id": "w:氏族@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:氏",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "ごと",
+                        "id": "w:ごと@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "土地",
+                        "id": "w:土地@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:土",
+                          "g:地"
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "分かれ",
+                        "id": "w:分かれる@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:分",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "い",
+                        "id": "w:いる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "氏"
+                  ]
                 },
                 {
                   "src": "../shared/referents/clan-02.webp",
@@ -10881,7 +12030,381 @@
                 {
                   "src": "../shared/referents/use-01.webp",
                   "credit": "Cornelia Schrauf, Josep Call, Koki Fuwa and Satoshi Hirata",
-                  "license": "CC BY-SA 2.5"
+                  "license": "CC BY-SA 2.5",
+                  "caption": {
+                    "cn": "黑猩猩会用工具：这只黑猩猩拿方块当锤子，砸石台上的坚果。在野外，它们还会用细树枝钓白蚁。",
+                    "jp": "チンパンジーは道具を用いる。このチンパンジーは四角いブロックを金づちがわりにして、石の台の上の木の実を割ろうとしている。",
+                    "en": "Chimpanzees use tools: this one uses a block as a hammer to crack a nut on a stone. In the wild they also fish for termites with thin twigs."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "黑猩猩",
+                        "id": "w:黑猩猩@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:黑",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "会",
+                        "id": "g:会"
+                      },
+                      {
+                        "t": "用"
+                      },
+                      {
+                        "t": "工具",
+                        "id": "w:工具@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:工",
+                          "g:具"
+                        ]
+                      },
+                      {
+                        "t": "："
+                      },
+                      {
+                        "t": "这",
+                        "id": "g:这"
+                      },
+                      {
+                        "t": "只",
+                        "id": "g:只"
+                      },
+                      {
+                        "t": "黑猩猩",
+                        "id": "w:黑猩猩@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:黑",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "拿",
+                        "id": "w:拿@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "方块",
+                        "id": "w:方块@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:方",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "当",
+                        "id": "g:当"
+                      },
+                      {
+                        "t": "锤子",
+                        "id": "w:锤子@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "砸",
+                        "id": "w:砸@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "石台",
+                        "id": "w:石台@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:石",
+                          "g:台"
+                        ]
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "坚果",
+                        "id": "w:坚果@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:果"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "野外",
+                        "id": "w:野外@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:外"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "它们",
+                        "id": "w:它们@cn"
+                      },
+                      {
+                        "t": "还",
+                        "id": "g:还"
+                      },
+                      {
+                        "t": "会",
+                        "id": "g:会"
+                      },
+                      {
+                        "t": "用"
+                      },
+                      {
+                        "t": "细",
+                        "id": "g:细"
+                      },
+                      {
+                        "t": "树枝",
+                        "id": "w:树枝@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "钓",
+                        "id": "w:钓@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "白蚁",
+                        "id": "w:白蚁@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:白",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "チンパンジー",
+                        "id": "w:チンパンジー@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "道具",
+                        "id": "w:道具@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:道",
+                          "g:具"
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "用いる",
+                        "id": "w:用いる@jp"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "この",
+                        "id": "w:この@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "チンパンジー",
+                        "id": "w:チンパンジー@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "四角い",
+                        "id": "w:四角い@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:四",
+                          "g:角",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "ブロック",
+                        "id": "w:ブロック@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "金づち",
+                        "id": "w:金づち@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:金",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "がわり",
+                        "id": "w:かわり@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "し",
+                        "id": "w:する@jp"
+                      },
+                      {
+                        "t": "て、"
+                      },
+                      {
+                        "t": "石",
+                        "id": "w:石@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "台",
+                        "id": "g:台"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "木の実",
+                        "id": "w:木の実@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:木",
+                          null,
+                          "g:实"
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "割ろう",
+                        "id": "w:割る@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と"
+                      },
+                      {
+                        "t": "し",
+                        "id": "w:する@jp"
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "いる",
+                        "id": "w:いる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "用",
+                    "角"
+                  ]
                 },
                 {
                   "src": "../shared/referents/use-02.webp",
@@ -13964,7 +15487,218 @@
                   "src": "../shared/referents/defiant-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#F4E9E1"
+                  "caption": {
+                    "cn": "《说文》说：“艮，很也。”两只眼睛互相瞪着，谁也不让谁。",
+                    "jp": "『説文』によると、「艮」は目をむいてにらみ合い、どちらも引かない様子だ。",
+                    "en": "The Shuowen says 艮 is defiance: two pairs of eyes glaring at each other, neither giving way."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "《"
+                      },
+                      {
+                        "t": "说文",
+                        "id": "w:说文@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "》"
+                      },
+                      {
+                        "t": "说",
+                        "id": "g:说"
+                      },
+                      {
+                        "t": "：“"
+                      },
+                      {
+                        "t": "艮",
+                        "id": "g:艮"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "很",
+                        "id": "g:很"
+                      },
+                      {
+                        "t": "也",
+                        "id": "g:也"
+                      },
+                      {
+                        "t": "。”"
+                      },
+                      {
+                        "t": "两只"
+                      },
+                      {
+                        "t": "眼睛",
+                        "id": "w:眼睛@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "互相",
+                        "id": "w:互相@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:相"
+                        ]
+                      },
+                      {
+                        "t": "瞪",
+                        "id": "w:瞪@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "着，"
+                      },
+                      {
+                        "t": "谁",
+                        "id": "g:谁"
+                      },
+                      {
+                        "t": "也",
+                        "id": "g:也"
+                      },
+                      {
+                        "t": "不让",
+                        "id": "w:不让@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:不",
+                          "g:让"
+                        ]
+                      },
+                      {
+                        "t": "谁",
+                        "id": "g:谁"
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "『"
+                      },
+                      {
+                        "t": "説文",
+                        "id": "w:説文@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "』に"
+                      },
+                      {
+                        "t": "よる",
+                        "id": "w:よる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と、「"
+                      },
+                      {
+                        "t": "艮",
+                        "id": "g:艮"
+                      },
+                      {
+                        "t": "」は"
+                      },
+                      {
+                        "t": "目",
+                        "id": "w:目@jp"
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "むい",
+                        "id": "w:むく@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "にらみ合い",
+                        "id": "w:にらみ合う@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          "g:合",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "どちら",
+                        "id": "w:どちら@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "も"
+                      },
+                      {
+                        "t": "引か",
+                        "id": "w:引く@jp"
+                      },
+                      {
+                        "t": "ない"
+                      },
+                      {
+                        "t": "様子",
+                        "id": "w:様子@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:样",
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "bg": "#F4E9E1",
+                  "hit": [
+                    "很",
+                    "艮"
+                  ]
                 }
               ]
             }
@@ -16168,7 +17902,358 @@
                   "src": "../shared/referents/distinguish-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#EEF3F7"
+                  "caption": {
+                    "cn": "《说文》说，“釆”画的是野兽的脚印：看脚印就能分辨是什么动物，所以是“辨别”的意思。",
+                    "jp": "『説文』によると、「釆」は獣の足跡の形で、足跡で獣を見分けることから「わける」意味になった。「番」の上にも入っている。",
+                    "en": "The Shuowen says 釆 draws an animal's footprints: from the prints you can tell which animal it was, hence \"to distinguish\"."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "《"
+                      },
+                      {
+                        "t": "说文",
+                        "id": "w:说文@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "》"
+                      },
+                      {
+                        "t": "说",
+                        "id": "g:说"
+                      },
+                      {
+                        "t": "，“"
+                      },
+                      {
+                        "t": "釆",
+                        "id": "g:釆"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "画",
+                        "id": "w:画@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "野兽",
+                        "id": "w:野兽@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "脚印",
+                        "id": "w:脚印@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:印"
+                        ]
+                      },
+                      {
+                        "t": "："
+                      },
+                      {
+                        "t": "看",
+                        "id": "g:看"
+                      },
+                      {
+                        "t": "脚印",
+                        "id": "w:脚印@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:印"
+                        ]
+                      },
+                      {
+                        "t": "就",
+                        "id": "g:就"
+                      },
+                      {
+                        "t": "能",
+                        "id": "g:能"
+                      },
+                      {
+                        "t": "分辨",
+                        "id": "w:分辨@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:分",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "什么",
+                        "id": "w:什么@cn"
+                      },
+                      {
+                        "t": "动物",
+                        "id": "w:动物@cn"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "所以",
+                        "id": "w:所以@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:所",
+                          "g:以"
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "辨别",
+                        "id": "w:辨别@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:别"
+                        ]
+                      },
+                      {
+                        "t": "”的"
+                      },
+                      {
+                        "t": "意思",
+                        "id": "w:意思@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:意",
+                          "g:思"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "『"
+                      },
+                      {
+                        "t": "説文",
+                        "id": "w:説文@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "』に"
+                      },
+                      {
+                        "t": "よる",
+                        "id": "w:よる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と、「"
+                      },
+                      {
+                        "t": "釆",
+                        "id": "g:釆"
+                      },
+                      {
+                        "t": "」は"
+                      },
+                      {
+                        "t": "獣",
+                        "id": "w:獣@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "足跡",
+                        "id": "w:足跡@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:足",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "形",
+                        "id": "w:形@jp"
+                      },
+                      {
+                        "t": "で、"
+                      },
+                      {
+                        "t": "足跡",
+                        "id": "w:足跡@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:足",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "獣",
+                        "id": "w:獣@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "見分ける",
+                        "id": "w:見分ける@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:見",
+                          "g:分",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "こと",
+                        "id": "w:こと@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "から「"
+                      },
+                      {
+                        "t": "わける",
+                        "id": "w:わける@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "」"
+                      },
+                      {
+                        "t": "意味",
+                        "id": "w:意味@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:意",
+                          "g:味"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "なっ",
+                        "id": "w:なる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た。「"
+                      },
+                      {
+                        "t": "番",
+                        "id": "w:番@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "」の"
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "にも"
+                      },
+                      {
+                        "t": "入っ",
+                        "id": "w:入る@jp"
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "いる",
+                        "id": "w:いる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "bg": "#EEF3F7",
+                  "hit": [
+                    "釆"
+                  ]
                 }
               ]
             }
@@ -17021,7 +19106,328 @@
                   "src": "../shared/referents/wrong-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#EAF2FA"
+                  "caption": {
+                    "cn": "《说文》说，“非”画的是鸟垂下的两只翅膀，左右相背，所以是“违背”“不是”的意思。",
+                    "jp": "『説文』によると、「非」は鳥の左右の翼が背中合わせに開いた形で、「…でない」の意味になった。「非常口」の「非」もこれだ。",
+                    "en": "The Shuowen says 非 draws a bird's two lowered wings turned away from each other, hence \"go against\", \"not\"."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "《"
+                      },
+                      {
+                        "t": "说文",
+                        "id": "w:说文@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "》"
+                      },
+                      {
+                        "t": "说",
+                        "id": "g:说"
+                      },
+                      {
+                        "t": "，“"
+                      },
+                      {
+                        "t": "非",
+                        "id": "w:非@cn"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "画",
+                        "id": "w:画@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "鸟",
+                        "id": "g:鳥"
+                      },
+                      {
+                        "t": "垂下",
+                        "id": "w:垂下@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:下"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "两只"
+                      },
+                      {
+                        "t": "翅膀",
+                        "id": "w:翅膀@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "左右",
+                        "id": "w:左右@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:左",
+                          "g:右"
+                        ]
+                      },
+                      {
+                        "t": "相",
+                        "id": "g:相"
+                      },
+                      {
+                        "t": "背",
+                        "id": "w:背@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "所以",
+                        "id": "w:所以@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:所",
+                          "g:以"
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "违背",
+                        "id": "w:违背@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "”“"
+                      },
+                      {
+                        "t": "不是",
+                        "id": "w:不是@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:不",
+                          "g:是"
+                        ]
+                      },
+                      {
+                        "t": "”的"
+                      },
+                      {
+                        "t": "意思",
+                        "id": "w:意思@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:意",
+                          "g:思"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "『"
+                      },
+                      {
+                        "t": "説文",
+                        "id": "w:説文@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "』に"
+                      },
+                      {
+                        "t": "よる",
+                        "id": "w:よる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と、「"
+                      },
+                      {
+                        "t": "非",
+                        "id": "g:非"
+                      },
+                      {
+                        "t": "」は"
+                      },
+                      {
+                        "t": "鳥",
+                        "id": "g:鳥"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "左右",
+                        "id": "w:左右@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "翼",
+                        "id": "w:翼@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "背中合わせ",
+                        "id": "w:背中合わせ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:中",
+                          "g:合",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "開い",
+                        "id": "w:開く@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:开",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "形",
+                        "id": "w:形@jp"
+                      },
+                      {
+                        "t": "で、「…で"
+                      },
+                      {
+                        "t": "ない",
+                        "id": "w:ない@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "」の"
+                      },
+                      {
+                        "t": "意味",
+                        "id": "w:意味@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:意",
+                          "g:味"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "なっ",
+                        "id": "w:なる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た。「"
+                      },
+                      {
+                        "t": "非常口",
+                        "id": "w:非常口@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:非",
+                          "g:常",
+                          "g:口"
+                        ]
+                      },
+                      {
+                        "t": "」の「"
+                      },
+                      {
+                        "t": "非",
+                        "id": "g:非"
+                      },
+                      {
+                        "t": "」も"
+                      },
+                      {
+                        "t": "これ",
+                        "id": "w:これ@jp"
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "bg": "#EAF2FA",
+                  "hit": [
+                    "非"
+                  ]
                 }
               ]
             }
