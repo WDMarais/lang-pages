@@ -6776,13 +6776,6 @@
     "label": "morning",
     "images": [
       {
-        "file": "morning-clip.svg",
-        "credit": "lang-pages",
-        "license": "CC0",
-        "source": "",
-        "bg": "#F9DDB8"
-      },
-      {
         "file": "morning-clip-window.svg",
         "credit": "lang-pages",
         "license": "CC0",
@@ -6794,6 +6787,13 @@
         },
         "lead": true,
         "bg": "#C9D3DC"
+      },
+      {
+        "file": "morning-clip-sunrise.svg",
+        "credit": "lang-pages",
+        "license": "CC0",
+        "source": "",
+        "bg": "#F9DDB8"
       }
     ]
   },
@@ -10528,10 +10528,16 @@
     "label": "tiny",
     "images": [
       {
-        "file": "tiny-clip.svg",
+        "file": "tiny-clip-magnified.svg",
         "credit": "lang-pages",
         "license": "CC0",
         "source": "",
+        "caption": {
+          "cn": "一小股丝线，小得要用放大镜才看得清；“幺”就是小",
+          "jp": "虫眼鏡でやっと見える小さな糸より：「幺」は小さい",
+          "en": "a twist of thread so small you need a magnifying glass: 幺 means tiny"
+        },
+        "lead": true,
         "bg": "#EAF2FA"
       }
     ]

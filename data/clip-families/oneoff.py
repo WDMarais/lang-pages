@@ -86,32 +86,32 @@ def back_to_back():
     return svg(wall, "\n".join([f'  {room}', f'  {chart}', f'  {kids}', f'  {levels}']), wide=True)
 
 
-# ── 長: long hair and short hair, seen from behind ──
+# ── 長: long hair and short hair, face on ──
 
-def from_behind(cx, hair_end, top, hair):
-    """A girl from behind, head-and-shoulders down to the tile's foot; her hair falls to
-    `hair_end` (y). The head is centred at (cx, 40)."""
-    hy, r = 40, 12
-    # a broad neck that slopes out into the shoulders, so the figure reads as a person
-    # rather than a head on a stalk
-    neck = f'<rect x="{cx - 6.5}" y="{hy + 6}" width="13" height="18" rx="4" fill="{SKIN_D}"/>'
-    torso = (f'<path d="M{cx - 6.5} 59 Q{cx - 8} 64.5 {cx - 18} 66 Q{cx - 26} 68 {cx - 26} 80 V100 '
-             f'H{cx + 26} V80 Q{cx + 26} 68 {cx + 18} 66 Q{cx + 8} 64.5 {cx + 6.5} 59 Z" fill="{top}"/>'
-             f'<path d="M{cx - 7} 62.5 Q{cx} 66 {cx + 7} 62.5" stroke="#00000026" stroke-width="1.4" fill="none"/>')
-    ears = "".join(f'<ellipse cx="{cx + d * (r - .5)}" cy="{hy + 2}" rx="2.2" ry="3.2" fill="{SKIN}"/>' for d in (-1, 1))
-    w = r + 1.5 if hair_end > 70 else r + 2.6   # the short cut is a full bob
-    fall = (f'<path d="M{cx - r} {hy} Q{cx - w - 1.5} {(hy + hair_end) / 2} {cx - w + 2} {hair_end} '
-            f'Q{cx} {hair_end + 5} {cx + w - 2} {hair_end} Q{cx + w + 1.5} {(hy + hair_end) / 2} {cx + r} {hy} Z" fill="{hair}"/>')
-    strands = (f'<path d="M{cx - 4} {hy + 4} Q{cx - 5} {(hy + hair_end) / 2} {cx - 4.5} {hair_end - 2} '
-               f'M{cx + 4} {hy + 4} Q{cx + 5} {(hy + hair_end) / 2} {cx + 4.5} {hair_end - 2}" '
-               f'stroke="#00000033" stroke-width="1" fill="none"/>')
-    tie = f'<rect x="{cx - 4}" y="{hy + 11}" width="8" height="3" rx="1.5" fill="#E0A63A"/>' if hair_end > 70 else ""
-    return f'<g>{neck}{torso}{ears}<circle cx="{cx}" cy="{hy}" r="{r}" fill="{hair}"/>{fall}{strands}{tie}</g>'
+def front(cx, top, hair, hair_end=None, s=1.5, foot=120):
+    """A head-and-shoulders figure facing us (clips.py's face()), shoulders running off the
+    tile's foot. With `hair_end` (y, before scaling) two locks fall from the temples over
+    the shoulders and taper to points there; without, the hair is the short cap face()
+    draws."""
+    torso = (f'<path d="M{cx - 20} 112 V66 Q{cx - 20} 57.5 {cx - 9} 55.5 Q{cx} 54.4 {cx + 9} 55.5 '
+             f'Q{cx + 20} 57.5 {cx + 20} 66 V112 Z" fill="{top}"/>')
+    neck = f'<rect x="{cx - 3.6}" y="47" width="7.2" height="8" rx="2" fill="{SKIN_D}"/>'
+    locks = ""
+    if hair_end:
+        e = hair_end
+        locks = "".join(
+            f'<path d="M{cx + d * 9.6} 37 Q{cx + d * 14} {(37 + e) / 2} {cx + d * 12.5} {e} '
+            f'Q{cx + d * 10} {e - 2} {cx + d * 7.6} {e - 6} Q{cx + d * 8.8} {(45 + e) / 2} {cx + d * 7.4} 45 Z" fill="{hair}"/>'
+            for d in (-1, 1))
+    # drawn at shoulders y 100 and scaled from there; `foot` puts that point below the
+    # tile, so the figure is cropped at the chest
+    return (f'<g transform="translate({cx} {foot}) scale({s}) translate({-cx} -100)">'
+            f'{neck}{torso}{locks}{face(cx, 41, hair, "happy")}</g>')
 
 
 def long_hair():
-    return svg("#EAF0F4", "\n".join([DIM, f'  {lit(from_behind(24, 96, "#5B7DB1", "#2E2622"))}',
-                                     f'  {lit(from_behind(78, 51, "#7A9A6B", "#4A3226"), False)}']), wide=True)
+    return svg("#EAF0F4", "\n".join([DIM, f'  {lit(front(19, "#5B7DB1", "#2E2622", hair_end=86))}',
+                                     f'  {lit(front(83, "#7A9A6B", "#4A3226"), False)}']), wide=True)
 
 
 def pencil(x0, y, length):
@@ -295,7 +295,9 @@ def altar_wine():
 def sunrise_field():
     """The built-in `morning` clip (sun on the horizon over a ploughed field, a tent),
     redrawn with the dawn in it: a warm band low in the sky, rays, mist on the field,
-    and birds heading out. Replaces CLIPS["morning"] (same key, same file)."""
+    and birds heading out. It replaces the built-in clip under its own key: generated
+    clips share one folder across worktrees, so redrawing a built-in under the built-in's
+    key gets overwritten by the next session's build (worktree-clip-isolation on the board)."""
     hz = 58
     sky = (f'<rect x="0" y="0" width="100" height="{hz}" fill="#F3D3C2"/>'
            f'<rect x="0" y="{hz - 30}" width="100" height="30" fill="#F8DDB4"/>'
@@ -317,7 +319,49 @@ def sunrise_field():
                                      f'  {birds}', f'  {field}', f'  {tent}']))
 
 
-CLIPS["morning"] = sunrise_field()
+
+
+# ── 幺: tiny ──
+
+def twist(x, y, s, w=1.6):
+    """A short twist of silk, two strands wound round each other, hanging from (x, y)."""
+    a = "q-2 1.5 0 3 q2 1.5 0 3 " * 2
+    b = "q2 1.5 0 3 q-2 1.5 0 3 " * 2
+    return (f'<g transform="translate({x} {y}) scale({s})" fill="none" stroke-width="{w}" stroke-linecap="round">'
+            f'<path d="M0 0 {a}" stroke="#C0504D"/><path d="M0 0 {b}" stroke="#E07B6A"/></g>')
+
+
+def finger(tx, ty, angle, length, w, nail=True):
+    """A finger or thumb whose tip is at (tx, ty), running back along `angle` (degrees)."""
+    n = (f'<rect x="2.5" y="{-w / 2 + 1.6}" width="{w * .62:.1f}" height="{w * .36:.1f}" rx="{w * .18:.1f}" fill="#F1CFB4"/>'
+         if nail else "")
+    return (f'<g transform="translate({tx} {ty}) rotate({angle})">'
+            f'<rect x="0" y="{-w / 2}" width="{length}" height="{w}" rx="{w / 2}" fill="{SKIN}"/>'
+            f'<path d="M{w * .9:.1f} {w / 2 - .2} H{length}" stroke="{SKIN_D}" stroke-width="1" opacity=".5"/>{n}</g>')
+
+
+def tiny_magnified():
+    """幺 (說文 小也, 象子初生之形; the oldest form is a small twist of silk, half of 糸):
+    finger and thumb pinch a twist of thread too small to see; a magnifying glass shows it."""
+    px, py = 31, 46                     # the pinch
+    lx, ly, lr = 66, 66, 21             # the lens
+    hand = finger(px + 1.2, py - 1.4, -38, 90, 15) + finger(px - 1.4, py + 1.2, 128, 70, 17)
+    cone = (f'<path d="M{px} {py + 3} L{lx - lr * .86:.1f} {ly - lr * .5:.1f} M{px} {py + 3} L{lx - lr * .3:.1f} {ly + lr * .95:.1f}" '
+            f'stroke="#7A8CA0" stroke-width=".6" stroke-dasharray="1.6 1.6"/>')
+    lens = (f'<path d="M{lx + lr * .68:.1f} {ly + lr * .68:.1f} L{lx + lr * 1.5:.1f} {ly + lr * 1.5:.1f}" stroke="#3A3A3A" stroke-width="7" stroke-linecap="round"/>'
+            f'<circle cx="{lx}" cy="{ly}" r="{lr}" fill="#FBFDFF"/>'
+            f'{twist(lx, ly - 12, 2, 1.1)}'
+            f'<circle cx="{lx}" cy="{ly}" r="{lr}" fill="#BFD9EE" opacity=".18"/>'
+            f'<circle cx="{lx}" cy="{ly}" r="{lr}" fill="none" stroke="#4A4A4A" stroke-width="3"/>'
+            f'<path d="M{lx - lr * .62:.1f} {ly - lr * .3:.1f} A{lr * .7:.1f} {lr * .7:.1f} 0 0 1 {lx - lr * .2:.1f} {ly - lr * .66:.1f}" '
+            f'stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linecap="round"/>')
+    return svg("#EAF2FA", "\n".join([f'  {cone}', f'  {twist(px + 1.6, py + .6, .5, 1.6)}', f'  {hand}', f'  {lens}']))
+
+
+# Redraws of built-in clips get keys of their own (see sunrise_field); the built-in
+# entries drop out here and their files are left for the other worktrees.
+for _k in ("morning", "tiny"):
+    CLIPS.pop(_k, None)
 
 
 # 大 and 小 have no lead: the dogs sit among the photos at one size, so the page shows
@@ -332,6 +376,8 @@ CLIPS.update({
     "shoot/corded-arrow": corded_arrow(),
     "morning/window": morning_window(),
     "sacrificial-wine/altar": altar_wine(),
+    "morning/sunrise": sunrise_field(),
+    "tiny/magnified": tiny_magnified(),
 })
 
 CAPTIONS.update({
@@ -359,5 +405,10 @@ CAPTIONS.update({
                                "en": "scented wine in a bronze jue on the ancestral altar: 鬯 is the fragrant millet wine offered to bring the spirits down (說文)"},
 })
 
-LEADS |= {"compare/back-to-back", "long/hair", "tall/sunflowers",
+CAPTIONS.update({
+    "tiny/magnified": {"cn": "一小股丝线，小得要用放大镜才看得清；“幺”就是小", "jp": "虫眼鏡でやっと見える小さな糸より：「幺」は小さい",
+                       "en": "a twist of thread so small you need a magnifying glass: 幺 means tiny"},
+})
+
+LEADS |= {"tiny/magnified", "compare/back-to-back", "long/hair", "tall/sunflowers",
           "shoot/corded-arrow", "morning/window", "sacrificial-wine/altar"}
