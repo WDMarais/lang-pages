@@ -15,6 +15,8 @@ pool splits) are made later on the draft pages themselves; this step is mechanic
 
     python3 data/kangxi-import.py                       # dry-run: counts + refusals
     python3 data/kangxi-import.py --apply               # convert + write gallery.json
+    python3 data/kangxi-import.py --twins [--apply]     # only drop same-source twins from
+                                                        # the gallery.json as it stands
 
 Out: draft/kangxi/gallery.json (tracked; regenerated on every run — never hand-edit,
 annotations live in their own file) and draft/kangxi/img/ (git-ignored, shipped by
@@ -89,16 +91,9 @@ def convert(src, fmt, dest):
                     "-quality", str(imaging.QUALITY), str(dest)], check=True)
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Bulk-import the Kangxi pack into draft/kangxi/.")
-    ap.add_argument("decisions", nargs="*", help="qc-decisions exports (default: every "
-                    "qc-decisions-*.json in the pack — the QC export + commons-candidates.py's)")
-    ap.add_argument("--apply", action="store_true", help="convert images + write gallery.json")
-    ap.add_argument("-j", "--jobs", type=int, default=8, help="parallel conversions")
-    args = ap.parse_args()
-
-    files_in = args.decisions or sorted(PACK.glob("qc-decisions-*.json"))
-    rows = [r for f in files_in for r in paths.read_json(f)["decisions"]]
+def collect(rows):
+    """The gallery's radicals from the pack's decision rows, plus the files to convert,
+    the rows refused (licence) or unreadable, and how many in-radical twins collapsed."""
     radicals, files, refused, unreadable, dups = {}, {}, [], [], 0
     for d in rows:
         if d.get("decision") not in TIERS:
@@ -114,22 +109,76 @@ def main():
             continue
         hid = hashlib.sha1(src.read_bytes()).hexdigest()[:12]
         name = hid + (".svg" if fmt == "svg" else ".webp")
-        files.setdefault(name, (src, fmt))
         r = radicals.setdefault(d["num"], {
             "num": d["num"], "glyph": d.get("glyph", ""), "slug": d.get("slug", ""),
             "meaning": d.get("kmean", ""), "keyword": d.get("keyword", ""), "images": []})
-        seen = next((im for im in r["images"] if im["id"] == hid), None)
-        if seen:   # byte-identical twin in the same radical: keep the stronger tier
-            dups += 1
-            if TIERS.index(d["decision"]) < TIERS.index(seen["tier"]):
-                seen["tier"] = d["decision"]
-            continue
-        r["images"].append({
+        entry = {
             "id": hid, "file": f"img/{name}", "tier": d["decision"], "title": d.get("title", ""),
             "credit": d.get("credit", ""), "license": lic, "source": d.get("source", ""),
-            "note": d.get("notes", "")})
+            "note": d.get("notes", "")}
+        # A twin in the same radical: the same bytes, or the same source fetched twice at
+        # different sizes (other bytes, same imaging.source_key). One stays: the copy with
+        # the stronger tier, the first one on a tie. (The gallery lists the stronger tier
+        # first, so on gallery.json this is "the first of each source" — see --twins.)
+        key = imaging.source_key(d.get("source", ""))
+        at = next((i for i, im in enumerate(r["images"]) if im["id"] == hid
+                   or (key and imaging.source_key(im["source"]) == key)), None)
+        if at is not None:
+            dups += 1
+            if TIERS.index(d["decision"]) < TIERS.index(r["images"][at]["tier"]):
+                if r["images"][at]["id"] == hid:
+                    r["images"][at]["tier"] = d["decision"]
+                else:
+                    r["images"][at] = entry
+                    files.setdefault(name, (src, fmt))
+            continue
+        files.setdefault(name, (src, fmt))
+        r["images"].append(entry)
     for r in radicals.values():
         r["images"].sort(key=lambda im: TIERS.index(im["tier"]))   # stable: pack order within a tier
+    return radicals, files, refused, unreadable, dups
+
+
+def drop_twins(apply):
+    """collect()'s twin rule on gallery.json as it stands, for a gallery that has drifted
+    from what a full re-import would write (hand-kept meanings, per-radical additions).
+    Within a radical the first image of each source stays: the gallery lists the
+    stronger tier first, so that is the copy a re-import keeps too."""
+    path = OUT / "gallery.json"
+    doc = paths.read_json(path)
+    dropped = 0
+    for r in doc["radicals"]:
+        keys, kept = set(), []
+        for im in r["images"]:
+            key = imaging.source_key(im.get("source", ""))
+            if key and key in keys:
+                dropped += 1
+                print(f"  - {r['num']} {r['glyph']} {im['id']} [{im['tier']}] {im['title'][:60]}")
+                continue
+            keys.add(key)
+            kept.append(im)
+        r["images"] = kept
+    print(f"{dropped} same-source twin(s)" + ("" if apply else " (dry-run: --apply writes)"))
+    if apply and dropped:
+        paths.write_json(path, doc)
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Bulk-import the Kangxi pack into draft/kangxi/.")
+    ap.add_argument("decisions", nargs="*", help="qc-decisions exports (default: every "
+                    "qc-decisions-*.json in the pack — the QC export + commons-candidates.py's)")
+    ap.add_argument("--apply", action="store_true", help="convert images + write gallery.json")
+    ap.add_argument("-j", "--jobs", type=int, default=8, help="parallel conversions")
+    ap.add_argument("--twins", action="store_true", help="drop same-source twins from the "
+                    "committed gallery.json in place, leaving everything else as it is")
+    args = ap.parse_args()
+    if args.twins:
+        return drop_twins(args.apply)
+
+    files_in = args.decisions or sorted(PACK.glob("qc-decisions-*.json"))
+    rows = [r for f in files_in for r in paths.read_json(f)["decisions"]]
+    radicals, files, refused, unreadable, dups = collect(rows)
 
     n = sum(len(r["images"]) for r in radicals.values())
     tally = {t: sum(im["tier"] == t for r in radicals.values() for im in r["images"]) for t in TIERS}
