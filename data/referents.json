@@ -1479,7 +1479,11 @@
         "file": "clan-01.webp",
         "credit": "Gsl",
         "license": "Public Domain",
-        "source": "https://commons.wikimedia.org/wiki/File:Scottish_clan_map.png"
+        "source": "https://commons.wikimedia.org/wiki/File:Scottish_clan_map.png",
+        "sentence": {
+          "cn": "clan-01-cn",
+          "jp": "clan-01-jp"
+        }
       },
       {
         "file": "clan-02.webp",
@@ -2281,6 +2285,10 @@
         "credit": "lang-pages",
         "license": "CC0",
         "source": "",
+        "sentence": {
+          "cn": "defiant-clip-cn",
+          "jp": "defiant-clip-jp"
+        },
         "bg": "#F4E9E1"
       }
     ]
@@ -2393,6 +2401,10 @@
         "credit": "lang-pages",
         "license": "CC0",
         "source": "",
+        "sentence": {
+          "cn": "distinguish-clip-cn",
+          "jp": "distinguish-clip-jp"
+        },
         "bg": "#EEF3F7"
       }
     ]
@@ -2461,26 +2473,7 @@
   },
   "do-not": {
     "label": "do-not",
-    "images": [
-      {
-        "file": "do-not-01.webp",
-        "credit": "Novi Komala",
-        "license": "CC BY 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:My_pregnant_sister_-_19138432790.jpg"
-      },
-      {
-        "file": "do-not-02.webp",
-        "credit": "Philippe Put",
-        "license": "CC BY 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Maternity_shot_with_toddler.jpg"
-      },
-      {
-        "file": "do-not-03.webp",
-        "credit": "Mysteryang",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg"
-      }
-    ]
+    "images": []
   },
   "dog": {
     "label": "dog",
@@ -6805,6 +6798,33 @@
       }
     ]
   },
+  "mother": {
+    "label": "mother",
+    "images": [
+      {
+        "file": "do-not-01.webp",
+        "credit": "Novi Komala",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:My_pregnant_sister_-_19138432790.jpg",
+        "sentence": {
+          "cn": "mother-01-cn",
+          "jp": "mother-01-jp"
+        }
+      },
+      {
+        "file": "do-not-02.webp",
+        "credit": "Philippe Put",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maternity_shot_with_toddler.jpg"
+      },
+      {
+        "file": "do-not-03.webp",
+        "credit": "Mysteryang",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2018.12.7_1_years_old._mommy_love_u.jpg"
+      }
+    ]
+  },
   "mound": {
     "label": "mound",
     "images": [
@@ -7158,7 +7178,11 @@
         "file": "not-01.webp",
         "credit": "Bill Kasman",
         "license": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Drones_not_allowed%5E_-_geograph.org.uk_-_5555260.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Drones_not_allowed%5E_-_geograph.org.uk_-_5555260.jpg",
+        "sentence": {
+          "cn": "not-01-cn",
+          "jp": "not-01-jp"
+        }
       },
       {
         "file": "not-02.webp",
@@ -7382,7 +7406,11 @@
         "file": "oneself-02.webp",
         "credit": "Marie-Guillemine Benoist (1768–1826)",
         "license": "Public Domain",
-        "source": "https://commons.wikimedia.org/wiki/File:Marie-Guillemine_Benoist_-_Self-portrait,_1786.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Marie-Guillemine_Benoist_-_Self-portrait,_1786.jpg",
+        "sentence": {
+          "cn": "oneself-02-cn",
+          "jp": "oneself-02-jp"
+        }
       },
       {
         "file": "oneself-04.webp",
@@ -11146,7 +11174,11 @@
         "file": "use-01.webp",
         "credit": "Cornelia Schrauf, Josep Call, Koki Fuwa and Satoshi Hirata",
         "license": "CC BY-SA 2.5",
-        "source": "https://commons.wikimedia.org/wiki/File:Common_Chimpanzee_uses_cuboid_tool_in_the_lab.png"
+        "source": "https://commons.wikimedia.org/wiki/File:Common_Chimpanzee_uses_cuboid_tool_in_the_lab.png",
+        "sentence": {
+          "cn": "use-01-cn",
+          "jp": "use-01-jp"
+        }
       },
       {
         "file": "use-02.webp",
@@ -11832,6 +11864,10 @@
         "credit": "lang-pages",
         "license": "CC0",
         "source": "",
+        "sentence": {
+          "cn": "wrong-clip-cn",
+          "jp": "wrong-clip-jp"
+        },
         "bg": "#EAF2FA"
       }
     ]
