@@ -6548,7 +6548,241 @@
                   "src": "../shared/referents/mountain-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#DDEAF5"
+                  "caption": {
+                    "cn": "两座山，山顶上有雪。世界上最高的山是珠穆朗玛峰，有八千八百多米高。",
+                    "jp": "雪をかぶった二つの山。日本で一番高い山は富士山で、高さは3776メートルだ。",
+                    "en": "Two mountains with snow on top. The world's highest mountain is Everest, over 8,800 metres."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "两座"
+                      },
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "山顶",
+                        "id": "w:山顶@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:山",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "有",
+                        "id": "g:有"
+                      },
+                      {
+                        "t": "雪",
+                        "id": "w:雪@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "世界",
+                        "id": "w:世界@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:世",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "最高",
+                        "id": "w:最高@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:最",
+                          "g:高"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "珠穆朗玛峰",
+                        "id": "w:珠穆朗玛峰@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "有",
+                        "id": "g:有"
+                      },
+                      {
+                        "t": "八千八百多米"
+                      },
+                      {
+                        "t": "高",
+                        "id": "g:高"
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "雪",
+                        "id": "w:雪@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "かぶっ",
+                        "id": "w:かぶる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "二つ",
+                        "id": "w:二つ@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日本",
+                        "id": "w:日本@jp"
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "一番",
+                        "id": "w:一番@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "高い",
+                        "id": "w:高い@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:高",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "富士山",
+                        "id": "w:富士山@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:士",
+                          "g:山"
+                        ]
+                      },
+                      {
+                        "t": "で、"
+                      },
+                      {
+                        "t": "高さ",
+                        "id": "w:高さ@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:高",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "3776",
+                        "id": "w:3776@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "メートル",
+                        "id": "w:メートル@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:メ",
+                          null,
+                          "g:ト",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "bg": "#DDEAF5",
+                  "hit": [
+                    "山"
+                  ]
                 },
                 {
                   "src": "../shared/referents/mountain-01.webp",
@@ -6647,7 +6881,173 @@
                 {
                   "src": "../shared/referents/river-01.webp",
                   "credit": "Timothy A. Gonsalves",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "一条河在大山中间流过：山川就是山和河。",
+                    "jp": "山のあいだを流れる川。日本で一番長い川は信濃川だ。",
+                    "en": "A river flowing between big mountains: 山川 is mountains and rivers."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一条"
+                      },
+                      {
+                        "t": "河",
+                        "id": "w:河@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "大山",
+                        "id": "w:大山@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          "g:山"
+                        ]
+                      },
+                      {
+                        "t": "中间",
+                        "id": "w:中间@cn"
+                      },
+                      {
+                        "t": "流过",
+                        "id": "w:流过@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:过"
+                        ]
+                      },
+                      {
+                        "t": "："
+                      },
+                      {
+                        "t": "山川",
+                        "id": "w:山川@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:山",
+                          "g:川"
+                        ]
+                      },
+                      {
+                        "t": "就是",
+                        "id": "w:就是@cn"
+                      },
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "和"
+                      },
+                      {
+                        "t": "河",
+                        "id": "w:河@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "あいだ",
+                        "id": "w:あいだ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "流れる",
+                        "id": "w:流れる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "川",
+                        "id": "g:川"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日本",
+                        "id": "w:日本@jp"
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "一番",
+                        "id": "w:一番@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "長い",
+                        "id": "w:長い@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:長",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "川",
+                        "id": "g:川"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "信濃川",
+                        "id": "w:信濃川@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:信",
+                          null,
+                          "g:川"
+                        ]
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "川"
+                  ]
                 },
                 {
                   "src": "../shared/referents/river-02.webp",
@@ -9022,7 +9422,184 @@
                   "src": "../shared/referents/sun-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#EAF2FA"
+                  "caption": {
+                    "cn": "太阳在发光。日光从太阳到地球，大约要走八分钟。",
+                    "jp": "光る太陽。日の光は約8分で地球に届く。",
+                    "en": "The sun shining. Sunlight takes about eight minutes to reach the Earth."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "太阳",
+                        "id": "w:太阳@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:太",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "发光",
+                        "id": "w:发光@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:发",
+                          "g:光"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日光",
+                        "id": "w:日光@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:日",
+                          "g:光"
+                        ]
+                      },
+                      {
+                        "t": "从"
+                      },
+                      {
+                        "t": "太阳",
+                        "id": "w:太阳@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:太",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "到",
+                        "id": "g:到"
+                      },
+                      {
+                        "t": "地球",
+                        "id": "w:地球@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:地",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "大约",
+                        "id": "w:大约@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "要",
+                        "id": "g:要"
+                      },
+                      {
+                        "t": "走",
+                        "id": "g:走"
+                      },
+                      {
+                        "t": "八分钟。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "光る",
+                        "id": "w:光る@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:光",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "太陽",
+                        "id": "w:太陽@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:太",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日",
+                        "id": "g:日"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "光",
+                        "id": "w:光@jp"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "約",
+                        "id": "w:約@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "8",
+                        "id": "w:8@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "分",
+                        "id": "g:分"
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "地球",
+                        "id": "w:地球@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:地",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "届く",
+                        "id": "w:届く@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "bg": "#EAF2FA",
+                  "hit": [
+                    "日"
+                  ]
                 },
                 {
                   "src": "../shared/referents/sun-01.webp",
@@ -9232,7 +9809,208 @@
                   "src": "../shared/referents/moon-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#1E2A4A"
+                  "caption": {
+                    "cn": "满月，上面有圆圆的坑。月亮绕地球一圈，大约要一个月。",
+                    "jp": "クレーターのある満月。月は約一か月で地球を一周する。",
+                    "en": "A full moon with round craters. The moon goes round the Earth in about a month."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "满月",
+                        "id": "w:满月@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:月"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "上面",
+                        "id": "w:上面@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:上",
+                          "g:面"
+                        ]
+                      },
+                      {
+                        "t": "有",
+                        "id": "g:有"
+                      },
+                      {
+                        "t": "圆圆的",
+                        "id": "w:圆圆的@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:円",
+                          "g:円",
+                          "g:的"
+                        ]
+                      },
+                      {
+                        "t": "坑",
+                        "id": "w:坑@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "月亮",
+                        "id": "w:月亮@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:月",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "绕",
+                        "id": "w:绕@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "地球",
+                        "id": "w:地球@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:地",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "一圈，"
+                      },
+                      {
+                        "t": "大约",
+                        "id": "w:大约@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "要",
+                        "id": "g:要"
+                      },
+                      {
+                        "t": "一个月。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "クレーター",
+                        "id": "w:クレーター@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "ある",
+                        "id": "w:ある@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "満月",
+                        "id": "w:満月@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:月"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "月",
+                        "id": "g:月"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "約",
+                        "id": "w:約@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "一",
+                        "id": "g:一"
+                      },
+                      {
+                        "t": "か月",
+                        "id": "w:か月@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:月"
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "地球",
+                        "id": "w:地球@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:地",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "一周",
+                        "id": "w:一周@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          "g:周"
+                        ]
+                      },
+                      {
+                        "t": "する",
+                        "id": "w:する@jp"
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "bg": "#1E2A4A",
+                  "hit": [
+                    "月",
+                    "有"
+                  ]
                 },
                 {
                   "src": "../shared/referents/moon-01.webp",
@@ -9326,7 +10104,218 @@
                 {
                   "src": "../shared/referents/tree-01.webp",
                   "credit": "John Palmer",
-                  "license": "CC BY-SA 2.0"
+                  "license": "CC BY-SA 2.0",
+                  "caption": {
+                    "cn": "一棵大树，冬天叶子都掉光了。树木每年长一圈年轮。",
+                    "jp": "冬で葉が全部落ちた大きな木。木の年輪は一年に一つずつ増える。",
+                    "en": "A big tree with all its leaves gone in winter. A tree grows one ring a year."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一棵"
+                      },
+                      {
+                        "t": "大树",
+                        "id": "w:大树@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "冬天",
+                        "id": "w:冬天@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:冬",
+                          "g:天"
+                        ]
+                      },
+                      {
+                        "t": "叶子",
+                        "id": "w:叶子@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "都",
+                        "id": "g:都"
+                      },
+                      {
+                        "t": "掉",
+                        "id": "w:掉@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "光",
+                        "id": "g:光"
+                      },
+                      {
+                        "t": "了。"
+                      },
+                      {
+                        "t": "树木",
+                        "id": "w:树木@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:木"
+                        ]
+                      },
+                      {
+                        "t": "每年",
+                        "id": "w:每年@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:毎",
+                          "g:年"
+                        ]
+                      },
+                      {
+                        "t": "长",
+                        "id": "g:長"
+                      },
+                      {
+                        "t": "一圈"
+                      },
+                      {
+                        "t": "年轮",
+                        "id": "w:年轮@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:年",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "冬",
+                        "id": "w:冬@jp"
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "葉",
+                        "id": "w:葉@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "全部",
+                        "id": "w:全部@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:全",
+                          "g:部"
+                        ]
+                      },
+                      {
+                        "t": "落ち",
+                        "id": "w:落ちる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "大きな",
+                        "id": "w:大きな@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "木",
+                        "id": "w:木@jp"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "木",
+                        "id": "w:木@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "年輪",
+                        "id": "w:年輪@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:年",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "一年",
+                        "id": "w:一年@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          "g:年"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "一つ",
+                        "id": "w:一つ@jp"
+                      },
+                      {
+                        "t": "ずつ"
+                      },
+                      {
+                        "t": "増える",
+                        "id": "w:増える@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "年",
+                    "木"
+                  ]
                 },
                 {
                   "src": "../shared/referents/tree-02.webp",
@@ -10617,7 +11606,177 @@
                   "src": "../shared/referents/water-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#EAF4FA"
+                  "caption": {
+                    "cn": "三道水波。水在零度结冰，在一百度沸腾。",
+                    "jp": "三本の波。水は0度で凍り、100度で沸く。",
+                    "en": "Three waves of water. Water freezes at 0 degrees and boils at 100."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "三道"
+                      },
+                      {
+                        "t": "水波",
+                        "id": "w:水波@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:水",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "水",
+                        "id": "g:水"
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "零度",
+                        "id": "w:零度@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:零",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "结冰",
+                        "id": "w:结冰@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:氷"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "一百度"
+                      },
+                      {
+                        "t": "沸腾",
+                        "id": "w:沸腾@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "三本",
+                        "id": "w:三本@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:三",
+                          "g:本"
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "波",
+                        "id": "w:波@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "水",
+                        "id": "w:水@jp"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "0",
+                        "id": "w:0@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "度",
+                        "id": "w:度@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "凍り",
+                        "id": "w:凍る@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "100",
+                        "id": "w:100@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "度",
+                        "id": "w:度@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "沸く",
+                        "id": "w:沸く@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "bg": "#EAF4FA",
+                  "hit": [
+                    "冰",
+                    "水"
+                  ]
                 },
                 {
                   "src": "../shared/referents/water-01.webp",
@@ -10693,7 +11852,141 @@
                   "src": "../shared/referents/fire-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
-                  "bg": "#2A1512"
+                  "caption": {
+                    "cn": "一团火。没有氧气，火就烧不起来。",
+                    "jp": "燃える火。火は酸素がないと燃えない。",
+                    "en": "A flame. Without oxygen, fire can't burn."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一团"
+                      },
+                      {
+                        "t": "火",
+                        "id": "g:火"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "没有",
+                        "id": "w:没有@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:没",
+                          "g:有"
+                        ]
+                      },
+                      {
+                        "t": "氧气",
+                        "id": "w:氧气@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:气"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "火",
+                        "id": "g:火"
+                      },
+                      {
+                        "t": "就",
+                        "id": "g:就"
+                      },
+                      {
+                        "t": "烧",
+                        "id": "g:烧"
+                      },
+                      {
+                        "t": "不",
+                        "id": "g:不"
+                      },
+                      {
+                        "t": "起来",
+                        "id": "w:起来@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:起",
+                          "g:来"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "燃える",
+                        "id": "w:燃える@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "火",
+                        "id": "w:火@jp"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "火",
+                        "id": "w:火@jp"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "酸素",
+                        "id": "w:酸素@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "ない",
+                        "id": "w:ない@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と"
+                      },
+                      {
+                        "t": "燃え",
+                        "id": "w:燃える@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "ない。"
+                      }
+                    ]
+                  },
+                  "bg": "#2A1512",
+                  "hit": [
+                    "火",
+                    "烧"
+                  ]
                 },
                 {
                   "src": "../shared/referents/fire-01.webp",
@@ -11303,7 +12596,157 @@
                 {
                   "src": "../shared/referents/cow-01.webp",
                   "credit": "Nilfanion",
-                  "license": "CC BY-SA 3.0"
+                  "license": "CC BY-SA 3.0",
+                  "caption": {
+                    "cn": "一头苏格兰高地牛，毛很长，角很大。",
+                    "jp": "長い毛と大きな角のハイランド牛。スコットランドの牛だ。",
+                    "en": "A Highland cow from Scotland, with long hair and big horns."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一头"
+                      },
+                      {
+                        "t": "苏格兰",
+                        "id": "w:苏格兰@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "高地",
+                        "id": "w:高地@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:高",
+                          "g:地"
+                        ]
+                      },
+                      {
+                        "t": "牛",
+                        "id": "g:牛"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "毛",
+                        "id": "g:毛"
+                      },
+                      {
+                        "t": "很",
+                        "id": "g:很"
+                      },
+                      {
+                        "t": "长",
+                        "id": "g:長"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "角",
+                        "id": "g:角"
+                      },
+                      {
+                        "t": "很大",
+                        "id": "w:很大@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:很",
+                          "g:大"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "長い",
+                        "id": "w:長い@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:長",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "毛",
+                        "id": "g:毛"
+                      },
+                      {
+                        "t": "と"
+                      },
+                      {
+                        "t": "大きな",
+                        "id": "w:大きな@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "角",
+                        "id": "w:角@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "ハイランド",
+                        "id": "w:ハイランド@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "牛",
+                        "id": "g:牛"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "スコットランド",
+                        "id": "w:スコットランド@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          "g:ト",
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "牛",
+                        "id": "g:牛"
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "牛"
+                  ]
                 },
                 {
                   "src": "../shared/referents/cow-02.webp",
@@ -11402,7 +12845,207 @@
                 {
                   "src": "../shared/referents/dog-01.webp",
                   "credit": "Dllu",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "一只白色的萨摩耶犬。萨摩耶犬原来在西伯利亚帮人拉雪橇。",
+                    "jp": "白いサモエド犬。もとはシベリアで、そりを引いていた犬だ。",
+                    "en": "A white Samoyed. Samoyeds first pulled sledges for people in Siberia."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一只"
+                      },
+                      {
+                        "t": "白色",
+                        "id": "w:白色@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:白",
+                          "g:色"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "萨摩耶",
+                        "id": "w:萨摩耶@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "犬",
+                        "id": "w:犬@cn"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "萨摩耶",
+                        "id": "w:萨摩耶@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "犬",
+                        "id": "w:犬@cn"
+                      },
+                      {
+                        "t": "原来",
+                        "id": "w:原来@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:原",
+                          "g:来"
+                        ]
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "西伯利亚",
+                        "id": "w:西伯利亚@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:西",
+                          null,
+                          "g:利",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "帮",
+                        "id": "w:帮@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "人",
+                        "id": "g:人"
+                      },
+                      {
+                        "t": "拉",
+                        "id": "w:拉@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "雪橇",
+                        "id": "w:雪橇@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "白い",
+                        "id": "w:白い@jp"
+                      },
+                      {
+                        "t": "サモエド",
+                        "id": "w:サモエド@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "犬",
+                        "id": "w:犬@jp"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "もと",
+                        "id": "w:もと@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "シベリア",
+                        "id": "w:シベリア@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で、"
+                      },
+                      {
+                        "t": "そり",
+                        "id": "w:そり@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "引い",
+                        "id": "w:引く@jp"
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "い",
+                        "id": "w:いる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "犬",
+                        "id": "w:犬@jp"
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "犬"
+                  ]
                 },
                 {
                   "src": "../shared/referents/dog-02.webp",
@@ -12463,7 +14106,232 @@
                 {
                   "src": "../shared/referents/field-01.webp",
                   "credit": "Basile Morin",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "水田里刚插下的秧苗。水稻要种在有水的田里。",
+                    "jp": "水田に植えたばかりの稲の苗。日本の田植えは、春から初夏にかけて行う。",
+                    "en": "Rice seedlings just planted in a paddy. Rice is grown in flooded fields."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "水田",
+                        "id": "w:水田@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:水",
+                          "g:田"
+                        ]
+                      },
+                      {
+                        "t": "里",
+                        "id": "g:里"
+                      },
+                      {
+                        "t": "刚",
+                        "id": "w:刚@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "插",
+                        "id": "w:插@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "下",
+                        "id": "g:下"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "秧苗",
+                        "id": "w:秧苗@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "水稻",
+                        "id": "w:水稻@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:水",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "要",
+                        "id": "g:要"
+                      },
+                      {
+                        "t": "种",
+                        "id": "g:种"
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "有",
+                        "id": "g:有"
+                      },
+                      {
+                        "t": "水",
+                        "id": "g:水"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "田里",
+                        "id": "w:田里@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:田",
+                          "g:里"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "水田",
+                        "id": "w:水田@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:水",
+                          "g:田"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "植え",
+                        "id": "w:植える@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "ばかり"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "稲",
+                        "id": "w:稲@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "苗",
+                        "id": "w:苗@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日本",
+                        "id": "w:日本@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "田植え",
+                        "id": "w:田植え@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:田",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は、"
+                      },
+                      {
+                        "t": "春",
+                        "id": "w:春@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "から"
+                      },
+                      {
+                        "t": "初夏",
+                        "id": "w:初夏@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "かけ",
+                        "id": "w:かける@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "行う",
+                        "id": "w:行う@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:行",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "田",
+                    "里"
+                  ]
                 },
                 {
                   "src": "../shared/referents/field-02.webp",
@@ -13346,7 +15214,225 @@
                 {
                   "src": "../shared/referents/stone-01.webp",
                   "credit": "Tmaurizia",
-                  "license": "CC BY-SA 3.0"
+                  "license": "CC BY-SA 3.0",
+                  "caption": {
+                    "cn": "一堆圆圆的石头。石头被水冲来冲去，边角就慢慢磨圆了。",
+                    "jp": "丸い石がたくさん。水に流されて転がるうちに、石の角は少しずつ取れて丸くなる。",
+                    "en": "A heap of round stones. Tumbled by water, stones slowly lose their edges."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一堆"
+                      },
+                      {
+                        "t": "圆圆的",
+                        "id": "w:圆圆的@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:円",
+                          "g:円",
+                          "g:的"
+                        ]
+                      },
+                      {
+                        "t": "石头",
+                        "id": "w:石头@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:石",
+                          "g:头"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "石头",
+                        "id": "w:石头@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:石",
+                          "g:头"
+                        ]
+                      },
+                      {
+                        "t": "被"
+                      },
+                      {
+                        "t": "水",
+                        "id": "g:水"
+                      },
+                      {
+                        "t": "冲来冲去",
+                        "id": "w:冲来冲去@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:来",
+                          null,
+                          "g:去"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "边角",
+                        "id": "w:边角@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:角"
+                        ]
+                      },
+                      {
+                        "t": "就",
+                        "id": "g:就"
+                      },
+                      {
+                        "t": "慢慢",
+                        "id": "w:慢慢@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:慢",
+                          "g:慢"
+                        ]
+                      },
+                      {
+                        "t": "磨圆",
+                        "id": "w:磨圆@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:円"
+                        ]
+                      },
+                      {
+                        "t": "了。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "丸い",
+                        "id": "w:丸い@jp"
+                      },
+                      {
+                        "t": "石",
+                        "id": "w:石@jp"
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "たくさん",
+                        "id": "w:たくさん@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "水",
+                        "id": "w:水@jp"
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "流さ",
+                        "id": "w:流す@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "れて"
+                      },
+                      {
+                        "t": "転がる",
+                        "id": "w:転がる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "うち",
+                        "id": "w:うち@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に、"
+                      },
+                      {
+                        "t": "石",
+                        "id": "w:石@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "角",
+                        "id": "w:角@jp"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "少し",
+                        "id": "w:少し@jp"
+                      },
+                      {
+                        "t": "ずつ"
+                      },
+                      {
+                        "t": "取れ",
+                        "id": "w:取れる@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:取",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "丸く",
+                        "id": "w:丸い@jp"
+                      },
+                      {
+                        "t": "なる",
+                        "id": "w:なる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "石"
+                  ]
                 },
                 {
                   "src": "../shared/referents/stone-02.webp",
@@ -13831,7 +15917,179 @@
                 {
                   "src": "../shared/referents/bamboo-01.webp",
                   "credit": "Basile Morin",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "日本京都岚山的竹林。竹子是一种草，不是树。",
+                    "jp": "京都・嵐山の竹林。竹はイネ科の植物で、木ではない。",
+                    "en": "The bamboo grove at Arashiyama, Kyoto. Bamboo is a grass, not a tree."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "日本",
+                        "id": "w:日本@cn"
+                      },
+                      {
+                        "t": "京都",
+                        "id": "w:京都@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:京",
+                          "g:都"
+                        ]
+                      },
+                      {
+                        "t": "岚山",
+                        "id": "w:岚山@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:山"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "竹林",
+                        "id": "w:竹林@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:竹",
+                          "g:林"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "竹子",
+                        "id": "w:竹子@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:竹",
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "一种"
+                      },
+                      {
+                        "t": "草",
+                        "id": "g:草"
+                      },
+                      {
+                        "t": "，不是"
+                      },
+                      {
+                        "t": "树",
+                        "id": "w:树@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "京都",
+                        "id": "w:京都@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:京",
+                          "g:都"
+                        ]
+                      },
+                      {
+                        "t": "・"
+                      },
+                      {
+                        "t": "嵐山",
+                        "id": "w:嵐山@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:山"
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "竹林",
+                        "id": "w:竹林@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:竹",
+                          "g:林"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "竹",
+                        "id": "g:竹"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "イネ科",
+                        "id": "w:イネ科@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "植物",
+                        "id": "w:植物@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:物"
+                        ]
+                      },
+                      {
+                        "t": "で、"
+                      },
+                      {
+                        "t": "木",
+                        "id": "w:木@jp"
+                      },
+                      {
+                        "t": "では"
+                      },
+                      {
+                        "t": "ない",
+                        "id": "w:ない@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "竹"
+                  ]
                 },
                 {
                   "src": "../shared/referents/bamboo-02.webp",
@@ -13915,7 +16173,241 @@
                 {
                   "src": "../shared/referents/rice-01.webp",
                   "credit": "Earth100",
-                  "license": "CC BY-SA 3.0"
+                  "license": "CC BY-SA 3.0",
+                  "caption": {
+                    "cn": "白米、糙米、红米和野米。野米其实不是稻米，是另一种草的种子。",
+                    "jp": "白米、玄米、赤米とワイルドライス。ワイルドライスは、じつは稲ではない。",
+                    "en": "White, brown, red and wild rice. Wild rice isn't rice at all but the seed of another grass."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "白米",
+                        "id": "w:白米@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:白",
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "糙米",
+                        "id": "w:糙米@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "红米",
+                        "id": "w:红米@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:红",
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "和"
+                      },
+                      {
+                        "t": "野米",
+                        "id": "w:野米@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "野米",
+                        "id": "w:野米@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "其实",
+                        "id": "w:其实@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:实"
+                        ]
+                      },
+                      {
+                        "t": "不是"
+                      },
+                      {
+                        "t": "稻米",
+                        "id": "w:稻米@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "另",
+                        "id": "w:另@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "一种"
+                      },
+                      {
+                        "t": "草",
+                        "id": "g:草"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "种子",
+                        "id": "w:种子@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:种",
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "白米",
+                        "id": "w:白米@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:白",
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "玄米",
+                        "id": "w:玄米@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:玄",
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "赤米",
+                        "id": "w:赤米@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:赤",
+                          "g:米"
+                        ]
+                      },
+                      {
+                        "t": "と"
+                      },
+                      {
+                        "t": "ワイルドライス",
+                        "id": "w:ワイルドライス@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "ワイルドライス",
+                        "id": "w:ワイルドライス@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は、"
+                      },
+                      {
+                        "t": "じつ",
+                        "id": "w:じつ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "稲",
+                        "id": "w:稲@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "では"
+                      },
+                      {
+                        "t": "ない",
+                        "id": "w:ない@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "米"
+                  ]
                 },
                 {
                   "src": "../shared/referents/rice-02.webp",
@@ -14250,7 +16742,199 @@
                 {
                   "src": "../shared/referents/sheep-01.webp",
                   "credit": "Lupin at English Wikipedia",
-                  "license": "CC BY-SA 3.0"
+                  "license": "CC BY-SA 3.0",
+                  "caption": {
+                    "cn": "英国约克郡山谷里的一只羊，毛很厚。羊毛可以织成毛衣。",
+                    "jp": "イギリス・ヨークシャーの谷の羊。羊の毛からセーターができる。",
+                    "en": "A sheep in the Yorkshire Dales, with a thick fleece. Wool can be knitted into jumpers."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "英国",
+                        "id": "w:英国@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:国"
+                        ]
+                      },
+                      {
+                        "t": "约克郡",
+                        "id": "w:约克郡@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "山谷",
+                        "id": "w:山谷@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:山",
+                          "g:谷"
+                        ]
+                      },
+                      {
+                        "t": "里",
+                        "id": "g:里"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "一只"
+                      },
+                      {
+                        "t": "羊",
+                        "id": "g:羊"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "毛",
+                        "id": "g:毛"
+                      },
+                      {
+                        "t": "很",
+                        "id": "g:很"
+                      },
+                      {
+                        "t": "厚",
+                        "id": "g:厚"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "羊毛",
+                        "id": "w:羊毛@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:羊",
+                          "g:毛"
+                        ]
+                      },
+                      {
+                        "t": "可以"
+                      },
+                      {
+                        "t": "织成",
+                        "id": "w:织成@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:成"
+                        ]
+                      },
+                      {
+                        "t": "毛衣",
+                        "id": "w:毛衣@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:毛",
+                          "g:衣"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "イギリス",
+                        "id": "w:イギリス@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "・"
+                      },
+                      {
+                        "t": "ヨークシャー",
+                        "id": "w:ヨークシャー@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:彐",
+                          null,
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "谷",
+                        "id": "w:谷@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "羊",
+                        "id": "g:羊"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "羊",
+                        "id": "g:羊"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "毛",
+                        "id": "g:毛"
+                      },
+                      {
+                        "t": "から"
+                      },
+                      {
+                        "t": "セーター",
+                        "id": "w:セーター@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "できる",
+                        "id": "w:できる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "羊"
+                  ]
                 },
                 {
                   "src": "../shared/referents/sheep-02.webp",
@@ -18524,7 +21208,199 @@
                 {
                   "src": "../shared/referents/gate-01.webp",
                   "credit": "Smoobs",
-                  "license": "CC BY 2.0"
+                  "license": "CC BY 2.0",
+                  "caption": {
+                    "cn": "一扇两开的铁门。《说文》说，“门”是两个“户”合在一起。",
+                    "jp": "両開きの鉄の門。『説文』によると、「門」は「戸」を二つ合わせた形だ。",
+                    "en": "A two-leaf iron gate. The Shuowen says 门 is two 户 (single doors) put together."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一扇"
+                      },
+                      {
+                        "t": "两开",
+                        "id": "w:两开@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:两",
+                          "g:开"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "铁门",
+                        "id": "w:铁门@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:門"
+                        ]
+                      },
+                      {
+                        "t": "。《"
+                      },
+                      {
+                        "t": "说文",
+                        "id": "w:说文@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "》"
+                      },
+                      {
+                        "t": "说",
+                        "id": "g:说"
+                      },
+                      {
+                        "t": "，“"
+                      },
+                      {
+                        "t": "门",
+                        "id": "g:門"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "两个"
+                      },
+                      {
+                        "t": "“"
+                      },
+                      {
+                        "t": "户",
+                        "id": "g:戶"
+                      },
+                      {
+                        "t": "”"
+                      },
+                      {
+                        "t": "合在一起",
+                        "id": "w:合在一起@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:合",
+                          "g:在",
+                          "g:一",
+                          "g:起"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "両開き",
+                        "id": "w:両開き@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:两",
+                          "g:开",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "鉄",
+                        "id": "w:鉄@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "門",
+                        "id": "g:門"
+                      },
+                      {
+                        "t": "。『"
+                      },
+                      {
+                        "t": "説文",
+                        "id": "w:説文@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:说",
+                          "g:文"
+                        ]
+                      },
+                      {
+                        "t": "』に"
+                      },
+                      {
+                        "t": "よる",
+                        "id": "w:よる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "と、「"
+                      },
+                      {
+                        "t": "門",
+                        "id": "g:門"
+                      },
+                      {
+                        "t": "」は「"
+                      },
+                      {
+                        "t": "戸",
+                        "id": "w:戸@jp"
+                      },
+                      {
+                        "t": "」を"
+                      },
+                      {
+                        "t": "二つ",
+                        "id": "w:二つ@jp"
+                      },
+                      {
+                        "t": "合わせ",
+                        "id": "w:合わせる@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:合",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "形",
+                        "id": "w:形@jp"
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "門",
+                    "门"
+                  ]
                 },
                 {
                   "src": "../shared/referents/gate-02.webp",
@@ -18899,7 +21775,217 @@
                 {
                   "src": "../shared/referents/rain-01.webp",
                   "credit": "Jon Bunting",
-                  "license": "CC BY 2.0"
+                  "license": "CC BY 2.0",
+                  "caption": {
+                    "cn": "雨点从叶尖滴下来。雨是云里的小水滴变大，掉下来的。",
+                    "jp": "葉の先から雨のしずくが落ちる。日本では六月ごろ、雨の多い梅雨になる。",
+                    "en": "Raindrops dripping from a leaf tip. Rain is cloud droplets grown big enough to fall."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "雨点",
+                        "id": "w:雨点@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:雨",
+                          "g:点"
+                        ]
+                      },
+                      {
+                        "t": "从"
+                      },
+                      {
+                        "t": "叶尖",
+                        "id": "w:叶尖@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "滴下来",
+                        "id": "w:滴下来@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:下",
+                          "g:来"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "雨",
+                        "id": "g:雨"
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "云",
+                        "id": "g:云"
+                      },
+                      {
+                        "t": "里",
+                        "id": "g:里"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "小水滴",
+                        "id": "w:小水滴@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:小",
+                          "g:水",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "变",
+                        "id": "g:变"
+                      },
+                      {
+                        "t": "大",
+                        "id": "g:大"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "掉下来",
+                        "id": "w:掉下来@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:下",
+                          "g:来"
+                        ]
+                      },
+                      {
+                        "t": "的。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "葉",
+                        "id": "w:葉@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "先",
+                        "id": "g:先"
+                      },
+                      {
+                        "t": "から"
+                      },
+                      {
+                        "t": "雨",
+                        "id": "w:雨@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "しずく",
+                        "id": "w:しずく@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "落ちる",
+                        "id": "w:落ちる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日本",
+                        "id": "w:日本@jp"
+                      },
+                      {
+                        "t": "では"
+                      },
+                      {
+                        "t": "六月",
+                        "id": "w:六月@jp"
+                      },
+                      {
+                        "t": "ごろ",
+                        "id": "w:ころ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "雨",
+                        "id": "w:雨@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "多い",
+                        "id": "w:多い@jp"
+                      },
+                      {
+                        "t": "梅雨",
+                        "id": "w:梅雨@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:雨"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "なる",
+                        "id": "w:なる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "雨"
+                  ]
                 },
                 {
                   "src": "../shared/referents/rain-02.webp",
@@ -20385,7 +23471,191 @@
                 {
                   "src": "../shared/referents/horse-01.webp",
                   "credit": "Halyna Feshchak",
-                  "license": "CC0"
+                  "license": "CC0",
+                  "caption": {
+                    "cn": "一匹棕红色的马站在草地上。马可以站着睡觉。",
+                    "jp": "草地に立つ茶色の馬。馬は立ったまま眠ることができる。",
+                    "en": "A chestnut horse standing on grass. Horses can sleep standing up."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一匹"
+                      },
+                      {
+                        "t": "棕红色",
+                        "id": "w:棕红色@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:红",
+                          "g:色"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "马",
+                        "id": "g:馬"
+                      },
+                      {
+                        "t": "站",
+                        "id": "w:站@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "草地",
+                        "id": "w:草地@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:草",
+                          "g:地"
+                        ]
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "马",
+                        "id": "g:馬"
+                      },
+                      {
+                        "t": "可以"
+                      },
+                      {
+                        "t": "站",
+                        "id": "w:站@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "着"
+                      },
+                      {
+                        "t": "睡觉",
+                        "id": "w:睡觉@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:觉"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "草地",
+                        "id": "w:草地@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:草",
+                          "g:地"
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "立つ",
+                        "id": "w:立つ@jp"
+                      },
+                      {
+                        "t": "茶色",
+                        "id": "w:茶色@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:色"
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "馬",
+                        "id": "g:馬"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "馬",
+                        "id": "g:馬"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "立っ",
+                        "id": "w:立つ@jp"
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "まま",
+                        "id": "w:まま@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "眠る",
+                        "id": "w:眠る@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "こと",
+                        "id": "w:こと@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "できる",
+                        "id": "w:できる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "馬",
+                    "马"
+                  ]
                 },
                 {
                   "src": "../shared/referents/horse-02.webp",
@@ -21062,7 +24332,160 @@
                 {
                   "src": "../shared/referents/fish-01.webp",
                   "credit": "Abogsr",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "盘子里的一条石斑鱼，准备清蒸。鱼用鳃呼吸。",
+                    "jp": "皿にのったハタ。魚はえらで呼吸する。",
+                    "en": "A grouper on a plate, ready to steam. Fish breathe through gills."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "盘子",
+                        "id": "w:盘子@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:子"
+                        ]
+                      },
+                      {
+                        "t": "里",
+                        "id": "g:里"
+                      },
+                      {
+                        "t": "的一条"
+                      },
+                      {
+                        "t": "石斑鱼",
+                        "id": "w:石斑鱼@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:石",
+                          null,
+                          "g:鱼"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "准备",
+                        "id": "w:准备@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "清蒸",
+                        "id": "w:清蒸@cn"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "鱼",
+                        "id": "w:鱼@cn"
+                      },
+                      {
+                        "t": "用"
+                      },
+                      {
+                        "t": "鳃",
+                        "id": "w:鳃@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "呼吸",
+                        "id": "w:呼吸@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:吸"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "皿",
+                        "id": "w:皿@jp"
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "のっ",
+                        "id": "w:のる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "た"
+                      },
+                      {
+                        "t": "ハタ",
+                        "id": "w:ハタ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "魚",
+                        "id": "g:魚"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "えら",
+                        "id": "w:えら@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "呼吸",
+                        "id": "w:呼吸@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:吸"
+                        ]
+                      },
+                      {
+                        "t": "する",
+                        "id": "w:する@jp"
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "魚",
+                    "鱼"
+                  ]
                 },
                 {
                   "src": "../shared/referents/fish-02.webp",
@@ -21180,7 +24603,229 @@
                 {
                   "src": "../shared/referents/bird-01.webp",
                   "credit": "Laitche",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "一只小鸟站在树枝上。鸟的很多骨头是空心的，所以身体很轻。",
+                    "jp": "枝にとまる小鳥。鳥の骨の多くは中が空洞で、体が軽い。",
+                    "en": "A small bird perched on a branch. Many of a bird's bones are hollow, which keeps it light."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一只"
+                      },
+                      {
+                        "t": "小鸟",
+                        "id": "w:小鸟@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:小",
+                          "g:鳥"
+                        ]
+                      },
+                      {
+                        "t": "站",
+                        "id": "w:站@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "树枝",
+                        "id": "w:树枝@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "上",
+                        "id": "g:上"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "鸟",
+                        "id": "g:鳥"
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "很多",
+                        "id": "w:很多@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:很",
+                          "g:多"
+                        ]
+                      },
+                      {
+                        "t": "骨头",
+                        "id": "w:骨头@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:骨",
+                          "g:头"
+                        ]
+                      },
+                      {
+                        "t": "是",
+                        "id": "g:是"
+                      },
+                      {
+                        "t": "空心",
+                        "id": "w:空心@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:空",
+                          "g:心"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "所以",
+                        "id": "w:所以@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:所",
+                          "g:以"
+                        ]
+                      },
+                      {
+                        "t": "身体",
+                        "id": "w:身体@cn"
+                      },
+                      {
+                        "t": "很"
+                      },
+                      {
+                        "t": "轻",
+                        "id": "w:轻@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "枝",
+                        "id": "w:枝@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "に"
+                      },
+                      {
+                        "t": "とまる",
+                        "id": "w:とまる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "小鳥",
+                        "id": "w:小鳥@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:小",
+                          "g:鳥"
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "鳥",
+                        "id": "g:鳥"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "骨",
+                        "id": "g:骨"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "多く",
+                        "id": "w:多く@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:多",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "中",
+                        "id": "w:中@jp"
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "空洞",
+                        "id": "w:空洞@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:空",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で、"
+                      },
+                      {
+                        "t": "体",
+                        "id": "w:体@jp"
+                      },
+                      {
+                        "t": "が"
+                      },
+                      {
+                        "t": "軽い",
+                        "id": "w:軽い@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "鳥",
+                    "鸟"
+                  ]
                 },
                 {
                   "src": "../shared/referents/bird-02.webp",
@@ -21382,7 +25027,245 @@
                 {
                   "src": "../shared/referents/deer-01.webp",
                   "credit": "☺ Lee J Haywood",
-                  "license": "CC BY-SA 2.0"
+                  "license": "CC BY-SA 2.0",
+                  "caption": {
+                    "cn": "一头公鹿，头上有大大的角。公鹿的角每年掉一次，再长出新的。",
+                    "jp": "大きな角のある雄の鹿。雄の鹿の角は毎年落ちて、また生えてくる。",
+                    "en": "A stag with big antlers. A stag sheds its antlers every year and grows new ones."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一头"
+                      },
+                      {
+                        "t": "公鹿",
+                        "id": "w:公鹿@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:公",
+                          "g:鹿"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "头上",
+                        "id": "w:头上@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:头",
+                          "g:上"
+                        ]
+                      },
+                      {
+                        "t": "有",
+                        "id": "g:有"
+                      },
+                      {
+                        "t": "大大的",
+                        "id": "w:大大的@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          "g:大",
+                          "g:的"
+                        ]
+                      },
+                      {
+                        "t": "角",
+                        "id": "g:角"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "公鹿",
+                        "id": "w:公鹿@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:公",
+                          "g:鹿"
+                        ]
+                      },
+                      {
+                        "t": "的"
+                      },
+                      {
+                        "t": "角",
+                        "id": "g:角"
+                      },
+                      {
+                        "t": "每年",
+                        "id": "w:每年@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:毎",
+                          "g:年"
+                        ]
+                      },
+                      {
+                        "t": "掉",
+                        "id": "w:掉@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "一次"
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "再",
+                        "id": "g:再"
+                      },
+                      {
+                        "t": "长",
+                        "id": "g:長"
+                      },
+                      {
+                        "t": "出",
+                        "id": "g:出"
+                      },
+                      {
+                        "t": "新",
+                        "id": "w:新@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "的。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "大きな",
+                        "id": "w:大きな@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "角",
+                        "id": "w:角@jp"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "ある",
+                        "id": "w:ある@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "雄",
+                        "id": "w:雄@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "鹿",
+                        "id": "g:鹿"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "雄",
+                        "id": "w:雄@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "鹿の角",
+                        "id": "w:鹿の角@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:鹿",
+                          null,
+                          "g:角"
+                        ]
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "毎年",
+                        "id": "w:毎年@jp"
+                      },
+                      {
+                        "t": "落ち",
+                        "id": "w:落ちる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て、"
+                      },
+                      {
+                        "t": "また",
+                        "id": "w:また@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "生え",
+                        "id": "w:生える@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:生",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "て"
+                      },
+                      {
+                        "t": "くる",
+                        "id": "w:くる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
+                  "hit": [
+                    "鹿"
+                  ]
                 },
                 {
                   "src": "../shared/referents/deer-02.webp",
@@ -24146,7 +28029,170 @@
                 {
                   "src": "../shared/referents/river-01.webp",
                   "credit": "Timothy A. Gonsalves",
-                  "license": "CC BY-SA 4.0"
+                  "license": "CC BY-SA 4.0",
+                  "caption": {
+                    "cn": "一条河在大山中间流过：山川就是山和河。",
+                    "jp": "山のあいだを流れる川。日本で一番長い川は信濃川だ。",
+                    "en": "A river flowing between big mountains: 山川 is mountains and rivers."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "一条"
+                      },
+                      {
+                        "t": "河",
+                        "id": "w:河@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "大山",
+                        "id": "w:大山@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:大",
+                          "g:山"
+                        ]
+                      },
+                      {
+                        "t": "中间",
+                        "id": "w:中间@cn"
+                      },
+                      {
+                        "t": "流过",
+                        "id": "w:流过@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:过"
+                        ]
+                      },
+                      {
+                        "t": "："
+                      },
+                      {
+                        "t": "山川",
+                        "id": "w:山川@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:山",
+                          "g:川"
+                        ]
+                      },
+                      {
+                        "t": "就是",
+                        "id": "w:就是@cn"
+                      },
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "和"
+                      },
+                      {
+                        "t": "河",
+                        "id": "w:河@cn",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "山",
+                        "id": "g:山"
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "あいだ",
+                        "id": "w:あいだ@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "を"
+                      },
+                      {
+                        "t": "流れる",
+                        "id": "w:流れる@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "川",
+                        "id": "g:川"
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "日本",
+                        "id": "w:日本@jp"
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "一番",
+                        "id": "w:一番@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:一",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "長い",
+                        "id": "w:長い@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:長",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "川",
+                        "id": "g:川"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "信濃川",
+                        "id": "w:信濃川@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:信",
+                          null,
+                          "g:川"
+                        ]
+                      },
+                      {
+                        "t": "だ。"
+                      }
+                    ]
+                  }
                 },
                 {
                   "src": "../shared/referents/river-02.webp",
@@ -24334,6 +28380,172 @@
                   "src": "../shared/referents/water-clip.svg",
                   "credit": "lang-pages",
                   "license": "CC0",
+                  "caption": {
+                    "cn": "三道水波。水在零度结冰，在一百度沸腾。",
+                    "jp": "三本の波。水は0度で凍り、100度で沸く。",
+                    "en": "Three waves of water. Water freezes at 0 degrees and boils at 100."
+                  },
+                  "seg": {
+                    "cn": [
+                      {
+                        "t": "三道"
+                      },
+                      {
+                        "t": "水波",
+                        "id": "w:水波@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:水",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "水",
+                        "id": "g:水"
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "零度",
+                        "id": "w:零度@cn",
+                        "miss": 1,
+                        "cards": [
+                          "g:零",
+                          null
+                        ]
+                      },
+                      {
+                        "t": "结冰",
+                        "id": "w:结冰@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          "g:氷"
+                        ]
+                      },
+                      {
+                        "t": "，"
+                      },
+                      {
+                        "t": "在"
+                      },
+                      {
+                        "t": "一百度"
+                      },
+                      {
+                        "t": "沸腾",
+                        "id": "w:沸腾@cn",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ],
+                    "jp": [
+                      {
+                        "t": "三本",
+                        "id": "w:三本@jp",
+                        "miss": 1,
+                        "cards": [
+                          "g:三",
+                          "g:本"
+                        ]
+                      },
+                      {
+                        "t": "の"
+                      },
+                      {
+                        "t": "波",
+                        "id": "w:波@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      },
+                      {
+                        "t": "水",
+                        "id": "w:水@jp"
+                      },
+                      {
+                        "t": "は"
+                      },
+                      {
+                        "t": "0",
+                        "id": "w:0@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "度",
+                        "id": "w:度@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "凍り",
+                        "id": "w:凍る@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "、"
+                      },
+                      {
+                        "t": "100",
+                        "id": "w:100@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "度",
+                        "id": "w:度@jp",
+                        "miss": 1,
+                        "cards": [
+                          null
+                        ]
+                      },
+                      {
+                        "t": "で"
+                      },
+                      {
+                        "t": "沸く",
+                        "id": "w:沸く@jp",
+                        "miss": 1,
+                        "cards": [
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "t": "。"
+                      }
+                    ]
+                  },
                   "bg": "#EAF4FA"
                 },
                 {
