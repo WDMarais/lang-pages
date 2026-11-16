@@ -342,7 +342,12 @@
           "tier": "keep"
         },
         "cb3b28b9cecb": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "山椒的果实和籽",
+            "jp": "山椒の実と種",
+            "en": "Japanese pepper (sansho) fruit and seeds"
+          }
         }
       }
     },
@@ -375,46 +380,96 @@
     "70": {
       "images": {
         "2b3188ec6caa": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "新喀里多尼亚的双体船：两只船并排绑在一起",
+            "jp": "ニューカレドニアの双胴船：二艘を並べてつないだ舟",
+            "en": "New Caledonian double canoe: two hulls lashed side by side"
+          }
         },
         "3219639bad45": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "汤加的双体船",
+            "jp": "トンガの双胴船",
+            "en": "Tongan double canoe"
+          }
         }
       }
     },
     "151": {
       "images": {
         "ac2360a724fa": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "战国陶豆：盛食物的高脚器皿",
+            "jp": "戦国時代の陶製の豆：食べ物を盛る高坏",
+            "en": "Warring States pottery dou: a stemmed food vessel"
+          }
         },
         "911b83c3bf30": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "战国墓出土的带盖陶豆",
+            "jp": "戦国時代の墓から出た蓋つきの陶製の豆",
+            "en": "Lidded pottery dou from a Warring States tomb"
+          }
         },
         "4597cff22134": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "周代青铜豆",
+            "jp": "周代の青銅の豆",
+            "en": "Zhou bronze dou"
+          }
         },
         "d92708a220eb": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "方座青铜豆",
+            "jp": "方形の台つきの青銅の豆",
+            "en": "Bronze dou on square bases"
+          }
         },
         "d486b5e7c421": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "高脚陶豆",
+            "jp": "高坏形の陶製の豆",
+            "en": "Stemmed pottery dou"
+          }
         }
       }
     },
     "167": {
       "images": {
         "724d20a09dc9": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "克里特岛出土的牛皮形铜锭",
+            "jp": "クレタ島出土の牛皮形の銅インゴット",
+            "en": "Oxhide-shaped copper ingot from Crete"
+          }
         },
         "520c361b196a": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "天然铜块",
+            "jp": "自然銅",
+            "en": "Native copper"
+          }
         }
       }
     },
     "177": {
       "images": {
         "68188e6670ff": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "在架子上刮兽皮",
+            "jp": "枠に張った獣皮を削る",
+            "en": "Scraping a hide stretched on a frame"
+          }
         }
       }
     },
@@ -435,17 +490,33 @@
     "68": {
       "images": {
         "c79558a62de1": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "古希腊长柄勺",
+            "jp": "古代ギリシャの柄の長いひしゃく",
+            "en": "Ancient Greek long-handled ladle"
+          }
         },
         "c520a81625f7": {
           "tier": "sentence"
+        },
+        "91a407b54bf2": {
+          "tier": "drop"
+        },
+        "0a6e4dd78945": {
+          "tier": "drop"
         }
       }
     },
     "127": {
       "images": {
         "3edf9942aa1f": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "毛利人用掘土棍翻地",
+            "jp": "掘り棒（コー）で土を掘るマオリの男性",
+            "en": "Māori man digging with a kō (digging stick)"
+          }
         },
         "55053914052e": {
           "tier": "drop"
@@ -458,13 +529,28 @@
     "159": {
       "images": {
         "b209f77c2207": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "斯里兰卡的牛车",
+            "jp": "スリランカの牛車",
+            "en": "Bullock cart, Sri Lanka"
+          }
         },
         "edafeff02d40": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "木制手推车",
+            "jp": "木の手押し車",
+            "en": "Wooden hand cart"
+          }
         },
         "806cf5acabc6": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "秦代铜车马",
+            "jp": "秦代の銅車馬",
+            "en": "Qin bronze chariot and horses"
+          }
         },
         "13e7c9f2bf90": {
           "tier": "sentence"
@@ -480,30 +566,152 @@
     "113": {
       "images": {
         "6cd84b79a742": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "罗马要塞的石祭坛",
+            "jp": "ローマ時代の砦の石の祭壇",
+            "en": "Roman stone altar at Aesica fort"
+          }
         }
       }
     },
     "155": {
       "images": {
         "391b8ebff05f": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "林火的红光和余烬",
+            "jp": "山火事の赤い光と燃えさし",
+            "en": "Red glow and embers of a forest fire"
+          }
         }
       }
     },
     "166": {
       "images": {
         "cf4eddb72453": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "果无村的梯田和房屋",
+            "jp": "果無集落の棚田と家々",
+            "en": "Rice terraces and houses, Hatenashi village"
+          }
         }
       }
     },
     "65": {
       "images": {
         "8237dd2cdc91": {
-          "tier": "keep"
+          "tier": "keep",
+          "caption": {
+            "cn": "石雕：手拿一根树枝",
+            "jp": "石彫：枝を持つ手",
+            "en": "Limestone hand holding a branch"
+          }
         }
       }
+    },
+    "63": {
+      "images": {
+        "55bb7e375cbc": {
+          "tier": "keep",
+          "caption": {
+            "cn": "平遥院子的后门",
+            "jp": "平遥の中庭の裏口",
+            "en": "Courtyard back door, Pingyao"
+          }
+        },
+        "2df44a52c51d": {
+          "tier": "drop"
+        },
+        "5939e8527286": {
+          "tier": "drop"
+        },
+        "37ddffa7bd4f": {
+          "tier": "drop"
+        },
+        "bfe0aa752048": {
+          "caption": {
+            "cn": "一扇旧木门",
+            "jp": "古い木の片開き戸",
+            "en": "An old single wooden door"
+          }
+        }
+      }
+    },
+    "178": {
+      "images": {
+        "010a824c5ee1": {
+          "tier": "keep",
+          "caption": {
+            "cn": "正在鞣制的驼鹿皮",
+            "jp": "なめしている途中のヘラジカの皮",
+            "en": "A moose hide being tanned"
+          }
+        },
+        "ca1a10e00fba": {
+          "tier": "keep",
+          "caption": {
+            "cn": "柔软的麂皮",
+            "jp": "柔らかいセーム革",
+            "en": "Soft chamois leather"
+          }
+        },
+        "dd52a48da1bf": {
+          "tier": "sentence"
+        },
+        "c4a709b71447": {
+          "tier": "sentence"
+        },
+        "89ed38e4678c": {
+          "tier": "sentence"
+        },
+        "0709cbbcec4b": {
+          "tier": "drop"
+        },
+        "9ea817a50afe": {
+          "tier": "drop"
+        },
+        "870275bd5d49": {
+          "tier": "drop"
+        },
+        "b0b31a953e57": {
+          "tier": "drop"
+        },
+        "e5d6fd9bc591": {
+          "tier": "drop"
+        }
+      }
+    },
+    "126": {
+      "images": {
+        "94438fe3bb71": {
+          "tier": "keep",
+          "caption": {
+            "cn": "从下巴垂下的长胡须",
+            "jp": "あごから垂れる長いひげ",
+            "en": "A long beard hanging from the chin"
+          }
+        },
+        "303c8d8cbf46": {
+          "tier": "keep",
+          "caption": {
+            "cn": "浓密的长胡子",
+            "jp": "豊かな長いあごひげ",
+            "en": "A full, long beard"
+          }
+        },
+        "958b515f15cd": {
+          "tier": "sentence"
+        },
+        "08e955408357": {
+          "tier": "drop"
+        },
+        "a655ef5b94c7": {
+          "tier": "drop"
+        }
+      },
+      "lead": "94438fe3bb71"
     }
   }
 }
