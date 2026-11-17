@@ -75,6 +75,10 @@ def merge_order(base, ours, theirs):
         while pos < len(out) and out[pos] not in seen_b and out[pos] not in seen_2:
             pos += 1
         out.insert(pos, k)
+    # Files kept in key order (referents.json: clips.py writes it sorted) stay sorted:
+    # the insertion rule above can interleave two sides' additions out of order.
+    if all(xs == sorted(xs) for xs in (base, ours, theirs)):
+        out.sort()
     return out
 
 
