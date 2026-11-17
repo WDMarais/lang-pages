@@ -95,6 +95,9 @@ def collect(rows):
     """The gallery's radicals from the pack's decision rows, plus the files to convert,
     the rows refused (licence) or unreadable, and how many in-radical twins collapsed."""
     radicals, files, refused, unreadable, dups = {}, {}, [], [], 0
+    # The radical's glyph comes from data/kangxi.json, not the pack: contributors typed
+    # some as the full character (采 for 釆, 虎 for 虍, 靑 for 青).
+    glyphs = {k["num"]: k["glyph"] for k in paths.read_json(paths.DATA / "kangxi.json")["radicals"]}
     for d in rows:
         if d.get("decision") not in TIERS:
             continue
@@ -110,7 +113,7 @@ def collect(rows):
         hid = hashlib.sha1(src.read_bytes()).hexdigest()[:12]
         name = hid + (".svg" if fmt == "svg" else ".webp")
         r = radicals.setdefault(d["num"], {
-            "num": d["num"], "glyph": d.get("glyph", ""), "slug": d.get("slug", ""),
+            "num": d["num"], "glyph": glyphs.get(d["num"], d.get("glyph", "")), "slug": d.get("slug", ""),
             "meaning": d.get("kmean", ""), "keyword": d.get("keyword", ""), "images": []})
         entry = {
             "id": hid, "file": f"img/{name}", "tier": d["decision"], "title": d.get("title", ""),
