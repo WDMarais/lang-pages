@@ -776,6 +776,19 @@ def check_stroke_counts(rep, syms):
                      f"{sum(got)} of {own} strokes — a part is missing")
 
 
+def check_clip_families(rep):
+    """data/clip-families/*.py add clip keys; none may redraw a key that clips.py or an
+    earlier family owns (clips.py records each as a clash). The generated SVGs share one
+    folder across worktrees, so a redraw is silently overwritten by another build."""
+    try:
+        import clips
+    except Exception as e:  # a missing font or library: say so, don't block the gate
+        rep.warn("clip-families", f"not checked: data/clips.py failed to import ({e})")
+        return
+    for family, key, owner in clips.CLASHES:
+        rep.err(f"clip-families/{family}", f"redraws clip {key!r}, which {owner} owns: give it its own key")
+
+
 def check_sentences(rep):
     """data/sentences.json (docs: data/sentences_io.py) and the photos that point at it.
     The cut must spell the text back exactly, and every id a photo names must exist in
@@ -840,6 +853,7 @@ def main():
     check_claims(rep)
     check_kinds(rep)
     check_sentences(rep)
+    check_clip_families(rep)
     check_kanjidic(rep, syms)
 
     for where, msg in rep.warns:
