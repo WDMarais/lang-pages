@@ -10,6 +10,9 @@ together: `docs/parallel-sessions.md`.)
 
 ## Your scope
 
+Each run's board item (`parallel-run-N.md`) names the sessions and their scopes; it
+overrides the table below, which is run 1's and stays as an example.
+
 | session     | cards (Kangxi no.)                                              | you own                          |
 |-------------|-----------------------------------------------------------------|----------------------------------|
 | `motion`    | E clips with walker(): 034 夂, 035 夊, 054 廴, 060 彳, 162 辵, 105 癶, 133 至; then 136 舛, 077 止, 103 疋 | `data/clip-families/motion.py`   |
