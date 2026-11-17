@@ -32,6 +32,7 @@ import json
 import logging
 import math
 import re
+import sys
 
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -2000,8 +2001,21 @@ LEADS = {"box", "open-box", "down-box", "cover", "enclosure", "hiding-enclosure"
 # CLIPS.update / LEADS lines here. Each file runs in this module's namespace, in name
 # order, after everything above: it uses the helpers directly (walker(), svg(), text() …)
 # and registers with CLIPS.update({...}), CAPTIONS.update({...}), LEADS |= {...}.
+#
+# A family adds keys; it never redraws one it doesn't own. Generated clips land in
+# shared/referents/, which every worktree shares, so a redraw under a built-in key
+# (oneoff's morning, run 1) is overwritten by the next build elsewhere. Each such key
+# goes into CLASHES as (family file, key, owner); main() and check-source.py refuse them.
+OWNER = dict.fromkeys(CLIPS, "clips.py")
+CLASHES = []
 for _family in sorted((paths.DATA / "clip-families").glob("*.py")):
+    _before = dict(CLIPS)
     exec(compile(_family.read_text(encoding="utf-8"), str(_family), "exec"), globals())
+    for _key, _svg in CLIPS.items():
+        if _key not in _before:
+            OWNER[_key] = _family.name
+        elif _svg != _before[_key]:
+            CLASHES.append((_family.name, _key, OWNER[_key]))
 
 
 def clip_file(key):
@@ -2015,8 +2029,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--apply", action="store_true", help="write data/referents.json (default: plan only)")
     args = ap.parse_args()
+    if CLASHES:
+        for family, key, owner in CLASHES:
+            print(f"✗ clip-families/{family} redraws {key!r}, which {owner} owns: give it its own key "
+                  f"(e.g. {key.partition('/')[0]}/<variant>)", file=sys.stderr)
+        return 1
 
-    clips = {}  # slug → [(file, caption, solid, lead, bg)], in CLIPS order
+    clips = {}  # slug →[(file, caption, solid, lead, bg)], in CLIPS order
     written = 0
     for key, svg_text in CLIPS.items():
         slug, file = clip_file(key)
@@ -2072,4 +2091,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
