@@ -139,6 +139,27 @@ tiers with a `register: festive|comic` tag at fold time. The audit covers the 21
 leads and the keeps of sacred referents, no further: finer tonal nuance is the
 learner's to pick up from reading and in the field.
 
+**An artwork lead leans toward the language's own culture, and must read at a glance.**
+When a Kangxi lead is a painting or sculpture rather than a photo, prefer one from
+the Chinese (or Japanese) tradition: a tomb figurine or statue mid-stride for 彳 step
+over van Gogh's *First Steps*. Western art isn't banned and stays in the other
+tiers; it's just a weaker default for a radical's first picture. Heavy stylisation
+(visible brushwork, abstraction) also counts against a lead, which has to read
+instantly. A famous image overloaded with an English phrase (Aldrin's bootprint,
+"one small step") is a sentence image, not a lead. (Owner, 2026-11-18, tiering 彳 60.)
+
+**A modern lookalike counts when a period eye would name it at a glance.** "The
+period is the locale" (the historical object first) bends where the referent is a
+general kind rather than a specific old artefact. 車 is any wheeled, axled vehicle
+that carries a load; a person of the period shown a car would say "an odd-shaped
+cart", so cars, trucks and other vehicles are fair images, lead included. The test
+is that glance, not the date: 斗 stays the ancient dipper because a modern ladle is a
+different object, while 車 widens to anything on wheels. A clear diagram (the chariot
+from above, two wheels on an axle, the glyph's own view) is a good lead too, and
+better than a blurry period photo. (Owner, 2026-11-18, tiering 車 159.) This leans
+on an open question, what /kangxi is for as against a /radicals or high-frequency
+glyph page; until it's settled, apply the glance test radical by radical.
+
 **Content warnings: opt-in photos.** Some referents are unpleasant to be shown
 cold: raw meat (肉), and likely blood (血), insects and snakes (虫), corpse (尸) and
 bones (骨). Each image gets an optional `cw` tag (`cw: raw-meat` …) at fold time.
