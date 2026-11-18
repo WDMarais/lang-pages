@@ -266,11 +266,6 @@ CLIPS = {
    '  <path d="M30 28 Q30 18 40 18 Q50 18 50 28 L46 40 Q40 44 34 40 Z" fill="#8D8478"/>\n  <path d="M40 42 Q40 52 38 62" fill="none" stroke="#F08A3C" stroke-width="4" stroke-linecap="round"/>\n'
    '  <g fill="#B8733D"><path d="M66 74 Q68 64 78 64 Q88 64 88 74 Z"/><path d="M70 60 Q72 50 80 50 Q88 50 88 60 Z"/></g>\n'
    '  <g fill="#E0A070"><path d="M70 70 Q72 67 76 67" stroke="#E0A070" stroke-width="2" fill="none"/><path d="M73 56 Q75 53 79 53" stroke="#E0A070" stroke-width="2" fill="none"/></g>'),
- "catch-up-with": svg("#E8F0E0", '  <path d="M100 30 Q62 26 30 44 Q20 50 28 56 Q62 54 100 70 Z" fill="#9C6B3F"/>\n'
-   '  <path d="M36 42 Q20 46 22 52 Q24 56 34 56 Q30 50 36 42 Z" fill="#EFE4D2"/>\n'
-   f'  <path d="M40 100 L46 64 H66 L64 100 Z" fill="{SKIN}"/>\n  <rect x="44" y="38" width="24" height="28" rx="8" fill="{SKIN}"/>\n'
-   f'  <g stroke="{SKIN_D}" stroke-width="2" stroke-linecap="round"><path d="M45 46 H66 M45 53 H66 M45 60 H66"/></g>\n'
-   f'  <path d="M44 56 Q38 54 40 48" fill="none" stroke="{SKIN_D}" stroke-width="2"/>'),
  "wrong": svg("#EAF2FA", f'  <path d="{wing}" fill="#7C8A9A"/>\n  <path d="{feathers}" fill="none" stroke="#4F5B6A" stroke-width="2.5" stroke-linecap="round"/>\n'
    f'  <g transform="translate(100 0) scale(-1 1)"><path d="{wing}" fill="#7C8A9A"/><path d="{feathers}" fill="none" stroke="#4F5B6A" stroke-width="2.5" stroke-linecap="round"/></g>'),
  "sacrificial-wine": svg("#F1EBDD", '  <path d="M62 36 L84 10" stroke="#8A5A3B" stroke-width="5" stroke-linecap="round"/>\n'
