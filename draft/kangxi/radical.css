@@ -71,3 +71,6 @@
 .kx-rnote { margin-top: 10px; padding: 8px 10px; font-size: 14px; }
 .kx-inote { margin-top: 4px; padding: 3px 6px; font-size: 12px; }
 .kx-rnote:focus, .kx-inote:focus { outline: none; border-color: var(--navy); }
+/* the ?r= changes view: "import → now" under each tile */
+.kx-chg { font-size: 12px; color: var(--muted, #666); padding-top: 3px; }
+.kx-chg b { color: var(--navy); }

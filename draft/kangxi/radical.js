@@ -513,9 +513,77 @@ function renderRadical(D, n) {
   } else if (hw) { hw.innerHTML = `<span class="kx-static">${esc(glyph)}</span>`; }
 }
 
+// ── changes: several radicals on one page, only the images the notes moved ──
+// /draft/kangxi/?r=11,22,41-63 — for reviewing a tiering batch (data/draft-recs.py
+// pre-fills notes.json) without paging radical by radical. Per radical: the ★ lead,
+// then every image whose tier differs from the import or that carries a note, labelled
+// "import → now" with the same tier buttons. Always in edit mode; Save is the usual one.
+// The set shown is fixed at load, so an image set back to its import tier stays in view.
+function renderChanges(D, nums) {
+  store.set('kx:edit', true);
+  document.body.classList.add('kx-editing');
+  document.title = `changes · ${nums.join(' ')} · Kangxi draft`;
+  const host = document.getElementById('kx');
+  const shown = {};
+  nums.forEach(n => {
+    const r = D.byNum[n], R = effective(r, D.notes);
+    if (!R) { return; }
+    shown[n] = new Set(R.images.filter((im, i) => im.tier !== r.images[i].tier || im.ann.note || im === R.lead).map(im => im.id));
+  });
+  const draw = () => {
+    const parts = nums.map(n => {
+      const r = D.byNum[n];
+      if (!r) { return `<section class="kx-tier"><h2>${n}: not in the draft gallery</h2></section>`; }
+      const R = effective(r, D.notes), set = shown[n];
+      const cells = R.images.map((im, i) => ({ im, i, from: r.images[i].tier })).filter(x => set.has(x.im.id)).map(({ im, i, from }) => {
+        const moved = from !== im.tier;
+        return `<figure class="kx-cell" data-n="${n}" data-id="${esc(im.id)}">
+          <a class="kx-img" href="${KX}${esc(im.file)}" target="_blank" title="${esc(im.title)}"><img loading="lazy" src="${KX}${esc(im.file)}" alt="${esc(im.title)}"></a>
+          <div class="kx-chg">#${i + 1} ${moved ? `${esc(from)} → <b>${esc(im.tier)}</b>` : esc(im.tier)}</div>
+          <div class="kx-bar">${tierButtons(im, R)}</div>
+          <textarea class="kx-inote" data-n="${n}" data-id="${esc(im.id)}" rows="2" placeholder="注 note on this image">${esc(im.ann.note)}</textarea></figure>`;
+      });
+      const moved = R.images.filter((im, i) => im.tier !== r.images[i].tier).length;
+      return `<section class="kx-tier"><h2><a href="${KX}${n}/" target="_blank">${esc(r.glyph)} ${n}</a>
+        <span class="kx-n">${esc(r.meaning || '')} · ${moved} moved of ${R.images.length} · ★ ${R.lead ? '#' + (R.images.indexOf(R.lead) + 1) : '—'}</span></h2>
+        ${R.note ? `<p class="kx-tnote">${esc(R.note)}</p>` : ''}
+        <div class="kx-gal">${cells.join('') || '<p class="kx-empty">nothing moved</p>'}</div></section>`;
+    });
+    host.innerHTML = toolbar(D) + parts.join('');
+    wireTools(D, host, draw);
+  };
+  host.onclick = e => {
+    const b = e.target.closest('.kx-bar button');
+    if (!b) { return; }
+    const cellEl = b.closest('.kx-cell'), n = +cellEl.dataset.n, id = cellEl.dataset.id, what = b.dataset.act;
+    const R = effective(D.byNum[n], D.notes), starred = R.starred && R.starred.id === id;
+    if (what === 'lead') {
+      const im = R.images.find(x => x.id === id);
+      if (!starred && im && !leadOk(im.tier, R.ceiling)) { annotate(D, n, id, { tier: R.ceiling === 'sentence' ? 'sentence' : 'keep' }); }
+      setRadical(D, n, { lead: starred ? '' : id });
+    } else {
+      annotate(D, n, id, { tier: what });
+      if (starred && !leadOk(what, R.ceiling)) { setRadical(D, n, { lead: '' }); }
+    }
+    draw();
+  };
+  host.oninput = e => {
+    const f = e.target;
+    if (f.classList.contains('kx-inote')) {
+      annotate(D, +f.dataset.n, f.dataset.id, { note: f.value });
+      const l = host.querySelector('.kx-tools-l');
+      if (l) { l.textContent = editCount(D); }
+    }
+  };
+  draw();
+}
+
 const m = location.pathname.match(/\/(\d+)\/?$/);
+const want = new URLSearchParams(location.search).get('r');
 loadAll().then(D => {
-  if (m) { renderRadical(D, +m[1]); } else { renderIndex(D); }
+  if (m) { renderRadical(D, +m[1]); } else if (want) {
+    renderChanges(D, want.split(',').flatMap(s => { const [a, b] = s.split('-').map(Number); return b ? Array.from({ length: b - a + 1 }, (_, i) => a + i) : [a]; }).filter(Boolean));
+  } else { renderIndex(D); }
 }).catch(err => {
   document.getElementById('kx').innerHTML = `<p class="kx-empty">Could not load: ${esc(err.message)}</p>`;
 });
