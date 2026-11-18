@@ -82,16 +82,31 @@ Same process and licence rules as round 1 ([`../referent-sourcing-brief.md`](../
 | 189 | 高 | tall | a tall person beside a short one, a giraffe, a tall tree | more buildings |
 | 32 | 土 | earth; soil | a handful of soil, a ploughed furrow | the planet |
 | 144 | 行 | go | people walking along a road | the crossroads (already there) |
-| 159 | 車 | cart | a hand-cart, an ox-cart, a cart side-on (whole wheel visible) | cars; tight crops |
+| 159 | 車 | cart | any wheeled load-carrier: hand-cart, ox-cart, also cars and trucks (owner, 2026-11-18); the chariot from above as an SVG | tight crops; blurry museum shots |
 | 68 | 斗 | dipper | a long-handled ladle or grain scoop, side-on | the Big Dipper (pun) |
 | 127 | 耒 | plow | a wooden hand-plow, side-on, whole length in frame | tractors |
-| 41 | 寸 | inch | a thumb against a ruler, a 1-inch mark | — |
+| 41 | 寸 | inch | a thumb against a ruler, a 1-inch mark | the word "inch" printed on the rule |
 | 58 | 彐 | snout | a pig's or dog's snout, close up | a whole animal (the snout must be the subject) |
 | 186 | 香 | fragrant | someone smelling a flower; incense smoke rising | perfume adverts |
 
 Only after C: 戶 door, 支 branch, 示 altar, 赤 red, 里 village, 韋 tanned leather.
 
 Side-on, whole object in frame is the recurring ask: long objects in two-image tiles get cut.
+
+**Traps found while tiering the C pools (2026-11-18).** Most were an English label
+standing in for the radical's sense. Give each search a one-line sense, not the label:
+- **English puns and names:** Rhododendron 'Glowing Embers' for 赤, pub signs "The Ox &
+  Plough" for 耒, "Chinese Village" chinoiserie in Russia for 里, a "First Step" sign
+  for 彳, the Enter key for 入.
+- **English text in frame:** STOP signs for 止 (five), "Stopping" bus signs for 艮, "Welcome
+  on Board" mats for 入, "inch" rules for 寸. Text maps straight back to the gloss.
+- **A nearby idea instead of the sense:** 艮 read as "stop" (the trigram's keeping still)
+  when 說文 has 很也, glaring back; picking/harvest for 釆 (that's 采); ox ploughs for 耒
+  (that's 犁); a planet for 土; fists for 攴 (a hand *with a rod*).
+- **Places with the word but not the thing:** a film set, a museum room, a memorial stone,
+  a bombing-test mock-up, all for 里.
+- **Western art as the only artwork:** fine in the pool, but an artwork lead should lean
+  Chinese (docs/anchoring.md, Register).
 
 ## E. Make these SVGs (four families + a few one-offs)
 
