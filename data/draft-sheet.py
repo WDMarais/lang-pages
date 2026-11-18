@@ -8,6 +8,7 @@ title, licence and the notes already left on it.
 
     python3 data/draft-sheet.py 11 22 41-63          # listing + one sheet per radical
     python3 data/draft-sheet.py 11 --no-sheet        # listing only
+    python3 data/draft-sheet.py 11-180 --leads       # one line per radical: its ★ lead
 
 Each image is numbered #1… in gallery order; the sheet labels match the listing.
 Sheets go to data/.cache/draft-sheets/<num>.jpg (git-ignored). Needs ImageMagick.
@@ -55,6 +56,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("radicals", nargs="+", help="numbers or ranges, e.g. 11 22 41-63")
     ap.add_argument("--no-sheet", action="store_true")
+    ap.add_argument("--leads", action="store_true", help="one line per radical: ceiling, ★ lead, its note")
     ap.add_argument("--cols", type=int, default=6)
     ap.add_argument("--size", type=int, default=220)
     args = ap.parse_args()
@@ -66,6 +68,14 @@ def main():
             print(f"── {num}: not in the draft gallery", file=sys.stderr)
             continue
         n = notes.get(str(num)) or {}
+        if args.leads:
+            ids = [im["id"] for im in r["images"]]
+            lead = n.get("lead")
+            star = (f"★ #{ids.index(lead) + 1} {r['images'][ids.index(lead)]['title'][:50]}"
+                    if lead in ids else "★ —")
+            note = n.get("images", {}).get(lead, {}).get("note", "") if lead else ""
+            print(f"{num:>3} {r['glyph']} {n.get('ceiling', ''):<8} {star}" + (f"  | {note[:100]}" if note else ""))
+            continue
         ann = n.get("images", {})
         print(f"── {num} {r['glyph']} {r['meaning']}"
               + (f" · ceiling {n['ceiling']}" if n.get("ceiling") else "")
