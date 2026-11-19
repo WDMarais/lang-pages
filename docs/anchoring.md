@@ -152,13 +152,27 @@ instantly. A famous image overloaded with an English phrase (Aldrin's bootprint,
 period is the locale" (the historical object first) bends where the referent is a
 general kind rather than a specific old artefact. 車 is any wheeled, axled vehicle
 that carries a load; a person of the period shown a car would say "an odd-shaped
-cart", so cars, trucks and other vehicles are fair images, lead included. The test
-is that glance, not the date: 斗 stays the ancient dipper because a modern ladle is a
-different object, while 車 widens to anything on wheels. A clear diagram (the chariot
-from above, two wheels on an axle, the glyph's own view) is a good lead too, and
-better than a blurry period photo. (Owner, 2026-11-18, tiering 車 159.) This leans
-on an open question, what /kangxi is for as against a /radicals or high-frequency
-glyph page; until it's settled, apply the glance test radical by radical.
+cart", so cars, trucks and other vehicles are fair images. The test is that glance,
+not the date: 斗 stays the ancient dipper because a modern ladle is a different
+object, while 車 widens to anything on wheels. (Owner, 2026-11-18, tiering 車 159.)
+
+The glance test decides whether an image *counts*; it doesn't pick the lead.
+- **The ★ lead ties the shape to the referent:** the image a learner can see the glyph
+  in, often a diagram or the period object. For 車, the chariot from above (box, axle,
+  a wheel each end), which also carries the compounds that need the chariot: 軍 army,
+  陣 battle line. A blurry period photo loses to a clear diagram.
+- **Keep carries the living sense:** for 車, cars and other vehicles (汽车, 火车, 自行车).
+- **Sentence carries the history:** period chariots and carts.
+
+The test is permissive on its own (a period eye would call a container ship a boat,
+but it's a weak lead for 舟), so the lead still has to show the glyph's shape.
+(Agreed with the owner, 2026-11-19.)
+
+This leans on an open question, what /kangxi is for. The owner's hindsight
+(2026-11-19): a frequency-ordered list anchored on what people today take a character
+to mean would have been easier to work with, with Kangxi arriving afterwards as a
+deliberate supplement for etymology. Until that's settled, the lead/keep/sentence
+split lets one image set serve both.
 
 **Content warnings: opt-in photos.** Some referents are unpleasant to be shown
 cold: raw meat (肉), and likely blood (血), insects and snakes (虫), corpse (尸) and
