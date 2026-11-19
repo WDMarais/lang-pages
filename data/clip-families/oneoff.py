@@ -358,6 +358,41 @@ def tiny_magnified():
     return svg("#EAF2FA", "\n".join([f'  {cone}', f'  {twist(px + 1.6, py + .6, .5, 1.6)}', f'  {hand}', f'  {lens}']))
 
 
+# ── 車: a chariot seen from above, turned to match the glyph ──
+
+def chariot_top():
+    """車 (說文 輿輪之總名: the box and wheels together). The oracle-bone 車 is a chariot
+    seen from above; the modern glyph keeps it turned so the axle runs down the middle
+    (丨), a wheel edge-on at each end (the top and bottom 一) and the box between them
+    (日). Drawn that way: the box's floor is cut away so the axle and the pole under it
+    show, the pole and yoke run off to the left (the way it travels), and the ruts
+    trail behind the wheels (軌). The glyph sits beside it in the same orientation."""
+    wood, wood_d, floor_c = "#A87648", "#7A5232", "#D9B98C"
+    ax = 44                                  # the axle's x; the chariot faces left
+    w0, w1 = 15, 85                          # the wheels' centre lines (y)
+    ground = f'<rect x="{-WIDE:g}" y="0" width="{100 + 2 * WIDE:g}" height="100" fill="#E8DAC0"/>'
+    ruts = "".join(f'<path d="M{ax + 24} {y} H{100 + WIDE:g}" stroke="#D6C09C" stroke-width="4" stroke-linecap="round"/>'
+                   for y in (w0, w1))
+    pole = (f'<path d="M{ax} 50 H-2" stroke="{wood_d}" stroke-width="3.2" stroke-linecap="round"/>'
+            f'<path d="M-2 33 V67" stroke="{wood_d}" stroke-width="3.6" stroke-linecap="round"/>')
+    axle = f'<path d="M{ax} {w0 - 8} V{w1 + 8}" stroke="{wood_d}" stroke-width="3.6"/>'
+    caps = "".join(f'<rect x="{ax - 2.6}" y="{y}" width="5.2" height="4.4" rx="1" fill="{BRONZE}"/>'
+                   for y in (w0 - 10, w1 + 5.6))     # the bronze axle caps (軎), outside the hubs
+    wheels = "".join(f'<rect x="{ax - 19}" y="{y - 3}" width="38" height="6" rx="3" fill="{wood_d}"/>'
+                     f'<rect x="{ax - 17}" y="{y - 1.6}" width="34" height="3.2" rx="1.6" fill="{wood}"/>'
+                     f'<rect x="{ax - 4.5}" y="{y - 5.5}" width="9" height="11" rx="2.4" fill="{wood_d}"/>'
+                     for y in (w0, w1))
+    bx0, bx1, by0, by1 = ax - 13, ax + 13, 31, 69      # the box: wider across the axle than deep
+    box = (f'<rect x="{bx0}" y="{by0}" width="{bx1 - bx0}" height="{by1 - by0}" rx="2" fill="{floor_c}" opacity=".8"/>'
+           f'<rect x="{bx0}" y="{by0}" width="{bx1 - bx0}" height="{by1 - by0}" rx="2" fill="none" stroke="{wood}" stroke-width="3.4"/>'
+           f'<path d="M{bx1} {by0 + 9} V{by1 - 9}" stroke="{floor_c}" stroke-width="3.6"/>')   # the opening at the back
+    under = (f'<path d="M{ax} {by0 + 2} V{by1 - 2}" stroke="{wood_d}" stroke-width="2.6" opacity=".45"/>'
+             f'<path d="M{bx0 + 2} 50 H{bx1 - 2}" stroke="{wood_d}" stroke-width="2.2" opacity=".45"/>')
+    glyph = text("車", "song", 94, 50, 40)
+    return svg("#E8DAC0", "\n".join([f'  {ground}', f'  {ruts}', f'  {pole}', f'  {axle}', f'  {wheels}', f'  {caps}',
+                                     f'  {box}', f'  {under}', f'  {glyph}']), wide=True)
+
+
 # Redraws of built-in clips get keys of their own (see sunrise_field); the built-in
 # entries drop out here and their files are left for the other worktrees.
 for _k in ("morning", "tiny"):
@@ -378,6 +413,7 @@ CLIPS.update({
     "sacrificial-wine/altar": altar_wine(),
     "morning/sunrise": sunrise_field(),
     "tiny/magnified": tiny_magnified(),
+    "cart/chariot-top": chariot_top(),
 })
 
 CAPTIONS.update({
@@ -408,7 +444,10 @@ CAPTIONS.update({
 CAPTIONS.update({
     "tiny/magnified": {"cn": "一小股丝线，小得要用放大镜才看得清；“幺”就是小", "jp": "虫眼鏡でやっと見える小さな糸より：「幺」は小さい",
                        "en": "a twist of thread so small you need a magnifying glass: 幺 means tiny"},
+    "cart/chariot-top": {"cn": "从上往下看一辆古代马车：中间竖着的是车轴，两头是车轮，当中方的是车厢——“車”字就是这么画的",
+                         "jp": "上から見た古代の馬車：真ん中を貫く車軸、両端の車輪、中央の四角い車箱。「車」の字はこの形",
+                         "en": "an ancient chariot seen from above: the axle down the middle, a wheel at each end, the box between; 車 is drawn just this way"},
 })
 
 LEADS |= {"tiny/magnified", "compare/back-to-back", "long/hair", "tall/sunflowers",
-          "shoot/corded-arrow", "morning/window", "sacrificial-wine/altar"}
+          "shoot/corded-arrow", "morning/window", "sacrificial-wine/altar", "cart/chariot-top"}
