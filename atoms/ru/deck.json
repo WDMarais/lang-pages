@@ -1,0 +1,1172 @@
+{
+  "set": "ru-letters",
+  "profile": {
+    "code": "ru",
+    "endonym": "русский",
+    "script": "Cyrl",
+    "dir": "ltr",
+    "voice": "ru-RU-SvetlanaNeural",
+    "stress": "acute",
+    "romanisation": "BGN/PCGN, simplified (ё=yo, й=y, х=kh, ъ=″, ь=′)",
+    "units": "letters"
+  },
+  "groups": [
+    {
+      "id": "friends",
+      "note": "Same shape, same sound as in Latin."
+    },
+    {
+      "id": "false-friends",
+      "note": "Look like Latin letters, but stand for a different sound."
+    },
+    {
+      "id": "new-shapes",
+      "note": "New shapes for sounds you already have."
+    },
+    {
+      "id": "new-sounds",
+      "note": "New shapes and sounds English spells with two letters, or not at all."
+    },
+    {
+      "id": "signs",
+      "note": "Two signs with no sound of their own."
+    }
+  ],
+  "items": [
+    {
+      "id": "ru:letter:a",
+      "kind": "letter",
+      "order": 1,
+      "group": "friends",
+      "glyph": "А",
+      "lower": "а",
+      "name": "а",
+      "ipa": "a",
+      "translit": "a",
+      "anchors": [
+        {
+          "word": "ма́ма",
+          "translit": "máma",
+          "pic": "👩",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/мама#Russian",
+          "fit": 0.0
+        },
+        {
+          "word": "арбу́з",
+          "translit": "arbúz",
+          "pic": "🍉",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/арбуз#Russian",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ru:letter:a#recognise",
+        "ru:letter:a#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:k",
+      "kind": "letter",
+      "order": 2,
+      "group": "friends",
+      "glyph": "К",
+      "lower": "к",
+      "name": "ка",
+      "ipa": "k",
+      "translit": "k",
+      "anchors": [
+        {
+          "word": "кот",
+          "translit": "kot",
+          "pic": "🐈",
+          "checked": false,
+          "note": "tomcat; the everyday word for a cat",
+          "source": "https://en.wiktionary.org/wiki/кот#Russian",
+          "fit": 0.0
+        },
+        {
+          "word": "кит",
+          "translit": "kit",
+          "pic": "🐋",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/кит#Russian",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ru:letter:k#recognise",
+        "ru:letter:k#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:m",
+      "kind": "letter",
+      "order": 3,
+      "group": "friends",
+      "glyph": "М",
+      "lower": "м",
+      "name": "эм",
+      "ipa": "m",
+      "translit": "m",
+      "anchors": [
+        {
+          "word": "мак",
+          "translit": "mak",
+          "pic": "🌺",
+          "checked": false,
+          "note": "poppy; the emoji is a hibiscus, only a stand-in",
+          "source": "https://en.wiktionary.org/wiki/мак#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "мо́ре",
+          "translit": "móre",
+          "pic": "🌊",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/море#Russian",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ru:letter:m#recognise",
+        "ru:letter:m#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:o",
+      "kind": "letter",
+      "order": 4,
+      "group": "friends",
+      "glyph": "О",
+      "lower": "о",
+      "name": "о",
+      "ipa": "o",
+      "translit": "o",
+      "note": "Unstressed о sounds like а (окно́: akno).",
+      "anchors": [
+        {
+          "word": "окно́",
+          "translit": "oknó",
+          "pic": "🪟",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/окно#Russian",
+          "fit": 0.5
+        },
+        {
+          "word": "о́блако",
+          "translit": "óblako",
+          "pic": "☁️",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/облако#Russian",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ru:letter:o#recognise",
+        "ru:letter:o#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:t",
+      "kind": "letter",
+      "order": 5,
+      "group": "friends",
+      "glyph": "Т",
+      "lower": "т",
+      "name": "тэ",
+      "ipa": "t",
+      "translit": "t",
+      "anchors": [
+        {
+          "word": "торт",
+          "translit": "tort",
+          "pic": "🎂",
+          "checked": false,
+          "note": "cake/torte; the emoji is a birthday cake",
+          "source": "https://en.wiktionary.org/wiki/торт#Russian",
+          "fit": 0.5
+        },
+        {
+          "word": "тигр",
+          "translit": "tigr",
+          "pic": "🐅",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/тигр#Russian",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ru:letter:t#recognise",
+        "ru:letter:t#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:v",
+      "kind": "letter",
+      "order": 6,
+      "group": "false-friends",
+      "glyph": "В",
+      "lower": "в",
+      "name": "вэ",
+      "ipa": "v",
+      "translit": "v",
+      "note": "False friend: looks like B, says v.",
+      "anchors": [
+        {
+          "word": "вода́",
+          "translit": "vodá",
+          "pic": "💧",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/вода#Russian",
+          "fit": 0.67
+        },
+        {
+          "word": "волк",
+          "translit": "volk",
+          "pic": "🐺",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/волк#Russian",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ru:letter:v#recognise",
+        "ru:letter:v#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:e",
+      "kind": "letter",
+      "order": 7,
+      "group": "false-friends",
+      "glyph": "Е",
+      "lower": "е",
+      "name": "е",
+      "ipa": "je ~ ʲe",
+      "translit": "e (ye)",
+      "note": "Looks like E; says ye at the start of a word or after a vowel, and softens the consonant before it (хлеб).",
+      "anchors": [
+        {
+          "word": "ель",
+          "translit": "yel′",
+          "pic": "🌲",
+          "checked": false,
+          "note": "spruce/fir; 🌲 is a generic evergreen",
+          "source": "https://en.wiktionary.org/wiki/ель#Russian",
+          "fit": 0.0
+        },
+        {
+          "word": "ено́т",
+          "translit": "yenót",
+          "pic": "🦝",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/енот#Russian",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ru:letter:e#recognise",
+        "ru:letter:e#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:n",
+      "kind": "letter",
+      "order": 8,
+      "group": "false-friends",
+      "glyph": "Н",
+      "lower": "н",
+      "name": "эн",
+      "ipa": "n",
+      "translit": "n",
+      "note": "False friend: looks like H, says n.",
+      "anchors": [
+        {
+          "word": "нос",
+          "translit": "nos",
+          "pic": "👃",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/нос#Russian",
+          "fit": 0.5
+        },
+        {
+          "word": "но́та",
+          "translit": "nóta",
+          "pic": "🎵",
+          "checked": false,
+          "note": "musical note",
+          "source": "https://en.wiktionary.org/wiki/нота#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:n#recognise",
+        "ru:letter:n#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:r",
+      "kind": "letter",
+      "order": 9,
+      "group": "false-friends",
+      "glyph": "Р",
+      "lower": "р",
+      "name": "эр",
+      "ipa": "r",
+      "translit": "r",
+      "note": "False friend: looks like P, says a rolled r.",
+      "anchors": [
+        {
+          "word": "рот",
+          "translit": "rot",
+          "pic": "👄",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/рот#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "ры́ба",
+          "translit": "rýba",
+          "pic": "🐟",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/рыба#Russian",
+          "fit": 0.33
+        }
+      ],
+      "faces": [
+        "ru:letter:r#recognise",
+        "ru:letter:r#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:s",
+      "kind": "letter",
+      "order": 10,
+      "group": "false-friends",
+      "glyph": "С",
+      "lower": "с",
+      "name": "эс",
+      "ipa": "s",
+      "translit": "s",
+      "note": "Looks like C; always s, never k.",
+      "anchors": [
+        {
+          "word": "сова́",
+          "translit": "sová",
+          "pic": "🦉",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/сова#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "сок",
+          "translit": "sok",
+          "pic": "🧃",
+          "checked": false,
+          "note": "juice; the emoji is a juice box",
+          "source": "https://en.wiktionary.org/wiki/сок#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:s#recognise",
+        "ru:letter:s#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:u",
+      "kind": "letter",
+      "order": 11,
+      "group": "false-friends",
+      "glyph": "У",
+      "lower": "у",
+      "name": "у",
+      "ipa": "u",
+      "translit": "u",
+      "note": "False friend: looks like y, says u (as in rule).",
+      "anchors": [
+        {
+          "word": "у́тка",
+          "translit": "útka",
+          "pic": "🦆",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/утка#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "у́хо",
+          "translit": "úkho",
+          "pic": "👂",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/ухо#Russian",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ru:letter:u#recognise",
+        "ru:letter:u#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:kh",
+      "kind": "letter",
+      "order": 12,
+      "group": "false-friends",
+      "glyph": "Х",
+      "lower": "х",
+      "name": "ха",
+      "ipa": "x",
+      "translit": "kh",
+      "note": "False friend: looks like X, says the kh of Scottish loch.",
+      "anchors": [
+        {
+          "word": "хлеб",
+          "translit": "khleb",
+          "pic": "🍞",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/хлеб#Russian",
+          "fit": 0.33
+        },
+        {
+          "word": "хомя́к",
+          "translit": "khomyák",
+          "pic": "🐹",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/хомяк#Russian",
+          "fit": 0.75
+        }
+      ],
+      "faces": [
+        "ru:letter:kh#recognise",
+        "ru:letter:kh#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:b",
+      "kind": "letter",
+      "order": 13,
+      "group": "new-shapes",
+      "glyph": "Б",
+      "lower": "б",
+      "name": "бэ",
+      "ipa": "b",
+      "translit": "b",
+      "note": "Not В: Б is b, В is v.",
+      "anchors": [
+        {
+          "word": "бана́н",
+          "translit": "banán",
+          "pic": "🍌",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/банан#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "ба́бочка",
+          "translit": "bábochka",
+          "pic": "🦋",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/бабочка#Russian",
+          "fit": 0.75
+        }
+      ],
+      "faces": [
+        "ru:letter:b#recognise",
+        "ru:letter:b#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:g",
+      "kind": "letter",
+      "order": 14,
+      "group": "new-shapes",
+      "glyph": "Г",
+      "lower": "г",
+      "name": "гэ",
+      "ipa": "ɡ",
+      "translit": "g",
+      "anchors": [
+        {
+          "word": "гриб",
+          "translit": "grib",
+          "pic": "🍄",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/гриб#Russian",
+          "fit": 0.67
+        },
+        {
+          "word": "гора́",
+          "translit": "gorá",
+          "pic": "⛰️",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/гора#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:g#recognise",
+        "ru:letter:g#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:d",
+      "kind": "letter",
+      "order": 15,
+      "group": "new-shapes",
+      "glyph": "Д",
+      "lower": "д",
+      "name": "дэ",
+      "ipa": "d",
+      "translit": "d",
+      "anchors": [
+        {
+          "word": "дом",
+          "translit": "dom",
+          "pic": "🏠",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/дом#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "де́рево",
+          "translit": "dérevo",
+          "pic": "🌳",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/дерево#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:d#recognise",
+        "ru:letter:d#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:z",
+      "kind": "letter",
+      "order": 16,
+      "group": "new-shapes",
+      "glyph": "З",
+      "lower": "з",
+      "name": "зэ",
+      "ipa": "z",
+      "translit": "z",
+      "note": "Looks like the digit 3.",
+      "anchors": [
+        {
+          "word": "зуб",
+          "translit": "zub",
+          "pic": "🦷",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/зуб#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "звезда́",
+          "translit": "zvezdá",
+          "pic": "⭐",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/звезда#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:z#recognise",
+        "ru:letter:z#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:i",
+      "kind": "letter",
+      "order": 17,
+      "group": "new-shapes",
+      "glyph": "И",
+      "lower": "и",
+      "name": "и",
+      "ipa": "i",
+      "translit": "i",
+      "note": "Looks like a mirrored N; says ee.",
+      "anchors": [
+        {
+          "word": "индю́к",
+          "translit": "indyúk",
+          "pic": "🦃",
+          "checked": false,
+          "note": "male turkey (the bird)",
+          "source": "https://en.wiktionary.org/wiki/индюк#Russian",
+          "fit": 0.75
+        },
+        {
+          "word": "рис",
+          "translit": "ris",
+          "pic": "🍚",
+          "checked": false,
+          "note": "rice; the emoji is a bowl of cooked rice",
+          "source": "https://en.wiktionary.org/wiki/рис#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:i#recognise",
+        "ru:letter:i#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:l",
+      "kind": "letter",
+      "order": 18,
+      "group": "new-shapes",
+      "glyph": "Л",
+      "lower": "л",
+      "name": "эль",
+      "ipa": "l",
+      "translit": "l",
+      "anchors": [
+        {
+          "word": "лев",
+          "translit": "lev",
+          "pic": "🦁",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/лев#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "лук",
+          "translit": "luk",
+          "pic": "🧅",
+          "checked": false,
+          "note": "onion (also 'bow' the weapon)",
+          "source": "https://en.wiktionary.org/wiki/лук#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:l#recognise",
+        "ru:letter:l#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:p",
+      "kind": "letter",
+      "order": 19,
+      "group": "new-shapes",
+      "glyph": "П",
+      "lower": "п",
+      "name": "пэ",
+      "ipa": "p",
+      "translit": "p",
+      "note": "Like Greek pi; says p.",
+      "anchors": [
+        {
+          "word": "пингви́н",
+          "translit": "pingvín",
+          "pic": "🐧",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/пингвин#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "пчела́",
+          "translit": "pchelá",
+          "pic": "🐝",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/пчела#Russian",
+          "fit": 0.75
+        }
+      ],
+      "faces": [
+        "ru:letter:p#recognise",
+        "ru:letter:p#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:f",
+      "kind": "letter",
+      "order": 20,
+      "group": "new-shapes",
+      "glyph": "Ф",
+      "lower": "ф",
+      "name": "эф",
+      "ipa": "f",
+      "translit": "f",
+      "note": "Ф is found mostly in loanwords; both anchors are loans.",
+      "anchors": [
+        {
+          "word": "флаг",
+          "translit": "flag",
+          "pic": "🚩",
+          "checked": false,
+          "note": "🚩 is a triangular flag on a pole",
+          "source": "https://en.wiktionary.org/wiki/флаг#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "фонта́н",
+          "translit": "fontán",
+          "pic": "⛲",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/фонтан#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:f#recognise",
+        "ru:letter:f#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:eh",
+      "kind": "letter",
+      "order": 21,
+      "group": "new-shapes",
+      "glyph": "Э",
+      "lower": "э",
+      "name": "э",
+      "ipa": "ɛ",
+      "translit": "e",
+      "note": "Says e as in met, and does not soften the consonant before it. Mostly in loanwords and in это 'this'; both anchors are loans.",
+      "anchors": [
+        {
+          "word": "экра́н",
+          "translit": "ekrán",
+          "pic": "🖥️",
+          "checked": false,
+          "note": "screen; emoji is a computer screen",
+          "source": "https://en.wiktionary.org/wiki/экран#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "эскимо́",
+          "translit": "eskimó",
+          "pic": "🍦",
+          "checked": false,
+          "note": "chocolate-coated ice-cream bar on a stick; 🍦 (soft serve) is only close",
+          "source": "https://en.wiktionary.org/wiki/эскимо#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:eh#recognise",
+        "ru:letter:eh#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:yo",
+      "kind": "letter",
+      "order": 22,
+      "group": "new-sounds",
+      "glyph": "Ё",
+      "lower": "ё",
+      "name": "ё",
+      "ipa": "jo ~ ʲo",
+      "translit": "yo",
+      "note": "Always stressed. Often printed without the dots, as Е.",
+      "anchors": [
+        {
+          "word": "ёж",
+          "translit": "yozh",
+          "pic": "🦔",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/ёж#Russian",
+          "fit": 0.0
+        },
+        {
+          "word": "ёлка",
+          "translit": "yólka",
+          "pic": "🎄",
+          "checked": false,
+          "note": "New Year tree (also any small spruce); compare ель 🌲 under Е",
+          "source": "https://en.wiktionary.org/wiki/ёлка#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:yo#recognise",
+        "ru:letter:yo#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:zh",
+      "kind": "letter",
+      "order": 23,
+      "group": "new-sounds",
+      "glyph": "Ж",
+      "lower": "ж",
+      "name": "жэ",
+      "ipa": "ʐ",
+      "translit": "zh",
+      "note": "zh as in measure, but harder.",
+      "anchors": [
+        {
+          "word": "жук",
+          "translit": "zhuk",
+          "pic": "🪲",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/жук#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "жира́ф",
+          "translit": "zhiráf",
+          "pic": "🦒",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/жираф#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:zh#recognise",
+        "ru:letter:zh#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:short-i",
+      "kind": "letter",
+      "order": 24,
+      "group": "new-sounds",
+      "glyph": "Й",
+      "lower": "й",
+      "name": "и кра́ткое",
+      "ipa": "j",
+      "translit": "y",
+      "note": "A y-glide; almost always after a vowel (word-initially only in a few loans like йо́гурт).",
+      "anchors": [
+        {
+          "word": "трамва́й",
+          "translit": "tramváy",
+          "pic": "🚋",
+          "checked": false,
+          "note": "word-final й",
+          "source": "https://en.wiktionary.org/wiki/трамвай#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "ча́йник",
+          "translit": "cháynik",
+          "pic": "🫖",
+          "checked": false,
+          "note": "teapot or kettle; medial й",
+          "source": "https://en.wiktionary.org/wiki/чайник#Russian",
+          "fit": 0.8
+        }
+      ],
+      "faces": [
+        "ru:letter:short-i#recognise",
+        "ru:letter:short-i#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:ts",
+      "kind": "letter",
+      "order": 25,
+      "group": "new-sounds",
+      "glyph": "Ц",
+      "lower": "ц",
+      "name": "цэ",
+      "ipa": "ts",
+      "translit": "ts",
+      "anchors": [
+        {
+          "word": "цирк",
+          "translit": "tsirk",
+          "pic": "🎪",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/цирк#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "цвето́к",
+          "translit": "tsvetók",
+          "pic": "🌼",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/цветок#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:ts#recognise",
+        "ru:letter:ts#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:ch",
+      "kind": "letter",
+      "order": 26,
+      "group": "new-sounds",
+      "glyph": "Ч",
+      "lower": "ч",
+      "name": "че",
+      "ipa": "tɕ",
+      "translit": "ch",
+      "note": "A soft ch, as in cheap.",
+      "anchors": [
+        {
+          "word": "чай",
+          "translit": "chay",
+          "pic": "🍵",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/чай#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "часы́",
+          "translit": "chasý",
+          "pic": "⌚",
+          "checked": false,
+          "note": "clock or watch (plural form)",
+          "source": "https://en.wiktionary.org/wiki/часы#Russian",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ru:letter:ch#recognise",
+        "ru:letter:ch#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:sh",
+      "kind": "letter",
+      "order": 27,
+      "group": "new-sounds",
+      "glyph": "Ш",
+      "lower": "ш",
+      "name": "ша",
+      "ipa": "ʂ",
+      "translit": "sh",
+      "note": "A hard sh.",
+      "anchors": [
+        {
+          "word": "шко́ла",
+          "translit": "shkóla",
+          "pic": "🏫",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/школа#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "шокола́д",
+          "translit": "shokolád",
+          "pic": "🍫",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/шоколад#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:sh#recognise",
+        "ru:letter:sh#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:shch",
+      "kind": "letter",
+      "order": 28,
+      "group": "new-sounds",
+      "glyph": "Щ",
+      "lower": "щ",
+      "name": "ща",
+      "ipa": "ɕː",
+      "translit": "shch",
+      "note": "A long, soft sh (as in fresh sheets); not Ш with a tail by sound.",
+      "anchors": [
+        {
+          "word": "щи",
+          "translit": "shchi",
+          "pic": "🍲",
+          "checked": false,
+          "note": "cabbage soup; 🍲 (pot of food) is only a stand-in",
+          "source": "https://en.wiktionary.org/wiki/щи#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "щётка",
+          "translit": "shchyótka",
+          "pic": "🪥",
+          "checked": false,
+          "note": "brush; the emoji is a toothbrush (зубна́я щётка)",
+          "source": "https://en.wiktionary.org/wiki/щётка#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:shch#recognise",
+        "ru:letter:shch#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:y",
+      "kind": "letter",
+      "order": 29,
+      "group": "new-sounds",
+      "glyph": "Ы",
+      "lower": "ы",
+      "name": "ы",
+      "ipa": "ɨ",
+      "translit": "y",
+      "note": "No English equivalent: say ee with the tongue pulled back. Never starts a native word, so both anchors are medial.",
+      "anchors": [
+        {
+          "word": "сыр",
+          "translit": "syr",
+          "pic": "🧀",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/сыр#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "мышь",
+          "translit": "mysh′",
+          "pic": "🐭",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/мышь#Russian",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ru:letter:y#recognise",
+        "ru:letter:y#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:yu",
+      "kind": "letter",
+      "order": 30,
+      "group": "new-sounds",
+      "glyph": "Ю",
+      "lower": "ю",
+      "name": "ю",
+      "ipa": "ju ~ ʲu",
+      "translit": "yu",
+      "anchors": [
+        {
+          "word": "салю́т",
+          "translit": "salyút",
+          "pic": "🎆",
+          "checked": false,
+          "note": "fireworks (also salute)",
+          "source": "https://en.wiktionary.org/wiki/салют#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "ключ",
+          "translit": "klyuch",
+          "pic": "🔑",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/ключ#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:yu#recognise",
+        "ru:letter:yu#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:ya",
+      "kind": "letter",
+      "order": 31,
+      "group": "new-sounds",
+      "glyph": "Я",
+      "lower": "я",
+      "name": "я",
+      "ipa": "ja ~ ʲa",
+      "translit": "ya",
+      "note": "On its own, я is the word 'I'.",
+      "anchors": [
+        {
+          "word": "я́блоко",
+          "translit": "yábloko",
+          "pic": "🍎",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/яблоко#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "яйцо́",
+          "translit": "yaytsó",
+          "pic": "🥚",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/яйцо#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:ya#recognise",
+        "ru:letter:ya#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:hard",
+      "kind": "letter",
+      "order": 32,
+      "group": "signs",
+      "glyph": "Ъ",
+      "lower": "ъ",
+      "name": "твёрдый знак",
+      "ipa": "∅",
+      "translit": "″",
+      "note": "No sound of its own: it keeps the consonant hard and makes a y-sound before е ё ю я (подъём: pod-yom). Never starts a word.",
+      "anchors": [
+        {
+          "word": "подъёмный кран",
+          "translit": "pod″yómnyy kran",
+          "pic": "🏗️",
+          "checked": false,
+          "note": "crane (кран alone also means a tap); a phrase, used because Ъ words are rarely picturable",
+          "source": "https://en.wiktionary.org/wiki/подъёмный#Russian ; https://en.wiktionary.org/wiki/кран#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "объя́тия",
+          "translit": "ob″yátiya",
+          "pic": "🫂",
+          "checked": false,
+          "note": "hug, embrace; usual in the plural (lemma объя́тие)",
+          "source": "https://en.wiktionary.org/wiki/объятие#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:hard#recognise",
+        "ru:letter:hard#recall"
+      ]
+    },
+    {
+      "id": "ru:letter:soft",
+      "kind": "letter",
+      "order": 33,
+      "group": "signs",
+      "glyph": "Ь",
+      "lower": "ь",
+      "name": "мя́гкий знак",
+      "ipa": "ʲ",
+      "translit": "′",
+      "note": "No sound of its own: it softens (palatalises) the consonant before it. Never starts a word.",
+      "anchors": [
+        {
+          "word": "соль",
+          "translit": "sol′",
+          "pic": "🧂",
+          "checked": false,
+          "source": "https://en.wiktionary.org/wiki/соль#Russian",
+          "fit": 1.0
+        },
+        {
+          "word": "конь",
+          "translit": "kon′",
+          "pic": "🐎",
+          "checked": false,
+          "note": "horse, steed",
+          "source": "https://en.wiktionary.org/wiki/конь#Russian",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ru:letter:soft#recognise",
+        "ru:letter:soft#recall"
+      ]
+    }
+  ]
+}

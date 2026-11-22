@@ -1,0 +1,120 @@
+// Tests for shared/srs-core.js and shared/events.js (node, no deps):
+//   node scripts/test-srs.mjs
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const root = new URL('..', import.meta.url).pathname;
+const require = createRequire(import.meta.url);
+
+// ts-fsrs UMD → a sandbox global, as in the browser
+const sandbox = { console, Date, Math };
+sandbox.self = sandbox;
+sandbox.globalThis = sandbox;
+vm.createContext(sandbox);
+vm.runInContext(readFileSync(root + 'shared/vendor/ts-fsrs-6.0.0.umd.js', 'utf8'), sandbox);
+const FSRS = sandbox.FSRS;
+const S = require(root + 'shared/srs-core.js');
+const f = S.scheduler(FSRS);
+
+const deck = {
+  items: ['a', 'b', 'c', 'd'].map((x) => ({
+    id: `ru:letter:${x}`, faces: [`ru:letter:${x}#recognise`, `ru:letter:${x}#recall`],
+  })),
+};
+const T0 = new Date(2026, 10, 23, 9, 0).getTime(); // local 09:00
+const MIN = 60 * 1000;
+const rev = (face, t, rating) => ({ id: face + t, t, kind: 'review', set: 'ru-letters', face, rating, ms_total: 4000 });
+let n = 0;
+function test(name, fn) {
+  fn();
+  n++;
+  console.log('  ✓ ' + name);
+}
+
+test('empty log: first new item is next, budget caps new items', () => {
+  const p = S.planDay(f, deck, {}, {}, T0, { newPerDay: 2 });
+  assert.deepEqual(p.newItems, ['ru:letter:a', 'ru:letter:b']);
+  assert.equal(p.next, 'ru:letter:a#recognise');
+  assert.equal(p.due.length, 0);
+});
+
+test('a started item finishes its faces before the next new item', () => {
+  const st = S.fold(FSRS, f, [rev('ru:letter:a#recognise', T0, 3)], 'ru-letters');
+  const p = S.planDay(f, deck, st, {}, T0 + 5 * 1000, { newPerDay: 3 });
+  assert.equal(p.next, 'ru:letter:a#recall');
+  assert.deepEqual(p.newItems, ['ru:letter:b', 'ru:letter:c']);
+});
+
+test('known items are never introduced', () => {
+  const p = S.planDay(f, deck, {}, { 'ru:letter:a': 'known' }, T0, { newPerDay: 2 });
+  assert.deepEqual(p.newItems, ['ru:letter:b', 'ru:letter:c']);
+});
+
+test('replay is deterministic and order-independent of the input list', () => {
+  const ev = [rev('ru:letter:a#recognise', T0, 3), rev('ru:letter:a#recognise', T0 + 10 * MIN, 3)];
+  const s1 = S.fold(FSRS, f, ev, 'ru-letters');
+  const s2 = S.fold(FSRS, f, ev.slice().reverse(), 'ru-letters');
+  assert.equal(s1['ru:letter:a#recognise'].card.due.getTime(), s2['ru:letter:a#recognise'].card.due.getTime());
+  assert.equal(s1['ru:letter:a#recognise'].reviews, 2);
+  assert.equal(s1['ru:letter:a#recognise'].ms, 8000);
+});
+
+test('items introduced today use up the new budget', () => {
+  const ev = [rev('ru:letter:a#recognise', T0, 3), rev('ru:letter:b#recognise', T0 + MIN, 3)];
+  const st = S.fold(FSRS, f, ev, 'ru-letters');
+  const p = S.planDay(f, deck, st, {}, T0 + 2 * MIN, { newPerDay: 2 });
+  assert.equal(p.introducedToday, 2);
+  assert.deepEqual(p.newItems, []);
+});
+
+test('Again puts a face back within the learn-ahead window, then due', () => {
+  const ev = [rev('ru:letter:a#recognise', T0, 1), rev('ru:letter:a#recall', T0, 3)];
+  const st = S.fold(FSRS, f, ev, 'ru-letters');
+  const soon = S.planDay(f, deck, st, {}, T0 + 10 * 1000, { newPerDay: 0 });
+  assert.equal(soon.due.length, 0);
+  assert.equal(soon.next, 'ru:letter:a#recognise'); // learn-ahead
+  const later = S.planDay(f, deck, st, {}, T0 + 30 * MIN, { newPerDay: 0 });
+  assert.equal(later.due[0], 'ru:letter:a#recognise');
+});
+
+test('due faces come least-recalled first', () => {
+  const ev = [
+    rev('ru:letter:a#recognise', T0, 4), // easy: long interval
+    rev('ru:letter:b#recognise', T0, 3),
+  ];
+  const st = S.fold(FSRS, f, ev, 'ru-letters');
+  const far = T0 + 60 * 24 * 60 * MIN;
+  const p = S.planDay(f, deck, st, {}, far, { newPerDay: 0 });
+  assert.deepEqual(p.due, ['ru:letter:b#recognise', 'ru:letter:a#recognise']);
+});
+
+test('the day starts at 04:00 local', () => {
+  const late = new Date(2026, 10, 24, 2, 0).getTime();
+  assert.equal(S.dayStart(late), new Date(2026, 10, 23, 4, 0).getTime());
+});
+
+// events.js with a fake localStorage
+const store = {};
+const win = {
+  localStorage: { getItem: (k) => store[k] ?? null, setItem: (k, v) => { store[k] = v; } },
+  Date, Math, JSON, Set, Array, Error,
+};
+win.window = win;
+vm.createContext(win);
+vm.runInContext(readFileSync(root + 'shared/events.js', 'utf8'), win);
+const L = win.LPEvents;
+
+test('events: append, marks, export/import dedupes', () => {
+  L.append('mark', { set: 'ru-letters', item: 'ru:letter:a', status: 'known' });
+  L.append('mark', { set: 'ru-letters', item: 'ru:letter:b', status: 'learning' });
+  L.append('mark', { set: 'ru-letters', item: 'ru:letter:b', status: null });
+  assert.deepEqual({ ...L.marks('ru-letters') }, { 'ru:letter:a': 'known' });
+  const dump = L.exportJSON();
+  assert.equal(L.importJSON(dump), 0);
+  assert.equal(L.all().length, 3);
+  assert.equal(L.persistent, true);
+});
+
+console.log(`srs: ${n} test(s) passed`);
