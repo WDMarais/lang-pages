@@ -60,6 +60,8 @@ body { min-height: 100vh; }
   background: var(--cream); border-radius: 10px; font-size: 1.5rem;
 }
 .srs-anchors .pic { font-size: 2rem; }
+.srs-anchors .pics { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; }
+.srs-anchors .pic.art, .srs-anchors .pic.photo { width: 6rem; height: 6rem; object-fit: cover; border-radius: 10px; }
 .srs-anchors .tr { font-size: var(--fs-small); color: var(--muted); }
 .srs-anchors mark { background: none; color: var(--red); font-weight: 600; }
 

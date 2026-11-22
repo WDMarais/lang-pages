@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- باب: a studded door under a pointed arch, in a tiled frame -->
+  <rect width="200" height="200" rx="16" fill="#eadbc8"/>
+  <rect x="8" y="8" width="184" height="184" rx="10" fill="none" stroke="#2a9d8f" stroke-width="6"/>
+  <rect x="8" y="8" width="184" height="184" rx="10" fill="none" stroke="#c9a227" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M46 186 L46 96 Q46 36 100 22 Q154 36 154 96 L154 186 Z" fill="#2a9d8f"/>
+  <path d="M54 186 L54 98 Q54 46 100 32 Q146 46 146 98 L146 186 Z" fill="#f4ecdf"/>
+  <path d="M62 186 L62 100 Q62 54 100 42 Q138 54 138 100 L138 186 Z" fill="#1f4e8c"/>
+  <path d="M100 42 L100 186" stroke="#163a69" stroke-width="3"/>
+  <g fill="#c9a227">
+    <circle cx="74" cy="90" r="3"/><circle cx="88" cy="90" r="3"/><circle cx="112" cy="90" r="3"/><circle cx="126" cy="90" r="3"/>
+    <circle cx="74" cy="118" r="3"/><circle cx="88" cy="118" r="3"/><circle cx="112" cy="118" r="3"/><circle cx="126" cy="118" r="3"/>
+    <circle cx="74" cy="146" r="3"/><circle cx="88" cy="146" r="3"/><circle cx="112" cy="146" r="3"/><circle cx="126" cy="146" r="3"/>
+    <circle cx="74" cy="174" r="3"/><circle cx="88" cy="174" r="3"/><circle cx="112" cy="174" r="3"/><circle cx="126" cy="174" r="3"/>
+  </g>
+  <g transform="translate(100 68)"><rect x="-10" y="-10" width="20" height="20" fill="#c9a227"/><rect x="-10" y="-10" width="20" height="20" fill="#c9a227" transform="rotate(45)"/><circle r="5" fill="#2a9d8f"/></g>
+  <circle cx="92" cy="132" r="7" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <circle cx="108" cy="132" r="7" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <rect x="30" y="184" width="140" height="6" fill="#b5523b"/>
+</svg>

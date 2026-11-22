@@ -45,7 +45,7 @@ def tier(im, notes):
 
 def lead_ok(tier, ceiling):
     """The ★ is one image of the top tier — a touchstone, or a sentence image under a
-    sentence ceiling — never a tier of its own. Mirrors leadOk in draft/kangxi/radical.js."""
+    sentence ceiling — never a tier of its own. Mirrors leadOk in shared/gallery.js."""
     return tier == "keep" or (ceiling == "sentence" and tier == "sentence")
 
 

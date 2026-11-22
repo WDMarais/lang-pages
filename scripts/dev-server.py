@@ -35,7 +35,11 @@ import paths  # noqa: E402  (data/ isn't a package; the one shared path lives th
 sys.path.insert(0, str(ROOT / "scripts"))
 import review  # noqa: E402
 
-INBOX_FILES = {"/draft/kangxi/notes": "kangxi-notes.json"}
+INBOX_FILES = {
+    "/draft/kangxi/notes": "kangxi-notes.json",
+    "/draft/atoms/ru/notes": "atoms-ru-notes.json",   # scripts/fetch-anchor-photos.py apply
+    "/draft/atoms/ar/notes": "atoms-ar-notes.json",
+}
 MAX_BODY = 4 * 1024 * 1024
 
 # (pattern, template) — keep in step with the matching locations in scripts/nginx.conf.
