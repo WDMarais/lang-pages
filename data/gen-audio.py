@@ -15,6 +15,10 @@ reading is voiced once and every glyph that uses it shares the clip:
     ground a confusable cluster. A sentence has no short canonical spelling, so it is
     keyed by a digest of its text (phonetics.sentence_key); same content-keyed rule.
   - kana:    /audio/kana/<romaji>.mp3, the fixed mora board (/kana/).
+  - atoms:   /audio/<lang>/<lang>-<digest>.mp3 for the atoms decks (ru, ar): letter names
+    and sounds, anchor words and the review page's UI words. build-atoms.py stamps the
+    keys and lists each key's text in atoms/<lang>/deck.json `clips`; the voice is the
+    language profile's.
   - xi-zhuang / cha-cai: bespoke lessons whose cards.json lists each clip per voice; we
     synthesize the four synthetic voices and leave any 录音 human recording alone.
 cards3.js resolves each card to these banks by the keys build-pages stamps (cnSrc/
@@ -25,7 +29,7 @@ clip. A content key still can't tell whether the representative hanzi changed (�
 both voice he2), so the manifest catches that: such a clip is regenerated ("stale"),
 not skipped. Clips predating the manifest are adopted.
 
-Run:  python3 data/gen-audio.py [cn-bank|jp-bank|sent-bank|kana|xi-zhuang|all] [--dry-run] [--prune]
+Run:  python3 data/gen-audio.py [cn-bank|jp-bank|sent-bank|kana|atoms|xi-zhuang|all] [--dry-run] [--prune]
       --prune deletes clips in a bank that no card references, keeping the committed
       bank in sync with the projected set. Bespoke lessons (xi-zhuang, cha-cai) are
       never pruned — their dirs may hold a human 录音 recording that is not a job.
@@ -234,6 +238,18 @@ def kana_jobs():
     return [Job(JP_VOICE, hira, AUDIO / "kana" / f"{r}.mp3") for r, hira in sorted(seen.items())]
 
 
+def atoms_jobs():
+    """One clip per key in each built atoms deck's `clips` → audio/<lang>/<key>.mp3,
+    voiced by the deck profile's voice. Projects the decks, so the set matches the
+    review page exactly."""
+    jobs = []
+    for deck_path in sorted((ROOT / "atoms").glob("*/deck.json")):
+        deck = read_json(deck_path)
+        lang, voice = deck["profile"]["code"], deck["profile"]["voice"]
+        jobs += [Job(voice, text, AUDIO / lang / f"{k}.mp3") for k, text in deck.get("clips", {}).items()]
+    return jobs
+
+
 # All glyph audio is content-keyed now: CN (single + multi-syllable) → /audio/cn/,
 # JP → /audio/jp/, kana mora → /audio/kana/. The old per-page, slug-keyed buckets
 # (radicals/audio, strokes/audio) and their glyph_jobs are retired — cards3.js resolves
@@ -243,6 +259,7 @@ MODULES = {
     "jp-bank": jp_bank_jobs,
     "sent-bank": sent_bank_jobs,
     "kana": kana_jobs,
+    "atoms": atoms_jobs,
     "xi-zhuang": lambda: lesson_jobs(ROOT / "xi-zhuang/cards.json"),
     "cha-cai": lambda: lesson_jobs(ROOT / "cha-cai/cards.json"),
     "chao-fan": lambda: lesson_jobs(ROOT / "chao-fan/cards.json"),
@@ -329,7 +346,7 @@ def run(jobs, dry_run):
 # Bespoke lessons (xi-zhuang, cha-cai) are excluded as a class: lesson_jobs skips 录音,
 # so a human recording in the dir is never a referenced job — a prune would delete it.
 # A lesson may hold (or later gain) such a recording, so its dir is never fully owned.
-PRUNABLE = {"cn-bank", "jp-bank", "sent-bank", "kana"}
+PRUNABLE = {"cn-bank", "jp-bank", "sent-bank", "kana", "atoms"}
 
 
 def prune_bucket(name, jobs, dry_run):

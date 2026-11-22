@@ -8,7 +8,120 @@
     "voice": "ru-RU-SvetlanaNeural",
     "stress": "acute",
     "romanisation": "BGN/PCGN, simplified (ё=yo, й=y, х=kh, ъ=″, ь=′)",
-    "units": "letters"
+    "units": "letters",
+    "ui": {
+      "sound": {
+        "word": "какой звук?",
+        "translit": "kakoy zvuk?",
+        "gloss": "what sound? (what does this letter sound like)",
+        "icon": "🔊",
+        "audio": "ru-ae1d253c74"
+      },
+      "write": {
+        "word": "напиши",
+        "translit": "napishi",
+        "gloss": "write it (imperative)",
+        "icon": "✍",
+        "audio": "ru-4e980eb1e3"
+      },
+      "name": {
+        "word": "название",
+        "translit": "nazvaniye",
+        "gloss": "name (of a letter or thing)",
+        "icon": "🏷",
+        "audio": "ru-b793bcabe9"
+      },
+      "new": {
+        "word": "новая",
+        "translit": "novaya",
+        "gloss": "new (feminine, agreeing with буква 'letter')",
+        "icon": "✨",
+        "audio": "ru-0c7678d5dc"
+      },
+      "show": {
+        "word": "перевернуть",
+        "translit": "perevernut′",
+        "gloss": "turn over (infinitive, as on a button)",
+        "icon": "↻",
+        "audio": "ru-827c38c772"
+      },
+      "again": {
+        "word": "снова",
+        "translit": "snova",
+        "gloss": "again",
+        "icon": "✗",
+        "audio": "ru-7aa8a82230"
+      },
+      "hard": {
+        "word": "трудно",
+        "translit": "trudno",
+        "gloss": "hard, difficult",
+        "icon": "✓…",
+        "audio": "ru-0fe4d1cd71"
+      },
+      "good": {
+        "word": "хорошо",
+        "translit": "khorosho",
+        "gloss": "good, well",
+        "icon": "✓",
+        "audio": "ru-6a47305309"
+      },
+      "easy": {
+        "word": "легко",
+        "translit": "legko",
+        "gloss": "easy",
+        "icon": "⚡",
+        "audio": "ru-7ef18bcdb2"
+      },
+      "done": {
+        "word": "готово",
+        "translit": "gotovo",
+        "gloss": "done, ready",
+        "icon": "✓",
+        "audio": "ru-15465696c6"
+      },
+      "words": {
+        "word": "слова",
+        "translit": "slova",
+        "gloss": "words",
+        "icon": "💬",
+        "audio": "ru-e5c483912e"
+      }
+    },
+    "fonts": [
+      {
+        "family": "PT Serif"
+      },
+      {
+        "family": "PT Sans"
+      },
+      {
+        "family": "Lora"
+      },
+      {
+        "family": "Lora",
+        "italic": true
+      },
+      {
+        "family": "Oswald"
+      },
+      {
+        "family": "Rubik"
+      },
+      {
+        "family": "Comfortaa"
+      },
+      {
+        "family": "Caveat"
+      },
+      {
+        "family": "Marck Script"
+      },
+      {
+        "family": "Bad Script"
+      }
+    ],
+    "digits": "1234"
   },
   "groups": [
     {
@@ -50,7 +163,8 @@
           "pic": "👩",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/мама#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-2241a273ca"
         },
         {
           "word": "арбу́з",
@@ -58,9 +172,14 @@
           "pic": "🍉",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/арбуз#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-fa8bed3c2d"
         }
       ],
+      "audio": {
+        "name": "ru-51b4eac98a",
+        "sound": "ru-51b4eac98a"
+      },
       "faces": [
         "ru:letter:a#recognise",
         "ru:letter:a#recall"
@@ -84,7 +203,8 @@
           "checked": false,
           "note": "tomcat; the everyday word for a cat",
           "source": "https://en.wiktionary.org/wiki/кот#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-9e7f48584c"
         },
         {
           "word": "кит",
@@ -92,9 +212,14 @@
           "pic": "🐋",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/кит#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-aff2ba0deb"
         }
       ],
+      "audio": {
+        "name": "ru-13c6c6fa07",
+        "sound": "ru-13c6c6fa07"
+      },
       "faces": [
         "ru:letter:k#recognise",
         "ru:letter:k#recall"
@@ -118,7 +243,8 @@
           "checked": false,
           "note": "poppy; the emoji is a hibiscus, only a stand-in",
           "source": "https://en.wiktionary.org/wiki/мак#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-cc88dbd47d"
         },
         {
           "word": "мо́ре",
@@ -126,9 +252,14 @@
           "pic": "🌊",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/море#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-f129dff8bc"
         }
       ],
+      "audio": {
+        "name": "ru-88bae9c8a2",
+        "sound": "ru-b176b65c2e"
+      },
       "faces": [
         "ru:letter:m#recognise",
         "ru:letter:m#recall"
@@ -152,7 +283,8 @@
           "pic": "🪟",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/окно#Russian",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ru-f663f7daa0"
         },
         {
           "word": "о́блако",
@@ -160,9 +292,14 @@
           "pic": "☁️",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/облако#Russian",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ru-1850e1fcc3"
         }
       ],
+      "audio": {
+        "name": "ru-57afad1302",
+        "sound": "ru-57afad1302"
+      },
       "faces": [
         "ru:letter:o#recognise",
         "ru:letter:o#recall"
@@ -186,7 +323,8 @@
           "checked": false,
           "note": "cake/torte; the emoji is a birthday cake",
           "source": "https://en.wiktionary.org/wiki/торт#Russian",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ru-d564740d0e"
         },
         {
           "word": "тигр",
@@ -194,9 +332,14 @@
           "pic": "🐅",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/тигр#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-8569e7aeee"
         }
       ],
+      "audio": {
+        "name": "ru-394caf19a4",
+        "sound": "ru-1d9fc0e550"
+      },
       "faces": [
         "ru:letter:t#recognise",
         "ru:letter:t#recall"
@@ -220,7 +363,8 @@
           "pic": "💧",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/вода#Russian",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ru-5f376105a4"
         },
         {
           "word": "волк",
@@ -228,9 +372,14 @@
           "pic": "🐺",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/волк#Russian",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ru-89182cabe3"
         }
       ],
+      "audio": {
+        "name": "ru-2108dc6c9b",
+        "sound": "ru-d05ceac573"
+      },
       "faces": [
         "ru:letter:v#recognise",
         "ru:letter:v#recall"
@@ -255,7 +404,8 @@
           "checked": false,
           "note": "spruce/fir; 🌲 is a generic evergreen",
           "source": "https://en.wiktionary.org/wiki/ель#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-0fa3f7ddd3"
         },
         {
           "word": "ено́т",
@@ -263,9 +413,14 @@
           "pic": "🦝",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/енот#Russian",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ru-47f8550304"
         }
       ],
+      "audio": {
+        "name": "ru-bea15c7bbd",
+        "sound": "ru-bea15c7bbd"
+      },
       "faces": [
         "ru:letter:e#recognise",
         "ru:letter:e#recall"
@@ -289,7 +444,8 @@
           "pic": "👃",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/нос#Russian",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ru-8032e32d60"
         },
         {
           "word": "но́та",
@@ -298,9 +454,14 @@
           "checked": false,
           "note": "musical note",
           "source": "https://en.wiktionary.org/wiki/нота#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-3e5d9f9257"
         }
       ],
+      "audio": {
+        "name": "ru-ccc54d75cc",
+        "sound": "ru-2d38cb12fa"
+      },
       "faces": [
         "ru:letter:n#recognise",
         "ru:letter:n#recall"
@@ -324,7 +485,8 @@
           "pic": "👄",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/рот#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-7942aca48d"
         },
         {
           "word": "ры́ба",
@@ -332,9 +494,14 @@
           "pic": "🐟",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/рыба#Russian",
-          "fit": 0.33
+          "fit": 0.33,
+          "audio": "ru-a01c2e254d"
         }
       ],
+      "audio": {
+        "name": "ru-82af5489bb",
+        "sound": "ru-114ce3b483"
+      },
       "faces": [
         "ru:letter:r#recognise",
         "ru:letter:r#recall"
@@ -358,7 +525,8 @@
           "pic": "🦉",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/сова#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-ce82c8b5e4"
         },
         {
           "word": "сок",
@@ -367,9 +535,14 @@
           "checked": false,
           "note": "juice; the emoji is a juice box",
           "source": "https://en.wiktionary.org/wiki/сок#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-69e824fad8"
         }
       ],
+      "audio": {
+        "name": "ru-e1040becdf",
+        "sound": "ru-1c00449c45"
+      },
       "faces": [
         "ru:letter:s#recognise",
         "ru:letter:s#recall"
@@ -393,7 +566,8 @@
           "pic": "🦆",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/утка#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-b9a5232d9d"
         },
         {
           "word": "у́хо",
@@ -401,9 +575,14 @@
           "pic": "👂",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/ухо#Russian",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ru-223ee4db9a"
         }
       ],
+      "audio": {
+        "name": "ru-d944cde8b1",
+        "sound": "ru-d944cde8b1"
+      },
       "faces": [
         "ru:letter:u#recognise",
         "ru:letter:u#recall"
@@ -427,7 +606,8 @@
           "pic": "🍞",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/хлеб#Russian",
-          "fit": 0.33
+          "fit": 0.33,
+          "audio": "ru-adc547a41b"
         },
         {
           "word": "хомя́к",
@@ -435,9 +615,14 @@
           "pic": "🐹",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/хомяк#Russian",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ru-bd9df4ac71"
         }
       ],
+      "audio": {
+        "name": "ru-c08051fc07",
+        "sound": "ru-c08051fc07"
+      },
       "faces": [
         "ru:letter:kh#recognise",
         "ru:letter:kh#recall"
@@ -461,7 +646,8 @@
           "pic": "🍌",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/банан#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-f13a20c327"
         },
         {
           "word": "ба́бочка",
@@ -469,9 +655,14 @@
           "pic": "🦋",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/бабочка#Russian",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ru-b4fe358b24"
         }
       ],
+      "audio": {
+        "name": "ru-c4fe6c941d",
+        "sound": "ru-a1f9dc10e9"
+      },
       "faces": [
         "ru:letter:b#recognise",
         "ru:letter:b#recall"
@@ -494,7 +685,8 @@
           "pic": "🍄",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/гриб#Russian",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ru-b168dcd825"
         },
         {
           "word": "гора́",
@@ -502,9 +694,14 @@
           "pic": "⛰️",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/гора#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-fa2ee56ef6"
         }
       ],
+      "audio": {
+        "name": "ru-3097fa0cb8",
+        "sound": "ru-5857adbfae"
+      },
       "faces": [
         "ru:letter:g#recognise",
         "ru:letter:g#recall"
@@ -527,7 +724,8 @@
           "pic": "🏠",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/дом#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-8e35c31399"
         },
         {
           "word": "де́рево",
@@ -535,9 +733,14 @@
           "pic": "🌳",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/дерево#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-5b0e40a48f"
         }
       ],
+      "audio": {
+        "name": "ru-6e2a4fbd3e",
+        "sound": "ru-d4f57dba81"
+      },
       "faces": [
         "ru:letter:d#recognise",
         "ru:letter:d#recall"
@@ -561,7 +764,8 @@
           "pic": "🦷",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/зуб#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-1ff05b77d9"
         },
         {
           "word": "звезда́",
@@ -569,9 +773,14 @@
           "pic": "⭐",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/звезда#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-53096f7024"
         }
       ],
+      "audio": {
+        "name": "ru-186a4314ff",
+        "sound": "ru-a98e59f272"
+      },
       "faces": [
         "ru:letter:z#recognise",
         "ru:letter:z#recall"
@@ -596,7 +805,8 @@
           "checked": false,
           "note": "male turkey (the bird)",
           "source": "https://en.wiktionary.org/wiki/индюк#Russian",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ru-92e400ccb0"
         },
         {
           "word": "рис",
@@ -605,9 +815,14 @@
           "checked": false,
           "note": "rice; the emoji is a bowl of cooked rice",
           "source": "https://en.wiktionary.org/wiki/рис#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-38d572f305"
         }
       ],
+      "audio": {
+        "name": "ru-a59e2c2429",
+        "sound": "ru-a59e2c2429"
+      },
       "faces": [
         "ru:letter:i#recognise",
         "ru:letter:i#recall"
@@ -630,7 +845,8 @@
           "pic": "🦁",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/лев#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-b0f63ddd42"
         },
         {
           "word": "лук",
@@ -639,9 +855,14 @@
           "checked": false,
           "note": "onion (also 'bow' the weapon)",
           "source": "https://en.wiktionary.org/wiki/лук#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-f2dac64918"
         }
       ],
+      "audio": {
+        "name": "ru-7d0a61365c",
+        "sound": "ru-0c3646fcf8"
+      },
       "faces": [
         "ru:letter:l#recognise",
         "ru:letter:l#recall"
@@ -665,7 +886,8 @@
           "pic": "🐧",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/пингвин#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-7c4301007f"
         },
         {
           "word": "пчела́",
@@ -673,9 +895,14 @@
           "pic": "🐝",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/пчела#Russian",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ru-b0c355c444"
         }
       ],
+      "audio": {
+        "name": "ru-f390d27188",
+        "sound": "ru-b2b12dbc61"
+      },
       "faces": [
         "ru:letter:p#recognise",
         "ru:letter:p#recall"
@@ -700,7 +927,8 @@
           "checked": false,
           "note": "🚩 is a triangular flag on a pole",
           "source": "https://en.wiktionary.org/wiki/флаг#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-dfbf8285db"
         },
         {
           "word": "фонта́н",
@@ -708,9 +936,14 @@
           "pic": "⛲",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/фонтан#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-bd8bb05550"
         }
       ],
+      "audio": {
+        "name": "ru-53a37c61fa",
+        "sound": "ru-c0d26e43d3"
+      },
       "faces": [
         "ru:letter:f#recognise",
         "ru:letter:f#recall"
@@ -735,7 +968,8 @@
           "checked": false,
           "note": "screen; emoji is a computer screen",
           "source": "https://en.wiktionary.org/wiki/экран#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-4e8cdeb71e"
         },
         {
           "word": "эскимо́",
@@ -744,9 +978,14 @@
           "checked": false,
           "note": "chocolate-coated ice-cream bar on a stick; 🍦 (soft serve) is only close",
           "source": "https://en.wiktionary.org/wiki/эскимо#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-0f7b727522"
         }
       ],
+      "audio": {
+        "name": "ru-1bc16af35f",
+        "sound": "ru-1bc16af35f"
+      },
       "faces": [
         "ru:letter:eh#recognise",
         "ru:letter:eh#recall"
@@ -770,7 +1009,8 @@
           "pic": "🦔",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/ёж#Russian",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ru-a8d32a0c89"
         },
         {
           "word": "ёлка",
@@ -779,9 +1019,14 @@
           "checked": false,
           "note": "New Year tree (also any small spruce); compare ель 🌲 under Е",
           "source": "https://en.wiktionary.org/wiki/ёлка#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-1a32ce6748"
         }
       ],
+      "audio": {
+        "name": "ru-6baaabf049",
+        "sound": "ru-6baaabf049"
+      },
       "faces": [
         "ru:letter:yo#recognise",
         "ru:letter:yo#recall"
@@ -805,7 +1050,8 @@
           "pic": "🪲",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/жук#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-c7dc2e447b"
         },
         {
           "word": "жира́ф",
@@ -813,9 +1059,14 @@
           "pic": "🦒",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/жираф#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-4bb82b9981"
         }
       ],
+      "audio": {
+        "name": "ru-0312bf133c",
+        "sound": "ru-2505b94943"
+      },
       "faces": [
         "ru:letter:zh#recognise",
         "ru:letter:zh#recall"
@@ -840,7 +1091,8 @@
           "checked": false,
           "note": "word-final й",
           "source": "https://en.wiktionary.org/wiki/трамвай#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-847aa4353b"
         },
         {
           "word": "ча́йник",
@@ -849,9 +1101,14 @@
           "checked": false,
           "note": "teapot or kettle; medial й",
           "source": "https://en.wiktionary.org/wiki/чайник#Russian",
-          "fit": 0.8
+          "fit": 0.8,
+          "audio": "ru-6167ca3922"
         }
       ],
+      "audio": {
+        "name": "ru-13d6a4ab8a",
+        "sound": "ru-36b238e956"
+      },
       "faces": [
         "ru:letter:short-i#recognise",
         "ru:letter:short-i#recall"
@@ -874,7 +1131,8 @@
           "pic": "🎪",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/цирк#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-4bd0a77981"
         },
         {
           "word": "цвето́к",
@@ -882,9 +1140,14 @@
           "pic": "🌼",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/цветок#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-4decf7b92e"
         }
       ],
+      "audio": {
+        "name": "ru-b7684a900b",
+        "sound": "ru-1b29827c11"
+      },
       "faces": [
         "ru:letter:ts#recognise",
         "ru:letter:ts#recall"
@@ -908,7 +1171,8 @@
           "pic": "🍵",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/чай#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-c90efe38a1"
         },
         {
           "word": "часы́",
@@ -917,9 +1181,14 @@
           "checked": false,
           "note": "clock or watch (plural form)",
           "source": "https://en.wiktionary.org/wiki/часы#Russian",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ru-9702049a80"
         }
       ],
+      "audio": {
+        "name": "ru-eaddf0d163",
+        "sound": "ru-67fa594d98"
+      },
       "faces": [
         "ru:letter:ch#recognise",
         "ru:letter:ch#recall"
@@ -943,7 +1212,8 @@
           "pic": "🏫",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/школа#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-a41fdb4e19"
         },
         {
           "word": "шокола́д",
@@ -951,9 +1221,14 @@
           "pic": "🍫",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/шоколад#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-1c4506703a"
         }
       ],
+      "audio": {
+        "name": "ru-33c6749da9",
+        "sound": "ru-33c6749da9"
+      },
       "faces": [
         "ru:letter:sh#recognise",
         "ru:letter:sh#recall"
@@ -978,7 +1253,8 @@
           "checked": false,
           "note": "cabbage soup; 🍲 (pot of food) is only a stand-in",
           "source": "https://en.wiktionary.org/wiki/щи#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-c6bf768eb0"
         },
         {
           "word": "щётка",
@@ -987,9 +1263,14 @@
           "checked": false,
           "note": "brush; the emoji is a toothbrush (зубна́я щётка)",
           "source": "https://en.wiktionary.org/wiki/щётка#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-9c74610356"
         }
       ],
+      "audio": {
+        "name": "ru-9034d30867",
+        "sound": "ru-9034d30867"
+      },
       "faces": [
         "ru:letter:shch#recognise",
         "ru:letter:shch#recall"
@@ -1013,7 +1294,8 @@
           "pic": "🧀",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/сыр#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-4372c82e78"
         },
         {
           "word": "мышь",
@@ -1021,9 +1303,14 @@
           "pic": "🐭",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/мышь#Russian",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ru-a06472b860"
         }
       ],
+      "audio": {
+        "name": "ru-5e6c96299a",
+        "sound": "ru-5e6c96299a"
+      },
       "faces": [
         "ru:letter:y#recognise",
         "ru:letter:y#recall"
@@ -1047,7 +1334,8 @@
           "checked": false,
           "note": "fireworks (also salute)",
           "source": "https://en.wiktionary.org/wiki/салют#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-6e69b268ee"
         },
         {
           "word": "ключ",
@@ -1055,9 +1343,14 @@
           "pic": "🔑",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/ключ#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-b36af61a5d"
         }
       ],
+      "audio": {
+        "name": "ru-baa96cc9f6",
+        "sound": "ru-baa96cc9f6"
+      },
       "faces": [
         "ru:letter:yu#recognise",
         "ru:letter:yu#recall"
@@ -1081,7 +1374,8 @@
           "pic": "🍎",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/яблоко#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-88b184adea"
         },
         {
           "word": "яйцо́",
@@ -1089,9 +1383,14 @@
           "pic": "🥚",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/яйцо#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-cb8159e1a9"
         }
       ],
+      "audio": {
+        "name": "ru-4f566fb5e3",
+        "sound": "ru-4f566fb5e3"
+      },
       "faces": [
         "ru:letter:ya#recognise",
         "ru:letter:ya#recall"
@@ -1116,7 +1415,8 @@
           "checked": false,
           "note": "crane (кран alone also means a tap); a phrase, used because Ъ words are rarely picturable",
           "source": "https://en.wiktionary.org/wiki/подъёмный#Russian ; https://en.wiktionary.org/wiki/кран#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-58debb6ed5"
         },
         {
           "word": "объя́тия",
@@ -1125,9 +1425,14 @@
           "checked": false,
           "note": "hug, embrace; usual in the plural (lemma объя́тие)",
           "source": "https://en.wiktionary.org/wiki/объятие#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-1bd4332a97"
         }
       ],
+      "audio": {
+        "name": "ru-2ce7623bd1",
+        "sound": null
+      },
       "faces": [
         "ru:letter:hard#recognise",
         "ru:letter:hard#recall"
@@ -1151,7 +1456,8 @@
           "pic": "🧂",
           "checked": false,
           "source": "https://en.wiktionary.org/wiki/соль#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-45d8143384"
         },
         {
           "word": "конь",
@@ -1160,13 +1466,147 @@
           "checked": false,
           "note": "horse, steed",
           "source": "https://en.wiktionary.org/wiki/конь#Russian",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ru-1d5ec7f227"
         }
       ],
+      "audio": {
+        "name": "ru-ca3d869502",
+        "sound": null
+      },
       "faces": [
         "ru:letter:soft#recognise",
         "ru:letter:soft#recall"
       ]
     }
-  ]
+  ],
+  "clips": {
+    "ru-0312bf133c": "жэ",
+    "ru-0c3646fcf8": "ла",
+    "ru-0c7678d5dc": "новая",
+    "ru-0f7b727522": "эскимо",
+    "ru-0fa3f7ddd3": "ель",
+    "ru-0fe4d1cd71": "трудно",
+    "ru-114ce3b483": "ра",
+    "ru-13c6c6fa07": "ка",
+    "ru-13d6a4ab8a": "и краткое",
+    "ru-15465696c6": "готово",
+    "ru-1850e1fcc3": "облако",
+    "ru-186a4314ff": "зэ",
+    "ru-1a32ce6748": "ёлка",
+    "ru-1b29827c11": "ца",
+    "ru-1bc16af35f": "э",
+    "ru-1bd4332a97": "объятия",
+    "ru-1c00449c45": "са",
+    "ru-1c4506703a": "шоколад",
+    "ru-1d5ec7f227": "конь",
+    "ru-1d9fc0e550": "та",
+    "ru-1ff05b77d9": "зуб",
+    "ru-2108dc6c9b": "вэ",
+    "ru-223ee4db9a": "ухо",
+    "ru-2241a273ca": "мама",
+    "ru-2505b94943": "жа",
+    "ru-2ce7623bd1": "твёрдый знак",
+    "ru-2d38cb12fa": "на",
+    "ru-3097fa0cb8": "гэ",
+    "ru-33c6749da9": "ша",
+    "ru-36b238e956": "ай",
+    "ru-38d572f305": "рис",
+    "ru-394caf19a4": "тэ",
+    "ru-3e5d9f9257": "нота",
+    "ru-4372c82e78": "сыр",
+    "ru-45d8143384": "соль",
+    "ru-47f8550304": "енот",
+    "ru-4bb82b9981": "жираф",
+    "ru-4bd0a77981": "цирк",
+    "ru-4decf7b92e": "цветок",
+    "ru-4e8cdeb71e": "экран",
+    "ru-4e980eb1e3": "напиши",
+    "ru-4f566fb5e3": "я",
+    "ru-51b4eac98a": "а",
+    "ru-53096f7024": "звезда",
+    "ru-53a37c61fa": "эф",
+    "ru-57afad1302": "о",
+    "ru-5857adbfae": "га",
+    "ru-58debb6ed5": "подъёмный кран",
+    "ru-5b0e40a48f": "дерево",
+    "ru-5e6c96299a": "ы",
+    "ru-5f376105a4": "вода",
+    "ru-6167ca3922": "чайник",
+    "ru-67fa594d98": "ча",
+    "ru-69e824fad8": "сок",
+    "ru-6a47305309": "хорошо",
+    "ru-6baaabf049": "ё",
+    "ru-6e2a4fbd3e": "дэ",
+    "ru-6e69b268ee": "салют",
+    "ru-7942aca48d": "рот",
+    "ru-7aa8a82230": "снова",
+    "ru-7c4301007f": "пингвин",
+    "ru-7d0a61365c": "эль",
+    "ru-7ef18bcdb2": "легко",
+    "ru-8032e32d60": "нос",
+    "ru-827c38c772": "перевернуть",
+    "ru-82af5489bb": "эр",
+    "ru-847aa4353b": "трамвай",
+    "ru-8569e7aeee": "тигр",
+    "ru-88b184adea": "яблоко",
+    "ru-88bae9c8a2": "эм",
+    "ru-89182cabe3": "волк",
+    "ru-8e35c31399": "дом",
+    "ru-9034d30867": "ща",
+    "ru-92e400ccb0": "индюк",
+    "ru-9702049a80": "часы",
+    "ru-9c74610356": "щётка",
+    "ru-9e7f48584c": "кот",
+    "ru-a01c2e254d": "рыба",
+    "ru-a06472b860": "мышь",
+    "ru-a1f9dc10e9": "ба",
+    "ru-a41fdb4e19": "школа",
+    "ru-a59e2c2429": "и",
+    "ru-a8d32a0c89": "ёж",
+    "ru-a98e59f272": "за",
+    "ru-adc547a41b": "хлеб",
+    "ru-ae1d253c74": "какой звук?",
+    "ru-aff2ba0deb": "кит",
+    "ru-b0c355c444": "пчела",
+    "ru-b0f63ddd42": "лев",
+    "ru-b168dcd825": "гриб",
+    "ru-b176b65c2e": "ма",
+    "ru-b2b12dbc61": "па",
+    "ru-b36af61a5d": "ключ",
+    "ru-b4fe358b24": "бабочка",
+    "ru-b7684a900b": "цэ",
+    "ru-b793bcabe9": "название",
+    "ru-b9a5232d9d": "утка",
+    "ru-baa96cc9f6": "ю",
+    "ru-bd8bb05550": "фонтан",
+    "ru-bd9df4ac71": "хомяк",
+    "ru-bea15c7bbd": "е",
+    "ru-c08051fc07": "ха",
+    "ru-c0d26e43d3": "фа",
+    "ru-c4fe6c941d": "бэ",
+    "ru-c6bf768eb0": "щи",
+    "ru-c7dc2e447b": "жук",
+    "ru-c90efe38a1": "чай",
+    "ru-ca3d869502": "мягкий знак",
+    "ru-cb8159e1a9": "яйцо",
+    "ru-cc88dbd47d": "мак",
+    "ru-ccc54d75cc": "эн",
+    "ru-ce82c8b5e4": "сова",
+    "ru-d05ceac573": "ва",
+    "ru-d4f57dba81": "да",
+    "ru-d564740d0e": "торт",
+    "ru-d944cde8b1": "у",
+    "ru-dfbf8285db": "флаг",
+    "ru-e1040becdf": "эс",
+    "ru-e5c483912e": "слова",
+    "ru-eaddf0d163": "че",
+    "ru-f129dff8bc": "море",
+    "ru-f13a20c327": "банан",
+    "ru-f2dac64918": "лук",
+    "ru-f390d27188": "пэ",
+    "ru-f663f7daa0": "окно",
+    "ru-fa2ee56ef6": "гора",
+    "ru-fa8bed3c2d": "арбуз"
+  }
 }

@@ -8,7 +8,119 @@
     "voice": "ar-SA-ZariyahNeural",
     "stress": null,
     "romanisation": "DIN 31635-ish (ʾ ʿ ḥ ḫ ṣ ḍ ṭ ẓ ġ)",
-    "units": "letters, with isolated/initial/medial/final forms as faces"
+    "units": "letters, with isolated/initial/medial/final forms as faces",
+    "ui": {
+      "sound": {
+        "word": "ما صَوْتُه؟",
+        "translit": "mā ṣawtuh?",
+        "gloss": "what is its sound?",
+        "icon": "🔊",
+        "audio": "ar-8ba9a9633b"
+      },
+      "write": {
+        "word": "اُكْتُبْ",
+        "translit": "uktub",
+        "gloss": "write! (to one man)",
+        "icon": "✍",
+        "audio": "ar-47dd2dfa2e"
+      },
+      "name": {
+        "word": "الاِسْم",
+        "translit": "al-ism",
+        "gloss": "the name",
+        "icon": "🏷",
+        "audio": "ar-86cf52a19a"
+      },
+      "new": {
+        "word": "جَدِيد",
+        "translit": "jadīd",
+        "gloss": "new",
+        "icon": "✨",
+        "audio": "ar-43b3f06d05"
+      },
+      "show": {
+        "word": "اِقْلِبْ",
+        "translit": "iqlib",
+        "gloss": "turn (it) over! (to one man)",
+        "icon": "↻",
+        "audio": "ar-83abb36d47"
+      },
+      "again": {
+        "word": "مَرَّةً أُخْرَى",
+        "translit": "marratan ʾuḫrā",
+        "gloss": "another time, again",
+        "icon": "✗",
+        "audio": "ar-8c4491a137"
+      },
+      "hard": {
+        "word": "صَعْب",
+        "translit": "ṣaʿb",
+        "gloss": "hard, difficult",
+        "icon": "✓…",
+        "audio": "ar-c765af0c62"
+      },
+      "good": {
+        "word": "جَيِّد",
+        "translit": "jayyid",
+        "gloss": "good",
+        "icon": "✓",
+        "audio": "ar-d607638132"
+      },
+      "easy": {
+        "word": "سَهْل",
+        "translit": "sahl",
+        "gloss": "easy",
+        "icon": "⚡",
+        "audio": "ar-ed448ad12a"
+      },
+      "done": {
+        "word": "اِنْتَهَيْنَا",
+        "translit": "intahaynā",
+        "gloss": "we have finished",
+        "icon": "✓",
+        "audio": "ar-2847d548d7"
+      },
+      "words": {
+        "word": "كَلِمَات",
+        "translit": "kalimāt",
+        "gloss": "words",
+        "icon": "💬",
+        "audio": "ar-4b0502bdc7"
+      }
+    },
+    "fonts": [
+      {
+        "family": "Amiri"
+      },
+      {
+        "family": "Scheherazade New"
+      },
+      {
+        "family": "Noto Naskh Arabic"
+      },
+      {
+        "family": "Cairo"
+      },
+      {
+        "family": "Tajawal"
+      },
+      {
+        "family": "Reem Kufi"
+      },
+      {
+        "family": "Lateef"
+      },
+      {
+        "family": "Aref Ruqaa"
+      },
+      {
+        "family": "Markazi Text"
+      },
+      {
+        "family": "Rakkas"
+      }
+    ],
+    "digits": "١٢٣٤"
   },
   "groups": [
     {
@@ -74,7 +186,8 @@
           "checked": false,
           "note": "initial, as أ (hamza on alif)",
           "source": "https://en.wiktionary.org/wiki/أرنب#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-c652a391af"
         },
         {
           "word": "بَاب",
@@ -83,9 +196,14 @@
           "checked": false,
           "note": "medial ā, joined from ب",
           "source": "https://en.wiktionary.org/wiki/باب#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-6233226749"
         }
       ],
+      "audio": {
+        "name": "ar-7299c27f25",
+        "sound": "ar-f2f2633911"
+      },
       "faces": [
         "ar:letter:alif#recognise",
         "ar:letter:alif#recall"
@@ -115,7 +233,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/بطة#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-8e56466242"
         },
         {
           "word": "جَبَل",
@@ -124,9 +243,14 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/جبل#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-71a7e1f1e9"
         }
       ],
+      "audio": {
+        "name": "ar-1c1e43d61d",
+        "sound": "ar-d431deab71"
+      },
       "faces": [
         "ar:letter:ba#recognise",
         "ar:letter:ba#recall"
@@ -156,7 +280,8 @@
           "checked": false,
           "note": "initial; collective 'apples'",
           "source": "https://en.wiktionary.org/wiki/تفاح#Arabic",
-          "fit": 0.33
+          "fit": 0.33,
+          "audio": "ar-183358065e"
         },
         {
           "word": "كِتَاب",
@@ -165,9 +290,14 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/كتاب#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-110b12ce5d"
         }
       ],
+      "audio": {
+        "name": "ar-e89244cd63",
+        "sound": "ar-6670f319d7"
+      },
       "faces": [
         "ar:letter:ta#recognise",
         "ar:letter:ta#recall"
@@ -197,7 +327,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/ثعلب#Arabic",
-          "fit": 0.33
+          "fit": 0.33,
+          "audio": "ar-357b8e078d"
         },
         {
           "word": "مُثَلَّث",
@@ -206,9 +337,14 @@
           "checked": false,
           "note": "medial and final; 🔺 is a red triangle",
           "source": "https://en.wiktionary.org/wiki/مثلث#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-8e2d9782ea"
         }
       ],
+      "audio": {
+        "name": "ar-49bd71c964",
+        "sound": "ar-2d4d7a7700"
+      },
       "faces": [
         "ar:letter:tha#recognise",
         "ar:letter:tha#recall"
@@ -238,7 +374,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/نار#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-7460e9ef26"
         },
         {
           "word": "بِنْت",
@@ -247,7 +384,8 @@
           "checked": false,
           "note": "medial: here ن is a tooth like ب, with one dot above",
           "source": "https://en.wiktionary.org/wiki/بنت#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-8c9051214c"
         },
         {
           "word": "سِكِّين",
@@ -256,9 +394,14 @@
           "checked": false,
           "note": "final, joined from ي: the deep bowl form",
           "source": "https://en.wiktionary.org/wiki/سكين#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-de5b967fe2"
         }
       ],
+      "audio": {
+        "name": "ar-3b09344f4e",
+        "sound": "ar-40c8cf0fb4"
+      },
       "faces": [
         "ar:letter:nun#recognise",
         "ar:letter:nun#recall"
@@ -291,7 +434,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/يد#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-d1a4397fd5"
         },
         {
           "word": "بَيْت",
@@ -300,7 +444,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/بيت#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-b4766f858f"
         },
         {
           "word": "كُرْسِيّ",
@@ -309,9 +454,14 @@
           "checked": false,
           "note": "final, shows the full tail; often said kursī",
           "source": "https://en.wiktionary.org/wiki/كرسي#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-cc3d7f4f2a"
         }
       ],
+      "audio": {
+        "name": "ar-d6271f5f07",
+        "sound": "ar-7ff1508cbd"
+      },
       "faces": [
         "ar:letter:ya#recognise",
         "ar:letter:ya#recall"
@@ -341,7 +491,8 @@
           "checked": false,
           "note": "initial (isolated shape)",
           "source": "https://en.wiktionary.org/wiki/دب#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-610a6afa4f"
         },
         {
           "word": "أَسَد",
@@ -350,9 +501,14 @@
           "checked": false,
           "note": "final, joined from س",
           "source": "https://en.wiktionary.org/wiki/أسد#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-1c5e418751"
         }
       ],
+      "audio": {
+        "name": "ar-160ae02679",
+        "sound": "ar-a3d77da278"
+      },
       "faces": [
         "ar:letter:dal#recognise",
         "ar:letter:dal#recall"
@@ -382,7 +538,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/ذئب#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-55e28037e2"
         },
         {
           "word": "نَافِذَة",
@@ -391,9 +548,14 @@
           "checked": false,
           "note": "joined from ف (final shape)",
           "source": "https://en.wiktionary.org/wiki/نافذة#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-3e41d82f33"
         }
       ],
+      "audio": {
+        "name": "ar-8f46e24ef0",
+        "sound": "ar-f08e596e77"
+      },
       "faces": [
         "ar:letter:dhal#recognise",
         "ar:letter:dhal#recall"
@@ -423,7 +585,8 @@
           "checked": false,
           "note": "initial; MSA also أَرُزّ",
           "source": "https://en.wiktionary.org/wiki/رز#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-0abc0e97c8"
         },
         {
           "word": "قَمَر",
@@ -432,9 +595,14 @@
           "checked": false,
           "note": "final, joined from م",
           "source": "https://en.wiktionary.org/wiki/قمر#Arabic",
-          "fit": 0.0
+          "fit": 0.0,
+          "audio": "ar-f921446b7e"
         }
       ],
+      "audio": {
+        "name": "ar-4269697bb9",
+        "sound": "ar-191edc4446"
+      },
       "faces": [
         "ar:letter:ra#recognise",
         "ar:letter:ra#recall"
@@ -464,7 +632,8 @@
           "checked": false,
           "note": "initial; also vowelled زُرَافَة",
           "source": "https://en.wiktionary.org/wiki/زرافة#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-d1a7032bfe"
         },
         {
           "word": "خُبْز",
@@ -473,9 +642,14 @@
           "checked": false,
           "note": "final, joined from ب",
           "source": "https://en.wiktionary.org/wiki/خبز#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-50dfd99a39"
         }
       ],
+      "audio": {
+        "name": "ar-4480e81cdd",
+        "sound": "ar-e019f1bbc6"
+      },
       "faces": [
         "ar:letter:zay#recognise",
         "ar:letter:zay#recall"
@@ -505,7 +679,8 @@
           "checked": false,
           "note": "initial: w",
           "source": "https://en.wiktionary.org/wiki/وردة#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-dcd4460fc6"
         },
         {
           "word": "حُوت",
@@ -514,9 +689,14 @@
           "checked": false,
           "note": "medial ū, joined from ح; also 'fish' in classical use",
           "source": "https://en.wiktionary.org/wiki/حوت#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-316d2929dc"
         }
       ],
+      "audio": {
+        "name": "ar-15c265f301",
+        "sound": "ar-f847ca2b36"
+      },
       "faces": [
         "ar:letter:waw#recognise",
         "ar:letter:waw#recall"
@@ -546,7 +726,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/ليمون#Arabic",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ar-8465e9c8a4"
         },
         {
           "word": "فِيل",
@@ -555,9 +736,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/فيل#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-f4cac43d7d"
         }
       ],
+      "audio": {
+        "name": "ar-ada701484a",
+        "sound": "ar-c4e931ac03"
+      },
       "faces": [
         "ar:letter:lam#recognise",
         "ar:letter:lam#recall"
@@ -587,7 +773,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/موز#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-b5add438d0"
         },
         {
           "word": "نَمْلَة",
@@ -596,7 +783,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/نملة#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-c7ef914941"
         },
         {
           "word": "قَلَم",
@@ -605,9 +793,14 @@
           "checked": false,
           "note": "final; pen or pencil, the emoji is a pencil",
           "source": "https://en.wiktionary.org/wiki/قلم#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-d339e2317b"
         }
       ],
+      "audio": {
+        "name": "ar-22f9e7f67a",
+        "sound": "ar-377f54ce9e"
+      },
       "faces": [
         "ar:letter:mim#recognise",
         "ar:letter:mim#recall"
@@ -637,7 +830,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/كلب#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-795bcb2248"
         },
         {
           "word": "دِيك",
@@ -646,9 +840,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/ديك#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-735877b310"
         }
       ],
+      "audio": {
+        "name": "ar-f312fcc4c2",
+        "sound": "ar-1b8031bb34"
+      },
       "faces": [
         "ar:letter:kaf#recognise",
         "ar:letter:kaf#recall"
@@ -681,7 +880,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/هلال#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-b703e64779"
         },
         {
           "word": "قَهْوَة",
@@ -690,7 +890,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/قهوة#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-ac49c463a3"
         },
         {
           "word": "وَجْه",
@@ -699,9 +900,14 @@
           "checked": false,
           "note": "final, joined from ج; face (🙂 is a smiley, only close)",
           "source": "https://en.wiktionary.org/wiki/وجه#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-2ba3cfbd12"
         }
       ],
+      "audio": {
+        "name": "ar-73f92afa36",
+        "sound": "ar-f27e4b76e3"
+      },
       "faces": [
         "ar:letter:ha#recognise",
         "ar:letter:ha#recall"
@@ -731,7 +937,8 @@
           "checked": false,
           "note": "initial; the male camel",
           "source": "https://en.wiktionary.org/wiki/جمل#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-a752b0452e"
         },
         {
           "word": "نَجْمَة",
@@ -740,7 +947,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/نجمة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-2d32866339"
         },
         {
           "word": "ثَلْج",
@@ -749,9 +957,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/ثلج#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-55e116762a"
         }
       ],
+      "audio": {
+        "name": "ar-c38c46a59a",
+        "sound": "ar-9759387956"
+      },
       "faces": [
         "ar:letter:jim#recognise",
         "ar:letter:jim#recall"
@@ -781,7 +994,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/حصان#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-020df8497d"
         },
         {
           "word": "لَحْم",
@@ -790,7 +1004,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/لحم#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-b6ba51b9f8"
         },
         {
           "word": "مِلْح",
@@ -799,9 +1014,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/ملح#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-76e8fade9c"
         }
       ],
+      "audio": {
+        "name": "ar-98b09ba933",
+        "sound": "ar-5f387e8e0b"
+      },
       "faces": [
         "ar:letter:hha#recognise",
         "ar:letter:hha#recall"
@@ -831,7 +1051,8 @@
           "checked": false,
           "note": "initial; lamb, sheep",
           "source": "https://en.wiktionary.org/wiki/خروف#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-9197aa1b21"
         },
         {
           "word": "نَخْلَة",
@@ -840,7 +1061,8 @@
           "checked": false,
           "note": "medial; date palm",
           "source": "https://en.wiktionary.org/wiki/نخلة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-96032636a8"
         },
         {
           "word": "بِطِّيخ",
@@ -849,9 +1071,14 @@
           "checked": false,
           "note": "final; also vowelled بَطِّيخ",
           "source": "https://en.wiktionary.org/wiki/بطيخ#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-b3ea3d7f07"
         }
       ],
+      "audio": {
+        "name": "ar-51b0dd3abe",
+        "sound": "ar-314d20965b"
+      },
       "faces": [
         "ar:letter:kha#recognise",
         "ar:letter:kha#recall"
@@ -881,7 +1108,8 @@
           "checked": false,
           "note": "initial; one fish",
           "source": "https://en.wiktionary.org/wiki/سمكة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-6878ca445c"
         },
         {
           "word": "مِسْبَحَة",
@@ -890,9 +1118,14 @@
           "checked": false,
           "note": "medial; prayer beads",
           "source": "https://en.wiktionary.org/wiki/مسبحة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-778eb46dd5"
         }
       ],
+      "audio": {
+        "name": "ar-36df6a758d",
+        "sound": "ar-7fe1ea7b0a"
+      },
       "faces": [
         "ar:letter:sin#recognise",
         "ar:letter:sin#recall"
@@ -922,7 +1155,8 @@
           "checked": false,
           "note": "initial; also shows final س, joined from م",
           "source": "https://en.wiktionary.org/wiki/شمس#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-cf920f893d"
         },
         {
           "word": "فَرَاشَة",
@@ -931,9 +1165,14 @@
           "checked": false,
           "note": "after ا, so initial shape mid-word",
           "source": "https://en.wiktionary.org/wiki/فراشة#Arabic",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ar-7eaa06a70d"
         }
       ],
+      "audio": {
+        "name": "ar-8abc5a2e3a",
+        "sound": "ar-9a490665a1"
+      },
       "faces": [
         "ar:letter:shin#recognise",
         "ar:letter:shin#recall"
@@ -963,7 +1202,8 @@
           "checked": false,
           "note": "initial; also vowelled صَنْدُوق",
           "source": "https://en.wiktionary.org/wiki/صندوق#Arabic",
-          "fit": 0.75
+          "fit": 0.75,
+          "audio": "ar-5f29b46850"
         },
         {
           "word": "عُصْفُور",
@@ -972,7 +1212,8 @@
           "checked": false,
           "note": "medial; sparrow, any small bird",
           "source": "https://en.wiktionary.org/wiki/عصفور#Arabic",
-          "fit": 0.5
+          "fit": 0.5,
+          "audio": "ar-d171342bf7"
         },
         {
           "word": "قَمِيص",
@@ -981,9 +1222,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/قميص#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-2d538ca4b2"
         }
       ],
+      "audio": {
+        "name": "ar-beb1f0d3ca",
+        "sound": "ar-3aac02d5cb"
+      },
       "faces": [
         "ar:letter:sad#recognise",
         "ar:letter:sad#recall"
@@ -1013,7 +1259,8 @@
           "checked": false,
           "note": "initial; several vowellings exist (ضِفْدِع ضُفْدَع …)",
           "source": "https://en.wiktionary.org/wiki/ضفدع#Arabic",
-          "fit": 0.33
+          "fit": 0.33,
+          "audio": "ar-098733341b"
         },
         {
           "word": "بَيْض",
@@ -1022,9 +1269,14 @@
           "checked": false,
           "note": "final; collective 'eggs'",
           "source": "https://en.wiktionary.org/wiki/بيض#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-52b1589c46"
         }
       ],
+      "audio": {
+        "name": "ar-644356b6a7",
+        "sound": "ar-5665934198"
+      },
       "faces": [
         "ar:letter:dad#recognise",
         "ar:letter:dad#recall"
@@ -1054,7 +1306,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/فأر#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-912f0db4cf"
         },
         {
           "word": "سَفِينَة",
@@ -1063,7 +1316,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/سفينة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-671545ebc9"
         },
         {
           "word": "أَنْف",
@@ -1072,9 +1326,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/أنف#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-4b599a8a54"
         }
       ],
+      "audio": {
+        "name": "ar-cc5f7ba380",
+        "sound": "ar-974f76d02d"
+      },
       "faces": [
         "ar:letter:fa#recognise",
         "ar:letter:fa#recall"
@@ -1104,7 +1363,8 @@
           "checked": false,
           "note": "initial; also a coin (piastre)",
           "source": "https://en.wiktionary.org/wiki/قرش#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-c6466016d2"
         },
         {
           "word": "بَقَرَة",
@@ -1113,9 +1373,14 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/بقرة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-81463f4a17"
         }
       ],
+      "audio": {
+        "name": "ar-31d2954591",
+        "sound": "ar-b8ad739dba"
+      },
       "faces": [
         "ar:letter:qaf#recognise",
         "ar:letter:qaf#recall"
@@ -1145,7 +1410,8 @@
           "checked": false,
           "note": "initial",
           "source": "https://en.wiktionary.org/wiki/طبل#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-a8936b18df"
         },
         {
           "word": "قِطَّة",
@@ -1154,7 +1420,8 @@
           "checked": false,
           "note": "medial; female cat, the common word for a cat",
           "source": "https://en.wiktionary.org/wiki/قطة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-8ef74ab7ab"
         },
         {
           "word": "خَيْط",
@@ -1163,9 +1430,14 @@
           "checked": false,
           "note": "final",
           "source": "https://en.wiktionary.org/wiki/خيط#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-45fc849fcb"
         }
       ],
+      "audio": {
+        "name": "ar-46c5140ef2",
+        "sound": "ar-539b0d0da8"
+      },
       "faces": [
         "ar:letter:tta#recognise",
         "ar:letter:tta#recall"
@@ -1195,7 +1467,8 @@
           "checked": false,
           "note": "initial; envelope (also container)",
           "source": "https://en.wiktionary.org/wiki/ظرف#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-310b4e96ac"
         },
         {
           "word": "نَظَّارَة",
@@ -1204,9 +1477,14 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/نظارة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-487ee72233"
         }
       ],
+      "audio": {
+        "name": "ar-d4127a019f",
+        "sound": "ar-e8bbe8e808"
+      },
       "faces": [
         "ar:letter:zza#recognise",
         "ar:letter:zza#recall"
@@ -1236,7 +1514,8 @@
           "checked": false,
           "note": "initial; also the letter's own name",
           "source": "https://en.wiktionary.org/wiki/عين#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-51e3758284"
         },
         {
           "word": "شَمْعَة",
@@ -1245,7 +1524,8 @@
           "checked": false,
           "note": "medial",
           "source": "https://en.wiktionary.org/wiki/شمعة#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-93d3281e99"
         },
         {
           "word": "إِصْبَع",
@@ -1254,9 +1534,14 @@
           "checked": false,
           "note": "final; also vowelled إِصْبِع, أُصْبُع",
           "source": "https://en.wiktionary.org/wiki/إصبع#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-8eb1396325"
         }
       ],
+      "audio": {
+        "name": "ar-675b46a5bc",
+        "sound": "ar-40fa11ec92"
+      },
       "faces": [
         "ar:letter:ayn#recognise",
         "ar:letter:ayn#recall"
@@ -1286,7 +1571,8 @@
           "checked": false,
           "note": "initial; crow, raven",
           "source": "https://en.wiktionary.org/wiki/غراب#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-ced28f1cc4"
         },
         {
           "word": "بَبَّغَاء",
@@ -1295,7 +1581,8 @@
           "checked": false,
           "note": "medial, joined from ب; also vowelled بَبْغَاء",
           "source": "https://en.wiktionary.org/wiki/ببغاء#Arabic",
-          "fit": 0.67
+          "fit": 0.67,
+          "audio": "ar-844fa5e3ba"
         },
         {
           "word": "دِمَاغ",
@@ -1304,13 +1591,155 @@
           "checked": false,
           "note": "word-final but after ا, so isolated shape",
           "source": "https://en.wiktionary.org/wiki/دماغ#Arabic",
-          "fit": 1.0
+          "fit": 1.0,
+          "audio": "ar-edaadc2e78"
         }
       ],
+      "audio": {
+        "name": "ar-ca76e9e564",
+        "sound": "ar-9d91cae0a6"
+      },
       "faces": [
         "ar:letter:ghayn#recognise",
         "ar:letter:ghayn#recall"
       ]
     }
-  ]
+  ],
+  "clips": {
+    "ar-020df8497d": "حِصَان",
+    "ar-098733341b": "ضِفْدَع",
+    "ar-0abc0e97c8": "رُزّ",
+    "ar-110b12ce5d": "كِتَاب",
+    "ar-15c265f301": "واو",
+    "ar-160ae02679": "دال",
+    "ar-183358065e": "تُفَّاح",
+    "ar-191edc4446": "رَ",
+    "ar-1b8031bb34": "كَ",
+    "ar-1c1e43d61d": "باء",
+    "ar-1c5e418751": "أَسَد",
+    "ar-22f9e7f67a": "ميم",
+    "ar-2847d548d7": "اِنْتَهَيْنَا",
+    "ar-2ba3cfbd12": "وَجْه",
+    "ar-2d32866339": "نَجْمَة",
+    "ar-2d4d7a7700": "ثَ",
+    "ar-2d538ca4b2": "قَمِيص",
+    "ar-310b4e96ac": "ظَرْف",
+    "ar-314d20965b": "خَ",
+    "ar-316d2929dc": "حُوت",
+    "ar-31d2954591": "قاف",
+    "ar-357b8e078d": "ثَعْلَب",
+    "ar-36df6a758d": "سين",
+    "ar-377f54ce9e": "مَ",
+    "ar-3aac02d5cb": "صَ",
+    "ar-3b09344f4e": "نون",
+    "ar-3e41d82f33": "نَافِذَة",
+    "ar-40c8cf0fb4": "نَ",
+    "ar-40fa11ec92": "عَ",
+    "ar-4269697bb9": "راء",
+    "ar-43b3f06d05": "جَدِيد",
+    "ar-4480e81cdd": "زاي",
+    "ar-45fc849fcb": "خَيْط",
+    "ar-46c5140ef2": "طاء",
+    "ar-47dd2dfa2e": "اُكْتُبْ",
+    "ar-487ee72233": "نَظَّارَة",
+    "ar-49bd71c964": "ثاء",
+    "ar-4b0502bdc7": "كَلِمَات",
+    "ar-4b599a8a54": "أَنْف",
+    "ar-50dfd99a39": "خُبْز",
+    "ar-51b0dd3abe": "خاء",
+    "ar-51e3758284": "عَيْن",
+    "ar-52b1589c46": "بَيْض",
+    "ar-539b0d0da8": "طَ",
+    "ar-55e116762a": "ثَلْج",
+    "ar-55e28037e2": "ذِئْب",
+    "ar-5665934198": "ضَ",
+    "ar-5f29b46850": "صُنْدُوق",
+    "ar-5f387e8e0b": "حَ",
+    "ar-610a6afa4f": "دُبّ",
+    "ar-6233226749": "بَاب",
+    "ar-644356b6a7": "ضاد",
+    "ar-6670f319d7": "تَ",
+    "ar-671545ebc9": "سَفِينَة",
+    "ar-675b46a5bc": "عين",
+    "ar-6878ca445c": "سَمَكَة",
+    "ar-71a7e1f1e9": "جَبَل",
+    "ar-7299c27f25": "ألف",
+    "ar-735877b310": "دِيك",
+    "ar-73f92afa36": "هاء",
+    "ar-7460e9ef26": "نَار",
+    "ar-76e8fade9c": "مِلْح",
+    "ar-778eb46dd5": "مِسْبَحَة",
+    "ar-795bcb2248": "كَلْب",
+    "ar-7eaa06a70d": "فَرَاشَة",
+    "ar-7fe1ea7b0a": "سَ",
+    "ar-7ff1508cbd": "يَ",
+    "ar-81463f4a17": "بَقَرَة",
+    "ar-83abb36d47": "اِقْلِبْ",
+    "ar-844fa5e3ba": "بَبَّغَاء",
+    "ar-8465e9c8a4": "لَيْمُون",
+    "ar-86cf52a19a": "الاِسْم",
+    "ar-8abc5a2e3a": "شين",
+    "ar-8ba9a9633b": "ما صَوْتُه؟",
+    "ar-8c4491a137": "مَرَّةً أُخْرَى",
+    "ar-8c9051214c": "بِنْت",
+    "ar-8e2d9782ea": "مُثَلَّث",
+    "ar-8e56466242": "بَطَّة",
+    "ar-8eb1396325": "إِصْبَع",
+    "ar-8ef74ab7ab": "قِطَّة",
+    "ar-8f46e24ef0": "ذال",
+    "ar-912f0db4cf": "فَأْر",
+    "ar-9197aa1b21": "خَرُوف",
+    "ar-93d3281e99": "شَمْعَة",
+    "ar-96032636a8": "نَخْلَة",
+    "ar-974f76d02d": "فَ",
+    "ar-9759387956": "جَ",
+    "ar-98b09ba933": "حاء",
+    "ar-9a490665a1": "شَ",
+    "ar-9d91cae0a6": "غَ",
+    "ar-a3d77da278": "دَ",
+    "ar-a752b0452e": "جَمَل",
+    "ar-a8936b18df": "طَبْل",
+    "ar-ac49c463a3": "قَهْوَة",
+    "ar-ada701484a": "لام",
+    "ar-b3ea3d7f07": "بِطِّيخ",
+    "ar-b4766f858f": "بَيْت",
+    "ar-b5add438d0": "مَوْز",
+    "ar-b6ba51b9f8": "لَحْم",
+    "ar-b703e64779": "هِلَال",
+    "ar-b8ad739dba": "قَ",
+    "ar-beb1f0d3ca": "صاد",
+    "ar-c38c46a59a": "جيم",
+    "ar-c4e931ac03": "لَ",
+    "ar-c6466016d2": "قِرْش",
+    "ar-c652a391af": "أَرْنَب",
+    "ar-c765af0c62": "صَعْب",
+    "ar-c7ef914941": "نَمْلَة",
+    "ar-ca76e9e564": "غين",
+    "ar-cc3d7f4f2a": "كُرْسِيّ",
+    "ar-cc5f7ba380": "فاء",
+    "ar-ced28f1cc4": "غُرَاب",
+    "ar-cf920f893d": "شَمْس",
+    "ar-d171342bf7": "عُصْفُور",
+    "ar-d1a4397fd5": "يَد",
+    "ar-d1a7032bfe": "زَرَافَة",
+    "ar-d339e2317b": "قَلَم",
+    "ar-d4127a019f": "ظاء",
+    "ar-d431deab71": "بَ",
+    "ar-d607638132": "جَيِّد",
+    "ar-d6271f5f07": "ياء",
+    "ar-dcd4460fc6": "وَرْدَة",
+    "ar-de5b967fe2": "سِكِّين",
+    "ar-e019f1bbc6": "زَ",
+    "ar-e89244cd63": "تاء",
+    "ar-e8bbe8e808": "ظَ",
+    "ar-ed448ad12a": "سَهْل",
+    "ar-edaadc2e78": "دِمَاغ",
+    "ar-f08e596e77": "ذَ",
+    "ar-f27e4b76e3": "هَ",
+    "ar-f2f2633911": "آ",
+    "ar-f312fcc4c2": "كاف",
+    "ar-f4cac43d7d": "فِيل",
+    "ar-f847ca2b36": "وَ",
+    "ar-f921446b7e": "قَمَر"
+  }
 }
