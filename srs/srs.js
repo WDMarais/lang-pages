@@ -44,6 +44,7 @@
   let current = null; // {face, item, kind, look, card, shownAt, revealedAt}
   let timer = null;
   let uses = {}; // UI word → times shown so far (from the log)
+  let photos = {}; // anchor audio key → file in atoms/<lang>/photos/ (local only; else the emoji)
   let speakUi = true; // say UI words when used (per-viewer setting)
   try {
     speakUi = localStorage.getItem('lp-srs-speak-ui') !== 'off';
@@ -64,8 +65,10 @@
     return playing.play().then(() => true, () => false);
   }
 
+  // A UI word is spoken as you use it, so its sound becomes the action, until its icon
+  // starts to fade (FADE[0] uses); after that only the glossary plays it.
   function sayUi(key) {
-    if (speakUi && deck.profile.ui[key]) {
+    if (speakUi && deck.profile.ui[key] && (uses[key] || 0) < FADE[0]) {
       play(deck.profile.ui[key].audio);
     }
   }
@@ -154,10 +157,25 @@
     return out;
   }
 
+  // An anchor's pictures, shown only after the card is turned, so several can sit side by
+  // side without giving the answer away: our own drawing (atoms/<lang>/art/, committed) and
+  // the local photo, if any; the emoji only when there is neither.
+  function anchorPics(a) {
+    const pics = [];
+    if (a.art) {
+      pics.push(el('img', { class: 'pic art', alt: '', src: `../atoms/${lang}/${a.art}` }));
+    }
+    // photos/index.json: {key: [file, …]}, lead first (an older index has one file per key).
+    [].concat(photos[a.audio] || []).forEach((f) => {
+      pics.push(el('img', { class: 'pic photo', alt: '', src: `../atoms/${lang}/photos/${f}` }));
+    });
+    return pics.length ? pics : [el('span', { class: 'pic', 'aria-hidden': 'true' }, a.pic)];
+  }
+
   function anchorsList(item) {
     return el('ul', { class: 'srs-anchors' }, item.anchors.map((a) =>
       el('li', { title: a.note || null, class: a.audio ? 'plays' : null, 'data-audio': a.audio || null },
-        el('span', { class: 'pic', 'aria-hidden': 'true' }, a.pic),
+        el('span', { class: 'pics' }, ...anchorPics(a)),
         el('span', { lang, dir: deck.profile.dir }, marked(a.word, item)),
         el('span', { class: 'tr' }, a.translit))));
   }
@@ -177,20 +195,28 @@
     return blocks;
   }
 
-  // The write card's prompt: the letter's sound, played on show. Without a sound clip (the
-  // Russian signs), or if it won't play, the romanisation and IPA stand in.
-  function cueBlock(item) {
-    const text = el('div', { class: 'srs-cue' }, item.translit, el('span', { class: 'ipa' }, `/${item.ipa}/`));
-    const key = item.audio && item.audio.sound;
-    if (!key) {
-      return text;
+  // The write card's prompt varies per showing (look.cue, logged with the review): the
+  // sound clip alone, the IPA alone, or both. So the IPA is learnt along the way, and the
+  // log can tell whether an IPA-only prompt is harder. Without a sound clip (the Russian
+  // signs) the cue is always the IPA; if the clip won't play, the IPA is shown and the look
+  // records cue_fallback.
+  function cueMode(item) {
+    return item.audio && item.audio.sound ? pick(['audio', 'ipa', 'both']) : 'ipa';
+  }
+
+  function cueBlock(item, look) {
+    const ipa = el('div', { class: 'srs-cue' }, el('span', { class: 'ipa' }, `/${item.ipa}/`));
+    if (look.cue === 'ipa') {
+      return ipa;
     }
+    const key = item.audio.sound;
     const big = el('button', { type: 'button', class: 'srs-cue-play', 'aria-label': 'play the sound' }, '🔊');
-    const box = el('div', null, big);
+    const box = el('div', null, big, look.cue === 'both' ? ipa : null);
     big.addEventListener('click', () => play(key));
     play(key).then((ok) => {
-      if (!ok) {
-        box.append(text);
+      if (!ok && look.cue === 'audio') {
+        look.cue_fallback = true;
+        box.append(ipa);
       }
     });
     return box;
@@ -286,6 +312,9 @@
     const item = deck.items.find((it) => it.faces.includes(plan.next));
     const kind = plan.next.split('#')[1];
     const look = newLook();
+    if (kind === 'recall') {
+      look.cue = cueMode(item);
+    }
     const isNew = !state[plan.next];
     current = null; // no reveal or rating while the font loads
     await loadFont(look, item);
@@ -294,7 +323,7 @@
     applyLook(look);
     $('card').replaceChildren(
       el('div', { class: 'srs-kind' }, uiWord(kind === 'recognise' ? 'sound' : 'write'), isNew ? uiWord('new', 'new') : null),
-      ...(kind === 'recognise' ? glyphBlock(item) : [cueBlock(item)]));
+      ...(kind === 'recognise' ? glyphBlock(item) : [cueBlock(item, look)]));
     $('actions').replaceChildren(el('button', { class: 'show', type: 'button', id: 'showBtn' }, uiWord('show')));
     $('showBtn').addEventListener('click', reveal);
   }
@@ -451,6 +480,14 @@
     }
     [lang, deck] = found.find(([d]) => d === want) || found[0];
     document.documentElement.lang = lang;
+    try {
+      // Personal photos for the anchors (scripts/fetch-anchor-photos.py): local only, never
+      // deployed, so on the box this 404s and the emoji stay.
+      const res = await fetch(`../atoms/${lang}/photos/index.json`);
+      photos = res.ok ? await res.json() : {};
+    } catch {
+      photos = {};
+    }
     document.title = `Review · ${deck.profile.endonym}`;
     $('decks').replaceChildren(...found.map(([d, dk]) =>
       el('a', { href: `?deck=${d}`, 'aria-current': d === lang ? 'page' : null, lang: d }, dk.profile.endonym)));

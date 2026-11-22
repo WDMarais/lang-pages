@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the draft Kangxi pages: draft/kangxi/index.html + draft/kangxi/radical.html.
 
-Both are the same small page; draft/kangxi/radical.js renders the index, or — from the
+Both are the same small page; shared/gallery.js renders the index, or — from the
 number in the URL — one radical, from gallery.json + the public deck. radical.html is the
 template nginx serves for every /draft/kangxi/<n>/ (scripts/dev-server.py locally). They
 live under /draft/, which nginx serves behind the owner-only login.
@@ -33,7 +33,7 @@ PAGE = """<!DOCTYPE html>
 <script src="/shared/base.js"></script>
 <script src="/shared/vendor/hanzi-writer.min.js"></script>
 <script src="/shared/cards3.js"></script>
-<script src="/draft/kangxi/radical.js"></script>
+<script src="/shared/gallery.js"></script>
 </body>
 </html>
 """

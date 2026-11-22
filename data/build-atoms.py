@@ -28,6 +28,12 @@ plus optional "lower", "forms" {isolated, initial, medial, final}, "matches",
 "note", "say_sound". Anchor: {"word", "translit", "pic", "checked", optional "note",
 "source"}.
 
+Art: an anchor may have our own SVG picture (docs/atoms-art.md), at
+data/atoms/<lang>/art/<slug>.svg, where the slug is the anchor's transliteration in ASCII. The
+build checks it (well-formed, viewBox, no script, image or external reference, under 12 KB),
+copies it to atoms/<lang>/art/ and stamps `art` on the anchor. An art file that no anchor
+uses is an error, and stale copies are removed.
+
 Audio: the build stamps a content key (phonetics.sentence_key: <lang>-<digest of the text
 spoken>) on each letter's name and sound (`audio: {name, sound}`), on each anchor and on
 each UI word, and lists every key's text in the deck's `clips`. gen-audio's atoms bank
@@ -39,8 +45,11 @@ clip, as for the Russian signs.
     python3 data/build-atoms.py --check  # gate only, write nothing
 """
 import json
+import re
+import shutil
 import sys
 import unicodedata
+import xml.etree.ElementTree as ET
 
 from paths import DATA, ROOT, write_json
 from phonetics import sentence_key
@@ -89,6 +98,39 @@ def sound_text(L, lang):
     return None
 
 
+ART_MAX = 12 * 1024
+SVG_NS = "{http://www.w3.org/2000/svg}"
+
+
+def art_slug(translit):
+    s = unicodedata.normalize("NFKD", translit.lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def check_svg(path):
+    """Problems with an authored anchor picture, as a list of strings (empty = fine)."""
+    if path.stat().st_size > ART_MAX:
+        return [f"{path.stat().st_size // 1024} KB, over {ART_MAX // 1024} KB"]
+    try:
+        root = ET.parse(path).getroot()
+    except ET.ParseError as e:
+        return [f"not well-formed ({e})"]
+    out = []
+    if root.tag != SVG_NS + "svg":
+        out.append("root is not <svg>")
+    if not root.get("viewBox"):
+        out.append("no viewBox")
+    for el in root.iter():
+        tag = el.tag.replace(SVG_NS, "")
+        if tag in ("script", "image", "foreignObject", "use", "style"):
+            out.append(f"<{tag}> not allowed")
+        for k, v in el.attrib.items():
+            if k.endswith("href") or k.startswith("on") or "url(" in v and "url(#" not in v:
+                out.append(f"<{tag}> {k}={v[:30]!r} not allowed")
+    return out
+
+
 def letters_of(word, lang):
     w = bare(word)
     return [c for c in (w.lower() if lang == "ru" else w) if c.isalpha()]
@@ -113,6 +155,9 @@ def build_lang(lang, errors):
 
     items, seen_ids, seen_glyphs, introduced = [], set(), set(), set()
     clips = {}
+    art_src = ATOMS / lang / "art"
+    art_files = {f.stem: f for f in art_src.glob("*.svg")} if art_src.exists() else {}
+    art_used = set()
 
     def clip(text):
         if not text:
@@ -151,7 +196,16 @@ def build_lang(lang, errors):
                     errors.append(f"{where}: anchor {a.get('word')} doesn't contain the letter")
                 others = [c for c in set(ls) if c not in counts_as]
                 fit = (sum(c in introduced for c in others) / len(others)) if others else 1.0
-                anchors.append({**a, "fit": round(fit, 2), "audio": clip(a.get("word"))})
+                art = None
+                slug = art_slug(a.get("translit", ""))
+                if slug in art_files:
+                    probs = check_svg(art_files[slug])
+                    errors.extend(f"{lang} art/{slug}.svg: {p}" for p in probs)
+                    if not probs:
+                        art = f"art/{slug}.svg"
+                        art_used.add(slug)
+                anchors.append({**a, "fit": round(fit, 2), "audio": clip(a.get("word")),
+                                **({"art": art} if art else {})})
             if not anchors:
                 errors.append(f"{where}: no anchors")
             introduced |= counts_as
@@ -167,6 +221,10 @@ def build_lang(lang, errors):
                 "audio": {"name": clip(L.get("name")), "sound": clip(sound_text(L, lang))},
                 "faces": [f"{lang}:letter:{lid}#{f}" for f in FACES],
             })
+
+    for stray in sorted(set(art_files) - art_used):
+        if not any(e.startswith(f"{lang} art/{stray}.svg") for e in errors):
+            errors.append(f"{lang} art/{stray}.svg: no anchor has the slug {stray!r}")
 
     return {
         "set": f"{lang}-letters",
@@ -191,6 +249,23 @@ def check_disjoint(lang, deck, errors):
                 errors.append(f"{lang} {it['glyph']}: anchor {a['word']} is a scored item elsewhere")
 
 
+def sync_art(lang, deck):
+    """Copy each used picture to atoms/<lang>/art/ and remove copies no anchor uses."""
+    dest = ROOT / "atoms" / lang / "art"
+    used = {a["art"] for it in deck["items"] for a in it["anchors"] if a.get("art")}
+    if used:
+        dest.mkdir(parents=True, exist_ok=True)
+    for rel in used:
+        src = ATOMS / lang / rel
+        out = ROOT / "atoms" / lang / rel
+        if not out.exists() or out.read_bytes() != src.read_bytes():
+            shutil.copyfile(src, out)
+    if dest.exists():
+        for f in dest.glob("*.svg"):
+            if f"art/{f.name}" not in used:
+                f.unlink()
+
+
 def main(argv):
     check_only = "--check" in argv
     errors, decks = [], {}
@@ -209,13 +284,15 @@ def main(argv):
     for lang, deck in decks.items():
         n_anch = sum(len(it["anchors"]) for it in deck["items"])
         unchecked = sum(not a["checked"] for it in deck["items"] for a in it["anchors"])
+        n_art = sum(bool(a.get("art")) for it in deck["items"] for a in it["anchors"])
         fits = [a["fit"] for it in deck["items"] for a in it["anchors"]]
         mean_fit = sum(fits) / len(fits) if fits else 0
         if not check_only:
             (ROOT / "atoms" / lang).mkdir(parents=True, exist_ok=True)
             write_json(ROOT / "atoms" / lang / "deck.json", deck)
+            sync_art(lang, deck)
         print(f"{'atoms/' + lang + '/deck.json':24} {len(deck['items']):3} letters, "
-              f"{n_anch} anchors ({unchecked} unchecked), mean anchor fit {mean_fit:.2f}")
+              f"{n_anch} anchors ({unchecked} unchecked, {n_art} drawn), mean anchor fit {mean_fit:.2f}")
     print("atoms: 0 error(s)")
     return 0
 

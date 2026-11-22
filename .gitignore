@@ -38,3 +38,9 @@ tools/preview/assets/*
 # source, credit and license; the bytes ship by scripts/deploy.sh's rsync — not git,
 # so swapped or re-cropped images don't pile up in history.
 /shared/referents/
+
+# anchor photos for the personal /srs/ tab: not licence-checked, so local only (not git, not
+# deploy.sh). scripts/fetch-anchor-photos.py fetches them and writes the picker page.
+/atoms/*/photos/
+/draft/atoms/
+/atoms/.openverse-requests.json

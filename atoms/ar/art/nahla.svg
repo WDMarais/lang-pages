@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- نخلة: a date palm with hanging date clusters, in a tiled frame -->
+  <rect width="200" height="200" rx="16" fill="#eadbc8"/>
+  <rect x="8" y="8" width="184" height="184" rx="10" fill="none" stroke="#2a9d8f" stroke-width="6"/>
+  <rect x="8" y="8" width="184" height="184" rx="10" fill="none" stroke="#c9a227" stroke-width="2" stroke-dasharray="4 6"/>
+  <path d="M30 186 Q100 168 170 186 Z" fill="#d9a560"/>
+  <path d="M92 184 Q88 124 96 64 L106 64 Q102 124 110 184 Z" fill="#8b5a2b" stroke="#5a3616" stroke-width="2"/>
+  <g fill="none" stroke="#5a3616" stroke-width="2">
+    <path d="M92 172 l8 -6 l9 6"/><path d="M91 156 l9 -6 l9 6"/><path d="M91 140 l9 -6 l8 6"/><path d="M92 124 l8 -6 l8 6"/><path d="M93 108 l8 -6 l7 6"/><path d="M94 92 l7 -6 l7 6"/><path d="M95 76 l6 -5 l6 5"/>
+  </g>
+  <g fill="#3f7a2e" stroke="#24501c" stroke-width="1.5">
+    <path d="M100 62 Q60 30 22 50 Q62 44 100 66 Z"/>
+    <path d="M100 62 Q140 30 178 50 Q138 44 100 66 Z"/>
+    <path d="M100 62 Q66 52 34 86 Q70 64 100 68 Z"/>
+    <path d="M100 62 Q134 52 166 86 Q130 64 100 68 Z"/>
+    <path d="M100 62 Q84 28 98 14 Q96 38 104 62 Z"/>
+    <path d="M100 62 Q120 24 146 24 Q120 38 102 64 Z"/>
+    <path d="M100 62 Q80 24 54 24 Q80 38 98 64 Z"/>
+  </g>
+  <g stroke="#3f7a2e" stroke-width="1.5"><path d="M92 68 L84 82"/><path d="M110 68 L118 82"/></g>
+  <g fill="#c2410c">
+    <circle cx="82" cy="84" r="4"/><circle cx="88" cy="88" r="4"/><circle cx="80" cy="92" r="4"/><circle cx="86" cy="96" r="4"/><circle cx="82" cy="100" r="3.5"/>
+    <circle cx="118" cy="84" r="4"/><circle cx="112" cy="88" r="4"/><circle cx="120" cy="92" r="4"/><circle cx="114" cy="96" r="4"/><circle cx="118" cy="100" r="3.5"/>
+  </g>
+  <g transform="translate(36 160)"><rect x="-8" y="-8" width="16" height="16" fill="#1f4e8c"/><rect x="-8" y="-8" width="16" height="16" fill="#1f4e8c" transform="rotate(45)"/><circle r="4" fill="#c9a227"/></g>
+  <g transform="translate(164 160)"><rect x="-8" y="-8" width="16" height="16" fill="#1f4e8c"/><rect x="-8" y="-8" width="16" height="16" fill="#1f4e8c" transform="rotate(45)"/><circle r="4" fill="#c9a227"/></g>
+</svg>
