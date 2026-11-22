@@ -1,0 +1,68 @@
+/* /srs/ review page. House tokens from shared/base.css. */
+body { min-height: 100vh; }
+
+.srs-bar {
+  display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; align-items: center;
+  padding: 0.8rem 1rem; background: var(--white); border-bottom: 1px solid var(--border);
+}
+.srs-decks { display: flex; gap: 0.4rem; }
+.srs-decks a {
+  font-size: var(--fs-label); padding: 0.25rem 0.7rem; border: 1px solid var(--border);
+  border-radius: 999px; color: var(--navy); text-decoration: none;
+}
+.srs-decks a[aria-current="page"] { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.srs-stats { font-size: var(--fs-small); color: var(--muted); flex: 1; min-width: 12rem; }
+.srs-stats b { color: var(--ink); font-weight: 600; }
+.srs-tools { display: flex; gap: 0.4rem; }
+.btn-ctrl {
+  font: inherit; font-size: var(--fs-label); padding: 0.3rem 0.8rem; cursor: pointer;
+  background: var(--cream); border: 1px solid var(--border); border-radius: 6px; color: var(--navy);
+}
+.srs-warn {
+  margin: 0; padding: 0.6rem 1rem; background: #FCEFD8; color: var(--ink); font-size: var(--fs-small);
+}
+
+.srs-main { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+.srs-card {
+  background: var(--white); border: 1px solid var(--border); border-radius: 12px;
+  padding: 2rem 1.5rem; text-align: center; min-height: 18rem;
+}
+.srs-kind { font-size: var(--fs-label); letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
+.srs-glyph { font-size: clamp(5rem, 22vw, 8rem); line-height: 1.15; color: var(--ink); }
+.srs-glyph .lower { color: var(--navy2); margin-left: 0.3em; }
+.srs-cue { font-size: 2.4rem; color: var(--navy); margin: 1.5rem 0 0.4rem; }
+.srs-cue .ipa { font-size: 1.4rem; color: var(--muted); margin-left: 0.4em; }
+.srs-forms { display: flex; justify-content: center; gap: 1.2rem; font-size: 2.6rem; margin-top: 0.4rem; }
+.srs-forms span { display: flex; flex-direction: column; align-items: center; }
+.srs-forms small { font-size: var(--fs-label); color: var(--muted); }
+
+.srs-back { margin-top: 1.2rem; padding-top: 1.2rem; border-top: 1px solid var(--border); }
+.srs-name { font-size: 1.6rem; }
+.srs-name .tr { color: var(--red); margin-left: 0.5em; }
+.srs-name .ipa { color: var(--muted); margin-left: 0.5em; }
+.srs-note { font-size: var(--fs-small); color: var(--muted); margin-top: 0.4rem; }
+.srs-anchors { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin-top: 1.2rem; list-style: none; }
+.srs-anchors li {
+  display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.9rem;
+  background: var(--cream); border-radius: 10px; font-size: 1.5rem;
+}
+.srs-anchors .pic { font-size: 2rem; }
+.srs-anchors .tr { font-size: var(--fs-small); color: var(--muted); }
+.srs-anchors mark { background: none; color: var(--red); font-weight: 600; }
+
+.srs-actions { display: flex; justify-content: center; gap: 0.6rem; margin-top: 1.2rem; flex-wrap: wrap; }
+.srs-actions button {
+  font: inherit; font-size: 1.05rem; padding: 0.6rem 1.1rem; min-width: 6rem; cursor: pointer;
+  border-radius: 8px; border: 1px solid var(--border); background: var(--white); color: var(--ink);
+}
+.srs-actions button small { display: block; font-size: var(--fs-label); color: var(--muted); }
+.srs-actions .show { background: var(--navy); color: var(--white); border-color: var(--navy); min-width: 12rem; }
+.srs-actions .again { border-color: var(--red); }
+.srs-actions .good { border-color: var(--green); }
+.srs-keys { text-align: center; font-size: var(--fs-label); color: var(--muted); margin-top: 1rem; }
+.srs-done { font-size: 1.4rem; color: var(--navy); }
+.srs-done p + p { font-size: var(--fs-small); color: var(--muted); margin-top: 0.6rem; }
+
+@media (max-width: 520px) {
+  .srs-actions button { min-width: 0; flex: 1; padding: 0.6rem 0.4rem; }
+}

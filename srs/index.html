@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Review</title>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="srs.css">
+</head>
+<body>
+
+<header class="srs-bar">
+  <nav class="srs-decks" id="decks" aria-label="Deck"></nav>
+  <div class="srs-stats" id="stats"></div>
+  <div class="srs-tools">
+    <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
+    <label class="btn-ctrl" for="importFile">Import log</label>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+  </div>
+</header>
+<p class="srs-warn" id="warn" hidden></p>
+
+<main class="srs-main">
+  <article class="srs-card" id="card" aria-live="polite"></article>
+  <div class="srs-actions" id="actions"></div>
+  <p class="srs-keys">Space: show · 1 Again · 2 Hard · 3 Good · 4 Easy</p>
+</main>
+
+<script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
+<script src="../shared/events.js"></script>
+<script src="../shared/srs-core.js"></script>
+<script src="srs.js"></script>
+</body>
+</html>

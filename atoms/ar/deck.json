@@ -1,0 +1,1316 @@
+{
+  "set": "ar-letters",
+  "profile": {
+    "code": "ar",
+    "endonym": "العربية",
+    "script": "Arab",
+    "dir": "rtl",
+    "voice": "ar-SA-ZariyahNeural",
+    "stress": null,
+    "romanisation": "DIN 31635-ish (ʾ ʿ ḥ ḫ ṣ ḍ ṭ ẓ ġ)",
+    "units": "letters, with isolated/initial/medial/final forms as faces"
+  },
+  "groups": [
+    {
+      "id": "tooth",
+      "note": "Alif, the simplest stroke and the long ā, then the tooth family: ب ت ث (and ن ي at the start or middle of a word) share one tooth-shaped body and differ only by dots, one below, two above, three above, one above, two below. Learning them together makes the dots the thing to read."
+    },
+    {
+      "id": "non-connectors",
+      "note": "د ذ ر ز و (with ا, already met) never join to the following letter. Taught together as one rule: after any of these the word breaks and the next letter starts fresh. Two pairs differ only by a dot (د ذ, ر ز). Anchors show each one isolated-shaped (word-initial or after a break) and final-shaped (joined from the right)."
+    },
+    {
+      "id": "frequent-singles",
+      "note": "Four frequent letters with distinctive shapes and familiar sounds: ل (and with ا the article ال), م, ك, ه. Bringing them early lets later anchors be read almost whole."
+    },
+    {
+      "id": "hooks",
+      "note": "ج ح خ share one hooked body; the dot (below, none, above) is the difference. ح and خ are new sounds."
+    },
+    {
+      "id": "teeth-and-loops",
+      "note": "س ش are three teeth (ش with three dots); ص ض are a flat loop with a small tooth (ض with one dot). The loop pair are emphatic: said with the tongue pulled back."
+    },
+    {
+      "id": "fa-qaf",
+      "note": "ف ق share a loop on a stem: ف has one dot, ق two (and a deeper tail when final). ق is a new sound."
+    },
+    {
+      "id": "ta-za",
+      "note": "ط ظ: an upright stroke on a loop; ظ adds a dot. Both emphatic."
+    },
+    {
+      "id": "ayn-ghayn",
+      "note": "ع غ share one body and change shape most by position; ع is the hardest sound for English speakers, so it comes last."
+    }
+  ],
+  "items": [
+    {
+      "id": "ar:letter:alif",
+      "kind": "letter",
+      "order": 1,
+      "group": "tooth",
+      "glyph": "ا",
+      "name": "ألف",
+      "ipa": "aː (ʔ when carrying hamza)",
+      "translit": "ā",
+      "forms": {
+        "isolated": "ا",
+        "initial": null,
+        "medial": null,
+        "final": "‍ا"
+      },
+      "matches": [
+        "أ",
+        "إ",
+        "آ"
+      ],
+      "note": "Non-connector: joins only to the letter before it (on its right), never to the one after, so it has no initial or medial form and the word breaks after it. Also carries hamza (أ إ) and madda (آ).",
+      "anchors": [
+        {
+          "word": "أَرْنَب",
+          "translit": "ʾarnab",
+          "pic": "🐇",
+          "checked": false,
+          "note": "initial, as أ (hamza on alif)",
+          "source": "https://en.wiktionary.org/wiki/أرنب#Arabic",
+          "fit": 0.0
+        },
+        {
+          "word": "بَاب",
+          "translit": "bāb",
+          "pic": "🚪",
+          "checked": false,
+          "note": "medial ā, joined from ب",
+          "source": "https://en.wiktionary.org/wiki/باب#Arabic",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ar:letter:alif#recognise",
+        "ar:letter:alif#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ba",
+      "kind": "letter",
+      "order": 2,
+      "group": "tooth",
+      "glyph": "ب",
+      "name": "باء",
+      "ipa": "b",
+      "translit": "b",
+      "forms": {
+        "isolated": "ب",
+        "initial": "ب‍",
+        "medial": "‍ب‍",
+        "final": "‍ب"
+      },
+      "note": "One dot below.",
+      "anchors": [
+        {
+          "word": "بَطَّة",
+          "translit": "baṭṭa",
+          "pic": "🦆",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/بطة#Arabic",
+          "fit": 0.0
+        },
+        {
+          "word": "جَبَل",
+          "translit": "ǧabal",
+          "pic": "⛰️",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/جبل#Arabic",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ar:letter:ba#recognise",
+        "ar:letter:ba#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ta",
+      "kind": "letter",
+      "order": 3,
+      "group": "tooth",
+      "glyph": "ت",
+      "name": "تاء",
+      "ipa": "t",
+      "translit": "t",
+      "forms": {
+        "isolated": "ت",
+        "initial": "ت‍",
+        "medial": "‍ت‍",
+        "final": "‍ت"
+      },
+      "note": "Two dots above.",
+      "anchors": [
+        {
+          "word": "تُفَّاح",
+          "translit": "tuffāḥ",
+          "pic": "🍎",
+          "checked": false,
+          "note": "initial; collective 'apples'",
+          "source": "https://en.wiktionary.org/wiki/تفاح#Arabic",
+          "fit": 0.33
+        },
+        {
+          "word": "كِتَاب",
+          "translit": "kitāb",
+          "pic": "📖",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/كتاب#Arabic",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ar:letter:ta#recognise",
+        "ar:letter:ta#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:tha",
+      "kind": "letter",
+      "order": 4,
+      "group": "tooth",
+      "glyph": "ث",
+      "name": "ثاء",
+      "ipa": "θ",
+      "translit": "ṯ",
+      "forms": {
+        "isolated": "ث",
+        "initial": "ث‍",
+        "medial": "‍ث‍",
+        "final": "‍ث"
+      },
+      "note": "Three dots above; th as in thin.",
+      "anchors": [
+        {
+          "word": "ثَعْلَب",
+          "translit": "ṯaʿlab",
+          "pic": "🦊",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/ثعلب#Arabic",
+          "fit": 0.33
+        },
+        {
+          "word": "مُثَلَّث",
+          "translit": "muṯallaṯ",
+          "pic": "🔺",
+          "checked": false,
+          "note": "medial and final; 🔺 is a red triangle",
+          "source": "https://en.wiktionary.org/wiki/مثلث#Arabic",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ar:letter:tha#recognise",
+        "ar:letter:tha#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:nun",
+      "kind": "letter",
+      "order": 5,
+      "group": "tooth",
+      "glyph": "ن",
+      "name": "نون",
+      "ipa": "n",
+      "translit": "n",
+      "forms": {
+        "isolated": "ن",
+        "initial": "ن‍",
+        "medial": "‍ن‍",
+        "final": "‍ن"
+      },
+      "note": "One dot above. Initial and medial it is a tooth; final and isolated it is a deep bowl.",
+      "anchors": [
+        {
+          "word": "نَار",
+          "translit": "nār",
+          "pic": "🔥",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/نار#Arabic",
+          "fit": 0.5
+        },
+        {
+          "word": "بِنْت",
+          "translit": "bint",
+          "pic": "👧",
+          "checked": false,
+          "note": "medial: here ن is a tooth like ب, with one dot above",
+          "source": "https://en.wiktionary.org/wiki/بنت#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "سِكِّين",
+          "translit": "sikkīn",
+          "pic": "🔪",
+          "checked": false,
+          "note": "final, joined from ي: the deep bowl form",
+          "source": "https://en.wiktionary.org/wiki/سكين#Arabic",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ar:letter:nun#recognise",
+        "ar:letter:nun#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ya",
+      "kind": "letter",
+      "order": 6,
+      "group": "tooth",
+      "glyph": "ي",
+      "name": "ياء",
+      "ipa": "j / iː",
+      "translit": "y / ī",
+      "forms": {
+        "isolated": "ي",
+        "initial": "ي‍",
+        "medial": "‍ي‍",
+        "final": "‍ي"
+      },
+      "matches": [
+        "ى"
+      ],
+      "note": "Two dots below. Initial and medial it is a tooth; final and isolated it has a tail. Consonant y or long ī.",
+      "anchors": [
+        {
+          "word": "يَد",
+          "translit": "yad",
+          "pic": "✋",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/يد#Arabic",
+          "fit": 0.0
+        },
+        {
+          "word": "بَيْت",
+          "translit": "bayt",
+          "pic": "🏠",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/بيت#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "كُرْسِيّ",
+          "translit": "kursiyy",
+          "pic": "🪑",
+          "checked": false,
+          "note": "final, shows the full tail; often said kursī",
+          "source": "https://en.wiktionary.org/wiki/كرسي#Arabic",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ar:letter:ya#recognise",
+        "ar:letter:ya#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:dal",
+      "kind": "letter",
+      "order": 7,
+      "group": "non-connectors",
+      "glyph": "د",
+      "name": "دال",
+      "ipa": "d",
+      "translit": "d",
+      "forms": {
+        "isolated": "د",
+        "initial": null,
+        "medial": null,
+        "final": "‍د"
+      },
+      "note": "Non-connector: joins only to the letter before it (on its right), never to the one after, so it has no initial or medial form and the word breaks after it.",
+      "anchors": [
+        {
+          "word": "دُبّ",
+          "translit": "dubb",
+          "pic": "🐻",
+          "checked": false,
+          "note": "initial (isolated shape)",
+          "source": "https://en.wiktionary.org/wiki/دب#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "أَسَد",
+          "translit": "ʾasad",
+          "pic": "🦁",
+          "checked": false,
+          "note": "final, joined from س",
+          "source": "https://en.wiktionary.org/wiki/أسد#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:dal#recognise",
+        "ar:letter:dal#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:dhal",
+      "kind": "letter",
+      "order": 8,
+      "group": "non-connectors",
+      "glyph": "ذ",
+      "name": "ذال",
+      "ipa": "ð",
+      "translit": "ḏ",
+      "forms": {
+        "isolated": "ذ",
+        "initial": null,
+        "medial": null,
+        "final": "‍ذ"
+      },
+      "note": "Non-connector: joins only to the letter before it (on its right), never to the one after, so it has no initial or medial form and the word breaks after it. د with a dot; th as in this.",
+      "anchors": [
+        {
+          "word": "ذِئْب",
+          "translit": "ḏiʾb",
+          "pic": "🐺",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/ذئب#Arabic",
+          "fit": 0.5
+        },
+        {
+          "word": "نَافِذَة",
+          "translit": "nāfiḏa",
+          "pic": "🪟",
+          "checked": false,
+          "note": "joined from ف (final shape)",
+          "source": "https://en.wiktionary.org/wiki/نافذة#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:dhal#recognise",
+        "ar:letter:dhal#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ra",
+      "kind": "letter",
+      "order": 9,
+      "group": "non-connectors",
+      "glyph": "ر",
+      "name": "راء",
+      "ipa": "r",
+      "translit": "r",
+      "forms": {
+        "isolated": "ر",
+        "initial": null,
+        "medial": null,
+        "final": "‍ر"
+      },
+      "note": "Non-connector: joins only to the letter before it (on its right), never to the one after, so it has no initial or medial form and the word breaks after it. Dips below the line, unlike د.",
+      "anchors": [
+        {
+          "word": "رُزّ",
+          "translit": "ruzz",
+          "pic": "🍚",
+          "checked": false,
+          "note": "initial; MSA also أَرُزّ",
+          "source": "https://en.wiktionary.org/wiki/رز#Arabic",
+          "fit": 0.0
+        },
+        {
+          "word": "قَمَر",
+          "translit": "qamar",
+          "pic": "🌕",
+          "checked": false,
+          "note": "final, joined from م",
+          "source": "https://en.wiktionary.org/wiki/قمر#Arabic",
+          "fit": 0.0
+        }
+      ],
+      "faces": [
+        "ar:letter:ra#recognise",
+        "ar:letter:ra#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:zay",
+      "kind": "letter",
+      "order": 10,
+      "group": "non-connectors",
+      "glyph": "ز",
+      "name": "زاي",
+      "ipa": "z",
+      "translit": "z",
+      "forms": {
+        "isolated": "ز",
+        "initial": null,
+        "medial": null,
+        "final": "‍ز"
+      },
+      "note": "Non-connector: joins only to the letter before it (on its right), never to the one after, so it has no initial or medial form and the word breaks after it. ر with a dot.",
+      "anchors": [
+        {
+          "word": "زَرَافَة",
+          "translit": "zarāfa",
+          "pic": "🦒",
+          "checked": false,
+          "note": "initial; also vowelled زُرَافَة",
+          "source": "https://en.wiktionary.org/wiki/زرافة#Arabic",
+          "fit": 0.5
+        },
+        {
+          "word": "خُبْز",
+          "translit": "ḫubz",
+          "pic": "🍞",
+          "checked": false,
+          "note": "final, joined from ب",
+          "source": "https://en.wiktionary.org/wiki/خبز#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:zay#recognise",
+        "ar:letter:zay#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:waw",
+      "kind": "letter",
+      "order": 11,
+      "group": "non-connectors",
+      "glyph": "و",
+      "name": "واو",
+      "ipa": "w / uː",
+      "translit": "w / ū",
+      "forms": {
+        "isolated": "و",
+        "initial": null,
+        "medial": null,
+        "final": "‍و"
+      },
+      "note": "Non-connector: joins only to the letter before it (on its right), never to the one after, so it has no initial or medial form and the word breaks after it. Consonant w or long ū.",
+      "anchors": [
+        {
+          "word": "وَرْدَة",
+          "translit": "warda",
+          "pic": "🌹",
+          "checked": false,
+          "note": "initial: w",
+          "source": "https://en.wiktionary.org/wiki/وردة#Arabic",
+          "fit": 0.67
+        },
+        {
+          "word": "حُوت",
+          "translit": "ḥūt",
+          "pic": "🐋",
+          "checked": false,
+          "note": "medial ū, joined from ح; also 'fish' in classical use",
+          "source": "https://en.wiktionary.org/wiki/حوت#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:waw#recognise",
+        "ar:letter:waw#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:lam",
+      "kind": "letter",
+      "order": 12,
+      "group": "frequent-singles",
+      "glyph": "ل",
+      "name": "لام",
+      "ipa": "l",
+      "translit": "l",
+      "forms": {
+        "isolated": "ل",
+        "initial": "ل‍",
+        "medial": "‍ل‍",
+        "final": "‍ل"
+      },
+      "note": "Tall stroke with a bowl at the end. ل + ا is written as the ligature لا.",
+      "anchors": [
+        {
+          "word": "لَيْمُون",
+          "translit": "laymūn",
+          "pic": "🍋",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/ليمون#Arabic",
+          "fit": 0.75
+        },
+        {
+          "word": "فِيل",
+          "translit": "fīl",
+          "pic": "🐘",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/فيل#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:lam#recognise",
+        "ar:letter:lam#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:mim",
+      "kind": "letter",
+      "order": 13,
+      "group": "frequent-singles",
+      "glyph": "م",
+      "name": "ميم",
+      "ipa": "m",
+      "translit": "m",
+      "forms": {
+        "isolated": "م",
+        "initial": "م‍",
+        "medial": "‍م‍",
+        "final": "‍م"
+      },
+      "note": "A small round loop; the final form has a tail down.",
+      "anchors": [
+        {
+          "word": "مَوْز",
+          "translit": "mawz",
+          "pic": "🍌",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/موز#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "نَمْلَة",
+          "translit": "namla",
+          "pic": "🐜",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/نملة#Arabic",
+          "fit": 0.67
+        },
+        {
+          "word": "قَلَم",
+          "translit": "qalam",
+          "pic": "✏️",
+          "checked": false,
+          "note": "final; pen or pencil, the emoji is a pencil",
+          "source": "https://en.wiktionary.org/wiki/قلم#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:mim#recognise",
+        "ar:letter:mim#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:kaf",
+      "kind": "letter",
+      "order": 14,
+      "group": "frequent-singles",
+      "glyph": "ك",
+      "name": "كاف",
+      "ipa": "k",
+      "translit": "k",
+      "forms": {
+        "isolated": "ك",
+        "initial": "ك‍",
+        "medial": "‍ك‍",
+        "final": "‍ك"
+      },
+      "note": "Initial and medial ك lose the small hamza-like mark and look like a slanted stroke.",
+      "anchors": [
+        {
+          "word": "كَلْب",
+          "translit": "kalb",
+          "pic": "🐕",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/كلب#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "دِيك",
+          "translit": "dīk",
+          "pic": "🐓",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/ديك#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:kaf#recognise",
+        "ar:letter:kaf#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ha",
+      "kind": "letter",
+      "order": 15,
+      "group": "frequent-singles",
+      "glyph": "ه",
+      "name": "هاء",
+      "ipa": "h",
+      "translit": "h",
+      "forms": {
+        "isolated": "ه",
+        "initial": "ه‍",
+        "medial": "‍ه‍",
+        "final": "‍ه"
+      },
+      "matches": [
+        "ة"
+      ],
+      "note": "Changes shape the most: initial ھ, medial a figure-eight, final a small loop. ة (tāʾ marbūṭa, a feminine ending) is this shape with two dots, so it counts as ه here; it is said -a (or -at before a following noun).",
+      "anchors": [
+        {
+          "word": "هِلَال",
+          "translit": "hilāl",
+          "pic": "🌙",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/هلال#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "قَهْوَة",
+          "translit": "qahwa",
+          "pic": "☕",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/قهوة#Arabic",
+          "fit": 0.5
+        },
+        {
+          "word": "وَجْه",
+          "translit": "waǧh",
+          "pic": "🙂",
+          "checked": false,
+          "note": "final, joined from ج; face (🙂 is a smiley, only close)",
+          "source": "https://en.wiktionary.org/wiki/وجه#Arabic",
+          "fit": 0.5
+        }
+      ],
+      "faces": [
+        "ar:letter:ha#recognise",
+        "ar:letter:ha#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:jim",
+      "kind": "letter",
+      "order": 16,
+      "group": "hooks",
+      "glyph": "ج",
+      "name": "جيم",
+      "ipa": "d͡ʒ",
+      "translit": "ǧ",
+      "forms": {
+        "isolated": "ج",
+        "initial": "ج‍",
+        "medial": "‍ج‍",
+        "final": "‍ج"
+      },
+      "note": "Dot below. j as in jam (Egypt says g).",
+      "anchors": [
+        {
+          "word": "جَمَل",
+          "translit": "ǧamal",
+          "pic": "🐪",
+          "checked": false,
+          "note": "initial; the male camel",
+          "source": "https://en.wiktionary.org/wiki/جمل#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "نَجْمَة",
+          "translit": "naǧma",
+          "pic": "⭐",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/نجمة#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "ثَلْج",
+          "translit": "ṯalǧ",
+          "pic": "❄️",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/ثلج#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:jim#recognise",
+        "ar:letter:jim#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:hha",
+      "kind": "letter",
+      "order": 17,
+      "group": "hooks",
+      "glyph": "ح",
+      "name": "حاء",
+      "ipa": "ħ",
+      "translit": "ḥ",
+      "forms": {
+        "isolated": "ح",
+        "initial": "ح‍",
+        "medial": "‍ح‍",
+        "final": "‍ح"
+      },
+      "note": "No dot. A breathy h from the throat, like breathing on glasses.",
+      "anchors": [
+        {
+          "word": "حِصَان",
+          "translit": "ḥiṣān",
+          "pic": "🐎",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/حصان#Arabic",
+          "fit": 0.67
+        },
+        {
+          "word": "لَحْم",
+          "translit": "laḥm",
+          "pic": "🥩",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/لحم#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "مِلْح",
+          "translit": "milḥ",
+          "pic": "🧂",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/ملح#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:hha#recognise",
+        "ar:letter:hha#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:kha",
+      "kind": "letter",
+      "order": 18,
+      "group": "hooks",
+      "glyph": "خ",
+      "name": "خاء",
+      "ipa": "x",
+      "translit": "ḫ",
+      "forms": {
+        "isolated": "خ",
+        "initial": "خ‍",
+        "medial": "‍خ‍",
+        "final": "‍خ"
+      },
+      "note": "Dot above. kh as in Scottish loch.",
+      "anchors": [
+        {
+          "word": "خَرُوف",
+          "translit": "ḫarūf",
+          "pic": "🐑",
+          "checked": false,
+          "note": "initial; lamb, sheep",
+          "source": "https://en.wiktionary.org/wiki/خروف#Arabic",
+          "fit": 0.67
+        },
+        {
+          "word": "نَخْلَة",
+          "translit": "naḫla",
+          "pic": "🌴",
+          "checked": false,
+          "note": "medial; date palm",
+          "source": "https://en.wiktionary.org/wiki/نخلة#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "بِطِّيخ",
+          "translit": "biṭṭīḫ",
+          "pic": "🍉",
+          "checked": false,
+          "note": "final; also vowelled بَطِّيخ",
+          "source": "https://en.wiktionary.org/wiki/بطيخ#Arabic",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ar:letter:kha#recognise",
+        "ar:letter:kha#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:sin",
+      "kind": "letter",
+      "order": 19,
+      "group": "teeth-and-loops",
+      "glyph": "س",
+      "name": "سين",
+      "ipa": "s",
+      "translit": "s",
+      "forms": {
+        "isolated": "س",
+        "initial": "س‍",
+        "medial": "‍س‍",
+        "final": "‍س"
+      },
+      "note": "Three teeth, no dots.",
+      "anchors": [
+        {
+          "word": "سَمَكَة",
+          "translit": "samaka",
+          "pic": "🐟",
+          "checked": false,
+          "note": "initial; one fish",
+          "source": "https://en.wiktionary.org/wiki/سمكة#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "مِسْبَحَة",
+          "translit": "misbaḥa",
+          "pic": "📿",
+          "checked": false,
+          "note": "medial; prayer beads",
+          "source": "https://en.wiktionary.org/wiki/مسبحة#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:sin#recognise",
+        "ar:letter:sin#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:shin",
+      "kind": "letter",
+      "order": 20,
+      "group": "teeth-and-loops",
+      "glyph": "ش",
+      "name": "شين",
+      "ipa": "ʃ",
+      "translit": "š",
+      "forms": {
+        "isolated": "ش",
+        "initial": "ش‍",
+        "medial": "‍ش‍",
+        "final": "‍ش"
+      },
+      "note": "س with three dots; sh.",
+      "anchors": [
+        {
+          "word": "شَمْس",
+          "translit": "šams",
+          "pic": "☀️",
+          "checked": false,
+          "note": "initial; also shows final س, joined from م",
+          "source": "https://en.wiktionary.org/wiki/شمس#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "فَرَاشَة",
+          "translit": "farāša",
+          "pic": "🦋",
+          "checked": false,
+          "note": "after ا, so initial shape mid-word",
+          "source": "https://en.wiktionary.org/wiki/فراشة#Arabic",
+          "fit": 0.75
+        }
+      ],
+      "faces": [
+        "ar:letter:shin#recognise",
+        "ar:letter:shin#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:sad",
+      "kind": "letter",
+      "order": 21,
+      "group": "teeth-and-loops",
+      "glyph": "ص",
+      "name": "صاد",
+      "ipa": "sˤ",
+      "translit": "ṣ",
+      "forms": {
+        "isolated": "ص",
+        "initial": "ص‍",
+        "medial": "‍ص‍",
+        "final": "‍ص"
+      },
+      "note": "Emphatic s.",
+      "anchors": [
+        {
+          "word": "صُنْدُوق",
+          "translit": "ṣundūq",
+          "pic": "📦",
+          "checked": false,
+          "note": "initial; also vowelled صَنْدُوق",
+          "source": "https://en.wiktionary.org/wiki/صندوق#Arabic",
+          "fit": 0.75
+        },
+        {
+          "word": "عُصْفُور",
+          "translit": "ʿuṣfūr",
+          "pic": "🐦",
+          "checked": false,
+          "note": "medial; sparrow, any small bird",
+          "source": "https://en.wiktionary.org/wiki/عصفور#Arabic",
+          "fit": 0.5
+        },
+        {
+          "word": "قَمِيص",
+          "translit": "qamīṣ",
+          "pic": "👕",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/قميص#Arabic",
+          "fit": 0.67
+        }
+      ],
+      "faces": [
+        "ar:letter:sad#recognise",
+        "ar:letter:sad#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:dad",
+      "kind": "letter",
+      "order": 22,
+      "group": "teeth-and-loops",
+      "glyph": "ض",
+      "name": "ضاد",
+      "ipa": "dˤ",
+      "translit": "ḍ",
+      "forms": {
+        "isolated": "ض",
+        "initial": "ض‍",
+        "medial": "‍ض‍",
+        "final": "‍ض"
+      },
+      "note": "ص with a dot; emphatic d. Arabic is called 'the language of ḍād'.",
+      "anchors": [
+        {
+          "word": "ضِفْدَع",
+          "translit": "ḍifdaʿ",
+          "pic": "🐸",
+          "checked": false,
+          "note": "initial; several vowellings exist (ضِفْدِع ضُفْدَع …)",
+          "source": "https://en.wiktionary.org/wiki/ضفدع#Arabic",
+          "fit": 0.33
+        },
+        {
+          "word": "بَيْض",
+          "translit": "bayḍ",
+          "pic": "🥚",
+          "checked": false,
+          "note": "final; collective 'eggs'",
+          "source": "https://en.wiktionary.org/wiki/بيض#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:dad#recognise",
+        "ar:letter:dad#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:fa",
+      "kind": "letter",
+      "order": 23,
+      "group": "fa-qaf",
+      "glyph": "ف",
+      "name": "فاء",
+      "ipa": "f",
+      "translit": "f",
+      "forms": {
+        "isolated": "ف",
+        "initial": "ف‍",
+        "medial": "‍ف‍",
+        "final": "‍ف"
+      },
+      "note": "One dot above.",
+      "anchors": [
+        {
+          "word": "فَأْر",
+          "translit": "faʾr",
+          "pic": "🐭",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/فأر#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "سَفِينَة",
+          "translit": "safīna",
+          "pic": "🚢",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/سفينة#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "أَنْف",
+          "translit": "ʾanf",
+          "pic": "👃",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/أنف#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:fa#recognise",
+        "ar:letter:fa#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:qaf",
+      "kind": "letter",
+      "order": 24,
+      "group": "fa-qaf",
+      "glyph": "ق",
+      "name": "قاف",
+      "ipa": "q",
+      "translit": "q",
+      "forms": {
+        "isolated": "ق",
+        "initial": "ق‍",
+        "medial": "‍ق‍",
+        "final": "‍ق"
+      },
+      "note": "Two dots above. A k from deep in the throat.",
+      "anchors": [
+        {
+          "word": "قِرْش",
+          "translit": "qirš",
+          "pic": "🦈",
+          "checked": false,
+          "note": "initial; also a coin (piastre)",
+          "source": "https://en.wiktionary.org/wiki/قرش#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "بَقَرَة",
+          "translit": "baqara",
+          "pic": "🐄",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/بقرة#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:qaf#recognise",
+        "ar:letter:qaf#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:tta",
+      "kind": "letter",
+      "order": 25,
+      "group": "ta-za",
+      "glyph": "ط",
+      "name": "طاء",
+      "ipa": "tˤ",
+      "translit": "ṭ",
+      "forms": {
+        "isolated": "ط",
+        "initial": "ط‍",
+        "medial": "‍ط‍",
+        "final": "‍ط"
+      },
+      "note": "Emphatic t. Same shape in every position.",
+      "anchors": [
+        {
+          "word": "طَبْل",
+          "translit": "ṭabl",
+          "pic": "🥁",
+          "checked": false,
+          "note": "initial",
+          "source": "https://en.wiktionary.org/wiki/طبل#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "قِطَّة",
+          "translit": "qiṭṭa",
+          "pic": "🐈",
+          "checked": false,
+          "note": "medial; female cat, the common word for a cat",
+          "source": "https://en.wiktionary.org/wiki/قطة#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "خَيْط",
+          "translit": "ḫayṭ",
+          "pic": "🧵",
+          "checked": false,
+          "note": "final",
+          "source": "https://en.wiktionary.org/wiki/خيط#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:tta#recognise",
+        "ar:letter:tta#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:zza",
+      "kind": "letter",
+      "order": 26,
+      "group": "ta-za",
+      "glyph": "ظ",
+      "name": "ظاء",
+      "ipa": "ðˤ",
+      "translit": "ẓ",
+      "forms": {
+        "isolated": "ظ",
+        "initial": "ظ‍",
+        "medial": "‍ظ‍",
+        "final": "‍ظ"
+      },
+      "note": "ط with a dot; emphatic th (this).",
+      "anchors": [
+        {
+          "word": "ظَرْف",
+          "translit": "ẓarf",
+          "pic": "✉️",
+          "checked": false,
+          "note": "initial; envelope (also container)",
+          "source": "https://en.wiktionary.org/wiki/ظرف#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "نَظَّارَة",
+          "translit": "naẓẓāra",
+          "pic": "👓",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/نظارة#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:zza#recognise",
+        "ar:letter:zza#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ayn",
+      "kind": "letter",
+      "order": 27,
+      "group": "ayn-ghayn",
+      "glyph": "ع",
+      "name": "عين",
+      "ipa": "ʕ",
+      "translit": "ʿ",
+      "forms": {
+        "isolated": "ع",
+        "initial": "ع‍",
+        "medial": "‍ع‍",
+        "final": "‍ع"
+      },
+      "note": "A voiced squeeze in the throat. Initial ع is an open hook; medial a closed triangle.",
+      "anchors": [
+        {
+          "word": "عَيْن",
+          "translit": "ʿayn",
+          "pic": "👁️",
+          "checked": false,
+          "note": "initial; also the letter's own name",
+          "source": "https://en.wiktionary.org/wiki/عين#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "شَمْعَة",
+          "translit": "šamʿa",
+          "pic": "🕯️",
+          "checked": false,
+          "note": "medial",
+          "source": "https://en.wiktionary.org/wiki/شمعة#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "إِصْبَع",
+          "translit": "ʾiṣbaʿ",
+          "pic": "👆",
+          "checked": false,
+          "note": "final; also vowelled إِصْبِع, أُصْبُع",
+          "source": "https://en.wiktionary.org/wiki/إصبع#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:ayn#recognise",
+        "ar:letter:ayn#recall"
+      ]
+    },
+    {
+      "id": "ar:letter:ghayn",
+      "kind": "letter",
+      "order": 28,
+      "group": "ayn-ghayn",
+      "glyph": "غ",
+      "name": "غين",
+      "ipa": "ɣ",
+      "translit": "ġ",
+      "forms": {
+        "isolated": "غ",
+        "initial": "غ‍",
+        "medial": "‍غ‍",
+        "final": "‍غ"
+      },
+      "note": "ع with a dot; a gargled French r.",
+      "anchors": [
+        {
+          "word": "غُرَاب",
+          "translit": "ġurāb",
+          "pic": "🐦‍⬛",
+          "checked": false,
+          "note": "initial; crow, raven",
+          "source": "https://en.wiktionary.org/wiki/غراب#Arabic",
+          "fit": 1.0
+        },
+        {
+          "word": "بَبَّغَاء",
+          "translit": "babbaġāʾ",
+          "pic": "🦜",
+          "checked": false,
+          "note": "medial, joined from ب; also vowelled بَبْغَاء",
+          "source": "https://en.wiktionary.org/wiki/ببغاء#Arabic",
+          "fit": 0.67
+        },
+        {
+          "word": "دِمَاغ",
+          "translit": "dimāġ",
+          "pic": "🧠",
+          "checked": false,
+          "note": "word-final but after ا, so isolated shape",
+          "source": "https://en.wiktionary.org/wiki/دماغ#Arabic",
+          "fit": 1.0
+        }
+      ],
+      "faces": [
+        "ar:letter:ghayn#recognise",
+        "ar:letter:ghayn#recall"
+      ]
+    }
+  ]
+}

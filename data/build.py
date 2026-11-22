@@ -34,6 +34,7 @@ STEPS = [
     ("graph", "build-graph.py", []),
     ("pages", "build-pages.py", []),
     ("phonetics", "build-phonetics.py", []),
+    ("atoms", "build-atoms.py", []),
     ("audio", "gen-audio.py", ["--prune"]),
     ("check", "check-source.py", []),
 ]
