@@ -6,5 +6,107 @@
   "voice": "ru-RU-SvetlanaNeural",
   "stress": "acute",
   "romanisation": "BGN/PCGN, simplified (ё=yo, й=y, х=kh, ъ=″, ь=′)",
-  "units": "letters"
+  "units": "letters",
+  "ui": {
+    "sound": {
+      "word": "какой звук?",
+      "translit": "kakoy zvuk?",
+      "gloss": "what sound? (what does this letter sound like)",
+      "icon": "🔊"
+    },
+    "write": {
+      "word": "напиши",
+      "translit": "napishi",
+      "gloss": "write it (imperative)",
+      "icon": "✍"
+    },
+    "name": {
+      "word": "название",
+      "translit": "nazvaniye",
+      "gloss": "name (of a letter or thing)",
+      "icon": "🏷"
+    },
+    "new": {
+      "word": "новая",
+      "translit": "novaya",
+      "gloss": "new (feminine, agreeing with буква 'letter')",
+      "icon": "✨"
+    },
+    "show": {
+      "word": "перевернуть",
+      "translit": "perevernut′",
+      "gloss": "turn over (infinitive, as on a button)",
+      "icon": "↻"
+    },
+    "again": {
+      "word": "снова",
+      "translit": "snova",
+      "gloss": "again",
+      "icon": "✗"
+    },
+    "hard": {
+      "word": "трудно",
+      "translit": "trudno",
+      "gloss": "hard, difficult",
+      "icon": "✓…"
+    },
+    "good": {
+      "word": "хорошо",
+      "translit": "khorosho",
+      "gloss": "good, well",
+      "icon": "✓"
+    },
+    "easy": {
+      "word": "легко",
+      "translit": "legko",
+      "gloss": "easy",
+      "icon": "⚡"
+    },
+    "done": {
+      "word": "готово",
+      "translit": "gotovo",
+      "gloss": "done, ready",
+      "icon": "✓"
+    },
+    "words": {
+      "word": "слова",
+      "translit": "slova",
+      "gloss": "words",
+      "icon": "💬"
+    }
+  },
+  "fonts": [
+    {
+      "family": "PT Serif"
+    },
+    {
+      "family": "PT Sans"
+    },
+    {
+      "family": "Lora"
+    },
+    {
+      "family": "Lora",
+      "italic": true
+    },
+    {
+      "family": "Oswald"
+    },
+    {
+      "family": "Rubik"
+    },
+    {
+      "family": "Comfortaa"
+    },
+    {
+      "family": "Caveat"
+    },
+    {
+      "family": "Marck Script"
+    },
+    {
+      "family": "Bad Script"
+    }
+  ],
+  "digits": "1234"
 }

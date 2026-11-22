@@ -23,12 +23,25 @@ body { min-height: 100vh; }
 }
 
 .srs-main { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+/* The card's look is set per showing by srs.js (--look-* and data-align/data-label). */
 .srs-card {
-  background: var(--white); border: 1px solid var(--border); border-radius: 12px;
+  --look-hue: 40; --look-radius: 12px; --look-tilt: 0deg;
+  --look-font: inherit; --look-style: normal;
+  display: flex; flex-direction: column;
+  background: hsl(var(--look-hue) 45% 96%); border: 1px solid hsl(var(--look-hue) 30% 80%);
+  border-radius: var(--look-radius); transform: rotate(var(--look-tilt));
   padding: 2rem 1.5rem; text-align: center; min-height: 18rem;
 }
-.srs-kind { font-size: var(--fs-label); letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
-.srs-glyph { font-size: clamp(5rem, 22vw, 8rem); line-height: 1.15; color: var(--ink); }
+.srs-card[data-align="start"] .srs-glyph, .srs-card[data-align="start"] .srs-forms { text-align: start; justify-content: flex-start; }
+.srs-card[data-align="end"] .srs-glyph, .srs-card[data-align="end"] .srs-forms { text-align: end; justify-content: flex-end; }
+.srs-card[data-label="bottom"] .srs-kind { order: 1; }
+.srs-card[data-label="bottom"] .srs-back { order: 2; }
+.srs-kind { font-size: 1.3rem; color: hsl(var(--look-hue) 25% 30%); display: flex; justify-content: center; gap: 0.8rem; }
+.srs-kind .new { padding: 0 0.6em; border-radius: 999px; background: hsl(var(--look-hue) 50% 88%); }
+.srs-glyph, .srs-forms {
+  font-family: var(--look-font), sans-serif; font-style: var(--look-style);
+}
+.srs-glyph { font-size: clamp(5rem, 22vw, 8rem); line-height: 1.15; color: hsl(var(--look-hue) 30% 15%); }
 .srs-glyph .lower { color: var(--navy2); margin-left: 0.3em; }
 .srs-cue { font-size: 2.4rem; color: var(--navy); margin: 1.5rem 0 0.4rem; }
 .srs-cue .ipa { font-size: 1.4rem; color: var(--muted); margin-left: 0.4em; }
@@ -56,6 +69,7 @@ body { min-height: 100vh; }
   border-radius: 8px; border: 1px solid var(--border); background: var(--white); color: var(--ink);
 }
 .srs-actions button small { display: block; font-size: var(--fs-label); color: var(--muted); }
+.srs-actions button .key { display: block; font-size: var(--fs-label); color: var(--muted); }
 .srs-actions .show { background: var(--navy); color: var(--white); border-color: var(--navy); min-width: 12rem; }
 .srs-actions .again { border-color: var(--red); }
 .srs-actions .good { border-color: var(--green); }
@@ -66,3 +80,37 @@ body { min-height: 100vh; }
 @media (max-width: 520px) {
   .srs-actions button { min-width: 0; flex: 1; padding: 0.6rem 0.4rem; }
 }
+
+/* UI words: the target-language word, with an icon that fades as the word gets used. */
+.ui-word { display: inline-flex; align-items: center; gap: 0.35em; }
+.ui-word.label { font-size: var(--fs-small); color: var(--muted); margin-inline-end: 0.6em; }
+.srs-words { margin-top: 1rem; }
+.srs-actions .ui-word { display: flex; justify-content: center; }
+
+/* The glossary drawer: UI words with romanisation; the English gloss is one click away. */
+.gloss-btn { font-size: 1.2rem; padding: 0.1rem 0.6rem; }
+.srs-glossary {
+  position: fixed; inset: 0 auto 0 0; width: min(22rem, 90vw); overflow-y: auto; z-index: 10;
+  background: var(--white); border-right: 1px solid var(--border); padding: 0.8rem 1rem;
+  box-shadow: 4px 0 18px rgb(0 0 0 / 0.08);
+}
+.srs-glossary[hidden] { display: none; }
+.srs-glossary #glossClose { float: right; }
+.srs-glossary ul { list-style: none; clear: both; padding-top: 0.5rem; }
+.srs-glossary li {
+  display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: 0.2rem 0.6rem;
+  padding: 0.55rem 0; border-bottom: 1px solid var(--border);
+}
+.srs-glossary .word { font-size: 1.4rem; }
+.srs-glossary .tr { grid-column: 2; font-size: var(--fs-small); color: var(--muted); }
+.srs-glossary .reveal { grid-row: 1 / span 2; grid-column: 3; font: inherit; cursor: pointer;
+  border: 1px solid var(--border); background: var(--cream); border-radius: 999px; width: 2rem; height: 2rem; }
+.srs-glossary .gloss { grid-column: 2 / span 2; font-size: var(--fs-small); color: var(--navy); }
+
+/* Audio */
+.speak { font: inherit; font-size: 1rem; cursor: pointer; background: none; border: 0; padding: 0 0.2em; }
+.srs-cue-play {
+  font-size: 3rem; margin: 1.5rem 0 0.4rem; cursor: pointer; width: 6rem; height: 6rem;
+  border-radius: 50%; border: 1px solid hsl(var(--look-hue) 30% 75%); background: hsl(var(--look-hue) 50% 90%);
+}
+.srs-anchors li.plays, .srs-card .ui-word[data-audio] { cursor: pointer; }

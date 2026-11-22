@@ -15,6 +15,8 @@ fit is allowed.
 
 Gate (errors stop the build, exit 1):
 - the profile exists, and ids and glyphs are unique;
+- the profile has every interface word (UI_WORDS) with word, translit, gloss and icon, the
+  four rating digits, and at least one font;
 - every anchor contains its letter (after stripping stress marks and Arabic
   diacritics; a letter's `matches` lists extra spellings that count, e.g. أ إ آ for
   ا), and has `pic` and `checked`;
@@ -23,7 +25,15 @@ Gate (errors stop the build, exit 1):
 
 Authored letter, minimal: {"id", "glyph", "name", "ipa", "translit", "anchors": [...]}
 plus optional "lower", "forms" {isolated, initial, medial, final}, "matches",
-"note". Anchor: {"word", "translit", "pic", "checked", optional "note", "source"}.
+"note", "say_sound". Anchor: {"word", "translit", "pic", "checked", optional "note",
+"source"}.
+
+Audio: the build stamps a content key (phonetics.sentence_key: <lang>-<digest of the text
+spoken>) on each letter's name and sound (`audio: {name, sound}`), on each anchor and on
+each UI word, and lists every key's text in the deck's `clips`. gen-audio's atoms bank
+voices `clips` into audio/<lang>/<key>.mp3 with the profile's voice. A letter's sound
+is voiced as a short syllable (sound_text); `say_sound` overrides it, and null means no
+clip, as for the Russian signs.
 
     python3 data/build-atoms.py          # build every language under data/atoms/
     python3 data/build-atoms.py --check  # gate only, write nothing
@@ -33,10 +43,14 @@ import sys
 import unicodedata
 
 from paths import DATA, ROOT, write_json
+from phonetics import sentence_key
 
 ATOMS = DATA / "atoms"
 LANGS = DATA / "langs"
 FACES = ("recognise", "recall")  # glyph → sound/name; sound → glyph
+# The words the review page's chrome uses (profile "ui"): shown with an icon, glossed in the
+# glossary tab, never scored.
+UI_WORDS = ("sound", "write", "name", "new", "show", "again", "hard", "good", "easy", "done", "words")
 
 # Marks that don't change which letters a word contains: combining acute (Russian
 # stress) and the Arabic harakat, shadda, sukun, dagger alif and tatweel.
@@ -46,6 +60,33 @@ STRIP = {0x0301} | set(range(0x064B, 0x0653)) | {0x0670, 0x0640}
 def bare(s):
     s = unicodedata.normalize("NFD", s)
     return unicodedata.normalize("NFC", "".join(c for c in s if ord(c) not in STRIP))
+
+
+RU_VOWELS = set("аоуыэеёиюя")
+FATHA = "\u064E"
+
+
+def spoken(text):
+    """The text TTS reads: stress marks stripped (edge-tts reads U+0301 unreliably)."""
+    return unicodedata.normalize("NFC", unicodedata.normalize("NFD", text).replace("\u0301", ""))
+
+
+def sound_text(L, lang):
+    """A letter's sound as a syllable TTS will say as a sound, not as the letter's name:
+    Russian vowels alone, consonants + а (ба), й as ай, signs none; Arabic consonants
+    with a fatha (بَ), alif as آ. An authored `say_sound` wins (null = no clip)."""
+    if "say_sound" in L:
+        return L["say_sound"]
+    if lang == "ru":
+        c = L.get("lower") or L["glyph"].lower()
+        if c in "ъь":
+            return None
+        if c == "й":
+            return "ай"
+        return c if c in RU_VOWELS else c + "а"
+    if lang == "ar":
+        return "آ" if L["glyph"] == "ا" else L["glyph"] + FATHA
+    return None
 
 
 def letters_of(word, lang):
@@ -59,9 +100,29 @@ def build_lang(lang, errors):
         errors.append(f"{lang}: no language profile at {profile_path.relative_to(ROOT)}")
         return None
     profile = json.loads(profile_path.read_text(encoding="utf-8"))
+    ui = profile.get("ui") or {}
+    for k in UI_WORDS:
+        missing = [f for f in ("word", "translit", "gloss", "icon") if not (ui.get(k) or {}).get(f)]
+        if missing:
+            errors.append(f"{lang}: ui word {k!r} lacks {', '.join(missing)}")
+    if len(profile.get("digits", "")) != 4:
+        errors.append(f"{lang}: profile needs 4 rating digits")
+    if not profile.get("fonts"):
+        errors.append(f"{lang}: profile lists no fonts (scripts/fetch-fonts.py fetches them)")
     src = json.loads((ATOMS / lang / "letters.json").read_text(encoding="utf-8"))
 
     items, seen_ids, seen_glyphs, introduced = [], set(), set(), set()
+    clips = {}
+
+    def clip(text):
+        if not text:
+            return None
+        t = spoken(text)
+        k = sentence_key(lang, t)
+        clips[k] = t
+        return k
+
+    profile = {**profile, "ui": {k: {**w, "audio": clip(w.get("word"))} for k, w in ui.items()}}
     order = 0
     for group in src["groups"]:
         for L in group["letters"]:
@@ -90,7 +151,7 @@ def build_lang(lang, errors):
                     errors.append(f"{where}: anchor {a.get('word')} doesn't contain the letter")
                 others = [c for c in set(ls) if c not in counts_as]
                 fit = (sum(c in introduced for c in others) / len(others)) if others else 1.0
-                anchors.append({**a, "fit": round(fit, 2)})
+                anchors.append({**a, "fit": round(fit, 2), "audio": clip(a.get("word"))})
             if not anchors:
                 errors.append(f"{where}: no anchors")
             introduced |= counts_as
@@ -103,6 +164,7 @@ def build_lang(lang, errors):
                 **{k: L[k] for k in ("glyph", "lower", "name", "ipa", "translit",
                                      "forms", "matches", "note") if k in L},
                 "anchors": anchors,
+                "audio": {"name": clip(L.get("name")), "sound": clip(sound_text(L, lang))},
                 "faces": [f"{lang}:letter:{lid}#{f}" for f in FACES],
             })
 
@@ -111,6 +173,7 @@ def build_lang(lang, errors):
         "profile": profile,
         "groups": [{"id": g["id"], "note": g.get("note", "")} for g in src["groups"]],
         "items": items,
+        "clips": dict(sorted(clips.items())),
     }
 
 

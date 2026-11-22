@@ -6,5 +6,106 @@
   "voice": "ar-SA-ZariyahNeural",
   "stress": null,
   "romanisation": "DIN 31635-ish (ʾ ʿ ḥ ḫ ṣ ḍ ṭ ẓ ġ)",
-  "units": "letters, with isolated/initial/medial/final forms as faces"
+  "units": "letters, with isolated/initial/medial/final forms as faces",
+  "ui": {
+    "sound": {
+      "word": "ما صَوْتُه؟",
+      "translit": "mā ṣawtuh?",
+      "gloss": "what is its sound?",
+      "icon": "🔊"
+    },
+    "write": {
+      "word": "اُكْتُبْ",
+      "translit": "uktub",
+      "gloss": "write! (to one man)",
+      "icon": "✍"
+    },
+    "name": {
+      "word": "الاِسْم",
+      "translit": "al-ism",
+      "gloss": "the name",
+      "icon": "🏷"
+    },
+    "new": {
+      "word": "جَدِيد",
+      "translit": "jadīd",
+      "gloss": "new",
+      "icon": "✨"
+    },
+    "show": {
+      "word": "اِقْلِبْ",
+      "translit": "iqlib",
+      "gloss": "turn (it) over! (to one man)",
+      "icon": "↻"
+    },
+    "again": {
+      "word": "مَرَّةً أُخْرَى",
+      "translit": "marratan ʾuḫrā",
+      "gloss": "another time, again",
+      "icon": "✗"
+    },
+    "hard": {
+      "word": "صَعْب",
+      "translit": "ṣaʿb",
+      "gloss": "hard, difficult",
+      "icon": "✓…"
+    },
+    "good": {
+      "word": "جَيِّد",
+      "translit": "jayyid",
+      "gloss": "good",
+      "icon": "✓"
+    },
+    "easy": {
+      "word": "سَهْل",
+      "translit": "sahl",
+      "gloss": "easy",
+      "icon": "⚡"
+    },
+    "done": {
+      "word": "اِنْتَهَيْنَا",
+      "translit": "intahaynā",
+      "gloss": "we have finished",
+      "icon": "✓"
+    },
+    "words": {
+      "word": "كَلِمَات",
+      "translit": "kalimāt",
+      "gloss": "words",
+      "icon": "💬"
+    }
+  },
+  "fonts": [
+    {
+      "family": "Amiri"
+    },
+    {
+      "family": "Scheherazade New"
+    },
+    {
+      "family": "Noto Naskh Arabic"
+    },
+    {
+      "family": "Cairo"
+    },
+    {
+      "family": "Tajawal"
+    },
+    {
+      "family": "Reem Kufi"
+    },
+    {
+      "family": "Lateef"
+    },
+    {
+      "family": "Aref Ruqaa"
+    },
+    {
+      "family": "Markazi Text"
+    },
+    {
+      "family": "Rakkas"
+    }
+  ],
+  "digits": "١٢٣٤"
 }

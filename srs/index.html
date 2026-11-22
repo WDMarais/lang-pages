@@ -5,11 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Review</title>
 <link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="../shared/fonts/fonts.css">
 <link rel="stylesheet" href="srs.css">
 </head>
 <body>
 
 <header class="srs-bar">
+  <button class="btn-ctrl gloss-btn" id="glossBtn" type="button" aria-controls="glossary" aria-expanded="false" title="Glossary (G)">📖</button>
+  <button class="btn-ctrl gloss-btn" id="speakBtn" type="button" title="Say UI words when used">🔈</button>
   <nav class="srs-decks" id="decks" aria-label="Deck"></nav>
   <div class="srs-stats" id="stats"></div>
   <div class="srs-tools">
@@ -20,10 +23,15 @@
 </header>
 <p class="srs-warn" id="warn" hidden></p>
 
+<aside class="srs-glossary" id="glossary" hidden>
+  <button class="btn-ctrl" id="glossClose" type="button" aria-label="Close">✕</button>
+  <ul id="glossList"></ul>
+</aside>
+
 <main class="srs-main">
   <article class="srs-card" id="card" aria-live="polite"></article>
   <div class="srs-actions" id="actions"></div>
-  <p class="srs-keys">Space: show · 1 Again · 2 Hard · 3 Good · 4 Easy</p>
+  <p class="srs-keys" id="keys"></p>
 </main>
 
 <script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
