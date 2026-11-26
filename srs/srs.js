@@ -20,6 +20,13 @@
 //
 // Every showing gets a random look (one of the profile's webfonts, tint, shape, tilt,
 // layout), so recall doesn't lean on one rendering. The look is logged with the review.
+//
+// That is the full mode (?mode=full). The default is the plain mode (user, 2026-11-25: the
+// unknowns piled up into an ugh field; ask one clear thing at a time). It asks one question,
+// letter → its sound: only the #recognise faces of letters that have a sound clip, one fixed
+// font and look, the letter alone (no joining forms), 🔈? as the prompt, and a back that is
+// the clip with a replay button. No target-language chrome, IPA, name or anchors; ratings are
+// 1–4 with symbols. Its look is logged as {mode: 'plain', font}.
 
 (function () {
   const DECKS = ['ru', 'ar']; // atoms/<lang>/deck.json; a missing deck is skipped
@@ -37,6 +44,8 @@
   ];
   const HUES = [0, 30, 50, 90, 140, 180, 210, 250, 290, 330];
   const pick = (xs) => xs[Math.floor(Math.random() * xs.length)];
+  const PLAIN = new URLSearchParams(location.search).get('mode') !== 'full';
+  const PLAIN_RATINGS = ['✗', '～', '✓', '✓✓'];
 
   const $ = (id) => document.getElementById(id);
   let deck = null;
@@ -186,7 +195,7 @@
       g.append(el('span', { class: 'lower' }, item.lower));
     }
     const blocks = [g];
-    if (item.forms) {
+    if (item.forms && !PLAIN) {
       // Positions read from where the joining stroke is, not from English labels.
       blocks.push(el('div', { class: 'srs-forms', lang, dir: 'rtl' },
         ['isolated', 'initial', 'medial', 'final'].filter((k) => item.forms[k]).map((k) =>
@@ -250,6 +259,9 @@
   // ---- the card's look ----
 
   function newLook() {
+    if (PLAIN) {
+      return { mode: 'plain', font: deck.profile.fonts[0].family, italic: false, hue: 40, radius: 12, tilt: 0, align: 'center', label: 'top' };
+    }
     const font = pick(deck.profile.fonts);
     return {
       font: font.family,
@@ -300,7 +312,7 @@
       const soonest = dues.length ? Math.min(...dues) : null;
       $('card').removeAttribute('style');
       $('card').replaceChildren(el('div', { class: 'srs-done' },
-        el('p', null, uiWord('done')),
+        el('p', null, PLAIN ? '✓' : uiWord('done')),
         el('p', null, soonest ? `⏱ ${fmtInterval(soonest - now)}` : '—')));
       $('actions').replaceChildren();
       if (soonest && soonest - now < 6 * 3600 * 1000) {
@@ -321,10 +333,17 @@
     now = Date.now();
     current = { face: plan.next, item, kind, look, card: state[plan.next] ? state[plan.next].card : null, shownAt: now };
     applyLook(look);
-    $('card').replaceChildren(
-      el('div', { class: 'srs-kind' }, uiWord(kind === 'recognise' ? 'sound' : 'write'), isNew ? uiWord('new', 'new') : null),
-      ...(kind === 'recognise' ? glyphBlock(item) : [cueBlock(item, look)]));
-    $('actions').replaceChildren(el('button', { class: 'show', type: 'button', id: 'showBtn' }, uiWord('show')));
+    if (PLAIN) {
+      $('card').replaceChildren(
+        el('div', { class: 'srs-kind', 'aria-label': 'What does it sound like?' }, '🔈 ?', isNew ? el('span', { class: 'new' }, '✨') : null),
+        ...glyphBlock(item));
+      $('actions').replaceChildren(el('button', { class: 'show', type: 'button', id: 'showBtn', 'aria-label': 'Hear it' }, '🔊'));
+    } else {
+      $('card').replaceChildren(
+        el('div', { class: 'srs-kind' }, uiWord(kind === 'recognise' ? 'sound' : 'write'), isNew ? uiWord('new', 'new') : null),
+        ...(kind === 'recognise' ? glyphBlock(item) : [cueBlock(item, look)]));
+      $('actions').replaceChildren(el('button', { class: 'show', type: 'button', id: 'showBtn' }, uiWord('show')));
+    }
     $('showBtn').addEventListener('click', reveal);
   }
 
@@ -334,15 +353,33 @@
     }
     const now = Date.now();
     current.revealedAt = now;
-    sayUi('show');
+    if (!PLAIN) {
+      sayUi('show');
+    }
     const { item, kind } = current;
+    const card = current.card || FSRS.createEmptyCard(new Date(now));
+    if (PLAIN) {
+      const again = el('button', { type: 'button', class: 'srs-cue-play', 'aria-label': 'play again' }, '🔊');
+      again.addEventListener('click', () => play(item.audio.sound));
+      $('card').append(el('div', { class: 'srs-back' }, again));
+      play(item.audio.sound);
+      $('actions').replaceChildren(...RATINGS.map(({ r, cls }, i) => {
+        const nextDue = f.next(card, new Date(now), r).card.due.getTime();
+        const b = el('button', { class: cls, type: 'button' },
+          el('span', { class: 'key' }, i + 1),
+          el('span', { class: 'plain-rate' }, PLAIN_RATINGS[i]),
+          el('small', null, fmtInterval(nextDue - now)));
+        b.addEventListener('click', () => rate(r));
+        return b;
+      }));
+      return;
+    }
     if (kind === 'recall') {
       $('card').append(...glyphBlock(item));
     }
     $('card').append(backBlock(item));
     L.append('exposure', { set: deck.set, item: item.id, anchors: item.anchors.map((a) => a.word) });
 
-    const card = current.card || FSRS.createEmptyCard(new Date(now));
     const digits = [...deck.profile.digits];
     $('actions').replaceChildren(...RATINGS.map(({ r, key, cls }, i) => {
       const nextDue = f.next(card, new Date(now), r).card.due.getTime();
@@ -360,7 +397,9 @@
       return;
     }
     const now = Date.now();
-    sayUi(RATINGS.find((x) => x.r === r).key);
+    if (!PLAIN) {
+      sayUi(RATINGS.find((x) => x.r === r).key);
+    }
     L.append('review', {
       set: deck.set, face: current.face, rating: r,
       ms_answer: current.revealedAt - current.shownAt, ms_total: now - current.shownAt,
@@ -426,7 +465,7 @@
     if (e.target.closest && e.target.closest('input, textarea')) {
       return;
     }
-    if (e.key === 'g' || e.key === 'G') {
+    if ((e.key === 'g' || e.key === 'G') && !PLAIN) {
       toggleGlossary();
     } else if (e.key === 'Escape') {
       toggleGlossary(false);
@@ -479,6 +518,14 @@
       return;
     }
     [lang, deck] = found.find(([d]) => d === want) || found[0];
+    if (PLAIN) {
+      // One question: letter → sound. Other faces stay in the log, just not scheduled.
+      deck = { ...deck, items: deck.items
+        .filter((it) => it.audio && it.audio.sound)
+        .map((it) => ({ ...it, faces: it.faces.filter((face) => face.endsWith('#recognise')) })) };
+      $('glossBtn').hidden = true;
+      $('speakBtn').hidden = true;
+    }
     document.documentElement.lang = lang;
     try {
       // Personal photos for the anchors (scripts/fetch-anchor-photos.py): local only, never
@@ -489,11 +536,12 @@
       photos = {};
     }
     document.title = `Review · ${deck.profile.endonym}`;
+    const q = PLAIN ? '' : '&mode=full';
     $('decks').replaceChildren(...found.map(([d, dk]) =>
-      el('a', { href: `?deck=${d}`, 'aria-current': d === lang ? 'page' : null, lang: d }, dk.profile.endonym)));
+      el('a', { href: `?deck=${d}${q}`, 'aria-current': d === lang ? 'page' : null, lang: d }, dk.profile.endonym)));
     // LRM between digits: Arabic-Indic digits joined by bare spaces read right to left.
     setSpeak(speakUi);
-    $('keys').textContent = `␣ ↻ · ${[...deck.profile.digits].join(' ‎')} · G 📖`;
+    $('keys').textContent = PLAIN ? '␣ 🔊 · 1 2 3 4' : `␣ ↻ · ${[...deck.profile.digits].join(' ‎')} · G 📖`;
     if (!L.persistent) {
       $('warn').hidden = false;
       $('warn').textContent = 'This browser is not keeping storage for this page: reviews will be lost when it closes. Export the log before leaving.';

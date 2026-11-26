@@ -116,3 +116,5 @@ body { min-height: 100vh; }
   border-radius: 50%; border: 1px solid hsl(var(--look-hue) 30% 75%); background: hsl(var(--look-hue) 50% 90%);
 }
 .srs-anchors li.plays, .srs-card .ui-word[data-audio] { cursor: pointer; }
+/* Plain mode (the default): rating symbols in place of target-language words. */
+.srs-actions .plain-rate { display: block; font-size: 1.4rem; }
