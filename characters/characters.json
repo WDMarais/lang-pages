@@ -1861,6 +1861,22 @@
           }
         },
         {
+          "glyph": "低",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "di1",
+          "jpAudioKey": "hikui",
+          "cn": {
+            "name": "低", "reading": "dī", "gloss": "low",
+            "extra": "最低、低头 · 亻 + 氐 dǐ"
+          },
+          "jp": {
+            "name": "低", "reading": "ひくい", "gloss": "low",
+            "extra": "漢字「低」(ひく-い · テイ) · 低い、最低(さいてい)"
+          }
+        },
+        {
           "glyph": "体",
           "tag": "char",
           "image": "",
@@ -1956,6 +1972,22 @@
           "jp": {
             "name": "使", "reading": "つかう", "gloss": "to use; messenger",
             "extra": "漢字「使」(つか-う · シ) · 使う、大使(たいし)"
+          }
+        },
+        {
+          "glyph": "供",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "gong1",
+          "jpAudioKey": "sonaeru",
+          "cn": {
+            "name": "供", "reading": "gōng", "gloss": "to supply, provide",
+            "extra": "提供、供应 · 也读 gòng（供品）· 亻 + 共 gòng"
+          },
+          "jp": {
+            "name": "供", "reading": "そなえる", "gloss": "offer; supply",
+            "extra": "漢字「供」(そな-える · キョウ/ク) · 子供(こども)、提供(ていきょう)"
           }
         },
         {
@@ -2307,6 +2339,23 @@
           }
         },
         {
+          "glyph": "刚",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "gang1",
+          "jpAudioKey": "gou",
+          "script": {"traditional": [{"glyph": "剛"}]},
+          "cn": {
+            "name": "刚", "reading": "gāng", "gloss": "just; only just",
+            "extra": "刚才、刚刚 · 冈 gāng + 刂 · 繁体作剛"
+          },
+          "jp": {
+            "name": "剛", "reading": "ごう", "gloss": "sturdy",
+            "extra": "漢字「剛」(ゴウ) · 剛健(ごうけん) · 日本語は「強い」の意味だけ、「さっき」の意味はない · 中文簡体作「刚」"
+          }
+        },
+        {
           "glyph": "利",
           "tag": "char",
           "image": "",
@@ -2384,6 +2433,23 @@
           "jp": {
             "name": "前", "reading": "まえ", "gloss": "front; before",
             "extra": "漢字「前」(ゼン · まえ) · 前(まえ)、名前(なまえ)、午前(ごぜん)"
+          }
+        },
+        {
+          "glyph": "剥",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "bao1",
+          "jpAudioKey": "hagasu",
+          "script": {"traditional": [{"glyph": "剝"}]},
+          "cn": {
+            "name": "剥", "reading": "bāo", "gloss": "to peel",
+            "extra": "剥蒜、剥皮 · 也读 bō（剥削）· 录 lù + 刂"
+          },
+          "jp": {
+            "name": "剥", "reading": "はがす", "gloss": "peel off",
+            "extra": "漢字「剥」(は-がす · ハク) · 剥がす、剥製(はくせい)"
           }
         },
         {
@@ -2624,6 +2690,22 @@
           }
         },
         {
+          "glyph": "南",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "nan2",
+          "jpAudioKey": "minami",
+          "cn": {
+            "name": "南", "reading": "nán", "gloss": "south",
+            "extra": "南方、南边、东南"
+          },
+          "jp": {
+            "name": "南", "reading": "みなみ", "gloss": "south",
+            "extra": "漢字「南」(みなみ · ナン) · 南口(みなみぐち)、南極(なんきょく)"
+          }
+        },
+        {
           "glyph": "占",
           "tag": "char",
           "image": "",
@@ -2839,6 +2921,22 @@
           "jp": {
             "name": "取", "reading": "シュ", "gloss": "take",
             "extra": "漢字「取」(シュ · と.る) · 取る(とる)、取材(しゅざい)、受け取る(うけとる)"
+          }
+        },
+        {
+          "glyph": "受",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "shou4",
+          "jpAudioKey": "ukeru",
+          "cn": {
+            "name": "受", "reading": "shòu", "gloss": "to receive; to bear",
+            "extra": "接受、忍受、受不了 · 爫 手 + 冖 + 又 手：一只手交给另一只手"
+          },
+          "jp": {
+            "name": "受", "reading": "うける", "gloss": "receive",
+            "extra": "漢字「受」(う-ける · ジュ) · 受付(うけつけ)、受験(じゅけん)"
           }
         },
         {
@@ -3139,6 +3237,22 @@
           }
         },
         {
+          "glyph": "吵",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "chao3",
+          "jpAudioKey": "shou",
+          "cn": {
+            "name": "吵", "reading": "chǎo", "gloss": "noisy; to quarrel",
+            "extra": "太吵了、吵架 · 口 + 少 shǎo"
+          },
+          "jp": {
+            "name": "吵", "reading": "しょう", "gloss": "noisy (rare)",
+            "extra": "漢字「吵」(ショウ) · 表外字、日本語ではまれ · ふつうは うるさい"
+          }
+        },
+        {
           "glyph": "吸",
           "tag": "char",
           "image": "",
@@ -3314,6 +3428,22 @@
           "jp": {
             "name": "喝", "reading": "カツ", "gloss": "shout; scold",
             "extra": "漢字「喝」(カツ) · 一喝(いっかつ)、喝采(かっさい) · 中国語では「飲む」"
+          }
+        },
+        {
+          "glyph": "噪",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zao4",
+          "jpAudioKey": "sou",
+          "cn": {
+            "name": "噪", "reading": "zào", "gloss": "din, noise",
+            "extra": "噪音 · 口 + 喿 zào（树上很多鸟叫）"
+          },
+          "jp": {
+            "name": "噪", "reading": "そう", "gloss": "clamour",
+            "extra": "漢字「噪」(ソウ) · 噪音(そうおん)は専門用語、ふつうは騒音(そうおん)"
           }
         },
         {
@@ -3510,6 +3640,22 @@
           "jp": {
             "name": "堆", "reading": "タイ", "gloss": "pile up",
             "extra": "漢字「堆」(タイ · うずたか.い) · 堆積(たいせき)"
+          }
+        },
+        {
+          "glyph": "境",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jing4",
+          "jpAudioKey": "sakai",
+          "cn": {
+            "name": "境", "reading": "jìng", "gloss": "border; surroundings",
+            "extra": "环境、边境 · 土 + 竟 jìng"
+          },
+          "jp": {
+            "name": "境", "reading": "さかい", "gloss": "boundary",
+            "extra": "漢字「境」(さかい · キョウ/ケイ) · 環境(かんきょう)、国境(こっきょう)"
           }
         },
         {
@@ -4014,6 +4160,22 @@
           }
         },
         {
+          "glyph": "尺",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "chi3",
+          "jpAudioKey": "shaku",
+          "cn": {
+            "name": "尺", "reading": "chǐ", "gloss": "chi (a third of a metre); ruler",
+            "extra": "尺寸、尺子"
+          },
+          "jp": {
+            "name": "尺", "reading": "しゃく", "gloss": "shaku (an old foot)",
+            "extra": "漢字「尺」(シャク) · 尺八(しゃくはち)、縮尺(しゅくしゃく)"
+          }
+        },
+        {
           "glyph": "尾",
           "tag": "char",
           "image": "",
@@ -4045,6 +4207,22 @@
           "jp": {
             "name": "層", "reading": "ソウ", "gloss": "layer; stratum",
             "extra": "漢字「層」(ソウ) · 地層(ちそう)、高層(こうそう) · 中文簡体作「层」"
+          }
+        },
+        {
+          "glyph": "居",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ju1",
+          "jpAudioKey": "iru",
+          "cn": {
+            "name": "居", "reading": "jū", "gloss": "to live, reside",
+            "extra": "邻居、居住 · 尸 + 古 gǔ"
+          },
+          "jp": {
+            "name": "居", "reading": "いる", "gloss": "be, stay",
+            "extra": "漢字「居」(い-る · キョ) · 居間(いま)、住居(じゅうきょ)"
           }
         },
         {
@@ -4304,6 +4482,23 @@
           }
         },
         {
+          "glyph": "应",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ying1",
+          "jpAudioKey": "ou",
+          "script": {"traditional": [{"glyph": "應"}]},
+          "cn": {
+            "name": "应", "reading": "yīng", "gloss": "should, ought to",
+            "extra": "应该、答应 · 也读 yìng（回应、应用）· 繁体作應"
+          },
+          "jp": {
+            "name": "応", "reading": "おう", "gloss": "respond",
+            "extra": "漢字「応」(オウ) · 反応(はんのう)、対応(たいおう) · 旧字「應」· 中文簡体作「应」"
+          }
+        },
+        {
           "glyph": "店",
           "tag": "char",
           "image": "",
@@ -4552,6 +4747,22 @@
           "jp": {
             "name": "必", "reading": "ヒツ", "gloss": "certain; inevitable",
             "extra": "漢字「必」(ヒツ · かなら.ず) · 必ず(かならず)、必要(ひつよう)"
+          }
+        },
+        {
+          "glyph": "忍",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ren3",
+          "jpAudioKey": "shinobu",
+          "cn": {
+            "name": "忍", "reading": "rěn", "gloss": "to bear, endure",
+            "extra": "忍受、忍不住 · 刃 rèn（刀口）+ 心：刀在心上"
+          },
+          "jp": {
+            "name": "忍", "reading": "しのぶ", "gloss": "endure; stealth",
+            "extra": "漢字「忍」(しの-ぶ · ニン) · 忍者(にんじゃ) · 「がまん」はふつう我慢と書く"
           }
         },
         {
@@ -4888,6 +5099,22 @@
           }
         },
         {
+          "glyph": "房",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "fang2",
+          "jpAudioKey": "fusa",
+          "cn": {
+            "name": "房", "reading": "fáng", "gloss": "house; room",
+            "extra": "房间、房子、包房 · 户 + 方 fāng"
+          },
+          "jp": {
+            "name": "房", "reading": "ふさ", "gloss": "cluster; room",
+            "extra": "漢字「房」(ふさ · ボウ) · 冷房(れいぼう)、一房(ひとふさ)のぶどう"
+          }
+        },
+        {
           "glyph": "所",
           "tag": "char",
           "image": "",
@@ -4934,6 +5161,22 @@
           "jp": {
             "name": "投", "reading": "トウ", "gloss": "throw",
             "extra": "漢字「投」(トウ · な.げる) · 投げる(なげる)、投票(とうひょう)"
+          }
+        },
+        {
+          "glyph": "折",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "zhe2",
+          "jpAudioKey": "oru",
+          "cn": {
+            "name": "折", "reading": "zhé", "gloss": "to fold, break; discount",
+            "extra": "打折、八折、折叠 · 扌 + 斤（斧子）· 也读 shé（折本）"
+          },
+          "jp": {
+            "name": "折", "reading": "おる", "gloss": "fold, break",
+            "extra": "漢字「折」(お-る · セツ) · 折り紙(おりがみ)、骨折(こっせつ)"
           }
         },
         {
@@ -5412,6 +5655,22 @@
           "jp": {
             "name": "晩", "reading": "バン", "gloss": "evening",
             "extra": "漢字「晩」(バン) · 今晩(こんばん)、晩ご飯(ばんごはん)"
+          }
+        },
+        {
+          "glyph": "景",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jing3",
+          "jpAudioKey": "kei",
+          "cn": {
+            "name": "景", "reading": "jǐng", "gloss": "view, scenery",
+            "extra": "风景、景色 · 日 + 京 jīng"
+          },
+          "jp": {
+            "name": "景", "reading": "けい", "gloss": "view",
+            "extra": "漢字「景」(ケイ) · 景色(けしき)、風景(ふうけい)"
           }
         },
         {
@@ -6013,6 +6272,22 @@
           }
         },
         {
+          "glyph": "江",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jiang1",
+          "jpAudioKey": "e",
+          "cn": {
+            "name": "江", "reading": "jiāng", "gloss": "(big) river",
+            "extra": "长江、江边 · 氵 + 工 gōng"
+          },
+          "jp": {
+            "name": "江", "reading": "え", "gloss": "inlet, bay",
+            "extra": "漢字「江」(え · コウ) · 入り江(いりえ)、江戸(えど) · 日本語の川はふつう「川」"
+          }
+        },
+        {
           "glyph": "汤",
           "tag": "char",
           "image": "",
@@ -6111,6 +6386,22 @@
           "jp": {
             "name": "海", "reading": "うみ", "gloss": "sea",
             "extra": "漢字「海」(うみ · カイ) · 海(うみ)、海外(かいがい)、日本海(にほんかい)"
+          }
+        },
+        {
+          "glyph": "消",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "xiao1",
+          "jpAudioKey": "kesu",
+          "cn": {
+            "name": "消", "reading": "xiāo", "gloss": "to vanish; to use up",
+            "extra": "消费、消息、取消 · 氵 + 肖 xiào"
+          },
+          "jp": {
+            "name": "消", "reading": "けす", "gloss": "erase, put out",
+            "extra": "漢字「消」(け-す · ショウ) · 消しゴム、消費(しょうひ)"
           }
         },
         {
@@ -6360,6 +6651,23 @@
           }
         },
         {
+          "glyph": "环",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "huan2",
+          "jpAudioKey": "kan",
+          "script": {"traditional": [{"glyph": "環"}]},
+          "cn": {
+            "name": "环", "reading": "huán", "gloss": "ring; to surround",
+            "extra": "环境、耳环 · 王（玉）+ 不 · 繁体作環"
+          },
+          "jp": {
+            "name": "環", "reading": "かん", "gloss": "ring",
+            "extra": "漢字「環」(カン) · 環境(かんきょう)、循環(じゅんかん) · 中文簡体作「环」"
+          }
+        },
+        {
           "glyph": "现",
           "tag": "char",
           "image": "",
@@ -6374,6 +6682,22 @@
           "jp": {
             "name": "現", "reading": "ゲン", "gloss": "appear; present",
             "extra": "漢字「現」(あらわ-れる · ゲン) · 現れる(あらわれる)、現在(げんざい)"
+          }
+        },
+        {
+          "glyph": "瓣",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "ban4",
+          "jpAudioKey": "ben",
+          "cn": {
+            "name": "瓣", "reading": "bàn", "gloss": "segment, petal; clove",
+            "extra": "蒜瓣、花瓣 · 瓜 在两个 辛 中间"
+          },
+          "jp": {
+            "name": "瓣", "reading": "べん", "gloss": "petal (rare)",
+            "extra": "漢字「瓣」(ベン) · 表外字 · 花弁(かべん)は今「弁」と書く"
           }
         },
         {
@@ -6979,6 +7303,22 @@
           }
         },
         {
+          "glyph": "符",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "fu2",
+          "jpAudioKey": "fu",
+          "cn": {
+            "name": "符", "reading": "fú", "gloss": "symbol; to match",
+            "extra": "符合、符号 · ⺮（竹做的符节）+ 付 fù"
+          },
+          "jp": {
+            "name": "符", "reading": "ふ", "gloss": "sign, tally",
+            "extra": "漢字「符」(フ) · 切符(きっぷ)、音符(おんぷ)"
+          }
+        },
+        {
           "glyph": "第",
           "tag": "char",
           "image": "",
@@ -7486,6 +7826,22 @@
           }
         },
         {
+          "glyph": "蒜",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "suan4",
+          "jpAudioKey": "hiru",
+          "cn": {
+            "name": "蒜", "reading": "suàn", "gloss": "garlic",
+            "extra": "大蒜、蒜瓣、蒜蓉 · 艹 + 祘 suàn"
+          },
+          "jp": {
+            "name": "蒜", "reading": "ひる", "gloss": "garlic (rare)",
+            "extra": "漢字「蒜」(ひる · サン) · 表外字 · ふつうは ニンニク（大蒜）"
+          }
+        },
+        {
           "glyph": "蒸",
           "tag": "char",
           "image": "",
@@ -7500,6 +7856,22 @@
           "jp": {
             "name": "蒸", "reading": "ジョウ", "gloss": "steam (cook)",
             "extra": "漢字「蒸」(ジョウ · む.す) · 蒸す(むす)、蒸気(じょうき)"
+          }
+        },
+        {
+          "glyph": "蓉",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "rong2",
+          "jpAudioKey": "you",
+          "cn": {
+            "name": "蓉", "reading": "róng", "gloss": "paste (蒜蓉); cotton rose",
+            "extra": "蒜蓉、芙蓉 · 艹 + 容 róng"
+          },
+          "jp": {
+            "name": "蓉", "reading": "よう", "gloss": "cotton rose (rare)",
+            "extra": "漢字「蓉」(ヨウ) · 芙蓉(ふよう)"
           }
         },
         {
@@ -7814,6 +8186,23 @@
           }
         },
         {
+          "glyph": "设",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "she4",
+          "jpAudioKey": "moukeru",
+          "script": {"traditional": [{"glyph": "設"}]},
+          "cn": {
+            "name": "设", "reading": "shè", "gloss": "to set up; to have (a facility)",
+            "extra": "设计、设备、设有 · 讠 + 殳 · 繁体作設"
+          },
+          "jp": {
+            "name": "設", "reading": "もうける", "gloss": "set up",
+            "extra": "漢字「設」(もう-ける · セツ) · 設ける、設備(せつび) · 中文簡体作「设」"
+          }
+        },
+        {
           "glyph": "诉",
           "tag": "char",
           "image": "",
@@ -7879,6 +8268,23 @@
           "jp": {
             "name": "話", "reading": "はなし", "gloss": "talk; story; speech",
             "extra": "漢字「話」(はなし · ワ) · 話す(はなす)、電話(でんわ)、会話(かいわ)"
+          }
+        },
+        {
+          "glyph": "该",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "gai1",
+          "jpAudioKey": "gai",
+          "script": {"traditional": [{"glyph": "該"}]},
+          "cn": {
+            "name": "该", "reading": "gāi", "gloss": "ought to",
+            "extra": "应该、该你了 · 讠 + 亥 hài · 繁体作該"
+          },
+          "jp": {
+            "name": "該", "reading": "がい", "gloss": "the said; applicable",
+            "extra": "漢字「該」(ガイ) · 該当(がいとう)、当該(とうがい) · 中文簡体作「该」"
           }
         },
         {
@@ -7984,6 +8390,23 @@
           }
         },
         {
+          "glyph": "谈",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "tan2",
+          "jpAudioKey": "dan",
+          "script": {"traditional": [{"glyph": "談"}]},
+          "cn": {
+            "name": "谈", "reading": "tán", "gloss": "to talk",
+            "extra": "谈话、谈一谈 · 讠 + 炎 yán · 繁体作談"
+          },
+          "jp": {
+            "name": "談", "reading": "だん", "gloss": "talk",
+            "extra": "漢字「談」(ダン) · 相談(そうだん)、冗談(じょうだん) · 中文簡体作「谈」"
+          }
+        },
+        {
           "glyph": "谢",
           "tag": "char",
           "image": "",
@@ -8073,6 +8496,23 @@
           "jp": {
             "name": "貴", "reading": "とうとい", "gloss": "noble; precious",
             "extra": "漢字「貴」(とうと-い · キ) · 貴重(きちょう)、貴族(きぞく) · 中文簡体作「贵」"
+          }
+        },
+        {
+          "glyph": "费",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "fei4",
+          "jpAudioKey": "hi",
+          "script": {"traditional": [{"glyph": "費"}]},
+          "cn": {
+            "name": "费", "reading": "fèi", "gloss": "fee, cost; to spend",
+            "extra": "消费、房费、浪费 · 弗 fú + 贝（钱）· 繁体作費"
+          },
+          "jp": {
+            "name": "費", "reading": "ひ", "gloss": "expense",
+            "extra": "漢字「費」(つい-やす · ヒ) · 費用(ひよう)、消費(しょうひ) · 中文簡体作「费」"
           }
         },
         {
@@ -8265,6 +8705,23 @@
           }
         },
         {
+          "glyph": "边",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "bian1",
+          "jpAudioKey": "atari",
+          "script": {"traditional": [{"glyph": "邊"}]},
+          "cn": {
+            "name": "边", "reading": "biān", "gloss": "side, edge",
+            "extra": "旁边、一边、江边 · 辶 + 力 · 繁体作邊"
+          },
+          "jp": {
+            "name": "辺", "reading": "あたり", "gloss": "vicinity",
+            "extra": "漢字「辺」(あた-り · ヘン) · この辺(へん)、周辺(しゅうへん) · 旧字「邊」· 中文簡体作「边」"
+          }
+        },
+        {
           "glyph": "过",
           "tag": "char",
           "image": "",
@@ -8428,6 +8885,23 @@
           "jp": {
             "name": "那", "reading": "ナ", "gloss": "that; which",
             "extra": "音「ナ」· 刹那(せつな)、旦那(だんな)"
+          }
+        },
+        {
+          "glyph": "邻",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "lin2",
+          "jpAudioKey": "tonari",
+          "script": {"traditional": [{"glyph": "鄰"}]},
+          "cn": {
+            "name": "邻", "reading": "lín", "gloss": "neighbour",
+            "extra": "邻居 · 令 lìng + 阝（城邑）· 繁体作鄰"
+          },
+          "jp": {
+            "name": "隣", "reading": "となり", "gloss": "next door",
+            "extra": "漢字「隣」(となり · リン) · 隣の人、近隣(きんりん) · 中文簡体作「邻」"
           }
         },
         {
@@ -8665,6 +9139,22 @@
           }
         },
         {
+          "glyph": "除",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "chu2",
+          "jpAudioKey": "nozoku",
+          "cn": {
+            "name": "除", "reading": "chú", "gloss": "to remove; except",
+            "extra": "除了 · 阝 + 余 yú"
+          },
+          "jp": {
+            "name": "除", "reading": "のぞく", "gloss": "remove, except",
+            "extra": "漢字「除」(のぞ-く · ジョ) · 掃除(そうじ)、削除(さくじょ)"
+          }
+        },
+        {
           "glyph": "雨",
           "tag": "char",
           "image": "",
@@ -8722,6 +9212,23 @@
             "extra": "漢字「青」(セイ · あお) · 青い(あおい)、青年(せいねん)",
             "appearsIn": { "char": "静", "reading": "セイ", "gloss": "quiet" },
             "everyday": { "kind": "W", "text": "青 あお（青信号）" }
+          }
+        },
+        {
+          "glyph": "静",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "jing4",
+          "jpAudioKey": "shizuka",
+          "script": {"traditional": [{"glyph": "靜"}]},
+          "cn": {
+            "name": "静", "reading": "jìng", "gloss": "quiet, still",
+            "extra": "安静 · 青 qīng + 争"
+          },
+          "jp": {
+            "name": "静", "reading": "しずか", "gloss": "quiet",
+            "extra": "漢字「静」(しず-か · セイ) · 静かな部屋、冷静(れいせい)"
           }
         },
         {
@@ -8829,6 +9336,23 @@
           "jp": {
             "name": "顔", "reading": "かお", "gloss": "face",
             "extra": "漢字「顔」(かお · ガン) · 顔(かお)、笑顔(えがお) · 旧字「顏」· 中文簡体作「颜」"
+          }
+        },
+        {
+          "glyph": "风",
+          "tag": "char",
+          "image": "",
+          "animated": true,
+          "cnAudioKey": "feng1",
+          "jpAudioKey": "kaze",
+          "script": {"traditional": [{"glyph": "風"}]},
+          "cn": {
+            "name": "风", "reading": "fēng", "gloss": "wind",
+            "extra": "风景、刮风 · 几 + 乂 · 繁体作風"
+          },
+          "jp": {
+            "name": "風", "reading": "かぜ", "gloss": "wind",
+            "extra": "漢字「風」(かぜ · フウ) · 風邪(かぜ)、風景(ふうけい) · 中文簡体作「风」"
           }
         },
         {

@@ -301,7 +301,7 @@
         },
         {
           "glyph": "瓣",
-          "gloss": "petal",
+          "gloss": "segment, petal; clove",
           "rank": 0
         }
       ]
@@ -313,6 +313,11 @@
       "tone": 1,
       "zhuyin": "ㄅㄠ",
       "glyphs": [
+        {
+          "glyph": "剥",
+          "gloss": "to peel",
+          "rank": 0
+        },
         {
           "glyph": "包",
           "gloss": "wrap; bundle; bag",
@@ -471,6 +476,20 @@
         {
           "glyph": "毕",
           "gloss": "end",
+          "rank": 0
+        }
+      ]
+    },
+    "bian1": {
+      "key": "bian1",
+      "pinyin": "biān",
+      "base": "bian",
+      "tone": 1,
+      "zhuyin": "ㄅㄧㄢ",
+      "glyphs": [
+        {
+          "glyph": "边",
+          "gloss": "side, edge",
           "rank": 0
         }
       ]
@@ -876,6 +895,20 @@
         }
       ]
     },
+    "chao3": {
+      "key": "chao3",
+      "pinyin": "chǎo",
+      "base": "chao",
+      "tone": 3,
+      "zhuyin": "ㄔㄠ",
+      "glyphs": [
+        {
+          "glyph": "吵",
+          "gloss": "noisy; to quarrel",
+          "rank": 0
+        }
+      ]
+    },
     "che1": {
       "key": "che1",
       "pinyin": "chē",
@@ -978,6 +1011,11 @@
       "zhuyin": "ㄔ",
       "glyphs": [
         {
+          "glyph": "尺",
+          "gloss": "chi (a third of a metre); ruler",
+          "rank": 0
+        },
+        {
           "glyph": "齒",
           "gloss": "tooth",
           "rank": 0
@@ -1065,6 +1103,11 @@
         {
           "glyph": "厨",
           "gloss": "kitchen",
+          "rank": 0
+        },
+        {
+          "glyph": "除",
+          "gloss": "to remove; except",
           "rank": 0
         }
       ]
@@ -1477,6 +1520,20 @@
         {
           "glyph": "凳",
           "gloss": "bench",
+          "rank": 0
+        }
+      ]
+    },
+    "di1": {
+      "key": "di1",
+      "pinyin": "dī",
+      "base": "di",
+      "tone": 1,
+      "zhuyin": "ㄉㄧ",
+      "glyphs": [
+        {
+          "glyph": "低",
+          "gloss": "low",
           "rank": 0
         }
       ]
@@ -1914,7 +1971,7 @@
       "glyphs": [
         {
           "glyph": "房",
-          "gloss": "house",
+          "gloss": "house; room",
           "rank": 0
         }
       ]
@@ -1953,6 +2010,20 @@
         {
           "glyph": "飞",
           "gloss": "fly",
+          "rank": 0
+        }
+      ]
+    },
+    "fei4": {
+      "key": "fei4",
+      "pinyin": "fèi",
+      "base": "fei",
+      "tone": 4,
+      "zhuyin": "ㄈㄟ",
+      "glyphs": [
+        {
+          "glyph": "费",
+          "gloss": "fee, cost; to spend",
           "rank": 0
         }
       ]
@@ -2006,6 +2077,11 @@
           "glyph": "風",
           "gloss": "wind",
           "rank": 0
+        },
+        {
+          "glyph": "风",
+          "gloss": "wind",
+          "rank": 0
         }
       ]
     },
@@ -2044,6 +2120,11 @@
           "glyph": "服",
           "gloss": "clothes; to serve",
           "rank": 0
+        },
+        {
+          "glyph": "符",
+          "gloss": "symbol; to match",
+          "rank": 0
         }
       ]
     },
@@ -2076,6 +2157,20 @@
         {
           "glyph": "阜",
           "gloss": "mound",
+          "rank": 0
+        }
+      ]
+    },
+    "gai1": {
+      "key": "gai1",
+      "pinyin": "gāi",
+      "base": "gai",
+      "tone": 1,
+      "zhuyin": "ㄍㄞ",
+      "glyphs": [
+        {
+          "glyph": "该",
+          "gloss": "ought to",
           "rank": 0
         }
       ]
@@ -2120,6 +2215,11 @@
       "tone": 1,
       "zhuyin": "ㄍㄤ",
       "glyphs": [
+        {
+          "glyph": "刚",
+          "gloss": "just; only just",
+          "rank": 0
+        },
         {
           "glyph": "缸",
           "gloss": "earthenware jug",
@@ -2279,6 +2379,11 @@
       "tone": 1,
       "zhuyin": "ㄍㄨㄥ",
       "glyphs": [
+        {
+          "glyph": "供",
+          "gloss": "to supply, provide",
+          "rank": 0
+        },
         {
           "glyph": "公",
           "gloss": "public; male (animal); impartial",
@@ -2828,6 +2933,20 @@
         }
       ]
     },
+    "huan2": {
+      "key": "huan2",
+      "pinyin": "huán",
+      "base": "huan",
+      "tone": 2,
+      "zhuyin": "ㄏㄨㄢ",
+      "glyphs": [
+        {
+          "glyph": "环",
+          "gloss": "ring; to surround",
+          "rank": 0
+        }
+      ]
+    },
     "huan4": {
       "key": "huan4",
       "pinyin": "huàn",
@@ -3116,7 +3235,7 @@
         },
         {
           "glyph": "江",
-          "gloss": "river",
+          "gloss": "(big) river",
           "rank": 0
         }
       ]
@@ -3327,6 +3446,11 @@
           "glyph": "井",
           "gloss": "well (for water)",
           "rank": 0
+        },
+        {
+          "glyph": "景",
+          "gloss": "view, scenery",
+          "rank": 0
         }
       ]
     },
@@ -3338,8 +3462,13 @@
       "zhuyin": "ㄐㄧㄥ",
       "glyphs": [
         {
+          "glyph": "境",
+          "gloss": "border; surroundings",
+          "rank": 0
+        },
+        {
           "glyph": "静",
-          "gloss": "quiet",
+          "gloss": "quiet, still",
           "rank": 0
         }
       ]
@@ -3397,6 +3526,20 @@
         {
           "glyph": "舅",
           "gloss": "mother's brother",
+          "rank": 0
+        }
+      ]
+    },
+    "ju1": {
+      "key": "ju1",
+      "pinyin": "jū",
+      "base": "ju",
+      "tone": 1,
+      "zhuyin": "ㄐㄩ",
+      "glyphs": [
+        {
+          "glyph": "居",
+          "gloss": "to live, reside",
           "rank": 0
         }
       ]
@@ -3834,6 +3977,11 @@
         {
           "glyph": "林",
           "gloss": "grove; woods",
+          "rank": 0
+        },
+        {
+          "glyph": "邻",
+          "gloss": "neighbour",
           "rank": 0
         }
       ]
@@ -4418,6 +4566,11 @@
       "tone": 2,
       "zhuyin": "ㄋㄢ",
       "glyphs": [
+        {
+          "glyph": "南",
+          "gloss": "south",
+          "rank": 0
+        },
         {
           "glyph": "男",
           "gloss": "man; male",
@@ -5157,6 +5310,20 @@
         }
       ]
     },
+    "ren3": {
+      "key": "ren3",
+      "pinyin": "rěn",
+      "base": "ren",
+      "tone": 3,
+      "zhuyin": "ㄖㄣ",
+      "glyphs": [
+        {
+          "glyph": "忍",
+          "gloss": "to bear, endure",
+          "rank": 0
+        }
+      ]
+    },
     "ren4": {
       "key": "ren4",
       "pinyin": "rèn",
@@ -5181,6 +5348,20 @@
         {
           "glyph": "日",
           "gloss": "sun; day",
+          "rank": 0
+        }
+      ]
+    },
+    "rong2": {
+      "key": "rong2",
+      "pinyin": "róng",
+      "base": "rong",
+      "tone": 2,
+      "zhuyin": "ㄖㄨㄥ",
+      "glyphs": [
+        {
+          "glyph": "蓉",
+          "gloss": "paste (蒜蓉); cotton rose",
           "rank": 0
         }
       ]
@@ -5382,6 +5563,11 @@
         {
           "glyph": "社",
           "gloss": "society; organization",
+          "rank": 0
+        },
+        {
+          "glyph": "设",
+          "gloss": "to set up; to have (a facility)",
           "rank": 0
         }
       ]
@@ -5636,6 +5822,20 @@
         }
       ]
     },
+    "shou4": {
+      "key": "shou4",
+      "pinyin": "shòu",
+      "base": "shou",
+      "tone": 4,
+      "zhuyin": "ㄕㄡ",
+      "glyphs": [
+        {
+          "glyph": "受",
+          "gloss": "to receive; to bear",
+          "rank": 0
+        }
+      ]
+    },
     "shu1": {
       "key": "shu1",
       "pinyin": "shū",
@@ -5849,6 +6049,20 @@
         }
       ]
     },
+    "suan4": {
+      "key": "suan4",
+      "pinyin": "suàn",
+      "base": "suan",
+      "tone": 4,
+      "zhuyin": "ㄙㄨㄢ",
+      "glyphs": [
+        {
+          "glyph": "蒜",
+          "gloss": "garlic",
+          "rank": 0
+        }
+      ]
+    },
     "sui1": {
       "key": "sui1",
       "pinyin": "suī",
@@ -5925,6 +6139,20 @@
         {
           "glyph": "太",
           "gloss": "excessively; too; very",
+          "rank": 0
+        }
+      ]
+    },
+    "tan2": {
+      "key": "tan2",
+      "pinyin": "tán",
+      "base": "tan",
+      "tone": 2,
+      "zhuyin": "ㄊㄢ",
+      "glyphs": [
+        {
+          "glyph": "谈",
+          "gloss": "to talk",
           "rank": 0
         }
       ]
@@ -6785,6 +7013,20 @@
         }
       ]
     },
+    "xiao1": {
+      "key": "xiao1",
+      "pinyin": "xiāo",
+      "base": "xiao",
+      "tone": 1,
+      "zhuyin": "ㄒㄧㄠ",
+      "glyphs": [
+        {
+          "glyph": "消",
+          "gloss": "to vanish; to use up",
+          "rank": 0
+        }
+      ]
+    },
     "xiao3": {
       "key": "xiao3",
       "pinyin": "xiǎo",
@@ -7432,7 +7674,7 @@
       "glyphs": [
         {
           "glyph": "应",
-          "gloss": "should",
+          "gloss": "should, ought to",
           "rank": 0
         }
       ]
@@ -7748,6 +7990,20 @@
         }
       ]
     },
+    "zao4": {
+      "key": "zao4",
+      "pinyin": "zào",
+      "base": "zao",
+      "tone": 4,
+      "zhuyin": "ㄗㄠ",
+      "glyphs": [
+        {
+          "glyph": "噪",
+          "gloss": "din, noise",
+          "rank": 0
+        }
+      ]
+    },
     "zen3": {
       "key": "zen3",
       "pinyin": "zěn",
@@ -7868,6 +8124,11 @@
       "tone": 2,
       "zhuyin": "ㄓㄜ",
       "glyphs": [
+        {
+          "glyph": "折",
+          "gloss": "to fold, break; discount",
+          "rank": 0
+        },
         {
           "glyph": "乛",
           "gloss": "turning stroke",

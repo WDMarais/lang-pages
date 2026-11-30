@@ -1631,13 +1631,6 @@
       ]
     },
     {
-      "id": "g:江",
-      "kind": "glyph",
-      "glyph": "江",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:山",
       "kind": "glyph",
       "glyph": "山",
@@ -5354,6 +5347,25 @@
       "label": "seat"
     },
     {
+      "id": "g:低",
+      "kind": "glyph",
+      "glyph": "低",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "di1",
+      "jpAudioKey": "hikui",
+      "strokes": 7
+    },
+    {
+      "id": "r:low",
+      "kind": "referent",
+      "label": "low"
+    },
+    {
       "id": "g:体",
       "kind": "glyph",
       "glyph": "体",
@@ -5526,6 +5538,25 @@
           "source": "https://commons.wikimedia.org/wiki/File:Male_chimpanzee_using_enrichment_box.jpg"
         }
       ]
+    },
+    {
+      "id": "g:供",
+      "kind": "glyph",
+      "glyph": "供",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gong1",
+      "jpAudioKey": "sonaeru",
+      "strokes": 8
+    },
+    {
+      "id": "r:supply-provide",
+      "kind": "referent",
+      "label": "to supply, provide"
     },
     {
       "id": "g:信",
@@ -6459,6 +6490,32 @@
       "label": "to cut"
     },
     {
+      "id": "g:刚",
+      "kind": "glyph",
+      "glyph": "刚",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gang1",
+      "jpAudioKey": "gou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "剛"
+          }
+        ]
+      },
+      "strokes": 6
+    },
+    {
+      "id": "r:just",
+      "kind": "referent",
+      "label": "just"
+    },
+    {
       "id": "g:利",
       "kind": "glyph",
       "glyph": "利",
@@ -6635,6 +6692,32 @@
       "id": "r:front",
       "kind": "referent",
       "label": "front"
+    },
+    {
+      "id": "g:剥",
+      "kind": "glyph",
+      "glyph": "剥",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bao1",
+      "jpAudioKey": "hagasu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "剝"
+          }
+        ]
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:peel",
+      "kind": "referent",
+      "label": "to peel"
     },
     {
       "id": "g:加",
@@ -7038,11 +7121,6 @@
       "strokes": 8
     },
     {
-      "id": "r:low",
-      "kind": "referent",
-      "label": "low"
-    },
-    {
       "id": "g:单",
       "kind": "glyph",
       "glyph": "单",
@@ -7098,6 +7176,25 @@
       "id": "r:single",
       "kind": "referent",
       "label": "single"
+    },
+    {
+      "id": "g:南",
+      "kind": "glyph",
+      "glyph": "南",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "nan2",
+      "jpAudioKey": "minami",
+      "strokes": 9
+    },
+    {
+      "id": "r:south",
+      "kind": "referent",
+      "label": "south"
     },
     {
       "id": "g:卜",
@@ -7619,6 +7716,25 @@
       "label": "take"
     },
     {
+      "id": "g:受",
+      "kind": "glyph",
+      "glyph": "受",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shou4",
+      "jpAudioKey": "ukeru",
+      "strokes": 8
+    },
+    {
+      "id": "r:receive",
+      "kind": "referent",
+      "label": "to receive"
+    },
+    {
       "id": "g:变",
       "kind": "glyph",
       "glyph": "变",
@@ -8114,6 +8230,25 @@
       "label": "to listen"
     },
     {
+      "id": "g:吵",
+      "kind": "glyph",
+      "glyph": "吵",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chao3",
+      "jpAudioKey": "shou",
+      "strokes": 7
+    },
+    {
+      "id": "r:noisy",
+      "kind": "referent",
+      "label": "noisy"
+    },
+    {
       "id": "g:吸",
       "kind": "glyph",
       "glyph": "吸",
@@ -8438,6 +8573,25 @@
       "id": "r:shout",
       "kind": "referent",
       "label": "shout"
+    },
+    {
+      "id": "g:噪",
+      "kind": "glyph",
+      "glyph": "噪",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zao4",
+      "jpAudioKey": "sou",
+      "strokes": 16
+    },
+    {
+      "id": "r:din-noise",
+      "kind": "referent",
+      "label": "din, noise"
     },
     {
       "id": "g:囗",
@@ -8793,6 +8947,25 @@
       "id": "r:heap",
       "kind": "referent",
       "label": "heap"
+    },
+    {
+      "id": "g:境",
+      "kind": "glyph",
+      "glyph": "境",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jing4",
+      "jpAudioKey": "sakai",
+      "strokes": 14
+    },
+    {
+      "id": "r:border",
+      "kind": "referent",
+      "label": "border"
     },
     {
       "id": "g:士",
@@ -9831,6 +10004,25 @@
       "label": "at once"
     },
     {
+      "id": "g:尺",
+      "kind": "glyph",
+      "glyph": "尺",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chi3",
+      "jpAudioKey": "shaku",
+      "strokes": 4
+    },
+    {
+      "id": "r:chi",
+      "kind": "referent",
+      "label": "chi"
+    },
+    {
       "id": "g:尾",
       "kind": "glyph",
       "glyph": "尾",
@@ -9877,6 +10069,25 @@
       "id": "r:layer",
       "kind": "referent",
       "label": "layer"
+    },
+    {
+      "id": "g:居",
+      "kind": "glyph",
+      "glyph": "居",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ju1",
+      "jpAudioKey": "iru",
+      "strokes": 8
+    },
+    {
+      "id": "r:live-reside",
+      "kind": "referent",
+      "label": "to live, reside"
     },
     {
       "id": "g:屮",
@@ -10733,13 +10944,6 @@
       ]
     },
     {
-      "id": "g:应",
-      "kind": "glyph",
-      "glyph": "应",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:度",
       "kind": "glyph",
       "glyph": "度",
@@ -10777,6 +10981,32 @@
       "id": "r:wide",
       "kind": "referent",
       "label": "wide"
+    },
+    {
+      "id": "g:应",
+      "kind": "glyph",
+      "glyph": "应",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ying1",
+      "jpAudioKey": "ou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "應"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:should-ought-to",
+      "kind": "referent",
+      "label": "should, ought to"
     },
     {
       "id": "g:店",
@@ -11452,6 +11682,25 @@
       "label": "must"
     },
     {
+      "id": "g:忍",
+      "kind": "glyph",
+      "glyph": "忍",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ren3",
+      "jpAudioKey": "shinobu",
+      "strokes": 7
+    },
+    {
+      "id": "r:bear-endure",
+      "kind": "referent",
+      "label": "to bear, endure"
+    },
+    {
       "id": "g:快",
       "kind": "glyph",
       "glyph": "快",
@@ -11996,6 +12245,9 @@
           }
         ]
       },
+      "variants": [
+        "户"
+      ],
       "strokes": 4,
       "kangxi": 63
     },
@@ -12022,8 +12274,20 @@
       "id": "g:房",
       "kind": "glyph",
       "glyph": "房",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fang2",
+      "jpAudioKey": "fusa",
+      "strokes": 8
+    },
+    {
+      "id": "r:house",
+      "kind": "referent",
+      "label": "house"
     },
     {
       "id": "g:所",
@@ -12093,6 +12357,25 @@
       "id": "r:throw",
       "kind": "referent",
       "label": "throw"
+    },
+    {
+      "id": "g:折",
+      "kind": "glyph",
+      "glyph": "折",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhe2",
+      "jpAudioKey": "oru",
+      "strokes": 7
+    },
+    {
+      "id": "r:fold-break",
+      "kind": "referent",
+      "label": "to fold, break"
     },
     {
       "id": "g:抢",
@@ -13146,6 +13429,25 @@
         ]
       },
       "strokes": 11
+    },
+    {
+      "id": "g:景",
+      "kind": "glyph",
+      "glyph": "景",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jing3",
+      "jpAudioKey": "kei",
+      "strokes": 12
+    },
+    {
+      "id": "r:view-scenery",
+      "kind": "referent",
+      "label": "view, scenery"
     },
     {
       "id": "g:曰",
@@ -14811,6 +15113,20 @@
       "label": "to seek"
     },
     {
+      "id": "g:江",
+      "kind": "glyph",
+      "glyph": "江",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jiang1",
+      "jpAudioKey": "e",
+      "strokes": 6
+    },
+    {
       "id": "g:汤",
       "kind": "glyph",
       "glyph": "汤",
@@ -15039,6 +15355,25 @@
       "id": "r:sea",
       "kind": "referent",
       "label": "sea"
+    },
+    {
+      "id": "g:消",
+      "kind": "glyph",
+      "glyph": "消",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xiao1",
+      "jpAudioKey": "kesu",
+      "strokes": 10
+    },
+    {
+      "id": "r:vanish",
+      "kind": "referent",
+      "label": "to vanish"
     },
     {
       "id": "g:清",
@@ -16102,6 +16437,32 @@
       ]
     },
     {
+      "id": "g:环",
+      "kind": "glyph",
+      "glyph": "环",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huan2",
+      "jpAudioKey": "kan",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "環"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:ring",
+      "kind": "referent",
+      "label": "ring"
+    },
+    {
       "id": "g:现",
       "kind": "glyph",
       "glyph": "现",
@@ -16220,8 +16581,20 @@
       "id": "g:瓣",
       "kind": "glyph",
       "glyph": "瓣",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ban4",
+      "jpAudioKey": "ben",
+      "strokes": 19
+    },
+    {
+      "id": "r:segment-petal",
+      "kind": "referent",
+      "label": "segment, petal"
     },
     {
       "id": "g:瓦",
@@ -18188,6 +18561,25 @@
           "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Jardim_Bot%C3%A2nico.jpg"
         }
       ]
+    },
+    {
+      "id": "g:符",
+      "kind": "glyph",
+      "glyph": "符",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fu2",
+      "jpAudioKey": "fu",
+      "strokes": 11
+    },
+    {
+      "id": "r:symbol",
+      "kind": "referent",
+      "label": "symbol"
     },
     {
       "id": "g:第",
@@ -20535,6 +20927,75 @@
       "label": "a dish"
     },
     {
+      "id": "g:蒜",
+      "kind": "glyph",
+      "glyph": "蒜",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "suan4",
+      "jpAudioKey": "hiru",
+      "strokes": 13
+    },
+    {
+      "id": "r:garlic",
+      "kind": "referent",
+      "label": "garlic",
+      "images": [
+        {
+          "file": "garlic-01.webp",
+          "credit": "Kjokkenutstyr",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:002-Garlic.jpg"
+        },
+        {
+          "file": "garlic-02.webp",
+          "credit": "Judgefloro",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:03493jfRosario_La_Union_Sison_Pangasinan_Roads_Church_Landmarksfvf_07.JPG"
+        },
+        {
+          "file": "garlic-03.webp",
+          "credit": "Leon Brooks",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Endless_cloves_of_garlic.jpg"
+        },
+        {
+          "file": "garlic-04.webp",
+          "credit": "Chris Haines",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fresh_head_of_garlic_cloves.JPG"
+        },
+        {
+          "file": "garlic-05.webp",
+          "credit": "Jon Sullivan",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Apples_garlic_cloves_still_life.jpg"
+        },
+        {
+          "file": "garlic-06.webp",
+          "credit": "Andrés Nieto Porras from Palma de Mallorca, España",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:(HDR)_Ajos_(5216780921).jpg"
+        },
+        {
+          "file": "garlic-07.webp",
+          "credit": "terri_bateman",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:-365_garlic_harvest_(28151809812).jpg"
+        },
+        {
+          "file": "garlic-08.webp",
+          "credit": "Kuwanishbek",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:%22Garlic%22_picture.jpg"
+        }
+      ]
+    },
+    {
       "id": "g:蒸",
       "kind": "glyph",
       "glyph": "蒸",
@@ -20550,6 +21011,25 @@
         "same": true
       },
       "strokes": 13
+    },
+    {
+      "id": "g:蓉",
+      "kind": "glyph",
+      "glyph": "蓉",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "rong2",
+      "jpAudioKey": "you",
+      "strokes": 13
+    },
+    {
+      "id": "r:paste",
+      "kind": "referent",
+      "label": "paste"
     },
     {
       "id": "g:薄",
@@ -21672,6 +22152,32 @@
       "strokes": 6
     },
     {
+      "id": "g:设",
+      "kind": "glyph",
+      "glyph": "设",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "she4",
+      "jpAudioKey": "moukeru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "設"
+          }
+        ]
+      },
+      "strokes": 6
+    },
+    {
+      "id": "r:set-up",
+      "kind": "referent",
+      "label": "to set up"
+    },
+    {
       "id": "g:诉",
       "kind": "glyph",
       "glyph": "诉",
@@ -21764,6 +22270,32 @@
         ]
       },
       "strokes": 8
+    },
+    {
+      "id": "g:该",
+      "kind": "glyph",
+      "glyph": "该",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gai1",
+      "jpAudioKey": "gai",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "該"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:ought-to",
+      "kind": "referent",
+      "label": "ought to"
     },
     {
       "id": "g:语",
@@ -21946,6 +22478,32 @@
       "id": "r:investigate",
       "kind": "referent",
       "label": "investigate"
+    },
+    {
+      "id": "g:谈",
+      "kind": "glyph",
+      "glyph": "谈",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tan2",
+      "jpAudioKey": "dan",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "談"
+          }
+        ]
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:talk",
+      "kind": "referent",
+      "label": "to talk"
     },
     {
       "id": "g:谢",
@@ -22525,6 +23083,32 @@
       "id": "r:expensive",
       "kind": "referent",
       "label": "expensive"
+    },
+    {
+      "id": "g:费",
+      "kind": "glyph",
+      "glyph": "费",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fei4",
+      "jpAudioKey": "hi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "費"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:fee-cost",
+      "kind": "referent",
+      "label": "fee, cost"
     },
     {
       "id": "g:资",
@@ -23185,6 +23769,32 @@
       "strokes": 3
     },
     {
+      "id": "g:边",
+      "kind": "glyph",
+      "glyph": "边",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bian1",
+      "jpAudioKey": "atari",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "邊"
+          }
+        ]
+      },
+      "strokes": 5
+    },
+    {
+      "id": "r:side-edge",
+      "kind": "referent",
+      "label": "side, edge"
+    },
+    {
       "id": "g:过",
       "kind": "glyph",
       "glyph": "过",
@@ -23478,6 +24088,32 @@
       "id": "r:that",
       "kind": "referent",
       "label": "that"
+    },
+    {
+      "id": "g:邻",
+      "kind": "glyph",
+      "glyph": "邻",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lin2",
+      "jpAudioKey": "tonari",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "鄰"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:neighbour",
+      "kind": "referent",
+      "label": "neighbour"
     },
     {
       "id": "g:部",
@@ -24306,6 +24942,25 @@
       "strokes": 2
     },
     {
+      "id": "g:除",
+      "kind": "glyph",
+      "glyph": "除",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chu2",
+      "jpAudioKey": "nozoku",
+      "strokes": 9
+    },
+    {
+      "id": "r:remove",
+      "kind": "referent",
+      "label": "to remove"
+    },
+    {
       "id": "g:隶",
       "kind": "glyph",
       "glyph": "隶",
@@ -24764,8 +25419,27 @@
       "id": "g:静",
       "kind": "glyph",
       "glyph": "静",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jing4",
+      "jpAudioKey": "shizuka",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "靜"
+          }
+        ]
+      },
+      "strokes": 14
+    },
+    {
+      "id": "r:quiet-still",
+      "kind": "referent",
+      "label": "quiet, still"
     },
     {
       "id": "g:非",
@@ -25555,6 +26229,27 @@
       "glyph": "飘",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:风",
+      "kind": "glyph",
+      "glyph": "风",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "feng1",
+      "jpAudioKey": "kaze",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "風"
+          }
+        ]
+      },
+      "strokes": 4
     },
     {
       "id": "g:飛",
@@ -29066,6 +29761,13 @@
       "frontier": true
     },
     {
+      "id": "g:氐",
+      "kind": "glyph",
+      "glyph": "氐",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:朩",
       "kind": "glyph",
       "glyph": "朩",
@@ -29090,6 +29792,20 @@
       "id": "g:龷",
       "kind": "glyph",
       "glyph": "龷",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:冈",
+      "kind": "glyph",
+      "glyph": "冈",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:录",
+      "kind": "glyph",
+      "glyph": "录",
       "tier": null,
       "frontier": true
     },
@@ -29136,6 +29852,20 @@
       "frontier": true
     },
     {
+      "id": "g:喿",
+      "kind": "glyph",
+      "glyph": "喿",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:竟",
+      "kind": "glyph",
+      "glyph": "竟",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:兵",
       "kind": "glyph",
       "glyph": "兵",
@@ -29160,6 +29890,13 @@
       "id": "g:尚",
       "kind": "glyph",
       "glyph": "尚",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:刃",
+      "kind": "glyph",
+      "glyph": "刃",
       "tier": null,
       "frontier": true
     },
@@ -29297,6 +30034,13 @@
       "frontier": true
     },
     {
+      "id": "g:肖",
+      "kind": "glyph",
+      "glyph": "肖",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:斿",
       "kind": "glyph",
       "glyph": "斿",
@@ -29346,6 +30090,13 @@
       "frontier": true
     },
     {
+      "id": "g:付",
+      "kind": "glyph",
+      "glyph": "付",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:唐",
       "kind": "glyph",
       "glyph": "唐",
@@ -29377,6 +30128,20 @@
       "id": "g:仌",
       "kind": "glyph",
       "glyph": "仌",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:祘",
+      "kind": "glyph",
+      "glyph": "祘",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:容",
+      "kind": "glyph",
+      "glyph": "容",
       "tier": null,
       "frontier": true
     },
@@ -29416,6 +30181,13 @@
       "frontier": true
     },
     {
+      "id": "g:亥",
+      "kind": "glyph",
+      "glyph": "亥",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:卖",
       "kind": "glyph",
       "glyph": "卖",
@@ -29430,6 +30202,13 @@
       "frontier": true
     },
     {
+      "id": "g:弗",
+      "kind": "glyph",
+      "glyph": "弗",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:束",
       "kind": "glyph",
       "glyph": "束",
@@ -29440,6 +30219,13 @@
       "id": "g:卬",
       "kind": "glyph",
       "glyph": "卬",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:令",
+      "kind": "glyph",
+      "glyph": "令",
       "tier": null,
       "frontier": true
     },
@@ -29479,9 +30265,9 @@
       "frontier": true
     },
     {
-      "id": "g:令",
+      "id": "g:争",
       "kind": "glyph",
-      "glyph": "令",
+      "glyph": "争",
       "tier": null,
       "frontier": true
     },
@@ -34360,7 +35146,7 @@
     {
       "id": "r:apart-from",
       "kind": "referent",
-      "label": "besides"
+      "label": "apart from"
     },
     {
       "id": "w:多么@cn",
@@ -37752,7 +38538,7 @@
     {
       "id": "r:roughly",
       "kind": "referent",
-      "label": "generally"
+      "label": "about, roughly"
     },
     {
       "id": "w:文学@jp",
@@ -39095,11 +39881,6 @@
       "cnAudioKey": "shuo1hua4"
     },
     {
-      "id": "r:talk",
-      "kind": "referent",
-      "label": "to talk"
-    },
-    {
       "id": "w:好几@cn",
       "kind": "word",
       "tier": "word",
@@ -39326,20 +40107,6 @@
       "reading": "xiāofèizhěxiéhuì",
       "gloss": "consumers' association",
       "cnAudioKey": "xiao1fei4zhe3xie2hui4"
-    },
-    {
-      "id": "g:消",
-      "kind": "glyph",
-      "glyph": "消",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:费",
-      "kind": "glyph",
-      "glyph": "费",
-      "tier": null,
-      "frontier": true
     },
     {
       "id": "g:协",
@@ -40548,6 +41315,625 @@
       "cnAudioKey": "xia2zi5"
     },
     {
+      "id": "w:包房@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "包房",
+      "reading": "bāofáng",
+      "gloss": "private room (KTV, restaurant)",
+      "cnAudioKey": "bao1fang2"
+    },
+    {
+      "id": "r:private-room",
+      "kind": "referent",
+      "label": "private room"
+    },
+    {
+      "id": "w:包间@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "包间",
+      "reading": "bāojiān",
+      "gloss": "private room",
+      "cnAudioKey": "bao1jian1"
+    },
+    {
+      "id": "w:尺寸@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "尺寸",
+      "reading": "chǐcùn",
+      "gloss": "size; dimensions",
+      "cnAudioKey": "chi3cun4"
+    },
+    {
+      "id": "w:最低消费@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "最低消费",
+      "reading": "zuìdīxiāofèi",
+      "gloss": "minimum spend",
+      "cnAudioKey": "zui4di1xiao1fei4"
+    },
+    {
+      "id": "r:minimum-spend",
+      "kind": "referent",
+      "label": "minimum spend"
+    },
+    {
+      "id": "w:打折@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "打折",
+      "reading": "dǎzhé",
+      "gloss": "to give a discount",
+      "cnAudioKey": "da3zhe2"
+    },
+    {
+      "id": "r:give-a-discount",
+      "kind": "referent",
+      "label": "to give a discount"
+    },
+    {
+      "id": "w:听到@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "听到",
+      "reading": "tīngdào",
+      "gloss": "to hear",
+      "cnAudioKey": "ting1dao4"
+    },
+    {
+      "id": "r:hear",
+      "kind": "referent",
+      "label": "to hear"
+    },
+    {
+      "id": "w:噪音@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "噪音",
+      "reading": "zàoyīn",
+      "gloss": "noise",
+      "cnAudioKey": "zao4yin1"
+    },
+    {
+      "id": "w:忍受@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "忍受",
+      "reading": "rěnshòu",
+      "gloss": "to put up with; to bear",
+      "cnAudioKey": "ren3shou4"
+    },
+    {
+      "id": "w:安静@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "安静",
+      "reading": "ānjìng",
+      "gloss": "quiet",
+      "cnAudioKey": "an1jing4"
+    },
+    {
+      "id": "w:邻居@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "邻居",
+      "reading": "línjū",
+      "gloss": "neighbour",
+      "cnAudioKey": "lin2ju1"
+    },
+    {
+      "id": "w:除了@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "除了",
+      "reading": "chúle",
+      "gloss": "apart from; besides",
+      "cnAudioKey": "chu2le5"
+    },
+    {
+      "id": "w:不太@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "不太",
+      "reading": "bùtài",
+      "gloss": "not very",
+      "cnAudioKey": "bu4tai4"
+    },
+    {
+      "id": "r:not-very",
+      "kind": "referent",
+      "label": "not very"
+    },
+    {
+      "id": "w:刚刚@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "刚刚",
+      "reading": "gānggāng",
+      "gloss": "only just",
+      "cnAudioKey": "gang1gang1"
+    },
+    {
+      "id": "w:左右@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "左右",
+      "reading": "zuǒyòu",
+      "gloss": "about, roughly (after a number)",
+      "cnAudioKey": "zuo3you4"
+    },
+    {
+      "id": "w:差不多@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "差不多",
+      "reading": "chàbuduō",
+      "gloss": "about; nearly; almost the same",
+      "cnAudioKey": "cha4bu5duo1"
+    },
+    {
+      "id": "w:符合@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "符合",
+      "reading": "fúhé",
+      "gloss": "to match; to meet (a requirement)",
+      "cnAudioKey": "fu2he2"
+    },
+    {
+      "id": "r:match",
+      "kind": "referent",
+      "label": "to match"
+    },
+    {
+      "id": "w:一边@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "一边",
+      "reading": "yībiān",
+      "gloss": "while (一边…一边…); one side",
+      "cnAudioKey": "yi1bian1"
+    },
+    {
+      "id": "r:while",
+      "kind": "referent",
+      "label": "while"
+    },
+    {
+      "id": "w:中餐@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "中餐",
+      "reading": "zhōngcān",
+      "gloss": "Chinese food",
+      "cnAudioKey": "zhong1can1"
+    },
+    {
+      "id": "r:chinese-food",
+      "kind": "referent",
+      "label": "Chinese food",
+      "images": [
+        {
+          "file": "chinese-food-01.webp",
+          "credit": "Ralff Nestor Nacor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chinese_Foods_in_Round_Table_(Xin_Tian_Di_Restaurant_in_Metro_Manila)_(1).jpg"
+        },
+        {
+          "file": "chinese-food-02.webp",
+          "credit": "Ralff Nestor Nacor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chinese_Round_Table_(Natural_Hakka,_Taiwan).jpg"
+        },
+        {
+          "file": "chinese-food-03.webp",
+          "credit": "Ralff Nestor Nacor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chinese_Foods_in_Round_Table_(Xin_Tian_Di_Restaurant_in_Metro_Manila)_(2).jpg"
+        },
+        {
+          "file": "chinese-food-04.webp",
+          "credit": "Hoanseum ShekymrE",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_food_Chinese_reunion_dinner_%E5%B9%B4%E5%A4%9C%E9%A3%AF_%E5%9C%98%E5%B9%B4%E9%A3%AF_%E5%9C%98%E5%9C%93%E9%A3%AF_January_2023_Px3_round_table_setting.jpg"
+        },
+        {
+          "file": "chinese-food-05.webp",
+          "credit": "Sammyislhdajvoor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_SWCC_%E4%B8%8A%E7%92%B0%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Sheung_Wan_Cooked_Food_Centre_interior_Round_tables_with_setting_and_plastic_seats_Jan-2018_IX1_(2).jpg"
+        },
+        {
+          "file": "chinese-food-06.webp",
+          "credit": "Sammyislhdajvoor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_SWCC_%E4%B8%8A%E7%92%B0%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Sheung_Wan_Cooked_Food_Centre_interior_Round_tables_with_setting_and_plastic_seats_Jan-2018_IX1_(3).jpg"
+        },
+        {
+          "file": "chinese-food-07.webp",
+          "credit": "Sammyislhdajvoor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_SWCC_%E4%B8%8A%E7%92%B0%E5%B8%82%E6%94%BF%E5%A4%A7%E5%BB%88_Sheung_Wan_Cooked_Food_Centre_interior_Round_tables_with_setting_and_plastic_seats_Jan-2018_IX1_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:西餐@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "西餐",
+      "reading": "xīcān",
+      "gloss": "Western food",
+      "cnAudioKey": "xi1can1"
+    },
+    {
+      "id": "r:western-food",
+      "kind": "referent",
+      "label": "Western food",
+      "images": [
+        {
+          "file": "western-food-01.webp",
+          "credit": "Bahnfrend",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%27Baa_Baa%27_burger_meal,_Grill%27d_William_Street,_2026_(02).jpg"
+        },
+        {
+          "file": "western-food-02.webp",
+          "credit": "Bahnfrend",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%27Baa_Baa%27_burger_meal,_Grill%27d_William_Street,_2026_(01).jpg"
+        },
+        {
+          "file": "western-food-03.webp",
+          "credit": "Peachyeung316",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Simply_western_meal_in_yuen_long.jpg"
+        },
+        {
+          "file": "western-food-04.webp",
+          "credit": "Bahnfrend",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Wild_Wild_West_burger_meal,_Grill%27d_Applecross,_2025_(01).jpg"
+        },
+        {
+          "file": "western-food-05.webp",
+          "credit": "Bahnfrend",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Large_Bacon_Deluxe_Value_Meal,_Hungry_Jack%27s_Cannington_Carousel,_2025_(01).jpg"
+        },
+        {
+          "file": "western-food-06.webp",
+          "credit": "Bahnfrend",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Large_Cowboy_Whopper_Value_Meal,_Hungry_Jack%27s_Karawara,_2026_(01).jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:口味@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "口味",
+      "reading": "kǒuwèi",
+      "gloss": "taste; flavour",
+      "cnAudioKey": "kou3wei4"
+    },
+    {
+      "id": "w:习惯@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "习惯",
+      "reading": "xíguàn",
+      "gloss": "be used to; habit",
+      "cnAudioKey": "xi2guan4"
+    },
+    {
+      "id": "r:get-used-to",
+      "kind": "referent",
+      "label": "be used to"
+    },
+    {
+      "id": "w:点心@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "点心",
+      "reading": "diǎnxin",
+      "gloss": "dim sum; snack",
+      "cnAudioKey": "dian3xin5"
+    },
+    {
+      "id": "r:dim-sum",
+      "kind": "referent",
+      "label": "dim sum",
+      "images": [
+        {
+          "file": "dim-sum-01.webp",
+          "credit": "StoppedTime",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dim_sum_at_Shi-Art_Chinese_Cuisine.jpg"
+        },
+        {
+          "file": "dim-sum-02.webp",
+          "credit": "afterdog",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dim_Sum_Breakfast.jpg"
+        },
+        {
+          "file": "dim-sum-03.webp",
+          "credit": "Mshuang2",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Three_dim_sum_in_steamer_basket.jpg"
+        },
+        {
+          "file": "dim-sum-04.webp",
+          "credit": "Mshuang2",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Yellow_dim_sum_in_steamer_basket.jpg"
+        },
+        {
+          "file": "dim-sum-05.webp",
+          "credit": "Geoffreyrabbit",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dim_sum_collection_in_lunch.jpg"
+        },
+        {
+          "file": "dim-sum-06.webp",
+          "credit": "Peachyeung316",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dim_Sum_Meals_at_Lung_Dim_Sum_in_Wan_Chai.jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:南方@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "南方",
+      "reading": "nánfāng",
+      "gloss": "the south",
+      "cnAudioKey": "nan2fang1"
+    },
+    {
+      "id": "r:the-south",
+      "kind": "referent",
+      "label": "the south"
+    },
+    {
+      "id": "w:北方@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "北方",
+      "reading": "běifāng",
+      "gloss": "the north",
+      "cnAudioKey": "bei3fang1"
+    },
+    {
+      "id": "r:the-north",
+      "kind": "referent",
+      "label": "the north"
+    },
+    {
+      "id": "w:环境@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "环境",
+      "reading": "huánjìng",
+      "gloss": "surroundings; atmosphere",
+      "cnAudioKey": "huan2jing4"
+    },
+    {
+      "id": "r:surroundings",
+      "kind": "referent",
+      "label": "surroundings"
+    },
+    {
+      "id": "w:江边@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "江边",
+      "reading": "jiāngbiān",
+      "gloss": "riverside",
+      "cnAudioKey": "jiang1bian1"
+    },
+    {
+      "id": "r:riverside",
+      "kind": "referent",
+      "label": "riverside",
+      "images": [
+        {
+          "file": "riverside-01.webp",
+          "credit": "DvTor8303",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund_at_night_20260417_(4).jpg"
+        },
+        {
+          "file": "riverside-02.webp",
+          "credit": "DvTor8303",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund_at_night_20260417_(3).jpg"
+        },
+        {
+          "file": "riverside-03.webp",
+          "credit": "DvTor8303",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Bund_at_night_20260417_(1).jpg"
+        },
+        {
+          "file": "riverside-04.webp",
+          "credit": "Maple Doctor",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Bund_at_Night.png"
+        },
+        {
+          "file": "riverside-05.webp",
+          "credit": "そらみみ (Soramimi)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Bund_at_night_20150913-22.jpg"
+        },
+        {
+          "file": "riverside-06.webp",
+          "credit": "そらみみ (Soramimi)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Bund_at_night_20150913-18.jpg"
+        },
+        {
+          "file": "riverside-07.webp",
+          "credit": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Huangpujiang_River_from_the_Bund_at_night_20180924.jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:风景@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "风景",
+      "reading": "fēngjǐng",
+      "gloss": "view; scenery",
+      "cnAudioKey": "feng1jing3"
+    },
+    {
+      "id": "w:提供@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "提供",
+      "reading": "tígōng",
+      "gloss": "to provide",
+      "cnAudioKey": "ti2gong1"
+    },
+    {
+      "id": "w:大厅@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大厅",
+      "reading": "dàtīng",
+      "gloss": "main hall",
+      "cnAudioKey": "da4ting1"
+    },
+    {
+      "id": "r:main-hall",
+      "kind": "referent",
+      "label": "main hall"
+    },
+    {
+      "id": "w:应该@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "应该",
+      "reading": "yīnggāi",
+      "gloss": "should",
+      "cnAudioKey": "ying1gai1"
+    },
+    {
+      "id": "w:大蒜@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大蒜",
+      "reading": "dàsuàn",
+      "gloss": "garlic",
+      "cnAudioKey": "da4suan4"
+    },
+    {
+      "id": "w:蒜瓣@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蒜瓣",
+      "reading": "suànbàn",
+      "gloss": "garlic clove",
+      "cnAudioKey": "suan4ban4"
+    },
+    {
+      "id": "r:garlic-clove",
+      "kind": "referent",
+      "label": "garlic clove",
+      "images": [
+        {
+          "file": "garlic-clove-01.webp",
+          "credit": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+        },
+        {
+          "file": "garlic-clove-02.webp",
+          "credit": "MBisanz talk",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Garlic_by_Matthew_Bisanz.JPG"
+        },
+        {
+          "file": "garlic-clove-03.webp",
+          "credit": "sunny mama",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:A_bite_of_a_cauliflower_crust_pizza_(16428330734).jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:蒜蓉@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蒜蓉",
+      "reading": "suànróng",
+      "gloss": "minced garlic",
+      "cnAudioKey": "suan4rong2"
+    },
+    {
+      "id": "r:minced-garlic",
+      "kind": "referent",
+      "label": "minced garlic"
+    },
+    {
+      "id": "w:生吃@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "生吃",
+      "reading": "shēngchī",
+      "gloss": "to eat raw",
+      "cnAudioKey": "sheng1chi1"
+    },
+    {
+      "id": "r:eat-raw",
+      "kind": "referent",
+      "label": "to eat raw"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -41015,7 +42401,7 @@
           "t": "海边",
           "cards": [
             "g:海",
-            null
+            "g:边"
           ]
         },
         {
@@ -41041,7 +42427,7 @@
           "t": "海辺",
           "cards": [
             "g:海",
-            null
+            "g:边"
           ]
         },
         {
@@ -41607,7 +42993,7 @@
           "t": "水边",
           "cards": [
             "g:水",
-            null
+            "g:边"
           ]
         },
         {
@@ -41633,7 +43019,7 @@
           "t": "水辺",
           "cards": [
             "g:水",
-            null
+            "g:边"
           ]
         },
         {
@@ -41926,7 +43312,7 @@
           "t": "云南",
           "cards": [
             "g:云",
-            null
+            "g:南"
           ]
         },
         {
@@ -42068,7 +43454,11 @@
           "id": "g:菜"
         },
         {
-          "t": "旁边"
+          "t": "旁边",
+          "cards": [
+            null,
+            "g:边"
+          ]
         },
         {
           "t": "写",
@@ -42180,7 +43570,11 @@
           "t": "，"
         },
         {
-          "t": "旁边"
+          "t": "旁边",
+          "cards": [
+            null,
+            "g:边"
+          ]
         },
         {
           "t": "是",
@@ -43612,10 +45006,7 @@
         },
         {
           "t": "左右",
-          "cards": [
-            "g:左",
-            "g:右"
-          ],
+          "id": "w:左右@cn",
           "py": "zuǒyòu"
         },
         {
@@ -46761,7 +48152,7 @@
           "t": "身边",
           "cards": [
             "g:身",
-            null
+            "g:边"
           ]
         },
         {
@@ -47243,7 +48634,7 @@
         {
           "t": "南北",
           "cards": [
-            null,
+            "g:南",
             "g:北"
           ]
         },
@@ -47376,7 +48767,7 @@
         {
           "t": "南北",
           "cards": [
-            null,
+            "g:南",
             "g:北"
           ]
         },
@@ -48600,10 +49991,7 @@
         },
         {
           "t": "左右",
-          "cards": [
-            "g:左",
-            "g:右"
-          ]
+          "id": "w:左右@cn"
         },
         {
           "t": "相",
@@ -51105,7 +52493,8 @@
           "id": "g:里"
         },
         {
-          "t": "刚"
+          "t": "刚",
+          "id": "g:刚"
         },
         {
           "t": "插"
@@ -51310,7 +52699,7 @@
         {
           "t": "边角",
           "cards": [
-            null,
+            "g:边",
             "g:角"
           ]
         },
