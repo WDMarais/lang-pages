@@ -212,5 +212,8 @@ body.toc-open #lesson-toc { transform: none; }
 #lesson-toc .toc-subs li.on > a { font-weight: 700; }
 /* wide: the sidebar stays put beside the 860px column, and the drawer button goes */
 body.toc-wide #lesson-toc { transform: none; box-shadow: none; top: 4.5rem; width: calc((100vw - 860px) / 2 - 1.5rem);
-  max-width: 19rem; background: transparent; border-right: none; padding-top: 1.2rem; }
+  max-width: 19rem; padding-top: 1.2rem;
+  /* its own card, not see-through: the page behind it changes (the dark cover, white and cream sections) */
+  bottom: auto; max-height: calc(100vh - 6rem); border: 1px solid var(--border); border-left: none;
+  border-radius: 0 10px 10px 0; box-shadow: 0 .3rem 1.2rem rgba(0,0,0,.08); }
 body.toc-wide #tocBtn { display: none; }
