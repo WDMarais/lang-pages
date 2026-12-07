@@ -14930,6 +14930,966 @@
       ],
       "src": "lesson:lx",
       "checked": false
+    },
+    {
+      "id": "jm-cut-01-cn",
+      "lang": "cn",
+      "text": "用剪刀把纸剪开。",
+      "en": "Cut the paper open with scissors.",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "用",
+          "g": "用"
+        },
+        {
+          "t": "剪刀",
+          "w": "剪刀"
+        },
+        {
+          "t": "把",
+          "g": "把"
+        },
+        {
+          "t": "纸",
+          "g": "纸"
+        },
+        {
+          "t": "剪",
+          "g": "剪"
+        },
+        {
+          "t": "开",
+          "g": "开"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-cut-02-cn",
+      "lang": "cn",
+      "text": "先剪切，再粘贴。",
+      "en": "Cut first, then paste.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "xian-zai"
+      ],
+      "seg": [
+        {
+          "t": "先",
+          "g": "先"
+        },
+        {
+          "t": "剪切",
+          "w": "剪切"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "g": "再"
+        },
+        {
+          "t": "粘贴",
+          "w": "粘贴"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-copy-01-cn",
+      "lang": "cn",
+      "text": "先复制，再粘贴。",
+      "en": "Copy first, then paste.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "xian-zai"
+      ],
+      "seg": [
+        {
+          "t": "先",
+          "g": "先"
+        },
+        {
+          "t": "复制",
+          "w": "复制"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "g": "再"
+        },
+        {
+          "t": "粘贴",
+          "w": "粘贴"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-paste-01-cn",
+      "lang": "cn",
+      "text": "把福字贴到门上。",
+      "en": "Stick the 福 character onto the door.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "ba-v-dao"
+      ],
+      "seg": [
+        {
+          "t": "把",
+          "g": "把"
+        },
+        {
+          "t": "福",
+          "w": "福"
+        },
+        {
+          "t": "字",
+          "g": "字"
+        },
+        {
+          "t": "贴",
+          "g": "贴"
+        },
+        {
+          "t": "到",
+          "g": "到"
+        },
+        {
+          "t": "门",
+          "w": "门"
+        },
+        {
+          "t": "上",
+          "g": "上"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-paste-02-cn",
+      "lang": "cn",
+      "text": "把这些字粘贴到文件里。",
+      "en": "Paste these words into the document.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "ba-v-dao"
+      ],
+      "seg": [
+        {
+          "t": "把",
+          "g": "把"
+        },
+        {
+          "t": "这些",
+          "w": "这些"
+        },
+        {
+          "t": "字",
+          "g": "字"
+        },
+        {
+          "t": "粘贴",
+          "w": "粘贴"
+        },
+        {
+          "t": "到",
+          "g": "到"
+        },
+        {
+          "t": "文件",
+          "w": "文件"
+        },
+        {
+          "t": "里",
+          "g": "里"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-drag-01-cn",
+      "lang": "cn",
+      "text": "他把箱子拖到门口。",
+      "en": "He drags the box to the doorway.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "ba-v-dao"
+      ],
+      "seg": [
+        {
+          "t": "他",
+          "g": "他"
+        },
+        {
+          "t": "把",
+          "g": "把"
+        },
+        {
+          "t": "箱子",
+          "w": "箱子"
+        },
+        {
+          "t": "拖",
+          "w": "拖"
+        },
+        {
+          "t": "到",
+          "g": "到"
+        },
+        {
+          "t": "门口",
+          "w": "门口"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-drag-02-cn",
+      "lang": "cn",
+      "text": "把文件拖到回收站里。",
+      "en": "Drag the file into the recycle bin.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "ba-v-dao"
+      ],
+      "seg": [
+        {
+          "t": "把",
+          "g": "把"
+        },
+        {
+          "t": "文件",
+          "w": "文件"
+        },
+        {
+          "t": "拖",
+          "w": "拖"
+        },
+        {
+          "t": "到",
+          "g": "到"
+        },
+        {
+          "t": "回收站",
+          "w": "回收站"
+        },
+        {
+          "t": "里",
+          "g": "里"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-delete-01-cn",
+      "lang": "cn",
+      "text": "确定要删除吗？",
+      "en": "Are you sure you want to delete it?",
+      "src": "deck:jie-mian",
+      "cx": [
+        "queding-yao-ma"
+      ],
+      "seg": [
+        {
+          "t": "确定",
+          "w": "确定"
+        },
+        {
+          "t": "要",
+          "g": "要"
+        },
+        {
+          "t": "删除",
+          "w": "删除"
+        },
+        {
+          "t": "吗",
+          "g": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-unload-01-cn",
+      "lang": "cn",
+      "text": "工人正在卸货。",
+      "en": "The workers are unloading the cargo.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "zhengzai-v"
+      ],
+      "seg": [
+        {
+          "t": "工人",
+          "w": "工人"
+        },
+        {
+          "t": "正在",
+          "w": "正在"
+        },
+        {
+          "t": "卸货",
+          "w": "卸货"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-unload-02-cn",
+      "lang": "cn",
+      "text": "电脑正在卸载这个游戏。",
+      "en": "The computer is uninstalling this game.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "zhengzai-v"
+      ],
+      "seg": [
+        {
+          "t": "电脑",
+          "w": "电脑"
+        },
+        {
+          "t": "正在",
+          "w": "正在"
+        },
+        {
+          "t": "卸载",
+          "w": "卸载"
+        },
+        {
+          "t": "这个",
+          "w": "这个"
+        },
+        {
+          "t": "游戏",
+          "w": "游戏"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-save-01-cn",
+      "lang": "cn",
+      "text": "我每个月都存钱。",
+      "en": "I save money every month.",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "我",
+          "g": "我"
+        },
+        {
+          "t": "每个",
+          "w": "每个"
+        },
+        {
+          "t": "月",
+          "g": "月"
+        },
+        {
+          "t": "都",
+          "g": "都"
+        },
+        {
+          "t": "存钱",
+          "w": "存钱"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-save-02-cn",
+      "lang": "cn",
+      "text": "先存档，再退出。",
+      "en": "Save first, then quit.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "xian-zai"
+      ],
+      "seg": [
+        {
+          "t": "先",
+          "g": "先"
+        },
+        {
+          "t": "存档",
+          "w": "存档"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "g": "再"
+        },
+        {
+          "t": "退出",
+          "w": "退出"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-quit-01-cn",
+      "lang": "cn",
+      "text": "确定要退出吗？",
+      "en": "Are you sure you want to quit?",
+      "src": "deck:jie-mian",
+      "cx": [
+        "queding-yao-ma"
+      ],
+      "seg": [
+        {
+          "t": "确定",
+          "w": "确定"
+        },
+        {
+          "t": "要",
+          "g": "要"
+        },
+        {
+          "t": "退出",
+          "w": "退出"
+        },
+        {
+          "t": "吗",
+          "g": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-shut-01-cn",
+      "lang": "cn",
+      "text": "确定要关闭窗口吗？",
+      "en": "Are you sure you want to close the window?",
+      "src": "deck:jie-mian",
+      "cx": [
+        "queding-yao-ma"
+      ],
+      "seg": [
+        {
+          "t": "确定",
+          "w": "确定"
+        },
+        {
+          "t": "要",
+          "g": "要"
+        },
+        {
+          "t": "关闭",
+          "w": "关闭"
+        },
+        {
+          "t": "窗口",
+          "w": "窗口"
+        },
+        {
+          "t": "吗",
+          "g": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-open-01-cn",
+      "lang": "cn",
+      "text": "门打不开。",
+      "en": "The door won't open.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "v-bu-c"
+      ],
+      "seg": [
+        {
+          "t": "门",
+          "w": "门"
+        },
+        {
+          "t": "打",
+          "g": "打"
+        },
+        {
+          "t": "不",
+          "g": "不"
+        },
+        {
+          "t": "开",
+          "g": "开"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-open-02-cn",
+      "lang": "cn",
+      "text": "这个文件打不开。",
+      "en": "This file won't open.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "v-bu-c"
+      ],
+      "seg": [
+        {
+          "t": "这个",
+          "w": "这个"
+        },
+        {
+          "t": "文件",
+          "w": "文件"
+        },
+        {
+          "t": "打",
+          "g": "打"
+        },
+        {
+          "t": "不",
+          "g": "不"
+        },
+        {
+          "t": "开",
+          "g": "开"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-press-01-cn",
+      "lang": "cn",
+      "text": "按一下这个按钮。",
+      "en": "Press this button.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "v-yixia"
+      ],
+      "seg": [
+        {
+          "t": "按",
+          "g": "按"
+        },
+        {
+          "t": "一下",
+          "w": "一下"
+        },
+        {
+          "t": "这个",
+          "w": "这个"
+        },
+        {
+          "t": "按钮",
+          "w": "按钮"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-click-01-cn",
+      "lang": "cn",
+      "text": "用鼠标点击一下。",
+      "en": "Click once with the mouse.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "v-yixia"
+      ],
+      "seg": [
+        {
+          "t": "用",
+          "g": "用"
+        },
+        {
+          "t": "鼠标",
+          "w": "鼠标"
+        },
+        {
+          "t": "点击",
+          "w": "点击"
+        },
+        {
+          "t": "一下",
+          "w": "一下"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-pause-01-cn",
+      "lang": "cn",
+      "text": "按一下键盘，游戏就暂停了。",
+      "en": "Press a key and the game pauses.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "v-yixia"
+      ],
+      "seg": [
+        {
+          "t": "按",
+          "g": "按"
+        },
+        {
+          "t": "一下",
+          "w": "一下"
+        },
+        {
+          "t": "键盘",
+          "w": "键盘"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "游戏",
+          "w": "游戏"
+        },
+        {
+          "t": "就",
+          "g": "就"
+        },
+        {
+          "t": "暂停",
+          "w": "暂停"
+        },
+        {
+          "t": "了",
+          "g": "了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-rest-01-cn",
+      "lang": "cn",
+      "text": "休息一下，再继续。",
+      "en": "Rest a moment, then carry on.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "v-yixia"
+      ],
+      "seg": [
+        {
+          "t": "休息",
+          "w": "休息"
+        },
+        {
+          "t": "一下",
+          "w": "一下"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "g": "再"
+        },
+        {
+          "t": "继续",
+          "w": "继续"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-load-01-cn",
+      "lang": "cn",
+      "text": "游戏正在加载。",
+      "en": "The game is loading.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "zhengzai-v"
+      ],
+      "seg": [
+        {
+          "t": "游戏",
+          "w": "游戏"
+        },
+        {
+          "t": "正在",
+          "w": "正在"
+        },
+        {
+          "t": "加载",
+          "w": "加载"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-download-01-cn",
+      "lang": "cn",
+      "text": "先下载，再安装。",
+      "en": "Download first, then install.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "xian-zai"
+      ],
+      "seg": [
+        {
+          "t": "先",
+          "g": "先"
+        },
+        {
+          "t": "下载",
+          "w": "下载"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "g": "再"
+        },
+        {
+          "t": "安装",
+          "w": "安装"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-update-01-cn",
+      "lang": "cn",
+      "text": "电脑正在更新。",
+      "en": "The computer is updating.",
+      "src": "deck:jie-mian",
+      "cx": [
+        "zhengzai-v"
+      ],
+      "seg": [
+        {
+          "t": "电脑",
+          "w": "电脑"
+        },
+        {
+          "t": "正在",
+          "w": "正在"
+        },
+        {
+          "t": "更新",
+          "w": "更新"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-bright-01-cn",
+      "lang": "cn",
+      "text": "天亮了。",
+      "en": "It's light out (day has broken).",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "天",
+          "g": "天"
+        },
+        {
+          "t": "亮",
+          "g": "亮"
+        },
+        {
+          "t": "了",
+          "g": "了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-bright-02-cn",
+      "lang": "cn",
+      "text": "屏幕太亮了。",
+      "en": "The screen is too bright.",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "屏幕",
+          "w": "屏幕"
+        },
+        {
+          "t": "太",
+          "w": "太"
+        },
+        {
+          "t": "亮",
+          "g": "亮"
+        },
+        {
+          "t": "了",
+          "g": "了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-mute-01-cn",
+      "lang": "cn",
+      "text": "音量太大了，静音吧。",
+      "en": "The volume is too loud; mute it.",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "音量",
+          "w": "音量"
+        },
+        {
+          "t": "太",
+          "w": "太"
+        },
+        {
+          "t": "大",
+          "g": "大"
+        },
+        {
+          "t": "了",
+          "g": "了",
+          "py": "le"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "静音",
+          "w": "静音"
+        },
+        {
+          "t": "吧",
+          "g": "吧"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-password-01-cn",
+      "lang": "cn",
+      "text": "密码不对。",
+      "en": "The password is wrong.",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "密码",
+          "w": "密码"
+        },
+        {
+          "t": "不对",
+          "w": "不对"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
+    },
+    {
+      "id": "jm-back-01-cn",
+      "lang": "cn",
+      "text": "返回上一页。",
+      "en": "Go back to the previous page.",
+      "src": "deck:jie-mian",
+      "seg": [
+        {
+          "t": "返回",
+          "w": "返回"
+        },
+        {
+          "t": "上",
+          "g": "上"
+        },
+        {
+          "t": "一",
+          "g": "一"
+        },
+        {
+          "t": "页",
+          "w": "页"
+        },
+        {
+          "t": "。"
+        }
+      ],
+      "checked": false
     }
   ]
 }

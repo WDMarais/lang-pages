@@ -31,7 +31,8 @@ const ROLES = {
 //   clusters    cf:…/cg: id  → cluster record (authored association; n-ary payload)
 //   confusOf    node id      → [clusters] the node is in, type=confusable (look-alikes)
 //   cognateOf   node id      → [clusters] the node is in, type=cognate (shared origin)
-//   sentOf      node id      → [sentence nodes] that use the word or glyph (`uses` edges)
+//   sentOf      node id      → [sentence nodes] that use the word, glyph or construction (`uses` edges)
+//   cxOf        node id      → [construction nodes] built on the word or glyph (把 → 把〈东西〉〈动作〉到〈地方〉)
 // `base` is the site root as seen from the page: '..' for a page one dir deep (the
 // default), '' (absolute /data/…) for pages deeper than that, e.g. the class lessons.
 function loadGraph(base = '..') {
@@ -43,7 +44,7 @@ function loadGraph(base = '..') {
     const G = {
       nodes: nd.nodes, byGlyph: {}, byId: {}, bindById: {}, refLabel: {},
       denotesOf: {}, parts: {}, appears: {}, vocabOf: {}, refOf: {},
-      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {}, drawnAs: {}, sentOf: {},
+      clusters: {}, confusOf: {}, cognateOf: {}, refImg: {}, roleOf: {}, drawnAs: {}, sentOf: {}, cxOf: {},
     };
     bd.bindings.forEach(b => (G.bindById[b.id] = b));
     nd.nodes.forEach(n => {
@@ -73,7 +74,12 @@ function loadGraph(base = '..') {
         if (e.role) { G.roleOf[`${f}>${t}`] = e.role; }
         if (e.as) { G.drawnAs[`${f}>${t}`] = e.as; }
       } else if (e.kind === 'uses') {
-        if (G.byId[e.from]) { (G.sentOf[e.to] = G.sentOf[e.to] || []).push(G.byId[e.from]); }
+        // a construction's own parts (x:… → 把) feed cxOf; a sentence → anything feeds
+        // sentOf, so sentOf['x:…'] is the sentences that use a construction
+        const from = G.byId[e.from];
+        if (!from) { return; }
+        const idx = from.kind === 'construction' ? G.cxOf : G.sentOf;
+        (idx[e.to] = idx[e.to] || []).push(from);
       } else if (e.kind === 'denotes' && e.from.startsWith('g:')) {
         // keep the FIRST denotes edge — that is sense 0 (the readings-block referent).
         // A polysemous glyph emits one edge per sense (生 → r:life, then r:raw); the 义
