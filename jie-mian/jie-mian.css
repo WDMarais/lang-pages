@@ -1,0 +1,89 @@
+/* /jie-mian/ — 界面: hands → screen pairs, patterns, a settings screen */
+.cover-meta a { color: inherit; }
+
+/* tokens: a tappable word or character; pinyin rides above when 显示拼音 is on */
+.jm-tok[data-id] { cursor: pointer; border-bottom: 1px dotted var(--border); }
+.jm-tok[data-id]:hover, .jm-tok[data-id]:focus-visible { border-bottom-color: var(--red); color: var(--red); outline: none; }
+.jm-tok.hit { background: #FBEFD5; border-bottom: 2px solid var(--gold); }
+.jm-tok rt { display: none; font-size: 0.5em; color: var(--red); }
+body.show-py .jm-tok rt { display: ruby-text; }
+
+.jm-sent { flex: 1; min-width: 0; display: flex; align-items: flex-start; gap: .6rem; }
+.jm-txt { flex: 1; min-width: 0; }
+.jm-zh { font-size: calc(1rem * var(--scale)); line-height: 1.9; color: var(--ink); }
+.jm-sent > .vplay { margin: .45rem 0 0; flex: none; }
+.jm-en { color: var(--muted); font-size: var(--fs-small); margin-top: .15rem; }
+
+/* the pairs and patterns use more of the screen, so each sentence fits on one line */
+.wrap.jm-wide { max-width: 1440px; }
+
+/* 1. pairs */
+.jm-pairs { display: flex; flex-direction: column; gap: .9rem; }
+.jm-pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .8rem; align-items: stretch; }
+.jm-side { display: flex; gap: .7rem; align-items: flex-start; padding: .8rem 1rem; border-radius: 8px; border: 1px solid var(--border); }
+.jm-hand { background: #FBF6EC; border-left: 3px solid var(--gold); }
+.jm-scr  { background: #EEF1F7; border-left: 3px solid var(--navy); }
+.jm-ico { font-size: 1.4rem; line-height: 2; }
+.jm-arrow { align-self: center; color: var(--gold); font-size: 1.6rem; }
+.jm-h3 { margin: 2.2rem 0 .8rem; color: var(--navy); font-size: var(--fs-label-zh); font-weight: 600; }
+.jm-solo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 560px), 1fr)); gap: .8rem; }
+
+/* 2. patterns */
+.jm-cx { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 600px), 1fr)); gap: 1rem; }
+.jm-cxcard { background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--red); border-radius: 10px; padding: 1.1rem 1.2rem; }
+.jm-frame { font-size: calc(1.15rem * var(--scale)); color: var(--navy); line-height: 1.8; }
+.jm-lit { font-weight: 700; color: var(--red); }
+.jm-slot { display: inline-block; border: 1.5px dashed var(--muted); border-radius: 6px; padding: 0 .35em; margin: 0 .15em;
+           font-size: .62em; color: var(--muted); vertical-align: middle; line-height: 1.7; }
+.jm-cxs { display: flex; flex-direction: column; gap: .5rem; margin-top: .8rem; padding-top: .7rem; border-top: 1px solid var(--border); }
+
+/* 3. the settings screen */
+.jm-modes { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-bottom: 1rem; }
+.jm-mode, .jm-peek { border: 1px solid var(--border); background: var(--white); color: var(--navy); border-radius: 999px;
+                     padding: .35rem 1rem; cursor: pointer; font-family: inherit; font-size: var(--fs-label-zh); }
+.jm-mode.on { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.jm-q { display: inline-flex; align-items: center; gap: .6rem; font-size: var(--fs-label-zh); color: var(--navy); }
+.jm-q .vplay { margin: 0; font-size: 1.2rem; }
+.jm-score { color: var(--muted); font-size: var(--fs-small); }
+
+.jm-win { max-width: 560px; border-radius: 12px; overflow: hidden; background: #22262E; color: #E8EAF0;
+          box-shadow: 0 10px 30px rgba(0,0,0,.18); font-size: calc(.95rem * var(--scale)); }
+.jm-bar { display: flex; justify-content: space-between; align-items: center; padding: .7rem 1rem; background: #181B21; }
+.jm-x { background: none; border: none; color: #E8EAF0; font-size: 1.4rem; cursor: pointer; }
+.jm-body { padding: .4rem 1rem; }
+.jm-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid #333844; }
+.jm-row:last-child { border-bottom: none; }
+.jm-ctl { flex: 0 1 50%; display: flex; justify-content: flex-end; }
+.jm-ctl input[type=range] { width: 100%; accent-color: var(--gold); }
+.jm-ctl select { background: #333844; color: #E8EAF0; border: none; border-radius: 6px; padding: .25rem .5rem; font: inherit; font-size: .8em; }
+.jm-sw input { display: none; }
+.jm-sw i { display: inline-block; width: 2.6rem; height: 1.4rem; border-radius: 1rem; background: #4A5060; position: relative; cursor: pointer; }
+.jm-sw i::after { content: ''; position: absolute; top: .15rem; left: .15rem; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #fff; transition: left .15s; }
+.jm-sw input:checked + i { background: var(--gold); }
+.jm-sw input:checked + i::after { left: 1.35rem; }
+.jm-foot { display: flex; gap: .6rem; padding: .8rem 1rem; background: #181B21; }
+.jm-gap { flex: 1; }
+.jm-btn { background: #333844; color: #E8EAF0; border: none; border-radius: 6px; padding: .4rem 1.1rem; font: inherit; cursor: pointer; }
+.jm-ok { background: var(--gold); color: #181B21; }
+.jm-lab { cursor: pointer; border-radius: 4px; outline-offset: 3px; }
+.jm-lab:hover, .jm-lab:focus-visible { outline: 2px solid var(--gold); }
+.jm-lab.right { outline: 3px solid #4CAF6A; }
+.jm-lab.wrong { outline: 3px solid var(--red); animation: jm-shake .3s; }
+@keyframes jm-shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+
+/* the tip */
+.jm-tip { position: absolute; z-index: 300; background: var(--white); border: 1px solid var(--border); border-radius: 10px;
+          box-shadow: 0 8px 24px rgba(0,0,0,.14); padding: .9rem 1rem; }
+.jm-tip-top { display: flex; align-items: center; gap: .6rem; }
+.jm-tip-zh { font-size: calc(1.4rem * var(--scale)); color: var(--navy); }
+.jm-tip-py { color: var(--red); font-size: 1.1rem; }
+.jm-tip-top .vplay { margin: 0; }
+.jm-tip-go { margin-left: auto; color: var(--navy); text-decoration: none; font-size: 1.2rem; }
+.jm-tip-gloss { color: var(--muted); margin: .3rem 0 .2rem; }
+.jm-tip-s { font-size: 1.15rem; line-height: 1.8; border-top: 1px solid var(--border); padding-top: .4rem; margin-top: .4rem; }
+
+/* a pair stacks (hands above screen) well before its sentences would wrap */
+@media (max-width: 1300px) {
+  .jm-pair { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+  .jm-arrow { transform: rotate(90deg); justify-self: center; line-height: 1; }
+}

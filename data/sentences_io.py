@@ -14,13 +14,26 @@ words.json surface for that language, or a JP dictionary form) or, failing a wor
 to a glyph (`g`). Links are page-independent; a page derives its own highlights
 from them (e.g. "contains this page's radical").
 
+A record may also name the constructions it uses (`cx`, ids in data/constructions.json):
+a construction is a grammar pattern, a frame with slots, such as 把〈东西〉〈动作〉到〈地方〉.
+Its fixed text (the literals outside 〈…〉) must appear in the sentence, in order:
+
+    constructions.json: {"id": "ba-v-dao", "lang": "cn", "frame": "把〈东西〉〈动作〉到〈地方〉",
+                         "parts": ["把", "到"], "en": "move something to a place"}
+    sentences.json:     {"id": "jm-drag-01-cn", ..., "cx": ["ba-v-dao"]}
+
 Ids are opaque handles. Stdlib only: the build imports this; segmenting (jieba,
 fugashi) lives in data/sentences.py, run with uv.
 """
+import re
+
 from paths import DATA, read_json
 
 PATH = DATA / "sentences.json"
+CX_PATH = DATA / "constructions.json"
 LANGS = ("cn", "jp")
+SLOT = re.compile(r"〈[^〉]*〉")
+PUNCT = re.compile(r"[\s，。？！、：；,.?!:;…]")
 
 
 def load():
@@ -28,6 +41,40 @@ def load():
     if not PATH.exists():
         return {}
     return {s["id"]: s for s in read_json(PATH)["sentences"]}
+
+
+def voiced(rec):
+    """Does this record get a clip in the sentence bank? Deck sentences (src deck:…) do:
+    a deck page plays each line. Lesson lines have their own recordings; photo captions
+    are read, not heard."""
+    return (rec.get("src") or "").startswith("deck:")
+
+
+def load_constructions():
+    """{id: construction}; {} when the store doesn't exist yet."""
+    if not CX_PATH.exists():
+        return {}
+    return {c["id"]: c for c in read_json(CX_PATH)["constructions"]}
+
+
+def frame_literals(frame):
+    """A frame's fixed text, slot by slot, punctuation dropped: 先〈A〉，再〈B〉 → ['先', '再']."""
+    return [x for x in (PUNCT.sub("", s) for s in SLOT.split(frame)) if x]
+
+
+def frame_slots(frame):
+    return [s[1:-1] for s in SLOT.findall(frame)]
+
+
+def fits(frame, text):
+    """Does text contain the frame's literals in order (with anything between them)?"""
+    pos, text = 0, PUNCT.sub("", text)
+    for lit in frame_literals(frame):
+        i = text.find(lit, pos)
+        if i < 0:
+            return False
+        pos = i + len(lit)
+    return True
 
 
 def forms(symbols):

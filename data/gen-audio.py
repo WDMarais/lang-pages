@@ -43,6 +43,7 @@ from paths import ROOT, DATA, read_json, write_json
 from symbols_io import load_symbols, resolve_senses
 from phonetics import bank as cn_bank, audio_key, multi_key, sentence_key, word_key
 from phonetics_jp import kana_key, yomi_key, yomi_text
+import sentences_io
 
 CN_VOICE = "zh-CN-XiaoxiaoNeural"
 JP_VOICE = "ja-JP-NanamiNeural"
@@ -220,6 +221,11 @@ def sent_bank_jobs():
         said = c.get("say") or c.get("cn")
         if said:
             text.setdefault(sentence_key("cn", said), ("cn", said))
+    # Deck sentences (data/sentences.json, sentences_io.voiced): build-graph stamps the
+    # same key on the sentence node as `audioKey`.
+    for rec in sentences_io.load().values():
+        if sentences_io.voiced(rec) and rec["lang"] in voices:
+            text.setdefault(sentence_key(rec["lang"], rec["text"]), (rec["lang"], rec["text"]))
     return [Job(voices[lang], t, AUDIO / "sent" / f"{k}.mp3")
             for k, (lang, t) in sorted(text.items())]
 

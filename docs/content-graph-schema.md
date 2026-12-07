@@ -257,6 +257,36 @@ srs-tool's type-based slots (see Projection).
   `isa` edges is a category and gets a `/kinds/<slug>/` page. Acyclic; checked by
   `check-source.py` `check_kinds`. Design and grading rules: `docs/category-referents.md`.
 
+## Sentences and constructions
+
+- **`sentence`** nodes come from `data/sentences.json` (loader and format:
+  `data/sentences_io.py`). Each has a `uses` edge to every word or glyph card its tokens
+  link to.
+- **`construction`** nodes are grammar patterns, from `data/constructions.json`. A
+  construction is a **frame with slots**: fixed text plus 〈slot〉 markers named in the
+  target language.
+
+  ```jsonc
+  { "id": "ba-v-dao", "lang": "cn", "frame": "把〈东西〉〈动作〉到〈地方〉",
+    "parts": ["把", "到"], "en": "move or put something to a place, by some action" }
+  ```
+
+  - **`parts`** are the fixed words or glyphs the frame is built on. The build gives the
+    construction a `uses` edge to each (`x:ba-v-dao → g:把`), resolved the same way as a
+    sentence token: the word if it exists, else its glyph cards.
+  - **A sentence names its constructions** in `cx` (`"cx": ["ba-v-dao"]`), which gives it a
+    `uses` edge to each one. The gate checks that the frame's fixed text appears in the
+    sentence in order (把…到…), so a wrong tag fails the build.
+  - A tagger or LLM may suggest `cx`; a person confirms it. This is the same
+    `checked` flow as a sentence's cut.
+- **Phrases stay words.** A multi-glyph chunk (按一下, 回收站) is a word in `words.json`. A
+  construction is only for the pattern with open slots.
+- **One chain for scheduling.** `uses` and `composes` together form a single path down:
+  sentence → construction / word → glyph → part. This is the path that credit and ordering
+  walk (board item graph-srs-beyond-glyphs.md).
+- **Pages:** in `shared/graphdata.js`, `G.sentOf['x:…']` lists the sentences that use a
+  construction, and `G.cxOf['g:把']` lists the constructions built on a glyph or word.
+
 ## Worked cluster: 木
 
 ```jsonc

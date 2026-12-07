@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>界面 · Interface Words</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/jie-mian/jie-mian.css">
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="pyBtn" onclick="togglePy()">显示拼音</button>
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover cover-slim">
+  <div class="cover-title">界面</div>
+  <div class="cover-py">jièmiàn</div>
+  <div class="cover-sub">手上做的事，屏幕上也做：剪、贴、拖、存、卸。
+    <span class="en">What your hands do, the screen does too: cut, paste, drag, save, unload.</span></div>
+  <div class="cover-meta"><a href="/graph/sentences/#deck:jie-mian">句图 · sentence graph</a></div>
+</header>
+
+<section class="bg-white">
+  <div class="wrap jm-wide">
+    <div class="sec-label">手上 → 屏幕上 <span class="en">· hands first, then the screen</span></div>
+    <h2>一对一对</h2>
+    <div class="sec-rule"></div>
+    <div id="pairs" class="jm-pairs"></div>
+    <div id="solo" class="jm-solo"></div>
+  </div>
+</section>
+
+<section class="bg-cream">
+  <div class="wrap jm-wide">
+    <div class="sec-label">句型 <span class="en">· patterns: the fixed part stays, the boxes change</span></div>
+    <h2>句型</h2>
+    <div class="sec-rule"></div>
+    <div id="cx" class="jm-cx"></div>
+  </div>
+</section>
+
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-label">设置 <span class="en">· a settings screen: listen, then tap the right control</span></div>
+    <h2>找一找</h2>
+    <div class="sec-rule"></div>
+    <div id="screen"></div>
+  </div>
+</section>
+
+<div id="tip" class="jm-tip" hidden></div>
+
+<footer>
+  <div>界面 · 2026</div>
+</footer>
+
+<script src="/shared/base.js"></script>
+<script src="/shared/graphdata.js"></script>
+<script src="/jie-mian/jie-mian.js"></script>
+</body>
+</html>

@@ -576,15 +576,34 @@ def build():
                 nodes[rid]["category"] = entry["category"]
             edges.append({"from": cid, "to": rid, "kind": "about"})
 
+    # Constructions (data/constructions.json, data/sentences_io.py): one `construction`
+    # node per grammar pattern (a frame with slots), with a `uses` edge to each of its
+    # fixed parts (a word, else the glyph cards). Built before the sentences, which
+    # point at them. Not in `to_card`.
+    lex = sentences_io.lexicon()
+    for c in sentences_io.load_constructions().values():
+        xid = f"x:{c['id']}"
+        nodes[xid] = {"id": xid, "kind": "construction", "lang": c["lang"], "frame": c["frame"],
+                      "slots": sentences_io.frame_slots(c["frame"]),
+                      **({"en": c["en"]} if c.get("en") else {}),
+                      **({"note": c["note"]} if c.get("note") else {})}
+        used = []
+        for t in sentences_io.tokens({"lang": c["lang"], "seg": [{"t": p, "w": p} for p in c.get("parts", [])]}, lex):
+            for tid in ([t["id"]] if not t.get("miss") else t.get("cards") or []):
+                if tid and tid in nodes and tid not in used:
+                    used.append(tid)
+        edges += [{"from": xid, "to": tid, "kind": "uses"} for tid in used]
+
     # Sentences (data/sentences.json, data/sentences_io.py): one `sentence` node per
     # record, with a `uses` edge to each word or glyph card its tokens link to (a word
-    # not in the graph yet reaches its carded characters instead). Not in `to_card`.
-    lex = sentences_io.lexicon()
+    # not in the graph yet reaches its carded characters instead), and one to each
+    # construction it names in `cx`. Not in `to_card`.
     for rec in sentences_io.load().values():
         sid = f"s:{rec['id']}"
         nodes[sid] = {"id": sid, "kind": "sentence", "lang": rec["lang"], "text": rec["text"],
                       **({"en": rec["en"]} if rec.get("en") else {}),
-                      **({"src": rec["src"]} if rec.get("src") else {})}
+                      **({"src": rec["src"]} if rec.get("src") else {}),
+                      **({"audioKey": sentence_key(rec["lang"], rec["text"])} if sentences_io.voiced(rec) else {})}
         # the node keeps its tokens, so a page marks the word it was reached by (not a
         # substring: 吸烟区 inside 非吸烟区) and can show pinyin: {t, id?, cards?, py?}
         used, seg = [], []
@@ -603,6 +622,7 @@ def build():
                 tok["py"] = src["py"]
             seg.append(tok)
         nodes[sid]["seg"] = seg
+        used += [f"x:{x}" for x in rec.get("cx", []) if f"x:{x}" in nodes]
         edges += [{"from": sid, "to": tid, "kind": "uses"} for tid in used]
 
     return list(nodes.values()), bindings, edges, clusters
@@ -666,7 +686,8 @@ def main():
           f"{sum(1 for n in nodes if n['kind']=='word')} word"
           + (f", {entities} entity" if entities else "")
           + f", {sum(1 for n in nodes if n['kind']=='claim')} claim"
-          + f", {sum(1 for n in nodes if n['kind']=='sentence')} sentence)")
+          + f", {sum(1 for n in nodes if n['kind']=='sentence')} sentence"
+          + f", {sum(1 for n in nodes if n['kind']=='construction')} construction)")
     print(f"bindings: {len(bindings)}")
     composes = [e for e in edges if e["kind"] == "composes"]
     print(f"edges:    {len(edges)}  "

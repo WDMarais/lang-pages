@@ -30,6 +30,7 @@ from paths import DATA, ROOT, SYM
 from phonetics import cn_key
 from phonetics_jp import kana_key
 from addons import discover
+import sentences_io
 from symbols_io import PROGRAM_TIERS, load_program_overlays, referent_slug, word_tag, _as_list
 
 TIER_BY_KEY = {(t["source"], t["role"]): t for t in PROGRAM_TIERS}
@@ -789,6 +790,31 @@ def check_clip_families(rep):
         rep.err(f"clip-families/{family}", f"redraws clip {key!r}, which {owner} owns: give it its own key")
 
 
+def check_constructions(rep):
+    """data/constructions.json (docs/content-graph-schema.md, Constructions): each is a
+    frame with at least one 〈slot〉 and some fixed text, and every part it names is a
+    piece of that fixed text. Returns {id: construction} for the sentence check."""
+    out = {}
+    for c in sentences_io.load_constructions().values() if sentences_io.CX_PATH.exists() else []:
+        where = f"constructions.json {c.get('id')!r}"
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", c.get("id") or "") or c["id"] in out:
+            rep.err(where, "id missing, duplicated or not kebab-case")
+            continue
+        out[c["id"]] = c
+        if c.get("lang") not in ("cn", "jp"):
+            rep.err(where, f"lang {c.get('lang')!r} not cn / jp")
+        frame = c.get("frame") or ""
+        lits = sentences_io.frame_literals(frame)
+        if not sentences_io.frame_slots(frame) or not lits:
+            rep.err(where, "frame needs at least one 〈slot〉 and some fixed text")
+        if not c.get("parts"):
+            rep.err(where, "parts missing (the fixed words or glyphs the frame is built on)")
+        for p in c.get("parts", []):
+            if not any(p in lit for lit in lits):
+                rep.err(where, f"part {p!r} is not in the frame's fixed text {lits}")
+    return out
+
+
 def check_sentences(rep):
     """data/sentences.json (docs: data/sentences_io.py) and the photos that point at it.
     The cut must spell the text back exactly, and every id a photo names must exist in
@@ -814,6 +840,15 @@ def check_sentences(rep):
                 rep.err(where, "seg tokens don't spell the text back")
             if any("w" in t and "g" in t for t in seg):
                 rep.err(where, "a token links both a word (w) and a glyph (g)")
+    cxs = check_constructions(rep)
+    for r in recs:
+        for x in r.get("cx", []):
+            c = cxs.get(x)
+            if not c or c.get("lang") != r.get("lang"):
+                rep.err(f"sentences.json {r.get('id')!r}", f"cx {x!r} is not a {r.get('lang')} construction")
+            elif not sentences_io.fits(c["frame"], r.get("text", "")):
+                rep.err(f"sentences.json {r.get('id')!r}",
+                        f"cx {x!r}: the text lacks the frame's fixed parts {sentences_io.frame_literals(c['frame'])} in order")
     if not rpath.exists():
         return
     for slug, e in json.loads(rpath.read_text(encoding="utf-8")).items():

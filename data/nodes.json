@@ -5063,6 +5063,25 @@
       "label": "capital"
     },
     {
+      "id": "g:亮",
+      "kind": "glyph",
+      "glyph": "亮",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "liang4",
+      "jpAudioKey": "ryou",
+      "strokes": 9
+    },
+    {
+      "id": "r:bright",
+      "kind": "referent",
+      "label": "bright"
+    },
+    {
       "id": "g:什",
       "kind": "glyph",
       "glyph": "什",
@@ -5307,6 +5326,32 @@
       "id": "r:can",
       "kind": "referent",
       "label": "can"
+    },
+    {
+      "id": "g:传",
+      "kind": "glyph",
+      "glyph": "传",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chuan2",
+      "jpAudioKey": "tsutaeru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "傳"
+          }
+        ]
+      },
+      "strokes": 6
+    },
+    {
+      "id": "r:pass-on",
+      "kind": "referent",
+      "label": "to pass on"
     },
     {
       "id": "g:但",
@@ -5559,6 +5604,25 @@
       "label": "to supply, provide"
     },
     {
+      "id": "g:保",
+      "kind": "glyph",
+      "glyph": "保",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bao3",
+      "jpAudioKey": "tamotsu",
+      "strokes": 9
+    },
+    {
+      "id": "r:protect",
+      "kind": "referent",
+      "label": "to protect"
+    },
+    {
       "id": "g:信",
       "kind": "glyph",
       "glyph": "信",
@@ -5649,6 +5713,20 @@
         "image": ""
       },
       "cnAudioKey": "zuo4",
+      "strokes": 11
+    },
+    {
+      "id": "g:停",
+      "kind": "glyph",
+      "glyph": "停",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ting2",
+      "jpAudioKey": "tei",
       "strokes": 11
     },
     {
@@ -5889,7 +5967,7 @@
     {
       "id": "r:shut",
       "kind": "referent",
-      "label": "shut"
+      "label": "to shut"
     },
     {
       "id": "g:具",
@@ -6431,6 +6509,32 @@
       ]
     },
     {
+      "id": "g:击",
+      "kind": "glyph",
+      "glyph": "击",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ji1",
+      "jpAudioKey": "utsu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "擊"
+          }
+        ]
+      },
+      "strokes": 5
+    },
+    {
+      "id": "r:strike",
+      "kind": "referent",
+      "label": "to strike"
+    },
+    {
       "id": "g:刂",
       "kind": "glyph",
       "glyph": "刂",
@@ -6514,6 +6618,32 @@
       "id": "r:just",
       "kind": "referent",
       "label": "just"
+    },
+    {
+      "id": "g:删",
+      "kind": "glyph",
+      "glyph": "删",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shan1",
+      "jpAudioKey": "san",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "刪"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:delete",
+      "kind": "referent",
+      "label": "to delete"
     },
     {
       "id": "g:利",
@@ -6718,6 +6848,25 @@
       "id": "r:peel",
       "kind": "referent",
       "label": "to peel"
+    },
+    {
+      "id": "g:剪",
+      "kind": "glyph",
+      "glyph": "剪",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jian3",
+      "jpAudioKey": "sen",
+      "strokes": 11
+    },
+    {
+      "id": "r:cut-with-scissors",
+      "kind": "referent",
+      "label": "to cut with scissors"
     },
     {
       "id": "g:加",
@@ -7328,6 +7477,25 @@
       "cnAudioKey": "yin4",
       "jpAudioKey": "shirushi",
       "strokes": 5
+    },
+    {
+      "id": "g:卸",
+      "kind": "glyph",
+      "glyph": "卸",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xie4",
+      "jpAudioKey": "orosu",
+      "strokes": 9
+    },
+    {
+      "id": "r:unload",
+      "kind": "referent",
+      "label": "to unload"
     },
     {
       "id": "g:厅",
@@ -8228,6 +8396,32 @@
       "id": "r:listen",
       "kind": "referent",
       "label": "to listen"
+    },
+    {
+      "id": "g:启",
+      "kind": "glyph",
+      "glyph": "启",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qi3",
+      "jpAudioKey": "kei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "啟"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:open-up",
+      "kind": "referent",
+      "label": "to open up"
     },
     {
       "id": "g:吵",
@@ -9216,6 +9410,35 @@
       "frontier": true
     },
     {
+      "id": "g:复",
+      "kind": "glyph",
+      "glyph": "复",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fu4",
+      "jpAudioKey": "fuku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "復"
+          },
+          {
+            "glyph": "複"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:double",
+      "kind": "referent",
+      "label": "double"
+    },
+    {
       "id": "g:外",
       "kind": "glyph",
       "glyph": "外",
@@ -9382,6 +9605,32 @@
           "source": "https://commons.wikimedia.org/wiki/File:Horse_December_2014-1.jpg"
         }
       ]
+    },
+    {
+      "id": "g:夹",
+      "kind": "glyph",
+      "glyph": "夹",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jia1",
+      "jpAudioKey": "hasamu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "夾"
+          }
+        ]
+      },
+      "strokes": 6
+    },
+    {
+      "id": "r:hold-between",
+      "kind": "referent",
+      "label": "to hold between"
     },
     {
       "id": "g:她",
@@ -9687,6 +9936,25 @@
       "id": "r:honoured-guest",
       "kind": "referent",
       "label": "honoured guest"
+    },
+    {
+      "id": "g:密",
+      "kind": "glyph",
+      "glyph": "密",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mi4",
+      "jpAudioKey": "mitsu",
+      "strokes": 11
+    },
+    {
+      "id": "r:secret",
+      "kind": "referent",
+      "label": "secret"
     },
     {
       "id": "g:寸",
@@ -10088,6 +10356,25 @@
       "id": "r:live-reside",
       "kind": "referent",
       "label": "to live, reside"
+    },
+    {
+      "id": "g:屏",
+      "kind": "glyph",
+      "glyph": "屏",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ping2",
+      "jpAudioKey": "hei",
+      "strokes": 9
+    },
+    {
+      "id": "r:screen",
+      "kind": "referent",
+      "label": "screen"
     },
     {
       "id": "g:屮",
@@ -10596,6 +10883,32 @@
       "label": "often"
     },
     {
+      "id": "g:幕",
+      "kind": "glyph",
+      "glyph": "幕",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mu4",
+      "jpAudioKey": "maku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "幙"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:curtain",
+      "kind": "referent",
+      "label": "curtain"
+    },
+    {
       "id": "g:干",
       "kind": "glyph",
       "glyph": "干",
@@ -10944,13 +11257,6 @@
       ]
     },
     {
-      "id": "g:度",
-      "kind": "glyph",
-      "glyph": "度",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:広",
       "kind": "glyph",
       "glyph": "広",
@@ -11026,6 +11332,25 @@
       "id": "r:shop",
       "kind": "referent",
       "label": "shop"
+    },
+    {
+      "id": "g:度",
+      "kind": "glyph",
+      "glyph": "度",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "du4",
+      "jpAudioKey": "do",
+      "strokes": 9
+    },
+    {
+      "id": "r:degree-measure",
+      "kind": "referent",
+      "label": "degree, measure"
     },
     {
       "id": "g:廴",
@@ -12340,6 +12665,25 @@
       "label": "to hit"
     },
     {
+      "id": "g:把",
+      "kind": "glyph",
+      "glyph": "把",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ba3",
+      "jpAudioKey": "ha",
+      "strokes": 7
+    },
+    {
+      "id": "r:hold",
+      "kind": "referent",
+      "label": "to hold"
+    },
+    {
       "id": "g:投",
       "kind": "glyph",
       "glyph": "投",
@@ -12454,6 +12798,25 @@
       "id": "r:carry",
       "kind": "referent",
       "label": "to carry"
+    },
+    {
+      "id": "g:拖",
+      "kind": "glyph",
+      "glyph": "拖",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tuo1",
+      "jpAudioKey": "ta",
+      "strokes": 8
+    },
+    {
+      "id": "r:drag",
+      "kind": "referent",
+      "label": "to drag"
     },
     {
       "id": "g:招",
@@ -12699,6 +13062,25 @@
           "source": "https://commons.wikimedia.org/wiki/File:Man_being_hit_with_a_harisen.jpg"
         }
       ]
+    },
+    {
+      "id": "g:收",
+      "kind": "glyph",
+      "glyph": "收",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shou1",
+      "jpAudioKey": "osameru",
+      "strokes": 6
+    },
+    {
+      "id": "r:gather-in",
+      "kind": "referent",
+      "label": "to gather in"
     },
     {
       "id": "g:放",
@@ -13128,8 +13510,20 @@
       "id": "g:新",
       "kind": "glyph",
       "glyph": "新",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xin1",
+      "jpAudioKey": "atarashii",
+      "strokes": 13
+    },
+    {
+      "id": "r:new",
+      "kind": "referent",
+      "label": "new"
     },
     {
       "id": "g:方",
@@ -13322,11 +13716,6 @@
       "strokes": 8
     },
     {
-      "id": "r:bright",
-      "kind": "referent",
-      "label": "bright"
-    },
-    {
       "id": "g:星",
       "kind": "glyph",
       "glyph": "星",
@@ -13448,6 +13837,35 @@
       "id": "r:view-scenery",
       "kind": "referent",
       "label": "view, scenery"
+    },
+    {
+      "id": "g:暂",
+      "kind": "glyph",
+      "glyph": "暂",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zan4",
+      "jpAudioKey": "shibaraku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "暫"
+          },
+          {
+            "glyph": "蹔"
+          }
+        ]
+      },
+      "strokes": 12
+    },
+    {
+      "id": "r:for-a-while",
+      "kind": "referent",
+      "label": "for a while"
     },
     {
       "id": "g:曰",
@@ -14159,6 +14577,32 @@
       "label": "firewood"
     },
     {
+      "id": "g:标",
+      "kind": "glyph",
+      "glyph": "标",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "biao1",
+      "jpAudioKey": "hyou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "標"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:mark-sign",
+      "kind": "referent",
+      "label": "mark, sign"
+    },
+    {
       "id": "g:样",
       "kind": "glyph",
       "glyph": "样",
@@ -14197,6 +14641,32 @@
       "cnAudioKey": "zhuo1",
       "jpAudioKey": "taku",
       "strokes": 10
+    },
+    {
+      "id": "g:档",
+      "kind": "glyph",
+      "glyph": "档",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dang4",
+      "jpAudioKey": "tou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "檔"
+          }
+        ]
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:file-record",
+      "kind": "referent",
+      "label": "file, record"
     },
     {
       "id": "g:椒",
@@ -15424,6 +15894,25 @@
       "label": "to swim"
     },
     {
+      "id": "g:滑",
+      "kind": "glyph",
+      "glyph": "滑",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hua2",
+      "jpAudioKey": "suberu",
+      "strokes": 12
+    },
+    {
+      "id": "r:slide",
+      "kind": "referent",
+      "label": "to slide"
+    },
+    {
       "id": "g:灬",
       "kind": "glyph",
       "glyph": "灬",
@@ -16379,8 +16868,20 @@
       "id": "g:率",
       "kind": "glyph",
       "glyph": "率",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lv4",
+      "jpAudioKey": "ritsu",
+      "strokes": 11
+    },
+    {
+      "id": "r:rate-ratio",
+      "kind": "referent",
+      "label": "rate, ratio"
     },
     {
       "id": "g:玉",
@@ -17614,6 +18115,32 @@
       "strokes": 11
     },
     {
+      "id": "g:盘",
+      "kind": "glyph",
+      "glyph": "盘",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "pan2",
+      "jpAudioKey": "ban",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "盤"
+          }
+        ]
+      },
+      "strokes": 11
+    },
+    {
+      "id": "r:plate-tray",
+      "kind": "referent",
+      "label": "plate, tray"
+    },
+    {
       "id": "g:目",
       "kind": "glyph",
       "glyph": "目",
@@ -17976,11 +18503,59 @@
       "frontier": true
     },
     {
-      "id": "g:確",
+      "id": "g:码",
       "kind": "glyph",
-      "glyph": "確",
-      "tier": null,
-      "frontier": true
+      "glyph": "码",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ma3",
+      "jpAudioKey": "yaado",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "碼"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:code-number",
+      "kind": "referent",
+      "label": "code, number"
+    },
+    {
+      "id": "g:确",
+      "kind": "glyph",
+      "glyph": "确",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "que4",
+      "jpAudioKey": "tashika",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "確"
+          }
+        ]
+      },
+      "variants": [
+        "確"
+      ],
+      "strokes": 12
+    },
+    {
+      "id": "r:firm-certain",
+      "kind": "referent",
+      "label": "firm, certain"
     },
     {
       "id": "g:碗",
@@ -18428,6 +19003,32 @@
       "strokes": 8
     },
     {
+      "id": "g:窗",
+      "kind": "glyph",
+      "glyph": "窗",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chuang1",
+      "jpAudioKey": "mado",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "牎"
+          }
+        ]
+      },
+      "strokes": 12
+    },
+    {
+      "id": "r:window",
+      "kind": "referent",
+      "label": "window"
+    },
+    {
       "id": "g:立",
       "kind": "glyph",
       "glyph": "立",
@@ -18492,6 +19093,20 @@
           "source": "https://commons.wikimedia.org/wiki/File:Standing_Figure_%28Woman%29.jpg"
         }
       ]
+    },
+    {
+      "id": "g:站",
+      "kind": "glyph",
+      "glyph": "站",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhan4",
+      "jpAudioKey": "tan",
+      "strokes": 10
     },
     {
       "id": "g:竹",
@@ -18779,6 +19394,25 @@
       "glyph": "精",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:粘",
+      "kind": "glyph",
+      "glyph": "粘",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhan1",
+      "jpAudioKey": "nebaru",
+      "strokes": 11
+    },
+    {
+      "id": "r:stick",
+      "kind": "referent",
+      "label": "to stick"
     },
     {
       "id": "g:糖",
@@ -19069,6 +19703,58 @@
       "label": "to supply"
     },
     {
+      "id": "g:继",
+      "kind": "glyph",
+      "glyph": "继",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ji4",
+      "jpAudioKey": "tsugu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "繼"
+          }
+        ]
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:follow-on",
+      "kind": "referent",
+      "label": "to follow on"
+    },
+    {
+      "id": "g:续",
+      "kind": "glyph",
+      "glyph": "续",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xu4",
+      "jpAudioKey": "tsuzuku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "續"
+          }
+        ]
+      },
+      "strokes": 11
+    },
+    {
+      "id": "r:join-on",
+      "kind": "referent",
+      "label": "to join on"
+    },
+    {
       "id": "g:缶",
       "kind": "glyph",
       "glyph": "缶",
@@ -19208,13 +19894,6 @@
       "frontier": true
     },
     {
-      "id": "g:置",
-      "kind": "glyph",
-      "glyph": "置",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:罒",
       "kind": "glyph",
       "glyph": "罒",
@@ -19227,6 +19906,25 @@
       "cnExAudioKey": "de2",
       "jpExAudioKey": "kau",
       "strokes": 5
+    },
+    {
+      "id": "g:置",
+      "kind": "glyph",
+      "glyph": "置",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi4",
+      "jpAudioKey": "oku",
+      "strokes": 13
+    },
+    {
+      "id": "r:put-in-place",
+      "kind": "referent",
+      "label": "to put in place"
     },
     {
       "id": "g:羊",
@@ -21478,6 +22176,32 @@
       "label": "surface"
     },
     {
+      "id": "g:装",
+      "kind": "glyph",
+      "glyph": "装",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhuang1",
+      "jpAudioKey": "yosoou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "裝"
+          }
+        ]
+      },
+      "strokes": 12
+    },
+    {
+      "id": "r:pack-in",
+      "kind": "referent",
+      "label": "to pack in"
+    },
+    {
       "id": "g:襾",
       "kind": "glyph",
       "glyph": "襾",
@@ -23059,6 +23783,84 @@
       "frontier": true
     },
     {
+      "id": "g:账",
+      "kind": "glyph",
+      "glyph": "账",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhang4",
+      "jpAudioKey": "chou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "賬"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:account-bill",
+      "kind": "referent",
+      "label": "account, bill"
+    },
+    {
+      "id": "g:货",
+      "kind": "glyph",
+      "glyph": "货",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huo4",
+      "jpAudioKey": "ka",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "貨"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:goods",
+      "kind": "referent",
+      "label": "goods"
+    },
+    {
+      "id": "g:贴",
+      "kind": "glyph",
+      "glyph": "贴",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tie1",
+      "jpAudioKey": "haru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "貼"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:stick-on",
+      "kind": "referent",
+      "label": "to stick on"
+    },
+    {
       "id": "g:贵",
       "kind": "glyph",
       "glyph": "贵",
@@ -23513,6 +24315,32 @@
       "frontier": true
     },
     {
+      "id": "g:载",
+      "kind": "glyph",
+      "glyph": "载",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zai4",
+      "jpAudioKey": "noseru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "載"
+          }
+        ]
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:carry-a-load",
+      "kind": "referent",
+      "label": "to carry a load"
+    },
+    {
       "id": "g:较",
       "kind": "glyph",
       "glyph": "较",
@@ -23623,13 +24451,6 @@
       ]
     },
     {
-      "id": "g:辨",
-      "kind": "glyph",
-      "glyph": "辨",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:辞",
       "kind": "glyph",
       "glyph": "辞",
@@ -23654,6 +24475,25 @@
       "id": "r:spicy-hot",
       "kind": "referent",
       "label": "spicy hot"
+    },
+    {
+      "id": "g:辨",
+      "kind": "glyph",
+      "glyph": "辨",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bian4",
+      "jpAudioKey": "ben",
+      "strokes": 16
+    },
+    {
+      "id": "r:tell-apart",
+      "kind": "referent",
+      "label": "to tell apart"
     },
     {
       "id": "g:辰",
@@ -23862,6 +24702,25 @@
       "label": "near"
     },
     {
+      "id": "g:返",
+      "kind": "glyph",
+      "glyph": "返",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fan3",
+      "jpAudioKey": "kaesu",
+      "strokes": 7
+    },
+    {
+      "id": "r:go-back",
+      "kind": "referent",
+      "label": "to go back"
+    },
+    {
       "id": "g:还",
       "kind": "glyph",
       "glyph": "还",
@@ -23993,6 +24852,25 @@
         ]
       },
       "strokes": 7
+    },
+    {
+      "id": "g:退",
+      "kind": "glyph",
+      "glyph": "退",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tui4",
+      "jpAudioKey": "shirizoku",
+      "strokes": 9
+    },
+    {
+      "id": "r:step-back",
+      "kind": "referent",
+      "label": "to step back"
     },
     {
       "id": "g:送",
@@ -24483,6 +25361,32 @@
       "frontier": true
     },
     {
+      "id": "g:钮",
+      "kind": "glyph",
+      "glyph": "钮",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "niu3",
+      "jpAudioKey": "chuu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "鈕"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:button",
+      "kind": "referent",
+      "label": "button"
+    },
+    {
       "id": "g:钱",
       "kind": "glyph",
       "glyph": "钱",
@@ -24564,6 +25468,32 @@
       "id": "r:mistake",
       "kind": "referent",
       "label": "mistake"
+    },
+    {
+      "id": "g:键",
+      "kind": "glyph",
+      "glyph": "键",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jian4",
+      "jpAudioKey": "kagi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "鍵"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:keyboard-key",
+      "kind": "referent",
+      "label": "keyboard key"
     },
     {
       "id": "g:長",
@@ -24810,6 +25740,27 @@
           "source": "https://commons.wikimedia.org/wiki/File:Delicate_Iron_Gate%2C_Powerscourt%2C_County_Wicklow%2C_Ireland_-_geograph.org.uk_-_2559728.jpg"
         }
       ]
+    },
+    {
+      "id": "g:闭",
+      "kind": "glyph",
+      "glyph": "闭",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bi4",
+      "jpAudioKey": "tojiru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "閉"
+          }
+        ]
+      },
+      "strokes": 6
     },
     {
       "id": "g:问",
@@ -26029,6 +26980,32 @@
       "glyph": "顶",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:项",
+      "kind": "glyph",
+      "glyph": "项",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xiang4",
+      "jpAudioKey": "kou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "項"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:item",
+      "kind": "referent",
+      "label": "item"
     },
     {
       "id": "g:预",
@@ -28095,6 +29072,25 @@
       "frontier": true
     },
     {
+      "id": "g:默",
+      "kind": "glyph",
+      "glyph": "默",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mo4",
+      "jpAudioKey": "damaru",
+      "strokes": 16
+    },
+    {
+      "id": "r:silent",
+      "kind": "referent",
+      "label": "silent"
+    },
+    {
       "id": "g:黹",
       "kind": "glyph",
       "glyph": "黹",
@@ -29754,6 +30750,13 @@
       "frontier": true
     },
     {
+      "id": "g:专",
+      "kind": "glyph",
+      "glyph": "专",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:旦",
       "kind": "glyph",
       "glyph": "旦",
@@ -29782,9 +30785,23 @@
       "frontier": true
     },
     {
+      "id": "g:呆",
+      "kind": "glyph",
+      "glyph": "呆",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:矦",
       "kind": "glyph",
       "glyph": "矦",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:亭",
+      "kind": "glyph",
+      "glyph": "亭",
       "tier": null,
       "frontier": true
     },
@@ -29799,6 +30816,13 @@
       "id": "g:冈",
       "kind": "glyph",
       "glyph": "冈",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:册",
+      "kind": "glyph",
+      "glyph": "册",
       "tier": null,
       "frontier": true
     },
@@ -29866,6 +30890,13 @@
       "frontier": true
     },
     {
+      "id": "g:夫",
+      "kind": "glyph",
+      "glyph": "夫",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:兵",
       "kind": "glyph",
       "glyph": "兵",
@@ -29890,6 +30921,13 @@
       "id": "g:尚",
       "kind": "glyph",
       "glyph": "尚",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:莫",
+      "kind": "glyph",
+      "glyph": "莫",
       "tier": null,
       "frontier": true
     },
@@ -29978,9 +31016,23 @@
       "frontier": true
     },
     {
+      "id": "g:亲",
+      "kind": "glyph",
+      "glyph": "亲",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:免",
       "kind": "glyph",
       "glyph": "免",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:斩",
+      "kind": "glyph",
+      "glyph": "斩",
       "tier": null,
       "frontier": true
     },
@@ -30090,6 +31142,13 @@
       "frontier": true
     },
     {
+      "id": "g:囱",
+      "kind": "glyph",
+      "glyph": "囱",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:付",
       "kind": "glyph",
       "glyph": "付",
@@ -30107,6 +31166,13 @@
       "id": "g:且",
       "kind": "glyph",
       "glyph": "且",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:卖",
+      "kind": "glyph",
+      "glyph": "卖",
       "tier": null,
       "frontier": true
     },
@@ -30160,6 +31226,13 @@
       "frontier": true
     },
     {
+      "id": "g:壮",
+      "kind": "glyph",
+      "glyph": "壮",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:仑",
       "kind": "glyph",
       "glyph": "仑",
@@ -30184,13 +31257,6 @@
       "id": "g:亥",
       "kind": "glyph",
       "glyph": "亥",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:卖",
-      "kind": "glyph",
-      "glyph": "卖",
       "tier": null,
       "frontier": true
     },
@@ -30240,6 +31306,13 @@
       "id": "g:𠬤",
       "kind": "glyph",
       "glyph": "𠬤",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:丑",
+      "kind": "glyph",
+      "glyph": "丑",
       "tier": null,
       "frontier": true
     },
@@ -35259,11 +36332,6 @@
       "cnAudioKey": "hui2qu4"
     },
     {
-      "id": "r:go-back",
-      "kind": "referent",
-      "label": "to go back"
-    },
-    {
       "id": "w:下去@cn",
       "kind": "word",
       "tier": "word",
@@ -35318,7 +36386,7 @@
     {
       "id": "r:pause",
       "kind": "referent",
-      "label": "pause"
+      "label": "to pause"
     },
     {
       "id": "w:休日@jp",
@@ -40146,13 +41214,6 @@
       "frontier": true
     },
     {
-      "id": "g:保",
-      "kind": "glyph",
-      "glyph": "保",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:护",
       "kind": "glyph",
       "glyph": "护",
@@ -40202,20 +41263,6 @@
       "id": "g:理",
       "kind": "glyph",
       "glyph": "理",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:退",
-      "kind": "glyph",
-      "glyph": "退",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:货",
-      "kind": "glyph",
-      "glyph": "货",
       "tier": null,
       "frontier": true
     },
@@ -41934,6 +42981,737 @@
       "label": "to eat raw"
     },
     {
+      "id": "w:按键@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "按键",
+      "reading": "ànjiàn",
+      "gloss": "to press a key; a key (button)",
+      "cnAudioKey": "an4jian4"
+    },
+    {
+      "id": "r:press-a-key",
+      "kind": "referent",
+      "label": "to press a key"
+    },
+    {
+      "id": "w:点击@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "点击",
+      "reading": "diǎnjī",
+      "gloss": "to click",
+      "cnAudioKey": "dian3ji1"
+    },
+    {
+      "id": "r:click",
+      "kind": "referent",
+      "label": "to click"
+    },
+    {
+      "id": "w:拖@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "拖",
+      "reading": "tuō",
+      "gloss": "to drag; to pull along",
+      "cnAudioKey": "tuo1"
+    },
+    {
+      "id": "w:滑@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "滑",
+      "reading": "huá",
+      "gloss": "to slide; to swipe; slippery",
+      "cnAudioKey": "hua2"
+    },
+    {
+      "id": "w:剪刀@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "剪刀",
+      "reading": "jiǎndāo",
+      "gloss": "scissors",
+      "cnAudioKey": "jian3dao1"
+    },
+    {
+      "id": "r:scissors",
+      "kind": "referent",
+      "label": "scissors"
+    },
+    {
+      "id": "w:剪切@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "剪切",
+      "reading": "jiǎnqiē",
+      "gloss": "to cut (text, files)",
+      "cnAudioKey": "jian3qie1"
+    },
+    {
+      "id": "r:cut-to-clipboard",
+      "kind": "referent",
+      "label": "to cut"
+    },
+    {
+      "id": "w:复制@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "复制",
+      "reading": "fùzhì",
+      "gloss": "to copy",
+      "cnAudioKey": "fu4zhi4"
+    },
+    {
+      "id": "w:粘贴@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "粘贴",
+      "reading": "zhāntiē",
+      "gloss": "to paste",
+      "cnAudioKey": "zhan1tie1"
+    },
+    {
+      "id": "r:paste-from-clipboard",
+      "kind": "referent",
+      "label": "to paste"
+    },
+    {
+      "id": "w:删除@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "删除",
+      "reading": "shānchú",
+      "gloss": "to delete",
+      "cnAudioKey": "shan1chu2"
+    },
+    {
+      "id": "w:右键@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "右键",
+      "reading": "yòujiàn",
+      "gloss": "right mouse button; to right-click",
+      "cnAudioKey": "you4jian4"
+    },
+    {
+      "id": "r:right-mouse-button",
+      "kind": "referent",
+      "label": "right mouse button"
+    },
+    {
+      "id": "w:关闭@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "关闭",
+      "reading": "guānbì",
+      "gloss": "to close; to shut down",
+      "cnAudioKey": "guan1bi4"
+    },
+    {
+      "id": "w:启动@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "启动",
+      "reading": "qǐdòng",
+      "gloss": "to start up; to launch",
+      "cnAudioKey": "qi3dong4"
+    },
+    {
+      "id": "r:start-up",
+      "kind": "referent",
+      "label": "to start up"
+    },
+    {
+      "id": "w:退出@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "退出",
+      "reading": "tuìchū",
+      "gloss": "to exit; to quit",
+      "cnAudioKey": "tui4chu1"
+    },
+    {
+      "id": "r:quit",
+      "kind": "referent",
+      "label": "to exit"
+    },
+    {
+      "id": "w:暂停@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "暂停",
+      "reading": "zàntíng",
+      "gloss": "to pause",
+      "cnAudioKey": "zan4ting2"
+    },
+    {
+      "id": "w:继续@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "继续",
+      "reading": "jìxù",
+      "gloss": "to continue",
+      "cnAudioKey": "ji4xu4"
+    },
+    {
+      "id": "r:continue",
+      "kind": "referent",
+      "label": "to continue"
+    },
+    {
+      "id": "w:返回@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "返回",
+      "reading": "fǎnhuí",
+      "gloss": "to go back; to return",
+      "cnAudioKey": "fan3hui2"
+    },
+    {
+      "id": "w:确认@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "确认",
+      "reading": "quèrèn",
+      "gloss": "to confirm",
+      "cnAudioKey": "que4ren4"
+    },
+    {
+      "id": "r:confirm",
+      "kind": "referent",
+      "label": "to confirm"
+    },
+    {
+      "id": "w:取消@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "取消",
+      "reading": "qǔxiāo",
+      "gloss": "to cancel",
+      "cnAudioKey": "qu3xiao1"
+    },
+    {
+      "id": "r:cancel",
+      "kind": "referent",
+      "label": "to cancel"
+    },
+    {
+      "id": "w:确定@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "确定",
+      "reading": "quèdìng",
+      "gloss": "OK; to be sure",
+      "cnAudioKey": "que4ding4"
+    },
+    {
+      "id": "r:ok",
+      "kind": "referent",
+      "label": "OK"
+    },
+    {
+      "id": "w:保存@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "保存",
+      "reading": "bǎocún",
+      "gloss": "to save; to keep",
+      "cnAudioKey": "bao3cun2"
+    },
+    {
+      "id": "r:save",
+      "kind": "referent",
+      "label": "to save"
+    },
+    {
+      "id": "w:存钱@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "存钱",
+      "reading": "cúnqián",
+      "gloss": "to save money",
+      "cnAudioKey": "cun2qian2"
+    },
+    {
+      "id": "r:save-money",
+      "kind": "referent",
+      "label": "to save money"
+    },
+    {
+      "id": "w:存档@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "存档",
+      "reading": "cúndàng",
+      "gloss": "save file; to save a game",
+      "cnAudioKey": "cun2dang4"
+    },
+    {
+      "id": "r:save-game",
+      "kind": "referent",
+      "label": "save file"
+    },
+    {
+      "id": "w:读档@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "读档",
+      "reading": "dúdàng",
+      "gloss": "to load a saved game",
+      "cnAudioKey": "du2dang4"
+    },
+    {
+      "id": "r:load-game",
+      "kind": "referent",
+      "label": "to load a saved game"
+    },
+    {
+      "id": "w:下载@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "下载",
+      "reading": "xiàzài",
+      "gloss": "to download",
+      "cnAudioKey": "xia4zai4"
+    },
+    {
+      "id": "r:download",
+      "kind": "referent",
+      "label": "to download"
+    },
+    {
+      "id": "w:上传@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "上传",
+      "reading": "shàngchuán",
+      "gloss": "to upload",
+      "cnAudioKey": "shang4chuan2"
+    },
+    {
+      "id": "r:upload",
+      "kind": "referent",
+      "label": "to upload"
+    },
+    {
+      "id": "w:安装@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "安装",
+      "reading": "ānzhuāng",
+      "gloss": "to install",
+      "cnAudioKey": "an1zhuang1"
+    },
+    {
+      "id": "r:install",
+      "kind": "referent",
+      "label": "to install"
+    },
+    {
+      "id": "w:卸货@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "卸货",
+      "reading": "xièhuò",
+      "gloss": "to unload cargo",
+      "cnAudioKey": "xie4huo4"
+    },
+    {
+      "id": "r:unload-cargo",
+      "kind": "referent",
+      "label": "to unload cargo"
+    },
+    {
+      "id": "w:卸载@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "卸载",
+      "reading": "xièzài",
+      "gloss": "to uninstall; to unload",
+      "cnAudioKey": "xie4zai4"
+    },
+    {
+      "id": "r:uninstall",
+      "kind": "referent",
+      "label": "to uninstall"
+    },
+    {
+      "id": "w:更新@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "更新",
+      "reading": "gèngxīn",
+      "gloss": "to update",
+      "cnAudioKey": "geng4xin1"
+    },
+    {
+      "id": "r:update",
+      "kind": "referent",
+      "label": "to update"
+    },
+    {
+      "id": "w:加载@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "加载",
+      "reading": "jiāzài",
+      "gloss": "to load (data)",
+      "cnAudioKey": "jia1zai4"
+    },
+    {
+      "id": "r:load",
+      "kind": "referent",
+      "label": "to load"
+    },
+    {
+      "id": "w:回收站@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "回收站",
+      "reading": "huíshōuzhàn",
+      "gloss": "recycle bin",
+      "cnAudioKey": "hui2shou1zhan4"
+    },
+    {
+      "id": "r:recycle-bin",
+      "kind": "referent",
+      "label": "recycle bin"
+    },
+    {
+      "id": "w:还原@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "还原",
+      "reading": "huányuán",
+      "gloss": "to restore",
+      "cnAudioKey": "huan2yuan2"
+    },
+    {
+      "id": "r:restore",
+      "kind": "referent",
+      "label": "to restore"
+    },
+    {
+      "id": "w:设置@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "设置",
+      "reading": "shèzhì",
+      "gloss": "settings; to set up",
+      "cnAudioKey": "she4zhi4"
+    },
+    {
+      "id": "r:settings",
+      "kind": "referent",
+      "label": "settings"
+    },
+    {
+      "id": "w:选项@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "选项",
+      "reading": "xuǎnxiàng",
+      "gloss": "option",
+      "cnAudioKey": "xuan3xiang4"
+    },
+    {
+      "id": "r:option",
+      "kind": "referent",
+      "label": "option"
+    },
+    {
+      "id": "w:音量@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "音量",
+      "reading": "yīnliàng",
+      "gloss": "volume (sound)",
+      "cnAudioKey": "yin1liang4"
+    },
+    {
+      "id": "r:volume",
+      "kind": "referent",
+      "label": "volume"
+    },
+    {
+      "id": "w:静音@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "静音",
+      "reading": "jìngyīn",
+      "gloss": "mute",
+      "cnAudioKey": "jing4yin1"
+    },
+    {
+      "id": "r:mute",
+      "kind": "referent",
+      "label": "mute"
+    },
+    {
+      "id": "w:亮度@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "亮度",
+      "reading": "liàngdù",
+      "gloss": "brightness",
+      "cnAudioKey": "liang4du4"
+    },
+    {
+      "id": "r:brightness",
+      "kind": "referent",
+      "label": "brightness"
+    },
+    {
+      "id": "w:全屏@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "全屏",
+      "reading": "quánpíng",
+      "gloss": "full screen",
+      "cnAudioKey": "quan2ping2"
+    },
+    {
+      "id": "r:full-screen",
+      "kind": "referent",
+      "label": "full screen"
+    },
+    {
+      "id": "w:分辨率@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "分辨率",
+      "reading": "fēnbiànlǜ",
+      "gloss": "resolution (screen)",
+      "cnAudioKey": "fen1bian4lv4"
+    },
+    {
+      "id": "r:resolution",
+      "kind": "referent",
+      "label": "resolution"
+    },
+    {
+      "id": "w:默认@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "默认",
+      "reading": "mòrèn",
+      "gloss": "default",
+      "cnAudioKey": "mo4ren4"
+    },
+    {
+      "id": "r:default",
+      "kind": "referent",
+      "label": "default"
+    },
+    {
+      "id": "w:屏幕@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "屏幕",
+      "reading": "píngmù",
+      "gloss": "screen",
+      "cnAudioKey": "ping2mu4"
+    },
+    {
+      "id": "w:键盘@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "键盘",
+      "reading": "jiànpán",
+      "gloss": "keyboard",
+      "cnAudioKey": "jian4pan2"
+    },
+    {
+      "id": "r:keyboard",
+      "kind": "referent",
+      "label": "keyboard"
+    },
+    {
+      "id": "w:鼠标@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鼠标",
+      "reading": "shǔbiāo",
+      "gloss": "mouse (computer)",
+      "cnAudioKey": "shu3biao1"
+    },
+    {
+      "id": "r:computer-mouse",
+      "kind": "referent",
+      "label": "mouse"
+    },
+    {
+      "id": "w:窗口@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "窗口",
+      "reading": "chuāngkǒu",
+      "gloss": "window",
+      "cnAudioKey": "chuang1kou3"
+    },
+    {
+      "id": "w:按钮@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "按钮",
+      "reading": "ànniǔ",
+      "gloss": "button",
+      "cnAudioKey": "an4niu3"
+    },
+    {
+      "id": "w:文件夹@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "文件夹",
+      "reading": "wénjiànjiā",
+      "gloss": "folder",
+      "cnAudioKey": "wen2jian4jia1"
+    },
+    {
+      "id": "r:folder",
+      "kind": "referent",
+      "label": "folder"
+    },
+    {
+      "id": "w:密码@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "密码",
+      "reading": "mìmǎ",
+      "gloss": "password",
+      "cnAudioKey": "mi4ma3"
+    },
+    {
+      "id": "r:password",
+      "kind": "referent",
+      "label": "password"
+    },
+    {
+      "id": "w:账户@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "账户",
+      "reading": "zhànghù",
+      "gloss": "account",
+      "cnAudioKey": "zhang4hu4"
+    },
+    {
+      "id": "r:account",
+      "kind": "referent",
+      "label": "account"
+    },
+    {
+      "id": "w:电脑@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "电脑",
+      "reading": "diànnǎo",
+      "gloss": "computer",
+      "cnAudioKey": "dian4nao3"
+    },
+    {
+      "id": "g:脑",
+      "kind": "glyph",
+      "glyph": "脑",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:computer",
+      "kind": "referent",
+      "label": "computer"
+    },
+    {
+      "id": "w:游戏@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "游戏",
+      "reading": "yóuxì",
+      "gloss": "game",
+      "cnAudioKey": "you2xi4"
+    },
+    {
+      "id": "g:戏",
+      "kind": "glyph",
+      "glyph": "戏",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:game",
+      "kind": "referent",
+      "label": "game"
+    },
+    {
+      "id": "w:休息@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "休息",
+      "reading": "xiūxi",
+      "gloss": "to rest",
+      "cnAudioKey": "xiu1xi5"
+    },
+    {
+      "id": "g:息",
+      "kind": "glyph",
+      "glyph": "息",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -42174,6 +43952,70 @@
       "audioKey": "cn-255f2f54c1"
     },
     {
+      "id": "x:v-yixia",
+      "kind": "construction",
+      "lang": "cn",
+      "frame": "〈动作〉一下",
+      "slots": [
+        "动作"
+      ],
+      "en": "do something once, briefly (softens a request)"
+    },
+    {
+      "id": "x:zhengzai-v",
+      "kind": "construction",
+      "lang": "cn",
+      "frame": "正在〈动作〉",
+      "slots": [
+        "动作"
+      ],
+      "en": "be in the middle of doing something"
+    },
+    {
+      "id": "x:ba-v-dao",
+      "kind": "construction",
+      "lang": "cn",
+      "frame": "把〈东西〉〈动作〉到〈地方〉",
+      "slots": [
+        "东西",
+        "动作",
+        "地方"
+      ],
+      "en": "move or put something to a place, by some action"
+    },
+    {
+      "id": "x:xian-zai",
+      "kind": "construction",
+      "lang": "cn",
+      "frame": "先〈第一步〉，再〈第二步〉",
+      "slots": [
+        "第一步",
+        "第二步"
+      ],
+      "en": "first one step, then the next"
+    },
+    {
+      "id": "x:queding-yao-ma",
+      "kind": "construction",
+      "lang": "cn",
+      "frame": "确定要〈动作〉吗？",
+      "slots": [
+        "动作"
+      ],
+      "en": "are you sure you want to …?"
+    },
+    {
+      "id": "x:v-bu-c",
+      "kind": "construction",
+      "lang": "cn",
+      "frame": "〈动作〉不〈结果〉",
+      "slots": [
+        "动作",
+        "结果"
+      ],
+      "en": "can't get the action to its result (打不开: won't open)"
+    },
+    {
       "id": "s:nest-box-01-cn",
       "kind": "sentence",
       "lang": "cn",
@@ -42293,7 +44135,11 @@
           "id": "g:大"
         },
         {
-          "t": "银幕"
+          "t": "银幕",
+          "cards": [
+            null,
+            "g:幕"
+          ]
         }
       ]
     },
@@ -42794,7 +44640,7 @@
           "t": "月亮",
           "cards": [
             "g:月",
-            null
+            "g:亮"
           ]
         }
       ]
@@ -43056,7 +44902,8 @@
           "t": "一"
         },
         {
-          "t": "把"
+          "t": "把",
+          "id": "g:把"
         },
         {
           "t": "刀",
@@ -43086,7 +44933,11 @@
           "t": "に"
         },
         {
-          "t": "置か"
+          "t": "置か",
+          "cards": [
+            "g:置",
+            null
+          ]
         },
         {
           "t": "れた"
@@ -48125,7 +49976,8 @@
       "en": "Curling something in close to yourself is 私, private: Han Feizi says \"what curls round itself is called 私\".",
       "seg": [
         {
-          "t": "把"
+          "t": "把",
+          "id": "g:把"
         },
         {
           "t": "东西",
@@ -48457,7 +50309,7 @@
           "t": "一把",
           "cards": [
             "g:一",
-            null
+            "g:把"
           ]
         },
         {
@@ -50267,7 +52119,11 @@
           "id": "w:一样@cn"
         },
         {
-          "t": "停住"
+          "t": "停住",
+          "cards": [
+            "g:停",
+            null
+          ]
         },
         {
           "t": "不",
@@ -50439,7 +52295,7 @@
           "t": "分辨",
           "cards": [
             "g:分",
-            null
+            "g:辨"
           ]
         },
         {
@@ -50474,7 +52330,7 @@
         {
           "t": "辨别",
           "cards": [
-            null,
+            "g:辨",
             "g:别"
           ]
         },
@@ -51978,7 +53834,7 @@
           "t": "零度",
           "cards": [
             "g:零",
-            null
+            "g:度"
           ]
         },
         {
@@ -52039,7 +53895,8 @@
           "t": "0"
         },
         {
-          "t": "度"
+          "t": "度",
+          "id": "g:度"
         },
         {
           "t": "で"
@@ -52054,7 +53911,8 @@
           "t": "100"
         },
         {
-          "t": "度"
+          "t": "度",
+          "id": "g:度"
         },
         {
           "t": "で"
@@ -52366,7 +54224,7 @@
           "t": "月亮",
           "cards": [
             "g:月",
-            null
+            "g:亮"
           ]
         },
         {
@@ -53425,7 +55283,8 @@
           "id": "g:馬"
         },
         {
-          "t": "站"
+          "t": "站",
+          "id": "g:站"
         },
         {
           "t": "在"
@@ -53452,7 +55311,8 @@
           "t": "可以"
         },
         {
-          "t": "站"
+          "t": "站",
+          "id": "g:站"
         },
         {
           "t": "着"
@@ -53551,7 +55411,7 @@
         {
           "t": "盘子",
           "cards": [
-            null,
+            "g:盘",
             "g:子"
           ]
         },
@@ -53678,7 +55538,8 @@
           ]
         },
         {
-          "t": "站"
+          "t": "站",
+          "id": "g:站"
         },
         {
           "t": "在"
@@ -53924,7 +55785,8 @@
           "id": "g:出"
         },
         {
-          "t": "新"
+          "t": "新",
+          "id": "g:新"
         },
         {
           "t": "的。"
@@ -54498,6 +56360,5125 @@
         },
         {
           "t": "だ。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您好，欢乐KTV。",
+      "en": "Hello, Happy KTV.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "您好",
+          "cards": [
+            "g:您",
+            "g:好"
+          ],
+          "py": "Nínhǎo"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "欢乐",
+          "cards": [
+            "g:欢",
+            null
+          ],
+          "py": "huānlè"
+        },
+        {
+          "t": "KTV"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "您好，我想订一个包房，星期六晚上八点。",
+      "en": "Hello, I'd like to book a room, Saturday at eight in the evening.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "您好",
+          "cards": [
+            "g:您",
+            "g:好"
+          ],
+          "py": "Nínhǎo"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "想",
+          "id": "g:想",
+          "py": "xiǎng"
+        },
+        {
+          "t": "订",
+          "py": "dìng"
+        },
+        {
+          "t": "一个",
+          "py": "yíge"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "星期六",
+          "cards": [
+            "g:星",
+            "g:期",
+            "g:六"
+          ],
+          "py": "xīngqīliù"
+        },
+        {
+          "t": "晚上",
+          "cards": [
+            "g:晚",
+            "g:上"
+          ],
+          "py": "wǎnshang"
+        },
+        {
+          "t": "八点",
+          "py": "bādiǎn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好的。你们一共几位？",
+      "en": "Certainly. How many of you altogether?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn",
+          "py": "Nǐmen"
+        },
+        {
+          "t": "一共",
+          "id": "w:一共@cn",
+          "py": "yígòng"
+        },
+        {
+          "t": "几",
+          "py": "jǐ"
+        },
+        {
+          "t": "位",
+          "id": "g:位",
+          "py": "wèi"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "差不多十个人。",
+      "en": "About ten.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "差不多",
+          "id": "w:差不多@cn",
+          "py": "Chàbuduō"
+        },
+        {
+          "t": "十个",
+          "py": "shíge"
+        },
+        {
+          "t": "人",
+          "id": "g:人",
+          "py": "rén"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-05-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们的包房有大、中、小三种，尺寸不同，价钱也不同。十个人得订中包。",
+      "en": "Our rooms come in large, medium and small: different sizes, different prices. Ten people will need a medium.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "大",
+          "id": "g:大",
+          "py": "dà"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "中",
+          "id": "g:中",
+          "py": "zhōng"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "小",
+          "id": "g:小",
+          "py": "xiǎo"
+        },
+        {
+          "t": "三种",
+          "py": "sānzhǒng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "尺寸",
+          "id": "w:尺寸@cn",
+          "py": "chǐcùn"
+        },
+        {
+          "t": "不同",
+          "id": "w:不同@cn",
+          "py": "bùtóng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "价钱",
+          "cards": [
+            "g:价",
+            "g:钱"
+          ],
+          "py": "jiàqian"
+        },
+        {
+          "t": "也",
+          "id": "g:也",
+          "py": "yě"
+        },
+        {
+          "t": "不同",
+          "id": "w:不同@cn",
+          "py": "bùtóng"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "十个",
+          "py": "Shíge"
+        },
+        {
+          "t": "人",
+          "id": "g:人",
+          "py": "rén"
+        },
+        {
+          "t": "得",
+          "id": "g:得",
+          "py": "děi"
+        },
+        {
+          "t": "订",
+          "py": "dìng"
+        },
+        {
+          "t": "中包",
+          "cards": [
+            "g:中",
+            "g:包"
+          ],
+          "py": "zhōngbāo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "中包怎么收费？",
+      "en": "How much is a medium?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "中包",
+          "cards": [
+            "g:中",
+            "g:包"
+          ],
+          "py": "Zhōngbāo"
+        },
+        {
+          "t": "怎么",
+          "cards": [
+            "g:怎",
+            "g:么"
+          ],
+          "py": "zěnme"
+        },
+        {
+          "t": "收费",
+          "cards": [
+            "g:收",
+            "g:费"
+          ],
+          "py": "shōufèi"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-07-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "中包每个小时一百五十块，最低消费八百块。",
+      "en": "A medium is 150 an hour, and the minimum spend is 800.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "中包",
+          "cards": [
+            "g:中",
+            "g:包"
+          ],
+          "py": "Zhōngbāo"
+        },
+        {
+          "t": "每个",
+          "cards": [
+            "g:毎",
+            "g:个"
+          ],
+          "py": "měige"
+        },
+        {
+          "t": "小时",
+          "id": "w:小时@cn",
+          "py": "xiǎoshí"
+        },
+        {
+          "t": "一百五十",
+          "py": "yìbǎiwǔshí"
+        },
+        {
+          "t": "块",
+          "py": "kuài"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "最低消费",
+          "id": "w:最低消费@cn",
+          "py": "zuìdīxiāofèi"
+        },
+        {
+          "t": "八百",
+          "py": "bābǎi"
+        },
+        {
+          "t": "块",
+          "py": "kuài"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-08-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "有点儿贵。能不能便宜一点儿？",
+      "en": "That's a bit expensive. Can it be any cheaper?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "有点儿",
+          "cards": [
+            "g:有",
+            "g:点",
+            "g:儿"
+          ],
+          "py": "Yǒudiǎnr"
+        },
+        {
+          "t": "贵",
+          "id": "g:贵",
+          "py": "guì"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "能不能",
+          "cards": [
+            "g:能",
+            "g:不",
+            "g:能"
+          ],
+          "py": "Néngbunéng"
+        },
+        {
+          "t": "便宜",
+          "py": "piányi"
+        },
+        {
+          "t": "一点儿",
+          "py": "yìdiǎnr"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-09-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "星期一到星期四，所有的包房都打八折。周末不打折。",
+      "en": "Monday to Thursday every room is 20% off. No discount at weekends.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "星期一",
+          "cards": [
+            "g:星",
+            "g:期",
+            "g:一"
+          ],
+          "py": "Xīngqīyī"
+        },
+        {
+          "t": "到",
+          "id": "g:到",
+          "py": "dào"
+        },
+        {
+          "t": "星期四",
+          "cards": [
+            "g:星",
+            "g:期",
+            "g:四"
+          ],
+          "py": "xīngqīsì"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "所有",
+          "id": "w:所有@cn",
+          "py": "suǒyǒu"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "打八折",
+          "cards": [
+            "g:打",
+            "g:八",
+            "g:折"
+          ],
+          "py": "dǎbāzhé"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "周末",
+          "cards": [
+            "g:周",
+            "g:末"
+          ],
+          "py": "Zhōumò"
+        },
+        {
+          "t": "不打折",
+          "cards": [
+            "g:不",
+            "g:打",
+            "g:折"
+          ],
+          "py": "bùdǎzhé"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-10-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那我们改到星期四吧。包房里吵不吵？我们不想听到别的房间的声音。",
+      "en": "Then let's move it to Thursday. Is it noisy in the rooms? We don't want to hear the other rooms.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "Nà"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "wǒmen"
+        },
+        {
+          "t": "改",
+          "py": "gǎi"
+        },
+        {
+          "t": "到",
+          "id": "g:到",
+          "py": "dào"
+        },
+        {
+          "t": "星期四",
+          "cards": [
+            "g:星",
+            "g:期",
+            "g:四"
+          ],
+          "py": "xīngqīsì"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "Bāofáng"
+        },
+        {
+          "t": "里",
+          "id": "g:里",
+          "py": "li"
+        },
+        {
+          "t": "吵不吵",
+          "cards": [
+            "g:吵",
+            "g:不",
+            "g:吵"
+          ],
+          "py": "chǎobuchǎo"
+        },
+        {
+          "t": "？"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "不想",
+          "cards": [
+            "g:不",
+            "g:想"
+          ],
+          "py": "bùxiǎng"
+        },
+        {
+          "t": "听到",
+          "id": "w:听到@cn",
+          "py": "tīngdào"
+        },
+        {
+          "t": "别的",
+          "cards": [
+            "g:别",
+            "g:的"
+          ],
+          "py": "biéde"
+        },
+        {
+          "t": "房间",
+          "cards": [
+            "g:房",
+            "g:间"
+          ],
+          "py": "fángjiān"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "声音",
+          "cards": [
+            "g:声",
+            "g:音"
+          ],
+          "py": "shēngyīn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-11-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "不吵。每个包房都很安静，别人听不到你们，你们也听不到别人。",
+      "en": "Not at all. Every room is quiet: no one hears you, and you don't hear anyone else.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "不吵",
+          "cards": [
+            "g:不",
+            "g:吵"
+          ],
+          "py": "Bùchǎo"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "每个",
+          "cards": [
+            "g:毎",
+            "g:个"
+          ],
+          "py": "Měige"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "安静",
+          "id": "w:安静@cn",
+          "py": "ānjìng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "别人",
+          "id": "w:别人@cn",
+          "py": "biérén"
+        },
+        {
+          "t": "听不到",
+          "cards": [
+            "g:听",
+            "g:不",
+            "g:到"
+          ],
+          "py": "tīngbudào"
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn",
+          "py": "nǐmen"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn",
+          "py": "nǐmen"
+        },
+        {
+          "t": "也",
+          "id": "g:也",
+          "py": "yě"
+        },
+        {
+          "t": "听不到",
+          "cards": [
+            "g:听",
+            "g:不",
+            "g:到"
+          ],
+          "py": "tīngbudào"
+        },
+        {
+          "t": "别人",
+          "id": "w:别人@cn",
+          "py": "biérén"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-12-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "除了唱歌，还能吃东西吗？",
+      "en": "Apart from singing, can we eat there too?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "除了",
+          "id": "w:除了@cn",
+          "py": "Chúle"
+        },
+        {
+          "t": "唱歌",
+          "py": "chànggē"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "还",
+          "id": "g:还",
+          "py": "hái"
+        },
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "néng"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃",
+          "py": "chī"
+        },
+        {
+          "t": "东西",
+          "cards": [
+            "g:东",
+            "g:西"
+          ],
+          "py": "dōngxi"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-13-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "能。我们店里还设了一个小吃吧，水果、小吃、饮料都有。",
+      "en": "Yes. We've also set up a snack bar: fruit, snacks and drinks.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "Néng"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "店",
+          "id": "g:店",
+          "py": "diàn"
+        },
+        {
+          "t": "里",
+          "id": "g:里",
+          "py": "li"
+        },
+        {
+          "t": "还",
+          "id": "g:还",
+          "py": "hái"
+        },
+        {
+          "t": "设",
+          "id": "g:设",
+          "py": "shè"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "一个",
+          "py": "yíge"
+        },
+        {
+          "t": "小吃",
+          "cards": [
+            "g:小",
+            "g:吃"
+          ],
+          "py": "xiǎochī"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "水果",
+          "id": "w:水果@cn",
+          "py": "shuǐguǒ"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "小吃",
+          "cards": [
+            "g:小",
+            "g:吃"
+          ],
+          "py": "xiǎochī"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "饮料",
+          "cards": [
+            null,
+            "g:料"
+          ],
+          "py": "yǐnliào"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-14-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好，那就订星期四晚上八点的中包。",
+      "en": "Good, then a medium room for Thursday at eight.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "nà"
+        },
+        {
+          "t": "就",
+          "id": "g:就",
+          "py": "jiù"
+        },
+        {
+          "t": "订",
+          "py": "dìng"
+        },
+        {
+          "t": "星期四",
+          "cards": [
+            "g:星",
+            "g:期",
+            "g:四"
+          ],
+          "py": "xīngqīsì"
+        },
+        {
+          "t": "晚上",
+          "cards": [
+            "g:晚",
+            "g:上"
+          ],
+          "py": "wǎnshang"
+        },
+        {
+          "t": "八点",
+          "py": "bādiǎn"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "中包",
+          "cards": [
+            "g:中",
+            "g:包"
+          ],
+          "py": "zhōngbāo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-15-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好的。请问您贵姓？",
+      "en": "Certainly. May I have your name?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "请问",
+          "cards": [
+            "g:请",
+            "g:问"
+          ],
+          "py": "Qǐngwèn"
+        },
+        {
+          "t": "您",
+          "py": "nín"
+        },
+        {
+          "t": "贵姓",
+          "cards": [
+            "g:贵",
+            "g:姓"
+          ],
+          "py": "guìxìng"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d1-16-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我姓李。",
+      "en": "It's Li.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "姓",
+          "id": "g:姓",
+          "py": "xìng"
+        },
+        {
+          "t": "李",
+          "id": "g:李",
+          "py": "Lǐ"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "听说你搬家了？",
+      "en": "I hear you've moved?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "听说",
+          "cards": [
+            "g:听",
+            "g:说"
+          ],
+          "py": "Tīngshuō"
+        },
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "nǐ"
+        },
+        {
+          "t": "搬家",
+          "cards": [
+            null,
+            "g:家"
+          ],
+          "py": "bānjiā"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "对，我刚刚搬到学校旁边，走路十分钟左右。",
+      "en": "Yes, I've just moved next to the school, about ten minutes' walk.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "对",
+          "py": "Duì"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "刚刚",
+          "id": "w:刚刚@cn",
+          "py": "gānggāng"
+        },
+        {
+          "t": "搬",
+          "py": "bān"
+        },
+        {
+          "t": "到",
+          "id": "g:到",
+          "py": "dào"
+        },
+        {
+          "t": "学校",
+          "cards": [
+            "g:学",
+            null
+          ],
+          "py": "xuéxiào"
+        },
+        {
+          "t": "旁边",
+          "cards": [
+            null,
+            "g:边"
+          ],
+          "py": "pángbiān"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "走路",
+          "cards": [
+            "g:走",
+            null
+          ],
+          "py": "zǒulù"
+        },
+        {
+          "t": "十",
+          "py": "shí"
+        },
+        {
+          "t": "分钟",
+          "cards": [
+            "g:分",
+            null
+          ],
+          "py": "fēnzhōng"
+        },
+        {
+          "t": "左右",
+          "id": "w:左右@cn",
+          "py": "zuǒyòu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "新房子怎么样？",
+      "en": "What's the new place like?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "新",
+          "id": "g:新",
+          "py": "Xīn"
+        },
+        {
+          "t": "房子",
+          "cards": [
+            "g:房",
+            "g:子"
+          ],
+          "py": "fángzi"
+        },
+        {
+          "t": "怎么样",
+          "cards": [
+            "g:怎",
+            "g:么",
+            "g:样"
+          ],
+          "py": "zěnmeyàng"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "又大又亮，房租也不太贵。",
+      "en": "Big and bright, and the rent isn't too bad.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "又",
+          "id": "g:又",
+          "py": "Yòu"
+        },
+        {
+          "t": "大",
+          "id": "g:大",
+          "py": "dà"
+        },
+        {
+          "t": "又",
+          "id": "g:又",
+          "py": "yòu"
+        },
+        {
+          "t": "亮",
+          "id": "g:亮",
+          "py": "liàng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "房租",
+          "cards": [
+            "g:房",
+            null
+          ],
+          "py": "fángzū"
+        },
+        {
+          "t": "也",
+          "id": "g:也",
+          "py": "yě"
+        },
+        {
+          "t": "不太",
+          "id": "w:不太@cn",
+          "py": "bútài"
+        },
+        {
+          "t": "贵",
+          "id": "g:贵",
+          "py": "guì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-05-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那不错啊。",
+      "en": "That sounds good.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "Nà"
+        },
+        {
+          "t": "不错",
+          "id": "w:不错@cn",
+          "py": "búcuò"
+        },
+        {
+          "t": "啊",
+          "py": "a"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "可是楼上的邻居很吵。他们每天晚上一边听音乐一边唱歌，我十二点以前都睡不着。",
+      "en": "But the neighbours upstairs are noisy. Every evening they sing along to music, and I can't sleep before midnight.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "可是",
+          "py": "Kěshì"
+        },
+        {
+          "t": "楼上",
+          "cards": [
+            "g:楼",
+            "g:上"
+          ],
+          "py": "lóushàng"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "邻居",
+          "id": "w:邻居@cn",
+          "py": "línjū"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "吵",
+          "id": "g:吵",
+          "py": "chǎo"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "他们",
+          "id": "w:他们@cn",
+          "py": "Tāmen"
+        },
+        {
+          "t": "每天",
+          "cards": [
+            "g:毎",
+            "g:天"
+          ],
+          "py": "měitiān"
+        },
+        {
+          "t": "晚上",
+          "cards": [
+            "g:晚",
+            "g:上"
+          ],
+          "py": "wǎnshang"
+        },
+        {
+          "t": "一边",
+          "id": "w:一边@cn",
+          "py": "yìbiān"
+        },
+        {
+          "t": "听",
+          "id": "g:听",
+          "py": "tīng"
+        },
+        {
+          "t": "音乐",
+          "cards": [
+            "g:音",
+            null
+          ],
+          "py": "yīnyuè"
+        },
+        {
+          "t": "一边",
+          "id": "w:一边@cn",
+          "py": "yìbiān"
+        },
+        {
+          "t": "唱歌",
+          "py": "chànggē"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "十二点",
+          "py": "shí'èrdiǎn"
+        },
+        {
+          "t": "以前",
+          "cards": [
+            "g:以",
+            "g:前"
+          ],
+          "py": "yǐqián"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "睡不着",
+          "cards": [
+            null,
+            "g:不",
+            "g:着"
+          ],
+          "py": "shuìbuzháo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-07-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你能听到他们说话吗？",
+      "en": "Can you hear them talking?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "néng"
+        },
+        {
+          "t": "听到",
+          "id": "w:听到@cn",
+          "py": "tīngdào"
+        },
+        {
+          "t": "他们",
+          "id": "w:他们@cn",
+          "py": "tāmen"
+        },
+        {
+          "t": "说话",
+          "id": "w:说话@cn",
+          "py": "shuōhuà"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-08-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "能！噪音太大了，我真的不能忍受。",
+      "en": "Yes! The noise is terrible; I really can't stand it.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "Néng"
+        },
+        {
+          "t": "！"
+        },
+        {
+          "t": "噪音",
+          "id": "w:噪音@cn",
+          "py": "Zàoyīn"
+        },
+        {
+          "t": "太",
+          "id": "w:太@cn",
+          "py": "tài"
+        },
+        {
+          "t": "大",
+          "id": "g:大",
+          "py": "dà"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "真",
+          "id": "g:真",
+          "py": "zhēn"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn",
+          "py": "bùnéng"
+        },
+        {
+          "t": "忍受",
+          "id": "w:忍受@cn",
+          "py": "rěnshòu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-09-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你得跟他们谈一谈。",
+      "en": "You'll have to have a word with them.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "得",
+          "id": "g:得",
+          "py": "děi"
+        },
+        {
+          "t": "跟",
+          "py": "gēn"
+        },
+        {
+          "t": "他们",
+          "id": "w:他们@cn",
+          "py": "tāmen"
+        },
+        {
+          "t": "谈一谈",
+          "cards": [
+            "g:谈",
+            "g:一",
+            "g:谈"
+          ],
+          "py": "tányitán"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-10-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我谈过了。他们说十点以后会安静一点儿。",
+      "en": "I have. They said they'd be quieter after ten.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "谈",
+          "id": "g:谈",
+          "py": "tán"
+        },
+        {
+          "t": "过",
+          "py": "guo"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "他们",
+          "id": "w:他们@cn",
+          "py": "Tāmen"
+        },
+        {
+          "t": "说",
+          "id": "g:说",
+          "py": "shuō"
+        },
+        {
+          "t": "十点",
+          "py": "shídiǎn"
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn",
+          "py": "yǐhòu"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "安静",
+          "id": "w:安静@cn",
+          "py": "ānjìng"
+        },
+        {
+          "t": "一点儿",
+          "py": "yìdiǎnr"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-11-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "要是还吵，就找一个符合你要求的新房子吧。",
+      "en": "If it's still noisy, find a new place that suits you.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "要是",
+          "py": "Yàoshì"
+        },
+        {
+          "t": "还",
+          "id": "g:还",
+          "py": "hái"
+        },
+        {
+          "t": "吵",
+          "id": "g:吵",
+          "py": "chǎo"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "就",
+          "id": "g:就",
+          "py": "jiù"
+        },
+        {
+          "t": "找",
+          "py": "zhǎo"
+        },
+        {
+          "t": "一个",
+          "py": "yíge"
+        },
+        {
+          "t": "符合",
+          "id": "w:符合@cn",
+          "py": "fúhé"
+        },
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "nǐ"
+        },
+        {
+          "t": "要求",
+          "id": "w:要求@cn",
+          "py": "yāoqiú"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "新",
+          "id": "g:新",
+          "py": "xīn"
+        },
+        {
+          "t": "房子",
+          "cards": [
+            "g:房",
+            "g:子"
+          ],
+          "py": "fángzi"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d2-12-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我的要求不高：除了安静，别的都可以。",
+      "en": "I'm not fussy: as long as it's quiet, anything goes.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "要求",
+          "id": "w:要求@cn",
+          "py": "yāoqiú"
+        },
+        {
+          "t": "不高",
+          "cards": [
+            "g:不",
+            "g:高"
+          ],
+          "py": "bùgāo"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "除了",
+          "id": "w:除了@cn",
+          "py": "chúle"
+        },
+        {
+          "t": "安静",
+          "id": "w:安静@cn",
+          "py": "ānjìng"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "别的",
+          "cards": [
+            "g:别",
+            "g:的"
+          ],
+          "py": "biéde"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "可以",
+          "py": "kěyǐ"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "小周，你能帮我看一下这个文件吗？",
+      "en": "Xiao Zhou, could you have a look at this document for me?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "小周",
+          "cards": [
+            "g:小",
+            "g:周"
+          ],
+          "py": "XiǎoZhōu"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "nǐ"
+        },
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "néng"
+        },
+        {
+          "t": "帮",
+          "py": "bāng"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "看",
+          "id": "g:看",
+          "py": "kàn"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn",
+          "py": "yíxià"
+        },
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "zhège"
+        },
+        {
+          "t": "文件",
+          "id": "w:文件@cn",
+          "py": "wénjiàn"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好的。我刚到办公室，先休息一会儿，十分钟以后给您，行吗？",
+      "en": "Sure. I've just got to the office: let me catch my breath, and you'll have it in ten minutes, all right?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "刚",
+          "id": "g:刚",
+          "py": "gāng"
+        },
+        {
+          "t": "到",
+          "id": "g:到",
+          "py": "dào"
+        },
+        {
+          "t": "办公室",
+          "cards": [
+            null,
+            "g:公",
+            null
+          ],
+          "py": "bàngōngshì"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "先",
+          "id": "g:先",
+          "py": "xiān"
+        },
+        {
+          "t": "休息",
+          "id": "w:休息@cn",
+          "py": "xiūxi"
+        },
+        {
+          "t": "一会儿",
+          "id": "w:一会儿@cn",
+          "py": "yíhuìr"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "十",
+          "py": "shí"
+        },
+        {
+          "t": "分钟",
+          "cards": [
+            "g:分",
+            null
+          ],
+          "py": "fēnzhōng"
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn",
+          "py": "yǐhòu"
+        },
+        {
+          "t": "给",
+          "py": "gěi"
+        },
+        {
+          "t": "您",
+          "py": "nín"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "行",
+          "py": "xíng"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "没问题。明天的会，我们在哪个会议室开？",
+      "en": "No problem. Which meeting room are we using tomorrow?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "没",
+          "id": "g:没",
+          "py": "Méi"
+        },
+        {
+          "t": "问题",
+          "cards": [
+            "g:问",
+            "g:题"
+          ],
+          "py": "wèntí"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "明天",
+          "id": "w:明天@cn",
+          "py": "Míngtiān"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "会",
+          "id": "g:会",
+          "py": "huì"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "wǒmen"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "哪个",
+          "cards": [
+            "g:哪",
+            "g:个"
+          ],
+          "py": "nǎge"
+        },
+        {
+          "t": "会议室",
+          "cards": [
+            "g:会",
+            "g:议",
+            null
+          ],
+          "py": "huìyìshì"
+        },
+        {
+          "t": "开",
+          "id": "g:开",
+          "py": "kāi"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们在三楼的大会议室开，那儿能坐二十个人左右。",
+      "en": "The big one on the third floor; it seats about twenty.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "三楼",
+          "cards": [
+            "g:三",
+            "g:楼"
+          ],
+          "py": "sānlóu"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "大",
+          "id": "g:大",
+          "py": "dà"
+        },
+        {
+          "t": "会议室",
+          "cards": [
+            "g:会",
+            "g:议",
+            null
+          ],
+          "py": "huìyìshì"
+        },
+        {
+          "t": "开",
+          "id": "g:开",
+          "py": "kāi"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "那儿",
+          "id": "w:那儿@cn",
+          "py": "nàr"
+        },
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "néng"
+        },
+        {
+          "t": "坐",
+          "id": "g:坐",
+          "py": "zuò"
+        },
+        {
+          "t": "二十个",
+          "py": "èrshíge"
+        },
+        {
+          "t": "人",
+          "id": "g:人",
+          "py": "rén"
+        },
+        {
+          "t": "左右",
+          "id": "w:左右@cn",
+          "py": "zuǒyòu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-05-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好。客户对我们的新产品很感兴趣，所有的同事都得来。",
+      "en": "Good. The client is very interested in our new product, so everyone has to come.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "客户",
+          "cards": [
+            "g:客",
+            "g:戶"
+          ],
+          "py": "Kèhù"
+        },
+        {
+          "t": "对",
+          "py": "duì"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "wǒmen"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "新",
+          "id": "g:新",
+          "py": "xīn"
+        },
+        {
+          "t": "产品",
+          "cards": [
+            "g:产",
+            null
+          ],
+          "py": "chǎnpǐn"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "感兴趣",
+          "cards": [
+            "g:感",
+            null,
+            null
+          ],
+          "py": "gǎnxìngqù"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "所有",
+          "id": "w:所有@cn",
+          "py": "suǒyǒu"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "同事",
+          "cards": [
+            "g:同",
+            "g:事"
+          ],
+          "py": "tóngshì"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "得",
+          "id": "g:得",
+          "py": "děi"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "要准备吃的吗？",
+      "en": "Shall I get some food in?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "要",
+          "id": "g:要",
+          "py": "Yào"
+        },
+        {
+          "t": "准备",
+          "py": "zhǔnbèi"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃",
+          "py": "chī"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-07-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "准备一些茶和水果就行。有一位客户对芒果过敏，水果里别放芒果。",
+      "en": "Some tea and fruit will do. One of the clients is allergic to mango, so no mango in the fruit.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "准备",
+          "py": "Zhǔnbèi"
+        },
+        {
+          "t": "一些",
+          "py": "yìxiē"
+        },
+        {
+          "t": "茶",
+          "py": "chá"
+        },
+        {
+          "t": "和",
+          "py": "hé"
+        },
+        {
+          "t": "水果",
+          "id": "w:水果@cn",
+          "py": "shuǐguǒ"
+        },
+        {
+          "t": "就",
+          "id": "g:就",
+          "py": "jiù"
+        },
+        {
+          "t": "行",
+          "py": "xíng"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "Yǒu"
+        },
+        {
+          "t": "一位",
+          "py": "yíwèi"
+        },
+        {
+          "t": "客户",
+          "cards": [
+            "g:客",
+            "g:戶"
+          ],
+          "py": "kèhù"
+        },
+        {
+          "t": "对",
+          "py": "duì"
+        },
+        {
+          "t": "芒果",
+          "cards": [
+            null,
+            "g:果"
+          ],
+          "py": "mángguǒ"
+        },
+        {
+          "t": "过敏",
+          "id": "w:过敏@cn",
+          "py": "guòmǐn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "水果",
+          "id": "w:水果@cn",
+          "py": "shuǐguǒ"
+        },
+        {
+          "t": "里",
+          "id": "g:里",
+          "py": "li"
+        },
+        {
+          "t": "别",
+          "id": "w:别@cn",
+          "py": "bié"
+        },
+        {
+          "t": "放",
+          "id": "g:放",
+          "py": "fàng"
+        },
+        {
+          "t": "芒果",
+          "cards": [
+            null,
+            "g:果"
+          ],
+          "py": "mángguǒ"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-d3-08-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "好的，我记一下。",
+      "en": "Okay, I'll make a note.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "Hǎo"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "记",
+          "py": "jì"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn",
+          "py": "yíxià"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zai-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我在网上订了一个包房。",
+      "en": "I booked a private room online.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "网上",
+          "cards": [
+            "g:网",
+            "g:上"
+          ],
+          "py": "wǎngshàng"
+        },
+        {
+          "t": "订",
+          "py": "dìng"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "一个",
+          "py": "yíge"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zai-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们在三楼开会。",
+      "en": "We're meeting on the third floor.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "三楼",
+          "cards": [
+            "g:三",
+            "g:楼"
+          ],
+          "py": "sānlóu"
+        },
+        {
+          "t": "开会",
+          "cards": [
+            "g:开",
+            "g:会"
+          ],
+          "py": "kāihuì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zai-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "她在学校旁边租了一个房子。",
+      "en": "She's rented a flat next to the school.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "她",
+          "id": "g:她",
+          "py": "Tā"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "学校",
+          "cards": [
+            "g:学",
+            null
+          ],
+          "py": "xuéxiào"
+        },
+        {
+          "t": "旁边",
+          "cards": [
+            null,
+            "g:边"
+          ],
+          "py": "pángbiān"
+        },
+        {
+          "t": "租",
+          "py": "zū"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "一个",
+          "py": "yíge"
+        },
+        {
+          "t": "房子",
+          "cards": [
+            "g:房",
+            "g:子"
+          ],
+          "py": "fángzi"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-yixia-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你能帮我看一下吗？",
+      "en": "Could you take a quick look for me?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "能",
+          "id": "g:能",
+          "py": "néng"
+        },
+        {
+          "t": "帮",
+          "py": "bāng"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "看",
+          "id": "g:看",
+          "py": "kàn"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn",
+          "py": "yíxià"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-yixia-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "请等一下，我马上来。",
+      "en": "Just a moment, I'm coming.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "请",
+          "id": "g:请",
+          "py": "Qǐng"
+        },
+        {
+          "t": "等",
+          "py": "děng"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn",
+          "py": "yíxià"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "马上",
+          "cards": [
+            "g:馬",
+            "g:上"
+          ],
+          "py": "mǎshàng"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-yixia-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们先休息一会儿吧。",
+      "en": "Let's rest a little while first.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "先",
+          "id": "g:先",
+          "py": "xiān"
+        },
+        {
+          "t": "休息",
+          "id": "w:休息@cn",
+          "py": "xiūxi"
+        },
+        {
+          "t": "一会儿",
+          "id": "w:一会儿@cn",
+          "py": "yíhuìr"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-yixia-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他在门口等了一会儿。",
+      "en": "He waited at the door for a while.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "在",
+          "py": "zài"
+        },
+        {
+          "t": "门口",
+          "cards": [
+            "g:門",
+            "g:口"
+          ],
+          "py": "ménkǒu"
+        },
+        {
+          "t": "等",
+          "py": "děng"
+        },
+        {
+          "t": "了",
+          "py": "le"
+        },
+        {
+          "t": "一会儿",
+          "id": "w:一会儿@cn",
+          "py": "yíhuìr"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-lai-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "老板，来两斤苹果。",
+      "en": "Two jin of apples, please.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "老板",
+          "cards": [
+            "g:老",
+            null
+          ],
+          "py": "Lǎobǎn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "两斤",
+          "py": "liǎngjīn"
+        },
+        {
+          "t": "苹果",
+          "cards": [
+            null,
+            "g:果"
+          ],
+          "py": "píngguǒ"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-lai-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们来两杯奶茶，一杯不要糖。",
+      "en": "Two milk teas for us, one without sugar.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "两杯",
+          "py": "liǎngbēi"
+        },
+        {
+          "t": "奶茶",
+          "py": "nǎichá"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "一杯",
+          "py": "yìbēi"
+        },
+        {
+          "t": "不要",
+          "id": "w:不要@cn",
+          "py": "búyào"
+        },
+        {
+          "t": "糖",
+          "py": "táng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-lai-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你要咖啡？那我也来一杯吧。",
+      "en": "You're having coffee? Then I'll have one too.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "Nǐ"
+        },
+        {
+          "t": "要",
+          "id": "g:要",
+          "py": "yào"
+        },
+        {
+          "t": "咖啡",
+          "py": "kāfēi"
+        },
+        {
+          "t": "？"
+        },
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "Nà"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "也",
+          "id": "g:也",
+          "py": "yě"
+        },
+        {
+          "t": "来",
+          "id": "g:来",
+          "py": "lái"
+        },
+        {
+          "t": "一杯",
+          "py": "yìbēi"
+        },
+        {
+          "t": "吧",
+          "py": "ba"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dou-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "所有的包房都有电视。",
+      "en": "Every room has a TV.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "所有",
+          "id": "w:所有@cn",
+          "py": "Suǒyǒu"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "有",
+          "id": "g:有",
+          "py": "yǒu"
+        },
+        {
+          "t": "电视",
+          "cards": [
+            "g:电",
+            null
+          ],
+          "py": "diànshì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dou-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个周末，所有的衣服都打八折。",
+      "en": "This weekend all the clothes are 20% off.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "Zhège"
+        },
+        {
+          "t": "周末",
+          "cards": [
+            "g:周",
+            "g:末"
+          ],
+          "py": "zhōumò"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "所有",
+          "id": "w:所有@cn",
+          "py": "suǒyǒu"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "衣服",
+          "cards": [
+            "g:衣",
+            "g:服"
+          ],
+          "py": "yīfu"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "打八折",
+          "cards": [
+            "g:打",
+            "g:八",
+            "g:折"
+          ],
+          "py": "dǎbāzhé"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dou-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这些房间里都不能抽烟。",
+      "en": "You can't smoke in any of these rooms.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这些",
+          "id": "w:这些@cn",
+          "py": "Zhèxiē"
+        },
+        {
+          "t": "房间",
+          "cards": [
+            "g:房",
+            "g:间"
+          ],
+          "py": "fángjiān"
+        },
+        {
+          "t": "里",
+          "id": "g:里",
+          "py": "li"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn",
+          "py": "bùnéng"
+        },
+        {
+          "t": "抽烟",
+          "cards": [
+            null,
+            "g:烟"
+          ],
+          "py": "chōuyān"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zuoyou-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "从我家到公司要半个小时左右。",
+      "en": "It's about half an hour from my place to work.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "从",
+          "py": "Cóng"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "家",
+          "id": "g:家",
+          "py": "jiā"
+        },
+        {
+          "t": "到",
+          "id": "g:到",
+          "py": "dào"
+        },
+        {
+          "t": "公司",
+          "cards": [
+            "g:公",
+            null
+          ],
+          "py": "gōngsī"
+        },
+        {
+          "t": "要",
+          "id": "g:要",
+          "py": "yào"
+        },
+        {
+          "t": "半个",
+          "py": "bànge"
+        },
+        {
+          "t": "小时",
+          "id": "w:小时@cn",
+          "py": "xiǎoshí"
+        },
+        {
+          "t": "左右",
+          "id": "w:左右@cn",
+          "py": "zuǒyòu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zuoyou-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个西瓜八斤左右。",
+      "en": "This watermelon is about eight jin.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "Zhège"
+        },
+        {
+          "t": "西瓜",
+          "cards": [
+            "g:西",
+            "g:瓜"
+          ],
+          "py": "xīguā"
+        },
+        {
+          "t": "八斤",
+          "py": "bājīn"
+        },
+        {
+          "t": "左右",
+          "id": "w:左右@cn",
+          "py": "zuǒyòu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zuoyou-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们班差不多二十个人。",
+      "en": "Our class has about twenty people.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "班",
+          "py": "bān"
+        },
+        {
+          "t": "差不多",
+          "id": "w:差不多@cn",
+          "py": "chàbuduō"
+        },
+        {
+          "t": "二十个",
+          "py": "èrshíge"
+        },
+        {
+          "t": "人",
+          "id": "g:人",
+          "py": "rén"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-zuoyou-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他的房租每个月差不多三千块。",
+      "en": "His rent is about three thousand a month.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "房租",
+          "cards": [
+            "g:房",
+            null
+          ],
+          "py": "fángzū"
+        },
+        {
+          "t": "每个",
+          "cards": [
+            "g:毎",
+            "g:个"
+          ],
+          "py": "měige"
+        },
+        {
+          "t": "月",
+          "py": "yuè"
+        },
+        {
+          "t": "差不多",
+          "id": "w:差不多@cn",
+          "py": "chàbuduō"
+        },
+        {
+          "t": "三千",
+          "py": "sānqiān"
+        },
+        {
+          "t": "块",
+          "py": "kuài"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dui-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我对猫过敏。",
+      "en": "I'm allergic to cats.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "对",
+          "py": "duì"
+        },
+        {
+          "t": "猫",
+          "py": "māo"
+        },
+        {
+          "t": "过敏",
+          "id": "w:过敏@cn",
+          "py": "guòmǐn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dui-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他对中国历史很感兴趣。",
+      "en": "He's very interested in Chinese history.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "对",
+          "py": "duì"
+        },
+        {
+          "t": "中国",
+          "id": "w:中国@cn",
+          "py": "Zhōngguó"
+        },
+        {
+          "t": "历史",
+          "py": "lìshǐ"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "感兴趣",
+          "cards": [
+            "g:感",
+            null,
+            null
+          ],
+          "py": "gǎnxìngqù"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dui-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "客户对我们的新产品很满意。",
+      "en": "The client is very happy with our new product.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "客户",
+          "cards": [
+            "g:客",
+            "g:戶"
+          ],
+          "py": "Kèhù"
+        },
+        {
+          "t": "对",
+          "py": "duì"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "wǒmen"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "新",
+          "id": "g:新",
+          "py": "xīn"
+        },
+        {
+          "t": "产品",
+          "cards": [
+            "g:产",
+            null
+          ],
+          "py": "chǎnpǐn"
+        },
+        {
+          "t": "很",
+          "py": "hěn"
+        },
+        {
+          "t": "满意",
+          "cards": [
+            null,
+            "g:意"
+          ],
+          "py": "mǎnyì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-youyou-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个房间又大又亮。",
+      "en": "This room is both big and bright.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "Zhège"
+        },
+        {
+          "t": "房间",
+          "cards": [
+            "g:房",
+            "g:间"
+          ],
+          "py": "fángjiān"
+        },
+        {
+          "t": "又",
+          "id": "g:又",
+          "py": "yòu"
+        },
+        {
+          "t": "大",
+          "id": "g:大",
+          "py": "dà"
+        },
+        {
+          "t": "又",
+          "id": "g:又",
+          "py": "yòu"
+        },
+        {
+          "t": "亮",
+          "id": "g:亮",
+          "py": "liàng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-youyou-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那家咖啡馆又安静又舒服。",
+      "en": "That café is quiet and comfortable.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那",
+          "py": "Nà"
+        },
+        {
+          "t": "家",
+          "id": "g:家",
+          "py": "jiā"
+        },
+        {
+          "t": "咖啡馆",
+          "py": "kāfēiguǎn"
+        },
+        {
+          "t": "又",
+          "id": "g:又",
+          "py": "yòu"
+        },
+        {
+          "t": "安静",
+          "id": "w:安静@cn",
+          "py": "ānjìng"
+        },
+        {
+          "t": "又",
+          "id": "g:又",
+          "py": "yòu"
+        },
+        {
+          "t": "舒服",
+          "cards": [
+            "g:舒",
+            "g:服"
+          ],
+          "py": "shūfu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-youyou-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他一边走路一边打电话。",
+      "en": "He's on the phone as he walks.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "一边",
+          "id": "w:一边@cn",
+          "py": "yìbiān"
+        },
+        {
+          "t": "走路",
+          "cards": [
+            "g:走",
+            null
+          ],
+          "py": "zǒulù"
+        },
+        {
+          "t": "一边",
+          "id": "w:一边@cn",
+          "py": "yìbiān"
+        },
+        {
+          "t": "打电话",
+          "cards": [
+            "g:打",
+            "g:电",
+            "g:话"
+          ],
+          "py": "dǎdiànhuà"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-youyou-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我喜欢一边听音乐一边做饭。",
+      "en": "I like listening to music while I cook.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "喜欢",
+          "cards": [
+            null,
+            "g:欢"
+          ],
+          "py": "xǐhuan"
+        },
+        {
+          "t": "一边",
+          "id": "w:一边@cn",
+          "py": "yìbiān"
+        },
+        {
+          "t": "听",
+          "id": "g:听",
+          "py": "tīng"
+        },
+        {
+          "t": "音乐",
+          "cards": [
+            "g:音",
+            null
+          ],
+          "py": "yīnyuè"
+        },
+        {
+          "t": "一边",
+          "id": "w:一边@cn",
+          "py": "yìbiān"
+        },
+        {
+          "t": "做饭",
+          "cards": [
+            "g:做",
+            "g:饭"
+          ],
+          "py": "zuòfàn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-gang-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我刚到办公室。",
+      "en": "I've just got to the office.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "刚",
+          "id": "g:刚",
+          "py": "gāng"
+        },
+        {
+          "t": "到",
+          "id": "g:到",
+          "py": "dào"
+        },
+        {
+          "t": "办公室",
+          "cards": [
+            null,
+            "g:公",
+            null
+          ],
+          "py": "bàngōngshì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-gang-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "她刚刚下班，还没吃饭。",
+      "en": "She's only just finished work and hasn't eaten yet.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "她",
+          "id": "g:她",
+          "py": "Tā"
+        },
+        {
+          "t": "刚刚",
+          "id": "w:刚刚@cn",
+          "py": "gānggāng"
+        },
+        {
+          "t": "下班",
+          "cards": [
+            "g:下",
+            null
+          ],
+          "py": "xiàbān"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "还",
+          "id": "g:还",
+          "py": "hái"
+        },
+        {
+          "t": "没",
+          "id": "g:没",
+          "py": "méi"
+        },
+        {
+          "t": "吃饭",
+          "cards": [
+            "g:吃",
+            "g:饭"
+          ],
+          "py": "chīfàn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-gang-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们刚搬家，东西还没放好。",
+      "en": "We've just moved; things aren't unpacked yet.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn",
+          "py": "Wǒmen"
+        },
+        {
+          "t": "刚",
+          "id": "g:刚",
+          "py": "gāng"
+        },
+        {
+          "t": "搬家",
+          "cards": [
+            null,
+            "g:家"
+          ],
+          "py": "bānjiā"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "东西",
+          "cards": [
+            "g:东",
+            "g:西"
+          ],
+          "py": "dōngxi"
+        },
+        {
+          "t": "还",
+          "id": "g:还",
+          "py": "hái"
+        },
+        {
+          "t": "没",
+          "id": "g:没",
+          "py": "méi"
+        },
+        {
+          "t": "放",
+          "id": "g:放",
+          "py": "fàng"
+        },
+        {
+          "t": "好",
+          "id": "g:好",
+          "py": "hǎo"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-fuhe-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个房子符合我的要求。",
+      "en": "This flat meets my requirements.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "Zhège"
+        },
+        {
+          "t": "房子",
+          "cards": [
+            "g:房",
+            "g:子"
+          ],
+          "py": "fángzi"
+        },
+        {
+          "t": "符合",
+          "id": "w:符合@cn",
+          "py": "fúhé"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "要求",
+          "id": "w:要求@cn",
+          "py": "yāoqiú"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-fuhe-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他的条件不太符合这个工作的要求。",
+      "en": "He doesn't quite fit what the job asks for.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "条件",
+          "cards": [
+            "g:条",
+            "g:件"
+          ],
+          "py": "tiáojiàn"
+        },
+        {
+          "t": "不太",
+          "id": "w:不太@cn",
+          "py": "bútài"
+        },
+        {
+          "t": "符合",
+          "id": "w:符合@cn",
+          "py": "fúhé"
+        },
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "zhège"
+        },
+        {
+          "t": "工作",
+          "id": "w:工作@cn",
+          "py": "gōngzuò"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "要求",
+          "id": "w:要求@cn",
+          "py": "yāoqiú"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-fuhe-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个价钱符合你的想法吗？",
+      "en": "Is this price what you had in mind?",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "Zhège"
+        },
+        {
+          "t": "价钱",
+          "cards": [
+            "g:价",
+            "g:钱"
+          ],
+          "py": "jiàqian"
+        },
+        {
+          "t": "符合",
+          "id": "w:符合@cn",
+          "py": "fúhé"
+        },
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "nǐ"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "想法",
+          "id": "w:想法@cn",
+          "py": "xiǎngfǎ"
+        },
+        {
+          "t": "吗",
+          "py": "ma"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-butai-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个房子不太贵。",
+      "en": "This flat isn't very expensive.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn",
+          "py": "Zhège"
+        },
+        {
+          "t": "房子",
+          "cards": [
+            "g:房",
+            "g:子"
+          ],
+          "py": "fángzi"
+        },
+        {
+          "t": "不太",
+          "id": "w:不太@cn",
+          "py": "bútài"
+        },
+        {
+          "t": "贵",
+          "id": "g:贵",
+          "py": "guì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-butai-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我不太习惯这儿的天气。",
+      "en": "I'm not really used to the weather here.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "Wǒ"
+        },
+        {
+          "t": "不太",
+          "id": "w:不太@cn",
+          "py": "bútài"
+        },
+        {
+          "t": "习惯",
+          "id": "w:习惯@cn",
+          "py": "xíguàn"
+        },
+        {
+          "t": "这儿",
+          "id": "w:这儿@cn",
+          "py": "zhèr"
+        },
+        {
+          "t": "的",
+          "py": "de"
+        },
+        {
+          "t": "天气",
+          "cards": [
+            "g:天",
+            "g:气"
+          ],
+          "py": "tiānqì"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-butai-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他今天不太舒服。",
+      "en": "He's not feeling too well today.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他",
+          "py": "Tā"
+        },
+        {
+          "t": "今天",
+          "cards": [
+            "g:今",
+            "g:天"
+          ],
+          "py": "jīntiān"
+        },
+        {
+          "t": "不太",
+          "id": "w:不太@cn",
+          "py": "bútài"
+        },
+        {
+          "t": "舒服",
+          "cards": [
+            "g:舒",
+            "g:服"
+          ],
+          "py": "shūfu"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dei-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "明天八点开会，我得早点儿起床。",
+      "en": "There's a meeting at eight tomorrow; I have to get up early.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "明天",
+          "id": "w:明天@cn",
+          "py": "Míngtiān"
+        },
+        {
+          "t": "八点",
+          "py": "bādiǎn"
+        },
+        {
+          "t": "开会",
+          "cards": [
+            "g:开",
+            "g:会"
+          ],
+          "py": "kāihuì"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "得",
+          "id": "g:得",
+          "py": "děi"
+        },
+        {
+          "t": "早",
+          "id": "g:早",
+          "py": "zǎo"
+        },
+        {
+          "t": "点儿",
+          "id": "w:点儿@cn",
+          "py": "diǎnr"
+        },
+        {
+          "t": "起床",
+          "cards": [
+            "g:起",
+            null
+          ],
+          "py": "qǐchuáng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dei-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "周末人多，你得早点儿订包房。",
+      "en": "Weekends are busy; you'll have to book a room early.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "周末",
+          "cards": [
+            "g:周",
+            "g:末"
+          ],
+          "py": "Zhōumò"
+        },
+        {
+          "t": "人",
+          "id": "g:人",
+          "py": "rén"
+        },
+        {
+          "t": "多",
+          "py": "duō"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "你",
+          "id": "g:你",
+          "py": "nǐ"
+        },
+        {
+          "t": "得",
+          "id": "g:得",
+          "py": "děi"
+        },
+        {
+          "t": "早",
+          "id": "g:早",
+          "py": "zǎo"
+        },
+        {
+          "t": "点儿",
+          "id": "w:点儿@cn",
+          "py": "diǎnr"
+        },
+        {
+          "t": "订",
+          "py": "dìng"
+        },
+        {
+          "t": "包房",
+          "id": "w:包房@cn",
+          "py": "bāofáng"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dei-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "除了星期一，这家店每天都开门。",
+      "en": "The shop is open every day except Monday.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "除了",
+          "id": "w:除了@cn",
+          "py": "Chúle"
+        },
+        {
+          "t": "星期一",
+          "cards": [
+            "g:星",
+            "g:期",
+            "g:一"
+          ],
+          "py": "xīngqīyī"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "这",
+          "id": "g:这",
+          "py": "zhè"
+        },
+        {
+          "t": "家",
+          "id": "g:家",
+          "py": "jiā"
+        },
+        {
+          "t": "店",
+          "id": "g:店",
+          "py": "diàn"
+        },
+        {
+          "t": "每天",
+          "cards": [
+            "g:毎",
+            "g:天"
+          ],
+          "py": "měitiān"
+        },
+        {
+          "t": "都",
+          "id": "g:都",
+          "py": "dōu"
+        },
+        {
+          "t": "开门",
+          "id": "w:开门@cn",
+          "py": "kāimén"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:lx-dei-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "除了唱歌，我还喜欢跳舞。",
+      "en": "Besides singing, I like dancing too.",
+      "src": "lesson:lx",
+      "seg": [
+        {
+          "t": "除了",
+          "id": "w:除了@cn",
+          "py": "Chúle"
+        },
+        {
+          "t": "唱歌",
+          "py": "chànggē"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我",
+          "py": "wǒ"
+        },
+        {
+          "t": "还",
+          "id": "g:还",
+          "py": "hái"
+        },
+        {
+          "t": "喜欢",
+          "cards": [
+            null,
+            "g:欢"
+          ],
+          "py": "xǐhuan"
+        },
+        {
+          "t": "跳舞",
+          "py": "tiàowǔ"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-cut-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "用剪刀把纸剪开。",
+      "en": "Cut the paper open with scissors.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-b5bde37217",
+      "seg": [
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "剪刀",
+          "id": "w:剪刀@cn"
+        },
+        {
+          "t": "把",
+          "id": "g:把"
+        },
+        {
+          "t": "纸",
+          "id": "g:纸"
+        },
+        {
+          "t": "剪",
+          "id": "g:剪"
+        },
+        {
+          "t": "开",
+          "id": "g:开"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-cut-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "先剪切，再粘贴。",
+      "en": "Cut first, then paste.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-4f220e4cce",
+      "seg": [
+        {
+          "t": "先",
+          "id": "g:先"
+        },
+        {
+          "t": "剪切",
+          "id": "w:剪切@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "粘贴",
+          "id": "w:粘贴@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-copy-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "先复制，再粘贴。",
+      "en": "Copy first, then paste.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-4c938cdfc4",
+      "seg": [
+        {
+          "t": "先",
+          "id": "g:先"
+        },
+        {
+          "t": "复制",
+          "id": "w:复制@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "粘贴",
+          "id": "w:粘贴@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-paste-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "把福字贴到门上。",
+      "en": "Stick the 福 character onto the door.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-b2d3b52867",
+      "seg": [
+        {
+          "t": "把",
+          "id": "g:把"
+        },
+        {
+          "t": "福"
+        },
+        {
+          "t": "字",
+          "id": "g:字"
+        },
+        {
+          "t": "贴",
+          "id": "g:贴"
+        },
+        {
+          "t": "到",
+          "id": "g:到"
+        },
+        {
+          "t": "门",
+          "id": "g:門"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-paste-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "把这些字粘贴到文件里。",
+      "en": "Paste these words into the document.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-87c4318b1f",
+      "seg": [
+        {
+          "t": "把",
+          "id": "g:把"
+        },
+        {
+          "t": "这些",
+          "id": "w:这些@cn"
+        },
+        {
+          "t": "字",
+          "id": "g:字"
+        },
+        {
+          "t": "粘贴",
+          "id": "w:粘贴@cn"
+        },
+        {
+          "t": "到",
+          "id": "g:到"
+        },
+        {
+          "t": "文件",
+          "id": "w:文件@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-drag-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他把箱子拖到门口。",
+      "en": "He drags the box to the doorway.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-ac1e9b22a5",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "把",
+          "id": "g:把"
+        },
+        {
+          "t": "箱子",
+          "id": "w:箱子@cn"
+        },
+        {
+          "t": "拖",
+          "id": "w:拖@cn"
+        },
+        {
+          "t": "到",
+          "id": "g:到"
+        },
+        {
+          "t": "门口",
+          "cards": [
+            "g:門",
+            "g:口"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-drag-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "把文件拖到回收站里。",
+      "en": "Drag the file into the recycle bin.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-720314861d",
+      "seg": [
+        {
+          "t": "把",
+          "id": "g:把"
+        },
+        {
+          "t": "文件",
+          "id": "w:文件@cn"
+        },
+        {
+          "t": "拖",
+          "id": "w:拖@cn"
+        },
+        {
+          "t": "到",
+          "id": "g:到"
+        },
+        {
+          "t": "回收站",
+          "id": "w:回收站@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-delete-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "确定要删除吗？",
+      "en": "Are you sure you want to delete it?",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-78bfe226b5",
+      "seg": [
+        {
+          "t": "确定",
+          "id": "w:确定@cn"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "删除",
+          "id": "w:删除@cn"
+        },
+        {
+          "t": "吗",
+          "id": "g:吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-unload-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "工人正在卸货。",
+      "en": "The workers are unloading the cargo.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-64074b1336",
+      "seg": [
+        {
+          "t": "工人",
+          "id": "w:工人@cn"
+        },
+        {
+          "t": "正在",
+          "id": "w:正在@cn"
+        },
+        {
+          "t": "卸货",
+          "id": "w:卸货@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-unload-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "电脑正在卸载这个游戏。",
+      "en": "The computer is uninstalling this game.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-131eac9027",
+      "seg": [
+        {
+          "t": "电脑",
+          "id": "w:电脑@cn"
+        },
+        {
+          "t": "正在",
+          "id": "w:正在@cn"
+        },
+        {
+          "t": "卸载",
+          "id": "w:卸载@cn"
+        },
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "游戏",
+          "id": "w:游戏@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-save-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我每个月都存钱。",
+      "en": "I save money every month.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-8972968568",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "每个",
+          "cards": [
+            "g:毎",
+            "g:个"
+          ]
+        },
+        {
+          "t": "月",
+          "id": "g:月"
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "存钱",
+          "id": "w:存钱@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-save-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "先存档，再退出。",
+      "en": "Save first, then quit.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-87d83061cd",
+      "seg": [
+        {
+          "t": "先",
+          "id": "g:先"
+        },
+        {
+          "t": "存档",
+          "id": "w:存档@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "退出",
+          "id": "w:退出@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-quit-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "确定要退出吗？",
+      "en": "Are you sure you want to quit?",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-5f4d870f78",
+      "seg": [
+        {
+          "t": "确定",
+          "id": "w:确定@cn"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "退出",
+          "id": "w:退出@cn"
+        },
+        {
+          "t": "吗",
+          "id": "g:吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-shut-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "确定要关闭窗口吗？",
+      "en": "Are you sure you want to close the window?",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-5890168e24",
+      "seg": [
+        {
+          "t": "确定",
+          "id": "w:确定@cn"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "关闭",
+          "id": "w:关闭@cn"
+        },
+        {
+          "t": "窗口",
+          "id": "w:窗口@cn"
+        },
+        {
+          "t": "吗",
+          "id": "g:吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-open-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "门打不开。",
+      "en": "The door won't open.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-84b17af645",
+      "seg": [
+        {
+          "t": "门",
+          "id": "g:門"
+        },
+        {
+          "t": "打",
+          "id": "g:打"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "开",
+          "id": "g:开"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-open-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个文件打不开。",
+      "en": "This file won't open.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-c0be54dc6f",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "文件",
+          "id": "w:文件@cn"
+        },
+        {
+          "t": "打",
+          "id": "g:打"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "开",
+          "id": "g:开"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-press-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "按一下这个按钮。",
+      "en": "Press this button.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-c758fc5cf3",
+      "seg": [
+        {
+          "t": "按",
+          "id": "g:按"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn"
+        },
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "按钮",
+          "id": "w:按钮@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-click-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "用鼠标点击一下。",
+      "en": "Click once with the mouse.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-a5f48e5dc9",
+      "seg": [
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "鼠标",
+          "id": "w:鼠标@cn"
+        },
+        {
+          "t": "点击",
+          "id": "w:点击@cn"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-pause-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "按一下键盘，游戏就暂停了。",
+      "en": "Press a key and the game pauses.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-1517a31dc5",
+      "seg": [
+        {
+          "t": "按",
+          "id": "g:按"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn"
+        },
+        {
+          "t": "键盘",
+          "id": "w:键盘@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "游戏",
+          "id": "w:游戏@cn"
+        },
+        {
+          "t": "就",
+          "id": "g:就"
+        },
+        {
+          "t": "暂停",
+          "id": "w:暂停@cn"
+        },
+        {
+          "t": "了",
+          "id": "g:了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-rest-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "休息一下，再继续。",
+      "en": "Rest a moment, then carry on.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-2a304b4a49",
+      "seg": [
+        {
+          "t": "休息",
+          "id": "w:休息@cn"
+        },
+        {
+          "t": "一下",
+          "id": "w:一下@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "继续",
+          "id": "w:继续@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-load-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "游戏正在加载。",
+      "en": "The game is loading.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-eaff4c0359",
+      "seg": [
+        {
+          "t": "游戏",
+          "id": "w:游戏@cn"
+        },
+        {
+          "t": "正在",
+          "id": "w:正在@cn"
+        },
+        {
+          "t": "加载",
+          "id": "w:加载@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-download-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "先下载，再安装。",
+      "en": "Download first, then install.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-bd7002f01e",
+      "seg": [
+        {
+          "t": "先",
+          "id": "g:先"
+        },
+        {
+          "t": "下载",
+          "id": "w:下载@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "安装",
+          "id": "w:安装@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-update-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "电脑正在更新。",
+      "en": "The computer is updating.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-8f6b58c627",
+      "seg": [
+        {
+          "t": "电脑",
+          "id": "w:电脑@cn"
+        },
+        {
+          "t": "正在",
+          "id": "w:正在@cn"
+        },
+        {
+          "t": "更新",
+          "id": "w:更新@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-bright-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "天亮了。",
+      "en": "It's light out (day has broken).",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-de60bfc5d4",
+      "seg": [
+        {
+          "t": "天",
+          "id": "g:天"
+        },
+        {
+          "t": "亮",
+          "id": "g:亮"
+        },
+        {
+          "t": "了",
+          "id": "g:了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-bright-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "屏幕太亮了。",
+      "en": "The screen is too bright.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-4e75bff77b",
+      "seg": [
+        {
+          "t": "屏幕",
+          "id": "w:屏幕@cn"
+        },
+        {
+          "t": "太",
+          "id": "w:太@cn"
+        },
+        {
+          "t": "亮",
+          "id": "g:亮"
+        },
+        {
+          "t": "了",
+          "id": "g:了",
+          "py": "le"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-mute-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "音量太大了，静音吧。",
+      "en": "The volume is too loud; mute it.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-7e274369b7",
+      "seg": [
+        {
+          "t": "音量",
+          "id": "w:音量@cn"
+        },
+        {
+          "t": "太",
+          "id": "w:太@cn"
+        },
+        {
+          "t": "大",
+          "id": "g:大"
+        },
+        {
+          "t": "了",
+          "id": "g:了",
+          "py": "le"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "静音",
+          "id": "w:静音@cn"
+        },
+        {
+          "t": "吧",
+          "id": "g:吧"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-password-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "密码不对。",
+      "en": "The password is wrong.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-b12ed9a28f",
+      "seg": [
+        {
+          "t": "密码",
+          "id": "w:密码@cn"
+        },
+        {
+          "t": "不对",
+          "id": "w:不对@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:jm-back-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "返回上一页。",
+      "en": "Go back to the previous page.",
+      "src": "deck:jie-mian",
+      "audioKey": "cn-44ee5038af",
+      "seg": [
+        {
+          "t": "返回",
+          "id": "w:返回@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "页",
+          "id": "g:頁"
+        },
+        {
+          "t": "。"
         }
       ]
     }

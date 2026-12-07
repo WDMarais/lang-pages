@@ -13,6 +13,7 @@ const SETS = {
   l07: { zh: '第七课 · 在餐厅', en: 'lesson 7: at the restaurant' },
   'kangxi-cn': { zh: '康熙 · 中', en: 'Kangxi photo sentences, Chinese' },
   'kangxi-jp': { zh: '康熙 · 日', en: 'Kangxi photo sentences, Japanese' },
+  'deck:jie-mian': { zh: '界面', en: 'interface words: hands, then the screen' },
 };
 const setOf = s => (s.src ? s.src.replace(/^lesson:/, '') : `kangxi-${s.lang}`);
 
