@@ -83,6 +83,14 @@ function initVoicePicker() {
 
 document.addEventListener('DOMContentLoaded', initVoicePicker);
 
+// the fixed #controls pill's height, as --controls-h, so a phone-width cover can clear it
+// (base.css); it changes as the pill wraps or gains buttons, hence the observer
+document.addEventListener('DOMContentLoaded', () => {
+  const c = document.getElementById('controls');
+  if (!c || !window.ResizeObserver) { return; }
+  new ResizeObserver(() => document.documentElement.style.setProperty('--controls-h', `${c.offsetHeight}px`)).observe(c);
+});
+
 // ── Audio playback ────────────────────────────────
 let activeBtn = null, activeAudio = null;
 

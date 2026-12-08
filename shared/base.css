@@ -196,6 +196,9 @@ footer .credit a { color: rgba(255,255,255,0.5); }
 /* ── Responsive ────────────────────────────────── */
 @media (max-width: 620px) {
   .grid-2 { grid-template-columns: 1fr; }
+  /* the fixed #controls pill sits over the cover's top: clear it so the title shows
+     (--controls-h is its measured height, set by base.js; it wraps taller on some pages) */
+  .cover, .cover.cover-slim { padding-top: calc(var(--controls-h, 3.5rem) + 2rem); }
 }
 
 /* Kangxi everyday-use kind chip (cards3 tiles + /kangxi/<n>/ pages): W everyday word,
