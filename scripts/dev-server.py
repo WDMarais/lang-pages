@@ -11,7 +11,8 @@ like nginx, so an edited file shows on a plain reload.
 One write, local only (nginx has no such route, so the live page falls back to a
 download): POST /draft/kangxi/notes saves the draft gallery's notes to the review
 inbox (paths.INBOX, outside the repo). It never touches draft/kangxi/notes.json —
-that is merged after review, by data/draft-notes.py.
+that is merged after review, by data/draft-notes.py. The other INBOX_FILES routes
+(atoms notes, /jie-mian/ picture picks) save the same way.
 
 /review/ (local only too) is the branch review across the parallel worktrees: what each
 one changed, radical by radical, with the session's questions; picks are POSTed to
@@ -39,7 +40,10 @@ INBOX_FILES = {
     "/draft/kangxi/notes": "kangxi-notes.json",
     "/draft/atoms/ru/notes": "atoms-ru-notes.json",   # scripts/fetch-anchor-photos.py apply
     "/draft/atoms/ar/notes": "atoms-ar-notes.json",
+    "/draft/jie-mian/picks": "jie-mian-picks.json",   # /jie-mian/ pictures: photo + SVG picks
 }
+# the object each inbox body must carry (default "radicals")
+INBOX_KEY = {"/draft/jie-mian/picks": "picks"}
 MAX_BODY = 4 * 1024 * 1024
 
 # (pattern, template) — keep in step with the matching locations in scripts/nginx.conf.
@@ -88,16 +92,18 @@ class Handler(SimpleHTTPRequestHandler):
     def do_POST(self):
         if self.path.partition("?")[0] == "/review/picks":
             return self.post_pick()
-        name = INBOX_FILES.get(self.path.partition("?")[0])
+        route = self.path.partition("?")[0]
+        name = INBOX_FILES.get(route)
         if not name:
             return self.send_error(404)
         size = int(self.headers.get("Content-Length") or 0)
         if not 0 < size <= MAX_BODY:
             return self.send_error(413 if size else 400)
+        key = INBOX_KEY.get(route, "radicals")
         try:
             body = json.loads(self.rfile.read(size))
-            if not isinstance(body, dict) or not isinstance(body.get("radicals"), dict):
-                raise ValueError('no "radicals" object')
+            if not isinstance(body, dict) or not isinstance(body.get(key), dict):
+                raise ValueError(f'no "{key}" object')
         except ValueError as e:
             return self.send_error(400, str(e))
         paths.INBOX.mkdir(parents=True, exist_ok=True)

@@ -18,6 +18,15 @@ const PAIRS = [
 ];
 const sid = k => `s:jm-${k}-cn`;
 const wid = w => `w:${w}@cn`;
+// screen sentences with a drawn picture (jie-mian/art/<key>.svg, scripts/jie-mian-art.py)
+const ART = new Set(['cut-02', 'paste-02', 'drag-02', 'unload-02', 'save-02', 'open-02', 'click-01',
+  'pause-01', 'bright-02', 'copy-01', 'delete-01', 'quit-01', 'shut-01', 'load-01', 'download-01',
+  'update-01', 'mute-01', 'password-01', 'back-01']);
+const artKey = s => s.id.replace(/^s:jm-/, '').replace(/-cn$/, '');
+// the picture for a screen sentence (tap = play the sentence), else the plain 🖥 mark
+const scrMark = s => (ART.has(artKey(s))
+  ? html`<button class="jm-art" aria-label="play"><img src="art/${artKey(s)}.svg" alt=""></button>`
+  : html`<span class="jm-ico" title="屏幕上">🖥</span>`);
 
 let G = null;
 
@@ -74,12 +83,12 @@ function pairs() {
     return html`<div class="jm-pair">
       <div class="jm-side jm-hand"><span class="jm-ico" title="手上">✋</span>${sentBlock(A)}</div>
       <div class="jm-arrow" aria-hidden="true">→</div>
-      <div class="jm-side jm-scr"><span class="jm-ico" title="屏幕上">🖥</span>${sentBlock(B)}</div>
+      <div class="jm-side jm-scr">${scrMark(B)}${sentBlock(B)}</div>
     </div>`;
   })}`;
   const rest = G.nodes.filter(n => n.kind === 'sentence' && n.src === DECK && !used.has(n.id));
   document.getElementById('solo').innerHTML = html`<h3 class="jm-h3">屏幕上还有 <span class="en">· more screen lines</span></h3>
-    <div class="jm-solo-grid">${rest.map(s => html`<div class="jm-side jm-scr">${sentBlock(s)}</div>`)}</div>`;
+    <div class="jm-solo-grid">${rest.map(s => html`<div class="jm-side jm-scr">${scrMark(s)}${sentBlock(s)}</div>`)}</div>`;
 }
 
 // ── 2. patterns ──
@@ -199,6 +208,8 @@ function hideTip() { document.getElementById('tip').hidden = true; }
 document.addEventListener('click', e => {
   const t = e.target.closest('.jm-tok[data-id]');
   if (t && !e.target.closest('#tip')) { showTip(t, t.dataset.id); return; }
+  const art = e.target.closest('.jm-art');
+  if (art) { art.parentElement.querySelector('.jm-sent .vplay')?.click(); return; }
   if (!e.target.closest('#tip, .jm-lab, .vplay, .jm-mode, .jm-peek')) { hideTip(); }
 });
 document.addEventListener('keydown', e => {
