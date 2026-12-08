@@ -15,7 +15,7 @@ body.show-py .jm-tok rt { display: ruby-text; }
 .jm-en { color: var(--muted); font-size: var(--fs-small); margin-top: .15rem; }
 
 /* the pairs and patterns use more of the screen, so each sentence fits on one line */
-.wrap.jm-wide { max-width: 1440px; }
+.wrap.jm-wide { max-width: 1640px; }
 
 /* 1. pairs */
 .jm-pairs { display: flex; flex-direction: column; gap: .9rem; }
@@ -24,6 +24,11 @@ body.show-py .jm-tok rt { display: ruby-text; }
 .jm-hand { background: #FBF6EC; border-left: 3px solid var(--gold); }
 .jm-scr  { background: #EEF1F7; border-left: 3px solid var(--navy); }
 .jm-ico { font-size: 1.4rem; line-height: 2; }
+/* a screen sentence's drawn picture (160×120 SVG); tap = play the sentence */
+.jm-art { flex: none; width: 104px; padding: 0; border: 1px solid var(--border); border-radius: 6px;
+          background: var(--white); cursor: pointer; line-height: 0; }
+.jm-art img { width: 100%; height: auto; }
+.jm-art:hover, .jm-art:focus-visible { border-color: var(--navy); outline: none; }
 .jm-arrow { align-self: center; color: var(--gold); font-size: 1.6rem; }
 .jm-h3 { margin: 2.2rem 0 .8rem; color: var(--navy); font-size: var(--fs-label-zh); font-weight: 600; }
 .jm-solo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 560px), 1fr)); gap: .8rem; }
@@ -83,7 +88,7 @@ body.show-py .jm-tok rt { display: ruby-text; }
 .jm-tip-s { font-size: 1.15rem; line-height: 1.8; border-top: 1px solid var(--border); padding-top: .4rem; margin-top: .4rem; }
 
 /* a pair stacks (hands above screen) well before its sentences would wrap */
-@media (max-width: 1300px) {
+@media (max-width: 1560px) {
   .jm-pair { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
   .jm-arrow { transform: rotate(90deg); justify-self: center; line-height: 1; }
 }

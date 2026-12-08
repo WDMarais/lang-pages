@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>界面 · picture picks</title>
+<link rel="stylesheet" href="/shared/base.css">
+<style>
+/* /draft/jie-mian/: pick a Commons photo for each hands sentence, and judge each drawn SVG */
+.wrap.pk-wide { max-width: 1440px; }
+.pk-help { color: var(--muted); font-size: var(--fs-small); margin: .4rem 0 1.2rem; }
+.pk-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1.4rem; padding: 1.2rem 0; border-bottom: 1px solid var(--border); }
+.pk-solo { grid-template-columns: minmax(0, 1fr); }
+.pk-sent { font-size: calc(1.1rem * var(--scale)); color: var(--ink); margin-bottom: .5rem; }
+.pk-sent small { color: var(--muted); font-size: var(--fs-small); margin-left: .6rem; }
+.pk-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .6rem; }
+.pk-ph { position: relative; border: 3px solid transparent; border-radius: 8px; overflow: hidden; cursor: pointer; background: #f3f1ec; }
+.pk-ph img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.pk-ph.on { border-color: var(--gold); }
+.pk-ph.on::after { content: '★'; position: absolute; top: .3rem; right: .45rem; color: var(--gold); font-size: 1.4rem; text-shadow: 0 0 4px #000; }
+.pk-ph figcaption { font-size: .72rem; color: var(--muted); padding: .2rem .4rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pk-ph a { color: inherit; }
+.pk-none { margin-top: .5rem; }
+.pk-svg { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: .6rem; }
+.pk-svg img { display: block; width: 100%; max-width: 260px; margin: 0 auto; }
+.pk-btns { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }
+.pk-btn { border: 1px solid var(--border); background: var(--white); border-radius: 999px; padding: .25rem .8rem; cursor: pointer; font: inherit; font-size: var(--fs-small); }
+.pk-btn.on { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.pk-note { width: 100%; margin-top: .5rem; font: inherit; font-size: var(--fs-small); padding: .3rem .5rem; border: 1px solid var(--border); border-radius: 6px; }
+.pk-empty { color: var(--muted); font-style: italic; padding: 1rem; border: 1px dashed var(--border); border-radius: 8px; }
+.pk-bar { position: sticky; top: 0; z-index: 10; background: var(--white); display: flex; gap: 1rem; align-items: center; padding: .7rem 0; border-bottom: 1px solid var(--border); }
+.pk-status { color: var(--muted); font-size: var(--fs-small); }
+@media (max-width: 900px) { .pk-row { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<section class="bg-white">
+  <div class="wrap pk-wide">
+    <div class="sec-label">draft · /jie-mian/ pictures</div>
+    <h2>选图</h2>
+    <div class="pk-help">Hands side: tap the photo that fits (★); tap again to clear, or mark "none fit".
+      Screen side: the drawn SVG is ok, needs a redo (say what in the note), or skip.
+      Picks save to the inbox as you go (and in this browser).</div>
+    <div class="pk-bar"><button class="pk-btn" id="save">Save picks</button><span class="pk-status" id="status"></span></div>
+    <div id="rows"></div>
+  </div>
+</section>
+<script src="/shared/base.js"></script>
+<script src="/shared/graphdata.js"></script>
+<script src="/draft/jie-mian/pick.js"></script>
+</body>
+</html>
