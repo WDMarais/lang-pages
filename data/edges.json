@@ -786,6 +786,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:丝",
+      "to": "r:silk",
+      "kind": "denotes"
+    },
+    {
       "from": "g:两",
       "to": "r:pair",
       "kind": "denotes"
@@ -1307,6 +1312,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:刺",
+      "to": "r:thorn",
+      "kind": "denotes"
+    },
+    {
       "from": "g:前",
       "to": "r:front",
       "kind": "denotes"
@@ -1470,6 +1480,11 @@
     {
       "from": "g:印",
       "to": "r:seal",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:卵",
+      "to": "r:egg",
       "kind": "denotes"
     },
     {
@@ -1738,6 +1753,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:器",
+      "to": "r:vessel",
+      "kind": "denotes"
+    },
+    {
       "from": "g:噪",
       "to": "r:din-noise",
       "kind": "denotes"
@@ -1835,6 +1855,11 @@
     {
       "from": "g:声",
       "to": "r:voice",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:壳",
+      "to": "r:shell",
       "kind": "denotes"
     },
     {
@@ -1968,6 +1993,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:害",
+      "to": "r:harm",
+      "kind": "denotes"
+    },
+    {
       "from": "g:家",
       "to": "r:home",
       "kind": "denotes"
@@ -1975,6 +2005,11 @@
     {
       "from": "g:宾",
       "to": "r:honoured-guest",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:寄",
+      "to": "r:send",
       "kind": "denotes"
     },
     {
@@ -2251,6 +2286,11 @@
       "from": "g:幺",
       "to": "g:幼",
       "kind": "composes"
+    },
+    {
+      "from": "g:幼",
+      "to": "r:young",
+      "kind": "denotes"
     },
     {
       "from": "g:广",
@@ -2850,6 +2890,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:昆",
+      "to": "r:insect",
+      "kind": "denotes"
+    },
+    {
       "from": "g:明",
       "to": "r:bright",
       "kind": "denotes"
@@ -3362,6 +3407,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:爬",
+      "to": "r:crawl",
+      "kind": "denotes"
+    },
+    {
       "from": "g:爻",
       "to": "r:trigram-lines",
       "kind": "denotes"
@@ -3724,6 +3774,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:眼",
+      "to": "r:eye",
+      "kind": "denotes"
+    },
+    {
       "from": "g:着",
       "to": "r:wear",
       "kind": "denotes"
@@ -3984,6 +4039,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:纺",
+      "to": "r:spin",
+      "kind": "denotes"
+    },
+    {
       "from": "g:组",
       "to": "r:group",
       "kind": "denotes"
@@ -4079,6 +4139,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:群",
+      "to": "r:group",
+      "kind": "denotes"
+    },
+    {
       "from": "g:羽",
       "to": "r:feather",
       "kind": "denotes"
@@ -4092,6 +4157,11 @@
       "from": "g:羽",
       "to": "g:习",
       "kind": "composes"
+    },
+    {
+      "from": "g:翅",
+      "to": "r:wing",
+      "kind": "denotes"
     },
     {
       "from": "g:老",
@@ -4189,13 +4259,33 @@
       "kind": "denotes"
     },
     {
+      "from": "g:肢",
+      "to": "r:limb",
+      "kind": "denotes"
+    },
+    {
       "from": "g:肯",
       "to": "r:willing-to",
       "kind": "denotes"
     },
     {
+      "from": "g:胸",
+      "to": "r:chest",
+      "kind": "denotes"
+    },
+    {
       "from": "g:能",
       "to": "r:skill",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:腰",
+      "to": "r:waist",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:腹",
+      "to": "r:belly",
       "kind": "denotes"
     },
     {
@@ -4222,6 +4312,11 @@
       "from": "g:自",
       "to": "g:臭",
       "kind": "composes"
+    },
+    {
+      "from": "g:臭",
+      "to": "r:smelly",
+      "kind": "denotes"
     },
     {
       "from": "g:至",
@@ -4349,8 +4444,18 @@
       "kind": "denotes"
     },
     {
+      "from": "g:苍",
+      "to": "r:dark-green",
+      "kind": "denotes"
+    },
+    {
       "from": "g:苦",
       "to": "r:bitter",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:茧",
+      "to": "r:cocoon",
       "kind": "denotes"
     },
     {
@@ -4371,6 +4476,11 @@
     {
       "from": "g:菜",
       "to": "r:food-dish",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:萤",
+      "to": "r:firefly",
       "kind": "denotes"
     },
     {
@@ -4422,6 +4532,171 @@
       "from": "g:虫",
       "to": "g:融",
       "kind": "composes"
+    },
+    {
+      "from": "g:虱",
+      "to": "r:louse",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:虻",
+      "to": "r:horsefly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚁",
+      "to": "r:ant",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚂",
+      "to": "r:ant",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚊",
+      "to": "r:mosquito",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚋",
+      "to": "r:gnat",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚜",
+      "to": "r:aphid",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚣",
+      "to": "r:centipede",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚤",
+      "to": "r:flea",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛆",
+      "to": "r:maggot",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛛",
+      "to": "r:spider",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛞",
+      "to": "r:slug",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛭",
+      "to": "r:leech",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛾",
+      "to": "r:moth",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "r:bee",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜈",
+      "to": "r:centipede",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜓",
+      "to": "r:dragonfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜕",
+      "to": "r:shed-skin",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜗",
+      "to": "r:snail",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜘",
+      "to": "r:spider",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜜",
+      "to": "r:honey",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜻",
+      "to": "r:dragonfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝇",
+      "to": "r:housefly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝓",
+      "to": "r:slug",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝴",
+      "to": "r:butterfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝶",
+      "to": "r:butterfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螂",
+      "to": "r:roach",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螨",
+      "to": "r:mite",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螫",
+      "to": "r:sting",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螯",
+      "to": "r:pincer",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螳",
+      "to": "r:mantis",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蟑",
+      "to": "r:cockroach",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蠕",
+      "to": "r:wriggle",
+      "kind": "denotes"
     },
     {
       "from": "g:血",
@@ -4571,6 +4846,11 @@
     {
       "from": "g:解",
       "to": "r:untie",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:触",
+      "to": "r:touch",
       "kind": "denotes"
     },
     {
@@ -4856,6 +5136,11 @@
     {
       "from": "g:跟",
       "to": "r:follow-me",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:跳",
+      "to": "r:jump",
       "kind": "denotes"
     },
     {
@@ -5149,6 +5434,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:针",
+      "to": "r:needle",
+      "kind": "denotes"
+    },
+    {
       "from": "g:钮",
       "to": "r:button",
       "kind": "denotes"
@@ -5289,6 +5579,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:露",
+      "to": "r:dew",
+      "kind": "denotes"
+    },
+    {
       "from": "g:青",
       "to": "r:blue-green",
       "kind": "denotes"
@@ -5347,6 +5642,11 @@
     {
       "from": "g:鞋",
       "to": "r:shoe",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:鞘",
+      "to": "r:sheath",
       "kind": "denotes"
     },
     {
@@ -5418,6 +5718,11 @@
     {
       "from": "g:题",
       "to": "r:topic",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:颚",
+      "to": "r:jaw",
       "kind": "denotes"
     },
     {
@@ -6737,6 +7042,17 @@
       "kind": "composes"
     },
     {
+      "from": "g:糸",
+      "to": "g:丝",
+      "kind": "composes",
+      "as": "纟"
+    },
+    {
+      "from": "g:一",
+      "to": "g:丝",
+      "kind": "composes"
+    },
+    {
       "from": "g:一",
       "to": "g:两",
       "kind": "composes"
@@ -7531,6 +7847,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:朿",
+      "to": "g:刺",
+      "kind": "composes"
+    },
+    {
+      "from": "g:刂",
+      "to": "g:刺",
+      "kind": "composes"
+    },
+    {
       "from": "g:丷",
       "to": "g:前",
       "kind": "composes"
@@ -7756,6 +8082,11 @@
     {
       "from": "g:卩",
       "to": "g:印",
+      "kind": "composes"
+    },
+    {
+      "from": "g:卩",
+      "to": "g:卵",
       "kind": "composes"
     },
     {
@@ -8237,6 +8568,16 @@
     },
     {
       "from": "g:口",
+      "to": "g:器",
+      "kind": "composes"
+    },
+    {
+      "from": "g:犬",
+      "to": "g:器",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
       "to": "g:噪",
       "kind": "composes",
       "role": "semantic"
@@ -8394,6 +8735,16 @@
     {
       "from": "g:丨",
       "to": "g:声",
+      "kind": "composes"
+    },
+    {
+      "from": "g:士",
+      "to": "g:壳",
+      "kind": "composes"
+    },
+    {
+      "from": "g:冗",
+      "to": "g:壳",
       "kind": "composes"
     },
     {
@@ -8608,6 +8959,21 @@
       "kind": "composes"
     },
     {
+      "from": "g:宀",
+      "to": "g:害",
+      "kind": "composes"
+    },
+    {
+      "from": "g:丰",
+      "to": "g:害",
+      "kind": "composes"
+    },
+    {
+      "from": "g:口",
+      "to": "g:害",
+      "kind": "composes"
+    },
+    {
       "from": "g:豕",
       "to": "g:家",
       "kind": "composes"
@@ -8620,6 +8986,16 @@
     {
       "from": "g:兵",
       "to": "g:宾",
+      "kind": "composes"
+    },
+    {
+      "from": "g:宀",
+      "to": "g:寄",
+      "kind": "composes"
+    },
+    {
+      "from": "g:奇",
+      "to": "g:寄",
       "kind": "composes"
     },
     {
@@ -8989,6 +9365,11 @@
     {
       "from": "g:开",
       "to": "g:并",
+      "kind": "composes"
+    },
+    {
+      "from": "g:力",
+      "to": "g:幼",
       "kind": "composes"
     },
     {
@@ -9773,6 +10154,16 @@
     },
     {
       "from": "g:日",
+      "to": "g:昆",
+      "kind": "composes"
+    },
+    {
+      "from": "g:比",
+      "to": "g:昆",
+      "kind": "composes"
+    },
+    {
+      "from": "g:日",
       "to": "g:星",
       "kind": "composes"
     },
@@ -10546,6 +10937,11 @@
       "kind": "composes"
     },
     {
+      "from": "g:巴",
+      "to": "g:爬",
+      "kind": "composes"
+    },
+    {
       "from": "g:乂",
       "to": "g:爻",
       "kind": "composes"
@@ -11000,6 +11396,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:目",
+      "to": "g:眼",
+      "kind": "composes"
+    },
+    {
+      "from": "g:艮",
+      "to": "g:眼",
+      "kind": "composes"
+    },
+    {
       "from": "g:羊",
       "to": "g:着",
       "kind": "composes"
@@ -11313,6 +11719,17 @@
     },
     {
       "from": "g:糸",
+      "to": "g:纺",
+      "kind": "composes",
+      "as": "纟"
+    },
+    {
+      "from": "g:方",
+      "to": "g:纺",
+      "kind": "composes"
+    },
+    {
+      "from": "g:糸",
       "to": "g:组",
       "kind": "composes",
       "as": "纟"
@@ -11458,8 +11875,23 @@
       "kind": "composes"
     },
     {
+      "from": "g:君",
+      "to": "g:群",
+      "kind": "composes"
+    },
+    {
+      "from": "g:羊",
+      "to": "g:群",
+      "kind": "composes"
+    },
+    {
       "from": "g:习",
       "to": "g:羽",
+      "kind": "composes"
+    },
+    {
+      "from": "g:支",
+      "to": "g:翅",
       "kind": "composes"
     },
     {
@@ -11558,6 +11990,17 @@
       "kind": "composes"
     },
     {
+      "from": "g:肉",
+      "to": "g:肢",
+      "kind": "composes",
+      "as": "⺼"
+    },
+    {
+      "from": "g:支",
+      "to": "g:肢",
+      "kind": "composes"
+    },
+    {
       "from": "g:止",
       "to": "g:肯",
       "kind": "composes"
@@ -11569,6 +12012,17 @@
       "as": "⺼"
     },
     {
+      "from": "g:肉",
+      "to": "g:胸",
+      "kind": "composes",
+      "as": "⺼"
+    },
+    {
+      "from": "g:匈",
+      "to": "g:胸",
+      "kind": "composes"
+    },
+    {
       "from": "g:厶",
       "to": "g:能",
       "kind": "composes"
@@ -11576,6 +12030,28 @@
     {
       "from": "g:匕",
       "to": "g:能",
+      "kind": "composes"
+    },
+    {
+      "from": "g:肉",
+      "to": "g:腰",
+      "kind": "composes",
+      "as": "⺼"
+    },
+    {
+      "from": "g:要",
+      "to": "g:腰",
+      "kind": "composes"
+    },
+    {
+      "from": "g:肉",
+      "to": "g:腹",
+      "kind": "composes",
+      "as": "⺼"
+    },
+    {
+      "from": "g:复",
+      "to": "g:腹",
       "kind": "composes"
     },
     {
@@ -11606,6 +12082,11 @@
     {
       "from": "g:目",
       "to": "g:自",
+      "kind": "composes"
+    },
+    {
+      "from": "g:犬",
+      "to": "g:臭",
       "kind": "composes"
     },
     {
@@ -11751,6 +12232,17 @@
     },
     {
       "from": "g:艸",
+      "to": "g:苍",
+      "kind": "composes",
+      "as": "艹"
+    },
+    {
+      "from": "g:仓",
+      "to": "g:苍",
+      "kind": "composes"
+    },
+    {
+      "from": "g:艸",
       "to": "g:苦",
       "kind": "composes",
       "as": "艹"
@@ -11758,6 +12250,17 @@
     {
       "from": "g:古",
       "to": "g:苦",
+      "kind": "composes"
+    },
+    {
+      "from": "g:艸",
+      "to": "g:茧",
+      "kind": "composes",
+      "as": "艹"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:茧",
       "kind": "composes"
     },
     {
@@ -11796,6 +12299,22 @@
       "to": "g:菜",
       "kind": "composes",
       "role": "phonetic"
+    },
+    {
+      "from": "g:艸",
+      "to": "g:萤",
+      "kind": "composes",
+      "as": "艹"
+    },
+    {
+      "from": "g:冖",
+      "to": "g:萤",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:萤",
+      "kind": "composes"
     },
     {
       "from": "g:艸",
@@ -11880,6 +12399,339 @@
     {
       "from": "g:丶",
       "to": "g:虫",
+      "kind": "composes"
+    },
+    {
+      "from": "g:乙",
+      "to": "g:虱",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:虱",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:虻",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亡",
+      "to": "g:虻",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚁",
+      "kind": "composes"
+    },
+    {
+      "from": "g:义",
+      "to": "g:蚁",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚂",
+      "kind": "composes"
+    },
+    {
+      "from": "g:馬",
+      "to": "g:蚂",
+      "kind": "composes",
+      "as": "马"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚊",
+      "kind": "composes"
+    },
+    {
+      "from": "g:文",
+      "to": "g:蚊",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚋",
+      "kind": "composes"
+    },
+    {
+      "from": "g:内",
+      "to": "g:蚋",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚜",
+      "kind": "composes"
+    },
+    {
+      "from": "g:牙",
+      "to": "g:蚜",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚣",
+      "kind": "composes"
+    },
+    {
+      "from": "g:公",
+      "to": "g:蚣",
+      "kind": "composes"
+    },
+    {
+      "from": "g:叉",
+      "to": "g:蚤",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚤",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蛆",
+      "kind": "composes"
+    },
+    {
+      "from": "g:且",
+      "to": "g:蛆",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蛛",
+      "kind": "composes"
+    },
+    {
+      "from": "g:朱",
+      "to": "g:蛛",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蛞",
+      "kind": "composes"
+    },
+    {
+      "from": "g:舌",
+      "to": "g:蛞",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蛭",
+      "kind": "composes"
+    },
+    {
+      "from": "g:至",
+      "to": "g:蛭",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蛾",
+      "kind": "composes"
+    },
+    {
+      "from": "g:我",
+      "to": "g:蛾",
+      "kind": "composes"
+    },
+    {
+      "from": "g:夆",
+      "to": "g:蜂",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜈",
+      "kind": "composes"
+    },
+    {
+      "from": "g:吴",
+      "to": "g:蜈",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜓",
+      "kind": "composes"
+    },
+    {
+      "from": "g:廷",
+      "to": "g:蜓",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜕",
+      "kind": "composes"
+    },
+    {
+      "from": "g:兑",
+      "to": "g:蜕",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜗",
+      "kind": "composes"
+    },
+    {
+      "from": "g:呙",
+      "to": "g:蜗",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜘",
+      "kind": "composes"
+    },
+    {
+      "from": "g:知",
+      "to": "g:蜘",
+      "kind": "composes"
+    },
+    {
+      "from": "g:宓",
+      "to": "g:蜜",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜜",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蜻",
+      "kind": "composes"
+    },
+    {
+      "from": "g:青",
+      "to": "g:蜻",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蝇",
+      "kind": "composes"
+    },
+    {
+      "from": "g:黽",
+      "to": "g:蝇",
+      "kind": "composes",
+      "as": "黾"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蝓",
+      "kind": "composes"
+    },
+    {
+      "from": "g:俞",
+      "to": "g:蝓",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蝴",
+      "kind": "composes"
+    },
+    {
+      "from": "g:胡",
+      "to": "g:蝴",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蝶",
+      "kind": "composes"
+    },
+    {
+      "from": "g:枼",
+      "to": "g:蝶",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:螂",
+      "kind": "composes"
+    },
+    {
+      "from": "g:郎",
+      "to": "g:螂",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:螨",
+      "kind": "composes"
+    },
+    {
+      "from": "g:艸",
+      "to": "g:螨",
+      "kind": "composes",
+      "as": "艹"
+    },
+    {
+      "from": "g:两",
+      "to": "g:螨",
+      "kind": "composes"
+    },
+    {
+      "from": "g:赦",
+      "to": "g:螫",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:螫",
+      "kind": "composes"
+    },
+    {
+      "from": "g:敖",
+      "to": "g:螯",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:螯",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:螳",
+      "kind": "composes"
+    },
+    {
+      "from": "g:堂",
+      "to": "g:螳",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蟑",
+      "kind": "composes"
+    },
+    {
+      "from": "g:章",
+      "to": "g:蟑",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蠕",
+      "kind": "composes"
+    },
+    {
+      "from": "g:需",
+      "to": "g:蠕",
       "kind": "composes"
     },
     {
@@ -12005,6 +12857,16 @@
     {
       "from": "g:牛",
       "to": "g:解",
+      "kind": "composes"
+    },
+    {
+      "from": "g:角",
+      "to": "g:触",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:触",
       "kind": "composes"
     },
     {
@@ -12396,6 +13258,16 @@
       "to": "g:跟",
       "kind": "composes",
       "role": "phonetic"
+    },
+    {
+      "from": "g:足",
+      "to": "g:跳",
+      "kind": "composes"
+    },
+    {
+      "from": "g:兆",
+      "to": "g:跳",
+      "kind": "composes"
     },
     {
       "from": "g:丿",
@@ -12803,6 +13675,17 @@
     },
     {
       "from": "g:金",
+      "to": "g:针",
+      "kind": "composes",
+      "as": "钅"
+    },
+    {
+      "from": "g:十",
+      "to": "g:针",
+      "kind": "composes"
+    },
+    {
+      "from": "g:金",
       "to": "g:钮",
       "kind": "composes",
       "as": "钅"
@@ -12973,6 +13856,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:雨",
+      "to": "g:露",
+      "kind": "composes"
+    },
+    {
+      "from": "g:路",
+      "to": "g:露",
+      "kind": "composes"
+    },
+    {
       "from": "g:龶",
       "to": "g:青",
       "kind": "composes"
@@ -13046,6 +13939,16 @@
     {
       "from": "g:圭",
       "to": "g:鞋",
+      "kind": "composes"
+    },
+    {
+      "from": "g:革",
+      "to": "g:鞘",
+      "kind": "composes"
+    },
+    {
+      "from": "g:肖",
+      "to": "g:鞘",
       "kind": "composes"
     },
     {
@@ -13130,6 +14033,17 @@
       "from": "g:是",
       "to": "g:题",
       "kind": "composes"
+    },
+    {
+      "from": "g:咢",
+      "to": "g:颚",
+      "kind": "composes"
+    },
+    {
+      "from": "g:頁",
+      "to": "g:颚",
+      "kind": "composes",
+      "as": "页"
     },
     {
       "from": "g:彦",
@@ -26181,6 +27095,1001 @@
       "kind": "denotes"
     },
     {
+      "from": "g:大",
+      "to": "w:大黄蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:黃",
+      "to": "w:大黄蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:大黄蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:大黄蜂@cn",
+      "to": "r:hornet",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:蜂巢@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:巢",
+      "to": "w:蜂巢@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜂巢@cn",
+      "to": "r:honeycomb",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜂@cn",
+      "to": "r:bee",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:工",
+      "to": "w:工蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:工蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:工蜂@cn",
+      "to": "r:worker-bee",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:蜂群@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:群",
+      "to": "w:蜂群@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜂群@cn",
+      "to": "r:swarm-of-bees",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚂",
+      "to": "w:蚂蚁@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蚁",
+      "to": "w:蚂蚁@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蚂蚁@cn",
+      "to": "r:ant",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚁",
+      "to": "w:蚁后@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:后",
+      "to": "w:蚁后@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蚁后@cn",
+      "to": "r:queen-ant",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:工",
+      "to": "w:工蚁@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蚁",
+      "to": "w:工蚁@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:工蚁@cn",
+      "to": "r:worker-ant",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜜",
+      "to": "w:蜜露@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:露",
+      "to": "w:蜜露@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜜露@cn",
+      "to": "r:honeydew",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:花",
+      "to": "w:花蜜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蜜",
+      "to": "w:花蜜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:花蜜@cn",
+      "to": "r:nectar",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜜",
+      "to": "w:蜜蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:蜜蜂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜜蜂@cn",
+      "to": "r:honeybee",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜂",
+      "to": "w:蜂蜜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蜜",
+      "to": "w:蜂蜜@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜂蜜@cn",
+      "to": "r:honey",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:群",
+      "to": "w:群@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:群@cn",
+      "to": "r:group",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜘",
+      "to": "w:蜘蛛@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蛛",
+      "to": "w:蜘蛛@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜘蛛@cn",
+      "to": "r:spider",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛛",
+      "to": "w:蛛网@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:网",
+      "to": "w:蛛网@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蛛网@cn",
+      "to": "r:spider-web",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蟑",
+      "to": "w:蟑螂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:螂",
+      "to": "w:蟑螂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蟑螂@cn",
+      "to": "r:cockroach",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜈",
+      "to": "w:蜈蚣@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蚣",
+      "to": "w:蜈蚣@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜈蚣@cn",
+      "to": "r:centipede",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜗",
+      "to": "w:蜗牛@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:牛",
+      "to": "w:蜗牛@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜗牛@cn",
+      "to": "r:snail",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛞",
+      "to": "w:蛞蝓@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蝓",
+      "to": "w:蛞蝓@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蛞蝓@cn",
+      "to": "r:slug",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蠕",
+      "to": "w:蠕虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:蠕虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蠕虫@cn",
+      "to": "r:worm",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:跳",
+      "to": "w:跳蚤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蚤",
+      "to": "w:跳蚤@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:跳蚤@cn",
+      "to": "r:flea",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螨",
+      "to": "w:螨@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:螨@cn",
+      "to": "r:mite",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:虱",
+      "to": "w:虱子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:虱子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:虱子@cn",
+      "to": "r:louse",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚋",
+      "to": "w:蚋@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蚋@cn",
+      "to": "r:blackfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:虻",
+      "to": "w:虻@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:虻@cn",
+      "to": "r:horsefly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:臭",
+      "to": "w:臭虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:臭虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:臭虫@cn",
+      "to": "r:bedbug",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:水",
+      "to": "w:水蛭@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蛭",
+      "to": "w:水蛭@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:水蛭@cn",
+      "to": "r:leech",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚜",
+      "to": "w:蚜虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:蚜虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蚜虫@cn",
+      "to": "r:aphid",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝇",
+      "to": "w:蝇@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蝇@cn",
+      "to": "r:housefly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:苍",
+      "to": "w:苍蝇@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蝇",
+      "to": "w:苍蝇@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:苍蝇@cn",
+      "to": "r:housefly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:飞",
+      "to": "w:飞蛾@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蛾",
+      "to": "w:飞蛾@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:飞蛾@cn",
+      "to": "r:moth",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛾",
+      "to": "w:蛾@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蛾@cn",
+      "to": "r:moth",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:萤",
+      "to": "w:萤火虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:火",
+      "to": "w:萤火虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:萤火虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:萤火虫@cn",
+      "to": "r:firefly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:飞",
+      "to": "w:飞虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:飞虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:飞虫@cn",
+      "to": "r:flying-insect",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螳",
+      "to": "w:螳螂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:螂",
+      "to": "w:螳螂@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:螳螂@cn",
+      "to": "r:mantis",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝴",
+      "to": "w:蝴蝶@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蝶",
+      "to": "w:蝴蝶@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蝴蝶@cn",
+      "to": "r:butterfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜻",
+      "to": "w:蜻蜓@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蜓",
+      "to": "w:蜻蜓@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜻蜓@cn",
+      "to": "r:dragonfly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚊",
+      "to": "w:蚊子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:蚊子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蚊子@cn",
+      "to": "r:mosquito",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:虫卵@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:卵",
+      "to": "w:虫卵@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:虫卵@cn",
+      "to": "r:insect-egg",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:卵",
+      "to": "w:卵@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:卵@cn",
+      "to": "r:egg",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:幼",
+      "to": "w:幼虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:幼虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:幼虫@cn",
+      "to": "r:larva",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蛆",
+      "to": "w:蛆虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:蛆虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蛆虫@cn",
+      "to": "r:maggot",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:茧",
+      "to": "w:茧@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:茧@cn",
+      "to": "r:cocoon",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:成",
+      "to": "w:成虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:成虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:成虫@cn",
+      "to": "r:adult-insect",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜕",
+      "to": "w:蜕变@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:变",
+      "to": "w:蜕变@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜕变@cn",
+      "to": "r:metamorphosis",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蜕",
+      "to": "w:蜕壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:壳",
+      "to": "w:蜕壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蜕壳@cn",
+      "to": "r:shed-skin",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:昆",
+      "to": "w:昆虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:昆虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:昆虫@cn",
+      "to": "r:insect",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:害",
+      "to": "w:害虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:害虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:害虫@cn",
+      "to": "r:pest",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:寄",
+      "to": "w:寄生虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:生",
+      "to": "w:寄生虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:寄生虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:寄生虫@cn",
+      "to": "r:parasite",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:爬",
+      "to": "w:爬虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:爬虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:爬虫@cn",
+      "to": "r:reptile",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:甲",
+      "to": "w:甲虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "w:甲虫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:甲虫@cn",
+      "to": "r:beetle",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:天",
+      "to": "w:天牛@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:牛",
+      "to": "w:天牛@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:天牛@cn",
+      "to": "r:longhorn-beetle",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:胸",
+      "to": "w:胸@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:胸@cn",
+      "to": "r:chest",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:腹",
+      "to": "w:腹@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:腹@cn",
+      "to": "r:belly",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:腰",
+      "to": "w:腰@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:腰@cn",
+      "to": "r:waist",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:触",
+      "to": "w:触角@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:角",
+      "to": "w:触角@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:触角@cn",
+      "to": "r:antenna",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:复",
+      "to": "w:复眼@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:眼",
+      "to": "w:复眼@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:复眼@cn",
+      "to": "r:compound-eye",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:眼",
+      "to": "w:眼@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:眼@cn",
+      "to": "r:eye",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:大",
+      "to": "w:大颚@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:颚",
+      "to": "w:大颚@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:大颚@cn",
+      "to": "r:mandible",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:翅",
+      "to": "w:翅@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:翅@cn",
+      "to": "r:wing",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:鞘",
+      "to": "w:鞘翅@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:翅",
+      "to": "w:鞘翅@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鞘翅@cn",
+      "to": "r:wing-case",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螫",
+      "to": "w:螫针@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:针",
+      "to": "w:螫针@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:螫针@cn",
+      "to": "r:sting",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:头",
+      "to": "w:头胸部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:胸",
+      "to": "w:头胸部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:部",
+      "to": "w:头胸部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:头胸部@cn",
+      "to": "r:cephalothorax",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:螯",
+      "to": "w:螯肢@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:肢",
+      "to": "w:螯肢@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:螯肢@cn",
+      "to": "r:chelicera",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:纺",
+      "to": "w:纺器@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:器",
+      "to": "w:纺器@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:纺器@cn",
+      "to": "r:spinneret",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:丝",
+      "to": "w:丝@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:丝@cn",
+      "to": "r:silk",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:壳",
+      "to": "w:壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:壳@cn",
+      "to": "r:shell",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:刺",
+      "to": "w:刺@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:刺@cn",
+      "to": "r:thorn",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:爬",
+      "to": "w:爬@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:爬@cn",
+      "to": "r:crawl",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:跳",
+      "to": "w:跳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:跳@cn",
+      "to": "r:jump",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:针",
+      "to": "w:针@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:针@cn",
+      "to": "r:needle",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:器",
+      "to": "w:器@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:器@cn",
+      "to": "r:vessel",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -26915,6 +28824,11 @@
     {
       "from": "s:cover-01-cn",
       "to": "g:黑",
+      "kind": "uses"
+    },
+    {
+      "from": "s:cover-01-cn",
+      "to": "g:翅",
       "kind": "uses"
     },
     {
@@ -31218,6 +33132,11 @@
       "kind": "uses"
     },
     {
+      "from": "s:use-01-cn",
+      "to": "g:蚁",
+      "kind": "uses"
+    },
+    {
       "from": "s:use-01-jp",
       "to": "g:道",
       "kind": "uses"
@@ -31305,6 +33224,11 @@
     {
       "from": "s:wrong-clip-cn",
       "to": "g:下",
+      "kind": "uses"
+    },
+    {
+      "from": "s:wrong-clip-cn",
+      "to": "g:翅",
       "kind": "uses"
     },
     {
@@ -31860,6 +33784,11 @@
     {
       "from": "s:defiant-clip-cn",
       "to": "g:也",
+      "kind": "uses"
+    },
+    {
+      "from": "s:defiant-clip-cn",
+      "to": "g:眼",
       "kind": "uses"
     },
     {
@@ -36020,6 +37949,11 @@
     {
       "from": "s:lx-dei-04-cn",
       "to": "g:欢",
+      "kind": "uses"
+    },
+    {
+      "from": "s:lx-dei-04-cn",
+      "to": "g:跳",
       "kind": "uses"
     },
     {
