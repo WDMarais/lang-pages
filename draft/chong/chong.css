@@ -1,0 +1,46 @@
+/* /draft/chong/: a tappable bug body diagram (four body plans) */
+.ch-plans { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.ch-plan { border: 1px solid var(--border); background: var(--white); color: var(--navy); border-radius: 999px;
+           padding: .35rem 1.1rem; cursor: pointer; font: inherit; font-size: var(--fs-label-zh); }
+.ch-plan.on { background: var(--navy); border-color: var(--navy); color: var(--white); }
+
+.ch-stage { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; align-items: start; }
+#bug { width: 100%; height: auto; background: #FBF8F1; border: 1px solid var(--border); border-radius: 12px; }
+
+/* parts: each <g data-part> holds the shapes and the label of one part */
+#bug [data-part] { cursor: pointer; }
+#bug .body  { fill: #E9DFC9; stroke: #2B3A55; stroke-width: 2; }
+#bug .dark  { fill: #2B3A55; stroke: #2B3A55; stroke-width: 1.5; }
+#bug .line  { fill: none; stroke: #2B3A55; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+#bug .wing  { fill: rgba(150, 185, 225, .35); stroke: #6A86AD; stroke-width: 1.5; }
+#bug .case  { fill: #8C5A2B; stroke: #2B3A55; stroke-width: 2; }
+#bug .stripe { fill: #2B3A55; opacity: .85; pointer-events: none; }
+#bug .silk  { fill: none; stroke: #9AA3B5; stroke-width: 1.5; stroke-dasharray: 3 3; }
+#bug .lead  { stroke: #B9B2A2; stroke-width: 1; }
+#bug .lab   { font-size: 22px; fill: var(--ink); }
+#bug .lab-py { font-size: 13px; fill: var(--red); }
+#bug .lab-en { font-size: 12px; fill: var(--muted); }
+body.hide-en #bug .lab-en { display: none; }
+body:not(.show-py) #bug .lab-py { display: none; }
+
+#bug [data-part].on .body, #bug [data-part].on .case, #bug [data-part].on .wing { fill: var(--gold); }
+#bug [data-part].on .line, #bug [data-part].on .dark { stroke: var(--red); }
+#bug [data-part].on .dark { fill: var(--red); }
+#bug [data-part].on .lab { fill: var(--red); font-weight: 700; }
+#bug [data-part].on .lead { stroke: var(--red); }
+#bug [data-part]:hover .lab { fill: var(--red); }
+
+.ch-fact { font-size: calc(1.15rem * var(--scale)); color: var(--navy); line-height: 1.7; padding: .8rem 1rem;
+           background: var(--white); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 8px; }
+.ch-fact .en { display: block; color: var(--muted); font-size: var(--fs-small); }
+.ch-parts { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .4rem; }
+.ch-parts li { cursor: pointer; padding: .35rem .7rem; border: 1px solid var(--border); border-radius: 8px; background: var(--white);
+               font-size: calc(1rem * var(--scale)); }
+.ch-parts li small { color: var(--red); margin-left: .4rem; font-size: .7em; }
+.ch-parts li .en { color: var(--muted); font-size: .7em; margin-left: .3rem; }
+.ch-parts li.on { border-color: var(--gold); background: #FBEFD5; }
+
+
+@media (max-width: 900px) {
+  .ch-stage { grid-template-columns: minmax(0, 1fr); }
+}
