@@ -4472,6 +4472,27 @@
       "label": "east"
     },
     {
+      "id": "g:丝",
+      "kind": "glyph",
+      "glyph": "丝",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "si1",
+      "jpAudioKey": "ito",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "絲"
+          }
+        ]
+      },
+      "strokes": 5
+    },
+    {
       "id": "g:两",
       "kind": "glyph",
       "glyph": "两",
@@ -6805,6 +6826,25 @@
       "label": "to manufacture"
     },
     {
+      "id": "g:刺",
+      "kind": "glyph",
+      "glyph": "刺",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ci4",
+      "jpAudioKey": "sasu",
+      "strokes": 8
+    },
+    {
+      "id": "r:thorn",
+      "kind": "referent",
+      "label": "thorn"
+    },
+    {
       "id": "g:前",
       "kind": "glyph",
       "glyph": "前",
@@ -7477,6 +7517,25 @@
       "cnAudioKey": "yin4",
       "jpAudioKey": "shirushi",
       "strokes": 5
+    },
+    {
+      "id": "g:卵",
+      "kind": "glyph",
+      "glyph": "卵",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "luan3",
+      "jpAudioKey": "tamago",
+      "strokes": 7
+    },
+    {
+      "id": "r:egg",
+      "kind": "referent",
+      "label": "egg"
     },
     {
       "id": "g:卸",
@@ -8769,6 +8828,25 @@
       "label": "shout"
     },
     {
+      "id": "g:器",
+      "kind": "glyph",
+      "glyph": "器",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qi4",
+      "jpAudioKey": "utsuwa",
+      "strokes": 16
+    },
+    {
+      "id": "r:vessel",
+      "kind": "referent",
+      "label": "vessel"
+    },
+    {
       "id": "g:噪",
       "kind": "glyph",
       "glyph": "噪",
@@ -9276,6 +9354,82 @@
       "id": "r:voice",
       "kind": "referent",
       "label": "voice"
+    },
+    {
+      "id": "g:壳",
+      "kind": "glyph",
+      "glyph": "壳",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ke2",
+      "jpAudioKey": "kara",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "殼"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:shell",
+      "kind": "referent",
+      "label": "shell",
+      "images": [
+        {
+          "file": "shell-01.webp",
+          "credit": "Gpkp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shells_%282026%29.jpg"
+        },
+        {
+          "file": "shell-02.webp",
+          "credit": "MARkarani",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shell.jpg"
+        },
+        {
+          "file": "shell-03.webp",
+          "credit": "Vidya pmysore",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_and_small_cowrie_shells.jpg"
+        },
+        {
+          "file": "shell-04.webp",
+          "credit": "Salil Kumar Mukherjee",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shells.jpg"
+        },
+        {
+          "file": "shell-05.webp",
+          "credit": "Queen Murja10",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:A_handful_of_cowries_02.jpg"
+        },
+        {
+          "file": "shell-06.webp",
+          "credit": "Sodabottle",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shells_-_sozhi_roll_of_3.jpg"
+        },
+        {
+          "file": "shell-07.webp",
+          "credit": "Aduagba3687",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Aj%C3%A9_Ol%C3%B3k%C3%B9n.jpg"
+        },
+        {
+          "file": "shell-08.webp",
+          "credit": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ovatipsa_chinensis_01.JPG"
+        }
+      ]
     },
     {
       "id": "g:夂",
@@ -9890,6 +10044,25 @@
       "label": "guest"
     },
     {
+      "id": "g:害",
+      "kind": "glyph",
+      "glyph": "害",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hai4",
+      "jpAudioKey": "gai",
+      "strokes": 10
+    },
+    {
+      "id": "r:harm",
+      "kind": "referent",
+      "label": "harm"
+    },
+    {
       "id": "g:家",
       "kind": "glyph",
       "glyph": "家",
@@ -9936,6 +10109,20 @@
       "id": "r:honoured-guest",
       "kind": "referent",
       "label": "honoured guest"
+    },
+    {
+      "id": "g:寄",
+      "kind": "glyph",
+      "glyph": "寄",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ji4",
+      "jpAudioKey": "yoru",
+      "strokes": 11
     },
     {
       "id": "g:密",
@@ -11205,8 +11392,20 @@
       "id": "g:幼",
       "kind": "glyph",
       "glyph": "幼",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "you4",
+      "jpAudioKey": "osanai",
+      "strokes": 5
+    },
+    {
+      "id": "r:young",
+      "kind": "referent",
+      "label": "young"
     },
     {
       "id": "g:广",
@@ -13702,6 +13901,99 @@
       "label": "time"
     },
     {
+      "id": "g:昆",
+      "kind": "glyph",
+      "glyph": "昆",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "kun1",
+      "jpAudioKey": "kon",
+      "strokes": 8
+    },
+    {
+      "id": "r:insect",
+      "kind": "referent",
+      "label": "insect",
+      "images": [
+        {
+          "file": "insect-01.webp",
+          "credit": "Mathias Appel",
+          "license": "Public Domain Dedication (CC0)",
+          "source": "https://www.flickr.com/photos/mathiasappel/27111897321/"
+        },
+        {
+          "file": "insect-02.webp",
+          "credit": "marsupium photography",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/hagdorned/34195121844/"
+        },
+        {
+          "file": "insect-03.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Variegated_grasshopper_%28Zonocerus_variegatus%29.jpg"
+        },
+        {
+          "file": "insect-04.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Garden_locust_%28Acanthacris_ruficornis%29.jpg"
+        },
+        {
+          "file": "insect-05.webp",
+          "credit": "Mathias Krumbholz",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Luchsfliege_Thereva_sp_02_%28MK%29.jpg"
+        },
+        {
+          "file": "insect-06.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Emerald_damselfly_%28Lestes_sponsa%29_male_3.jpg"
+        },
+        {
+          "file": "insect-07.webp",
+          "credit": "Richard Bartz, Munich Makro Freak",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Oxysternon-conspicillatum_male.jpg"
+        },
+        {
+          "file": "insect-08.webp",
+          "credit": "Ermell",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pieris_brassicae_caterpillar-20201107-RM-090913.jpg"
+        },
+        {
+          "file": "insect-09.webp",
+          "credit": "André Karwath aka Aka",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Sympetrum_flaveolum_-_side_%28aka%29.jpg"
+        },
+        {
+          "file": "insect-10.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bosc%27s_fringe-toed_lizard_%28Acanthodactylus_boskianus_asper%29_juvenile.jpg"
+        },
+        {
+          "file": "insect-11.webp",
+          "credit": "Vincent Vega",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:BlueTailedLizzard.jpg"
+        },
+        {
+          "file": "insect-12.webp",
+          "credit": "OtuNwachinemere",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Agama_%28lizard%29_12.jpg"
+        }
+      ]
+    },
+    {
       "id": "g:明",
       "kind": "glyph",
       "glyph": "明",
@@ -16194,13 +16486,6 @@
       ]
     },
     {
-      "id": "g:爬",
-      "kind": "glyph",
-      "glyph": "爬",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:爫",
       "kind": "glyph",
       "glyph": "爫",
@@ -16211,6 +16496,25 @@
         "image": ""
       },
       "strokes": 4
+    },
+    {
+      "id": "g:爬",
+      "kind": "glyph",
+      "glyph": "爬",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "pa2",
+      "jpAudioKey": "ha",
+      "strokes": 8
+    },
+    {
+      "id": "r:crawl",
+      "kind": "referent",
+      "label": "to crawl"
     },
     {
       "id": "g:爻",
@@ -18298,6 +18602,20 @@
       "label": "true"
     },
     {
+      "id": "g:眼",
+      "kind": "glyph",
+      "glyph": "眼",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yan3",
+      "jpAudioKey": "me",
+      "strokes": 11
+    },
+    {
       "id": "g:着",
       "kind": "glyph",
       "glyph": "着",
@@ -19578,6 +19896,32 @@
       "label": "paper"
     },
     {
+      "id": "g:纺",
+      "kind": "glyph",
+      "glyph": "纺",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fang3",
+      "jpAudioKey": "tsumugu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "紡"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:spin",
+      "kind": "referent",
+      "label": "to spin"
+    },
+    {
       "id": "g:组",
       "kind": "glyph",
       "glyph": "组",
@@ -20006,6 +20350,20 @@
       "label": "beautiful"
     },
     {
+      "id": "g:群",
+      "kind": "glyph",
+      "glyph": "群",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qun2",
+      "jpAudioKey": "mure",
+      "strokes": 13
+    },
+    {
       "id": "g:羽",
       "kind": "glyph",
       "glyph": "羽",
@@ -20069,8 +20427,20 @@
       "id": "g:翅",
       "kind": "glyph",
       "glyph": "翅",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chi4",
+      "jpAudioKey": "hane",
+      "strokes": 10
+    },
+    {
+      "id": "r:wing",
+      "kind": "referent",
+      "label": "wing"
     },
     {
       "id": "g:老",
@@ -20504,6 +20874,25 @@
       "kangxi": 130
     },
     {
+      "id": "g:肢",
+      "kind": "glyph",
+      "glyph": "肢",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi1",
+      "jpAudioKey": "shi",
+      "strokes": 8
+    },
+    {
+      "id": "r:limb",
+      "kind": "referent",
+      "label": "limb"
+    },
+    {
       "id": "g:肯",
       "kind": "glyph",
       "glyph": "肯",
@@ -20523,6 +20912,25 @@
       "label": "willing to"
     },
     {
+      "id": "g:胸",
+      "kind": "glyph",
+      "glyph": "胸",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xiong1",
+      "jpAudioKey": "mune",
+      "strokes": 10
+    },
+    {
+      "id": "r:chest",
+      "kind": "referent",
+      "label": "chest"
+    },
+    {
       "id": "g:能",
       "kind": "glyph",
       "glyph": "能",
@@ -20540,6 +20948,44 @@
       "id": "r:skill",
       "kind": "referent",
       "label": "skill"
+    },
+    {
+      "id": "g:腰",
+      "kind": "glyph",
+      "glyph": "腰",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yao1",
+      "jpAudioKey": "koshi",
+      "strokes": 13
+    },
+    {
+      "id": "r:waist",
+      "kind": "referent",
+      "label": "waist"
+    },
+    {
+      "id": "g:腹",
+      "kind": "glyph",
+      "glyph": "腹",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fu4",
+      "jpAudioKey": "hara",
+      "strokes": 13
+    },
+    {
+      "id": "r:belly",
+      "kind": "referent",
+      "label": "belly"
     },
     {
       "id": "g:臣",
@@ -20760,8 +21206,20 @@
       "id": "g:臭",
       "kind": "glyph",
       "glyph": "臭",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chou4",
+      "jpAudioKey": "kusai",
+      "strokes": 10
+    },
+    {
+      "id": "r:smelly",
+      "kind": "referent",
+      "label": "smelly"
     },
     {
       "id": "g:至",
@@ -21494,6 +21952,32 @@
       "label": "flower"
     },
     {
+      "id": "g:苍",
+      "kind": "glyph",
+      "glyph": "苍",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "cang1",
+      "jpAudioKey": "aoi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蒼"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:dark-green",
+      "kind": "referent",
+      "label": "dark green"
+    },
+    {
       "id": "g:苦",
       "kind": "glyph",
       "glyph": "苦",
@@ -21511,6 +21995,32 @@
       "id": "r:bitter",
       "kind": "referent",
       "label": "bitter"
+    },
+    {
+      "id": "g:茧",
+      "kind": "glyph",
+      "glyph": "茧",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jian3",
+      "jpAudioKey": "mayu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "繭"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:cocoon",
+      "kind": "referent",
+      "label": "cocoon"
     },
     {
       "id": "g:草",
@@ -21623,6 +22133,32 @@
       "id": "r:food-dish",
       "kind": "referent",
       "label": "a dish"
+    },
+    {
+      "id": "g:萤",
+      "kind": "glyph",
+      "glyph": "萤",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ying2",
+      "jpAudioKey": "hotaru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "螢"
+          }
+        ]
+      },
+      "strokes": 11
+    },
+    {
+      "id": "r:firefly",
+      "kind": "referent",
+      "label": "firefly"
     },
     {
       "id": "g:蒜",
@@ -21852,97 +22388,657 @@
       "kangxi": 142
     },
     {
-      "id": "r:insect",
-      "kind": "referent",
-      "label": "insect",
-      "images": [
-        {
-          "file": "insect-01.webp",
-          "credit": "Mathias Appel",
-          "license": "Public Domain Dedication (CC0)",
-          "source": "https://www.flickr.com/photos/mathiasappel/27111897321/"
-        },
-        {
-          "file": "insect-02.webp",
-          "credit": "marsupium photography",
-          "license": "CC BY-SA 2.0",
-          "source": "https://www.flickr.com/photos/hagdorned/34195121844/"
-        },
-        {
-          "file": "insect-03.webp",
-          "credit": "Charles J. Sharp",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Variegated_grasshopper_%28Zonocerus_variegatus%29.jpg"
-        },
-        {
-          "file": "insect-04.webp",
-          "credit": "Charles J. Sharp",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Garden_locust_%28Acanthacris_ruficornis%29.jpg"
-        },
-        {
-          "file": "insect-05.webp",
-          "credit": "Mathias Krumbholz",
-          "license": "CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Luchsfliege_Thereva_sp_02_%28MK%29.jpg"
-        },
-        {
-          "file": "insect-06.webp",
-          "credit": "Charles J. Sharp",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Emerald_damselfly_%28Lestes_sponsa%29_male_3.jpg"
-        },
-        {
-          "file": "insect-07.webp",
-          "credit": "Richard Bartz, Munich Makro Freak",
-          "license": "CC BY-SA 2.5",
-          "source": "https://commons.wikimedia.org/wiki/File:Oxysternon-conspicillatum_male.jpg"
-        },
-        {
-          "file": "insect-08.webp",
-          "credit": "Ermell",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Pieris_brassicae_caterpillar-20201107-RM-090913.jpg"
-        },
-        {
-          "file": "insect-09.webp",
-          "credit": "André Karwath aka Aka",
-          "license": "CC BY-SA 2.5",
-          "source": "https://commons.wikimedia.org/wiki/File:Sympetrum_flaveolum_-_side_%28aka%29.jpg"
-        },
-        {
-          "file": "insect-10.webp",
-          "credit": "Charles J. Sharp",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Bosc%27s_fringe-toed_lizard_%28Acanthodactylus_boskianus_asper%29_juvenile.jpg"
-        },
-        {
-          "file": "insect-11.webp",
-          "credit": "Vincent Vega",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:BlueTailedLizzard.jpg"
-        },
-        {
-          "file": "insect-12.webp",
-          "credit": "OtuNwachinemere",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Agama_%28lizard%29_12.jpg"
-        }
-      ]
-    },
-    {
-      "id": "g:蜂",
-      "kind": "glyph",
-      "glyph": "蜂",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:融",
       "kind": "glyph",
       "glyph": "融",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:虱",
+      "kind": "glyph",
+      "glyph": "虱",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi1",
+      "jpAudioKey": "shirami",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蝨"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:louse",
+      "kind": "referent",
+      "label": "louse"
+    },
+    {
+      "id": "g:虻",
+      "kind": "glyph",
+      "glyph": "虻",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "meng2",
+      "jpAudioKey": "abu",
+      "strokes": 9
+    },
+    {
+      "id": "r:horsefly",
+      "kind": "referent",
+      "label": "horsefly"
+    },
+    {
+      "id": "g:蚁",
+      "kind": "glyph",
+      "glyph": "蚁",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yi3",
+      "jpAudioKey": "ari",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蟻"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:ant",
+      "kind": "referent",
+      "label": "ant"
+    },
+    {
+      "id": "g:蚂",
+      "kind": "glyph",
+      "glyph": "蚂",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ma3",
+      "jpAudioKey": "ba",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "螞"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "g:蚊",
+      "kind": "glyph",
+      "glyph": "蚊",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wen2",
+      "jpAudioKey": "ka",
+      "strokes": 10
+    },
+    {
+      "id": "r:mosquito",
+      "kind": "referent",
+      "label": "mosquito"
+    },
+    {
+      "id": "g:蚋",
+      "kind": "glyph",
+      "glyph": "蚋",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "rui4",
+      "jpAudioKey": "buyo",
+      "strokes": 10
+    },
+    {
+      "id": "r:gnat",
+      "kind": "referent",
+      "label": "gnat"
+    },
+    {
+      "id": "g:蚜",
+      "kind": "glyph",
+      "glyph": "蚜",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ya2",
+      "jpAudioKey": "ga",
+      "strokes": 10
+    },
+    {
+      "id": "r:aphid",
+      "kind": "referent",
+      "label": "aphid"
+    },
+    {
+      "id": "g:蚣",
+      "kind": "glyph",
+      "glyph": "蚣",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "gong1",
+      "jpAudioKey": "kou",
+      "strokes": 10
+    },
+    {
+      "id": "r:centipede",
+      "kind": "referent",
+      "label": "centipede"
+    },
+    {
+      "id": "g:蚤",
+      "kind": "glyph",
+      "glyph": "蚤",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zao3",
+      "jpAudioKey": "nomi",
+      "strokes": 9
+    },
+    {
+      "id": "r:flea",
+      "kind": "referent",
+      "label": "flea"
+    },
+    {
+      "id": "g:蛆",
+      "kind": "glyph",
+      "glyph": "蛆",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qu1",
+      "jpAudioKey": "uji",
+      "strokes": 11
+    },
+    {
+      "id": "r:maggot",
+      "kind": "referent",
+      "label": "maggot"
+    },
+    {
+      "id": "g:蛛",
+      "kind": "glyph",
+      "glyph": "蛛",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhu1",
+      "jpAudioKey": "chu",
+      "strokes": 12
+    },
+    {
+      "id": "r:spider",
+      "kind": "referent",
+      "label": "spider"
+    },
+    {
+      "id": "g:蛞",
+      "kind": "glyph",
+      "glyph": "蛞",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "kuo4",
+      "jpAudioKey": "katsu",
+      "strokes": 12
+    },
+    {
+      "id": "r:slug",
+      "kind": "referent",
+      "label": "slug"
+    },
+    {
+      "id": "g:蛭",
+      "kind": "glyph",
+      "glyph": "蛭",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi4",
+      "jpAudioKey": "hiru",
+      "strokes": 12
+    },
+    {
+      "id": "r:leech",
+      "kind": "referent",
+      "label": "leech"
+    },
+    {
+      "id": "g:蛾",
+      "kind": "glyph",
+      "glyph": "蛾",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "e2",
+      "jpAudioKey": "ga",
+      "strokes": 13
+    },
+    {
+      "id": "r:moth",
+      "kind": "referent",
+      "label": "moth"
+    },
+    {
+      "id": "g:蜂",
+      "kind": "glyph",
+      "glyph": "蜂",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "feng1",
+      "jpAudioKey": "hachi",
+      "strokes": 13
+    },
+    {
+      "id": "r:bee",
+      "kind": "referent",
+      "label": "bee"
+    },
+    {
+      "id": "g:蜈",
+      "kind": "glyph",
+      "glyph": "蜈",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wu2",
+      "jpAudioKey": "go",
+      "strokes": 13
+    },
+    {
+      "id": "g:蜓",
+      "kind": "glyph",
+      "glyph": "蜓",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ting2",
+      "jpAudioKey": "tei",
+      "strokes": 12
+    },
+    {
+      "id": "r:dragonfly",
+      "kind": "referent",
+      "label": "dragonfly"
+    },
+    {
+      "id": "g:蜕",
+      "kind": "glyph",
+      "glyph": "蜕",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tui4",
+      "jpAudioKey": "zei",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蛻"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:shed-skin",
+      "kind": "referent",
+      "label": "to shed skin"
+    },
+    {
+      "id": "g:蜗",
+      "kind": "glyph",
+      "glyph": "蜗",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wo1",
+      "jpAudioKey": "ka",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蝸"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:snail",
+      "kind": "referent",
+      "label": "snail"
+    },
+    {
+      "id": "g:蜘",
+      "kind": "glyph",
+      "glyph": "蜘",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi1",
+      "jpAudioKey": "chi",
+      "strokes": 14
+    },
+    {
+      "id": "g:蜜",
+      "kind": "glyph",
+      "glyph": "蜜",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mi4",
+      "jpAudioKey": "mitsu",
+      "strokes": 14
+    },
+    {
+      "id": "r:honey",
+      "kind": "referent",
+      "label": "honey"
+    },
+    {
+      "id": "g:蜻",
+      "kind": "glyph",
+      "glyph": "蜻",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qing1",
+      "jpAudioKey": "sei",
+      "strokes": 14
+    },
+    {
+      "id": "g:蝇",
+      "kind": "glyph",
+      "glyph": "蝇",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ying2",
+      "jpAudioKey": "hae",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蠅"
+          }
+        ]
+      },
+      "strokes": 14
+    },
+    {
+      "id": "r:housefly",
+      "kind": "referent",
+      "label": "housefly"
+    },
+    {
+      "id": "g:蝓",
+      "kind": "glyph",
+      "glyph": "蝓",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "yu2",
+      "jpAudioKey": "yu",
+      "strokes": 15
+    },
+    {
+      "id": "g:蝴",
+      "kind": "glyph",
+      "glyph": "蝴",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hu2",
+      "jpAudioKey": "ko",
+      "strokes": 15
+    },
+    {
+      "id": "r:butterfly",
+      "kind": "referent",
+      "label": "butterfly"
+    },
+    {
+      "id": "g:蝶",
+      "kind": "glyph",
+      "glyph": "蝶",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "die2",
+      "jpAudioKey": "chou",
+      "strokes": 15
+    },
+    {
+      "id": "g:螂",
+      "kind": "glyph",
+      "glyph": "螂",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lang2",
+      "jpAudioKey": "rou",
+      "strokes": 14
+    },
+    {
+      "id": "r:roach",
+      "kind": "referent",
+      "label": "roach"
+    },
+    {
+      "id": "g:螨",
+      "kind": "glyph",
+      "glyph": "螨",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "man3",
+      "jpAudioKey": "man",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蟎"
+          }
+        ]
+      },
+      "strokes": 16
+    },
+    {
+      "id": "r:mite",
+      "kind": "referent",
+      "label": "mite"
+    },
+    {
+      "id": "g:螫",
+      "kind": "glyph",
+      "glyph": "螫",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi4",
+      "jpAudioKey": "sasu",
+      "strokes": 17
+    },
+    {
+      "id": "r:sting",
+      "kind": "referent",
+      "label": "to sting"
+    },
+    {
+      "id": "g:螯",
+      "kind": "glyph",
+      "glyph": "螯",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ao2",
+      "jpAudioKey": "hasami",
+      "strokes": 16
+    },
+    {
+      "id": "r:pincer",
+      "kind": "referent",
+      "label": "pincer"
+    },
+    {
+      "id": "g:螳",
+      "kind": "glyph",
+      "glyph": "螳",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tang2",
+      "jpAudioKey": "tou",
+      "strokes": 17
+    },
+    {
+      "id": "r:mantis",
+      "kind": "referent",
+      "label": "mantis"
+    },
+    {
+      "id": "g:蟑",
+      "kind": "glyph",
+      "glyph": "蟑",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhang1",
+      "jpAudioKey": "shou",
+      "strokes": 17
+    },
+    {
+      "id": "r:cockroach",
+      "kind": "referent",
+      "label": "cockroach"
+    },
+    {
+      "id": "g:蠕",
+      "kind": "glyph",
+      "glyph": "蠕",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ru2",
+      "jpAudioKey": "zen",
+      "strokes": 20
+    },
+    {
+      "id": "r:wriggle",
+      "kind": "referent",
+      "label": "to wriggle"
     },
     {
       "id": "g:血",
@@ -22670,6 +23766,32 @@
       "id": "r:untie",
       "kind": "referent",
       "label": "to untie"
+    },
+    {
+      "id": "g:触",
+      "kind": "glyph",
+      "glyph": "触",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "chu4",
+      "jpAudioKey": "fureru",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "觸"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:touch",
+      "kind": "referent",
+      "label": "to touch"
     },
     {
       "id": "g:言",
@@ -23721,61 +24843,6 @@
       "kangxi": 154
     },
     {
-      "id": "r:shell",
-      "kind": "referent",
-      "label": "shell",
-      "images": [
-        {
-          "file": "shell-01.webp",
-          "credit": "Gpkp",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shells_%282026%29.jpg"
-        },
-        {
-          "file": "shell-02.webp",
-          "credit": "MARkarani",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shell.jpg"
-        },
-        {
-          "file": "shell-03.webp",
-          "credit": "Vidya pmysore",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Big_and_small_cowrie_shells.jpg"
-        },
-        {
-          "file": "shell-04.webp",
-          "credit": "Salil Kumar Mukherjee",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shells.jpg"
-        },
-        {
-          "file": "shell-05.webp",
-          "credit": "Queen Murja10",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:A_handful_of_cowries_02.jpg"
-        },
-        {
-          "file": "shell-06.webp",
-          "credit": "Sodabottle",
-          "license": "CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Cowrie_shells_-_sozhi_roll_of_3.jpg"
-        },
-        {
-          "file": "shell-07.webp",
-          "credit": "Aduagba3687",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Aj%C3%A9_Ol%C3%B3k%C3%B9n.jpg"
-        },
-        {
-          "file": "shell-08.webp",
-          "credit": "H. Zell",
-          "license": "CC BY-SA 3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Ovatipsa_chinensis_01.JPG"
-        }
-      ]
-    },
-    {
       "id": "g:败",
       "kind": "glyph",
       "glyph": "败",
@@ -24199,6 +25266,25 @@
           "source": ""
         }
       ]
+    },
+    {
+      "id": "g:跳",
+      "kind": "glyph",
+      "glyph": "跳",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "tiao4",
+      "jpAudioKey": "tobu",
+      "strokes": 13
+    },
+    {
+      "id": "r:jump",
+      "kind": "referent",
+      "label": "to jump"
     },
     {
       "id": "g:身",
@@ -24828,11 +25914,6 @@
       "strokes": 7
     },
     {
-      "id": "r:crawl",
-      "kind": "referent",
-      "label": "to crawl"
-    },
-    {
       "id": "g:进",
       "kind": "glyph",
       "glyph": "进",
@@ -25359,6 +26440,32 @@
       "glyph": "銀",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:针",
+      "kind": "glyph",
+      "glyph": "针",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhen1",
+      "jpAudioKey": "hari",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "針"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:needle",
+      "kind": "referent",
+      "label": "needle"
     },
     {
       "id": "g:钮",
@@ -26235,6 +27342,25 @@
       ]
     },
     {
+      "id": "g:露",
+      "kind": "glyph",
+      "glyph": "露",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lu4",
+      "jpAudioKey": "tsuyu",
+      "strokes": 21
+    },
+    {
+      "id": "r:dew",
+      "kind": "referent",
+      "label": "dew"
+    },
+    {
       "id": "g:青",
       "kind": "glyph",
       "glyph": "青",
@@ -26666,6 +27792,25 @@
       "label": "shoe"
     },
     {
+      "id": "g:鞘",
+      "kind": "glyph",
+      "glyph": "鞘",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "qiao4",
+      "jpAudioKey": "saya",
+      "strokes": 16
+    },
+    {
+      "id": "r:sheath",
+      "kind": "referent",
+      "label": "sheath"
+    },
+    {
       "id": "g:韋",
       "kind": "glyph",
       "glyph": "韋",
@@ -27092,6 +28237,32 @@
       "id": "r:topic",
       "kind": "referent",
       "label": "topic"
+    },
+    {
+      "id": "g:颚",
+      "kind": "glyph",
+      "glyph": "颚",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "e4",
+      "jpAudioKey": "ago",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "顎"
+          }
+        ]
+      },
+      "strokes": 15
+    },
+    {
+      "id": "r:jaw",
+      "kind": "referent",
+      "label": "jaw"
     },
     {
       "id": "g:颜",
@@ -28803,6 +29974,9 @@
           }
         ]
       },
+      "variants": [
+        "黄"
+      ],
       "strokes": 12,
       "kangxi": 201
     },
@@ -29240,6 +30414,9 @@
           }
         ]
       },
+      "variants": [
+        "黾"
+      ],
       "strokes": 13,
       "kangxi": 205
     },
@@ -30827,6 +32004,13 @@
       "frontier": true
     },
     {
+      "id": "g:朿",
+      "kind": "glyph",
+      "glyph": "朿",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:录",
       "kind": "glyph",
       "glyph": "录",
@@ -30890,6 +32074,13 @@
       "frontier": true
     },
     {
+      "id": "g:冗",
+      "kind": "glyph",
+      "glyph": "冗",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:夫",
       "kind": "glyph",
       "glyph": "夫",
@@ -30897,9 +32088,23 @@
       "frontier": true
     },
     {
+      "id": "g:丰",
+      "kind": "glyph",
+      "glyph": "丰",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:兵",
       "kind": "glyph",
       "glyph": "兵",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:奇",
+      "kind": "glyph",
+      "glyph": "奇",
       "tier": null,
       "frontier": true
     },
@@ -31177,9 +32382,9 @@
       "frontier": true
     },
     {
-      "id": "g:丰",
+      "id": "g:君",
       "kind": "glyph",
-      "glyph": "丰",
+      "glyph": "君",
       "tier": null,
       "frontier": true
     },
@@ -31194,6 +32399,13 @@
       "id": "g:仌",
       "kind": "glyph",
       "glyph": "仌",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:匈",
+      "kind": "glyph",
+      "glyph": "匈",
       "tier": null,
       "frontier": true
     },
@@ -31215,6 +32427,104 @@
       "id": "g:溥",
       "kind": "glyph",
       "glyph": "溥",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:叉",
+      "kind": "glyph",
+      "glyph": "叉",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:朱",
+      "kind": "glyph",
+      "glyph": "朱",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:夆",
+      "kind": "glyph",
+      "glyph": "夆",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:吴",
+      "kind": "glyph",
+      "glyph": "吴",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:廷",
+      "kind": "glyph",
+      "glyph": "廷",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:呙",
+      "kind": "glyph",
+      "glyph": "呙",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:宓",
+      "kind": "glyph",
+      "glyph": "宓",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:俞",
+      "kind": "glyph",
+      "glyph": "俞",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:胡",
+      "kind": "glyph",
+      "glyph": "胡",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:枼",
+      "kind": "glyph",
+      "glyph": "枼",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:郎",
+      "kind": "glyph",
+      "glyph": "郎",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:敖",
+      "kind": "glyph",
+      "glyph": "敖",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:堂",
+      "kind": "glyph",
+      "glyph": "堂",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:需",
+      "kind": "glyph",
+      "glyph": "需",
       "tier": null,
       "frontier": true
     },
@@ -31338,9 +32648,23 @@
       "frontier": true
     },
     {
+      "id": "g:路",
+      "kind": "glyph",
+      "glyph": "路",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:争",
       "kind": "glyph",
       "glyph": "争",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:咢",
+      "kind": "glyph",
+      "glyph": "咢",
       "tier": null,
       "frontier": true
     },
@@ -43712,6 +45036,876 @@
       "frontier": true
     },
     {
+      "id": "w:大黄蜂@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大黄蜂",
+      "reading": "dàhuángfēng",
+      "gloss": "hornet",
+      "cnAudioKey": "da4huang2feng1"
+    },
+    {
+      "id": "r:hornet",
+      "kind": "referent",
+      "label": "hornet"
+    },
+    {
+      "id": "w:蜂巢@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜂巢",
+      "reading": "fēngcháo",
+      "gloss": "honeycomb; beehive",
+      "cnAudioKey": "feng1chao2"
+    },
+    {
+      "id": "r:honeycomb",
+      "kind": "referent",
+      "label": "honeycomb"
+    },
+    {
+      "id": "w:蜂@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜂",
+      "reading": "fēng",
+      "gloss": "bee; wasp",
+      "cnAudioKey": "feng1"
+    },
+    {
+      "id": "w:工蜂@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "工蜂",
+      "reading": "gōngfēng",
+      "gloss": "worker bee",
+      "cnAudioKey": "gong1feng1"
+    },
+    {
+      "id": "r:worker-bee",
+      "kind": "referent",
+      "label": "worker bee"
+    },
+    {
+      "id": "w:蜂群@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜂群",
+      "reading": "fēngqún",
+      "gloss": "swarm of bees",
+      "cnAudioKey": "feng1qun2"
+    },
+    {
+      "id": "r:swarm-of-bees",
+      "kind": "referent",
+      "label": "swarm of bees"
+    },
+    {
+      "id": "w:蚂蚁@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蚂蚁",
+      "reading": "mǎyǐ",
+      "gloss": "ant",
+      "cnAudioKey": "ma3yi3"
+    },
+    {
+      "id": "w:蚁后@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蚁后",
+      "reading": "yǐhòu",
+      "gloss": "queen ant",
+      "cnAudioKey": "yi3hou4"
+    },
+    {
+      "id": "r:queen-ant",
+      "kind": "referent",
+      "label": "queen ant"
+    },
+    {
+      "id": "w:工蚁@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "工蚁",
+      "reading": "gōngyǐ",
+      "gloss": "worker ant",
+      "cnAudioKey": "gong1yi3"
+    },
+    {
+      "id": "r:worker-ant",
+      "kind": "referent",
+      "label": "worker ant"
+    },
+    {
+      "id": "w:蜜露@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜜露",
+      "reading": "mìlù",
+      "gloss": "honeydew",
+      "cnAudioKey": "mi4lu4"
+    },
+    {
+      "id": "r:honeydew",
+      "kind": "referent",
+      "label": "honeydew"
+    },
+    {
+      "id": "w:花蜜@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "花蜜",
+      "reading": "huāmì",
+      "gloss": "nectar",
+      "cnAudioKey": "hua1mi4"
+    },
+    {
+      "id": "r:nectar",
+      "kind": "referent",
+      "label": "nectar"
+    },
+    {
+      "id": "w:蜜蜂@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜜蜂",
+      "reading": "mìfēng",
+      "gloss": "honeybee",
+      "cnAudioKey": "mi4feng1"
+    },
+    {
+      "id": "r:honeybee",
+      "kind": "referent",
+      "label": "honeybee"
+    },
+    {
+      "id": "w:蜂蜜@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜂蜜",
+      "reading": "fēngmì",
+      "gloss": "honey",
+      "cnAudioKey": "feng1mi4"
+    },
+    {
+      "id": "w:群@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "群",
+      "reading": "qún",
+      "gloss": "group; crowd; flock",
+      "cnAudioKey": "qun2"
+    },
+    {
+      "id": "w:蜘蛛@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜘蛛",
+      "reading": "zhīzhū",
+      "gloss": "spider",
+      "cnAudioKey": "zhi1zhu1"
+    },
+    {
+      "id": "w:蛛网@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蛛网",
+      "reading": "zhūwǎng",
+      "gloss": "spider web",
+      "cnAudioKey": "zhu1wang3"
+    },
+    {
+      "id": "r:spider-web",
+      "kind": "referent",
+      "label": "spider web"
+    },
+    {
+      "id": "w:蟑螂@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蟑螂",
+      "reading": "zhāngláng",
+      "gloss": "cockroach",
+      "cnAudioKey": "zhang1lang2"
+    },
+    {
+      "id": "w:蜈蚣@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜈蚣",
+      "reading": "wúgōng",
+      "gloss": "centipede",
+      "cnAudioKey": "wu2gong1"
+    },
+    {
+      "id": "w:蜗牛@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜗牛",
+      "reading": "wōniú",
+      "gloss": "snail",
+      "cnAudioKey": "wo1niu2"
+    },
+    {
+      "id": "w:蛞蝓@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蛞蝓",
+      "reading": "kuòyú",
+      "gloss": "slug",
+      "cnAudioKey": "kuo4yu2"
+    },
+    {
+      "id": "w:蠕虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蠕虫",
+      "reading": "rúchóng",
+      "gloss": "worm",
+      "cnAudioKey": "ru2chong2"
+    },
+    {
+      "id": "r:worm",
+      "kind": "referent",
+      "label": "worm"
+    },
+    {
+      "id": "w:跳蚤@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "跳蚤",
+      "reading": "tiàozǎo",
+      "gloss": "flea",
+      "cnAudioKey": "tiao4zao3"
+    },
+    {
+      "id": "w:螨@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "螨",
+      "reading": "mǎn",
+      "gloss": "mite",
+      "cnAudioKey": "man3"
+    },
+    {
+      "id": "w:虱子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "虱子",
+      "reading": "shīzi",
+      "gloss": "louse",
+      "cnAudioKey": "shi1zi5"
+    },
+    {
+      "id": "w:蚋@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蚋",
+      "reading": "ruì",
+      "gloss": "blackfly",
+      "cnAudioKey": "rui4"
+    },
+    {
+      "id": "r:blackfly",
+      "kind": "referent",
+      "label": "blackfly"
+    },
+    {
+      "id": "w:虻@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "虻",
+      "reading": "méng",
+      "gloss": "horsefly",
+      "cnAudioKey": "meng2"
+    },
+    {
+      "id": "w:臭虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "臭虫",
+      "reading": "chòuchóng",
+      "gloss": "bedbug",
+      "cnAudioKey": "chou4chong2"
+    },
+    {
+      "id": "r:bedbug",
+      "kind": "referent",
+      "label": "bedbug"
+    },
+    {
+      "id": "w:水蛭@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "水蛭",
+      "reading": "shuǐzhì",
+      "gloss": "leech",
+      "cnAudioKey": "shui3zhi4"
+    },
+    {
+      "id": "w:蚜虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蚜虫",
+      "reading": "yáchóng",
+      "gloss": "aphid",
+      "cnAudioKey": "ya2chong2"
+    },
+    {
+      "id": "w:蝇@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蝇",
+      "reading": "yíng",
+      "gloss": "housefly; fly (insect)",
+      "cnAudioKey": "ying2"
+    },
+    {
+      "id": "w:苍蝇@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "苍蝇",
+      "reading": "cāngying",
+      "gloss": "housefly",
+      "cnAudioKey": "cang1ying5"
+    },
+    {
+      "id": "w:飞蛾@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "飞蛾",
+      "reading": "fēié",
+      "gloss": "moth (flying)",
+      "cnAudioKey": "fei1e2"
+    },
+    {
+      "id": "w:蛾@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蛾",
+      "reading": "é",
+      "gloss": "moth",
+      "cnAudioKey": "e2"
+    },
+    {
+      "id": "w:萤火虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "萤火虫",
+      "reading": "yínghuǒchóng",
+      "gloss": "firefly",
+      "cnAudioKey": "ying2huo3chong2"
+    },
+    {
+      "id": "w:飞虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "飞虫",
+      "reading": "fēichóng",
+      "gloss": "flying insect",
+      "cnAudioKey": "fei1chong2"
+    },
+    {
+      "id": "r:flying-insect",
+      "kind": "referent",
+      "label": "flying insect"
+    },
+    {
+      "id": "w:螳螂@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "螳螂",
+      "reading": "tángláng",
+      "gloss": "praying mantis",
+      "cnAudioKey": "tang2lang2"
+    },
+    {
+      "id": "w:蝴蝶@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蝴蝶",
+      "reading": "húdié",
+      "gloss": "butterfly",
+      "cnAudioKey": "hu2die2"
+    },
+    {
+      "id": "w:蜻蜓@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜻蜓",
+      "reading": "qīngtíng",
+      "gloss": "dragonfly",
+      "cnAudioKey": "qing1ting2"
+    },
+    {
+      "id": "w:蚊子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蚊子",
+      "reading": "wénzi",
+      "gloss": "mosquito",
+      "cnAudioKey": "wen2zi5"
+    },
+    {
+      "id": "w:虫卵@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "虫卵",
+      "reading": "chóngluǎn",
+      "gloss": "insect egg",
+      "cnAudioKey": "chong2luan3"
+    },
+    {
+      "id": "r:insect-egg",
+      "kind": "referent",
+      "label": "insect egg"
+    },
+    {
+      "id": "w:卵@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "卵",
+      "reading": "luǎn",
+      "gloss": "egg (of an animal); ovum",
+      "cnAudioKey": "luan3"
+    },
+    {
+      "id": "w:幼虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "幼虫",
+      "reading": "yòuchóng",
+      "gloss": "larva; grub",
+      "cnAudioKey": "you4chong2"
+    },
+    {
+      "id": "r:larva",
+      "kind": "referent",
+      "label": "larva"
+    },
+    {
+      "id": "w:蛆虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蛆虫",
+      "reading": "qūchóng",
+      "gloss": "maggot",
+      "cnAudioKey": "qu1chong2"
+    },
+    {
+      "id": "w:茧@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "茧",
+      "reading": "jiǎn",
+      "gloss": "cocoon",
+      "cnAudioKey": "jian3"
+    },
+    {
+      "id": "w:成虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "成虫",
+      "reading": "chéngchóng",
+      "gloss": "adult insect; imago",
+      "cnAudioKey": "cheng2chong2"
+    },
+    {
+      "id": "r:adult-insect",
+      "kind": "referent",
+      "label": "adult insect"
+    },
+    {
+      "id": "w:蜕变@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜕变",
+      "reading": "tuìbiàn",
+      "gloss": "metamorphosis",
+      "cnAudioKey": "tui4bian4"
+    },
+    {
+      "id": "r:metamorphosis",
+      "kind": "referent",
+      "label": "metamorphosis"
+    },
+    {
+      "id": "w:蜕壳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蜕壳",
+      "reading": "tuìké",
+      "gloss": "to moult; shed skin",
+      "cnAudioKey": "tui4ke2"
+    },
+    {
+      "id": "w:昆虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "昆虫",
+      "reading": "kūnchóng",
+      "gloss": "insect",
+      "cnAudioKey": "kun1chong2"
+    },
+    {
+      "id": "w:害虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "害虫",
+      "reading": "hàichóng",
+      "gloss": "pest (insect)",
+      "cnAudioKey": "hai4chong2"
+    },
+    {
+      "id": "r:pest",
+      "kind": "referent",
+      "label": "pest"
+    },
+    {
+      "id": "w:寄生虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "寄生虫",
+      "reading": "jìshēngchóng",
+      "gloss": "parasite",
+      "cnAudioKey": "ji4sheng1chong2"
+    },
+    {
+      "id": "r:parasite",
+      "kind": "referent",
+      "label": "parasite"
+    },
+    {
+      "id": "w:爬虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "爬虫",
+      "reading": "páchóng",
+      "gloss": "reptile; creepy-crawly",
+      "cnAudioKey": "pa2chong2"
+    },
+    {
+      "id": "r:reptile",
+      "kind": "referent",
+      "label": "reptile"
+    },
+    {
+      "id": "w:甲虫@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "甲虫",
+      "reading": "jiǎchóng",
+      "gloss": "beetle",
+      "cnAudioKey": "jia3chong2"
+    },
+    {
+      "id": "r:beetle",
+      "kind": "referent",
+      "label": "beetle"
+    },
+    {
+      "id": "w:天牛@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "天牛",
+      "reading": "tiānniú",
+      "gloss": "longhorn beetle",
+      "cnAudioKey": "tian1niu2"
+    },
+    {
+      "id": "r:longhorn-beetle",
+      "kind": "referent",
+      "label": "longhorn beetle"
+    },
+    {
+      "id": "w:胸@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "胸",
+      "reading": "xiōng",
+      "gloss": "chest; thorax",
+      "cnAudioKey": "xiong1"
+    },
+    {
+      "id": "w:腹@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "腹",
+      "reading": "fù",
+      "gloss": "belly; abdomen",
+      "cnAudioKey": "fu4"
+    },
+    {
+      "id": "w:腰@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "腰",
+      "reading": "yāo",
+      "gloss": "waist",
+      "cnAudioKey": "yao1"
+    },
+    {
+      "id": "w:触角@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "触角",
+      "reading": "chùjiǎo",
+      "gloss": "antenna (feeler)",
+      "cnAudioKey": "chu4jiao3"
+    },
+    {
+      "id": "r:antenna",
+      "kind": "referent",
+      "label": "antenna"
+    },
+    {
+      "id": "w:复眼@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "复眼",
+      "reading": "fùyǎn",
+      "gloss": "compound eye",
+      "cnAudioKey": "fu4yan3"
+    },
+    {
+      "id": "r:compound-eye",
+      "kind": "referent",
+      "label": "compound eye"
+    },
+    {
+      "id": "w:眼@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "眼",
+      "reading": "yǎn",
+      "gloss": "eye",
+      "cnAudioKey": "yan3"
+    },
+    {
+      "id": "w:大颚@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大颚",
+      "reading": "dàè",
+      "gloss": "mandible",
+      "cnAudioKey": "da4e4"
+    },
+    {
+      "id": "r:mandible",
+      "kind": "referent",
+      "label": "mandible"
+    },
+    {
+      "id": "w:翅@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "翅",
+      "reading": "chì",
+      "gloss": "wing",
+      "cnAudioKey": "chi4"
+    },
+    {
+      "id": "w:鞘翅@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鞘翅",
+      "reading": "qiàochì",
+      "gloss": "wing case; elytron",
+      "cnAudioKey": "qiao4chi4"
+    },
+    {
+      "id": "r:wing-case",
+      "kind": "referent",
+      "label": "wing case"
+    },
+    {
+      "id": "w:螫针@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "螫针",
+      "reading": "shìzhēn",
+      "gloss": "sting (stinger)",
+      "cnAudioKey": "shi4zhen1"
+    },
+    {
+      "id": "w:头胸部@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "头胸部",
+      "reading": "tóuxiōngbù",
+      "gloss": "cephalothorax",
+      "cnAudioKey": "tou2xiong1bu4"
+    },
+    {
+      "id": "r:cephalothorax",
+      "kind": "referent",
+      "label": "cephalothorax"
+    },
+    {
+      "id": "w:螯肢@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "螯肢",
+      "reading": "áozhī",
+      "gloss": "chelicera (spider fang)",
+      "cnAudioKey": "ao2zhi1"
+    },
+    {
+      "id": "r:chelicera",
+      "kind": "referent",
+      "label": "chelicera"
+    },
+    {
+      "id": "w:纺器@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "纺器",
+      "reading": "fǎngqì",
+      "gloss": "spinneret",
+      "cnAudioKey": "fang3qi4"
+    },
+    {
+      "id": "r:spinneret",
+      "kind": "referent",
+      "label": "spinneret"
+    },
+    {
+      "id": "w:丝@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "丝",
+      "reading": "sī",
+      "gloss": "silk; thread",
+      "cnAudioKey": "si1"
+    },
+    {
+      "id": "w:壳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "壳",
+      "reading": "ké",
+      "gloss": "shell; husk",
+      "cnAudioKey": "ke2"
+    },
+    {
+      "id": "w:刺@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "刺",
+      "reading": "cì",
+      "gloss": "thorn; spine",
+      "cnAudioKey": "ci4"
+    },
+    {
+      "id": "w:爬@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "爬",
+      "reading": "pá",
+      "gloss": "to crawl; to climb",
+      "cnAudioKey": "pa2"
+    },
+    {
+      "id": "w:跳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "跳",
+      "reading": "tiào",
+      "gloss": "to jump",
+      "cnAudioKey": "tiao4"
+    },
+    {
+      "id": "w:针@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "针",
+      "reading": "zhēn",
+      "gloss": "needle",
+      "cnAudioKey": "zhen1"
+    },
+    {
+      "id": "w:器@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "器",
+      "reading": "qì",
+      "gloss": "device; organ",
+      "cnAudioKey": "qi4"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -44303,7 +46497,11 @@
           "t": "用"
         },
         {
-          "t": "翅膀"
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
         },
         {
           "t": "盖住"
@@ -51639,7 +53837,7 @@
           "t": "白蚁",
           "cards": [
             "g:白",
-            null
+            "g:蚁"
           ]
         },
         {
@@ -51836,7 +54034,11 @@
           "t": "两只"
         },
         {
-          "t": "翅膀"
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
         },
         {
           "t": "，"
@@ -52925,7 +55127,11 @@
           "t": "两只"
         },
         {
-          "t": "眼睛"
+          "t": "眼睛",
+          "cards": [
+            "g:眼",
+            null
+          ]
         },
         {
           "t": "互相",
@@ -60545,6 +62751,10 @@
         },
         {
           "t": "跳舞",
+          "cards": [
+            "g:跳",
+            null
+          ],
           "py": "tiàowǔ"
         },
         {
