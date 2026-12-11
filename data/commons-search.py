@@ -10,7 +10,8 @@ thumbnails straight from Commons, and only the photos picked there get fetched f
     python3 data/commons-search.py data/jie-mian-pictures.json data/.cache/jie-mian/candidates.json -n 6
     python3 data/commons-search.py SPEC OUT --only cut-01 paste-01     # redo some keys, keep the rest
 
-Spec: {"_note": …, "_exclude": [title fragments never to show], "<key>": ["query", …], …}. -n is the number of hits kept per
+Spec: {"_note": …, "_exclude": [title fragments never to show], "<key>": ["query", …], …}.
+A query "Category:<name>" takes that category's files instead of a word search. -n is the number of hits kept per
 key, taken from its queries in turn. Licence rule, Commons API and User-Agent are
 fetch-referent.py's, so it needs WIKIMEDIA_CONTACT too.
 """
@@ -33,10 +34,20 @@ def fetch_referent():
     return mod
 
 
+def members(fr, category, limit):
+    """The files in a Commons category (not its subcategories), in the category's order.
+    A word search misses most of a themed set (posters titled by their slogans); the
+    category holds it whole."""
+    d = fr.api(action="query", list="categorymembers", cmtitle=category,
+               cmtype="file", cmlimit=limit)
+    return [m["title"] for m in d.get("query", {}).get("categorymembers", [])]
+
+
 def candidates(fr, queries, n, exclude=()):
     """Up to n free raster hits across the queries, round-robin, no repeats, none whose
     title holds an `exclude` fragment (Commons' word match is loose: "box" finds cameras)."""
-    pools = [fr.search(q, limit=n * 2) for q in queries]
+    pools = [members(fr, q, n * 4) if q.startswith("Category:") else fr.search(q, limit=n * 2)
+             for q in queries]
     seen, out = set(), []
     for rank in range(max(map(len, pools), default=0)):
         for q, pool in zip(queries, pools):

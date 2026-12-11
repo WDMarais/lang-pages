@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>虫 · layout sketch (draft)</title>
+<link rel="stylesheet" href="/shared/base.css">
+<style>
+/* /draft/chong/layout.html: layout sketch for /chong/ — photo-first, text small, English behind the toggle */
+/* the section bar sticks at the top; its right end stays clear of the fixed 拼音/英文 pill */
+.cg-nav { position: sticky; top: 0; z-index: 20; background: var(--navy); display: flex; flex-wrap: wrap; gap: .2rem .9rem; padding: .55rem 22rem .55rem 1.5rem; min-height: 3.2rem; align-items: center; }
+@media (max-width: 900px) { .cg-nav { top: var(--controls-h, 3.5rem); padding-right: 1rem; } }
+.cg-nav a { color: rgba(255,255,255,.8); text-decoration: none; font-size: var(--fs-label-zh); }
+.cg-nav a:hover { color: var(--gold); }
+section[id^="s-"] { scroll-margin-top: 3rem; }
+.wrap { max-width: 1100px; }
+.sec-label { font-size: 1.6rem; font-weight: 700; color: var(--navy); letter-spacing: .05em; margin: 2rem 0 .3rem; }
+.sec-label .en { font-size: var(--fs-small); font-weight: 400; color: var(--muted); }
+.cg-sent { font-size: calc(1.25rem * var(--scale)); margin: .3rem 0 1.2rem; }
+.cg-sent .en { display: block; font-size: var(--fs-small); color: var(--muted); }
+body.hide-en .cg-sent .en { display: none; }
+
+.cg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1rem; }
+.cg-small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); margin-top: 1rem; }
+.cg-card { margin: 0; background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.cg-card figcaption, .cg-row figcaption { padding: .5rem .7rem .7rem; }
+.cg-word { font-size: calc(1.5rem * var(--scale)); font-weight: 700; line-height: 1.2; }
+.cg-card .en, .cg-row .en { font-size: var(--fs-small); color: var(--muted); }
+
+.cg-img { position: relative; aspect-ratio: 4 / 3; background: #EEE9DD; cursor: pointer; }
+.cg-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cg-none { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: var(--fs-small); cursor: default; }
+.cg-count, .cg-thumb { position: absolute; bottom: .35rem; font-size: .7rem; background: rgba(0,0,0,.55); color: #fff; border-radius: 999px; padding: .05rem .5rem; }
+.cg-count { right: .4rem; }
+.cg-thumb { left: .4rem; background: rgba(180,83,9,.8); }
+
+.cg-strip { display: flex; align-items: center; gap: .6rem; overflow-x: auto; }
+.cg-strip .cg-card { flex: 1 1 0; min-width: 170px; }
+.cg-arrow { font-size: 2rem; color: var(--gold); flex: none; }
+
+.cg-wide, .cg-story { display: grid; gap: 1.2rem; }
+.cg-wide { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+/* 生活 cards stack photo over text: a half-width text column can't hold scaled hanzi */
+.cg-wide .cg-row { grid-template-columns: minmax(0, 1fr); }
+.cg-row .cg-word { font-size: 1.9rem; }
+.cg-row { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.cg-story .cg-row { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.cg-story .cg-img { aspect-ratio: auto; min-height: 240px; max-height: 380px; }
+.cg-story .cg-img img { object-fit: contain; background: #2a2a2a; }
+.cg-row .cg-sent { font-size: 1.4rem; line-height: 1.6; margin: .4rem 0 0; }
+
+.cg-lens { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: .8rem; }
+.cg-tile { background: var(--white); border: 1px solid var(--border); border-radius: 12px; text-align: center; padding: .7rem .4rem; }
+.cg-glyph { font-size: 3rem; line-height: 1.1; }
+.cg-eq { color: var(--muted); }
+.cg-eq b { color: var(--red); font-weight: 600; }
+.cg-r { color: var(--red); font-size: var(--fs-small); }
+.cg-vs { color: var(--muted); }
+.cg-tile.same { border-color: var(--gold); }
+.cg-w { font-size: var(--fs-small); }
+.cg-link a { color: var(--navy); }
+.cg-todo { border: 1px dashed var(--gold); border-radius: 10px; padding: 1rem; color: var(--muted); }
+.cg-credits { font-size: .75rem; color: rgba(255,255,255,.6); columns: 2 320px; text-align: left; max-width: 1100px; margin: 1rem auto 0; padding: 0 1.5rem; }
+.cg-credits a { color: rgba(255,255,255,.8); }
+@media (max-width: 640px) { .cg-row, .cg-story .cg-row { grid-template-columns: 1fr; } .cg-grid { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="pyBtn" onclick="togglePy()">显示拼音</button>
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover">
+  <div class="cover-title">虫</div>
+  <div class="cover-py">chóng</div>
+  <div class="cover-sub">蜜蜂、蚂蚁、蜘蛛、蝴蝶……它们都是虫吗？
+    <span class="en">Bees, ants, spiders, butterflies… are they all 虫?</span></div>
+  <div class="cover-meta">draft · layout sketch</div>
+</header>
+<nav class="cg-nav" id="nav"></nav>
+
+<div id="sections"></div>
+
+<footer><div>虫 · draft · 2026 · photos from Wikimedia Commons</div><ul class="cg-credits" id="credits"></ul></footer>
+
+<script src="/shared/base.js"></script>
+<script src="/draft/chong/layout.js"></script></body>
+</html>

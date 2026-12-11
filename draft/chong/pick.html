@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>虫 · photo picks</title>
+<link rel="stylesheet" href="/shared/base.css">
+<style>
+/* /draft/chong/pick.html: pick Commons photos for /chong/ — a ★ lead and extra keeps per item */
+.wrap.pk-wide { max-width: 1440px; }
+.pk-help { color: var(--muted); font-size: var(--fs-small); margin: .4rem 0 1.2rem; }
+.pk-group { margin-top: 2rem; }
+.pk-row { padding: 1.1rem 0; border-bottom: 1px solid var(--border); scroll-margin-top: 7rem; }
+.pk-head { font-size: calc(1.15rem * var(--scale)); color: var(--ink); margin-bottom: .5rem; }
+.pk-head small { color: var(--muted); font-size: var(--fs-small); margin-left: .6rem; }
+.pk-head .pk-key { color: var(--muted); font-size: .7rem; margin-left: .6rem; font-family: monospace; }
+.pk-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .6rem; }
+.pk-ph { position: relative; border: 3px solid transparent; border-radius: 8px; overflow: hidden; cursor: pointer; background: #f3f1ec; margin: 0; }
+.pk-ph img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.pk-ph.lead { border-color: var(--gold); }
+.pk-ph.keep { border-color: var(--navy); }
+.pk-ph.lead::after, .pk-ph.keep::after { position: absolute; top: .3rem; right: .45rem; font-size: 1.4rem; text-shadow: 0 0 4px #000; }
+.pk-ph.lead::after { content: '★'; color: var(--gold); }
+.pk-ph.keep::after { content: '✓'; color: var(--white); }
+.pk-ph figcaption { font-size: .72rem; color: var(--muted); padding: .2rem .4rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pk-ph a { color: inherit; }
+.pk-btn { border: 1px solid var(--border); background: var(--white); border-radius: 999px; padding: .25rem .8rem; cursor: pointer; font: inherit; font-size: var(--fs-small); margin-top: .5rem; }
+.pk-btn.on { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.pk-note { width: 100%; margin-top: .5rem; font: inherit; font-size: var(--fs-small); padding: .3rem .5rem; border: 1px solid var(--border); border-radius: 6px; }
+.pk-empty { color: var(--muted); font-style: italic; padding: 1rem; border: 1px dashed var(--border); border-radius: 8px; }
+.pk-bar { position: sticky; top: 0; z-index: 10; background: var(--white); display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: .7rem 0; border-bottom: 1px solid var(--border); }
+.pk-bar a { font-size: var(--fs-small); color: var(--navy); text-decoration: none; margin-right: .5rem; }
+.pk-status { color: var(--muted); font-size: var(--fs-small); }
+.pk-todo { flex-basis: 100%; font-size: var(--fs-small); color: var(--muted); }
+.pk-bar .pk-todo a { color: #b45309; font-weight: 600; }
+.pk-row.todo .pk-head::before { content: "● "; color: #b45309; }
+</style>
+</head>
+<body>
+<section class="bg-white">
+  <div class="wrap pk-wide">
+    <div class="sec-label">draft · /chong/ photos</div>
+    <h2>选图 · 虫</h2>
+    <div class="pk-help">Tap a photo once for ★ lead (one per item), again for ✓ keep (extra photos for the page),
+      a third time to clear. "none fit" marks an item to search again; say what to look for in the note.
+      Picks save to the inbox as you go (and in this browser).</div>
+    <div class="pk-bar"><button class="pk-btn" id="save" style="margin:0">Save picks</button><span class="pk-status" id="status"></span><span id="jump"></span><div class="pk-todo" id="todo"></div></div>
+    <div id="rows"></div>
+  </div>
+</section>
+<script src="/shared/base.js"></script>
+<script src="/draft/chong/pick.js"></script>
+</body>
+</html>
