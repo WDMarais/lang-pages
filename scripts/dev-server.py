@@ -41,9 +41,10 @@ INBOX_FILES = {
     "/draft/atoms/ru/notes": "atoms-ru-notes.json",   # scripts/fetch-anchor-photos.py apply
     "/draft/atoms/ar/notes": "atoms-ar-notes.json",
     "/draft/jie-mian/picks": "jie-mian-picks.json",   # /jie-mian/ pictures: photo + SVG picks
+    "/draft/chong/picks": "chong-picks.json",         # /chong/ bug photos: lead + keeps
 }
 # the object each inbox body must carry (default "radicals")
-INBOX_KEY = {"/draft/jie-mian/picks": "picks"}
+INBOX_KEY = {"/draft/jie-mian/picks": "picks", "/draft/chong/picks": "picks"}
 MAX_BODY = 4 * 1024 * 1024
 
 # (pattern, template) — keep in step with the matching locations in scripts/nginx.conf.
