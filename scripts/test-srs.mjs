@@ -40,11 +40,25 @@ test('empty log: first new item is next, budget caps new items', () => {
   assert.equal(p.due.length, 0);
 });
 
-test('a started item finishes its faces before the next new item', () => {
+test("a started item's other face waits until tomorrow", () => {
   const st = S.fold(FSRS, f, [rev('ru:letter:a#recognise', T0, 3)], 'ru-letters');
-  const p = S.planDay(f, deck, st, {}, T0 + 5 * 1000, { newPerDay: 3 });
-  assert.equal(p.next, 'ru:letter:a#recall');
-  assert.deepEqual(p.newItems, ['ru:letter:b', 'ru:letter:c']);
+  const today = S.planDay(f, deck, st, {}, T0 + 5 * 1000, { newPerDay: 3 });
+  assert.equal(today.next, 'ru:letter:b#recognise');
+  assert.deepEqual(today.held, ['ru:letter:a#recall']);
+  const tomorrow = S.planDay(f, deck, st, {}, T0 + 24 * 60 * MIN, { newPerDay: 3 });
+  assert.deepEqual(tomorrow.held, []);
+  assert.deepEqual(tomorrow.pending, ['ru:letter:a#recall']);
+  // #recognise is still learning, so it is due too and goes first; #recall then waits again
+  assert.equal(tomorrow.next, 'ru:letter:a#recognise');
+});
+
+test('a due face whose sibling was reviewed today waits; a relapse of the same face does not', () => {
+  const day0 = [rev('ru:letter:a#recognise', T0, 3), rev('ru:letter:a#recall', T0 + 24 * 60 * MIN, 3)];
+  const far = T0 + 60 * 24 * 60 * MIN; // both long due
+  const st = S.fold(FSRS, f, [...day0, rev('ru:letter:a#recognise', far, 1)], 'ru-letters');
+  const p = S.planDay(f, deck, st, {}, far + 30 * MIN, { newPerDay: 0 });
+  assert.deepEqual(p.due, ['ru:letter:a#recognise']); // its own relearning step, not #recall
+  assert.deepEqual(p.held, ['ru:letter:a#recall']);
 });
 
 test('known items are never introduced', () => {
