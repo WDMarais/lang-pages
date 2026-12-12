@@ -58,10 +58,24 @@
   //   state: fold() output; marks: LPEvents.marks(set) — "known" items are never introduced
   //   cfg: {newPerDay}
   // Returns {due: [face], ahead: [face], next: face|null, newItems: [item id], newLeft,
-  // introducedToday, start}.
+  // introducedToday, start, held: [face] (siblings waiting for tomorrow)}.
   function planDay(f, deck, state, marks, now, cfg) {
     const start = dayStart(now);
-    const faces = deck.items.flatMap((it) => it.faces.map((face) => ({ face, item: it.id })));
+    // One face per item per day. A face whose sibling was already reviewed today waits
+    // until tomorrow: shown straight after its sibling it is answered from short-term
+    // memory (the sibling's back holds its answer), and siblings rated alike would
+    // otherwise stay due on the same day for good (fuzz is off). A face reviewed today
+    // itself (a learning step, a relapse) is never held back.
+    const touched = (face) => state[face] && state[face].last >= start;
+    const held = new Set();
+    for (const it of deck.items) {
+      if (it.faces.some(touched)) {
+        it.faces.filter((face) => !touched(face)).forEach((face) => held.add(face));
+      }
+    }
+    const faces = deck.items
+      .flatMap((it) => it.faces.map((face) => ({ face, item: it.id })))
+      .filter(({ face }) => !held.has(face));
 
     const due = faces
       .filter(({ face }) => state[face] && state[face].card.due.getTime() <= now)
@@ -91,8 +105,9 @@
       .sort((a, b) => state[a.face].card.due - state[b.face].card.due)
       .map((x) => x.face);
 
-    // Faces not yet seen of items already started (an item's recall face, right after
-    // its recognise face): they finish the item's introduction before the next new item.
+    // Faces not yet seen of items started on an earlier day (an item's recall face, the
+    // day after its recognise face): they finish the item's introduction before the next
+    // new item.
     const pending = faces
       .filter(({ face, item }) => !state[face]
         && deck.items.find((it) => it.id === item).faces.some((g) => state[g]))
@@ -106,7 +121,7 @@
       next = ahead[0];
     }
 
-    return { due, pending, ahead, next, newItems, newLeft, introducedToday, start };
+    return { due, pending, ahead, next, newItems, newLeft, introducedToday, start, held: [...held] };
   }
 
   // Today's totals straight from the log (reviews and seconds), for the header.

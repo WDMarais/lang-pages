@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>复习</title>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="srs.css">
+<style>
+/* /srs/words.html: graph word decks (srs/decks/<name>.json); shares the log and the core with /srs/ */
+.srs-card { --look-hue: 40; }
+.w-text { font-size: clamp(3.5rem, 16vw, 6rem); line-height: 1.2; color: var(--ink); text-align: center; }
+.w-sent { font-size: 1.8rem; line-height: 1.6; color: var(--ink); text-align: center; }
+.w-py { font-size: 1.5rem; color: var(--red); text-align: center; }
+.w-photo { display: block; margin: 0 auto; max-width: 100%; max-height: 22rem; border-radius: 10px; object-fit: contain; }
+.w-credit { font-size: .75rem; color: var(--muted); text-align: center; margin-top: .2rem; }
+.w-credit a { color: inherit; }
+.w-row { display: flex; justify-content: center; align-items: center; gap: .6rem; margin-top: .6rem; }
+.w-gloss { font-size: var(--fs-small); color: var(--muted); }
+.speak, .w-q { font-size: 1.3rem; background: none; border: 1px solid var(--border); border-radius: 999px; padding: .1rem .7rem; cursor: pointer; }
+.srs-cue-play { font-size: 3rem; background: none; border: none; cursor: pointer; display: block; margin: .5rem auto; }
+</style>
+</head>
+<body>
+
+<header class="srs-bar">
+  <nav class="srs-decks" id="decks" aria-label="Deck"></nav>
+  <div class="srs-stats" id="stats"></div>
+  <div class="srs-tools">
+    <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
+    <label class="btn-ctrl" for="importFile">Import log</label>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+  </div>
+</header>
+<p class="srs-warn" id="warn" hidden></p>
+
+<main class="srs-main">
+  <article class="srs-card" id="card" aria-live="polite"></article>
+  <div class="srs-actions" id="actions"></div>
+  <p class="srs-keys">␣ 翻过来 · 1 2 3 4</p>
+</main>
+
+<script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
+<script src="../shared/events.js"></script>
+<script src="../shared/srs-core.js"></script>
+<script src="words.js"></script>
+</body>
+</html>

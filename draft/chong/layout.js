@@ -25,7 +25,7 @@ const SECTIONS = [
   ['body', '身体', 'body', ['昆虫的身体分成头、胸、腹三部分。', 'An insect\'s body has three parts: head, thorax, abdomen.'],
     [['antenna', '触角', 'antennae'], ['compound-eye', '复眼', 'compound eye'], ['mandible', '大颚', 'mandibles'],
      ['wing-case', '鞘翅', 'wing cases'], ['sting', '螫针', 'sting'], ['spinneret', '纺器', 'spinnerets']], 'body'],
-  ['sound', '形声', 'meaning + sound', ['左边的虫说意思，右边说声音。', 'The 虫 on the left gives the meaning; the right side gives the sound.'],
+  ['sound', '形声', 'meaning + sound', ['左边的"虫"表示意思，右边表示读音。', 'The 虫 on the left shows the meaning; the right side shows the reading.'],
     [], 'lens'],
   ['kinds', '统称', 'group words', ['昆虫都有六条腿。', 'Every insect has six legs.'],
     [['beetle', '甲虫', 'beetle'], ['longhorn-beetle', '天牛', 'longhorn beetle'], ['pest', '害虫', 'pest'],
