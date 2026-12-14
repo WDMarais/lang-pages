@@ -46,7 +46,9 @@ is the short list of things that are easy to get wrong.
   `git pull`. Lesson-dir audio (`xi-zhuang/audio/` …) stays tracked.
 - **Referent images are NOT in git either** (`shared/referents/` is gitignored); commit
   `data/referents.json`, which lists them. deploy.sh rsyncs the folder;
-  `python3 data/referent-dupes.py` checks the folder against the list.
+  `python3 data/referent-dupes.py` checks the folder against the list. How pictures get in
+  (pick pages, clips, folds): `docs/referent-pipeline.md`. A new pick page is a
+  `draft/<name>/pick.json` + shell, never a copy of the script.
 - **`addons/` is a second repo** (private `WDMarais/lang-pages-addons`, gitignored here).
   A build rewrites its `*/web/deck.json` — check `git -C addons status` too, and commit
   there alongside the core commit. Deploy pulls both checkouts.

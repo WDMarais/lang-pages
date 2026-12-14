@@ -7,7 +7,8 @@ constraints on the future graph-SRS card format, not built yet.
 
 Companion docs: [category-referents.md](category-referents.md) (superordinate
 referents, category montage), [referent-sourcing-brief.md](referent-sourcing-brief.md)
-(what a good referent image is), [deck-design.md](deck-design.md) (interference
+(what a good referent image is), [referent-pipeline.md](referent-pipeline.md) (how an
+image gets in: pick pages, clips, folds), [deck-design.md](deck-design.md) (interference
 kinds), [sense-model.md](sense-model.md) (CN/JP align only via a shared referent).
 
 ## 1. Prompt with the referent, never with an L1 gloss
