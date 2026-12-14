@@ -84,6 +84,9 @@ Shared, dependency-light front end under `shared/`:
 - `fetch-refs.py` / `refs-report.py` — reference sources (說文解字, Wiktionary, Unihan,
   GF 0011-2009) for checking senses; read by people, not by the build.
 - `shared/hanzi-data/fetch.py` — lifts stroke data into `shared/hanzi-data/`.
+- Referent pictures (Commons search → pick page → fold into `referents.json`, drawn
+  clips, the Kangxi gallery, contributor packs): see
+  [docs/referent-pipeline.md](docs/referent-pipeline.md).
 
 The full runbook is `docs/authoring.md`.
 
