@@ -1,0 +1,616 @@
+{
+ "sections": [
+  {
+   "id": "colony",
+   "zh": "群居",
+   "en": "living together",
+   "kind": "grid",
+   "sentence": {
+    "cn": "蜜蜂采花蜜，做成蜂蜜。",
+    "en": "Bees gather nectar and make honey."
+   },
+   "items": [
+    {
+     "key": "honeybee",
+     "word": "蜜蜂",
+     "en": "honeybee"
+    },
+    {
+     "key": "bee",
+     "word": "蜂",
+     "en": "bee; wasp"
+    },
+    {
+     "key": "hornet",
+     "word": "大黄蜂",
+     "en": "hornet"
+    },
+    {
+     "key": "worker-bee",
+     "word": "工蜂",
+     "en": "worker bee"
+    },
+    {
+     "key": "swarm-of-bees",
+     "word": "蜂群",
+     "en": "swarm"
+    },
+    {
+     "key": "honeycomb",
+     "word": "蜂巢",
+     "en": "honeycomb"
+    },
+    {
+     "key": "honey",
+     "word": "蜂蜜",
+     "en": "honey"
+    },
+    {
+     "key": "nectar",
+     "word": "花蜜",
+     "en": "nectar"
+    },
+    {
+     "key": "ant",
+     "word": "蚂蚁",
+     "en": "ant"
+    },
+    {
+     "key": "queen-ant",
+     "word": "蚁后",
+     "en": "queen ant"
+    },
+    {
+     "key": "worker-ant",
+     "word": "工蚁",
+     "en": "worker ant"
+    },
+    {
+     "key": "honeydew",
+     "word": "蜜露",
+     "en": "honeydew"
+    }
+   ]
+  },
+  {
+   "id": "crawl",
+   "zh": "爬的",
+   "en": "crawling",
+   "kind": "grid",
+   "sentence": {
+    "cn": "蜘蛛有八条腿，不是昆虫。",
+    "en": "A spider has eight legs: it is not an insect."
+   },
+   "items": [
+    {
+     "key": "spider",
+     "word": "蜘蛛",
+     "en": "spider"
+    },
+    {
+     "key": "spider-web",
+     "word": "蛛网",
+     "en": "spider web"
+    },
+    {
+     "key": "cockroach",
+     "word": "蟑螂",
+     "en": "cockroach"
+    },
+    {
+     "key": "centipede",
+     "word": "蜈蚣",
+     "en": "centipede"
+    },
+    {
+     "key": "snail",
+     "word": "蜗牛",
+     "en": "snail"
+    },
+    {
+     "key": "slug",
+     "word": "蛞蝓",
+     "en": "slug"
+    },
+    {
+     "key": "worm",
+     "word": "蠕虫",
+     "en": "worm"
+    }
+   ]
+  },
+  {
+   "id": "biters",
+   "zh": "咬人的",
+   "en": "small biters",
+   "kind": "grid",
+   "sentence": {
+    "cn": "只有母蚊子才吸血。",
+    "en": "Only female mosquitoes drink blood."
+   },
+   "items": [
+    {
+     "key": "mosquito",
+     "word": "蚊子",
+     "en": "mosquito"
+    },
+    {
+     "key": "flea",
+     "word": "跳蚤",
+     "en": "flea"
+    },
+    {
+     "key": "louse",
+     "word": "虱子",
+     "en": "louse"
+    },
+    {
+     "key": "bedbug",
+     "word": "臭虫",
+     "en": "bedbug"
+    },
+    {
+     "key": "mite",
+     "word": "螨",
+     "en": "mite"
+    },
+    {
+     "key": "blackfly",
+     "word": "蚋",
+     "en": "blackfly"
+    },
+    {
+     "key": "horsefly",
+     "word": "虻",
+     "en": "horsefly"
+    },
+    {
+     "key": "leech",
+     "word": "水蛭",
+     "en": "leech"
+    },
+    {
+     "key": "aphid",
+     "word": "蚜虫",
+     "en": "aphid"
+    }
+   ]
+  },
+  {
+   "id": "flying",
+   "zh": "飞的",
+   "en": "flying",
+   "kind": "grid",
+   "sentence": {
+    "cn": "萤火虫会发光。",
+    "en": "Fireflies give off light."
+   },
+   "items": [
+    {
+     "key": "butterfly",
+     "word": "蝴蝶",
+     "en": "butterfly"
+    },
+    {
+     "key": "moth",
+     "word": "蛾",
+     "en": "moth"
+    },
+    {
+     "key": "dragonfly",
+     "word": "蜻蜓",
+     "en": "dragonfly"
+    },
+    {
+     "key": "housefly",
+     "word": "苍蝇",
+     "en": "housefly"
+    },
+    {
+     "key": "firefly",
+     "word": "萤火虫",
+     "en": "firefly"
+    },
+    {
+     "key": "mantis",
+     "word": "螳螂",
+     "en": "mantis"
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "zh": "一生",
+   "en": "life cycle",
+   "kind": "strip",
+   "sentence": {
+    "cn": "蚕吐丝做茧。",
+    "en": "A silkworm spins silk into a cocoon."
+   },
+   "items": [
+    {
+     "key": "insect-egg",
+     "word": "虫卵",
+     "en": "egg"
+    },
+    {
+     "key": "larva",
+     "word": "幼虫",
+     "en": "larva"
+    },
+    {
+     "key": "cocoon",
+     "word": "茧",
+     "en": "cocoon"
+    },
+    {
+     "key": "metamorphosis",
+     "word": "蜕变",
+     "en": "change of form"
+    },
+    {
+     "key": "shed-skin",
+     "word": "蜕壳",
+     "en": "moult"
+    },
+    {
+     "key": "maggot",
+     "word": "蛆虫",
+     "en": "maggot (a fly's larva)"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "zh": "身体",
+   "en": "body",
+   "kind": "body",
+   "sentence": {
+    "cn": "昆虫的身体分成头、胸、腹三部分。",
+    "en": "An insect's body has three parts: head, thorax, abdomen."
+   },
+   "items": [
+    {
+     "key": "antenna",
+     "word": "触角",
+     "en": "antennae"
+    },
+    {
+     "key": "compound-eye",
+     "word": "复眼",
+     "en": "compound eye"
+    },
+    {
+     "key": "mandible",
+     "word": "大颚",
+     "en": "mandibles"
+    },
+    {
+     "key": "wing-case",
+     "word": "鞘翅",
+     "en": "wing cases"
+    },
+    {
+     "key": "sting",
+     "word": "螫针",
+     "en": "sting"
+    },
+    {
+     "key": "spinneret",
+     "word": "纺器",
+     "en": "spinnerets"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "zh": "形声",
+   "en": "meaning + sound",
+   "kind": "lens",
+   "sentence": {
+    "cn": "左边的\"虫\"表示意思，右边表示读音。",
+    "en": "The 虫 on the left shows the meaning; the right side shows the reading."
+   },
+   "items": []
+  },
+  {
+   "id": "kinds",
+   "zh": "统称",
+   "en": "group words",
+   "kind": "grid",
+   "sentence": {
+    "cn": "昆虫都有六条腿。",
+    "en": "Every insect has six legs."
+   },
+   "items": [
+    {
+     "key": "beetle",
+     "word": "甲虫",
+     "en": "beetle"
+    },
+    {
+     "key": "longhorn-beetle",
+     "word": "天牛",
+     "en": "longhorn beetle"
+    },
+    {
+     "key": "pest",
+     "word": "害虫",
+     "en": "pest"
+    },
+    {
+     "key": "parasite",
+     "word": "寄生虫",
+     "en": "parasite"
+    },
+    {
+     "key": "reptile",
+     "word": "爬虫",
+     "en": "reptile"
+    }
+   ]
+  },
+  {
+   "id": "life-with",
+   "zh": "生活",
+   "en": "bugs and people",
+   "kind": "wide",
+   "items": [
+    {
+     "key": "ctx-beehive",
+     "word": "蜂箱",
+     "en": "beehives",
+     "sentence": {
+      "cn": "养蜂人用蜂箱养蜜蜂。",
+      "en": "Beekeepers keep bees in hives."
+     }
+    },
+    {
+     "key": "ctx-beekeeper",
+     "word": "养蜂人",
+     "en": "beekeeper",
+     "sentence": {
+      "cn": "养蜂人取蜂蜜。",
+      "en": "The beekeeper takes the honey."
+     }
+    },
+    {
+     "key": "ctx-bee-flower",
+     "word": "采蜜",
+     "en": "gathering nectar",
+     "sentence": {
+      "cn": "蜜蜂在花上采蜜。",
+      "en": "A bee gathers nectar on a flower."
+     }
+    },
+    {
+     "key": "ctx-anthill",
+     "word": "蚁丘",
+     "en": "anthill",
+     "sentence": {
+      "cn": "很多蚂蚁住在一个蚁丘里。",
+      "en": "Many ants live in one anthill."
+     }
+    },
+    {
+     "key": "ctx-ant-farm",
+     "word": "蚂蚁工坊",
+     "en": "ant farm",
+     "sentence": {
+      "cn": "在蚂蚁工坊里，能看到蚂蚁挖洞。",
+      "en": "In an ant farm you can watch ants dig tunnels."
+     }
+    },
+    {
+     "key": "ctx-silkworm",
+     "word": "蚕",
+     "en": "silkworms",
+     "sentence": {
+      "cn": "蚕吃桑叶。",
+      "en": "Silkworms eat mulberry leaves."
+     }
+    },
+    {
+     "key": "ctx-cricket",
+     "word": "蟋蟀",
+     "en": "crickets",
+     "sentence": {
+      "cn": "在中国，有人养蟋蟀，听它们叫。",
+      "en": "In China some people keep crickets to hear them sing."
+     }
+    },
+    {
+     "key": "ctx-insect-food",
+     "word": "吃虫",
+     "en": "insects as food",
+     "sentence": {
+      "cn": "在有些地方，人们吃炸虫子。",
+      "en": "In some places people eat fried insects."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stories",
+   "zh": "故事",
+   "en": "stories and paintings",
+   "kind": "story",
+   "items": [
+    {
+     "key": "tale-butterfly-dream",
+     "word": "庄周梦蝶",
+     "en": "Zhuangzi's butterfly dream",
+     "sentence": {
+      "cn": "庄子梦见自己变成了蝴蝶。醒来以后，他问：是我梦见了蝴蝶，还是蝴蝶梦见了我？",
+      "en": "Zhuangzi dreamt he was a butterfly. Awake, he asked: did I dream the butterfly, or does the butterfly dream me?"
+     }
+    },
+    {
+     "key": "tale-firefly-study",
+     "word": "囊萤夜读",
+     "en": "reading by firefly light",
+     "sentence": {
+      "cn": "车胤家里穷，没钱买灯油。夏天晚上，他把萤火虫装进袋子里，借着光读书。",
+      "en": "Che Yin was too poor to buy lamp oil. On summer nights he put fireflies in a bag and read by their light."
+     }
+    },
+    {
+     "key": "tale-mantis-cicada",
+     "word": "螳螂捕蝉",
+     "en": "the mantis and the cicada",
+     "sentence": {
+      "cn": "螳螂捕蝉，黄雀在后。",
+      "en": "The mantis stalks the cicada, not seeing the oriole behind it."
+     }
+    },
+    {
+     "key": "tale-ant-grasshopper",
+     "word": "蚂蚁和蚱蜢",
+     "en": "the ant and the grasshopper",
+     "sentence": {
+      "cn": "夏天，蚂蚁忙着存粮食，蚱蜢只唱歌。冬天来了……",
+      "en": "All summer the ant stored food and the grasshopper sang. Then winter came…"
+     }
+    },
+    {
+     "key": "tale-qi-baishi",
+     "word": "齐白石",
+     "en": "Qi Baishi",
+     "sentence": {
+      "cn": "齐白石爱画虫子、虾和螃蟹。",
+      "en": "Qi Baishi loved to paint insects, shrimp and crabs."
+     }
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "zh": "历史",
+   "en": "history",
+   "kind": "story",
+   "items": [
+    {
+     "key": "hist-four-pests",
+     "word": "除四害",
+     "en": "the Four Pests",
+     "sentence": {
+      "cn": "1958年，\"除四害\"：老鼠、苍蝇、蚊子、麻雀。后来，麻雀换成了臭虫。",
+      "en": "In 1958, \"wipe out the four pests\": rats, flies, mosquitoes, sparrows. Later, bedbugs replaced sparrows."
+     }
+    },
+    {
+     "key": "hist-patriotic-health",
+     "word": "爱国卫生运动",
+     "en": "the Patriotic Health campaign",
+     "sentence": {
+      "cn": "爱国卫生运动从1952年开始，到今天还在。",
+      "en": "The Patriotic Health campaign began in 1952 and still runs today."
+     }
+    },
+    {
+     "key": "hist-rats",
+     "word": "灭鼠",
+     "en": "killing rats"
+    },
+    {
+     "key": "hist-swat-fly",
+     "word": "打苍蝇",
+     "en": "swat the fly"
+    }
+   ]
+  }
+ ],
+ "lens": [
+  {
+   "glyph": "蜘",
+   "reading": "zhī",
+   "part": "知",
+   "partReading": "zhī",
+   "word": "蜘蛛"
+  },
+  {
+   "glyph": "蛛",
+   "reading": "zhū",
+   "part": "朱",
+   "partReading": "zhū",
+   "word": "蜘蛛"
+  },
+  {
+   "glyph": "蟑",
+   "reading": "zhāng",
+   "part": "章",
+   "partReading": "zhāng",
+   "word": "蟑螂"
+  },
+  {
+   "glyph": "螂",
+   "reading": "láng",
+   "part": "郎",
+   "partReading": "láng",
+   "word": "蟑螂"
+  },
+  {
+   "glyph": "蚂",
+   "reading": "mǎ",
+   "part": "马",
+   "partReading": "mǎ",
+   "word": "蚂蚁"
+  },
+  {
+   "glyph": "蚁",
+   "reading": "yǐ",
+   "part": "义",
+   "partReading": "yì",
+   "word": "蚂蚁"
+  },
+  {
+   "glyph": "蜂",
+   "reading": "fēng",
+   "part": "夆",
+   "partReading": "féng",
+   "word": "蜜蜂"
+  },
+  {
+   "glyph": "蚊",
+   "reading": "wén",
+   "part": "文",
+   "partReading": "wén",
+   "word": "蚊子"
+  },
+  {
+   "glyph": "蜻",
+   "reading": "qīng",
+   "part": "青",
+   "partReading": "qīng",
+   "word": "蜻蜓"
+  },
+  {
+   "glyph": "蜓",
+   "reading": "tíng",
+   "part": "廷",
+   "partReading": "tíng",
+   "word": "蜻蜓"
+  },
+  {
+   "glyph": "蜈",
+   "reading": "wú",
+   "part": "吴",
+   "partReading": "wú",
+   "word": "蜈蚣"
+  },
+  {
+   "glyph": "蚣",
+   "reading": "gōng",
+   "part": "公",
+   "partReading": "gōng",
+   "word": "蜈蚣"
+  },
+  {
+   "glyph": "蛾",
+   "reading": "é",
+   "part": "我",
+   "partReading": "wǒ",
+   "word": "飞蛾"
+  }
+ ]
+}

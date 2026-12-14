@@ -193,6 +193,19 @@ def jp_bank_jobs():
     return [Job(JP_VOICE, t, AUDIO / "jp" / f"{k}.mp3") for k, t in sorted(text.items())]
 
 
+def page_texts(path):
+    """Every CN word and sentence a topic page (sections.json) says, in page order."""
+    page = read_json(path) if path.exists() else {"sections": [], "lens": []}
+    said = []
+    for s in page["sections"]:
+        said += [s["sentence"]["cn"]] if s.get("sentence") else []
+        for it in s["items"]:
+            said += [it["word"]] + ([it["sentence"]["cn"]] if it.get("sentence") else [])
+    lens = page.get("lens", [])
+    said += [t["glyph"] for t in lens] + [t["part"] for t in lens]
+    return list(dict.fromkeys(said))
+
+
 def sent_bank_jobs():
     """One clip per authored example SENTENCE → audio/sent/<lang>-<digest>.mp3.
 
@@ -226,6 +239,10 @@ def sent_bank_jobs():
     for rec in sentences_io.load().values():
         if sentences_io.voiced(rec) and rec["lang"] in voices:
             text.setdefault(sentence_key(rec["lang"], rec["text"]), (rec["lang"], rec["text"]))
+    # Topic pages (chong/sections.json): every word and sentence the page says; the page
+    # looks its clips up by text in this bank's manifest.
+    for t in page_texts(ROOT / "chong" / "sections.json"):
+        text.setdefault(sentence_key("cn", t), ("cn", t))
     return [Job(voices[lang], t, AUDIO / "sent" / f"{k}.mp3")
             for k, (lang, t) in sorted(text.items())]
 
