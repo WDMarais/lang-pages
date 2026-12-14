@@ -48,7 +48,7 @@ fetch('/data/.cache/chong/candidates.json').then(r => (r.ok ? r.json() : {})).ca
     const cs = cands[k] || [];
     if (!cs.length) { return html`<div class="pk-empty">no candidates yet (data/commons-search.py)</div>`; }
     return html`<div class="pk-photos">${cs.map(c => html`<figure class="pk-ph ${state(k, c.title)}" data-k="${k}" data-t="${c.title}">
-        <img src="${c.thumb}" alt="" loading="lazy">
+        <img src="${c.thumb}" alt="" loading="lazy"><button class="pk-star" title="make this the lead">★</button>
         <figcaption title="${c.title} · ${c.credit} · ${c.license}">${c.license} · <a href="${c.source}" target="_blank" rel="noopener">src</a> · ${c.title.replace(/^File:/, '')}</figcaption>
       </figure>`)}</div>`;
   };
@@ -100,17 +100,28 @@ function paint(k) {
 
 document.addEventListener('click', e => {
   if (e.target.closest('a')) { return; }
+  // Two separate controls, as in a photo library: a tap on the photo takes it or drops it
+  // (the lead too); the ★ button sets the lead (taking the photo if needed) or, on the
+  // lead, clears it. Neither ever changes another photo.
+  const star = e.target.closest('.pk-star');
   const ph = e.target.closest('.pk-ph');
   if (ph) {
     const k = ph.dataset.k, t = ph.dataset.t, p = pick(k);
     const s = state(k, t);
     p.keep = (p.keep || []).filter(x => x !== t);
-    if (s === '') {                       // off → lead; the old lead goes back to off, so
-      p.lead = t;                         // clicking along a row leaves no stray keeps
-    } else if (s === 'lead') {            // lead → keep
-      p.lead = null;
+    if (star) {
+      if (s === 'lead') {                 // ★ on the lead: still taken, no longer the lead
+        p.lead = null;
+        p.keep.push(t);
+      } else {                            // ★ elsewhere: the old lead stays taken
+        if (p.lead) { p.keep.push(p.lead); }
+        p.lead = t;
+      }
+    } else if (s === '') {
       p.keep.push(t);
-    }                                     // keep → off
+    } else if (s === 'lead') {
+      p.lead = null;                      // dropped (keep already filtered)
+    }
     p.none = false;
     paint(k);
     changed();
