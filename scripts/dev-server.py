@@ -12,7 +12,7 @@ One write, local only (nginx has no such route, so the live page falls back to a
 download): POST /draft/kangxi/notes saves the draft gallery's notes to the review
 inbox (paths.INBOX, outside the repo). It never touches draft/kangxi/notes.json —
 that is merged after review, by data/draft-notes.py. The other INBOX_FILES routes
-(atoms notes, /jie-mian/ picture picks) save the same way.
+(atoms notes) and every pick page's POST /draft/<name>/picks save the same way.
 
 /review/ (local only too) is the branch review across the parallel worktrees: what each
 one changed, radical by radical, with the session's questions; picks are POSTed to
@@ -40,12 +40,11 @@ INBOX_FILES = {
     "/draft/kangxi/notes": "kangxi-notes.json",
     "/draft/atoms/ru/notes": "atoms-ru-notes.json",   # scripts/fetch-anchor-photos.py apply
     "/draft/atoms/ar/notes": "atoms-ar-notes.json",
-    "/draft/jie-mian/picks": "jie-mian-picks.json",   # /jie-mian/ pictures: photo + SVG picks
-    "/draft/chong/picks": "chong-picks.json",         # /chong/ bug photos: lead + keeps
-    "/draft/bao-fang/picks": "bao-fang-picks.json",   # /bao-fang/ restaurant photos: lead + keeps
 }
-# the object each inbox body must carry (default "radicals")
-INBOX_KEY = {"/draft/jie-mian/picks": "picks", "/draft/chong/picks": "picks", "/draft/bao-fang/picks": "picks"}
+# Pick pages: POST /draft/<name>/picks → <name>-picks.json, for any draft/<name>/ dir
+# (the shared Commons pick page, /shared/pick.js; /jie-mian/'s photo + SVG picks).
+PICKS_ROUTE = re.compile(r"^/draft/([a-z0-9-]+)/picks$")
+# Each inbox body must carry its object: "radicals" (the notes routes) or "picks".
 MAX_BODY = 4 * 1024 * 1024
 
 # (pattern, template) — keep in step with the matching locations in scripts/nginx.conf.
@@ -95,13 +94,15 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path.partition("?")[0] == "/review/picks":
             return self.post_pick()
         route = self.path.partition("?")[0]
-        name = INBOX_FILES.get(route)
+        name, key = INBOX_FILES.get(route), "radicals"
+        m = PICKS_ROUTE.match(route)
+        if m and (ROOT / "draft" / m[1]).is_dir():
+            name, key = f"{m[1]}-picks.json", "picks"
         if not name:
             return self.send_error(404)
         size = int(self.headers.get("Content-Length") or 0)
         if not 0 < size <= MAX_BODY:
             return self.send_error(413 if size else 400)
-        key = INBOX_KEY.get(route, "radicals")
         try:
             body = json.loads(self.rfile.read(size))
             if not isinstance(body, dict) or not isinstance(body.get(key), dict):
