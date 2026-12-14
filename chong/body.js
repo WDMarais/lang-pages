@@ -1,4 +1,4 @@
-// /draft/chong/: a tappable bug body diagram. Four body plans (ant, bee, beetle, spider)
+// /chong/ 身体 section: a tappable bug body diagram. Four body plans (ant, bee, beetle, spider)
 // drawn as inline SVG; each part is a <g data-part> with its shapes and its label, so a
 // tap anywhere on it highlights it and says the word. The words aren't in the graph yet
 // (the glyphs come after this spike), so the clips come from scripts/chong-audio.py.
@@ -121,12 +121,12 @@ function draw(name) {
 }
 
 // clips from scripts/chong-audio.py (edge-tts); the browser voice only as a fallback
-const clips = fetch('/draft/chong/audio/manifest.json').then(r => r.json()).catch(() => ({}));
+const clips = fetch('/chong/audio/manifest.json').then(r => r.json()).catch(() => ({}));
 let playing = null;
 async function say(text) {
   const file = (await clips)[text];
   if (playing) { playing.pause(); }
-  if (file) { playing = new Audio(`/draft/chong/audio/${file}`); playing.play(); return; }
+  if (file) { playing = new Audio(`/chong/audio/${file}`); playing.play(); return; }
   if (!window.speechSynthesis) { return; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);

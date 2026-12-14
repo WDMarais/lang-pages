@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate the /draft/chong/ clips with edge-tts (the browser's zh-CN voice is often missing).
+"""Generate the /chong/ body-diagram clips with edge-tts (the browser's zh-CN voice is often missing).
 
 Collects every Chinese string the page says from its scripts: object keys made of
 Chinese characters (part, plan and model names) and quoted strings containing them
-(the fact sentences). Writes draft/chong/audio/<n>.mp3 plus manifest.json
+(the fact sentences). Writes chong/audio/<n>.mp3 plus manifest.json
 ({text: file}), which the page reads. Re-running only voices new texts.
 
 A stopgap until the bug words are in the graph and get bank audio from gen-audio.py.
@@ -17,7 +17,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGE = ROOT / "draft" / "chong"
+PAGE = ROOT / "chong"
 OUT = PAGE / "audio"
 VOICE = "zh-CN-XiaoxiaoNeural"  # gen-audio.py's CN_VOICE
 HAN = r"[一-鿿]"
@@ -25,7 +25,7 @@ HAN = r"[一-鿿]"
 
 def texts():
     found = []
-    for js in ("chong.js",):
+    for js in ("body.js",):
         src = (PAGE / js).read_text(encoding="utf-8")
         found += re.findall(rf"^\s*({HAN}+):", src, re.M)
         # quoted Chinese text; skip spans that crossed code (an escaped \' in pinyin)

@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>虫 · layout sketch (draft)</title>
+<title>虫 · 虫子</title>
 <link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/chong/body.css?v=1">
 <style>
-/* /draft/chong/layout.html: layout sketch for /chong/ — photo-first, text small, English behind the toggle */
+/* /chong/: the bugs page — photo-first, text small, English behind the toggle */
 /* the section bar sticks at the top; its right end stays clear of the fixed 拼音/英文 pill */
 .cg-nav { position: sticky; top: 0; z-index: 20; background: var(--navy); display: flex; flex-wrap: wrap; gap: .2rem .9rem; padding: .55rem 22rem .55rem 1.5rem; min-height: 3.2rem; align-items: center; }
 @media (max-width: 900px) { .cg-nav { top: var(--controls-h, 3.5rem); padding-right: 1rem; } }
@@ -54,6 +55,8 @@ body.hide-en .cg-sent .en { display: none; }
 .cg-glyph { font-size: 3rem; line-height: 1.1; }
 .cg-eq { color: var(--muted); }
 .cg-eq b { color: var(--red); font-weight: 600; }
+[data-say] { cursor: pointer; }
+[data-say]:hover { color: var(--red); }
 .cg-r { color: var(--red); font-size: var(--fs-small); }
 .cg-vs { color: var(--muted); }
 .cg-tile.same { border-color: var(--gold); }
@@ -62,6 +65,9 @@ body.hide-en .cg-sent .en { display: none; }
 .cg-todo { border: 1px dashed var(--gold); border-radius: 10px; padding: 1rem; color: var(--muted); }
 .cg-credits { font-size: .75rem; color: rgba(255,255,255,.6); columns: 2 320px; text-align: left; max-width: 1100px; margin: 1rem auto 0; padding: 0 1.5rem; }
 .cg-credits a { color: rgba(255,255,255,.8); }
+.cg-credlist summary { cursor: pointer; color: rgba(255,255,255,.7); font-size: var(--fs-small); margin-top: .6rem; }
+.cg-cr { position: absolute; top: .35rem; right: .4rem; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: rgba(0,0,0,.45); color: #fff; font-size: .8rem; line-height: 1.4rem; text-align: center; text-decoration: none; opacity: .7; }
+.cg-cr:hover { opacity: 1; }
 @media (max-width: 640px) { .cg-row, .cg-story .cg-row { grid-template-columns: 1fr; } .cg-grid { grid-template-columns: repeat(2, 1fr); } }
 </style>
 </head>
@@ -77,14 +83,14 @@ body.hide-en .cg-sent .en { display: none; }
   <div class="cover-py">chóng</div>
   <div class="cover-sub">蜜蜂、蚂蚁、蜘蛛、蝴蝶……它们都是虫吗？
     <span class="en">Bees, ants, spiders, butterflies… are they all 虫?</span></div>
-  <div class="cover-meta">draft · layout sketch</div>
+  <div class="cover-meta">群居 · 爬的 · 咬人的 · 飞的 · 一生 · 身体 · 故事 · 历史</div>
 </header>
 <nav class="cg-nav" id="nav"></nav>
 
 <div id="sections"></div>
 
-<footer><div>虫 · draft · 2026 · photos from Wikimedia Commons</div><ul class="cg-credits" id="credits"></ul></footer>
+<footer><div>虫 · 2026 · photos from Wikimedia Commons and Flickr</div><details class="cg-credlist"><summary>photo credits (ⓘ on each photo)</summary><ul class="cg-credits" id="credits"></ul></details></footer>
 
 <script src="/shared/base.js"></script>
-<script src="/draft/chong/layout.js"></script></body>
+<script src="/chong/chong-page.js?v=1"></script></body>
 </html>
