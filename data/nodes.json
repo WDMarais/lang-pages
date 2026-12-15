@@ -23536,16 +23536,16 @@
       "label": "honey",
       "images": [
         {
-          "file": "honey-01.webp",
-          "credit": "Cindy Shebley",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Antique_Glass_Honey_Jar_With_Rusted_Metal_Cap_(31009798197).jpg"
-        },
-        {
           "file": "honey-02.webp",
           "credit": "Vraj Acharya",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Fresh_honeycomb_dripping_honey_India.jpg"
+        },
+        {
+          "file": "honey-01.webp",
+          "credit": "Cindy Shebley",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Antique_Glass_Honey_Jar_With_Rusted_Metal_Cap_(31009798197).jpg"
         },
         {
           "file": "honey-03.webp",
@@ -67120,6 +67120,1043 @@
         },
         {
           "t": "在。"
+        }
+      ]
+    },
+    {
+      "id": "s:honeybee-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蜜蜂停在紫色的花上。",
+      "en": "A honeybee sits on a purple flower.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "停",
+          "id": "g:停"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "紫色",
+          "cards": [
+            null,
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "花上",
+          "cards": [
+            "g:花",
+            "g:上"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bee-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这是一只黄蜂，身上有黄色和黑色的条纹。",
+      "en": "This is a wasp, with yellow and black stripes.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "一只"
+        },
+        {
+          "t": "黄蜂",
+          "cards": [
+            "g:黃",
+            "g:蜂"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "身上",
+          "cards": [
+            "g:身",
+            "g:上"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "黄色",
+          "cards": [
+            "g:黃",
+            "g:色"
+          ]
+        },
+        {
+          "t": "和"
+        },
+        {
+          "t": "黑色",
+          "cards": [
+            "g:黑",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "条纹",
+          "cards": [
+            "g:条",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:hornet-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "大黄蜂很大，头是橙色的。",
+      "en": "The hornet is big, and its head is orange.",
+      "seg": [
+        {
+          "t": "大黄蜂",
+          "id": "w:大黄蜂@cn"
+        },
+        {
+          "t": "很大",
+          "cards": [
+            "g:很",
+            "g:大"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "头",
+          "id": "g:头"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "橙色",
+          "cards": [
+            null,
+            "g:色"
+          ]
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:worker-bee-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只工蜂在黄色的花上采蜜。",
+      "en": "A worker bee gathers nectar on a yellow flower.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "工蜂",
+          "id": "w:工蜂@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "黄色",
+          "cards": [
+            "g:黃",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "花上",
+          "cards": [
+            "g:花",
+            "g:上"
+          ]
+        },
+        {
+          "t": "采蜜",
+          "cards": [
+            "g:采",
+            "g:蜜"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:swarm-of-bees-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一大群蜜蜂挂在树枝上。",
+      "en": "A big swarm of bees hangs from a branch.",
+      "seg": [
+        {
+          "t": "一大群"
+        },
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "挂"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "树枝"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:honeycomb-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜂巢里有很多小格子。",
+      "en": "The honeycomb has lots of little cells.",
+      "seg": [
+        {
+          "t": "蜂巢",
+          "id": "w:蜂巢@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "小格子",
+          "cards": [
+            "g:小",
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:honey-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜂蜜从蜂巢里流下来。",
+      "en": "Honey runs out of the honeycomb.",
+      "seg": [
+        {
+          "t": "蜂蜜",
+          "id": "w:蜂蜜@cn"
+        },
+        {
+          "t": "从"
+        },
+        {
+          "t": "蜂巢",
+          "id": "w:蜂巢@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "流下来",
+          "cards": [
+            null,
+            "g:下",
+            "g:来"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:honey-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个瓶子里的蜂蜜快吃完了。",
+      "en": "The honey in this jar is almost finished.",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "瓶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蜂蜜",
+          "id": "w:蜂蜜@cn"
+        },
+        {
+          "t": "快",
+          "id": "g:快"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "完"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:nectar-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜜蜂把头伸进红色的花里，喝花蜜。",
+      "en": "A bee puts its head into a red flower to drink the nectar.",
+      "seg": [
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "把头",
+          "cards": [
+            "g:把",
+            "g:头"
+          ]
+        },
+        {
+          "t": "伸进",
+          "cards": [
+            null,
+            "g:进"
+          ]
+        },
+        {
+          "t": "红色",
+          "cards": [
+            "g:红",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "花里",
+          "cards": [
+            "g:花",
+            "g:里"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "喝",
+          "id": "g:喝"
+        },
+        {
+          "t": "花蜜",
+          "id": "w:花蜜@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ant-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只红色的蚂蚁在叶子上。",
+      "en": "A red ant on a leaf.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "红色",
+          "cards": [
+            "g:红",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "叶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:queen-ant-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只蚁后有翅膀。",
+      "en": "This queen ant has wings.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "蚁后",
+          "id": "w:蚁后@cn"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:worker-ant-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "工蚁背着叶子，在绳子上走。",
+      "en": "Worker ants carry leaves along a rope.",
+      "seg": [
+        {
+          "t": "工蚁",
+          "id": "w:工蚁@cn"
+        },
+        {
+          "t": "背着",
+          "cards": [
+            null,
+            "g:着"
+          ]
+        },
+        {
+          "t": "叶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "，在"
+        },
+        {
+          "t": "绳子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "走",
+          "id": "g:走"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:honeydew-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚂蚁的嘴边有一滴蜜露。",
+      "en": "The ant has a drop of honeydew at its mouth.",
+      "seg": [
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "嘴边",
+          "cards": [
+            null,
+            "g:边"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "一滴"
+        },
+        {
+          "t": "蜜露",
+          "id": "w:蜜露@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:spider-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蜘蛛在网上，它有八条腿。",
+      "en": "A spider on its web; it has eight legs.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蜘蛛",
+          "id": "w:蜘蛛@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "网上",
+          "cards": [
+            "g:网",
+            "g:上"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "八条"
+        },
+        {
+          "t": "腿"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:spider-web-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蛛网上有很多小水珠。",
+      "en": "The web is covered in little drops of water.",
+      "seg": [
+        {
+          "t": "蛛网",
+          "id": "w:蛛网@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "小",
+          "id": "g:小"
+        },
+        {
+          "t": "水珠",
+          "cards": [
+            "g:水",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:cockroach-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蟑螂在绿叶上。",
+      "en": "A cockroach on a green leaf.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蟑螂",
+          "id": "w:蟑螂@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "绿叶"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:centipede-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜈蚣有很多条腿。",
+      "en": "The centipede has lots of legs.",
+      "seg": [
+        {
+          "t": "蜈蚣",
+          "id": "w:蜈蚣@cn"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "条腿",
+          "cards": [
+            "g:条",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:snail-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜗牛背着壳，慢慢地爬。",
+      "en": "The snail crawls slowly, carrying its shell.",
+      "seg": [
+        {
+          "t": "蜗牛",
+          "id": "w:蜗牛@cn"
+        },
+        {
+          "t": "背着",
+          "cards": [
+            null,
+            "g:着"
+          ]
+        },
+        {
+          "t": "壳",
+          "id": "w:壳@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "慢慢",
+          "cards": [
+            "g:慢",
+            "g:慢"
+          ]
+        },
+        {
+          "t": "地"
+        },
+        {
+          "t": "爬",
+          "id": "w:爬@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:slug-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这条蛞蝓是黑色的，没有壳。",
+      "en": "This slug is black and has no shell.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "条",
+          "id": "g:条"
+        },
+        {
+          "t": "蛞蝓",
+          "id": "w:蛞蝓@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "黑色",
+          "cards": [
+            "g:黑",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的，"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            "g:没",
+            "g:有"
+          ]
+        },
+        {
+          "t": "壳",
+          "id": "w:壳@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:worm-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一条蠕虫在地上。",
+      "en": "A worm on the ground.",
+      "seg": [
+        {
+          "t": "一条"
+        },
+        {
+          "t": "蠕虫",
+          "id": "w:蠕虫@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "地上",
+          "cards": [
+            "g:地",
+            "g:上"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:mosquito-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蚊子在人的皮肤上吸血。",
+      "en": "A mosquito drinks blood from someone's skin.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蚊子",
+          "id": "w:蚊子@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "皮肤",
+          "cards": [
+            "g:皮",
+            null
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "吸血",
+          "cards": [
+            "g:吸",
+            "g:血"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:flea-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "跳蚤很小，后腿很长。",
+      "en": "The flea is tiny, with long back legs.",
+      "seg": [
+        {
+          "t": "跳蚤",
+          "id": "w:跳蚤@cn"
+        },
+        {
+          "t": "很小",
+          "cards": [
+            "g:很",
+            "g:小"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "后腿",
+          "cards": [
+            "g:后",
+            null
+          ]
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "长",
+          "id": "g:長"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:louse-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只虱子在头发上。",
+      "en": "A louse on a hair.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "虱子",
+          "id": "w:虱子@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "头发",
+          "id": "w:头发@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bedbug-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只臭虫在人的皮肤上。",
+      "en": "A bedbug on someone's skin.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "臭虫",
+          "id": "w:臭虫@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "皮肤",
+          "cards": [
+            "g:皮",
+            null
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:mite-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只螨是红色的，很小。",
+      "en": "This mite is red and very small.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "螨",
+          "id": "w:螨@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "红色",
+          "cards": [
+            "g:红",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的，"
+        },
+        {
+          "t": "很小",
+          "cards": [
+            "g:很",
+            "g:小"
+          ]
+        },
+        {
+          "t": "。"
         }
       ]
     }
