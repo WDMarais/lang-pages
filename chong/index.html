@@ -20,6 +20,9 @@ section[id^="s-"] { scroll-margin-top: 3rem; }
 .cg-sent { font-size: calc(1.25rem * var(--scale)); margin: .3rem 0 1.2rem; }
 .cg-sent .en { display: block; font-size: var(--fs-small); color: var(--muted); }
 body.hide-en .cg-sent .en { display: none; }
+.cg-psent { font-size: calc(.85rem * var(--scale)); line-height: 1.5; margin: .45rem 0 0; padding-top: .45rem; border-top: 1px dashed var(--border); }
+.cg-psent .en { display: block; }
+body.hide-en .cg-psent .en { display: none; }
 
 .cg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1rem; }
 .cg-small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); margin-top: 1rem; }
@@ -92,5 +95,5 @@ body.hide-en .cg-sent .en { display: none; }
 <footer><div>虫 · 2026 · photos from Wikimedia Commons and Flickr</div><details class="cg-credlist"><summary>photo credits (ⓘ on each photo)</summary><ul class="cg-credits" id="credits"></ul></details></footer>
 
 <script src="/shared/base.js"></script>
-<script src="/chong/chong-page.js?v=1"></script></body>
+<script src="/chong/chong-page.js?v=2"></script></body>
 </html>

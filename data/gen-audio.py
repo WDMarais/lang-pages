@@ -203,6 +203,14 @@ def page_texts(path):
             said += [it["word"]] + ([it["sentence"]["cn"]] if it.get("sentence") else [])
     lens = page.get("lens", [])
     said += [t["glyph"] for t in lens] + [t["part"] for t in lens]
+    # its photos' CN sentences (data/captions.py): photo captions elsewhere are read, not
+    # heard (sentences_io.voiced), but a topic page plays the one under each photo
+    refs, store = read_json(DATA / "referents.json"), sentences_io.load()
+    for s in page["sections"]:
+        for it in s["items"]:
+            for im in (refs.get(it["key"]) or {}).get("images", []):
+                i = (im.get("sentence") or {}).get("cn")
+                said += [store[i]["text"]] if i in store else []
     return list(dict.fromkeys(said))
 
 
