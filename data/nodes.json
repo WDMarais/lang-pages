@@ -23646,6 +23646,32 @@
       ]
     },
     {
+      "id": "g:蝈",
+      "kind": "glyph",
+      "glyph": "蝈",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "guo1",
+      "jpAudioKey": "kaku",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "蟈"
+          }
+        ]
+      },
+      "strokes": 14
+    },
+    {
+      "id": "r:katydid",
+      "kind": "referent",
+      "label": "katydid"
+    },
+    {
       "id": "g:蝓",
       "kind": "glyph",
       "glyph": "蝓",
@@ -23957,6 +23983,39 @@
           "source": "https://commons.wikimedia.org/wiki/File:Tenodera_sinensis_5_Luc_Viatour.jpg"
         }
       ]
+    },
+    {
+      "id": "g:蟀",
+      "kind": "glyph",
+      "glyph": "蟀",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shuai4",
+      "jpAudioKey": "shutsu",
+      "strokes": 17
+    },
+    {
+      "id": "r:cricket",
+      "kind": "referent",
+      "label": "cricket"
+    },
+    {
+      "id": "g:蟋",
+      "kind": "glyph",
+      "glyph": "蟋",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xi1",
+      "jpAudioKey": "shitsu",
+      "strokes": 17
     },
     {
       "id": "g:蟑",
@@ -33514,6 +33573,13 @@
       "id": "g:堂",
       "kind": "glyph",
       "glyph": "堂",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:悉",
+      "kind": "glyph",
+      "glyph": "悉",
       "tier": null,
       "frontier": true
     },
@@ -48164,25 +48230,6 @@
       "cnAudioKey": "xi1shuai4"
     },
     {
-      "id": "g:蟋",
-      "kind": "glyph",
-      "glyph": "蟋",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:蟀",
-      "kind": "glyph",
-      "glyph": "蟀",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "r:cricket",
-      "kind": "referent",
-      "label": "cricket"
-    },
-    {
       "id": "w:蝈蝈@cn",
       "kind": "word",
       "tier": "word",
@@ -48191,18 +48238,6 @@
       "reading": "guōguo",
       "gloss": "katydid",
       "cnAudioKey": "guo1guo5"
-    },
-    {
-      "id": "g:蝈",
-      "kind": "glyph",
-      "glyph": "蝈",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "r:katydid",
-      "kind": "referent",
-      "label": "katydid"
     },
     {
       "id": "c:samr-in-beijing",

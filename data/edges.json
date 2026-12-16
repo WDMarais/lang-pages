@@ -4649,6 +4649,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:蝈",
+      "to": "r:katydid",
+      "kind": "denotes"
+    },
+    {
       "from": "g:蝓",
       "to": "r:slug",
       "kind": "denotes"
@@ -4686,6 +4691,16 @@
     {
       "from": "g:螳",
       "to": "r:mantis",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蟀",
+      "to": "r:cricket",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蟋",
+      "to": "r:cricket",
       "kind": "denotes"
     },
     {
@@ -12630,6 +12645,16 @@
     },
     {
       "from": "g:虫",
+      "to": "g:蝈",
+      "kind": "composes"
+    },
+    {
+      "from": "g:国",
+      "to": "g:蝈",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
       "to": "g:蝓",
       "kind": "composes"
     },
@@ -12712,6 +12737,26 @@
     {
       "from": "g:堂",
       "to": "g:螳",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蟀",
+      "kind": "composes"
+    },
+    {
+      "from": "g:率",
+      "to": "g:蟀",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蟋",
+      "kind": "composes"
+    },
+    {
+      "from": "g:悉",
+      "to": "g:蟋",
       "kind": "composes"
     },
     {
