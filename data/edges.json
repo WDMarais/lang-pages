@@ -28090,6 +28090,31 @@
       "kind": "denotes"
     },
     {
+      "from": "g:蟋",
+      "to": "w:蟋蟀@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:蟀",
+      "to": "w:蟋蟀@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蟋蟀@cn",
+      "to": "r:cricket",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蝈",
+      "to": "w:蝈蝈@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蝈蝈@cn",
+      "to": "r:katydid",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -39048,6 +39073,11 @@
     },
     {
       "from": "s:chong-cricket-cn",
+      "to": "w:蟋蟀@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:chong-cricket-cn",
       "to": "g:听",
       "kind": "uses"
     },
@@ -41273,6 +41303,11 @@
     },
     {
       "from": "s:ctx-cricket-01-cn",
+      "to": "w:蟋蟀@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ctx-cricket-01-cn",
       "to": "g:斗",
       "kind": "uses"
     },
@@ -41294,6 +41329,11 @@
     {
       "from": "s:ctx-katydid-01-cn",
       "to": "g:里",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ctx-katydid-01-cn",
+      "to": "w:蝈蝈@cn",
       "kind": "uses"
     },
     {

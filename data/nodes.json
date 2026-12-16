@@ -48154,6 +48154,57 @@
       "cnAudioKey": "qi4"
     },
     {
+      "id": "w:蟋蟀@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蟋蟀",
+      "reading": "xīshuài",
+      "gloss": "cricket",
+      "cnAudioKey": "xi1shuai4"
+    },
+    {
+      "id": "g:蟋",
+      "kind": "glyph",
+      "glyph": "蟋",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:蟀",
+      "kind": "glyph",
+      "glyph": "蟀",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:cricket",
+      "kind": "referent",
+      "label": "cricket"
+    },
+    {
+      "id": "w:蝈蝈@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蝈蝈",
+      "reading": "guōguo",
+      "gloss": "katydid",
+      "cnAudioKey": "guo1guo5"
+    },
+    {
+      "id": "g:蝈",
+      "kind": "glyph",
+      "glyph": "蝈",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:katydid",
+      "kind": "referent",
+      "label": "katydid"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -66524,7 +66575,8 @@
           "t": "养"
         },
         {
-          "t": "蟋蟀"
+          "t": "蟋蟀",
+          "id": "w:蟋蟀@cn"
         },
         {
           "t": "，"
@@ -69873,7 +69925,8 @@
           "t": "两只"
         },
         {
-          "t": "蟋蟀"
+          "t": "蟋蟀",
+          "id": "w:蟋蟀@cn"
         },
         {
           "t": "斗",
@@ -69923,7 +69976,8 @@
           "t": "的"
         },
         {
-          "t": "蝈蝈"
+          "t": "蝈蝈",
+          "id": "w:蝈蝈@cn"
         },
         {
           "t": "。"
