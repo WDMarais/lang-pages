@@ -28,7 +28,8 @@ Promise.all([get('/data/referents.json'), get('/data/.cache/chong/picks.json'), 
     const local = (refs[key] && refs[key].images) || [];
     if (local.length) {
       return local.map(im => ({ src: `/shared/referents/${im.file}`, credit: im.credit, license: im.license, source: im.source, local: true,
-        sent: said[(im.sentence || {}).cn] || null }));
+        // a drawn clip's line is its caption (data/clips.py CAPTIONS), not a sentence record
+        sent: said[(im.sentence || {}).cn] || (im.caption && im.caption.cn ? { text: im.caption.cn, en: im.caption.en } : null) }));
     }
     const p = picks[key] || {};
     const byTitle = Object.fromEntries((cands[key] || []).map(c => [c.title, c]));

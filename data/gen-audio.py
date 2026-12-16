@@ -211,6 +211,8 @@ def page_texts(path):
             for im in (refs.get(it["key"]) or {}).get("images", []):
                 i = (im.get("sentence") or {}).get("cn")
                 said += [store[i]["text"]] if i in store else []
+                # a drawn clip's line is its caption (data/clips.py CAPTIONS)
+                said += [im["caption"]["cn"]] if i is None and (im.get("caption") or {}).get("cn") else []
     return list(dict.fromkeys(said))
 
 
