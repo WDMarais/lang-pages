@@ -47833,6 +47833,12 @@
       "label": "compound eye",
       "images": [
         {
+          "file": "compound-eye-06.webp",
+          "credit": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Compound_eye_of_Ectophasia_crassipennis_male_-_Keila.jpg"
+        },
+        {
           "file": "compound-eye-01.webp",
           "credit": "A Real Freeman",
           "license": "CC BY-SA 4.0",
@@ -47861,12 +47867,6 @@
           "credit": "AswinMaheswaran",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Macro_image_of_a_damselfly_showing_wing_venation.webp"
-        },
-        {
-          "file": "compound-eye-06.webp",
-          "credit": "Ivar Leidus",
-          "license": "CC BY-SA 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Compound_eye_of_Ectophasia_crassipennis_male_-_Keila.jpg"
         },
         {
           "file": "compound-eye-07.webp",
@@ -47902,16 +47902,16 @@
       "label": "mandible",
       "images": [
         {
-          "file": "mandible-01.webp",
-          "credit": "Yukata Iguchi",
-          "license": "CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Mandibles_of_the_Dorcus_rectus_species_of_beetle.png"
-        },
-        {
           "file": "mandible-02.webp",
           "credit": "AswinMaheswaran",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Macro_photograph_of_an_ant_foraging_on_a_flower_bud.jpg"
+        },
+        {
+          "file": "mandible-01.webp",
+          "credit": "Yukata Iguchi",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mandibles_of_the_Dorcus_rectus_species_of_beetle.png"
         },
         {
           "file": "mandible-03.webp",
@@ -68153,6 +68153,2195 @@
           "cards": [
             "g:很",
             "g:小"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:blackfly-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蚋在人的皮肤上咬了一口，出血了。",
+      "en": "A blackfly has bitten someone's skin, and it's bleeding.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蚋",
+          "id": "w:蚋@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "皮肤",
+          "cards": [
+            "g:皮",
+            null
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "咬了一口",
+          "cards": [
+            null,
+            "g:了",
+            "g:一",
+            "g:口"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "出血",
+          "cards": [
+            "g:出",
+            "g:血"
+          ]
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:horsefly-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只虻停在一根草上。",
+      "en": "A horsefly sits on a stalk of grass.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "虻",
+          "id": "w:虻@cn"
+        },
+        {
+          "t": "停",
+          "id": "g:停"
+        },
+        {
+          "t": "在一根"
+        },
+        {
+          "t": "草",
+          "id": "g:草"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:leech-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "两条水蛭在人身上吸血。",
+      "en": "Two leeches are sucking blood from someone.",
+      "seg": [
+        {
+          "t": "两条"
+        },
+        {
+          "t": "水蛭",
+          "id": "w:水蛭@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "身上",
+          "cards": [
+            "g:身",
+            "g:上"
+          ]
+        },
+        {
+          "t": "吸血",
+          "cards": [
+            "g:吸",
+            "g:血"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:aphid-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "两只黑色的蚜虫在叶子上。",
+      "en": "Two black aphids on a leaf.",
+      "seg": [
+        {
+          "t": "两只"
+        },
+        {
+          "t": "黑色",
+          "cards": [
+            "g:黑",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蚜虫",
+          "id": "w:蚜虫@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "叶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:butterfly-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蝴蝶张开翅膀，停在花上。",
+      "en": "A butterfly rests on a flower, wings open.",
+      "seg": [
+        {
+          "t": "蝴蝶",
+          "id": "w:蝴蝶@cn"
+        },
+        {
+          "t": "张开",
+          "cards": [
+            "g:张",
+            "g:开"
+          ]
+        },
+        {
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "停",
+          "id": "g:停"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "花上",
+          "cards": [
+            "g:花",
+            "g:上"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:moth-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只蛾是红色的，翅膀上有白色的点。",
+      "en": "This moth is red, with white spots on its wings.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "蛾是",
+          "cards": [
+            "g:蛾",
+            "g:是"
+          ]
+        },
+        {
+          "t": "红色",
+          "cards": [
+            "g:红",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的，"
+        },
+        {
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "白色",
+          "cards": [
+            "g:白",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的点。"
+        }
+      ]
+    },
+    {
+      "id": "s:dragonfly-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蓝色的蜻蜓停在树枝上，它有四片翅膀。",
+      "en": "A blue dragonfly sits on a twig; it has four wings.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蓝色",
+          "cards": [
+            null,
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蜻蜓",
+          "id": "w:蜻蜓@cn"
+        },
+        {
+          "t": "停",
+          "id": "g:停"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "树枝"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "四片"
+        },
+        {
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:housefly-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只苍蝇停在叶子上，它的眼睛是红色的。",
+      "en": "A fly sits on a leaf; its eyes are red.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "苍蝇",
+          "id": "w:苍蝇@cn"
+        },
+        {
+          "t": "停",
+          "id": "g:停"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "叶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "眼睛",
+          "cards": [
+            "g:眼",
+            null
+          ]
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "红色",
+          "cards": [
+            "g:红",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:firefly-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "晚上，很多萤火虫在草地上飞，一闪一闪的。",
+      "en": "At night, lots of fireflies fly over the grass, blinking on and off.",
+      "seg": [
+        {
+          "t": "晚上",
+          "cards": [
+            "g:晚",
+            "g:上"
+          ]
+        },
+        {
+          "t": "，很多"
+        },
+        {
+          "t": "萤火虫",
+          "id": "w:萤火虫@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "草地上",
+          "cards": [
+            "g:草",
+            "g:地",
+            "g:上"
+          ]
+        },
+        {
+          "t": "飞",
+          "id": "g:飞"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "一闪一闪",
+          "cards": [
+            "g:一",
+            null,
+            "g:一",
+            null
+          ]
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:mantis-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只螳螂是绿色的，前腿像两把刀。",
+      "en": "This mantis is green, and its front legs are like two knives.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "螳螂",
+          "id": "w:螳螂@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "绿色",
+          "cards": [
+            null,
+            "g:色"
+          ]
+        },
+        {
+          "t": "的，"
+        },
+        {
+          "t": "前",
+          "id": "g:前"
+        },
+        {
+          "t": "腿"
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "两把"
+        },
+        {
+          "t": "刀",
+          "id": "g:刀"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:insect-egg-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "叶子上有很多橙色的虫卵。",
+      "en": "Lots of orange insect eggs on a leaf.",
+      "seg": [
+        {
+          "t": "叶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "橙色",
+          "cards": [
+            null,
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "虫卵",
+          "id": "w:虫卵@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:larva-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "土里有几条白色的幼虫。",
+      "en": "A few white larvae in the soil.",
+      "seg": [
+        {
+          "t": "土",
+          "id": "g:土"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "几条"
+        },
+        {
+          "t": "白色",
+          "cards": [
+            "g:白",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "幼虫",
+          "id": "w:幼虫@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:cocoon-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "树枝上有一个茧，是蚕做的。",
+      "en": "A cocoon on a branch, made by a silkworm.",
+      "seg": [
+        {
+          "t": "树枝"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "茧",
+          "id": "w:茧@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "蚕"
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:metamorphosis-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蝴蝶快要出来了，能看到它的翅膀。",
+      "en": "The butterfly is about to come out; you can see its wings.",
+      "seg": [
+        {
+          "t": "蝴蝶",
+          "id": "w:蝴蝶@cn"
+        },
+        {
+          "t": "快要",
+          "cards": [
+            "g:快",
+            "g:要"
+          ]
+        },
+        {
+          "t": "出来",
+          "id": "w:出来@cn"
+        },
+        {
+          "t": "了，"
+        },
+        {
+          "t": "能",
+          "id": "g:能"
+        },
+        {
+          "t": "看到",
+          "cards": [
+            "g:看",
+            "g:到"
+          ]
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:shed-skin-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蝉刚从旧壳里出来，翅膀还是绿色的。",
+      "en": "The cicada has just come out of its old shell; its wings are still green.",
+      "seg": [
+        {
+          "t": "蝉"
+        },
+        {
+          "t": "刚",
+          "id": "g:刚"
+        },
+        {
+          "t": "从旧",
+          "cards": [
+            "g:从",
+            null
+          ]
+        },
+        {
+          "t": "壳里",
+          "cards": [
+            "g:壳",
+            "g:里"
+          ]
+        },
+        {
+          "t": "出来",
+          "id": "w:出来@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "翅膀",
+          "cards": [
+            "g:翅",
+            null
+          ]
+        },
+        {
+          "t": "还是"
+        },
+        {
+          "t": "绿色",
+          "cards": [
+            null,
+            "g:色"
+          ]
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:maggot-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "很多蛆虫在吃剩下的橘子皮。",
+      "en": "Lots of maggots eating leftover orange peel.",
+      "seg": [
+        {
+          "t": "很多"
+        },
+        {
+          "t": "蛆虫",
+          "id": "w:蛆虫@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "剩下",
+          "cards": [
+            null,
+            "g:下"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "橘子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "皮",
+          "id": "g:皮"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:antenna-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只天牛的触角很长。",
+      "en": "This longhorn beetle's antennae are very long.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "天牛",
+          "id": "w:天牛@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "触角",
+          "id": "w:触角@cn"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "长",
+          "id": "g:長"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:compound-eye-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "复眼很大，上面有很多小格子，每个格子是一只小眼睛。",
+      "en": "The compound eye is big and covered in little cells; each cell is a tiny eye.",
+      "seg": [
+        {
+          "t": "复眼",
+          "id": "w:复眼@cn"
+        },
+        {
+          "t": "很大",
+          "cards": [
+            "g:很",
+            "g:大"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "上面",
+          "cards": [
+            "g:上",
+            "g:面"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "小格子",
+          "cards": [
+            "g:小",
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "每个",
+          "cards": [
+            "g:毎",
+            "g:个"
+          ]
+        },
+        {
+          "t": "格子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "一只"
+        },
+        {
+          "t": "小",
+          "id": "g:小"
+        },
+        {
+          "t": "眼睛",
+          "cards": [
+            "g:眼",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:mandible-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚂蚁用大颚咬住一朵黄色的小花。",
+      "en": "An ant grips a little yellow flower in its mandibles.",
+      "seg": [
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "大颚",
+          "id": "w:大颚@cn"
+        },
+        {
+          "t": "咬住"
+        },
+        {
+          "t": "一朵"
+        },
+        {
+          "t": "黄色",
+          "cards": [
+            "g:黃",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "小花",
+          "cards": [
+            "g:小",
+            "g:花"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:wing-case-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "瓢虫打开鞘翅，要飞了。",
+      "en": "The ladybird opens its wing cases, about to fly.",
+      "seg": [
+        {
+          "t": "瓢虫",
+          "cards": [
+            null,
+            "g:虫"
+          ]
+        },
+        {
+          "t": "打开",
+          "id": "w:打开@cn"
+        },
+        {
+          "t": "鞘翅",
+          "id": "w:鞘翅@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "飞",
+          "id": "g:飞"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:sting-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只黄蜂用螫针蜇一条毛毛虫。",
+      "en": "A wasp stings a caterpillar.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "黄蜂",
+          "cards": [
+            "g:黃",
+            "g:蜂"
+          ]
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "螫针",
+          "id": "w:螫针@cn"
+        },
+        {
+          "t": "蜇"
+        },
+        {
+          "t": "一条"
+        },
+        {
+          "t": "毛毛虫",
+          "cards": [
+            "g:毛",
+            "g:毛",
+            "g:虫"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:spinneret-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜘蛛用丝把虫子包起来。",
+      "en": "The spider wraps a bug up in silk.",
+      "seg": [
+        {
+          "t": "蜘蛛",
+          "id": "w:蜘蛛@cn"
+        },
+        {
+          "t": "用丝把"
+        },
+        {
+          "t": "虫子",
+          "cards": [
+            "g:虫",
+            "g:子"
+          ]
+        },
+        {
+          "t": "包",
+          "id": "g:包"
+        },
+        {
+          "t": "起来",
+          "cards": [
+            "g:起",
+            "g:来"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:beetle-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只甲虫头上好像有两只角，其实是它的大颚。",
+      "en": "This beetle seems to have two horns on its head; they're really its mandibles.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "甲虫",
+          "id": "w:甲虫@cn"
+        },
+        {
+          "t": "头上",
+          "cards": [
+            "g:头",
+            "g:上"
+          ]
+        },
+        {
+          "t": "好像",
+          "cards": [
+            "g:好",
+            "g:像"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "两只"
+        },
+        {
+          "t": "角",
+          "id": "g:角"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "其实",
+          "cards": [
+            null,
+            "g:实"
+          ]
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "大颚",
+          "id": "w:大颚@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:longhorn-beetle-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这只天牛是黑色的，身上有白点，触角很长。",
+      "en": "This longhorn beetle is black with white spots and long antennae.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "天牛",
+          "id": "w:天牛@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "黑色",
+          "cards": [
+            "g:黑",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的，"
+        },
+        {
+          "t": "身上",
+          "cards": [
+            "g:身",
+            "g:上"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "白点",
+          "cards": [
+            "g:白",
+            "g:点"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "触角",
+          "id": "w:触角@cn"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "长",
+          "id": "g:長"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:pest-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "很多蝗虫在吃一棵植物。",
+      "en": "Lots of locusts eating a plant.",
+      "seg": [
+        {
+          "t": "很多"
+        },
+        {
+          "t": "蝗虫",
+          "cards": [
+            null,
+            "g:虫"
+          ]
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "一棵"
+        },
+        {
+          "t": "植物",
+          "cards": [
+            null,
+            "g:物"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:parasite-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蜱虫在草上，等着动物走过。",
+      "en": "A tick waits on the grass for an animal to walk past.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蜱"
+        },
+        {
+          "t": "虫",
+          "id": "g:虫"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "草",
+          "id": "g:草"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "，等着"
+        },
+        {
+          "t": "动物",
+          "id": "w:动物@cn"
+        },
+        {
+          "t": "走过",
+          "cards": [
+            "g:走",
+            "g:过"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:reptile-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蜥蜴站在沙子上，尾巴很长。",
+      "en": "A lizard stands on the sand; its tail is long.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蜥蜴"
+        },
+        {
+          "t": "站",
+          "id": "g:站"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "沙子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "尾巴",
+          "cards": [
+            "g:尾",
+            "g:巴"
+          ]
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "长",
+          "id": "g:長"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-beehive-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "养蜂人在看木头做的蜂箱。",
+      "en": "A beekeeper checks a wooden beehive.",
+      "seg": [
+        {
+          "t": "养蜂人",
+          "cards": [
+            null,
+            "g:蜂",
+            "g:人"
+          ]
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "木头",
+          "cards": [
+            "g:木",
+            "g:头"
+          ]
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蜂箱",
+          "cards": [
+            "g:蜂",
+            "g:箱"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-beekeeper-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "养蜂人穿着防护服，用烟让蜜蜂安静下来。",
+      "en": "In a protective suit, the beekeeper uses smoke to calm the bees.",
+      "seg": [
+        {
+          "t": "养蜂人",
+          "cards": [
+            null,
+            "g:蜂",
+            "g:人"
+          ]
+        },
+        {
+          "t": "穿着",
+          "cards": [
+            null,
+            "g:着"
+          ]
+        },
+        {
+          "t": "防护服",
+          "cards": [
+            null,
+            null,
+            "g:服"
+          ]
+        },
+        {
+          "t": "，用"
+        },
+        {
+          "t": "烟",
+          "id": "w:烟@cn"
+        },
+        {
+          "t": "让",
+          "id": "g:让"
+        },
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "安静下来",
+          "cards": [
+            "g:安",
+            "g:静",
+            "g:下",
+            "g:来"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-beekeeper-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "山边有很多蜂箱。",
+      "en": "Lots of beehives along the hillside.",
+      "seg": [
+        {
+          "t": "山边",
+          "cards": [
+            "g:山",
+            "g:边"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "蜂箱",
+          "cards": [
+            "g:蜂",
+            "g:箱"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-bee-flower-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一只蜂在粉红色的花里采蜜。",
+      "en": "A bee gathers nectar inside a pink flower.",
+      "seg": [
+        {
+          "t": "一只"
+        },
+        {
+          "t": "蜂",
+          "id": "w:蜂@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "粉红色",
+          "cards": [
+            null,
+            "g:红",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "花里",
+          "cards": [
+            "g:花",
+            "g:里"
+          ]
+        },
+        {
+          "t": "采蜜",
+          "cards": [
+            "g:采",
+            "g:蜜"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-anthill-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "树林里有一个很大的蚁丘。",
+      "en": "A big anthill in the woods.",
+      "seg": [
+        {
+          "t": "树林",
+          "cards": [
+            null,
+            "g:林"
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "很大",
+          "cards": [
+            "g:很",
+            "g:大"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蚁丘",
+          "cards": [
+            "g:蚁",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-ant-farm-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚂蚁在蚂蚁工坊里挖了很多路。",
+      "en": "The ants have dug lots of tunnels in the ant farm.",
+      "seg": [
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "工坊",
+          "cards": [
+            "g:工",
+            null
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "挖"
+        },
+        {
+          "t": "了很多"
+        },
+        {
+          "t": "路"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-silkworm-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "很多蚕在吃桑叶。",
+      "en": "Lots of silkworms eating mulberry leaves.",
+      "seg": [
+        {
+          "t": "很多"
+        },
+        {
+          "t": "蚕"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "桑叶"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-cricket-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "很多人围着看两只蟋蟀斗。",
+      "en": "A crowd gathers round to watch two crickets fight.",
+      "seg": [
+        {
+          "t": "很多"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "围着",
+          "cards": [
+            "g:围",
+            "g:着"
+          ]
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "两只"
+        },
+        {
+          "t": "蟋蟀"
+        },
+        {
+          "t": "斗",
+          "id": "g:斗"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-katydid-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一个孩子在看竹笼里的蝈蝈。",
+      "en": "A child looks at the katydid in a bamboo cage.",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "孩子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "竹笼",
+          "cards": [
+            "g:竹",
+            null
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "蝈蝈"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ctx-insect-food-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "市场上卖炸虫子。",
+      "en": "Fried insects for sale at a market.",
+      "seg": [
+        {
+          "t": "市场",
+          "cards": [
+            "g:市",
+            "g:场"
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "卖炸"
+        },
+        {
+          "t": "虫子",
+          "cards": [
+            "g:虫",
+            "g:子"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:tale-butterfly-dream-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "庄子躺着睡觉，下面写着“庄周梦蝶”。",
+      "en": "Zhuangzi lies asleep; below, it says “Zhuang Zhou dreams of the butterfly”.",
+      "seg": [
+        {
+          "t": "庄子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "躺"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "睡觉",
+          "cards": [
+            null,
+            "g:觉"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "下面",
+          "cards": [
+            "g:下",
+            "g:面"
+          ]
+        },
+        {
+          "t": "写",
+          "id": "g:写"
+        },
+        {
+          "t": "着“"
+        },
+        {
+          "t": "庄周梦蝶",
+          "cards": [
+            null,
+            "g:周",
+            null,
+            "g:蝶"
+          ]
+        },
+        {
+          "t": "”。"
+        }
+      ]
+    },
+    {
+      "id": "s:tale-firefly-study-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "车胤一手拿着书，一手拿着装萤火虫的瓶子。",
+      "en": "Che Yin holds a book in one hand and a jar of fireflies in the other.",
+      "seg": [
+        {
+          "t": "车胤",
+          "cards": [
+            "g:車",
+            null
+          ]
+        },
+        {
+          "t": "一"
+        },
+        {
+          "t": "手拿着",
+          "cards": [
+            "g:手",
+            null,
+            "g:着"
+          ]
+        },
+        {
+          "t": "书"
+        },
+        {
+          "t": "，一手"
+        },
+        {
+          "t": "拿"
+        },
+        {
+          "t": "着装",
+          "cards": [
+            "g:着",
+            "g:装"
+          ]
+        },
+        {
+          "t": "萤火虫",
+          "id": "w:萤火虫@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "瓶子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:tale-mantis-cicada-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "螳螂趴在树枝上，颜色跟树皮一样。",
+      "en": "The mantis lies flat on the branch, the same colour as the bark.",
+      "seg": [
+        {
+          "t": "螳螂",
+          "id": "w:螳螂@cn"
+        },
+        {
+          "t": "趴在",
+          "cards": [
+            null,
+            "g:在"
+          ]
+        },
+        {
+          "t": "树枝"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "颜色",
+          "cards": [
+            "g:颜",
+            "g:色"
+          ]
+        },
+        {
+          "t": "跟"
+        },
+        {
+          "t": "树皮",
+          "cards": [
+            null,
+            "g:皮"
+          ]
+        },
+        {
+          "t": "一样",
+          "id": "w:一样@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:tale-ant-grasshopper-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚱蜢来找蚂蚁要吃的。",
+      "en": "The grasshopper comes to the ant to ask for food.",
+      "seg": [
+        {
+          "t": "蚱蜢"
+        },
+        {
+          "t": "来",
+          "id": "g:来"
+        },
+        {
+          "t": "找"
+        },
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "的。"
+        }
+      ]
+    },
+    {
+      "id": "s:tale-qi-baishi-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "墙上挂着齐白石画的螃蟹。",
+      "en": "Crabs painted by Qi Baishi hang on the wall.",
+      "seg": [
+        {
+          "t": "墙上",
+          "cards": [
+            null,
+            "g:上"
+          ]
+        },
+        {
+          "t": "挂"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "齐白石",
+          "cards": [
+            "g:齐",
+            "g:白",
+            "g:石"
+          ]
+        },
+        {
+          "t": "画"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "螃蟹"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:hist-four-pests-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "两个孩子用弹弓打麻雀。",
+      "en": "Two children shoot at sparrows with a slingshot.",
+      "seg": [
+        {
+          "t": "两个"
+        },
+        {
+          "t": "孩子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "弹弓",
+          "cards": [
+            null,
+            "g:弓"
+          ]
+        },
+        {
+          "t": "打",
+          "id": "g:打"
+        },
+        {
+          "t": "麻雀",
+          "cards": [
+            "g:麻",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:hist-patriotic-health-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这是爱国卫生运动纪念馆。",
+      "en": "This is the Patriotic Health Campaign memorial hall.",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "爱国卫生",
+          "cards": [
+            null,
+            "g:国",
+            null,
+            "g:生"
+          ]
+        },
+        {
+          "t": "运动",
+          "cards": [
+            null,
+            "g:动"
+          ]
+        },
+        {
+          "t": "纪念馆"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:hist-rats-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一把剑穿过蚊子、苍蝇、麻雀和老鼠。",
+      "en": "A sword runs through a mosquito, a fly, a sparrow and a rat.",
+      "seg": [
+        {
+          "t": "一把"
+        },
+        {
+          "t": "剑"
+        },
+        {
+          "t": "穿过",
+          "cards": [
+            null,
+            "g:过"
+          ]
+        },
+        {
+          "t": "蚊子",
+          "id": "w:蚊子@cn"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "苍蝇",
+          "id": "w:苍蝇@cn"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "麻雀",
+          "cards": [
+            "g:麻",
+            null
+          ]
+        },
+        {
+          "t": "和"
+        },
+        {
+          "t": "老鼠",
+          "cards": [
+            "g:老",
+            "g:鼠"
           ]
         },
         {

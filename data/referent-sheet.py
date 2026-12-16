@@ -36,11 +36,12 @@ def main():
     if a.page:
         page = read_json(paths.ROOT / a.page / "sections.json")
         allkeys = [it["key"] for s in page["sections"] for it in s["items"]]
-        keys = [allkeys[i] for i in span(a.keys[0] if a.keys else "", len(allkeys))]
+        rng = span(a.keys[0] if a.keys else "", len(allkeys))
+        keys, start = [allkeys[i] for i in rng], rng.start   # numbered by page position
         name = f"{a.page}-{a.keys[0] if a.keys else 'all'}"
     else:
-        keys, name = a.keys, "-".join(a.keys)[:60]
-    tiles, n = [], 0
+        keys, name, start = a.keys, "-".join(a.keys)[:60], 0
+    tiles, n = [], start
     for k in keys:
         ims = (refs.get(k) or {}).get("images", [])
         if not ims:
