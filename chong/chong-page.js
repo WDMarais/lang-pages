@@ -15,10 +15,13 @@ Promise.all([get('/data/referents.json'), get('/data/.cache/chong/picks.json'), 
   const said = Object.fromEntries((sentStore.sentences || []).map(r => [r.id, r]));
   // [id, zh, en, sentence [zh, en] | null, [[key, word, en, caption?], …], kind]
   // kind: grid (photo cards) · strip (life-cycle arrows) · wide (photo + caption) · story · body · lens
+  //       · riddle (the sentence is the riddle; the photo and name open on 看答案)
   const SECTIONS = page.sections.map(s => [s.id, s.zh, s.en, pair(s.sentence),
     s.items.map(it => [it.key, it.word, it.en, ...(it.sentence ? [pair(it.sentence)] : [])]), s.kind]);
   // 虫 + a sound part: [glyph, its reading, sound part, the part's reading, word]
   const LENS = page.lens.map(l => [l.glyph, l.reading, l.part, l.partReading, l.word]);
+  // the closing language note: paragraphs [{cn, en}] and where its facts come from
+  const note = page.note;
   const picks = pickFile.picks || {};
   const wl = Array.isArray(words) ? words : (words.words || []);
   const reading = Object.fromEntries(wl.filter(w => w.audience !== 'jp').map(w => [w.surface, w.reading]));
@@ -72,20 +75,28 @@ Promise.all([get('/data/referents.json'), get('/data/.cache/chong/picks.json'), 
           <div class="ch-side"><div class="ch-fact" id="fact"></div><ul class="ch-parts" id="parts"></ul></div></div>
         <div class="cg-grid cg-small">${items.map(card)}</div>`;
     }
+    if (kind === 'riddle') {
+      // the riddle (the item's sentence) first; 看答案 opens the photo and the name
+      return html`<ol class="cg-riddles">${items.map(([key, word, en, s]) => html`<li class="cg-riddle">
+        ${sentence(s)}<details><summary>看答案 <span class="en">· answer</span></summary>
+          <figure class="cg-card">${photo(key)}<figcaption><div class="cg-word" data-say="${word}">${word}</div>${py(word)}<div class="en">${en}</div></figcaption></figure>
+        </details></li>`)}</ol>`;
+    }
     // wide / story: picture beside its sentence
     return html`<div class="cg-${kind}">${items.map(([key, word, en, s]) => html`<figure class="cg-row">${photo(key)}
       <figcaption><div class="cg-word" data-say="${word}">${word}</div>${py(word)}<div class="en">${en}</div>${psent(first(key))}${sentence(s)}</figcaption></figure>`)}</div>`;
   };
-  document.getElementById('nav').innerHTML = html`${SECTIONS.map(([id, zh]) => html`<a href="#s-${id}">${zh}</a>`)}`;
+  document.getElementById('nav').innerHTML = html`${SECTIONS.map(([id, zh]) => html`<a href="#s-${id}">${zh}</a>`)}${note ? html`<a href="#s-note">${note.zh}</a>` : ''}`;
   document.getElementById('sections').innerHTML = html`${SECTIONS.map(([id, zh, en, s, items, kind], n) => html`
     <section class="${n % 2 ? 'bg-cream' : 'bg-white'}" id="s-${id}"><div class="wrap">
       <div class="sec-label">${zh} <span class="en">· ${en}</span></div>
       ${sentence(s)}${body(kind, items)}
     </div></section>`)}
-    <section class="bg-white" id="s-note"><div class="wrap">
-      <div class="sec-label">一个说法 <span class="en">· a turn of phrase</span></div>
-      <div class="cg-todo">Language note (to write, in our own words): in some stories bugs are the people, so 虫 stands in for 人.</div>
-    </div></section>`;
+    ${note ? html`<section class="${SECTIONS.length % 2 ? 'bg-cream' : 'bg-white'}" id="s-note"><div class="wrap">
+      <div class="sec-label">${note.zh} <span class="en">· ${note.en}</span></div>
+      ${note.paras.map(p => sentence([p.cn, p.en]))}
+      <ul class="cg-src">${(note.sources || []).map(s => html`<li>${s}</li>`)}</ul>
+    </div></section>` : ''}`;
   const seen = new Set();
   document.getElementById('credits').innerHTML = html`${credits.filter(c => !seen.has(c.source) && seen.add(c.source))
     .map(c => html`<li><a href="${c.source}" target="_blank" rel="noopener">${decodeURIComponent((c.source || '').split('File:')[1] || 'source').replace(/_/g, ' ')}</a> · ${c.credit} · ${c.license}</li>`)}`;
@@ -100,7 +111,7 @@ Promise.all([get('/data/referents.json'), get('/data/.cache/chong/picks.json'), 
     if (!file) { return; }
     if (playing) { playing.pause(); }
     playing = new Audio(`/audio/sent/${file}`);
-    playing.play();
+    playing.play().catch(() => {});   // a quick second tap pauses this one before it starts
   });
   document.addEventListener('click', e => {             // tap a picture: its next photo
     const box = e.target.closest('.cg-img[data-key]');
