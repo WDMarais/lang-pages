@@ -1,4 +1,7 @@
-# /chong/ drafts for review (not on the page yet)
+# /chong/ drafts for review
+
+On the page since 2026-12-16: the riddles are the `riddles` section and the note is
+`note` in chong/sections.json, which is now the source; edit there, not here.
 
 ## e. 猜猜我是谁 · guess who I am
 
