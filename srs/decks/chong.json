@@ -3,6 +3,33 @@
   "set": "cn-chong",
   "lang": "cn",
   "title": "虫",
+  "page": "/chong/",
+  "goals": [
+    {
+      "zh": "猜猜我是谁",
+      "href": "/chong/#s-riddles",
+      "total": 18,
+      "words": [
+        "w:蜘蛛",
+        "w:蜜蜂",
+        "w:蚂蚁",
+        "w:蝴蝶",
+        "w:萤火虫",
+        "w:蜗牛",
+        "w:蛞蝓",
+        "w:跳蚤",
+        "w:蚊子",
+        "w:螳螂",
+        "w:蜈蚣",
+        "w:蟑螂",
+        "w:苍蝇",
+        "w:蜻蜓",
+        "w:蚜虫",
+        "w:甲虫",
+        "w:蠕虫"
+      ]
+    }
+  ],
   "items": [
     {
       "id": "w:蜜蜂",
@@ -3800,6 +3827,30 @@
       "reading": "tiào",
       "gloss": "to jump",
       "audio": "cn/tiao4",
+      "photos": []
+    },
+    {
+      "id": "w:蟋蟀",
+      "kind": "word",
+      "faces": [
+        "w:蟋蟀#read"
+      ],
+      "text": "蟋蟀",
+      "reading": "xīshuài",
+      "gloss": "cricket",
+      "audio": "cn/xi1shuai4",
+      "photos": []
+    },
+    {
+      "id": "w:蝈蝈",
+      "kind": "word",
+      "faces": [
+        "w:蝈蝈#read"
+      ],
+      "text": "蝈蝈",
+      "reading": "guōguo",
+      "gloss": "katydid",
+      "audio": "cn/guo1guo5",
       "photos": []
     }
   ]

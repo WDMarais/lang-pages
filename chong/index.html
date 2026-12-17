@@ -72,6 +72,8 @@ body.hide-en .cg-psent .en { display: none; }
 .cg-riddle summary { cursor: pointer; color: var(--muted); }
 .cg-riddle .cg-card { margin-top: .6rem; max-width: 260px; }
 .cg-src { font-size: var(--fs-small); color: var(--muted); }
+/* the card a review-page link (#w=<word>) points at */
+.cg-hit { outline: 3px solid var(--red); outline-offset: 4px; border-radius: 10px; }
 .cg-credits { font-size: .75rem; color: rgba(255,255,255,.6); columns: 2 320px; text-align: left; max-width: 1100px; margin: 1rem auto 0; padding: 0 1.5rem; }
 .cg-credits a { color: rgba(255,255,255,.8); }
 .cg-credlist summary { cursor: pointer; color: rgba(255,255,255,.7); font-size: var(--fs-small); margin-top: .6rem; }
@@ -101,5 +103,6 @@ body.hide-en .cg-psent .en { display: none; }
 <footer><div>虫 · 2026 · photos from Wikimedia Commons and Flickr</div><details class="cg-credlist"><summary>photo credits (ⓘ on each photo)</summary><ul class="cg-credits" id="credits"></ul></details></footer>
 
 <script src="/shared/base.js"></script>
-<script src="/chong/chong-page.js?v=4"></script></body>
+<script src="/shared/events.js"></script>
+<script src="/chong/chong-page.js?v=5"></script></body>
 </html>

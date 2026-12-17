@@ -12,6 +12,9 @@
 //   mark     {set, item, status: "known" | "learning" | null}  a learner toggle
 //   flag     {set, item, reason}  outside exposure, a broken card, …
 //   patch    {set, item, note}  a hot-patch to a card (spec section E)
+//   met      {set, item, src: "tap" | "link"}  the learner met the item on its topic page
+//            (srs-core fold: resets its stumbles, so a resting leech comes back)
+//   setting  {set, key, value}  a learner setting, e.g. key "retention" (the FSRS target)
 // New kinds may be added; replay ignores kinds it doesn't know.
 //
 // Storage can be missing or throw (private window, cleared site data); the log then

@@ -3,6 +3,10 @@
   "set": "cn-chong",
   "lang": "cn",
   "title": "虫",
+  "page": "/chong/",
+  "goals": [
+    {"zh": "猜猜我是谁", "href": "/chong/#s-riddles", "from": "chong/sections.json", "section": "riddles"}
+  ],
   "items": [
     {"w": "蜜蜂"},
     {"s": "chong-bee-flower-cn", "ref": "ctx-bee-flower"},
@@ -37,6 +41,7 @@
     {"w": "触角"}, {"w": "复眼"}, {"w": "大颚"}, {"w": "翅"}, {"w": "鞘翅"}, {"w": "螫针"}, {"w": "纺器"},
     {"w": "甲虫"},
     {"s": "chong-insect-food-cn", "ref": "ctx-insect-food"},
-    {"w": "天牛"}, {"w": "害虫"}, {"w": "寄生虫"}, {"w": "爬虫"}, {"w": "爬"}, {"w": "跳"}
+    {"w": "天牛"}, {"w": "害虫"}, {"w": "寄生虫"}, {"w": "爬虫"}, {"w": "爬"}, {"w": "跳"},
+    {"w": "蟋蟀"}, {"w": "蝈蝈"}
   ]
 }

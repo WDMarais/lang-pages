@@ -14,30 +14,52 @@
 (function (root) {
   const DAY_START_HOUR = 4; // a "day" runs 04:00–04:00 local, so late sessions count as the same day
   const LEARN_AHEAD_MS = 20 * 60 * 1000; // show a learning-step face up to 20 min early when nothing else is due
+  const DAY_MS = 24 * 60 * 60 * 1000;
 
-  function scheduler(FSRS) {
-    return FSRS.fsrs(FSRS.generatorParameters({ enable_fuzz: false }));
+  // opts.retention: the target recall probability (ts-fsrs request_retention); omitted,
+  // ts-fsrs's default (0.9).
+  function scheduler(FSRS, opts) {
+    const p = { enable_fuzz: false };
+    if (opts && opts.retention) {
+      p.request_retention = opts.retention;
+    }
+    return FSRS.fsrs(FSRS.generatorParameters(p));
   }
 
+  const itemOf = (face) => face.split('#')[0];
+
   // Every face's state from its review events, in time order.
-  // Returns {face → {card, reviews, lapses, ms, first, last}}.
+  // Returns {face → {card, reviews, lapses, stumbles, ms, first, last}}.
+  // `stumbles` counts Again once a face is past its first learning (in Review or
+  // Relearning), since the item was last met outside the drill: a `met` event {set, item}
+  // (the learner met the word on its page) resets it. planDay's cfg.leech reads it.
   function fold(FSRS, f, events, set) {
     const out = {};
-    const reviews = events
-      .filter((e) => e.kind === 'review' && (!set || e.set === set))
+    const log = events
+      .filter((e) => (e.kind === 'review' || e.kind === 'met') && (!set || e.set === set))
       .sort((a, b) => a.t - b.t);
-    for (const e of reviews) {
+    for (const e of log) {
+      if (e.kind === 'met') {
+        for (const [face, s] of Object.entries(out)) {
+          if (itemOf(face) === e.item) {
+            s.stumbles = 0;
+          }
+        }
+        continue;
+      }
       let s = out[e.face];
       if (!s) {
         s = out[e.face] = {
           card: FSRS.createEmptyCard(new Date(e.t)),
-          reviews: 0, lapses: 0, ms: 0, first: e.t, last: e.t,
+          reviews: 0, lapses: 0, stumbles: 0, ms: 0, first: e.t, last: e.t,
         };
       }
       const wasReview = s.card.state === FSRS.State.Review;
+      const pastLearning = wasReview || s.card.state === FSRS.State.Relearning;
       s.card = f.next(s.card, new Date(e.t), e.rating).card;
       s.reviews++;
       s.lapses += wasReview && e.rating === FSRS.Rating.Again ? 1 : 0;
+      s.stumbles += pastLearning && e.rating === FSRS.Rating.Again ? 1 : 0;
       s.ms += e.ms_total || 0;
       s.last = e.t;
     }
@@ -56,11 +78,21 @@
   // Today's plan for one deck.
   //   deck: a built atoms deck (items in teaching order, each with `faces`)
   //   state: fold() output; marks: LPEvents.marks(set) — "known" items are never introduced
-  //   cfg: {newPerDay}
+  //   cfg: {newPerDay} and, each optional (omitted, the plan is as before):
+  //     leech: n    a face with n stumbles (see fold) leaves the drill until its item is met
+  //     maxLoad: n  no more new items than keep the faces due by the end of tomorrow under n
+  //                 (each new item is reckoned at two faces)
+  //     priority: [item id]  new items to introduce first, in this order
   // Returns {due: [face], ahead: [face], next: face|null, newItems: [item id], newLeft,
-  // introducedToday, start, held: [face] (siblings waiting for tomorrow)}.
+  // introducedToday, start, held: [face] (siblings waiting for tomorrow),
+  // leeches: [face] (out of the drill), forecast (faces due by the end of tomorrow),
+  // throttled (maxLoad cut today's new items)}.
   function planDay(f, deck, state, marks, now, cfg) {
     const start = dayStart(now);
+    const leeches = cfg.leech
+      ? deck.items.flatMap((it) => it.faces).filter((face) => state[face] && state[face].stumbles >= cfg.leech)
+      : [];
+    const out = new Set(leeches);
     // One face per item per day. A face whose sibling was already reviewed today waits
     // until tomorrow: shown straight after its sibling it is answered from short-term
     // memory (the sibling's back holds its answer), and siblings rated alike would
@@ -75,7 +107,7 @@
     }
     const faces = deck.items
       .flatMap((it) => it.faces.map((face) => ({ face, item: it.id })))
-      .filter(({ face }) => !held.has(face));
+      .filter(({ face }) => !held.has(face) && !out.has(face));
 
     const due = faces
       .filter(({ face }) => state[face] && state[face].card.due.getTime() <= now)
@@ -89,11 +121,19 @@
       const firsts = it.faces.map((face) => state[face] && state[face].first).filter(Boolean);
       return firsts.length && Math.min(...firsts) >= start;
     }).length;
-    const newLeft = Math.max(0, cfg.newPerDay - introducedToday);
+    const byBudget = Math.max(0, cfg.newPerDay - introducedToday);
+    const horizon = start + 2 * DAY_MS;
+    const forecast = deck.items.flatMap((it) => it.faces)
+      .filter((face) => state[face] && !out.has(face) && state[face].card.due.getTime() < horizon).length;
+    const byLoad = cfg.maxLoad ? Math.floor(Math.max(0, cfg.maxLoad - forecast) / 2) : Infinity;
+    const newLeft = Math.min(byBudget, byLoad);
+    const rank = new Map((cfg.priority || []).map((id, i) => [id, i]));
     const newItems = deck.items
       .filter((it) => marks[it.id] !== 'known' && it.faces.every((face) => !state[face]))
+      .map((it, i) => ({ it, i, r: rank.has(it.id) ? rank.get(it.id) : Infinity }))
+      .sort((a, b) => a.r - b.r || a.i - b.i)
       .slice(0, newLeft)
-      .map((it) => it.id);
+      .map(({ it }) => it.id);
 
     // Learning faces due within LEARN_AHEAD_MS, soonest first: shown only when nothing
     // is due now and no new item is left.
@@ -121,7 +161,10 @@
       next = ahead[0];
     }
 
-    return { due, pending, ahead, next, newItems, newLeft, introducedToday, start, held: [...held] };
+    return {
+      due, pending, ahead, next, newItems, newLeft, introducedToday, start, held: [...held],
+      leeches, forecast, throttled: byLoad < byBudget,
+    };
   }
 
   // Today's totals straight from the log (reviews and seconds), for the header.
@@ -138,7 +181,16 @@
     return { reviews, ms };
   }
 
-  const api = { scheduler, fold, planDay, todayTotals, dayStart, LEARN_AHEAD_MS };
+  // Items whose every face has graduated from learning (FSRS Review state, not a leech):
+  // the "you know these now" count.
+  function knownItems(FSRS, deck, state, leeches) {
+    const out = new Set(leeches || []);
+    return deck.items
+      .filter((it) => it.faces.every((face) => state[face] && state[face].card.state === FSRS.State.Review && !out.has(face)))
+      .map((it) => it.id);
+  }
+
+  const api = { scheduler, fold, planDay, todayTotals, dayStart, knownItems, LEARN_AHEAD_MS };
   if (typeof module === 'object' && module.exports) {
     module.exports = api;
   } else {
