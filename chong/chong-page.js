@@ -86,7 +86,7 @@ Promise.all([get('/data/referents.json'), get('/data/.cache/chong/picks.json'), 
     return html`<div class="cg-${kind}">${items.map(([key, word, en, s]) => html`<figure class="cg-row">${photo(key)}
       <figcaption><div class="cg-word" data-say="${word}">${word}</div>${py(word)}<div class="en">${en}</div>${psent(first(key))}${sentence(s)}</figcaption></figure>`)}</div>`;
   };
-  document.getElementById('nav').innerHTML = html`${SECTIONS.map(([id, zh]) => html`<a href="#s-${id}">${zh}</a>`)}${note ? html`<a href="#s-note">${note.zh}</a>` : ''}`;
+  document.getElementById('nav').innerHTML = html`${SECTIONS.map(([id, zh]) => html`<a href="#s-${id}">${zh}</a>`)}${note ? html`<a href="#s-note">${note.zh}</a>` : ''}<a href="/srs/words.html?deck=chong">复习 ↗</a>`;
   document.getElementById('sections').innerHTML = html`${SECTIONS.map(([id, zh, en, s, items, kind], n) => html`
     <section class="${n % 2 ? 'bg-cream' : 'bg-white'}" id="s-${id}"><div class="wrap">
       <div class="sec-label">${zh} <span class="en">· ${en}</span></div>
@@ -103,10 +103,28 @@ Promise.all([get('/data/referents.json'), get('/data/.cache/chong/picks.json'), 
 
   document.body.append(Object.assign(document.createElement('script'), { src: '/chong/body.js?v=1' }));
 
+  // Meeting a word here feeds the review deck (/srs/words.html?deck=chong, set cn-chong):
+  // a `met` event puts a resting leech back in the drill and moves a new word up the queue.
+  const met = (word, src) => window.LPEvents && LPEvents.append('met', { set: 'cn-chong', item: `w:${word}`, src });
+  const want = decodeURIComponent((location.hash.match(/^#w=(.+)/) || [])[1] || '');
+  const target = want && [...document.querySelectorAll('.cg-word')].find(n => n.dataset.say === want);
+  if (target) {                                          // from the review page: show the card, count it as met
+    const fig = target.closest('figure');
+    const det = target.closest('details');
+    if (det) { det.open = true; }
+    fig.scrollIntoView({ block: 'center' });
+    if (document.readyState !== 'complete') {          // photos above it still loading shift it down
+      addEventListener('load', () => fig.scrollIntoView({ block: 'center' }), { once: true });
+    }
+    fig.classList.add('cg-hit');
+    met(want, 'link');
+  }
+
   let playing = null;
   document.addEventListener('click', e => {             // tap a word or sentence: hear it
     const say = e.target.closest('[data-say]');
     if (!say) { return; }
+    if (say.classList.contains('cg-word')) { met(say.dataset.say, 'tap'); }
     const file = clips[say.dataset.say];
     if (!file) { return; }
     if (playing) { playing.pause(); }

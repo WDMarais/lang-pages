@@ -109,6 +109,69 @@ test('the day starts at 04:00 local', () => {
   assert.equal(S.dayStart(late), new Date(2026, 10, 23, 4, 0).getTime());
 });
 
+// The review-load options (cfg.leech / maxLoad / priority, scheduler retention): opt-in,
+// so everything above runs without them.
+const DAY = 24 * 60 * MIN;
+const met = (item, t) => ({ id: 'met' + item + t, t, kind: 'met', set: 'ru-letters', item });
+
+test('retention: a lower target gives longer intervals', () => {
+  const lo = S.scheduler(FSRS, { retention: 0.8 });
+  const card = FSRS.createEmptyCard(new Date(T0));
+  const g = (s) => s.next(s.next(card, new Date(T0), 3).card, new Date(T0 + DAY), 3).card.scheduled_days;
+  assert.ok(g(lo) > g(f), `${g(lo)} > ${g(f)}`);
+});
+
+// a face taken to Review, then failed n times on later days
+function stumbled(face, n) {
+  const ev = [rev(face, T0, 3), rev(face, T0 + DAY, 3)];
+  for (let i = 0; i < n; i++) {
+    ev.push(rev(face, T0 + (40 + 10 * i) * DAY, 1));
+  }
+  return ev;
+}
+
+test('leech: stumbles past learning take a face out; meeting the item brings it back', () => {
+  const face = 'ru:letter:a#recognise';
+  const learnOnly = S.fold(FSRS, f, [rev(face, T0, 1), rev(face, T0 + MIN, 1), rev(face, T0 + 2 * MIN, 1)], 'ru-letters');
+  assert.equal(learnOnly[face].stumbles, 0); // first-learning misses don't count
+  const ev = stumbled(face, 3);
+  const st = S.fold(FSRS, f, ev, 'ru-letters');
+  assert.equal(st[face].stumbles, 3);
+  const later = T0 + 100 * DAY;
+  const p = S.planDay(f, deck, st, {}, later, { newPerDay: 0, leech: 3 });
+  assert.deepEqual(p.leeches, [face]);
+  assert.ok(!p.due.includes(face));
+  assert.ok(S.planDay(f, deck, st, {}, later, { newPerDay: 0 }).due.includes(face)); // without cfg.leech: as before
+  const back = S.fold(FSRS, f, [...ev, met('ru:letter:a', T0 + 90 * DAY)], 'ru-letters');
+  assert.equal(back[face].stumbles, 0);
+  assert.deepEqual(S.planDay(f, deck, back, {}, later, { newPerDay: 0, leech: 3 }).leeches, []);
+});
+
+test('maxLoad: tomorrow\'s forecast cuts new items', () => {
+  const ev = deck.items.slice(0, 2).map((it, i) => rev(it.faces[0], T0 + i * MIN, 3));
+  const st = S.fold(FSRS, f, ev, 'ru-letters');
+  const free = S.planDay(f, deck, st, {}, T0 + 5 * MIN, { newPerDay: 5 });
+  const tight = S.planDay(f, deck, st, {}, T0 + 5 * MIN, { newPerDay: 5, maxLoad: 4 });
+  assert.equal(tight.forecast, 2);
+  assert.equal(free.newLeft, 3);
+  assert.equal(tight.newLeft, 1);
+  assert.equal(tight.throttled, true);
+  assert.equal(free.throttled, false);
+});
+
+test('priority: met items are introduced first, then deck order', () => {
+  const p = S.planDay(f, deck, {}, {}, T0, { newPerDay: 3, priority: ['ru:letter:d', 'ru:letter:c'] });
+  assert.deepEqual(p.newItems, ['ru:letter:d', 'ru:letter:c', 'ru:letter:a']);
+  assert.equal(p.next, 'ru:letter:d#recognise');
+});
+
+test('knownItems: every face graduated, leeches excluded', () => {
+  const one = { items: [{ id: 'x', faces: ['x#r'] }, { id: 'y', faces: ['y#r'] }] };
+  const st = S.fold(FSRS, f, [rev('x#r', T0, 4), rev('y#r', T0, 3)], 'ru-letters');
+  assert.deepEqual(S.knownItems(FSRS, one, st), ['x']); // Easy graduates at once; Good is still learning
+  assert.deepEqual(S.knownItems(FSRS, one, st, ['x#r']), []);
+});
+
 // events.js with a fake localStorage
 const store = {};
 const win = {
