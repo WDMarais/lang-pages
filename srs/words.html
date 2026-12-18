@@ -33,6 +33,27 @@
 .w-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; margin: .3rem 0 .6rem; }
 .w-chip, .w-chips .w-page { font-size: 1.3rem; padding: .15rem .6rem; border-radius: 8px; background: var(--cream); border: 1px solid var(--border); color: var(--ink); }
 .w-back { text-decoration: none; display: inline-flex; align-items: center; }
+/* #sense: pick the word's photo out of four */
+.w-picks { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .6rem; }
+.w-pick { position: relative; padding: 0; border: 3px solid var(--border); border-radius: 10px; background: var(--white); cursor: pointer; overflow: hidden; aspect-ratio: 4 / 3; }
+.w-pick img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-pick .key { position: absolute; top: .2rem; left: .4rem; font-size: .9rem; color: var(--white); text-shadow: 0 0 3px #000; }
+.w-pick.right { border-color: #2E7D32; }
+.w-pick.wrong { border-color: var(--red); opacity: .7; }
+.w-pick:disabled { cursor: default; }
+/* context sentences on a word's back: anchors, not questions */
+.w-ctx { margin-top: .8rem; padding-top: .5rem; border-top: 1px dashed var(--border); }
+.w-ctx p { display: flex; justify-content: center; align-items: center; gap: .5rem; flex-wrap: wrap; margin: .3rem 0; font-size: 1.25rem; color: var(--ink); }
+/* glyph faces */
+.w-parts { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-top: .4rem; }
+.w-part { text-align: center; text-decoration: none; color: var(--ink); border: 1px solid var(--border); border-radius: 10px; padding: .3rem .7rem; min-width: 4.5rem; }
+.w-part b { display: block; font-size: 2.6rem; font-weight: 400; line-height: 1.2; }
+.w-part small { display: block; color: var(--muted); }
+.w-part.known { border-color: #2E7D32; background: #EEF6EE; }
+.w-note { font-size: var(--fs-small); color: var(--muted); text-align: center; margin-top: .5rem; }
+.w-quiz { display: flex; justify-content: center; margin-top: .4rem; }
+.w-quiz > div { border: 1px solid var(--border); border-radius: 10px; background: var(--white); touch-action: none; }
+.w-quiz-msg { text-align: center; color: var(--muted); margin-top: .3rem; }
 </style>
 </head>
 <body>
@@ -55,8 +76,9 @@
 </main>
 
 <script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
+<script src="../shared/vendor/hanzi-writer.min.js"></script>
 <script src="../shared/events.js"></script>
 <script src="../shared/srs-core.js?v=2"></script>
-<script src="words.js?v=2"></script>
+<script src="words.js?v=3"></script>
 </body>
 </html>
