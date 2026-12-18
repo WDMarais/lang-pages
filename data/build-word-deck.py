@@ -4,7 +4,8 @@
     python3 data/build-word-deck.py            # every deck in data/decks/
     python3 data/build-word-deck.py chong      # one deck
 
-A deck source lists items in teaching order: {"w": surface} for a words.json word, or
+A deck source lists items in teaching order: {"w": surface} for a words.json word (with
+"ref": slug to show that referent's photos instead of the word's own, when it has none), or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
 photos. Each item gets its faces (one clear question each; board: split-card-faces):
 
@@ -108,7 +109,11 @@ def build(name, nodes, words, refs, sents):
             if not node or not word:
                 errors.append(f"word {it['w']} not in the graph")
                 continue
-            pics = photos(refs, word.get("denotes", ""))
+            # `ref` borrows another referent's photos for a word whose own has none
+            # (蟋蟀 → ctx-cricket, the page's photo)
+            if "ref" in it and it["ref"] not in refs:
+                errors.append(f"word {it['w']}: referent {it['ref']} not in referents.json")
+            pics = photos(refs, it.get("ref") or word.get("denotes", ""))
             items.append({
                 "id": f"w:{it['w']}", "kind": "word",
                 "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#sense", f"w:{it['w']}#see"] if pics else []),

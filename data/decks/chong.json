@@ -33,7 +33,7 @@
     {"s": "chong-flying-cn", "ref": "firefly"},
     {"s": "chong-cricket-cn", "ref": "ctx-cricket"},
     {"w": "蝴蝶"}, {"w": "蛾"}, {"w": "飞蛾"}, {"w": "蜻蜓"}, {"w": "苍蝇"}, {"w": "螳螂"}, {"w": "飞虫"},
-    {"w": "茧"}, {"w": "丝"},
+    {"w": "茧"}, {"w": "丝"}, {"w": "蚕", "ref": "ctx-silkworm"},
     {"s": "chong-life-cn", "ref": "cocoon"},
     {"s": "chong-silkworm-cn", "ref": "ctx-silkworm"},
     {"w": "虫卵"}, {"w": "幼虫"}, {"w": "蜕变"}, {"w": "蜕壳"}, {"w": "蛆虫"}, {"w": "成虫"},
@@ -43,6 +43,6 @@
     {"w": "甲虫"},
     {"s": "chong-insect-food-cn", "ref": "ctx-insect-food"},
     {"w": "天牛"}, {"w": "害虫"}, {"w": "寄生虫"}, {"w": "爬虫"}, {"w": "爬"}, {"w": "跳"},
-    {"w": "蟋蟀"}, {"w": "蝈蝈"}
+    {"w": "蟋蟀", "ref": "ctx-cricket"}, {"w": "蝈蝈", "ref": "ctx-katydid"}
   ]
 }

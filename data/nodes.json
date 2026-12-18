@@ -22737,6 +22737,25 @@
       "label": "gnat"
     },
     {
+      "id": "g:蚕",
+      "kind": "glyph",
+      "glyph": "蚕",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "can2",
+      "jpAudioKey": "kaiko",
+      "strokes": 10
+    },
+    {
+      "id": "r:silkworm",
+      "kind": "referent",
+      "label": "silkworm"
+    },
+    {
       "id": "g:蚜",
       "kind": "glyph",
       "glyph": "蚜",
@@ -31029,9 +31048,6 @@
           }
         ]
       },
-      "variants": [
-        "黄"
-      ],
       "strokes": 12,
       "kangxi": 201
     },
@@ -31143,6 +31159,20 @@
           "source": "https://www.flickr.com/photos/calliope/54554555/"
         }
       ]
+    },
+    {
+      "id": "g:黄",
+      "kind": "glyph",
+      "glyph": "黄",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huang2",
+      "jpAudioKey": "ki",
+      "strokes": 11
     },
     {
       "id": "g:黍",
@@ -48238,6 +48268,16 @@
       "reading": "guōguo",
       "gloss": "katydid",
       "cnAudioKey": "guo1guo5"
+    },
+    {
+      "id": "w:蚕@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蚕",
+      "reading": "cán",
+      "gloss": "silkworm",
+      "cnAudioKey": "can2"
     },
     {
       "id": "c:samr-in-beijing",
@@ -66179,7 +66219,8 @@
       "audioKey": "cn-4da5a14d7f",
       "seg": [
         {
-          "t": "蚕"
+          "t": "蚕",
+          "id": "w:蚕@cn"
         },
         {
           "t": "吐丝",
@@ -66569,7 +66610,8 @@
       "audioKey": "cn-4ad7d1c3f7",
       "seg": [
         {
-          "t": "蚕"
+          "t": "蚕",
+          "id": "w:蚕@cn"
         },
         {
           "t": "吃",
@@ -66935,7 +66977,7 @@
         {
           "t": "黄雀在后",
           "cards": [
-            "g:黃",
+            "g:黄",
             null,
             "g:在",
             "g:后"
@@ -67274,7 +67316,7 @@
         {
           "t": "黄蜂",
           "cards": [
-            "g:黃",
+            "g:黄",
             "g:蜂"
           ]
         },
@@ -67295,7 +67337,7 @@
         {
           "t": "黄色",
           "cards": [
-            "g:黃",
+            "g:黄",
             "g:色"
           ]
         },
@@ -67385,7 +67427,7 @@
         {
           "t": "黄色",
           "cards": [
-            "g:黃",
+            "g:黄",
             "g:色"
           ]
         },
@@ -68885,7 +68927,8 @@
           "id": "g:是"
         },
         {
-          "t": "蚕"
+          "t": "蚕",
+          "id": "w:蚕@cn"
         },
         {
           "t": "做",
@@ -69204,7 +69247,7 @@
         {
           "t": "黄色",
           "cards": [
-            "g:黃",
+            "g:黄",
             "g:色"
           ]
         },
@@ -69274,7 +69317,7 @@
         {
           "t": "黄蜂",
           "cards": [
-            "g:黃",
+            "g:黄",
             "g:蜂"
           ]
         },
@@ -69914,7 +69957,8 @@
           "t": "很多"
         },
         {
-          "t": "蚕"
+          "t": "蚕",
+          "id": "w:蚕@cn"
         },
         {
           "t": "在"

@@ -23,6 +23,7 @@
         "w:蜈蚣",
         "w:蟑螂",
         "w:苍蝇",
+        "w:蚕",
         "w:蜻蜓",
         "w:蚜虫",
         "w:甲虫",
@@ -929,6 +930,36 @@
         }
       ],
       "audio": "cn/da4"
+    },
+    {
+      "id": "g:黄",
+      "kind": "glyph",
+      "faces": [
+        "g:黄#parts",
+        "g:黄#write"
+      ],
+      "text": "黄",
+      "reading": "huáng",
+      "gloss": "yellow",
+      "note": "黄色、大黄蜂、黄河 · 廿 + 由 + 八",
+      "parts": [
+        {
+          "g": "廿",
+          "reading": "niàn",
+          "gloss": "twenty"
+        },
+        {
+          "g": "由",
+          "reading": "yóu",
+          "gloss": "from; by; cause; reason"
+        },
+        {
+          "g": "八",
+          "reading": "bā",
+          "gloss": "eight"
+        }
+      ],
+      "audio": "cn/huang2"
     },
     {
       "id": "w:蚂蚁",
@@ -4056,6 +4087,83 @@
       "audio": "cn/si1"
     },
     {
+      "id": "w:蚕",
+      "kind": "word",
+      "faces": [
+        "w:蚕#read",
+        "w:蚕#sense",
+        "w:蚕#see"
+      ],
+      "text": "蚕",
+      "reading": "cán",
+      "gloss": "silkworm",
+      "audio": "cn/can2",
+      "photos": [
+        {
+          "file": "ctx-silkworm-01.webp",
+          "credit": "P. Hughes",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Silkworms_eating_mulberry_leaves.jpg"
+        },
+        {
+          "file": "ctx-silkworm-02.webp",
+          "credit": "Giuseppe Castiglione / Ding Guanpeng",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Imperial_Rites_of_Sericulture_(Scroll_4-_%E2%80%9COffering_Cocoons%E2%80%9D)-part1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "g:天",
+      "kind": "glyph",
+      "faces": [
+        "g:天#parts",
+        "g:天#write"
+      ],
+      "text": "天",
+      "reading": "tiān",
+      "gloss": "sky; heaven; day",
+      "note": "一 + 大 · 指事「人上之天」",
+      "parts": [
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "大",
+          "reading": "dà",
+          "gloss": "big; huge; large"
+        }
+      ],
+      "audio": "cn/tian1"
+    },
+    {
+      "id": "g:蚕",
+      "kind": "glyph",
+      "faces": [
+        "g:蚕#parts",
+        "g:蚕#write"
+      ],
+      "text": "蚕",
+      "reading": "cán",
+      "gloss": "silkworm",
+      "note": "蚕丝、蚕茧 · 天 + 虫",
+      "parts": [
+        {
+          "g": "天",
+          "reading": "tiān",
+          "gloss": "sky; heaven; day"
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/can2"
+    },
+    {
       "id": "s:chong-life-cn",
       "kind": "sentence",
       "faces": [
@@ -4092,7 +4200,8 @@
       ],
       "words": [
         "w:茧",
-        "w:丝"
+        "w:丝",
+        "w:蚕"
       ]
     },
     {
@@ -4118,7 +4227,9 @@
           "source": "https://commons.wikimedia.org/wiki/File:Imperial_Rites_of_Sericulture_(Scroll_4-_%E2%80%9COffering_Cocoons%E2%80%9D)-part1.jpg"
         }
       ],
-      "words": []
+      "words": [
+        "w:蚕"
+      ]
     },
     {
       "id": "w:虫卵",
@@ -5595,31 +5706,6 @@
       ]
     },
     {
-      "id": "g:天",
-      "kind": "glyph",
-      "faces": [
-        "g:天#parts",
-        "g:天#write"
-      ],
-      "text": "天",
-      "reading": "tiān",
-      "gloss": "sky; heaven; day",
-      "note": "一 + 大 · 指事「人上之天」",
-      "parts": [
-        {
-          "g": "一",
-          "reading": "yī",
-          "gloss": "one"
-        },
-        {
-          "g": "大",
-          "reading": "dà",
-          "gloss": "big; huge; large"
-        }
-      ],
-      "audio": "cn/tian1"
-    },
-    {
       "id": "w:害虫",
       "kind": "word",
       "faces": [
@@ -5946,13 +6032,34 @@
       "id": "w:蟋蟀",
       "kind": "word",
       "faces": [
-        "w:蟋蟀#read"
+        "w:蟋蟀#read",
+        "w:蟋蟀#sense",
+        "w:蟋蟀#see"
       ],
       "text": "蟋蟀",
       "reading": "xīshuài",
       "gloss": "cricket",
       "audio": "cn/xi1shuai4",
-      "photos": []
+      "photos": [
+        {
+          "file": "ctx-cricket-01.webp",
+          "credit": "André Castaigne",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Grillenkampf_in_China_1903.jpg"
+        },
+        {
+          "file": "ctx-cricket-02.webp",
+          "credit": "mayanming",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E8%A1%97%E8%BE%B9%E9%9B%95%E5%A1%91_%E6%96%97%E8%9F%8B%E8%9F%80_-_panoramio.jpg"
+        },
+        {
+          "file": "ctx-cricket-03.webp",
+          "credit": "Pauloleong2002",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cricket_fighting_-_container_of_crickets.jpg"
+        }
+      ]
     },
     {
       "id": "g:蟋",
@@ -6008,13 +6115,22 @@
       "id": "w:蝈蝈",
       "kind": "word",
       "faces": [
-        "w:蝈蝈#read"
+        "w:蝈蝈#read",
+        "w:蝈蝈#sense",
+        "w:蝈蝈#see"
       ],
       "text": "蝈蝈",
       "reading": "guōguo",
       "gloss": "katydid",
       "audio": "cn/guo1guo5",
-      "photos": []
+      "photos": [
+        {
+          "file": "ctx-katydid-01.webp",
+          "credit": "IvanWalsh.com from Shanghai, China",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chinese_crickets.jpg"
+        }
+      ]
     },
     {
       "id": "g:蝈",

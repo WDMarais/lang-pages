@@ -4564,6 +4564,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:蚕",
+      "to": "r:silkworm",
+      "kind": "denotes"
+    },
+    {
       "from": "g:蚜",
       "to": "r:aphid",
       "kind": "denotes"
@@ -5957,6 +5962,11 @@
     },
     {
       "from": "g:黃",
+      "to": "r:yellow",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:黄",
       "to": "r:yellow",
       "kind": "denotes"
     },
@@ -12478,6 +12488,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:天",
+      "to": "g:蚕",
+      "kind": "composes"
+    },
+    {
+      "from": "g:虫",
+      "to": "g:蚕",
+      "kind": "composes"
+    },
+    {
       "from": "g:虫",
       "to": "g:蚜",
       "kind": "composes"
@@ -14502,6 +14522,21 @@
     {
       "from": "g:八",
       "to": "g:黃",
+      "kind": "composes"
+    },
+    {
+      "from": "g:廿",
+      "to": "g:黄",
+      "kind": "composes"
+    },
+    {
+      "from": "g:由",
+      "to": "g:黄",
+      "kind": "composes"
+    },
+    {
+      "from": "g:八",
+      "to": "g:黄",
       "kind": "composes"
     },
     {
@@ -27145,7 +27180,7 @@
       "kind": "composes"
     },
     {
-      "from": "g:黃",
+      "from": "g:黄",
       "to": "w:大黄蜂@cn",
       "kind": "composes"
     },
@@ -28157,6 +28192,16 @@
     {
       "from": "w:蝈蝈@cn",
       "to": "r:katydid",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:蚕",
+      "to": "w:蚕@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:蚕@cn",
+      "to": "r:silkworm",
       "kind": "denotes"
     },
     {
@@ -38868,6 +38913,11 @@
     },
     {
       "from": "s:chong-life-cn",
+      "to": "w:蚕@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:chong-life-cn",
       "to": "g:吐",
       "kind": "uses"
     },
@@ -39103,6 +39153,11 @@
     },
     {
       "from": "s:chong-silkworm-cn",
+      "to": "w:蚕@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:chong-silkworm-cn",
       "to": "g:吃",
       "kind": "uses"
     },
@@ -39328,7 +39383,7 @@
     },
     {
       "from": "s:chong-mantis-cicada-cn",
-      "to": "g:黃",
+      "to": "g:黄",
       "kind": "uses"
     },
     {
@@ -39538,7 +39593,7 @@
     },
     {
       "from": "s:bee-01-cn",
-      "to": "g:黃",
+      "to": "g:黄",
       "kind": "uses"
     },
     {
@@ -39613,7 +39668,7 @@
     },
     {
       "from": "s:worker-bee-01-cn",
-      "to": "g:黃",
+      "to": "g:黄",
       "kind": "uses"
     },
     {
@@ -40603,6 +40658,11 @@
     },
     {
       "from": "s:cocoon-01-cn",
+      "to": "w:蚕@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:cocoon-01-cn",
       "to": "g:做",
       "kind": "uses"
     },
@@ -40813,7 +40873,7 @@
     },
     {
       "from": "s:mandible-02-cn",
-      "to": "g:黃",
+      "to": "g:黄",
       "kind": "uses"
     },
     {
@@ -40858,7 +40918,7 @@
     },
     {
       "from": "s:sting-01-cn",
-      "to": "g:黃",
+      "to": "g:黄",
       "kind": "uses"
     },
     {
@@ -41319,6 +41379,11 @@
     {
       "from": "s:ctx-ant-farm-01-cn",
       "to": "g:里",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ctx-silkworm-01-cn",
+      "to": "w:蚕@cn",
       "kind": "uses"
     },
     {
