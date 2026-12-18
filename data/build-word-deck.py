@@ -6,11 +6,21 @@
 
 A deck source lists items in teaching order: {"w": surface} for a words.json word, or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
-photos. Each item gets its faces (one clear question each):
+photos. Each item gets its faces (one clear question each; board: split-card-faces):
 
-  word      #read  the hanzi → say it, know what it is (back: sound, pinyin, a photo)
-            #see   a photo → the word (back: hanzi, sound, pinyin); only with photos
-  sentence  #hear  the clip and a photo → understand it (back: the text)
+  word      #read   the word → say it (back: sound, pinyin, a photo, its context sentences)
+            #sense  the word → pick its photo out of four (checked); only with photos
+            #see    a photo → the word (back: hanzi, sound, pinyin); only with photos
+  glyph     #parts  the glyph → what it's made of (back: its `composes`, with readings)
+            #write  write it, stroke by stroke (a HanziWriter quiz, checked)
+  sentence  #hear   the clip and a photo → understand it (back: the text)
+
+Sentences are context first: words.js shows them on the backs of the cards for their words,
+and drills a sentence's #hear only once every deck word in it (`words`) is known.
+
+With "glyphs": true, every glyph of the deck's words that has a symbol file becomes a glyph
+item, right after the first word that uses it, parts before wholes (虫 before 蜂). A glyph
+that is its own single part gets no #parts; one with no stroke data gets no #write.
 
 Reading, gloss and the word's clip key come from data/nodes.json (build-graph runs
 first); photos from data/referents.json (lead first; the page picks one per showing);
@@ -21,6 +31,7 @@ Optional deck fields: `page` (the topic page; leeches link back to their card th
 `goals` ({zh, href, from: a page's sections.json, section}: the words of that section,
 e.g. the riddle answers, shown as "k of n you can now answer" after a round).
 """
+import json
 import sys
 
 from paths import DATA, ROOT, read_json, write_json
@@ -37,10 +48,59 @@ def photos(refs, slug):
             if not im["file"].endswith(".svg")]
 
 
+def symbol(g):
+    p = DATA / "symbols" / f"{g}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def glyph_items(text, deck_glyphs, done, nodes, lang, skipped):
+    """Glyph items for `text`'s glyphs not yet in the deck, each after its deck parts."""
+    out = []
+
+    def add(g):
+        if g in done or g not in deck_glyphs:
+            return
+        done.add(g)
+        sym = symbol(g)
+        if not sym:
+            skipped.add(g)
+            return
+        parts = [p for p in sym.get("composes") or [] if p != g]
+        for p in parts:
+            add(p)
+        cn = (sym.get("readings") or {}).get(lang) or {}
+        faces = []
+        if parts:
+            faces.append(f"g:{g}#parts")
+        if (sym.get("form") or {}).get("animated") and (ROOT / "shared" / "hanzi-data" / f"{g}.json").exists():
+            faces.append(f"g:{g}#write")
+        if not faces:
+            skipped.add(g)
+            return
+        node = nodes.get(f"g:{g}", {})
+        part_rows = []
+        for p in parts:
+            ps = symbol(p)
+            pr = ((ps or {}).get("readings") or {}).get(lang) or {}
+            part_rows.append({"g": p, "reading": pr.get("reading", ""), "gloss": pr.get("gloss", "")})
+        out.append({
+            "id": f"g:{g}", "kind": "glyph", "faces": faces, "text": g,
+            "reading": cn.get("reading", ""), "gloss": cn.get("gloss", ""),
+            "note": cn.get("extra", ""), "parts": part_rows,
+            "audio": f"{lang}/{node['cnAudioKey']}" if node.get("cnAudioKey") else None,
+        })
+
+    for g in text:
+        add(g)
+    return out
+
+
 def build(name, nodes, words, refs, sents):
     src = read_json(SRC / f"{name}.json")
     lang = src["lang"]
     items, errors = [], []
+    deck_glyphs = {g for it in src["items"] if "w" in it for g in it["w"]} if src.get("glyphs") else set()
+    done, skipped = set(), set()
     for it in src["items"]:
         if "w" in it:
             node = nodes.get(f"w:{it['w']}@{lang}")
@@ -51,11 +111,12 @@ def build(name, nodes, words, refs, sents):
             pics = photos(refs, word.get("denotes", ""))
             items.append({
                 "id": f"w:{it['w']}", "kind": "word",
-                "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#see"] if pics else []),
+                "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#sense", f"w:{it['w']}#see"] if pics else []),
                 "text": it["w"], "reading": node.get("reading", ""), "gloss": node.get("gloss", ""),
                 "audio": f"{lang}/{node['cnAudioKey']}" if node.get("cnAudioKey") else None,
                 "photos": pics,
             })
+            items += glyph_items(it["w"], deck_glyphs, done, nodes, lang, skipped)
         else:
             rec = sents.get(it["s"])
             if not rec:
@@ -71,6 +132,19 @@ def build(name, nodes, words, refs, sents):
                 "audio": f"sent/{sentence_key(rec['lang'], rec['text'])}",
                 "photos": photos(refs, it["ref"]),
             })
+    # Each sentence's deck words, longest first so 大黄蜂 claims its span before 蜂 does.
+    by_len = sorted((i["text"] for i in items if i["kind"] == "word"), key=len, reverse=True)
+    for s in (i for i in items if i["kind"] == "sentence"):
+        rest, found = s["text"], []
+        for w in by_len:
+            if w in rest:
+                found.append(f"w:{w}")
+                rest = rest.replace(w, "\0")
+        s["words"] = found
+        if not found:
+            print(f"  {name}: sentence {s['id']} holds no deck word, so it is never drilled")
+    if skipped:
+        print(f"  {name}: no glyph card (no symbol or stroke data): {' '.join(sorted(skipped))}")
     have = {i["id"] for i in items}
     goals = []
     for g in src.get("goals", []):
@@ -93,7 +167,8 @@ def build(name, nodes, words, refs, sents):
         "goals": goals, "items": items,
     })
     n_w = sum(i["kind"] == "word" for i in items)
-    print(f"  {name}: {n_w} words, {len(items) - n_w} sentences, "
+    n_g = sum(i["kind"] == "glyph" for i in items)
+    print(f"  {name}: {n_w} words, {n_g} glyphs, {len(items) - n_w - n_g} sentences, "
           f"{sum(len(i['faces']) for i in items)} faces → srs/decks/{name}.json")
 
 

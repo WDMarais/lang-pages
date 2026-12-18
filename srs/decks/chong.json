@@ -36,6 +36,7 @@
       "kind": "word",
       "faces": [
         "w:蜜蜂#read",
+        "w:蜜蜂#sense",
         "w:蜜蜂#see"
       ],
       "text": "蜜蜂",
@@ -92,6 +93,86 @@
           "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_in_Beijing%27s_Haidian_Park.jpg"
         }
       ]
+    },
+    {
+      "id": "g:虫",
+      "kind": "glyph",
+      "faces": [
+        "g:虫#parts",
+        "g:虫#write"
+      ],
+      "text": "虫",
+      "reading": "chóng",
+      "gloss": "insect",
+      "note": "康熙部首 142",
+      "parts": [
+        {
+          "g": "中",
+          "reading": "zhōng",
+          "gloss": "middle; inside"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        }
+      ],
+      "audio": "cn/chong2"
+    },
+    {
+      "id": "g:蜜",
+      "kind": "glyph",
+      "faces": [
+        "g:蜜#parts",
+        "g:蜜#write"
+      ],
+      "text": "蜜",
+      "reading": "mì",
+      "gloss": "honey; nectar",
+      "note": "蜂蜜、花蜜、甜蜜 · 宓 mì（表声）+ 虫",
+      "parts": [
+        {
+          "g": "宓",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/mi4"
+    },
+    {
+      "id": "g:蜂",
+      "kind": "glyph",
+      "faces": [
+        "g:蜂#parts",
+        "g:蜂#write"
+      ],
+      "text": "蜂",
+      "reading": "fēng",
+      "gloss": "bee; wasp",
+      "note": "蜜蜂、蜂巢、大黄蜂 · 虫 + 夆 féng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "夆",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/feng1"
     },
     {
       "id": "s:chong-bee-flower-cn",
@@ -151,6 +232,9 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:061_Wild_Bumblebee_in_flight_pollinating_with_Crocus_Parc_naturel_r%C3%A9gional_Jura_vaudois_Photo_by_Giles_Laurent.jpg"
         }
+      ],
+      "words": [
+        "w:蜜蜂"
       ]
     },
     {
@@ -158,6 +242,7 @@
       "kind": "word",
       "faces": [
         "w:花蜜#read",
+        "w:花蜜#sense",
         "w:花蜜#see"
       ],
       "text": "花蜜",
@@ -216,10 +301,36 @@
       ]
     },
     {
+      "id": "g:花",
+      "kind": "glyph",
+      "faces": [
+        "g:花#parts",
+        "g:花#write"
+      ],
+      "text": "花",
+      "reading": "huā",
+      "gloss": "flower",
+      "note": "花儿、开花、花园 · 艹 + 化（化表声）",
+      "parts": [
+        {
+          "g": "艹",
+          "reading": "",
+          "gloss": "grass (radical form)"
+        },
+        {
+          "g": "化",
+          "reading": "huà",
+          "gloss": "change; to transform; -ize, -ify (suffix)"
+        }
+      ],
+      "audio": "cn/hua1"
+    },
+    {
       "id": "w:蜂蜜",
       "kind": "word",
       "faces": [
         "w:蜂蜜#read",
+        "w:蜂蜜#sense",
         "w:蜂蜜#see"
       ],
       "text": "蜂蜜",
@@ -317,6 +428,11 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_in_Beijing%27s_Haidian_Park.jpg"
         }
+      ],
+      "words": [
+        "w:蜜蜂",
+        "w:花蜜",
+        "w:蜂蜜"
       ]
     },
     {
@@ -324,6 +440,7 @@
       "kind": "word",
       "faces": [
         "w:蜂#read",
+        "w:蜂#sense",
         "w:蜂#see"
       ],
       "text": "蜂",
@@ -409,6 +526,10 @@
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Essaimage-08.JPG"
         }
+      ],
+      "words": [
+        "w:蜂蜜",
+        "w:蜂"
       ]
     },
     {
@@ -451,6 +572,10 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Log_Beehive_Bienenbaumgut.jpg"
         }
+      ],
+      "words": [
+        "w:蜜蜂",
+        "w:蜂"
       ]
     },
     {
@@ -458,6 +583,7 @@
       "kind": "word",
       "faces": [
         "w:工蜂#read",
+        "w:工蜂#sense",
         "w:工蜂#see"
       ],
       "text": "工蜂",
@@ -516,10 +642,36 @@
       ]
     },
     {
+      "id": "g:工",
+      "kind": "glyph",
+      "faces": [
+        "g:工#parts",
+        "g:工#write"
+      ],
+      "text": "工",
+      "reading": "gōng",
+      "gloss": "work; labour",
+      "note": "横 + 竖 + 横 · 工具/工作 · 康熙部首 48",
+      "parts": [
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "丄",
+          "reading": "",
+          "gloss": "stem on a baseline (component)"
+        }
+      ],
+      "audio": "cn/gong1"
+    },
+    {
       "id": "w:蜂群",
       "kind": "word",
       "faces": [
         "w:蜂群#read",
+        "w:蜂群#sense",
         "w:蜂群#see"
       ],
       "text": "蜂群",
@@ -578,10 +730,36 @@
       ]
     },
     {
+      "id": "g:群",
+      "kind": "glyph",
+      "faces": [
+        "g:群#parts",
+        "g:群#write"
+      ],
+      "text": "群",
+      "reading": "qún",
+      "gloss": "group; swarm; flock",
+      "note": "一群羊、蜂群、人群 · 君 jūn（表声）+ 羊",
+      "parts": [
+        {
+          "g": "君",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "羊",
+          "reading": "yáng",
+          "gloss": "sheep"
+        }
+      ],
+      "audio": "cn/qun2"
+    },
+    {
       "id": "w:蜂巢",
       "kind": "word",
       "faces": [
         "w:蜂巢#read",
+        "w:蜂巢#sense",
         "w:蜂巢#see"
       ],
       "text": "蜂巢",
@@ -640,10 +818,36 @@
       ]
     },
     {
+      "id": "g:巢",
+      "kind": "glyph",
+      "faces": [
+        "g:巢#parts",
+        "g:巢#write"
+      ],
+      "text": "巢",
+      "reading": "cháo",
+      "gloss": "nest",
+      "note": "鸟巢、蜂巢 · 巛 + 果（象鸟在木上之巢）",
+      "parts": [
+        {
+          "g": "巛",
+          "reading": "chuān",
+          "gloss": "river (wavy form of 川)"
+        },
+        {
+          "g": "果",
+          "reading": "guǒ",
+          "gloss": "fruit; result; consequence"
+        }
+      ],
+      "audio": "cn/chao2"
+    },
+    {
       "id": "w:大黄蜂",
       "kind": "word",
       "faces": [
         "w:大黄蜂#read",
+        "w:大黄蜂#sense",
         "w:大黄蜂#see"
       ],
       "text": "大黄蜂",
@@ -702,10 +906,36 @@
       ]
     },
     {
+      "id": "g:大",
+      "kind": "glyph",
+      "faces": [
+        "g:大#parts",
+        "g:大#write"
+      ],
+      "text": "大",
+      "reading": "dà",
+      "gloss": "big; huge; large",
+      "note": "一 + 人 形 · 也是汉字「大」",
+      "parts": [
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "人",
+          "reading": "rén",
+          "gloss": "person"
+        }
+      ],
+      "audio": "cn/da4"
+    },
+    {
       "id": "w:蚂蚁",
       "kind": "word",
       "faces": [
         "w:蚂蚁#read",
+        "w:蚂蚁#sense",
         "w:蚂蚁#see"
       ],
       "text": "蚂蚁",
@@ -758,6 +988,56 @@
       ]
     },
     {
+      "id": "g:蚂",
+      "kind": "glyph",
+      "faces": [
+        "g:蚂#parts",
+        "g:蚂#write"
+      ],
+      "text": "蚂",
+      "reading": "mǎ",
+      "gloss": "(in 蚂蚁) ant",
+      "note": "蚂蚁 mǎyǐ、蚂蚱 màzha · 虫 + 马 mǎ（表声）· 繁体作螞",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "马",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ma3"
+    },
+    {
+      "id": "g:蚁",
+      "kind": "glyph",
+      "faces": [
+        "g:蚁#parts",
+        "g:蚁#write"
+      ],
+      "text": "蚁",
+      "reading": "yǐ",
+      "gloss": "ant",
+      "note": "蚂蚁、蚁后、工蚁、白蚁 · 虫 + 义 yì（表声）· 繁体作蟻",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "义",
+          "reading": "yì",
+          "gloss": "meaning; righteousness; justice"
+        }
+      ],
+      "audio": "cn/yi3"
+    },
+    {
       "id": "s:chong-anthill-cn",
       "kind": "sentence",
       "faces": [
@@ -797,6 +1077,9 @@
           "license": "CC BY-SA 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Ant_mounds_along_Pearl_Beach_Fire_Trail,_Brisbane_Water_National_Park.jpg"
         }
+      ],
+      "words": [
+        "w:蚂蚁"
       ]
     },
     {
@@ -833,6 +1116,9 @@
           "license": "CC BY 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Ant_Farm_Tunneling.jpeg"
         }
+      ],
+      "words": [
+        "w:蚂蚁"
       ]
     },
     {
@@ -840,6 +1126,7 @@
       "kind": "word",
       "faces": [
         "w:蚁后#read",
+        "w:蚁后#sense",
         "w:蚁后#see"
       ],
       "text": "蚁后",
@@ -898,10 +1185,46 @@
       ]
     },
     {
+      "id": "g:后",
+      "kind": "glyph",
+      "faces": [
+        "g:后#parts",
+        "g:后#write"
+      ],
+      "text": "后",
+      "reading": "hòu",
+      "gloss": "behind; after; back; (also) queen",
+      "note": "方位/时间词 · 以后、之后、后来、后面",
+      "parts": [
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        }
+      ],
+      "audio": "cn/hou4"
+    },
+    {
       "id": "w:工蚁",
       "kind": "word",
       "faces": [
         "w:工蚁#read",
+        "w:工蚁#sense",
         "w:工蚁#see"
       ],
       "text": "工蚁",
@@ -964,6 +1287,7 @@
       "kind": "word",
       "faces": [
         "w:蜜露#read",
+        "w:蜜露#sense",
         "w:蜜露#see"
       ],
       "text": "蜜露",
@@ -1022,10 +1346,36 @@
       ]
     },
     {
+      "id": "g:露",
+      "kind": "glyph",
+      "faces": [
+        "g:露#parts",
+        "g:露#write"
+      ],
+      "text": "露",
+      "reading": "lù",
+      "gloss": "dew",
+      "note": "露水、蜜露、露天 · 雨 + 路 lù（表声）· 也读 lòu（露面）",
+      "parts": [
+        {
+          "g": "雨",
+          "reading": "yǔ",
+          "gloss": "rain"
+        },
+        {
+          "g": "路",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/lu4"
+    },
+    {
       "id": "w:昆虫",
       "kind": "word",
       "faces": [
         "w:昆虫#read",
+        "w:昆虫#sense",
         "w:昆虫#see"
       ],
       "text": "昆虫",
@@ -1106,6 +1456,31 @@
           "source": "https://commons.wikimedia.org/wiki/File:Agama_%28lizard%29_12.jpg"
         }
       ]
+    },
+    {
+      "id": "g:昆",
+      "kind": "glyph",
+      "faces": [
+        "g:昆#parts",
+        "g:昆#write"
+      ],
+      "text": "昆",
+      "reading": "kūn",
+      "gloss": "(in 昆虫) insect; elder brother",
+      "note": "昆虫 kūnchóng · 日 + 比",
+      "parts": [
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "比",
+          "reading": "bǐ",
+          "gloss": "compare"
+        }
+      ],
+      "audio": "cn/kun1"
     },
     {
       "id": "s:chong-kinds-cn",
@@ -1189,6 +1564,9 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Agama_%28lizard%29_12.jpg"
         }
+      ],
+      "words": [
+        "w:昆虫"
       ]
     },
     {
@@ -1196,6 +1574,7 @@
       "kind": "word",
       "faces": [
         "w:蜘蛛#read",
+        "w:蜘蛛#sense",
         "w:蜘蛛#see"
       ],
       "text": "蜘蛛",
@@ -1252,6 +1631,56 @@
           "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG"
         }
       ]
+    },
+    {
+      "id": "g:蜘",
+      "kind": "glyph",
+      "faces": [
+        "g:蜘#parts",
+        "g:蜘#write"
+      ],
+      "text": "蜘",
+      "reading": "zhī",
+      "gloss": "(in 蜘蛛) spider",
+      "note": "蜘蛛 zhīzhū、蜘蛛网 · 虫 + 知 zhī（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "知",
+          "reading": "zhī",
+          "gloss": "to know"
+        }
+      ],
+      "audio": "cn/zhi1"
+    },
+    {
+      "id": "g:蛛",
+      "kind": "glyph",
+      "faces": [
+        "g:蛛#parts",
+        "g:蛛#write"
+      ],
+      "text": "蛛",
+      "reading": "zhū",
+      "gloss": "(in 蜘蛛) spider",
+      "note": "蜘蛛、蛛网、蛛丝 · 虫 + 朱 zhū（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "朱",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/zhu1"
     },
     {
       "id": "s:chong-crawl-cn",
@@ -1311,6 +1740,10 @@
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG"
         }
+      ],
+      "words": [
+        "w:昆虫",
+        "w:蜘蛛"
       ]
     },
     {
@@ -1318,6 +1751,7 @@
       "kind": "word",
       "faces": [
         "w:蛛网#read",
+        "w:蛛网#sense",
         "w:蛛网#see"
       ],
       "text": "蛛网",
@@ -1376,10 +1810,41 @@
       ]
     },
     {
+      "id": "g:网",
+      "kind": "glyph",
+      "faces": [
+        "g:网#parts",
+        "g:网#write"
+      ],
+      "text": "网",
+      "reading": "wǎng",
+      "gloss": "net",
+      "note": "康熙部首 122",
+      "parts": [
+        {
+          "g": "冂",
+          "reading": "jiōng",
+          "gloss": "down-box (enclosure radical)"
+        },
+        {
+          "g": "乂",
+          "reading": "yì",
+          "gloss": "mow; govern (cross-shaped component)"
+        },
+        {
+          "g": "乂",
+          "reading": "yì",
+          "gloss": "mow; govern (cross-shaped component)"
+        }
+      ],
+      "audio": "cn/wang3"
+    },
+    {
       "id": "w:蟑螂",
       "kind": "word",
       "faces": [
         "w:蟑螂#read",
+        "w:蟑螂#sense",
         "w:蟑螂#see"
       ],
       "text": "蟑螂",
@@ -1420,10 +1885,61 @@
       ]
     },
     {
+      "id": "g:蟑",
+      "kind": "glyph",
+      "faces": [
+        "g:蟑#parts",
+        "g:蟑#write"
+      ],
+      "text": "蟑",
+      "reading": "zhāng",
+      "gloss": "(in 蟑螂) cockroach",
+      "note": "蟑螂 zhāngláng · 虫 + 章 zhāng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "章",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/zhang1"
+    },
+    {
+      "id": "g:螂",
+      "kind": "glyph",
+      "faces": [
+        "g:螂#parts",
+        "g:螂#write"
+      ],
+      "text": "螂",
+      "reading": "láng",
+      "gloss": "(in 蟑螂, 螳螂) roach; mantis",
+      "note": "蟑螂、螳螂 · 虫 + 郎 láng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "郎",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/lang2"
+    },
+    {
       "id": "w:蜈蚣",
       "kind": "word",
       "faces": [
         "w:蜈蚣#read",
+        "w:蜈蚣#sense",
         "w:蜈蚣#see"
       ],
       "text": "蜈蚣",
@@ -1482,10 +1998,61 @@
       ]
     },
     {
+      "id": "g:蜈",
+      "kind": "glyph",
+      "faces": [
+        "g:蜈#parts",
+        "g:蜈#write"
+      ],
+      "text": "蜈",
+      "reading": "wú",
+      "gloss": "(in 蜈蚣) centipede",
+      "note": "蜈蚣 wúgōng · 虫 + 吴 wú（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "吴",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/wu2"
+    },
+    {
+      "id": "g:蚣",
+      "kind": "glyph",
+      "faces": [
+        "g:蚣#parts",
+        "g:蚣#write"
+      ],
+      "text": "蚣",
+      "reading": "gōng",
+      "gloss": "(in 蜈蚣) centipede",
+      "note": "蜈蚣 wúgōng · 虫 + 公 gōng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "公",
+          "reading": "gōng",
+          "gloss": "public; male (animal); impartial"
+        }
+      ],
+      "audio": "cn/gong1"
+    },
+    {
       "id": "w:蜗牛",
       "kind": "word",
       "faces": [
         "w:蜗牛#read",
+        "w:蜗牛#sense",
         "w:蜗牛#see"
       ],
       "text": "蜗牛",
@@ -1544,10 +2111,71 @@
       ]
     },
     {
+      "id": "g:蜗",
+      "kind": "glyph",
+      "faces": [
+        "g:蜗#parts",
+        "g:蜗#write"
+      ],
+      "text": "蜗",
+      "reading": "wō",
+      "gloss": "(in 蜗牛) snail",
+      "note": "蜗牛 wōniú · 虫 + 呙 guō（表声）· 繁体作蝸",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "呙",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/wo1"
+    },
+    {
+      "id": "g:牛",
+      "kind": "glyph",
+      "faces": [
+        "g:牛#parts",
+        "g:牛#write"
+      ],
+      "text": "牛",
+      "reading": "niú",
+      "gloss": "cow; ox",
+      "note": "康熙部首 93 · 象形（牛头）· 牛、水牛 · 作偏旁作 牜",
+      "parts": [
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        }
+      ],
+      "audio": "cn/niu2"
+    },
+    {
       "id": "w:蛞蝓",
       "kind": "word",
       "faces": [
         "w:蛞蝓#read",
+        "w:蛞蝓#sense",
         "w:蛞蝓#see"
       ],
       "text": "蛞蝓",
@@ -1606,10 +2234,61 @@
       ]
     },
     {
+      "id": "g:蛞",
+      "kind": "glyph",
+      "faces": [
+        "g:蛞#parts",
+        "g:蛞#write"
+      ],
+      "text": "蛞",
+      "reading": "kuò",
+      "gloss": "(in 蛞蝓) slug",
+      "note": "蛞蝓 kuòyú · 虫 + 舌（𠯑 kuò 表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "舌",
+          "reading": "shé",
+          "gloss": "tongue"
+        }
+      ],
+      "audio": "cn/kuo4"
+    },
+    {
+      "id": "g:蝓",
+      "kind": "glyph",
+      "faces": [
+        "g:蝓#parts",
+        "g:蝓#write"
+      ],
+      "text": "蝓",
+      "reading": "yú",
+      "gloss": "(in 蛞蝓) slug",
+      "note": "蛞蝓 kuòyú · 虫 + 俞 yú（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "俞",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/yu2"
+    },
+    {
       "id": "w:蠕虫",
       "kind": "word",
       "faces": [
         "w:蠕虫#read",
+        "w:蠕虫#sense",
         "w:蠕虫#see"
       ],
       "text": "蠕虫",
@@ -1656,10 +2335,36 @@
       ]
     },
     {
+      "id": "g:蠕",
+      "kind": "glyph",
+      "faces": [
+        "g:蠕#parts",
+        "g:蠕#write"
+      ],
+      "text": "蠕",
+      "reading": "rú",
+      "gloss": "to wriggle",
+      "note": "蠕虫、蠕动 · 虫 + 需 xū（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "需",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ru2"
+    },
+    {
       "id": "w:蚊子",
       "kind": "word",
       "faces": [
         "w:蚊子#read",
+        "w:蚊子#sense",
         "w:蚊子#see"
       ],
       "text": "蚊子",
@@ -1698,6 +2403,56 @@
           "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_(83920).jpg"
         }
       ]
+    },
+    {
+      "id": "g:蚊",
+      "kind": "glyph",
+      "faces": [
+        "g:蚊#parts",
+        "g:蚊#write"
+      ],
+      "text": "蚊",
+      "reading": "wén",
+      "gloss": "mosquito",
+      "note": "蚊子 wénzi · 虫 + 文 wén（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "文",
+          "reading": "wén",
+          "gloss": "writing; script; language"
+        }
+      ],
+      "audio": "cn/wen2"
+    },
+    {
+      "id": "g:子",
+      "kind": "glyph",
+      "faces": [
+        "g:子#parts",
+        "g:子#write"
+      ],
+      "text": "子",
+      "reading": "zǐ",
+      "gloss": "child; son",
+      "note": "康熙部首 39 · 象形（婴儿）· 儿子、孩子",
+      "parts": [
+        {
+          "g": "了",
+          "reading": "liǎo",
+          "gloss": "to complete; to finish"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/zi3"
     },
     {
       "id": "s:chong-biters-cn",
@@ -1739,6 +2494,9 @@
           "license": "CC BY-SA 3.0",
           "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_(83920).jpg"
         }
+      ],
+      "words": [
+        "w:蚊子"
       ]
     },
     {
@@ -1746,6 +2504,7 @@
       "kind": "word",
       "faces": [
         "w:跳蚤#read",
+        "w:跳蚤#sense",
         "w:跳蚤#see"
       ],
       "text": "跳蚤",
@@ -1792,10 +2551,61 @@
       ]
     },
     {
+      "id": "g:跳",
+      "kind": "glyph",
+      "faces": [
+        "g:跳#parts",
+        "g:跳#write"
+      ],
+      "text": "跳",
+      "reading": "tiào",
+      "gloss": "to jump",
+      "note": "跳、跳蚤、跳舞 · 足 + 兆 zhào（表声）",
+      "parts": [
+        {
+          "g": "足",
+          "reading": "zú",
+          "gloss": "foot"
+        },
+        {
+          "g": "兆",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/tiao4"
+    },
+    {
+      "id": "g:蚤",
+      "kind": "glyph",
+      "faces": [
+        "g:蚤#parts",
+        "g:蚤#write"
+      ],
+      "text": "蚤",
+      "reading": "zǎo",
+      "gloss": "flea",
+      "note": "跳蚤 tiàozao · 叉（手抓）+ 虫",
+      "parts": [
+        {
+          "g": "叉",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/zao3"
+    },
+    {
       "id": "w:虱子",
       "kind": "word",
       "faces": [
         "w:虱子#read",
+        "w:虱子#sense",
         "w:虱子#see"
       ],
       "text": "虱子",
@@ -1824,10 +2634,36 @@
       ]
     },
     {
+      "id": "g:虱",
+      "kind": "glyph",
+      "faces": [
+        "g:虱#parts",
+        "g:虱#write"
+      ],
+      "text": "虱",
+      "reading": "shī",
+      "gloss": "louse",
+      "note": "虱子 shīzi · 繁体作蝨",
+      "parts": [
+        {
+          "g": "乙",
+          "reading": "yǐ",
+          "gloss": "second"
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/shi1"
+    },
+    {
       "id": "w:臭虫",
       "kind": "word",
       "faces": [
         "w:臭虫#read",
+        "w:臭虫#sense",
         "w:臭虫#see"
       ],
       "text": "臭虫",
@@ -1874,10 +2710,36 @@
       ]
     },
     {
+      "id": "g:臭",
+      "kind": "glyph",
+      "faces": [
+        "g:臭#parts",
+        "g:臭#write"
+      ],
+      "text": "臭",
+      "reading": "chòu",
+      "gloss": "smelly; to stink",
+      "note": "臭虫、臭味 · 自（鼻）+ 犬：狗用鼻子闻 · 也读 xiù（气味）",
+      "parts": [
+        {
+          "g": "自",
+          "reading": "zì",
+          "gloss": "self; oneself; from, since"
+        },
+        {
+          "g": "犬",
+          "reading": "quǎn",
+          "gloss": "dog"
+        }
+      ],
+      "audio": "cn/chou4"
+    },
+    {
       "id": "w:螨",
       "kind": "word",
       "faces": [
         "w:螨#read",
+        "w:螨#sense",
         "w:螨#see"
       ],
       "text": "螨",
@@ -1924,10 +2786,41 @@
       ]
     },
     {
+      "id": "g:螨",
+      "kind": "glyph",
+      "faces": [
+        "g:螨#parts",
+        "g:螨#write"
+      ],
+      "text": "螨",
+      "reading": "mǎn",
+      "gloss": "mite",
+      "note": "螨虫、尘螨 · 虫 + 㒼 mán（表声）· 繁体作蟎",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "艹",
+          "reading": "",
+          "gloss": "grass (radical form)"
+        },
+        {
+          "g": "两",
+          "reading": "liǎng",
+          "gloss": "pair; two (before a measure word); tael"
+        }
+      ],
+      "audio": "cn/man3"
+    },
+    {
       "id": "w:蚋",
       "kind": "word",
       "faces": [
         "w:蚋#read",
+        "w:蚋#sense",
         "w:蚋#see"
       ],
       "text": "蚋",
@@ -1962,10 +2855,36 @@
       ]
     },
     {
+      "id": "g:蚋",
+      "kind": "glyph",
+      "faces": [
+        "g:蚋#parts",
+        "g:蚋#write"
+      ],
+      "text": "蚋",
+      "reading": "ruì",
+      "gloss": "gnat; blackfly",
+      "note": "蚊蚋 · 虫 + 内 nèi（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "内",
+          "reading": "nèi",
+          "gloss": "inside; inner; within"
+        }
+      ],
+      "audio": "cn/rui4"
+    },
+    {
       "id": "w:虻",
       "kind": "word",
       "faces": [
         "w:虻#read",
+        "w:虻#sense",
         "w:虻#see"
       ],
       "text": "虻",
@@ -2018,10 +2937,36 @@
       ]
     },
     {
+      "id": "g:虻",
+      "kind": "glyph",
+      "faces": [
+        "g:虻#parts",
+        "g:虻#write"
+      ],
+      "text": "虻",
+      "reading": "méng",
+      "gloss": "horsefly",
+      "note": "牛虻 niúméng · 虫 + 亡 wáng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "亡",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/meng2"
+    },
+    {
       "id": "w:水蛭",
       "kind": "word",
       "faces": [
         "w:水蛭#read",
+        "w:水蛭#sense",
         "w:水蛭#see"
       ],
       "text": "水蛭",
@@ -2062,10 +3007,71 @@
       ]
     },
     {
+      "id": "g:水",
+      "kind": "glyph",
+      "faces": [
+        "g:水#parts",
+        "g:水#write"
+      ],
+      "text": "水",
+      "reading": "shuǐ",
+      "gloss": "water",
+      "note": "象形「水流」· 康熙部首 85 · 作偏旁写作 氵",
+      "parts": [
+        {
+          "g": "亅",
+          "reading": "shùgōu",
+          "gloss": "vertical hook"
+        },
+        {
+          "g": "㇇",
+          "reading": "héngpiě",
+          "gloss": "horizontal-then-left-falling"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "㇏",
+          "reading": "nà",
+          "gloss": "right-falling stroke"
+        }
+      ],
+      "audio": "cn/shui3"
+    },
+    {
+      "id": "g:蛭",
+      "kind": "glyph",
+      "faces": [
+        "g:蛭#parts",
+        "g:蛭#write"
+      ],
+      "text": "蛭",
+      "reading": "zhì",
+      "gloss": "leech",
+      "note": "水蛭 shuǐzhì · 虫 + 至 zhì（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "至",
+          "reading": "zhì",
+          "gloss": "arrive"
+        }
+      ],
+      "audio": "cn/zhi4"
+    },
+    {
       "id": "w:蚜虫",
       "kind": "word",
       "faces": [
         "w:蚜虫#read",
+        "w:蚜虫#sense",
         "w:蚜虫#see"
       ],
       "text": "蚜虫",
@@ -2106,10 +3112,36 @@
       ]
     },
     {
+      "id": "g:蚜",
+      "kind": "glyph",
+      "faces": [
+        "g:蚜#parts",
+        "g:蚜#write"
+      ],
+      "text": "蚜",
+      "reading": "yá",
+      "gloss": "aphid",
+      "note": "蚜虫 yáchóng · 虫 + 牙 yá（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "牙",
+          "reading": "yá",
+          "gloss": "fang"
+        }
+      ],
+      "audio": "cn/ya2"
+    },
+    {
       "id": "w:萤火虫",
       "kind": "word",
       "faces": [
         "w:萤火虫#read",
+        "w:萤火虫#sense",
         "w:萤火虫#see"
       ],
       "text": "萤火虫",
@@ -2154,6 +3186,61 @@
           "source": "https://commons.wikimedia.org/wiki/File:Fireflies_and_Star_Trails_-_PGL57_-_Tyler_Savitski.jpg"
         }
       ]
+    },
+    {
+      "id": "g:萤",
+      "kind": "glyph",
+      "faces": [
+        "g:萤#parts",
+        "g:萤#write"
+      ],
+      "text": "萤",
+      "reading": "yíng",
+      "gloss": "firefly",
+      "note": "萤火虫 yínghuǒchóng · 繁体作螢",
+      "parts": [
+        {
+          "g": "艹",
+          "reading": "",
+          "gloss": "grass (radical form)"
+        },
+        {
+          "g": "冖",
+          "reading": "mì",
+          "gloss": "cover"
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/ying2"
+    },
+    {
+      "id": "g:火",
+      "kind": "glyph",
+      "faces": [
+        "g:火#parts",
+        "g:火#write"
+      ],
+      "text": "火",
+      "reading": "huǒ",
+      "gloss": "fire",
+      "note": "象形「火焰」· 康熙部首 86 · 作偏旁作 灬 (四点底)",
+      "parts": [
+        {
+          "g": "丷",
+          "reading": "",
+          "gloss": "splayed dots (top component)"
+        },
+        {
+          "g": "人",
+          "reading": "rén",
+          "gloss": "person"
+        }
+      ],
+      "audio": "cn/huo3"
     },
     {
       "id": "s:chong-flying-cn",
@@ -2201,6 +3288,9 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Fireflies_and_Star_Trails_-_PGL57_-_Tyler_Savitski.jpg"
         }
+      ],
+      "words": [
+        "w:萤火虫"
       ]
     },
     {
@@ -2231,6 +3321,9 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Cricket_fighting_-_container_of_crickets.jpg"
         }
+      ],
+      "words": [
+        "w:蟋蟀"
       ]
     },
     {
@@ -2238,6 +3331,7 @@
       "kind": "word",
       "faces": [
         "w:蝴蝶#read",
+        "w:蝴蝶#sense",
         "w:蝴蝶#see"
       ],
       "text": "蝴蝶",
@@ -2296,10 +3390,61 @@
       ]
     },
     {
+      "id": "g:蝴",
+      "kind": "glyph",
+      "faces": [
+        "g:蝴#parts",
+        "g:蝴#write"
+      ],
+      "text": "蝴",
+      "reading": "hú",
+      "gloss": "(in 蝴蝶) butterfly",
+      "note": "蝴蝶 húdié · 虫 + 胡 hú（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "胡",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/hu2"
+    },
+    {
+      "id": "g:蝶",
+      "kind": "glyph",
+      "faces": [
+        "g:蝶#parts",
+        "g:蝶#write"
+      ],
+      "text": "蝶",
+      "reading": "dié",
+      "gloss": "butterfly",
+      "note": "蝴蝶、蝶泳 · 虫 + 枼 yè（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "枼",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/die2"
+    },
+    {
       "id": "w:蛾",
       "kind": "word",
       "faces": [
         "w:蛾#read",
+        "w:蛾#sense",
         "w:蛾#see"
       ],
       "text": "蛾",
@@ -2352,10 +3497,36 @@
       ]
     },
     {
+      "id": "g:蛾",
+      "kind": "glyph",
+      "faces": [
+        "g:蛾#parts",
+        "g:蛾#write"
+      ],
+      "text": "蛾",
+      "reading": "é",
+      "gloss": "moth",
+      "note": "飞蛾、蛾子 · 虫 + 我 wǒ（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "我",
+          "reading": "wǒ",
+          "gloss": "I; me"
+        }
+      ],
+      "audio": "cn/e2"
+    },
+    {
       "id": "w:飞蛾",
       "kind": "word",
       "faces": [
         "w:飞蛾#read",
+        "w:飞蛾#sense",
         "w:飞蛾#see"
       ],
       "text": "飞蛾",
@@ -2408,10 +3579,41 @@
       ]
     },
     {
+      "id": "g:飞",
+      "kind": "glyph",
+      "faces": [
+        "g:飞#parts",
+        "g:飞#write"
+      ],
+      "text": "飞",
+      "reading": "fēi",
+      "gloss": "fly",
+      "note": "「飛」的简化字，取其一翼 · 飞机、起飞 · 形在「飛」中出现两次",
+      "parts": [
+        {
+          "g": "㇤",
+          "reading": "héngxiégōu",
+          "gloss": "horizontal-slant hook"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        }
+      ],
+      "audio": "cn/fei1"
+    },
+    {
       "id": "w:蜻蜓",
       "kind": "word",
       "faces": [
         "w:蜻蜓#read",
+        "w:蜻蜓#sense",
         "w:蜻蜓#see"
       ],
       "text": "蜻蜓",
@@ -2464,10 +3666,61 @@
       ]
     },
     {
+      "id": "g:蜻",
+      "kind": "glyph",
+      "faces": [
+        "g:蜻#parts",
+        "g:蜻#write"
+      ],
+      "text": "蜻",
+      "reading": "qīng",
+      "gloss": "(in 蜻蜓) dragonfly",
+      "note": "蜻蜓 qīngtíng · 虫 + 青 qīng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "青",
+          "reading": "qīng",
+          "gloss": "blue-green"
+        }
+      ],
+      "audio": "cn/qing1"
+    },
+    {
+      "id": "g:蜓",
+      "kind": "glyph",
+      "faces": [
+        "g:蜓#parts",
+        "g:蜓#write"
+      ],
+      "text": "蜓",
+      "reading": "tíng",
+      "gloss": "(in 蜻蜓) dragonfly",
+      "note": "蜻蜓 qīngtíng · 虫 + 廷 tíng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "廷",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ting2"
+    },
+    {
       "id": "w:苍蝇",
       "kind": "word",
       "faces": [
         "w:苍蝇#read",
+        "w:苍蝇#sense",
         "w:苍蝇#see"
       ],
       "text": "苍蝇",
@@ -2514,10 +3767,61 @@
       ]
     },
     {
+      "id": "g:苍",
+      "kind": "glyph",
+      "faces": [
+        "g:苍#parts",
+        "g:苍#write"
+      ],
+      "text": "苍",
+      "reading": "cāng",
+      "gloss": "dark green; grey",
+      "note": "苍蝇、苍白、苍天 · 艹 + 仓 cāng（表声）· 繁体作蒼",
+      "parts": [
+        {
+          "g": "艹",
+          "reading": "",
+          "gloss": "grass (radical form)"
+        },
+        {
+          "g": "仓",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/cang1"
+    },
+    {
+      "id": "g:蝇",
+      "kind": "glyph",
+      "faces": [
+        "g:蝇#parts",
+        "g:蝇#write"
+      ],
+      "text": "蝇",
+      "reading": "yíng",
+      "gloss": "housefly; fly (insect)",
+      "note": "苍蝇 cāngying · 虫 + 黾 · 繁体作蠅",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "黾",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ying2"
+    },
+    {
       "id": "w:螳螂",
       "kind": "word",
       "faces": [
         "w:螳螂#read",
+        "w:螳螂#sense",
         "w:螳螂#see"
       ],
       "text": "螳螂",
@@ -2570,6 +3874,31 @@
       ]
     },
     {
+      "id": "g:螳",
+      "kind": "glyph",
+      "faces": [
+        "g:螳#parts",
+        "g:螳#write"
+      ],
+      "text": "螳",
+      "reading": "táng",
+      "gloss": "(in 螳螂) mantis",
+      "note": "螳螂 tángláng · 虫 + 堂 táng（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "堂",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/tang2"
+    },
+    {
       "id": "w:飞虫",
       "kind": "word",
       "faces": [
@@ -2586,6 +3915,7 @@
       "kind": "word",
       "faces": [
         "w:茧#read",
+        "w:茧#sense",
         "w:茧#see"
       ],
       "text": "茧",
@@ -2620,10 +3950,36 @@
       ]
     },
     {
+      "id": "g:茧",
+      "kind": "glyph",
+      "faces": [
+        "g:茧#parts",
+        "g:茧#write"
+      ],
+      "text": "茧",
+      "reading": "jiǎn",
+      "gloss": "cocoon",
+      "note": "蚕茧、作茧自缚 · 繁体作繭",
+      "parts": [
+        {
+          "g": "艹",
+          "reading": "",
+          "gloss": "grass (radical form)"
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/jian3"
+    },
+    {
       "id": "w:丝",
       "kind": "word",
       "faces": [
         "w:丝#read",
+        "w:丝#sense",
         "w:丝#see"
       ],
       "text": "丝",
@@ -2670,6 +4026,36 @@
       ]
     },
     {
+      "id": "g:丝",
+      "kind": "glyph",
+      "faces": [
+        "g:丝#parts",
+        "g:丝#write"
+      ],
+      "text": "丝",
+      "reading": "sī",
+      "gloss": "silk; thread",
+      "note": "蚕丝、蛛丝、一丝 · 两束丝 · 繁体作絲",
+      "parts": [
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/si1"
+    },
+    {
       "id": "s:chong-life-cn",
       "kind": "sentence",
       "faces": [
@@ -2703,6 +4089,10 @@
           "license": "CC0",
           "source": "https://commons.wikimedia.org/wiki/File:Silkworm_cocoons.jpg"
         }
+      ],
+      "words": [
+        "w:茧",
+        "w:丝"
       ]
     },
     {
@@ -2727,13 +4117,15 @@
           "license": "Public domain",
           "source": "https://commons.wikimedia.org/wiki/File:Imperial_Rites_of_Sericulture_(Scroll_4-_%E2%80%9COffering_Cocoons%E2%80%9D)-part1.jpg"
         }
-      ]
+      ],
+      "words": []
     },
     {
       "id": "w:虫卵",
       "kind": "word",
       "faces": [
         "w:虫卵#read",
+        "w:虫卵#sense",
         "w:虫卵#see"
       ],
       "text": "虫卵",
@@ -2786,10 +4178,31 @@
       ]
     },
     {
+      "id": "g:卵",
+      "kind": "glyph",
+      "faces": [
+        "g:卵#parts",
+        "g:卵#write"
+      ],
+      "text": "卵",
+      "reading": "luǎn",
+      "gloss": "egg (biology)",
+      "note": "虫卵、鸡蛋（口语用\"蛋\"）· 象形",
+      "parts": [
+        {
+          "g": "卩",
+          "reading": "jié",
+          "gloss": "seal"
+        }
+      ],
+      "audio": "cn/luan3"
+    },
+    {
       "id": "w:幼虫",
       "kind": "word",
       "faces": [
         "w:幼虫#read",
+        "w:幼虫#sense",
         "w:幼虫#see"
       ],
       "text": "幼虫",
@@ -2848,10 +4261,36 @@
       ]
     },
     {
+      "id": "g:幼",
+      "kind": "glyph",
+      "faces": [
+        "g:幼#parts",
+        "g:幼#write"
+      ],
+      "text": "幼",
+      "reading": "yòu",
+      "gloss": "young",
+      "note": "幼虫、幼儿园 · 幺（小）+ 力",
+      "parts": [
+        {
+          "g": "幺",
+          "reading": "yāo",
+          "gloss": "short thread"
+        },
+        {
+          "g": "力",
+          "reading": "lì",
+          "gloss": "power; strength"
+        }
+      ],
+      "audio": "cn/you4"
+    },
+    {
       "id": "w:蜕变",
       "kind": "word",
       "faces": [
         "w:蜕变#read",
+        "w:蜕变#sense",
         "w:蜕变#see"
       ],
       "text": "蜕变",
@@ -2910,10 +4349,81 @@
       ]
     },
     {
+      "id": "g:蜕",
+      "kind": "glyph",
+      "faces": [
+        "g:蜕#parts",
+        "g:蜕#write"
+      ],
+      "text": "蜕",
+      "reading": "tuì",
+      "gloss": "to shed skin; to molt",
+      "note": "蜕皮、蜕变、蝉蜕 · 虫 + 兑 duì（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "兑",
+          "reading": "duì",
+          "gloss": "exchange; convert"
+        }
+      ],
+      "audio": "cn/tui4"
+    },
+    {
+      "id": "g:变",
+      "kind": "glyph",
+      "faces": [
+        "g:变#parts",
+        "g:变#write"
+      ],
+      "text": "变",
+      "reading": "biàn",
+      "gloss": "change; to become",
+      "note": "变化、改变、变成 · 上「亦」+ 又 · 繁体作變",
+      "parts": [
+        {
+          "g": "亠",
+          "reading": "tóu",
+          "gloss": "lid (top component)"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        },
+        {
+          "g": "又",
+          "reading": "yòu",
+          "gloss": "again; also; anyway"
+        }
+      ],
+      "audio": "cn/bian4"
+    },
+    {
       "id": "w:蜕壳",
       "kind": "word",
       "faces": [
         "w:蜕壳#read",
+        "w:蜕壳#sense",
         "w:蜕壳#see"
       ],
       "text": "蜕壳",
@@ -2966,10 +4476,36 @@
       ]
     },
     {
+      "id": "g:壳",
+      "kind": "glyph",
+      "faces": [
+        "g:壳#parts",
+        "g:壳#write"
+      ],
+      "text": "壳",
+      "reading": "ké",
+      "gloss": "shell",
+      "note": "蛋壳、贝壳、外壳 · 也读 qiào（地壳）· 繁体作殼",
+      "parts": [
+        {
+          "g": "士",
+          "reading": "shì",
+          "gloss": "scholar"
+        },
+        {
+          "g": "冗",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ke2"
+    },
+    {
       "id": "w:蛆虫",
       "kind": "word",
       "faces": [
         "w:蛆虫#read",
+        "w:蛆虫#sense",
         "w:蛆虫#see"
       ],
       "text": "蛆虫",
@@ -3004,6 +4540,31 @@
       ]
     },
     {
+      "id": "g:蛆",
+      "kind": "glyph",
+      "faces": [
+        "g:蛆#parts",
+        "g:蛆#write"
+      ],
+      "text": "蛆",
+      "reading": "qū",
+      "gloss": "maggot",
+      "note": "蛆虫 qūchóng · 虫 + 且 qiě（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "且",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/qu1"
+    },
+    {
       "id": "w:成虫",
       "kind": "word",
       "faces": [
@@ -3014,6 +4575,36 @@
       "gloss": "adult insect; imago",
       "audio": "cn/cheng2chong2",
       "photos": []
+    },
+    {
+      "id": "g:成",
+      "kind": "glyph",
+      "faces": [
+        "g:成#parts",
+        "g:成#write"
+      ],
+      "text": "成",
+      "reading": "chéng",
+      "gloss": "to become; to succeed",
+      "note": "成为、完成、成功",
+      "parts": [
+        {
+          "g": "戈",
+          "reading": "gē",
+          "gloss": "halberd"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "㇆",
+          "reading": "héngzhégōu",
+          "gloss": "horizontal-fold hook"
+        }
+      ],
+      "audio": "cn/cheng2"
     },
     {
       "id": "w:胸",
@@ -3028,6 +4619,31 @@
       "photos": []
     },
     {
+      "id": "g:胸",
+      "kind": "glyph",
+      "faces": [
+        "g:胸#parts",
+        "g:胸#write"
+      ],
+      "text": "胸",
+      "reading": "xiōng",
+      "gloss": "chest; thorax",
+      "note": "胸口、胸部 · ⺼（肉）+ 匈 xiōng（表声）",
+      "parts": [
+        {
+          "g": "⺼",
+          "reading": "",
+          "gloss": "meat (radical form)"
+        },
+        {
+          "g": "匈",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/xiong1"
+    },
+    {
       "id": "w:腹",
       "kind": "word",
       "faces": [
@@ -3038,6 +4654,61 @@
       "gloss": "belly; abdomen",
       "audio": "cn/fu4",
       "photos": []
+    },
+    {
+      "id": "g:复",
+      "kind": "glyph",
+      "faces": [
+        "g:复#parts",
+        "g:复#write"
+      ],
+      "text": "复",
+      "reading": "fù",
+      "gloss": "double; again",
+      "note": "复制、复习、恢复 · 𠂉 + 日 + 夂 · 繁体作復、複（复制 = 複製）",
+      "parts": [
+        {
+          "g": "𠂉",
+          "reading": "",
+          "gloss": "pie-heng component"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "夂",
+          "reading": "zhǐ",
+          "gloss": "follow behind"
+        }
+      ],
+      "audio": "cn/fu4"
+    },
+    {
+      "id": "g:腹",
+      "kind": "glyph",
+      "faces": [
+        "g:腹#parts",
+        "g:腹#write"
+      ],
+      "text": "腹",
+      "reading": "fù",
+      "gloss": "belly; abdomen",
+      "note": "腹部、肚子（口语）· ⺼（肉）+ 复 fù（表声）",
+      "parts": [
+        {
+          "g": "⺼",
+          "reading": "",
+          "gloss": "meat (radical form)"
+        },
+        {
+          "g": "复",
+          "reading": "fù",
+          "gloss": "double; again"
+        }
+      ],
+      "audio": "cn/fu4"
     },
     {
       "id": "s:chong-body-cn",
@@ -3121,6 +4792,11 @@
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Agama_%28lizard%29_12.jpg"
         }
+      ],
+      "words": [
+        "w:昆虫",
+        "w:胸",
+        "w:腹"
       ]
     },
     {
@@ -3128,6 +4804,7 @@
       "kind": "word",
       "faces": [
         "w:触角#read",
+        "w:触角#sense",
         "w:触角#see"
       ],
       "text": "触角",
@@ -3186,10 +4863,61 @@
       ]
     },
     {
+      "id": "g:角",
+      "kind": "glyph",
+      "faces": [
+        "g:角#parts",
+        "g:角#write"
+      ],
+      "text": "角",
+      "reading": "jiǎo",
+      "gloss": "horn; angle",
+      "note": "康熙部首 148 · 象形（兽角）· 牛角、角度、墙角",
+      "parts": [
+        {
+          "g": "⺈",
+          "reading": "",
+          "gloss": "knife-top (radical)"
+        },
+        {
+          "g": "用",
+          "reading": "yòng",
+          "gloss": "use"
+        }
+      ],
+      "audio": "cn/jiao3"
+    },
+    {
+      "id": "g:触",
+      "kind": "glyph",
+      "faces": [
+        "g:触#parts",
+        "g:触#write"
+      ],
+      "text": "触",
+      "reading": "chù",
+      "gloss": "to touch",
+      "note": "触角、触摸、接触 · 角 + 虫 · 繁体作觸",
+      "parts": [
+        {
+          "g": "角",
+          "reading": "jiǎo",
+          "gloss": "horn; angle"
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/chu4"
+    },
+    {
       "id": "w:复眼",
       "kind": "word",
       "faces": [
         "w:复眼#read",
+        "w:复眼#sense",
         "w:复眼#see"
       ],
       "text": "复眼",
@@ -3242,10 +4970,36 @@
       ]
     },
     {
+      "id": "g:眼",
+      "kind": "glyph",
+      "faces": [
+        "g:眼#parts",
+        "g:眼#write"
+      ],
+      "text": "眼",
+      "reading": "yǎn",
+      "gloss": "eye",
+      "note": "眼睛、复眼、眼泪 · 目 + 艮 gèn（表声）",
+      "parts": [
+        {
+          "g": "目",
+          "reading": "mù",
+          "gloss": "eye"
+        },
+        {
+          "g": "艮",
+          "reading": "gèn",
+          "gloss": "stopping"
+        }
+      ],
+      "audio": "cn/yan3"
+    },
+    {
       "id": "w:大颚",
       "kind": "word",
       "faces": [
         "w:大颚#read",
+        "w:大颚#sense",
         "w:大颚#see"
       ],
       "text": "大颚",
@@ -3286,6 +5040,31 @@
       ]
     },
     {
+      "id": "g:颚",
+      "kind": "glyph",
+      "faces": [
+        "g:颚#parts",
+        "g:颚#write"
+      ],
+      "text": "颚",
+      "reading": "è",
+      "gloss": "jaw (of insects: mandible)",
+      "note": "上颚、大颚 · 咢 è（表声）+ 页 · 繁体作顎",
+      "parts": [
+        {
+          "g": "咢",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "页",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/e4"
+    },
+    {
       "id": "w:翅",
       "kind": "word",
       "faces": [
@@ -3298,10 +5077,36 @@
       "photos": []
     },
     {
+      "id": "g:翅",
+      "kind": "glyph",
+      "faces": [
+        "g:翅#parts",
+        "g:翅#write"
+      ],
+      "text": "翅",
+      "reading": "chì",
+      "gloss": "wing (of insects, birds)",
+      "note": "翅膀、鞘翅、鱼翅 · 支 zhī（表声）+ 羽",
+      "parts": [
+        {
+          "g": "支",
+          "reading": "zhī",
+          "gloss": "branch; to support; to pay out"
+        },
+        {
+          "g": "羽",
+          "reading": "yǔ",
+          "gloss": "feather"
+        }
+      ],
+      "audio": "cn/chi4"
+    },
+    {
       "id": "w:鞘翅",
       "kind": "word",
       "faces": [
         "w:鞘翅#read",
+        "w:鞘翅#sense",
         "w:鞘翅#see"
       ],
       "text": "鞘翅",
@@ -3342,10 +5147,36 @@
       ]
     },
     {
+      "id": "g:鞘",
+      "kind": "glyph",
+      "faces": [
+        "g:鞘#parts",
+        "g:鞘#write"
+      ],
+      "text": "鞘",
+      "reading": "qiào",
+      "gloss": "sheath; scabbard",
+      "note": "刀鞘、鞘翅 · 革（皮）+ 肖 xiāo（表声）",
+      "parts": [
+        {
+          "g": "革",
+          "reading": "gé",
+          "gloss": "leather"
+        },
+        {
+          "g": "肖",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/qiao4"
+    },
+    {
       "id": "w:螫针",
       "kind": "word",
       "faces": [
         "w:螫针#read",
+        "w:螫针#sense",
         "w:螫针#see"
       ],
       "text": "螫针",
@@ -3386,10 +5217,61 @@
       ]
     },
     {
+      "id": "g:螫",
+      "kind": "glyph",
+      "faces": [
+        "g:螫#parts",
+        "g:螫#write"
+      ],
+      "text": "螫",
+      "reading": "shì",
+      "gloss": "to sting",
+      "note": "螫针 · 口语读 zhē（被蜜蜂蜇了）· 赦 shè（表声）+ 虫",
+      "parts": [
+        {
+          "g": "赦",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        }
+      ],
+      "audio": "cn/shi4"
+    },
+    {
+      "id": "g:针",
+      "kind": "glyph",
+      "faces": [
+        "g:针#parts",
+        "g:针#write"
+      ],
+      "text": "针",
+      "reading": "zhēn",
+      "gloss": "needle; pin",
+      "note": "针、打针、螫针、指南针 · 钅（金）+ 十 · 繁体作針",
+      "parts": [
+        {
+          "g": "钅",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "十",
+          "reading": "shí",
+          "gloss": "ten"
+        }
+      ],
+      "audio": "cn/zhen1"
+    },
+    {
       "id": "w:纺器",
       "kind": "word",
       "faces": [
         "w:纺器#read",
+        "w:纺器#sense",
         "w:纺器#see"
       ],
       "text": "纺器",
@@ -3436,10 +5318,76 @@
       ]
     },
     {
+      "id": "g:纺",
+      "kind": "glyph",
+      "faces": [
+        "g:纺#parts",
+        "g:纺#write"
+      ],
+      "text": "纺",
+      "reading": "fǎng",
+      "gloss": "to spin (thread)",
+      "note": "纺织、纺器 · 纟 + 方 fāng（表声）· 繁体作紡",
+      "parts": [
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "方",
+          "reading": "fāng",
+          "gloss": "square"
+        }
+      ],
+      "audio": "cn/fang3"
+    },
+    {
+      "id": "g:器",
+      "kind": "glyph",
+      "faces": [
+        "g:器#parts",
+        "g:器#write"
+      ],
+      "text": "器",
+      "reading": "qì",
+      "gloss": "vessel; device; organ",
+      "note": "机器、乐器、纺器 · 四口 + 犬",
+      "parts": [
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        },
+        {
+          "g": "犬",
+          "reading": "quǎn",
+          "gloss": "dog"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        }
+      ],
+      "audio": "cn/qi4"
+    },
+    {
       "id": "w:甲虫",
       "kind": "word",
       "faces": [
         "w:甲虫#read",
+        "w:甲虫#sense",
         "w:甲虫#see"
       ],
       "text": "甲虫",
@@ -3496,6 +5444,31 @@
           "source": "https://commons.wikimedia.org/wiki/File:Kabutomushi-JapaneseBeetle-July2004.jpg"
         }
       ]
+    },
+    {
+      "id": "g:甲",
+      "kind": "glyph",
+      "faces": [
+        "g:甲#parts",
+        "g:甲#write"
+      ],
+      "text": "甲",
+      "reading": "jiǎ",
+      "gloss": "armour; shell; first (of ten)",
+      "note": "盔甲、指甲、甲乙丙 · 天干第一",
+      "parts": [
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        }
+      ],
+      "audio": "cn/jia3"
     },
     {
       "id": "s:chong-insect-food-cn",
@@ -3555,13 +5528,15 @@
           "license": "CC BY 2.0",
           "source": "https://commons.wikimedia.org/wiki/File:Silkworm_pupae_to_eat.jpg"
         }
-      ]
+      ],
+      "words": []
     },
     {
       "id": "w:天牛",
       "kind": "word",
       "faces": [
         "w:天牛#read",
+        "w:天牛#sense",
         "w:天牛#see"
       ],
       "text": "天牛",
@@ -3620,10 +5595,36 @@
       ]
     },
     {
+      "id": "g:天",
+      "kind": "glyph",
+      "faces": [
+        "g:天#parts",
+        "g:天#write"
+      ],
+      "text": "天",
+      "reading": "tiān",
+      "gloss": "sky; heaven; day",
+      "note": "一 + 大 · 指事「人上之天」",
+      "parts": [
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "大",
+          "reading": "dà",
+          "gloss": "big; huge; large"
+        }
+      ],
+      "audio": "cn/tian1"
+    },
+    {
       "id": "w:害虫",
       "kind": "word",
       "faces": [
         "w:害虫#read",
+        "w:害虫#sense",
         "w:害虫#see"
       ],
       "text": "害虫",
@@ -3682,10 +5683,41 @@
       ]
     },
     {
+      "id": "g:害",
+      "kind": "glyph",
+      "faces": [
+        "g:害#parts",
+        "g:害#write"
+      ],
+      "text": "害",
+      "reading": "hài",
+      "gloss": "harm",
+      "note": "害虫、害怕、伤害 · 宀 + 丰 + 口",
+      "parts": [
+        {
+          "g": "宀",
+          "reading": "mián",
+          "gloss": "roof (radical)"
+        },
+        {
+          "g": "丰",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        }
+      ],
+      "audio": "cn/hai4"
+    },
+    {
       "id": "w:寄生虫",
       "kind": "word",
       "faces": [
         "w:寄生虫#read",
+        "w:寄生虫#sense",
         "w:寄生虫#see"
       ],
       "text": "寄生虫",
@@ -3744,10 +5776,66 @@
       ]
     },
     {
+      "id": "g:寄",
+      "kind": "glyph",
+      "faces": [
+        "g:寄#parts",
+        "g:寄#write"
+      ],
+      "text": "寄",
+      "reading": "jì",
+      "gloss": "to send; to lodge with",
+      "note": "寄生虫、寄信 · 宀 + 奇 qí（表声）",
+      "parts": [
+        {
+          "g": "宀",
+          "reading": "mián",
+          "gloss": "roof (radical)"
+        },
+        {
+          "g": "奇",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ji4"
+    },
+    {
+      "id": "g:生",
+      "kind": "glyph",
+      "faces": [
+        "g:生#parts",
+        "g:生#write"
+      ],
+      "text": "生",
+      "reading": "shēng",
+      "gloss": "life",
+      "note": "康熙部首 100",
+      "parts": [
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "土",
+          "reading": "tǔ",
+          "gloss": "earth; soil"
+        }
+      ],
+      "audio": "cn/sheng1"
+    },
+    {
       "id": "w:爬虫",
       "kind": "word",
       "faces": [
         "w:爬虫#read",
+        "w:爬虫#sense",
         "w:爬虫#see"
       ],
       "text": "爬虫",
@@ -3806,6 +5894,31 @@
       ]
     },
     {
+      "id": "g:爬",
+      "kind": "glyph",
+      "faces": [
+        "g:爬#parts",
+        "g:爬#write"
+      ],
+      "text": "爬",
+      "reading": "pá",
+      "gloss": "to crawl; to climb",
+      "note": "爬虫、爬山 · 爪 + 巴 bā（表声）",
+      "parts": [
+        {
+          "g": "爪",
+          "reading": "zhǎo",
+          "gloss": "claw"
+        },
+        {
+          "g": "巴",
+          "reading": "bā",
+          "gloss": "coiled snake; to cling to"
+        }
+      ],
+      "audio": "cn/pa2"
+    },
+    {
       "id": "w:爬",
       "kind": "word",
       "faces": [
@@ -3842,6 +5955,56 @@
       "photos": []
     },
     {
+      "id": "g:蟋",
+      "kind": "glyph",
+      "faces": [
+        "g:蟋#parts",
+        "g:蟋#write"
+      ],
+      "text": "蟋",
+      "reading": "xī",
+      "gloss": "(in 蟋蟀) cricket",
+      "note": "蟋蟀 xīshuài · 虫 + 悉 xī（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "悉",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/xi1"
+    },
+    {
+      "id": "g:蟀",
+      "kind": "glyph",
+      "faces": [
+        "g:蟀#parts",
+        "g:蟀#write"
+      ],
+      "text": "蟀",
+      "reading": "shuài",
+      "gloss": "(in 蟋蟀) cricket",
+      "note": "蟋蟀 xīshuài · 虫 + 率 shuài（表声）",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "率",
+          "reading": "lǜ",
+          "gloss": "rate, ratio"
+        }
+      ],
+      "audio": "cn/shuai4"
+    },
+    {
       "id": "w:蝈蝈",
       "kind": "word",
       "faces": [
@@ -3852,6 +6015,31 @@
       "gloss": "katydid",
       "audio": "cn/guo1guo5",
       "photos": []
+    },
+    {
+      "id": "g:蝈",
+      "kind": "glyph",
+      "faces": [
+        "g:蝈#parts",
+        "g:蝈#write"
+      ],
+      "text": "蝈",
+      "reading": "guō",
+      "gloss": "(in 蝈蝈) katydid",
+      "note": "蝈蝈 guōguo · 虫 + 国 guó（表声）· 繁体作蟈",
+      "parts": [
+        {
+          "g": "虫",
+          "reading": "chóng",
+          "gloss": "insect"
+        },
+        {
+          "g": "国",
+          "reading": "guó",
+          "gloss": "country; nation"
+        }
+      ],
+      "audio": "cn/guo1"
     }
   ]
 }

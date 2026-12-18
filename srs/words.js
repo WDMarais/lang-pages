@@ -1,11 +1,18 @@
 // /srs/words.html?deck=chong: review a graph word deck (srs/decks/<name>.json, built by
 // data/build-word-deck.py). Same log (shared/events.js) and scheduler (shared/srs-core.js)
-// as the letter decks on /srs/; only the faces differ, one clear question each:
-//   #read  the hanzi → say it and know it (back: the clip, pinyin, a photo)
-//   #see   a photo → the word (back: hanzi, pinyin, the clip)
-//   #hear  a sentence's clip and photo → understand it (back: the text)
-// #see always shows the referent's lead photo; elsewhere the photo is picked at random from
-// the set on every showing. The photo shown is logged with the review (look.photo).
+// as the letter decks on /srs/; only the faces differ, one clear question each
+// (board: split-card-faces):
+//   #read   the word → say it (back: the clip, pinyin, a photo, its context sentences)
+//   #sense  the word → pick its photo out of four; checked, so a wrong pick allows only ✗
+//   #see    a photo → the word (back: hanzi, pinyin, the clip)
+//   #parts  a glyph → what it's made of (back: its parts, the ones you know marked)
+//   #write  a glyph → write it in a HanziWriter quiz; checked, mistakes cap the rating
+//   #hear   a sentence's clip and photo → understand it (back: the text)
+// Sentences are context first: shown on the backs of their words' cards, and drilled only
+// once every deck word in them is known. A glyph's cards wait until a word holding it was
+// first reviewed on an earlier day, so the word is met before its glyphs.
+// #see and #sense show the referent's lead photo; elsewhere the photo is picked at random
+// from the set on every showing. The photo shown is logged with the review (look.photo).
 // English stays behind a "?" button; a click logs a `gloss` event.
 //
 // Review load, never debt (board: review-load-not-debt):
@@ -31,12 +38,15 @@
   const RATINGS = [FSRS.Rating.Again, FSRS.Rating.Hard, FSRS.Rating.Good, FSRS.Rating.Easy];
   const SYMBOLS = ['✗', '～', '✓', '✓✓'];
   const CLS = ['again', 'hard', 'good', 'easy'];
-  const PROMPT = { read: '读?', see: '叫什么?', hear: '🔈 懂吗?' };
+  const PROMPT = { read: '读?', sense: '是哪个?', see: '叫什么?', parts: '由什么组成?', write: '写一写', hear: '🔈 懂吗?' };
   const $ = (id) => document.getElementById(id);
   const pick = (xs) => xs[Math.floor(Math.random() * xs.length)];
+  const shuffle = (xs) => xs.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
 
   let deck = null;
-  let current = null; // {face, item, kind, look, card, shownAt, revealedAt}
+  // {face, item, kind, look, card, shownAt, revealedAt, allowed: [rating index] | null}
+  let current = null;
+  let known = new Set(); // known item ids, as of the last render
   let playing = null;
 
   function el(tag, attrs, ...kids) {
@@ -115,14 +125,53 @@
     return s && RETENTIONS.includes(s.value) ? s.value : 0.85;
   }
 
-  // Words met on the topic page, most recent first (planDay's cfg.priority).
+  // Words met on the topic page, most recent first (planDay's cfg.priority); each word's
+  // glyphs follow it.
   function metOrder() {
     const seen = new Set();
     return L.all((e) => e.kind === 'met' && e.set === deck.set).reverse()
-      .map((e) => e.item).filter((id) => !seen.has(id) && seen.add(id));
+      .map((e) => e.item)
+      .flatMap((id) => (id.startsWith('w:') ? [id, ...[...id.slice(2)].map((g) => `g:${g}`)] : [id]))
+      .filter((id) => !seen.has(id) && seen.add(id));
   }
 
+  // What the drill may show today: the deck minus the items still being context.
+  // - a sentence waits until every deck word in it is known;
+  // - a glyph waits until a word holding it was first reviewed before today.
+  function drillDeck(state, now) {
+    const start = S.dayStart(now);
+    const begun = (it) => it.faces.some((face) => state[face]);
+    const metBefore = new Set(deck.items
+      .filter((it) => it.kind === 'word'
+        && Math.min(...it.faces.map((face) => (state[face] ? state[face].first : Infinity))) < start)
+      .flatMap((it) => [...it.text]));
+    // ...and its deck parts with it, since parts come first (蜜蜂 opens 蜜 and 蜂, and so 虫)
+    const glyphs = new Map(deck.items.filter((it) => it.kind === 'glyph').map((it) => [it.text, it]));
+    for (const g of metBefore) {
+      ((glyphs.get(g) || {}).parts || []).forEach((p) => metBefore.add(p.g));
+    }
+    return {
+      ...deck,
+      items: deck.items.filter((it) => {
+        if (it.kind === 'sentence') {
+          return it.words.length > 0 && it.words.every((id) => known.has(id));
+        }
+        if (it.kind === 'glyph') {
+          return begun(it) || metBefore.has(it.text);
+        }
+        return true;
+      }),
+    };
+  }
+
+  // Back to where the item lives: a word's card on the topic page, a glyph's dossier. The
+  // page logs `met` for words; a glyph link logs it on the click.
   function pageLink(item, label) {
+    if (item.kind === 'glyph') {
+      const a = el('a', { class: 'w-page', href: `/glyph/#${encodeURIComponent(item.text)}`, target: '_blank', rel: 'noopener' }, label);
+      a.addEventListener('click', () => L.append('met', { set: deck.set, item: item.id, src: 'link' }));
+      return a;
+    }
     if (!deck.page) {
       return null;
     }
@@ -152,19 +201,26 @@
   function summary(plan, state) {
     const now = Date.now();
     const known = new Set(S.knownItems(FSRS, deck, state, plan.leeches));
-    const words = deck.items.filter((it) => it.kind === 'word');
-    const knownWords = words.filter((it) => known.has(it.id));
-    const gained = knownWords.filter((it) => !round.knownAtStart.has(it.id));
     const chip = (it) => el('span', { class: 'w-chip' }, it.text);
     const body = [el('p', { class: 'w-done-head' }, plan.next ? '✓ 这一轮完成了' : '✓ 现在都做完了')];
-    const learning = words.filter((it) => !known.has(it.id) && it.faces.some((face) => state[face])).length;
-    body.push(el('p', null, '认识的词 ', el('b', null, knownWords.length), ` / ${words.length}`,
-      gained.length ? el('span', { class: 'w-up' }, ` +${gained.length}`) : null,
-      learning ? ` · 在学 ${learning}` : null));
-    if (gained.length) {
-      body.push(el('div', { class: 'w-chips' }, gained.map(chip)));
+    const gainedAll = [];
+    for (const [kind, label] of [['word', '认识的词'], ['glyph', '认识的字']]) {
+      const all = deck.items.filter((it) => it.kind === kind);
+      if (!all.length) {
+        continue;
+      }
+      const k = all.filter((it) => known.has(it.id));
+      const gained = k.filter((it) => !round.knownAtStart.has(it.id));
+      gainedAll.push(...gained);
+      const learning = all.filter((it) => !known.has(it.id) && it.faces.some((face) => state[face])).length;
+      body.push(el('p', null, `${label} `, el('b', null, k.length), ` / ${all.length}`,
+        gained.length ? el('span', { class: 'w-up' }, ` +${gained.length}`) : null,
+        learning ? ` · 在学 ${learning}` : null));
     }
-    const met = deck.items.filter((it) => round.newItems.has(it.id) && it.kind === 'word');
+    if (gainedAll.length) {
+      body.push(el('div', { class: 'w-chips' }, gainedAll.map(chip)));
+    }
+    const met = deck.items.filter((it) => round.newItems.has(it.id) && it.kind !== 'sentence');
     if (met.length) {
       body.push(el('p', { class: 'w-sub' }, '新认识: '), el('div', { class: 'w-chips' }, met.map(chip)));
     }
@@ -177,7 +233,7 @@
     if (leechItems.length) {
       body.push(el('p', { class: 'w-sub' }, '这几个回页面再看看 ',
         el('small', null, '(they rest until you meet them on the page)')),
-      el('div', { class: 'w-chips' }, leechItems.map((it) => pageLink(it, it.kind === 'word' ? it.text : '🔈 句子') || chip(it))));
+      el('div', { class: 'w-chips' }, leechItems.map((it) => pageLink(it, it.kind === 'sentence' ? '🔈 句子' : it.text) || chip(it))));
     }
     if (plan.throttled && !plan.newLeft) {
       body.push(el('p', { class: 'w-sub' }, '新词明天再来 —— 复习已经够了'));
@@ -210,10 +266,96 @@
     round = { done: 0, newItems: new Set(), knownAtStart: new Set(S.knownItems(FSRS, deck, st)) };
   }
 
+  // #sense: four lead photos, the word's and three from words sharing none of its glyphs
+  // or photos (so 蜜蜂 never sits beside 工蜂's bee). Picking checks the answer.
+  function choices(item) {
+    const files = new Set(item.photos.map((p) => p.file));
+    const others = shuffle(deck.items.filter((it) => it.kind === 'word' && it.id !== item.id && it.photos.length
+      && ![...it.text].some((g) => item.text.includes(g))
+      && !it.photos.some((p) => files.has(p.file))));
+    return shuffle([item, ...others.slice(0, 3)]);
+  }
+
+  function choose(i) {
+    if (!current || current.kind !== 'sense' || current.allowed) {
+      return;
+    }
+    const picked = current.look.choices[i];
+    if (!picked) {
+      return;
+    }
+    const right = picked.id === current.item.id;
+    current.look.picked = picked.id;
+    current.allowed = right ? [1, 2, 3] : [0];
+    $('card').querySelectorAll('.w-pick').forEach((b, j) => {
+      b.disabled = true;
+      const it = current.look.choices[j];
+      if (it.id === current.item.id) {
+        b.classList.add('right');
+      } else if (j === i) {
+        b.classList.add('wrong');
+      }
+    });
+    reveal();
+  }
+
+  // #write: a HanziWriter quiz over the outline; mistakes cap the rating.
+  function quiz(item) {
+    const box = el('div');
+    const msg = el('p', { class: 'w-quiz-msg' }, '按笔顺写');
+    const giveUp = el('button', { type: 'button', class: 'btn-ctrl' }, '不会 · 看一遍');
+    const wrap = [el('div', { class: 'w-quiz' }, box), msg, el('div', { class: 'w-row' }, giveUp)];
+    if (typeof HanziWriter === 'undefined') {
+      msg.textContent = '(stroke data unavailable: rate yourself)';
+      giveUp.hidden = true;
+      return wrap;
+    }
+    const face = current.face;
+    const sz = Math.min(280, window.innerWidth - 60);
+    const navy = getComputedStyle(document.documentElement).getPropertyValue('--navy').trim() || '#1E2A4A';
+    const w = HanziWriter.create(box, item.text, {
+      width: sz, height: sz, padding: sz * 0.08, showCharacter: false, showOutline: true,
+      strokeColor: navy, outlineColor: '#D8D2C4', drawingWidth: 26,
+      charDataLoader: (c, done) => fetch(`/shared/hanzi-data/${c}.json`).then((r) => r.json()).then(done),
+    });
+    const finish = (mistakes) => {
+      if (!current || current.face !== face || current.allowed) {
+        return;
+      }
+      // null: gave up and watched it written
+      current.look.mistakes = mistakes;
+      current.allowed = mistakes === 0 ? [1, 2, 3] : mistakes !== null && mistakes <= 2 ? [0, 1] : [0];
+      giveUp.hidden = true;
+      msg.textContent = mistakes === 0 ? '✓ 笔顺对了' : mistakes === null ? '看一遍，下次再写' : `错了 ${mistakes} 次`;
+      reveal();
+    };
+    w.quiz({ onComplete: (d) => finish(d.totalMistakes) });
+    giveUp.addEventListener('click', () => {
+      w.cancelQuiz();
+      w.hideCharacter();
+      w.animateCharacter();
+      finish(null);
+    });
+    return wrap;
+  }
+
   function front(item, kind, look) {
     const head = el('div', { class: 'srs-kind' }, PROMPT[kind], look.isNew ? el('span', { class: 'new' }, '✨') : null);
-    if (kind === 'read') {
+    if (kind === 'read' || kind === 'parts') {
       return [head, el('div', { class: 'w-text' }, item.text)];
+    }
+    if (kind === 'sense') {
+      const picks = look.choices.map((it, i) => {
+        const b = el('button', { type: 'button', class: 'w-pick', 'aria-label': `${i + 1}` },
+          el('img', { alt: '', src: `../shared/referents/${it.photos[0].file}` }),
+          el('span', { class: 'key' }, i + 1));
+        b.addEventListener('click', () => choose(i));
+        return b;
+      });
+      return [head, el('div', { class: 'w-text' }, item.text), el('div', { class: 'w-picks' }, picks)];
+    }
+    if (kind === 'write') {
+      return [head, ...quiz(item)];
     }
     if (kind === 'see') {
       return [head, photo(look.photo)];
@@ -224,23 +366,43 @@
     return [head, photo(look.photo), big];
   }
 
+  // A word's context: the deck sentences holding it, read and heard, never rated here.
+  function context(item) {
+    const sents = deck.items.filter((it) => it.kind === 'sentence' && it.words.includes(item.id)).slice(0, 2);
+    if (!sents.length) {
+      return null;
+    }
+    return el('div', { class: 'w-ctx' }, sents.map((s) =>
+      el('p', null, s.text, speaker(s.audio), ...glossButton(s, s.en))));
+  }
+
   function back(item, kind, look) {
     if (item.kind === 'sentence') {
       return el('div', { class: 'srs-back' },
         el('div', { class: 'w-sent' }, item.text),
-        el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.en)));
+        el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss || item.en)));
+    }
+    const row = el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss), pageLink(item, '↗'));
+    if (item.kind === 'glyph') {
+      return el('div', { class: 'srs-back' },
+        el('div', { class: 'w-py' }, item.reading), row,
+        kind === 'parts' ? el('div', { class: 'w-parts' }, item.parts.map((p) =>
+          el('a', { class: `w-part${known.has(`g:${p.g}`) ? ' known' : ''}`, href: `/glyph/#${encodeURIComponent(p.g)}`, target: '_blank', rel: 'noopener' },
+            el('b', null, p.g), p.reading ? el('small', null, p.reading) : null))) : null,
+        kind === 'parts' && item.note ? el('p', { class: 'w-note' }, item.note) : null);
     }
     return el('div', { class: 'srs-back' },
       kind === 'see' ? el('div', { class: 'w-text' }, item.text) : null,
-      el('div', { class: 'w-py' }, item.reading),
-      el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss), pageLink(item, '↗')),
-      kind === 'read' ? photo(look.photo) : null);
+      el('div', { class: 'w-py' }, item.reading), row,
+      kind === 'read' ? photo(look.photo) : null,
+      context(item));
   }
 
   function render() {
     const now = Date.now();
     const state = S.fold(FSRS, f, L.all(), deck.set);
-    const plan = S.planDay(f, deck, state, L.marks(deck.set), now,
+    known = new Set(S.knownItems(FSRS, deck, state));
+    const plan = S.planDay(f, drillDeck(state, now), state, L.marks(deck.set), now,
       { newPerDay: NEW_PER_DAY, maxLoad: MAX_LOAD, leech: LEECH, priority: metOrder() });
     stats();
     if (!plan.next || round.done >= ROUND) {
@@ -253,20 +415,31 @@
     // A photo → word question needs the clearest picture, so #see always shows the lead
     // (a random keep can show a neighbour: a swarm for 蜜蜂 reads as 蜂群). Elsewhere the
     // photo is a reminder, not the question, so any of the set will do.
-    const p = !item.photos.length ? null : kind === 'see' ? item.photos[0] : pick(item.photos);
+    const photos = item.photos || [];
+    const p = !photos.length ? null : kind === 'see' || kind === 'sense' ? photos[0] : pick(photos);
     const look = { mode: 'words', photo: p, isNew: !state[plan.next] };
+    if (kind === 'sense') {
+      look.choices = choices(item);
+    }
     current = {
       face: plan.next, item, kind, look, card: state[plan.next] ? state[plan.next].card : null, shownAt: now,
-      newItem: !item.faces.some((face) => state[face]),
+      newItem: !item.faces.some((face) => state[face]), allowed: null,
     };
     $('card').replaceChildren(...front(item, kind, look));
+    if (checked(kind)) {
+      $('actions').replaceChildren();
+      return;
+    }
     const show = el('button', { class: 'show', type: 'button' }, '翻过来');
     show.addEventListener('click', reveal);
     $('actions').replaceChildren(show);
   }
 
+  // Faces the page checks itself: they reveal on the answer, not on 翻过来.
+  const checked = (kind) => kind === 'sense' || (kind === 'write' && typeof HanziWriter !== 'undefined');
+
   function reveal() {
-    if (!current || current.revealedAt) {
+    if (!current || current.revealedAt || (checked(current.kind) && !current.allowed)) {
       return;
     }
     const now = Date.now();
@@ -278,7 +451,8 @@
     }
     L.append('exposure', { set: deck.set, item: item.id });
     const card = current.card || FSRS.createEmptyCard(new Date(now));
-    $('actions').replaceChildren(...RATINGS.map((r, i) => {
+    const allowed = current.allowed || [0, 1, 2, 3];
+    $('actions').replaceChildren(...RATINGS.map((r, i) => [r, i]).filter(([, i]) => allowed.includes(i)).map(([r, i]) => {
       const nextDue = f.next(card, new Date(now), r).card.due.getTime();
       const b = el('button', { class: CLS[i], type: 'button' },
         el('span', { class: 'key' }, i + 1),
@@ -290,15 +464,23 @@
   }
 
   function rate(r) {
-    if (!current || !current.revealedAt) {
+    if (!current || !current.revealedAt || (current.allowed && !current.allowed.includes(RATINGS.indexOf(r)))) {
       return;
     }
     const now = Date.now();
     const { look } = current;
+    const logged = { mode: look.mode, photo: look.photo ? look.photo.file : null };
+    if (look.choices) {
+      logged.choices = look.choices.map((it) => it.id);
+      logged.picked = look.picked;
+    }
+    if (look.mistakes !== undefined) {
+      logged.mistakes = look.mistakes;
+    }
     L.append('review', {
       set: deck.set, face: current.face, rating: r,
       ms_answer: current.revealedAt - current.shownAt, ms_total: now - current.shownAt,
-      look: { mode: look.mode, photo: look.photo ? look.photo.file : null },
+      look: logged,
     });
     round.done++;
     if (current.newItem) {
@@ -316,7 +498,11 @@
       e.preventDefault();
       reveal();
     } else if (['1', '2', '3', '4'].includes(e.key)) {
-      rate(RATINGS[Number(e.key) - 1]);
+      if (current && current.kind === 'sense' && !current.revealedAt) {
+        choose(Number(e.key) - 1);
+      } else {
+        rate(RATINGS[Number(e.key) - 1]);
+      }
     }
   });
 
