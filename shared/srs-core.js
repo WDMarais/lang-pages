@@ -17,13 +17,26 @@
   const DAY_MS = 24 * 60 * 60 * 1000;
 
   // opts.retention: the target recall probability (ts-fsrs request_retention); omitted,
-  // ts-fsrs's default (0.9).
+  // ts-fsrs's default (0.9). Learning steps 10m → 1d: a card graduates only after a
+  // next-day success, not after two Goods in one sitting (which jumped it to days/weeks).
   function scheduler(FSRS, opts) {
-    const p = { enable_fuzz: false };
+    const p = { enable_fuzz: false, learning_steps: ['10m', '1d'] };
     if (opts && opts.retention) {
       p.request_retention = opts.retention;
     }
-    return FSRS.fsrs(FSRS.generatorParameters(p));
+    const f = FSRS.fsrs(FSRS.generatorParameters(p));
+    // ts-fsrs graduates a card through the 1d step with its step counter still at 1, so a
+    // later lapse skips the 10m relearning step (the index is past relearning_steps).
+    // A graduated card starts its relearning from step 0.
+    const next = f.next.bind(f);
+    f.next = (card, t, r) => {
+      const out = next(card, t, r);
+      if (out.card.state === FSRS.State.Review) {
+        out.card.learning_steps = 0;
+      }
+      return out;
+    };
+    return f;
   }
 
   const itemOf = (face) => face.split('#')[0];
@@ -181,12 +194,16 @@
     return { reviews, ms };
   }
 
-  // Items whose every face has graduated from learning (FSRS Review state, not a leech):
-  // the "you know these now" count.
+  // Items whose every face has graduated (FSRS Review state, not a leech) and was last
+  // passed at least a day after it was first seen: the "you know these now" count. The
+  // first Good already puts a card in Review (the 1d learning step), so Review alone
+  // would count a letter as known after one sitting.
+  const KNOWN_AFTER_MS = 20 * 60 * 60 * 1000;
   function knownItems(FSRS, deck, state, leeches) {
     const out = new Set(leeches || []);
+    const known = (s) => s && s.card.state === FSRS.State.Review && s.last - s.first >= KNOWN_AFTER_MS;
     return deck.items
-      .filter((it) => it.faces.every((face) => state[face] && state[face].card.state === FSRS.State.Review && !out.has(face)))
+      .filter((it) => it.faces.every((face) => known(state[face]) && !out.has(face)))
       .map((it) => it.id);
   }
 

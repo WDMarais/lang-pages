@@ -165,11 +165,22 @@ test('priority: met items are introduced first, then deck order', () => {
   assert.equal(p.next, 'ru:letter:d#recognise');
 });
 
-test('knownItems: every face graduated, leeches excluded', () => {
+test('knownItems: passed again a day later, leeches excluded', () => {
   const one = { items: [{ id: 'x', faces: ['x#r'] }, { id: 'y', faces: ['y#r'] }] };
-  const st = S.fold(FSRS, f, [rev('x#r', T0, 4), rev('y#r', T0, 3)], 'ru-letters');
-  assert.deepEqual(S.knownItems(FSRS, one, st), ['x']); // Easy graduates at once; Good is still learning
+  const day0 = [rev('x#r', T0, 3), rev('y#r', T0, 3), rev('y#r', T0 + 10 * MIN, 3)];
+  assert.deepEqual(S.knownItems(FSRS, one, S.fold(FSRS, f, day0, 'ru-letters')), []); // one sitting is not enough
+  const st = S.fold(FSRS, f, [...day0, rev('x#r', T0 + DAY, 3)], 'ru-letters');
+  assert.deepEqual(S.knownItems(FSRS, one, st), ['x']);
   assert.deepEqual(S.knownItems(FSRS, one, st, ['x#r']), []);
+});
+
+test('learning steps: Good waits a day; a lapse after graduating relearns in 10m', () => {
+  const g1 = f.next(FSRS.createEmptyCard(new Date(T0)), new Date(T0), 3).card;
+  assert.equal(g1.due.getTime() - T0, DAY);
+  const g2 = f.next(g1, new Date(T0 + DAY), 3).card;
+  const lapse = f.next(g2, new Date(T0 + 40 * DAY), 1).card;
+  assert.equal(lapse.state, FSRS.State.Relearning);
+  assert.equal(lapse.due.getTime() - (T0 + 40 * DAY), 10 * MIN);
 });
 
 // events.js with a fake localStorage

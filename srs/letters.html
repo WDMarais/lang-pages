@@ -6,20 +6,27 @@
 <title>Review</title>
 <link rel="stylesheet" href="../shared/base.css">
 <link rel="stylesheet" href="../shared/fonts/fonts.css">
-<link rel="stylesheet" href="srs.css">
+<link rel="stylesheet" href="srs.css?v=2">
 </head>
 <body>
 
 <header class="srs-bar">
-  <button class="btn-ctrl gloss-btn" id="glossBtn" type="button" aria-controls="glossary" aria-expanded="false" title="Glossary (G)">📖</button>
-  <button class="btn-ctrl gloss-btn" id="speakBtn" type="button" title="Say UI words when used">🔈</button>
-  <nav class="srs-decks" id="decks" aria-label="Deck"></nav>
+  <a class="srs-home" href="./" title="All decks" aria-label="All decks">←</a>
+  <b class="srs-title" id="deckTitle"></b>
   <div class="srs-stats" id="stats"></div>
-  <div class="srs-tools">
-    <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
-    <label class="btn-ctrl" for="importFile">Import log</label>
-    <input type="file" id="importFile" accept="application/json,.json" hidden>
-  </div>
+  <details class="srs-menu">
+    <summary aria-label="More">⋯</summary>
+    <div class="srs-menu-body">
+      <div id="menuExtra">
+        <button class="btn-ctrl" id="glossBtn" type="button" aria-controls="glossary" aria-expanded="false" title="Glossary (G)">📖 Glossary</button>
+        <button class="btn-ctrl" id="speakBtn" type="button" title="Say UI words when used">🔈</button>
+        <a class="btn-ctrl" id="modeLink" href="#"></a>
+      </div>
+      <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
+      <label class="btn-ctrl" for="importFile">Import log</label>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+  </details>
 </header>
 <p class="srs-warn" id="warn" hidden></p>
 
@@ -36,7 +43,9 @@
 
 <script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
 <script src="../shared/events.js"></script>
-<script src="../shared/srs-core.js"></script>
-<script src="srs.js"></script>
+<script src="../shared/srs-core.js?v=3"></script>
+<script src="plan.js?v=2"></script>
+<script src="chrome.js"></script>
+<script src="srs.js?v=3"></script>
 </body>
 </html>
