@@ -20,8 +20,9 @@ Sentences are context first: words.js shows them on the backs of the cards for t
 and drills a sentence's #hear only once every deck word in it (`words`) is known.
 
 With "glyphs": true, every glyph of the deck's words that has a symbol file becomes a glyph
-item, right after the first word that uses it, parts before wholes (虫 before 蜂). A glyph
-that is its own single part gets no #parts; one with no stroke data gets no #write.
+item, right after the first word that uses it, parts before wholes (虫 before 蜂). #parts
+only where the parts are components (see parts_worth_asking: not for Kangxi radicals or
+glyphs that split into strokes); one with no stroke data gets no #write.
 
 Reading, gloss and the word's clip key come from data/nodes.json (build-graph runs
 first); photos from data/referents.json (lead first; the page picks one per showing);
@@ -54,6 +55,17 @@ def symbol(g):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
+def parts_worth_asking(sym, parts):
+    """A #parts card only where the parts are components you'd name (蜂 = 虫 + 夆), not
+    strokes: a Kangxi radical (工, 大, 虫) is taught as a unit, and a glyph that splits into
+    two or more bare strokes (后, 变) is a stroke-order question, which #write asks."""
+    if len(parts) < 2 or sym.get("kangxi"):
+        return False
+    strokes = sum(1 for p in parts if ((symbol(p) or {}).get("class") == "stroke"
+                                       or "㇀" <= p <= "㇯"))
+    return strokes < 2
+
+
 def glyph_items(text, deck_glyphs, done, nodes, lang, skipped):
     """Glyph items for `text`'s glyphs not yet in the deck, each after its deck parts."""
     out = []
@@ -71,7 +83,7 @@ def glyph_items(text, deck_glyphs, done, nodes, lang, skipped):
             add(p)
         cn = (sym.get("readings") or {}).get(lang) or {}
         faces = []
-        if parts:
+        if parts_worth_asking(sym, parts):
             faces.append(f"g:{g}#parts")
         if (sym.get("form") or {}).get("animated") and (ROOT / "shared" / "hanzi-data" / f"{g}.json").exists():
             faces.append(f"g:{g}#write")
