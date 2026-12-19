@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>复习 · Review</title>
+<script>
+// Old links (/srs/?deck=ru) went straight to the letter reviewer; keep them working.
+(function () {
+  const q = new URLSearchParams(location.search);
+  if (q.get('deck')) {
+    location.replace((['ru', 'ar'].includes(q.get('deck')) ? 'letters.html' : 'words.html') + location.search);
+  }
+})();
+</script>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="srs.css?v=2">
+</head>
+<body>
+
+<header class="srs-bar">
+  <a class="srs-home" href="/" title="lang-pages" aria-label="Home">⌂</a>
+  <b class="srs-title" lang="zh-CN">复习</b>
+  <div class="srs-stats" id="stats"></div>
+  <details class="srs-menu">
+    <summary aria-label="More">⋯</summary>
+    <div class="srs-menu-body">
+      <div id="menuExtra"></div>
+      <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
+      <label class="btn-ctrl" for="importFile">Import log</label>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+  </details>
+</header>
+<p class="srs-warn" id="warn" hidden></p>
+
+<main class="hub">
+  <p class="hub-sub">Each deck in rounds of a few minutes: what you know, and whether a round is ready. Reviews stay in this browser.</p>
+  <div class="hub-grid" id="tiles"></div>
+</main>
+
+<script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
+<script src="../shared/events.js"></script>
+<script src="../shared/srs-core.js?v=3"></script>
+<script src="plan.js?v=2"></script>
+<script src="chrome.js"></script>
+<script src="hub.js"></script>
+</body>
+</html>

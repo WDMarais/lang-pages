@@ -19,18 +19,16 @@
 // - rounds of ROUND cards; the header shows the round, never a due count; each round ends
 //   on what was gained (words known, goals such as the page's riddles) and a choice;
 // - the retention target is the learner's (a `setting` event, so replay stays exact);
-// - new words wait when tomorrow already holds MAX_LOAD faces;
-// - a face that keeps failing (LEECH stumbles) leaves the drill and points back to its card
+// - new words wait when tomorrow already holds maxLoad faces (limits: srs/plan.js);
+// - a face that keeps failing (leech stumbles) leaves the drill and points back to its card
 //   on the topic page; meeting it there (the page logs `met`) brings it back;
 // - words met on the page lately are introduced first.
 
 (function () {
-  const NEW_PER_DAY = 10;
-  const ROUND = 15;
-  const MAX_LOAD = 30;
-  const LEECH = 3;
-  const RETENTIONS = [0.8, 0.85, 0.9];
   const FSRS = window.FSRS;
+  const P = window.LPPlan; // srs/plan.js: what the deck shows next (shared with the hub)
+  const ROUND = P.WORDS.round;
+  const RETENTIONS = P.WORDS.retentions;
   const S = window.LPSrs;
   const L = window.LPEvents;
   let f = null;
@@ -108,61 +106,9 @@
     return [b, g];
   }
 
-  function fmtInterval(ms) {
-    const m = ms / 60000;
-    if (m < 60) {
-      return Math.max(1, Math.round(m)) + ' min';
-    }
-    if (m < 60 * 24) {
-      return Math.round(m / 60) + ' h';
-    }
-    const d = m / (60 * 24);
-    return d < 30 ? Math.round(d) + ' d' : (d / 30).toFixed(1) + ' mo';
-  }
+  const fmtInterval = P.fmtInterval;
 
-  function retention() {
-    const s = L.all((e) => e.kind === 'setting' && e.set === deck.set && e.key === 'retention').pop();
-    return s && RETENTIONS.includes(s.value) ? s.value : 0.85;
-  }
-
-  // Words met on the topic page, most recent first (planDay's cfg.priority); each word's
-  // glyphs follow it.
-  function metOrder() {
-    const seen = new Set();
-    return L.all((e) => e.kind === 'met' && e.set === deck.set).reverse()
-      .map((e) => e.item)
-      .flatMap((id) => (id.startsWith('w:') ? [id, ...[...id.slice(2)].map((g) => `g:${g}`)] : [id]))
-      .filter((id) => !seen.has(id) && seen.add(id));
-  }
-
-  // What the drill may show today: the deck minus the items still being context.
-  // - a sentence waits until every deck word in it is known;
-  // - a glyph waits until a word holding it was first reviewed before today.
-  function drillDeck(state, now) {
-    const start = S.dayStart(now);
-    const begun = (it) => it.faces.some((face) => state[face]);
-    const metBefore = new Set(deck.items
-      .filter((it) => it.kind === 'word'
-        && Math.min(...it.faces.map((face) => (state[face] ? state[face].first : Infinity))) < start)
-      .flatMap((it) => [...it.text]));
-    // ...and its deck parts with it, since parts come first (蜜蜂 opens 蜜 and 蜂, and so 虫)
-    const glyphs = new Map(deck.items.filter((it) => it.kind === 'glyph').map((it) => [it.text, it]));
-    for (const g of metBefore) {
-      ((glyphs.get(g) || {}).parts || []).forEach((p) => metBefore.add(p.g));
-    }
-    return {
-      ...deck,
-      items: deck.items.filter((it) => {
-        if (it.kind === 'sentence') {
-          return it.words.length > 0 && it.words.every((id) => known.has(id));
-        }
-        if (it.kind === 'glyph') {
-          return begun(it) || metBefore.has(it.text);
-        }
-        return true;
-      }),
-    };
-  }
+  const retention = () => P.retention(deck.set);
 
   // Back to where the item lives: a word's card on the topic page, a glyph's dossier. The
   // page logs `met` for words; a glyph link logs it on the click.
@@ -184,7 +130,12 @@
     const t = S.todayTotals(L.all(), deck.set, Date.now());
     const pips = el('span', { class: 'w-pips', 'aria-label': `${round.done} / ${ROUND}` },
       ...Array.from({ length: ROUND }, (_, i) => el('i', { class: i < round.done ? 'on' : null })));
-    const sel = el('select', { id: 'retention', title: 'how much you aim to remember: lower means fewer reviews' },
+    $('stats').replaceChildren(pips, el('span', { class: 'srs-min' }, ` ⏱ ${Math.round(t.ms / 60000)} 分钟`));
+  }
+
+  // The retention target, in the ⋯ menu.
+  function retentionPicker() {
+    const sel = el('select', { id: 'retention' },
       ...RETENTIONS.map((r) => el('option', { value: r }, `${Math.round(r * 100)}%`)));
     sel.value = String(retention());
     sel.addEventListener('change', () => {
@@ -192,9 +143,8 @@
       f = S.scheduler(FSRS, { retention: Number(sel.value) });
       render();
     });
-    $('stats').replaceChildren(pips, ' ', el('b', null, round.done), ' / ', ROUND,
-      ' · ⏱ ', el('b', null, Math.round(t.ms / 60000)), ' 分钟 · ',
-      el('label', { class: 'w-ret' }, '记住 ', sel));
+    return el('label', { class: 'w-ret', title: 'how much you aim to remember: lower means fewer reviews' }, '记住 ', sel,
+      el('small', null, ' (lower = fewer reviews)'));
   }
 
   // End of a round (or of everything for now): what was gained, then a choice.
@@ -239,10 +189,9 @@
       body.push(el('p', { class: 'w-sub' }, '新词明天再来 —— 复习已经够了'));
     }
     if (!plan.next) {
-      const dues = Object.entries(state).filter(([face]) => !plan.leeches.includes(face))
-        .map(([, s]) => s.card.due.getTime()).filter((t) => t > now);
-      if (dues.length) {
-        body.push(el('p', { class: 'w-sub' }, `⏱ ${fmtInterval(Math.min(...dues) - now)}`));
+      const due = P.nextDue(plan, state, now, deck);
+      if (due) {
+        body.push(el('p', { class: 'w-sub' }, `⏱ ${fmtInterval(due - now)}`));
       }
     }
     $('card').replaceChildren(el('div', { class: 'srs-done' }, ...body));
@@ -400,10 +349,10 @@
 
   function render() {
     const now = Date.now();
-    const state = S.fold(FSRS, f, L.all(), deck.set);
-    known = new Set(S.knownItems(FSRS, deck, state));
-    const plan = S.planDay(f, drillDeck(state, now), state, L.marks(deck.set), now,
-      { newPerDay: NEW_PER_DAY, maxLoad: MAX_LOAD, leech: LEECH, priority: metOrder() });
+    const w = P.words(deck, now);
+    const { state, plan } = w;
+    f = w.f;
+    known = w.known;
     stats();
     if (!plan.next || round.done >= ROUND) {
       current = null;
@@ -451,7 +400,9 @@
     }
     L.append('exposure', { set: deck.set, item: item.id });
     const card = current.card || FSRS.createEmptyCard(new Date(now));
-    const allowed = current.allowed || [0, 1, 2, 3];
+    // No Easy on a card's first showing: it would jump a never-seen card weeks ahead.
+    const allowed = (current.allowed || [0, 1, 2, 3]).filter((i) => i !== 3 || card.state !== FSRS.State.New);
+    current.allowed = allowed;
     $('actions').replaceChildren(...RATINGS.map((r, i) => [r, i]).filter(([, i]) => allowed.includes(i)).map(([r, i]) => {
       const nextDue = f.next(card, new Date(now), r).card.due.getTime();
       const b = el('button', { class: CLS[i], type: 'button' },
@@ -506,25 +457,11 @@
     }
   });
 
-  $('exportBtn').addEventListener('click', () => {
-    const blob = new Blob([L.exportJSON()], { type: 'application/json' });
-    const a = el('a', { href: URL.createObjectURL(blob), download: `lang-pages-events-${new Date().toISOString().slice(0, 10)}.json` });
-    a.click();
-    URL.revokeObjectURL(a.href);
-  });
-  $('importFile').addEventListener('change', async (e) => {
-    const file = e.target.files[0];
-    if (!file) {
-      return;
-    }
-    try {
-      alert(`Imported ${L.importJSON(await file.text())} new event(s).`);
+  window.LPChrome.init({
+    onImport: () => {
       f = S.scheduler(FSRS, { retention: retention() });
       render();
-    } catch (err) {
-      alert('Import failed: ' + err.message);
-    }
-    e.target.value = '';
+    },
   });
 
   async function start() {
@@ -537,14 +474,13 @@
     const name = names.includes(want) ? want : names[0];
     deck = await fetch(`decks/${name}.json`).then((r) => r.json());
     document.title = `复习 · ${deck.title}`;
-    $('decks').replaceChildren(...names.map((d) =>
-      el('a', { href: `?deck=${d}`, 'aria-current': d === name ? 'page' : null }, d === name ? deck.title : d)));
+    window.LPChrome.setTitle(deck.title);
+    if (deck.page) {
+      $('menuExtra').append(el('a', { class: 'btn-ctrl', href: deck.page }, `${deck.title} 页 ↗`));
+    }
+    $('menuExtra').append(retentionPicker());
     f = S.scheduler(FSRS, { retention: retention() });
     newRound();
-    if (!L.persistent) {
-      $('warn').hidden = false;
-      $('warn').textContent = 'This browser is not keeping storage for this page: reviews will be lost when it closes. Export the log before leaving.';
-    }
     render();
   }
 

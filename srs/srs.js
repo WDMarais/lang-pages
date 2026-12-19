@@ -30,12 +30,14 @@
 
 (function () {
   const DECKS = ['ru', 'ar']; // atoms/<lang>/deck.json; a missing deck is skipped
-  const NEW_PER_DAY = 10;
+  const P = window.LPPlan; // srs/plan.js: what the deck shows next (shared with the hub)
   const FADE = [20, 50]; // a UI word's icon fades from full to gone between these many uses
   const FSRS = window.FSRS;
   const S = window.LPSrs;
   const L = window.LPEvents;
-  const f = S.scheduler(FSRS);
+  let f = null; // the scheduler at the learner's retention (P.letters)
+  const ROUND = P.LETTERS.round;
+  let round = null; // {done, knownAtStart: Set}
   const RATINGS = [
     { r: FSRS.Rating.Again, key: 'again', cls: 'again' },
     { r: FSRS.Rating.Hard, key: 'hard', cls: 'hard' },
@@ -245,15 +247,67 @@
       anchorsList(item));
   }
 
-  function stats(plan, state) {
+  // The header: this round's progress and today's minutes. Never a count of what's due
+  // (board: review-load-not-debt).
+  function stats() {
     const t = S.todayTotals(L.all(), deck.set, Date.now());
-    $('stats').replaceChildren(
-      el('b', null, plan.due.length), ' due · ',
-      el('b', null, plan.newLeft), ' new left today · ',
-      el('b', null, t.reviews), ' reviews, ',
-      el('b', null, Math.round(t.ms / 60000)), ' min today · ',
-      deck.items.filter((it) => it.faces.some((face) => state[face])).length,
-      ' of ', deck.items.length, ' letters started');
+    const pips = el('span', { class: 'w-pips', 'aria-label': `${round.done} / ${ROUND}` },
+      ...Array.from({ length: ROUND }, (_, i) => el('i', { class: i < round.done ? 'on' : null })));
+    $('stats').replaceChildren(pips, el('span', { class: 'srs-min' }, ` ⏱ ${Math.round(t.ms / 60000)} min`));
+  }
+
+  function newRound(state) {
+    round = { done: 0, knownAtStart: new Set(S.knownItems(FSRS, deck, state)) };
+  }
+
+  // The retention target, in the ⋯ menu (a `setting` event, so replay stays exact).
+  function retentionPicker() {
+    const sel = el('select', null, ...P.WORDS.retentions.map((r) => el('option', { value: r }, `${Math.round(r * 100)}%`)));
+    sel.value = String(P.retention(deck.set));
+    sel.addEventListener('change', () => {
+      L.append('setting', { set: deck.set, key: 'retention', value: Number(sel.value) });
+      render();
+    });
+    return el('label', { class: 'w-ret', title: 'how much you aim to remember: lower means fewer reviews' }, 'Remember ', sel,
+      el('small', null, ' (lower = fewer reviews)'));
+  }
+
+  // End of a round (or of everything for now): what was gained, then a choice.
+  function summary(plan, state, known, now) {
+    const gained = deck.items.filter((it) => known.has(it.id) && !round.knownAtStart.has(it.id));
+    const learning = deck.items.filter((it) => !known.has(it.id) && it.faces.some((face) => state[face])).length;
+    const body = [
+      el('p', { class: 'w-done-head' }, plan.next ? '✓ round done' : '✓ all done for now'),
+      el('p', null, 'letters known ', el('b', null, known.size), ` / ${deck.items.length}`,
+        gained.length ? el('span', { class: 'w-up' }, ` +${gained.length}`) : null,
+        learning ? ` · learning ${learning}` : null),
+    ];
+    if (gained.length) {
+      body.push(el('div', { class: 'w-chips' }, gained.map((it) => el('span', { class: 'w-chip', lang, dir: deck.profile.dir }, it.glyph))));
+    }
+    if (plan.throttled && !plan.newLeft) {
+      body.push(el('p', { class: 'w-sub' }, 'New letters tomorrow: today holds enough reviews.'));
+    }
+    if (!plan.next) {
+      const due = P.nextDue(plan, state, now, deck);
+      body.push(el('p', { class: 'w-sub' }, due ? `⏱ ${fmtInterval(due - now)}` : '—'));
+      if (due && due - now < 6 * 3600 * 1000) {
+        timer = setTimeout(render, due - now + 500);
+      }
+    }
+    $('card').removeAttribute('style');
+    $('card').replaceChildren(el('div', { class: 'srs-done' }, ...body));
+    const acts = [];
+    if (plan.next) {
+      const again = el('button', { class: 'show', type: 'button' }, '▶ another round');
+      again.addEventListener('click', () => {
+        newRound(state);
+        render();
+      });
+      acts.push(again);
+    }
+    acts.push(el('a', { class: 'btn-ctrl w-back', href: './' }, '← all decks'));
+    $('actions').replaceChildren(...acts);
   }
 
   // ---- the card's look ----
@@ -301,23 +355,18 @@
   async function render() {
     clearTimeout(timer);
     let now = Date.now();
-    const state = S.fold(FSRS, f, L.all(), deck.set);
-    const plan = S.planDay(f, deck, state, L.marks(deck.set), now, { newPerDay: NEW_PER_DAY });
+    const r = P.letters(deck, now);
+    const { state, plan } = r;
+    f = r.f;
+    if (!round) {
+      newRound(state);
+    }
     uses = countUses(state);
-    stats(plan, state);
+    stats();
 
-    if (!plan.next) {
+    if (!plan.next || round.done >= ROUND) {
       current = null;
-      const dues = Object.values(state).map((s) => s.card.due.getTime()).filter((t) => t > now);
-      const soonest = dues.length ? Math.min(...dues) : null;
-      $('card').removeAttribute('style');
-      $('card').replaceChildren(el('div', { class: 'srs-done' },
-        el('p', null, PLAIN ? '✓' : uiWord('done')),
-        el('p', null, soonest ? `⏱ ${fmtInterval(soonest - now)}` : '—')));
-      $('actions').replaceChildren();
-      if (soonest && soonest - now < 6 * 3600 * 1000) {
-        timer = setTimeout(render, soonest - now + 500);
-      }
+      summary(plan, state, r.known, now);
       return;
     }
 
@@ -363,7 +412,7 @@
       again.addEventListener('click', () => play(item.audio.sound));
       $('card').append(el('div', { class: 'srs-back' }, again));
       play(item.audio.sound);
-      $('actions').replaceChildren(...RATINGS.map(({ r, cls }, i) => {
+      $('actions').replaceChildren(...RATINGS.map((x, i) => [x, i]).filter(([{ r }]) => ok(card, r)).map(([{ r, cls }, i]) => {
         const nextDue = f.next(card, new Date(now), r).card.due.getTime();
         const b = el('button', { class: cls, type: 'button' },
           el('span', { class: 'key' }, i + 1),
@@ -381,7 +430,7 @@
     L.append('exposure', { set: deck.set, item: item.id, anchors: item.anchors.map((a) => a.word) });
 
     const digits = [...deck.profile.digits];
-    $('actions').replaceChildren(...RATINGS.map(({ r, key, cls }, i) => {
+    $('actions').replaceChildren(...RATINGS.map((x, i) => [x, i]).filter(([{ r }]) => ok(card, r)).map(([{ r, key, cls }, i]) => {
       const nextDue = f.next(card, new Date(now), r).card.due.getTime();
       const b = el('button', { class: cls, type: 'button' },
         el('span', { class: 'key' }, digits[i]),
@@ -392,8 +441,13 @@
     }));
   }
 
+  // No Easy on a card's first showing: it would jump a never-seen card weeks ahead.
+  function ok(card, r) {
+    return r !== FSRS.Rating.Easy || card.state !== FSRS.State.New;
+  }
+
   function rate(r) {
-    if (!current || !current.revealedAt) {
+    if (!current || !current.revealedAt || !ok(current.card || { state: FSRS.State.New }, r)) {
       return;
     }
     const now = Date.now();
@@ -405,6 +459,7 @@
       ms_answer: current.revealedAt - current.shownAt, ms_total: now - current.shownAt,
       look: current.look,
     });
+    round.done++;
     current = null;
     render();
   }
@@ -479,26 +534,7 @@
     }
   });
 
-  $('exportBtn').addEventListener('click', () => {
-    const blob = new Blob([L.exportJSON()], { type: 'application/json' });
-    const a = el('a', { href: URL.createObjectURL(blob), download: `lang-pages-events-${new Date().toISOString().slice(0, 10)}.json` });
-    a.click();
-    URL.revokeObjectURL(a.href);
-  });
-  $('importFile').addEventListener('change', async (e) => {
-    const file = e.target.files[0];
-    if (!file) {
-      return;
-    }
-    try {
-      const added = L.importJSON(await file.text());
-      alert(`Imported ${added} new event(s).`);
-      render();
-    } catch (err) {
-      alert('Import failed: ' + err.message);
-    }
-    e.target.value = '';
-  });
+  window.LPChrome.init({ onImport: () => render() });
 
   async function start() {
     const want = new URLSearchParams(location.search).get('deck') || DECKS[0];
@@ -520,9 +556,7 @@
     [lang, deck] = found.find(([d]) => d === want) || found[0];
     if (PLAIN) {
       // One question: letter → sound. Other faces stay in the log, just not scheduled.
-      deck = { ...deck, items: deck.items
-        .filter((it) => it.audio && it.audio.sound)
-        .map((it) => ({ ...it, faces: it.faces.filter((face) => face.endsWith('#recognise')) })) };
+      deck = P.plainLetters(deck);
       $('glossBtn').hidden = true;
       $('speakBtn').hidden = true;
     }
@@ -536,16 +570,14 @@
       photos = {};
     }
     document.title = `Review · ${deck.profile.endonym}`;
-    const q = PLAIN ? '' : '&mode=full';
-    $('decks').replaceChildren(...found.map(([d, dk]) =>
-      el('a', { href: `?deck=${d}${q}`, 'aria-current': d === lang ? 'page' : null, lang: d }, dk.profile.endonym)));
+    window.LPChrome.setTitle(deck.profile.endonym, lang);
+    $('menuExtra').append(retentionPicker());
+    // The other mode, from the ⋯ menu.
+    $('modeLink').href = `?deck=${lang}${PLAIN ? '&mode=full' : ''}`;
+    $('modeLink').textContent = PLAIN ? 'Full cards (name, words, writing)' : 'Plain cards (sound only)';
     // LRM between digits: Arabic-Indic digits joined by bare spaces read right to left.
     setSpeak(speakUi);
     $('keys').textContent = PLAIN ? '␣ 🔊 · 1 2 3 4' : `␣ ↻ · ${[...deck.profile.digits].join(' ‎')} · G 📖`;
-    if (!L.persistent) {
-      $('warn').hidden = false;
-      $('warn').textContent = 'This browser is not keeping storage for this page: reviews will be lost when it closes. Export the log before leaving.';
-    }
     render();
   }
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>复习</title>
 <link rel="stylesheet" href="../shared/base.css">
-<link rel="stylesheet" href="srs.css">
+<link rel="stylesheet" href="srs.css?v=2">
 <style>
 /* /srs/words.html: graph word decks (srs/decks/<name>.json); shares the log and the core with /srs/ */
 .srs-card { --look-hue: 40; }
@@ -19,20 +19,7 @@
 .w-gloss { font-size: var(--fs-small); color: var(--muted); }
 .speak, .w-q { font-size: 1.3rem; background: none; border: 1px solid var(--border); border-radius: 999px; padding: .1rem .7rem; cursor: pointer; }
 .srs-cue-play { font-size: 3rem; background: none; border: none; cursor: pointer; display: block; margin: .5rem auto; }
-/* round progress, not a backlog */
-.w-pips { display: inline-flex; gap: 3px; vertical-align: middle; }
-.w-pips i { width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--border); background: var(--white); }
-.w-pips i.on { background: var(--navy); border-color: var(--navy); }
-.w-ret select { font: inherit; font-size: var(--fs-small); }
 .w-page { font-size: 1.1rem; text-decoration: none; border: 1px solid var(--border); border-radius: 999px; padding: .1rem .6rem; color: var(--navy); }
-/* the end-of-round gains screen */
-.srs-done p, .srs-done p + p { margin: .4rem 0; font-size: 1.15rem; color: var(--ink); }
-.srs-done .w-done-head { font-size: 1.5rem; color: var(--navy); }
-.w-sub { color: var(--muted); }
-.w-up { color: #2E7D32; font-weight: 600; }
-.w-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; margin: .3rem 0 .6rem; }
-.w-chip, .w-chips .w-page { font-size: 1.3rem; padding: .15rem .6rem; border-radius: 8px; background: var(--cream); border: 1px solid var(--border); color: var(--ink); }
-.w-back { text-decoration: none; display: inline-flex; align-items: center; }
 /* #sense: pick the word's photo out of four */
 .w-picks { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .6rem; }
 .w-pick { position: relative; padding: 0; border: 3px solid var(--border); border-radius: 10px; background: var(--white); cursor: pointer; overflow: hidden; aspect-ratio: 4 / 3; }
@@ -59,13 +46,18 @@
 <body>
 
 <header class="srs-bar">
-  <nav class="srs-decks" id="decks" aria-label="Deck"></nav>
+  <a class="srs-home" href="./" title="所有的卡组 · all decks" aria-label="All decks">←</a>
+  <b class="srs-title" id="deckTitle" lang="zh-CN"></b>
   <div class="srs-stats" id="stats"></div>
-  <div class="srs-tools">
-    <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
-    <label class="btn-ctrl" for="importFile">Import log</label>
-    <input type="file" id="importFile" accept="application/json,.json" hidden>
-  </div>
+  <details class="srs-menu">
+    <summary aria-label="More">⋯</summary>
+    <div class="srs-menu-body">
+      <div id="menuExtra"></div>
+      <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
+      <label class="btn-ctrl" for="importFile">Import log</label>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+  </details>
 </header>
 <p class="srs-warn" id="warn" hidden></p>
 
@@ -78,7 +70,9 @@
 <script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
 <script src="../shared/vendor/hanzi-writer.min.js"></script>
 <script src="../shared/events.js"></script>
-<script src="../shared/srs-core.js?v=2"></script>
-<script src="words.js?v=3"></script>
+<script src="../shared/srs-core.js?v=3"></script>
+<script src="plan.js?v=2"></script>
+<script src="chrome.js"></script>
+<script src="words.js?v=5"></script>
 </body>
 </html>
