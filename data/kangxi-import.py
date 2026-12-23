@@ -167,6 +167,67 @@ def drop_twins(apply):
     return 0
 
 
+def convert_all(files, jobs):
+    """Convert the (src, fmt) files not yet in draft/kangxi/img/."""
+    if not shutil.which("convert"):
+        raise SystemExit("ImageMagick `convert` not found — sudo apt install imagemagick")
+    img = OUT / "img"
+    img.mkdir(parents=True, exist_ok=True)
+    todo = [(s, f, img / name) for name, (s, f) in files.items() if not (img / name).exists()]
+    print(f"converting {len(todo)} new file(s) ({len(files) - len(todo)} already done)…", flush=True)
+    with ThreadPoolExecutor(jobs) as ex:
+        for i, _ in enumerate(ex.map(lambda t: convert(*t), todo), 1):
+            if i % 250 == 0:
+                print(f"  {i}/{len(todo)}", flush=True)
+
+
+def add_new(radicals, files, refused, unreadable, args):
+    """--add: merge collect()'s radicals into gallery.json without removing anything.
+    An image matches one already there by id or by source (imaging.source_key); a match
+    keeps its id (notes.json points at it) and only moves up to a stronger tier."""
+    path = OUT / "gallery.json"
+    doc = paths.read_json(path)
+    have = {r["num"]: r for r in doc["radicals"]}
+    added, raised, used = 0, 0, {}
+    for n in sorted(radicals):
+        new = radicals[n]
+        r = have.get(n)
+        if r is None:
+            r = have[n] = dict(new, images=[])
+            doc["radicals"].append(r)
+        for im in new["images"]:
+            key = imaging.source_key(im["source"])
+            old = next((o for o in r["images"] if o["id"] == im["id"]
+                        or (key and imaging.source_key(o.get("source", "")) == key)), None)
+            if old is None:
+                r["images"].append(im)
+                used[im["file"][4:]] = files[im["file"][4:]]
+                added += 1
+                print(f"  + {n} {r['glyph']} {im['id']} [{im['tier']}] {im['title'][:60]}")
+            elif TIERS.index(im["tier"]) < TIERS.index(old["tier"]):
+                print(f"  ↑ {n} {r['glyph']} {old['id']} {old['tier']} → {im['tier']} {old['title'][:50]}")
+                old["tier"] = im["tier"]
+                raised += 1
+        r["images"].sort(key=lambda im: TIERS.index(im["tier"]))
+    doc["radicals"].sort(key=lambda r: r["num"])
+    for d in refused:
+        print(f"  ✗ refused licence: {d['num']} {d['file']} [{d['decision']}] {d.get('license')!r}", file=sys.stderr)
+    for d in unreadable:
+        print(f"  ✗ unreadable bytes: {d['num']} {d['file']}", file=sys.stderr)
+    print(f"{added} added · {raised} raised to a stronger tier · nothing removed")
+    if not args.apply:
+        print("(dry-run — re-run with --apply)")
+        return 0
+    convert_all(used, args.jobs)
+    paths.write_json(path, doc)
+    imap = PACK / "import-map.json"
+    m = paths.read_json(imap) if imap.exists() else {}
+    m.update({name: str(src.relative_to(PACK)) for name, (src, _) in used.items()})
+    paths.write_json(imap, dict(sorted(m.items())))
+    print(f"wrote {path} + {len(used)} files")
+    return 1 if (refused or unreadable) else 0
+
+
 def main():
     ap = argparse.ArgumentParser(description="Bulk-import the Kangxi pack into draft/kangxi/.")
     ap.add_argument("decisions", nargs="*", help="qc-decisions exports (default: every "
@@ -175,13 +236,22 @@ def main():
     ap.add_argument("-j", "--jobs", type=int, default=8, help="parallel conversions")
     ap.add_argument("--twins", action="store_true", help="drop same-source twins from the "
                     "committed gallery.json in place, leaving everything else as it is")
+    ap.add_argument("--add", metavar="FROM-TO", help="additive: only these radicals, and only "
+                    "images the committed gallery.json lacks (a twin already there keeps its id and "
+                    "takes the stronger tier); nothing is removed, so hand edits and notes ids survive")
     args = ap.parse_args()
     if args.twins:
         return drop_twins(args.apply)
 
     files_in = args.decisions or sorted(PACK.glob("qc-decisions-*.json"))
     rows = [r for f in files_in for r in paths.read_json(f)["decisions"]]
+    if args.add:
+        lo, _, hi = args.add.partition("-")
+        lo, hi = int(lo), int(hi or lo)
+        rows = [r for r in rows if lo <= r["num"] <= hi]
     radicals, files, refused, unreadable, dups = collect(rows)
+    if args.add:
+        return add_new(radicals, files, refused, unreadable, args)
 
     n = sum(len(r["images"]) for r in radicals.values())
     tally = {t: sum(im["tier"] == t for r in radicals.values() for im in r["images"]) for t in TIERS}
@@ -195,16 +265,8 @@ def main():
         print("(dry-run — re-run with --apply)")
         return 0
 
-    if not shutil.which("convert"):
-        raise SystemExit("ImageMagick `convert` not found — sudo apt install imagemagick")
+    convert_all(files, args.jobs)
     img = OUT / "img"
-    img.mkdir(parents=True, exist_ok=True)
-    todo = [(s, f, img / name) for name, (s, f) in files.items() if not (img / name).exists()]
-    print(f"converting {len(todo)} new file(s) ({len(files) - len(todo)} already done)…", flush=True)
-    with ThreadPoolExecutor(args.jobs) as ex:
-        for i, _ in enumerate(ex.map(lambda t: convert(*t), todo), 1):
-            if i % 250 == 0:
-                print(f"  {i}/{len(todo)}", flush=True)
     paths.write_json(OUT / "gallery.json",
                      {"radicals": [radicals[k] for k in sorted(radicals)]})
     paths.write_json(PACK / "import-map.json",
