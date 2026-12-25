@@ -1,0 +1,16 @@
+{
+  "_doc": "The 壳 review deck (shells, body, sharp things, silk), in teaching order. Its words come from Hollow Knight and Silksong's text (~/.lang-pages/games/, private), but the cards are about the real things, never the games. Word sense from the games stays off the cards: 躯壳 is the body as a shell, 钉子 a nail. No sentences yet: they will be linking sentences (board: deck-tells-and-linking-sentences step 4). Photos: data/ke-photos.json → /draft/ke/pick.html. {w} is a words.json CN surface. data/build-word-deck.py builds srs/decks/ke.json.",
+  "set": "cn-ke",
+  "lang": "cn",
+  "title": "壳",
+  "page": null,
+  "glyphs": true,
+  "items": [
+    {"w": "贝壳"}, {"w": "壳"}, {"w": "外壳"}, {"w": "甲壳"}, {"w": "躯壳"},
+    {"w": "盔甲"}, {"w": "面具"},
+    {"w": "骨头"}, {"w": "头骨"}, {"w": "牙齿"}, {"w": "爪子"},
+    {"w": "翅膀"}, {"w": "鹿角"}, {"w": "尾巴"},
+    {"w": "钉子"}, {"w": "针"}, {"w": "刺"}, {"w": "尖刺"}, {"w": "刀刃"}, {"w": "毒液"},
+    {"w": "丝"}, {"w": "丝线"}, {"w": "茧"}, {"w": "残骸"}
+  ]
+}

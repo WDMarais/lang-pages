@@ -1,0 +1,193 @@
+{
+  "_doc": "The 界面 review deck: the words a game or app screen is made of, each met first as the thing your hands do (剪纸 → 剪切, 卸货 → 卸载). Order follows /jie-mian/'s pairs: a hands sentence, then its screen sentence; each sentence comes straight after the deck words it needs. Function words (这些 这个 每个 一下 正在 太 不对 确定) are left to the sentences. Sentences have no `ref` yet, so they are listening cards with no picture; /jie-mian/art/ drawings are not referents. Word photos and icons: board deck-tells-and-linking-sentences. data/build-word-deck.py builds srs/decks/jie-mian.json.",
+  "set": "cn-jie-mian",
+  "lang": "cn",
+  "title": "界面",
+  "page": "/jie-mian/",
+  "glyphs": true,
+  "items": [
+    {
+      "w": "剪刀"
+    },
+    {
+      "s": "jm-cut-01-cn"
+    },
+    {
+      "w": "剪切"
+    },
+    {
+      "w": "粘贴"
+    },
+    {
+      "s": "jm-cut-02-cn"
+    },
+    {
+      "s": "jm-paste-01-cn"
+    },
+    {
+      "w": "文件"
+    },
+    {
+      "s": "jm-paste-02-cn"
+    },
+    {
+      "w": "复制"
+    },
+    {
+      "s": "jm-copy-01-cn"
+    },
+    {
+      "w": "箱子"
+    },
+    {
+      "w": "拖"
+    },
+    {
+      "s": "jm-drag-01-cn"
+    },
+    {
+      "w": "回收站"
+    },
+    {
+      "s": "jm-drag-02-cn"
+    },
+    {
+      "w": "删除"
+    },
+    {
+      "s": "jm-delete-01-cn"
+    },
+    {
+      "w": "工人"
+    },
+    {
+      "w": "卸货"
+    },
+    {
+      "s": "jm-unload-01-cn"
+    },
+    {
+      "w": "电脑"
+    },
+    {
+      "w": "卸载"
+    },
+    {
+      "w": "游戏"
+    },
+    {
+      "s": "jm-unload-02-cn"
+    },
+    {
+      "w": "存钱"
+    },
+    {
+      "s": "jm-save-01-cn"
+    },
+    {
+      "w": "存档"
+    },
+    {
+      "w": "退出"
+    },
+    {
+      "s": "jm-save-02-cn"
+    },
+    {
+      "s": "jm-quit-01-cn"
+    },
+    {
+      "w": "关闭"
+    },
+    {
+      "w": "窗口"
+    },
+    {
+      "s": "jm-shut-01-cn"
+    },
+    {
+      "s": "jm-open-02-cn"
+    },
+    {
+      "w": "按钮"
+    },
+    {
+      "s": "jm-press-01-cn"
+    },
+    {
+      "w": "鼠标"
+    },
+    {
+      "w": "点击"
+    },
+    {
+      "s": "jm-click-01-cn"
+    },
+    {
+      "w": "休息"
+    },
+    {
+      "w": "继续"
+    },
+    {
+      "s": "jm-rest-01-cn"
+    },
+    {
+      "w": "键盘"
+    },
+    {
+      "w": "暂停"
+    },
+    {
+      "s": "jm-pause-01-cn"
+    },
+    {
+      "w": "加载"
+    },
+    {
+      "s": "jm-load-01-cn"
+    },
+    {
+      "w": "下载"
+    },
+    {
+      "w": "安装"
+    },
+    {
+      "s": "jm-download-01-cn"
+    },
+    {
+      "w": "更新"
+    },
+    {
+      "s": "jm-update-01-cn"
+    },
+    {
+      "w": "屏幕"
+    },
+    {
+      "s": "jm-bright-02-cn"
+    },
+    {
+      "w": "音量"
+    },
+    {
+      "w": "静音"
+    },
+    {
+      "s": "jm-mute-01-cn"
+    },
+    {
+      "w": "密码"
+    },
+    {
+      "s": "jm-password-01-cn"
+    },
+    {
+      "w": "返回"
+    },
+    {
+      "s": "jm-back-01-cn"
+    }
+  ]
+}

@@ -7,7 +7,8 @@
 A deck source lists items in teaching order: {"w": surface} for a words.json word (with
 "ref": slug to show that referent's photos instead of the word's own, when it has none), or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
-photos. Each item gets its faces (one clear question each; board: split-card-faces):
+photos (no `ref`: no photo). Each item gets its faces (one clear question each; board:
+split-card-faces):
 
   word      #read   the word → say it (back: sound, pinyin, a photo, its context sentences)
             #sense  the word → pick its photo out of four (checked); only with photos
@@ -139,7 +140,9 @@ def build(name, nodes, words, refs, sents):
             if not rec:
                 errors.append(f"sentence {it['s']} not in data/sentences.json")
                 continue
-            if it["ref"] not in refs:
+            # no `ref`: a listening card with no photo (/jie-mian/'s sentences have drawn
+            # pictures, not referents)
+            if "ref" in it and it["ref"] not in refs:
                 errors.append(f"sentence {it['s']}: referent {it['ref']} not in referents.json")
             if not sentences_io.voiced(rec):
                 errors.append(f"sentence {it['s']} has no clip (src must be deck:…)")
@@ -147,7 +150,7 @@ def build(name, nodes, words, refs, sents):
                 "id": f"s:{it['s']}", "kind": "sentence", "faces": [f"s:{it['s']}#hear"],
                 "text": rec["text"], "en": rec.get("en", ""),
                 "audio": f"sent/{sentence_key(rec['lang'], rec['text'])}",
-                "photos": photos(refs, it["ref"]),
+                "photos": photos(refs, it.get("ref", "")),
             })
     # Each sentence's deck words, longest first so 大黄蜂 claims its span before 蜂 does.
     by_len = sorted((i["text"] for i in items if i["kind"] == "word"), key=len, reverse=True)

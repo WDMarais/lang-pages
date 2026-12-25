@@ -32956,6 +32956,9 @@
           }
         ]
       },
+      "variants": [
+        "齿"
+      ],
       "strokes": 15,
       "kangxi": 211
     },
@@ -49336,6 +49339,331 @@
       "cnAudioKey": "can2"
     },
     {
+      "id": "w:贝壳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "贝壳",
+      "reading": "bèiké",
+      "gloss": "seashell",
+      "cnAudioKey": "bei4ke2"
+    },
+    {
+      "id": "r:seashell",
+      "kind": "referent",
+      "label": "seashell"
+    },
+    {
+      "id": "w:外壳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "外壳",
+      "reading": "wàiké",
+      "gloss": "outer shell; casing",
+      "cnAudioKey": "wai4ke2"
+    },
+    {
+      "id": "r:outer-shell",
+      "kind": "referent",
+      "label": "outer shell"
+    },
+    {
+      "id": "w:甲壳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "甲壳",
+      "reading": "jiǎqiào",
+      "gloss": "carapace",
+      "cnAudioKey": "jia3qiao4"
+    },
+    {
+      "id": "r:carapace",
+      "kind": "referent",
+      "label": "carapace"
+    },
+    {
+      "id": "w:盔甲@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "盔甲",
+      "reading": "kuījiǎ",
+      "gloss": "armour",
+      "cnAudioKey": "kui1jia3"
+    },
+    {
+      "id": "g:盔",
+      "kind": "glyph",
+      "glyph": "盔",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "w:躯壳@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "躯壳",
+      "reading": "qūqiào",
+      "gloss": "the body (as the shell of the soul)",
+      "cnAudioKey": "qu1qiao4"
+    },
+    {
+      "id": "g:躯",
+      "kind": "glyph",
+      "glyph": "躯",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:body-shell",
+      "kind": "referent",
+      "label": "the body"
+    },
+    {
+      "id": "w:面具@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "面具",
+      "reading": "miànjù",
+      "gloss": "mask",
+      "cnAudioKey": "mian4ju4"
+    },
+    {
+      "id": "r:mask",
+      "kind": "referent",
+      "label": "mask"
+    },
+    {
+      "id": "w:翅膀@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "翅膀",
+      "reading": "chìbǎng",
+      "gloss": "wing",
+      "cnAudioKey": "chi4bang3"
+    },
+    {
+      "id": "g:膀",
+      "kind": "glyph",
+      "glyph": "膀",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "w:鹿角@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鹿角",
+      "reading": "lùjiǎo",
+      "gloss": "antler",
+      "cnAudioKey": "lu4jiao3"
+    },
+    {
+      "id": "r:antler",
+      "kind": "referent",
+      "label": "antler"
+    },
+    {
+      "id": "w:爪子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "爪子",
+      "reading": "zhuǎzi",
+      "gloss": "claw",
+      "cnAudioKey": "zhua3zi5"
+    },
+    {
+      "id": "w:牙齿@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "牙齿",
+      "reading": "yáchǐ",
+      "gloss": "tooth",
+      "cnAudioKey": "ya2chi3"
+    },
+    {
+      "id": "w:骨头@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "骨头",
+      "reading": "gǔtou",
+      "gloss": "bone",
+      "cnAudioKey": "gu3tou5"
+    },
+    {
+      "id": "w:头骨@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "头骨",
+      "reading": "tóugǔ",
+      "gloss": "skull",
+      "cnAudioKey": "tou2gu3"
+    },
+    {
+      "id": "r:skull",
+      "kind": "referent",
+      "label": "skull"
+    },
+    {
+      "id": "w:钉子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "钉子",
+      "reading": "dīngzi",
+      "gloss": "nail",
+      "cnAudioKey": "ding1zi5"
+    },
+    {
+      "id": "g:钉",
+      "kind": "glyph",
+      "glyph": "钉",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:nail",
+      "kind": "referent",
+      "label": "nail"
+    },
+    {
+      "id": "w:尖刺@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "尖刺",
+      "reading": "jiāncì",
+      "gloss": "spike",
+      "cnAudioKey": "jian1ci4"
+    },
+    {
+      "id": "g:尖",
+      "kind": "glyph",
+      "glyph": "尖",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:spike",
+      "kind": "referent",
+      "label": "spike"
+    },
+    {
+      "id": "w:刀刃@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "刀刃",
+      "reading": "dāorèn",
+      "gloss": "blade; knife edge",
+      "cnAudioKey": "dao1ren4"
+    },
+    {
+      "id": "r:blade",
+      "kind": "referent",
+      "label": "blade"
+    },
+    {
+      "id": "w:毒液@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "毒液",
+      "reading": "dúyè",
+      "gloss": "venom",
+      "cnAudioKey": "du2ye4"
+    },
+    {
+      "id": "g:毒",
+      "kind": "glyph",
+      "glyph": "毒",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:液",
+      "kind": "glyph",
+      "glyph": "液",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:venom",
+      "kind": "referent",
+      "label": "venom"
+    },
+    {
+      "id": "w:丝线@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "丝线",
+      "reading": "sīxiàn",
+      "gloss": "silk thread",
+      "cnAudioKey": "si1xian4"
+    },
+    {
+      "id": "g:线",
+      "kind": "glyph",
+      "glyph": "线",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:silk-thread",
+      "kind": "referent",
+      "label": "silk thread"
+    },
+    {
+      "id": "w:残骸@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "残骸",
+      "reading": "cánhái",
+      "gloss": "remains; wreckage",
+      "cnAudioKey": "can2hai2"
+    },
+    {
+      "id": "g:残",
+      "kind": "glyph",
+      "glyph": "残",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:骸",
+      "kind": "glyph",
+      "glyph": "骸",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:remains",
+      "kind": "referent",
+      "label": "remains"
+    },
+    {
+      "id": "w:尾巴@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "尾巴",
+      "reading": "wěiba",
+      "gloss": "tail",
+      "cnAudioKey": "wei3ba5"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -49928,10 +50256,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "盖住"
@@ -57465,10 +57790,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "，"
@@ -61206,10 +61528,7 @@
         },
         {
           "t": "骨头",
-          "cards": [
-            "g:骨",
-            "g:头"
-          ]
+          "id": "w:骨头@cn"
         },
         {
           "t": "是",
@@ -68782,10 +69101,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "。"
@@ -69541,10 +69857,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "，"
@@ -69602,10 +69915,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "上",
@@ -69681,10 +69991,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "。"
@@ -70040,10 +70347,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "。"
@@ -70087,10 +70391,7 @@
         },
         {
           "t": "翅膀",
-          "cards": [
-            "g:翅",
-            null
-          ]
+          "id": "w:翅膀@cn"
         },
         {
           "t": "还是"
@@ -70707,10 +71008,7 @@
         },
         {
           "t": "尾巴",
-          "cards": [
-            "g:尾",
-            "g:巴"
-          ]
+          "id": "w:尾巴@cn"
         },
         {
           "t": "很",

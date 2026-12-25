@@ -28205,6 +28205,291 @@
       "kind": "denotes"
     },
     {
+      "from": "g:貝",
+      "to": "w:贝壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:壳",
+      "to": "w:贝壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:贝壳@cn",
+      "to": "r:seashell",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:外",
+      "to": "w:外壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:壳",
+      "to": "w:外壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:外壳@cn",
+      "to": "r:outer-shell",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:甲",
+      "to": "w:甲壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:壳",
+      "to": "w:甲壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:甲壳@cn",
+      "to": "r:carapace",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:盔",
+      "to": "w:盔甲@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:甲",
+      "to": "w:盔甲@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:盔甲@cn",
+      "to": "r:armour",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:躯",
+      "to": "w:躯壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:壳",
+      "to": "w:躯壳@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:躯壳@cn",
+      "to": "r:body-shell",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:面",
+      "to": "w:面具@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:具",
+      "to": "w:面具@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:面具@cn",
+      "to": "r:mask",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:翅",
+      "to": "w:翅膀@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:膀",
+      "to": "w:翅膀@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:翅膀@cn",
+      "to": "r:wing",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:鹿",
+      "to": "w:鹿角@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:角",
+      "to": "w:鹿角@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:鹿角@cn",
+      "to": "r:antler",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:爪",
+      "to": "w:爪子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:爪子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:爪子@cn",
+      "to": "r:claw",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:牙",
+      "to": "w:牙齿@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:齒",
+      "to": "w:牙齿@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:牙齿@cn",
+      "to": "r:tooth",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:骨",
+      "to": "w:骨头@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:头",
+      "to": "w:骨头@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:骨头@cn",
+      "to": "r:bone",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:头",
+      "to": "w:头骨@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:骨",
+      "to": "w:头骨@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:头骨@cn",
+      "to": "r:skull",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:钉",
+      "to": "w:钉子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:钉子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:钉子@cn",
+      "to": "r:nail",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:尖",
+      "to": "w:尖刺@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:刺",
+      "to": "w:尖刺@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:尖刺@cn",
+      "to": "r:spike",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:刀",
+      "to": "w:刀刃@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:刃",
+      "to": "w:刀刃@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:刀刃@cn",
+      "to": "r:blade",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:毒",
+      "to": "w:毒液@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:液",
+      "to": "w:毒液@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:毒液@cn",
+      "to": "r:venom",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:丝",
+      "to": "w:丝线@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:线",
+      "to": "w:丝线@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:丝线@cn",
+      "to": "r:silk-thread",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:残",
+      "to": "w:残骸@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:骸",
+      "to": "w:残骸@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:残骸@cn",
+      "to": "r:remains",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:尾",
+      "to": "w:尾巴@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:巴",
+      "to": "w:尾巴@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:尾巴@cn",
+      "to": "r:tail",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -28943,7 +29228,7 @@
     },
     {
       "from": "s:cover-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -33343,7 +33628,7 @@
     },
     {
       "from": "s:wrong-clip-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -35168,12 +35453,7 @@
     },
     {
       "from": "s:bird-01-cn",
-      "to": "g:骨",
-      "kind": "uses"
-    },
-    {
-      "from": "s:bird-01-cn",
-      "to": "g:头",
+      "to": "w:骨头@cn",
       "kind": "uses"
     },
     {
@@ -39883,7 +40163,7 @@
     },
     {
       "from": "s:queen-ant-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -40358,7 +40638,7 @@
     },
     {
       "from": "s:butterfly-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -40408,7 +40688,7 @@
     },
     {
       "from": "s:moth-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -40458,7 +40738,7 @@
     },
     {
       "from": "s:dragonfly-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -40708,7 +40988,7 @@
     },
     {
       "from": "s:metamorphosis-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -40738,7 +41018,7 @@
     },
     {
       "from": "s:shed-skin-01-cn",
-      "to": "g:翅",
+      "to": "w:翅膀@cn",
       "kind": "uses"
     },
     {
@@ -41168,12 +41448,7 @@
     },
     {
       "from": "s:reptile-01-cn",
-      "to": "g:尾",
-      "kind": "uses"
-    },
-    {
-      "from": "s:reptile-01-cn",
-      "to": "g:巴",
+      "to": "w:尾巴@cn",
       "kind": "uses"
     },
     {
