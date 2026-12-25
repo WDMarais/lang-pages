@@ -14,8 +14,8 @@ is referents-from-draft.py as usual — nothing here touches referents.json.
 
 Each query's hits are taken in Commons' rank order; -n is spread across the queries.
 Only free licences pass (fetch-referent.py's rule), rasters + SVG only, and a source
-already in the pack, its decisions or referents.json is skipped. Needs WIKIMEDIA_CONTACT
-(Wikimedia's UA policy), as fetch-referent.py does.
+already in the pack, its decisions or referents.json is skipped. The UA contact is
+fetch-referent.py's (the site URL, or WIKIMEDIA_CONTACT if set).
 """
 import argparse
 import importlib.util

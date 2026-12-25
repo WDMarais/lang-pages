@@ -20,8 +20,9 @@ run after. What makes a *good* image is in [anchoring.md](anchoring.md) and
 
 Licences: PD, CC0, CC BY and CC BY-SA only. Every fetch goes through the guard in
 `data/fetch-referent.py`, which refuses anything else and records credit, licence and source.
-Commons needs a contact in the User-Agent: pass `WIKIMEDIA_CONTACT=…` inline per command,
-never saved in the repo. Requests are serial and spaced (`--delay`, about 2s).
+Commons needs a contact in the User-Agent. It defaults to the site URL (`DOMAIN` in
+`scripts/site.conf`); to use another, pass `WIKIMEDIA_CONTACT=…` inline per command, never
+saved in the repo. Requests are serial and spaced (`--delay`, about 2s).
 
 ## Which way in
 
@@ -47,7 +48,7 @@ For a set of items on one page. Done for /chong/ and /class/bao-fang/.
    page-only key otherwise.
 2. **Search.** Nothing is downloaded yet; this only lists free-licensed hits with thumbnails:
    ```
-   WIKIMEDIA_CONTACT=… python3 data/commons-search.py data/<name>-photos.json data/.cache/<name>/candidates.json -n 10 --delay 3
+   python3 data/commons-search.py data/<name>-photos.json data/.cache/<name>/candidates.json -n 10 --delay 3
    ```
    `--only key1 key2` redoes some keys and keeps the rest. A thin key needs broader queries.
 3. **Pick page.** `draft/<name>/pick.json` lists the items in groups:
@@ -63,7 +64,7 @@ For a set of items on one page. Done for /chong/ and /class/bao-fang/.
 5. **Fold.** The lead is fetched first, so on a new key it becomes `images[0]`:
    ```
    python3 data/fold-picks.py ~/.lang-pages/inbox/<name>-picks.json --page <name>          # plan
-   WIKIMEDIA_CONTACT=… python3 data/fold-picks.py ~/.lang-pages/inbox/<name>-picks.json --page <name> --apply
+   python3 data/fold-picks.py ~/.lang-pages/inbox/<name>-picks.json --page <name> --apply
    ```
    Re-running skips files already on the key. Keys that aren't graph referents get `"page"`.
 6. **Use and check.** See [After any fold](#after-any-fold).
@@ -88,8 +89,8 @@ python3 data/clips.py --apply    # … and write data/referents.json
 
 One referent at a time, by search or by an exact file:
 ```
-WIKIMEDIA_CONTACT=… python3 data/fetch-referent.py <slug> "<search query>" [-n N]
-WIKIMEDIA_CONTACT=… python3 data/fetch-referent.py menu "File:Some menu.jpg" --title --caption "菜单|メニュー|a menu"
+python3 data/fetch-referent.py <slug> "<search query>" [-n N]
+python3 data/fetch-referent.py menu "File:Some menu.jpg" --title --caption "菜单|メニュー|a menu"
 ```
 
 ### D. Draft gallery (`shared/gallery.js`, Kangxi and the atoms decks)

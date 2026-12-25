@@ -13,12 +13,13 @@ thumbnails straight from Commons, and only the photos picked there get fetched f
 Spec: {"_note": …, "_exclude": [title fragments never to show], "<key>": ["query", …], …}.
 A query "Category:<name>" takes that category's files instead of a word search. -n is the number of hits kept per
 key, taken from its queries in turn. Licence rule, Commons API and User-Agent are
-fetch-referent.py's, so it needs WIKIMEDIA_CONTACT too.
+fetch-referent.py's: the contact is the site URL unless WIKIMEDIA_CONTACT overrides it.
 """
 import argparse
 import importlib.util
 import json
 import sys
+import time
 from pathlib import Path
 
 import paths
@@ -34,21 +35,44 @@ def fetch_referent():
     return mod
 
 
+SUBCATS = 8   # subcategories read when a category's own files run short
+
+
 def members(fr, category, limit):
-    """The files in a Commons category (not its subcategories), in the category's order.
+    """The files in a Commons category, in the category's order, then (when those run
+    short of `limit`) the files of its direct subcategories, taken in turn so one
+    subcategory doesn't fill the lot. One level only: deeper drifts off the topic.
     A word search misses most of a themed set (posters titled by their slogans); the
-    category holds it whole."""
-    d = fr.api(action="query", list="categorymembers", cmtitle=category,
-               cmtype="file", cmlimit=limit)
-    return [m["title"] for m in d.get("query", {}).get("categorymembers", [])]
+    category holds it whole, and many categories hold no files of their own, only
+    subcategories (Category:Volume knobs)."""
+    def listing(title, kind, n):
+        d = checked(fr.api(action="query", list="categorymembers", cmtitle=title,
+                           cmtype=kind, cmlimit=n), title)
+        return [m["title"] for m in d.get("query", {}).get("categorymembers", [])]
+
+    out = listing(category, "file", limit)
+    if len(out) < limit:
+        pools = [listing(sub, "file", limit) for sub in listing(category, "subcat", SUBCATS)]
+        for rank in range(max(map(len, pools), default=0)):
+            out += [pool[rank] for pool in pools if rank < len(pool) and pool[rank] not in out]
+    return out[:limit]
+
+
+def checked(d, what):
+    """The API answers some failures with HTTP 200 and an `error` body, which reads as
+    no hits; say so rather than let a key come back silently empty."""
+    if "error" in d:
+        print(f"  ! {what}: API error {d['error'].get('code')}: {d['error'].get('info')}", file=sys.stderr)
+    return d
 
 
 def candidates(fr, queries, n, exclude=()):
     """Up to n free raster hits across the queries, round-robin, no repeats, none whose
     title holds an `exclude` fragment (Commons' word match is loose: "box" finds cameras)."""
-    pools = [members(fr, q, n * 4) if q.startswith("Category:") else fr.search(q, limit=n * 2)
+    pools = [members(fr, q, n * 4) if q.startswith("Category:") else search(fr, q, n * 2)
              for q in queries]
     seen, out = set(), []
+    dropped = {"excluded": 0, "no info": 0, "not raster": 0, "not free": 0}
     for rank in range(max(map(len, pools), default=0)):
         for q, pool in zip(queries, pools):
             if len(out) >= n or rank >= len(pool) or pool[rank] in seen:
@@ -56,18 +80,40 @@ def candidates(fr, queries, n, exclude=()):
             title = pool[rank]
             seen.add(title)
             if any(x.lower() in title.lower() for x in exclude):
+                dropped["excluded"] += 1
                 continue
             ii = fr.info(title)
             if not ii or ii.get("mime") not in RASTER:
+                dropped["not raster" if ii else "no info"] += 1
                 continue
             meta = ii.get("extmetadata", {})
             lic = (meta.get("LicenseShortName") or {}).get("value", "")
             if not fr.is_free(lic):
+                dropped["not free"] += 1
                 continue
             out.append({"title": title, "query": q, "thumb": ii.get("thumburl") or ii.get("url"),
                         "source": ii.get("descriptionurl", ""), "license": lic,
                         "credit": fr.plain((meta.get("Artist") or {}).get("value", "")) or "Wikimedia Commons"})
+    if len(out) < n:   # short: show where the hits went, so an empty key says why
+        hits = ", ".join(f"{q!r} {len(pool)}" for q, pool in zip(queries, pools))
+        why = ", ".join(f"{k} {v}" for k, v in dropped.items() if v)
+        print(f"  hits: {hits}" + (f"; dropped: {why}" if why else ""), file=sys.stderr)
     return out
+
+
+BUSY_WAITS = (20, 60, 120)   # seconds; Commons' search backend sheds load site-wide
+
+
+def search(fr, query, limit):
+    """fr.search, but an API error is reported instead of reading as no hits, and a
+    "search too busy" answer (CirrusSearch's load shedding, not our pace) is retried."""
+    for wait in (*BUSY_WAITS, None):
+        d = fr.api(action="query", list="search", srsearch=query, srnamespace=6, srlimit=limit)
+        if d.get("error", {}).get("code") != "cirrussearch-too-busy-error" or wait is None:
+            break
+        print(f"  … {query!r}: search too busy, retrying in {wait}s", file=sys.stderr)
+        time.sleep(wait)
+    return [h["title"] for h in checked(d, query).get("query", {}).get("search", [])]
 
 
 def main():
@@ -86,13 +132,22 @@ def main():
     exclude = raw.get("_exclude", [])
     out_path = Path(a.out)
     have = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    def save():
+        # Written after every key, so an interrupted run keeps what it found; a re-run with
+        # --only <the missing keys> finishes it.
+        tmp = out_path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(have, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(out_path)
+
     for key, queries in spec.items():
         if a.only is not None and key not in a.only:
             continue
         have[key] = candidates(fr, queries, a.n, exclude)
+        save()
         print(f"{key}: {len(have[key])}", file=sys.stderr)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(have, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    save()
     print(f"wrote {out_path}", file=sys.stderr)
 
 

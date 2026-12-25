@@ -13,7 +13,7 @@ Re-running is safe: a file whose source is already on the key is skipped. Serial
 --delay seconds between files on top of fetch-referent's own request spacing.
 
     python3 data/fold-picks.py ~/.lang-pages/inbox/chong-picks.json --page chong            # plan
-    WIKIMEDIA_CONTACT=… python3 data/fold-picks.py ~/.lang-pages/inbox/chong-picks.json --page chong --apply
+    python3 data/fold-picks.py ~/.lang-pages/inbox/chong-picks.json --page chong --apply
 Then `python3 data/build.py` and `python3 data/referent-dupes.py`.
 """
 import argparse

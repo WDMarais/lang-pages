@@ -22,10 +22,23 @@ from paths import ROOT, read_json, write_json
 REF_JSON = ROOT / "data" / "referents.json"
 IMG_DIR = ROOT / "shared" / "referents"
 API = "https://commons.wikimedia.org/w/api.php"
-# Wikimedia UA policy wants a descriptive agent + real contact. Read the contact
-# from the env so a personal email is never committed to the repo:
-#     export WIKIMEDIA_CONTACT="you@example.com"
-CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "").strip()
+# Wikimedia UA policy wants a descriptive agent + a real contact (email or URL). The
+# default is the site's URL, its DOMAIN read from scripts/site.conf (the one place the
+# hostname lives; only DOMAIN is read). WIKIMEDIA_CONTACT overrides it per command,
+# so a personal email is never committed or saved:
+#     WIKIMEDIA_CONTACT="you@example.com" python3 data/…
+
+
+def site_url():
+    conf = ROOT / "scripts" / "site.conf"
+    for line in conf.read_text(encoding="utf-8").splitlines() if conf.exists() else []:
+        key, _, value = line.partition("=")
+        if key.strip() == "DOMAIN" and value.strip().strip("\"'"):
+            return "https://" + value.strip().strip("\"'")
+    return ""
+
+
+CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "").strip() or site_url()
 UA = {"User-Agent": f"lang-pages-referents/0.1 (educational flashcards; {CONTACT})"}
 EXT = {"image/jpeg": "jpg", "image/png": "png"}
 DELAY = 0.6  # be polite: serial, spaced requests (volume is tiny anyway)
@@ -33,8 +46,8 @@ DELAY = 0.6  # be polite: serial, spaced requests (volume is tiny anyway)
 
 def require_contact():
     if not CONTACT:
-        sys.exit("Set WIKIMEDIA_CONTACT (email or URL) — Wikimedia's UA policy "
-                 "requires a real contact.  export WIKIMEDIA_CONTACT='you@example.com'")
+        sys.exit("No contact for the User-Agent: scripts/site.conf has no DOMAIN, so set "
+                 "WIKIMEDIA_CONTACT (email or URL) — Wikimedia's UA policy requires one.")
 
 
 def api(**params):
