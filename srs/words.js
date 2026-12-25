@@ -1,5 +1,6 @@
 // /srs/words.html?deck=chong: review a graph word deck (srs/decks/<name>.json, built by
-// data/build-word-deck.py). Same log (shared/events.js) and scheduler (shared/srs-core.js)
+// data/build-word-deck.py). ?deck=mix reviews every word deck at once, interleaved and
+// with no new words (srs/plan.js mix); a card never says which deck it came from. Same log (shared/events.js) and scheduler (shared/srs-core.js)
 // as the letter decks on /srs/; only the faces differ, one clear question each
 // (board: split-card-faces):
 //   #read   the word → say it (back: the clip, pinyin, a photo, its context sentences)
@@ -42,6 +43,9 @@
   const shuffle = (xs) => xs.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
 
   let deck = null;
+  // Where an item lives: its own deck in the mix, else this deck. Events are logged under
+  // the home deck's set, and page links go to its page.
+  const home = (item) => item.home || deck;
   // {face, item, kind, look, card, shownAt, revealedAt, allowed: [rating index] | null}
   let current = null;
   let known = new Set(); // known item ids, as of the last render
@@ -101,33 +105,34 @@
     b.addEventListener('click', () => {
       g.hidden = false;
       b.hidden = true;
-      L.append('gloss', { set: deck.set, word: item.id });
+      L.append('gloss', { set: home(item).set, word: item.id });
     });
     return [b, g];
   }
 
   const fmtInterval = P.fmtInterval;
 
-  const retention = () => P.retention(deck.set);
+  const retention = () => P.retention(P.wordScope(deck.lang));
 
   // Back to where the item lives: a word's card on the topic page, a glyph's dossier. The
   // page logs `met` for words; a glyph link logs it on the click.
   function pageLink(item, label) {
     if (item.kind === 'glyph') {
       const a = el('a', { class: 'w-page', href: `/glyph/#${encodeURIComponent(item.text)}`, target: '_blank', rel: 'noopener' }, label);
-      a.addEventListener('click', () => L.append('met', { set: deck.set, item: item.id, src: 'link' }));
+      a.addEventListener('click', () => L.append('met', { set: home(item).set, item: item.id, src: 'link' }));
       return a;
     }
-    if (!deck.page) {
+    const page = home(item).page;
+    if (!page) {
       return null;
     }
-    const href = item.kind === 'word' ? `${deck.page}#w=${encodeURIComponent(item.text)}` : deck.page;
+    const href = item.kind === 'word' ? `${page}#w=${encodeURIComponent(item.text)}` : page;
     return el('a', { class: 'w-page', href, target: '_blank', rel: 'noopener' }, label);
   }
 
   // The header: this round's progress and today's minutes. Never a count of what's due.
   function stats() {
-    const t = S.todayTotals(L.all(), deck.set, Date.now());
+    const t = S.todayTotals(L.all(), deck.mixed ? P.wordScope(deck.lang) : deck.set, Date.now());
     const pips = el('span', { class: 'w-pips', 'aria-label': `${round.done} / ${ROUND}` },
       ...Array.from({ length: ROUND }, (_, i) => el('i', { class: i < round.done ? 'on' : null })));
     $('stats').replaceChildren(pips, el('span', { class: 'srs-min' }, ` ⏱ ${Math.round(t.ms / 60000)} 分钟`));
@@ -211,7 +216,7 @@
   }
 
   function newRound(state) {
-    const st = state || S.fold(FSRS, f, L.all(), deck.set);
+    const st = state || S.fold(FSRS, f, L.all(), P.wordScope(deck.lang));
     round = { done: 0, newItems: new Set(), knownAtStart: new Set(S.knownItems(FSRS, deck, st)) };
   }
 
@@ -398,7 +403,7 @@
     if (kind !== 'hear') {
       play(item.audio);
     }
-    L.append('exposure', { set: deck.set, item: item.id });
+    L.append('exposure', { set: home(item).set, item: item.id });
     const card = current.card || FSRS.createEmptyCard(new Date(now));
     // No Easy on a card's first showing: it would jump a never-seen card weeks ahead.
     const allowed = (current.allowed || [0, 1, 2, 3]).filter((i) => i !== 3 || card.state !== FSRS.State.New);
@@ -421,6 +426,9 @@
     const now = Date.now();
     const { look } = current;
     const logged = { mode: look.mode, photo: look.photo ? look.photo.file : null };
+    if (deck.mixed) {
+      logged.queue = 'mix';
+    }
     if (look.choices) {
       logged.choices = look.choices.map((it) => it.id);
       logged.picked = look.picked;
@@ -429,7 +437,7 @@
       logged.mistakes = look.mistakes;
     }
     L.append('review', {
-      set: deck.set, face: current.face, rating: r,
+      set: home(current.item).set, face: current.face, rating: r,
       ms_answer: current.revealedAt - current.shownAt, ms_total: now - current.shownAt,
       look: logged,
     });
@@ -471,8 +479,9 @@
       return;
     }
     const want = new URLSearchParams(location.search).get('deck');
-    const name = names.includes(want) ? want : names[0];
-    deck = await fetch(`decks/${name}.json`).then((r) => r.json());
+    const load = (n) => fetch(`decks/${n}.json`).then((r) => r.json());
+    deck = want === 'mix' ? P.mix(await Promise.all(names.map(load)))
+      : await load(names.includes(want) ? want : names[0]);
     document.title = `复习 · ${deck.title}`;
     window.LPChrome.setTitle(deck.title);
     if (deck.page) {

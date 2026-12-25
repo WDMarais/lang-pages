@@ -66,11 +66,13 @@
     const now = Date.now();
     const tiles = [];
     const names = (await getJSON('decks/index.json')) || [];
+    const decks = [];
     for (const name of names) {
       const deck = await getJSON(`decks/${name}.json`);
       if (!deck) {
         continue;
       }
+      decks.push(deck);
       const r = P.words(deck, now);
       const of = (k) => deck.items.filter((it) => it.kind === k);
       tiles.push(tile({
@@ -78,6 +80,21 @@
         gains: [...gain('认识的词', of('word'), r.known), ...gain('认识的字', of('glyph'), r.known)],
         href: `words.html?deck=${name}`,
         page: deck.page ? { href: deck.page, label: `${deck.title} 页 ↗` } : null,
+      }));
+    }
+    // The mixed round: every word deck of a language, reviews only, interleaved. With one
+    // deck it would repeat that deck's tile, so it shows from the second deck on.
+    for (const lang of [...new Set(decks.map((d) => d.lang))]) {
+      const same = decks.filter((d) => d.lang === lang);
+      if (same.length < 2) {
+        continue;
+      }
+      const deck = P.mix(same);
+      const r = P.words(deck, now);
+      tiles.unshift(tile({
+        deck, name: deck.title, lang: 'zh-CN', kind: `中文 · every deck, reviews only, mixed`, now, r,
+        gains: gain('认识的词', deck.items.filter((it) => it.kind === 'word'), r.known),
+        href: 'words.html?deck=mix',
       }));
     }
     for (const lang of LETTERS) {

@@ -41,15 +41,20 @@
 
   const itemOf = (face) => face.split('#')[0];
 
+  // `scope` picks the events that count: a set name (one deck's events), a predicate over
+  // the event (several decks sharing one memory: srs/plan.js wordScope), or nothing (all).
+  const inScope = (scope) => (typeof scope === 'function' ? scope : (e) => !scope || e.set === scope);
+
   // Every face's state from its review events, in time order.
   // Returns {face → {card, reviews, lapses, stumbles, ms, first, last}}.
   // `stumbles` counts Again once a face is past its first learning (in Review or
   // Relearning), since the item was last met outside the drill: a `met` event {set, item}
   // (the learner met the word on its page) resets it. planDay's cfg.leech reads it.
-  function fold(FSRS, f, events, set) {
+  function fold(FSRS, f, events, scope) {
     const out = {};
+    const keep = inScope(scope);
     const log = events
-      .filter((e) => (e.kind === 'review' || e.kind === 'met') && (!set || e.set === set))
+      .filter((e) => (e.kind === 'review' || e.kind === 'met') && keep(e))
       .sort((a, b) => a.t - b.t);
     for (const e of log) {
       if (e.kind === 'met') {
@@ -181,12 +186,13 @@
   }
 
   // Today's totals straight from the log (reviews and seconds), for the header.
-  function todayTotals(events, set, now) {
+  function todayTotals(events, scope, now) {
     const start = dayStart(now);
+    const keep = inScope(scope);
     let reviews = 0;
     let ms = 0;
     for (const e of events) {
-      if (e.kind === 'review' && e.set === set && e.t >= start) {
+      if (e.kind === 'review' && keep(e) && e.t >= start) {
         reviews++;
         ms += e.ms_total || 0;
       }
@@ -207,7 +213,7 @@
       .map((it) => it.id);
   }
 
-  const api = { scheduler, fold, planDay, todayTotals, dayStart, knownItems, LEARN_AHEAD_MS };
+  const api = { scheduler, inScope, fold, planDay, todayTotals, dayStart, knownItems, LEARN_AHEAD_MS };
   if (typeof module === 'object' && module.exports) {
     module.exports = api;
   } else {

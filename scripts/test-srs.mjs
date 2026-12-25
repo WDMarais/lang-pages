@@ -205,4 +205,53 @@ test('events: append, marks, export/import dedupes', () => {
   assert.equal(L.persistent, true);
 });
 
+// srs/plan.js, as the browser loads it: ts-fsrs, the core, the log, then the planner
+const pstore = {};
+const pw = {
+  localStorage: { getItem: (k) => pstore[k] ?? null, setItem: (k, v) => { pstore[k] = v; } },
+  console, Date, Math, JSON, Set, Map, Array, Error, Object, Number, String, Infinity,
+};
+pw.window = pw;
+pw.self = pw;
+pw.globalThis = pw;
+vm.createContext(pw);
+for (const file of ['shared/vendor/ts-fsrs-6.0.0.umd.js', 'shared/srs-core.js', 'shared/events.js', 'srs/plan.js']) {
+  vm.runInContext(readFileSync(root + file, 'utf8'), pw);
+}
+const P = pw.LPPlan;
+const PL = pw.LPEvents;
+const plain = (x) => JSON.parse(JSON.stringify(x)); // values from the sandbox's realm
+const word = (w) => ({ id: `w:${w}`, kind: 'word', text: w, faces: [`w:${w}#read`], photos: [] });
+const chong = { set: 'cn-chong', lang: 'cn', title: '虫', page: '/chong/', items: [word('蜂'), word('蚂蚁')] };
+const hk = { set: 'cn-hk', lang: 'cn', title: '空洞骑士', page: null, items: [word('蜂'), word('骨钉')] };
+const logReview = (set, face, t) => {
+  const e = { id: `${set}${face}${t}`, t, kind: 'review', set, face, rating: 3, ms_total: 3000 };
+  pstore['lp-events-v1'] = JSON.stringify([...JSON.parse(pstore['lp-events-v1'] || '[]'), e]);
+};
+
+test('word decks of one language share one memory; letters and other languages do not', () => {
+  logReview('cn-chong', 'w:蜂#read', T0);
+  logReview('ru-letters', 'w:骨钉#read', T0); // same id, other family: not counted
+  logReview('jp-mushi', 'w:蚂蚁#read', T0); // same id, other language: not counted
+  const { state, plan } = P.words(hk, T0 + 2 * DAY);
+  assert.deepEqual(Object.keys(state), ['w:蜂#read']);
+  assert.deepEqual(plan.due, ['w:蜂#read']); // learned in 虫, due in the HK deck
+  assert.deepEqual(plan.newItems, ['w:骨钉']); // 蜂 is not new here
+});
+
+test('the retention setting is shared across a language\'s word decks', () => {
+  PL.append('setting', { set: 'cn-chong', key: 'retention', value: 0.85 });
+  assert.equal(P.retention(P.wordScope('cn')), 0.85);
+  assert.equal(P.retention('ru-letters'), 0.9);
+});
+
+test('mix: each item once with its home deck; reviews only, no new words', () => {
+  const m = P.mix([chong, hk]);
+  assert.deepEqual(plain(m.items.map((it) => [it.id, it.home.set])),
+    [['w:蜂', 'cn-chong'], ['w:蚂蚁', 'cn-chong'], ['w:骨钉', 'cn-hk']]);
+  const { plan } = P.words(m, T0 + 2 * DAY);
+  assert.deepEqual(plain(plan.newItems), []);
+  assert.equal(plan.next, 'w:蜂#read');
+});
+
 console.log(`srs: ${n} test(s) passed`);

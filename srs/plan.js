@@ -2,11 +2,19 @@
 // so the hub's "a round is ready" is the reviewer's own answer. Reads the log
 // (shared/events.js) through the core (shared/srs-core.js); no DOM.
 //
-// LPPlan.words(deck, now)    a graph word deck (srs/decks/<name>.json)
+// LPPlan.words(deck, now)    a graph word deck (srs/decks/<name>.json), or LPPlan.mix(decks)
 // LPPlan.letters(deck, now)  a letter deck (atoms/<lang>/deck.json); no leeches yet: a letter
 //                            has no topic page to meet it on again
 // Each returns {f, state, known: Set, plan}; LPPlan.nextDue(plan, state, now) is the
 // soonest time a face outside the drill's leeches comes due (null if none).
+//
+// One memory per language (board: deck-tells-and-linking-sentences). A word deck's set is
+// `<lang>-<name>` (cn-chong); its state is folded from every word deck of that language
+// (wordScope), so 蜂 learned in 虫 is known wherever it turns up. Item ids (w:蜂, g:虫) are
+// the same across decks; the language prefix keeps a later JP 昆虫 apart from the CN one.
+// Letter decks (`<lang>-letters`) keep their own memory. A topic deck introduces its words;
+// the mixed deck (mix) only reviews, interleaving every word deck so no deck's theme is
+// the answer.
 
 (function (root) {
   const FSRS = root.FSRS;
@@ -16,8 +24,15 @@
   const WORDS = { newPerDay: 10, round: 15, maxLoad: 30, leech: 3, retentions: [0.85, 0.9, 0.95] };
   const LETTERS = { newPerDay: 10, round: 15, maxLoad: 30 };
 
-  function retention(set) {
-    const s = L.all((e) => e.kind === 'setting' && e.set === set && e.key === 'retention').pop();
+  // The events that make up a word deck's memory: every word deck of its language.
+  function wordScope(lang) {
+    return (e) => typeof e.set === 'string' && e.set.startsWith(lang + '-') && e.set !== lang + '-letters';
+  }
+
+  // The retention target: the latest setting in `scope` (a set name or wordScope).
+  function retention(scope) {
+    const keep = S.inScope(scope);
+    const s = L.all((e) => e.kind === 'setting' && e.key === 'retention' && keep(e)).pop();
     return s && WORDS.retentions.includes(s.value) ? s.value : 0.9;
   }
 
@@ -61,12 +76,31 @@
   }
 
   function words(deck, now) {
-    const f = S.scheduler(FSRS, { retention: retention(deck.set) });
-    const state = S.fold(FSRS, f, L.all(), deck.set);
+    const scope = wordScope(deck.lang);
+    const f = S.scheduler(FSRS, { retention: retention(scope) });
+    const state = S.fold(FSRS, f, L.all(), scope);
     const known = new Set(S.knownItems(FSRS, deck, state));
-    const plan = S.planDay(f, drillDeck(deck, state, known, now), state, L.marks(deck.set), now,
-      { newPerDay: WORDS.newPerDay, maxLoad: WORDS.maxLoad, leech: WORDS.leech, priority: metOrder(deck.set) });
+    const plan = S.planDay(f, drillDeck(deck, state, known, now), state, L.marks(scope), now,
+      { newPerDay: deck.mixed ? 0 : WORDS.newPerDay, maxLoad: WORDS.maxLoad, leech: WORDS.leech,
+        priority: metOrder(deck.set) });
     return { f, state, known, plan };
+  }
+
+  // Every word deck of one language as one review-only deck: each item once (the first deck
+  // holding it), carrying `home` (its deck's set, page, title) for logging and page links.
+  function mix(decks) {
+    const lang = decks[0].lang;
+    const seen = new Set();
+    const items = [];
+    for (const d of decks.filter((x) => x.lang === lang)) {
+      for (const it of d.items) {
+        if (!seen.has(it.id)) {
+          seen.add(it.id);
+          items.push({ ...it, home: { set: d.set, page: d.page, title: d.title } });
+        }
+      }
+    }
+    return { set: `${lang}-mix`, lang, title: '混合', page: null, goals: [], mixed: true, items };
   }
 
   // Plain mode asks one question, letter → its sound: only the #recognise faces of letters
@@ -106,5 +140,5 @@
     return d < 30 ? Math.round(d) + ' d' : (d / 30).toFixed(1) + ' mo';
   }
 
-  root.LPPlan = { WORDS, LETTERS, retention, metOrder, drillDeck, words, plainLetters, letters, nextDue, fmtInterval };
+  root.LPPlan = { WORDS, LETTERS, wordScope, retention, mix, metOrder, drillDeck, words, plainLetters, letters, nextDue, fmtInterval };
 })(typeof self !== 'undefined' ? self : this);

@@ -94,11 +94,13 @@
     return added;
   }
 
-  // The latest mark per item: {item → status}. A null status clears it.
-  function marks(set) {
+  // The latest mark per item: {item → status}. A null status clears it. `scope` is a set
+  // name, a predicate over the event (srs/plan.js wordScope), or nothing (every set).
+  function marks(scope) {
     const out = {};
+    const keep = typeof scope === 'function' ? scope : (e) => !scope || e.set === scope;
     for (const e of load()) {
-      if (e.kind === 'mark' && (!set || e.set === set)) {
+      if (e.kind === 'mark' && keep(e)) {
         if (e.status) {
           out[e.item] = e.status;
         } else {
