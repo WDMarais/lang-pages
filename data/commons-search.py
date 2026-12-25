@@ -9,6 +9,7 @@ thumbnails straight from Commons, and only the photos picked there get fetched f
 
     python3 data/commons-search.py data/jie-mian-pictures.json data/.cache/jie-mian/candidates.json -n 6
     python3 data/commons-search.py SPEC OUT --only cut-01 paste-01     # redo some keys, keep the rest
+    python3 data/commons-search.py SPEC OUT --only … --categories-only  # while search refuses bots
 
 Spec: {"_note": …, "_exclude": [title fragments never to show], "<key>": ["query", …], …}.
 A query "Category:<name>" takes that category's files instead of a word search. -n is the number of hits kept per
@@ -123,6 +124,9 @@ def main():
     ap.add_argument("-n", type=int, default=6)
     ap.add_argument("--only", nargs="*", help="keys to (re)search; the others are kept from OUT")
     ap.add_argument("--delay", type=float, default=2.0, help="seconds between Commons requests (default 2)")
+    ap.add_argument("--categories-only", action="store_true",
+                    help="skip word searches (Commons' search can refuse bots for hours; "
+                         "category lookups don't go through it). Re-run without it later.")
     a = ap.parse_args()
     fr = fetch_referent()
     fr.DELAY = a.delay   # fetch-referent's api() sleeps this long after each request
@@ -144,6 +148,11 @@ def main():
     for key, queries in spec.items():
         if a.only is not None and key not in a.only:
             continue
+        if a.categories_only:
+            queries = [q for q in queries if q.startswith("Category:")]
+            if not queries:
+                print(f"{key}: no category, skipped", file=sys.stderr)
+                continue
         have[key] = candidates(fr, queries, a.n, exclude)
         save()
         print(f"{key}: {len(have[key])}", file=sys.stderr)
