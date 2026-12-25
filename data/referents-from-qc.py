@@ -150,6 +150,8 @@ def main():
         refslug = rid[2:]
         src = d.get("source", "")
         skey, tkey = imaging.source_key(src), imaging.title_key(d.get("title", ""))
+        if imaging.generic_title(tkey, slug, refslug):
+            tkey = ""             # a bare label is no evidence of a repeat; the picture check still runs
         if src and skey in existing_sources.get(refslug, set()):
             skipped.append((d, f"already folded into r:{refslug}"))
             continue

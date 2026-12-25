@@ -66,6 +66,13 @@ def title_key(title):
     return re.sub(r"[\W_]+", "", t.lower())
 
 
+def generic_title(key, *labels):
+    """True when a title key is just one of `labels` (a bare "Bamboo" or "sheeps"):
+    such a title says nothing about which picture it is, so it is no sign of a repeat."""
+    names = {title_key(w) for w in labels if w}
+    return key in names | {n + "s" for n in names}
+
+
 def phash(path):
     """ImageMagick's channel perceptual hash (42 floats), from a 256px thumbnail so a
     large original is as quick as a shipped WebP. None for vectors / unreadable files."""

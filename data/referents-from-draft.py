@@ -75,10 +75,14 @@ def candidates(rad, notes, have_sources=()):
         why = "★ is off the top tier" if notes.get("lead") else "no ★ lead in notes.json"
         print(f"  {rad['num']} {rad['glyph']}: {why} — using the first touchstone", file=sys.stderr)
     order = ([first] if first else []) + [im for im in keep if im is not first]
+    # A bare label for a title ("Bamboo", "sheep" on Flickr) says nothing about which
+    # picture it is, so it is no evidence of a repeat; the fold's picture check still runs.
     seen, out = set(have_sources), []
     for im in order:
-        keys = {imaging.source_key(im["source"]), "title:" + imaging.title_key(im.get("title", ""))}
-        keys.discard("title:")
+        keys = {imaging.source_key(im["source"])}
+        title = imaging.title_key(im.get("title", ""))
+        if title and not imaging.generic_title(title, rad.get("slug"), rad.get("meaning")):
+            keys.add("title:" + title)
         if keys & seen:
             continue
         seen |= keys
