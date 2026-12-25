@@ -124,7 +124,7 @@ def thumbnail(src, dst, size, kind):
         return False
 
 
-def sheet(num, folder, out, cols, size, big_mb, draw):
+def sheet(num, folder, out, cols, size, big_mb, draw, only=None):
     print(f"===== {folder.name}")
     meta = load_meta(folder)
     imgdir = folder / "images"
@@ -139,6 +139,8 @@ def sheet(num, folder, out, cols, size, big_mb, draw):
         shutil.rmtree(tdir, ignore_errors=True)
         tdir.mkdir(parents=True)
     for f in sorted(set(files) | set(meta), key=contributor_rank):
+        if only and only not in f:
+            continue  # dup check above still sees the whole folder
         m = meta.get(f, {})
         flags = []
         if f not in files:
@@ -182,6 +184,7 @@ def main():
     ap.add_argument("--size", type=int, default=220, help="thumbnail edge in px")
     ap.add_argument("--big", type=float, default=8, help="flag files over this many MB")
     ap.add_argument("--no-sheet", action="store_true", help="listing only, no thumbnails")
+    ap.add_argument("--only", metavar="SUBSTR", help="list and draw only files whose name contains this (e.g. lmar-2026-12); duplicates are still checked against the whole folder")
     args = ap.parse_args()
 
     briefs = load_brief(args.pack, args.out)
@@ -190,7 +193,7 @@ def main():
         if not folder:
             print(f"===== {num}: no pack folder")
         else:
-            sheet(num, folder, args.out, args.cols, args.size, args.big, not args.no_sheet)
+            sheet(num, folder, args.out, args.cols, args.size, args.big, not args.no_sheet, args.only)
         for line in briefs.get(num, []):
             print(f"  brief: {line}")
     return 0
