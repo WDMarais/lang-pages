@@ -5,7 +5,8 @@
     python3 data/build-word-deck.py chong      # one deck
 
 A deck source lists items in teaching order: {"w": surface} for a words.json word (with
-"ref": slug to show that referent's photos instead of the word's own, when it has none), or
+"ref": slug to show that referent's photos instead of the word's own, when it has none;
+"icon": an IconPark name, for a screen word, shown before any photos), or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
 photos (no `ref`: no photo). Each item gets its faces (one clear question each; board:
 split-card-faces):
@@ -43,6 +44,17 @@ import sentences_io
 
 SRC = DATA / "decks"
 OUT = ROOT / "srs" / "decks"
+
+
+ICONS = ROOT / "shared" / "icons" / "park"
+
+
+def icon(name):
+    """An IconPark icon as a photo entry (scripts/icon-park.mjs renders the deck's icons):
+    for a screen word (暂停, 点赞) the icon is what you see, so it leads the photos."""
+    return {"file": f"{name}.svg", "src": f"shared/icons/park/{name}.svg", "kind": "icon",
+            "credit": "IconPark (ByteDance)", "license": "Apache-2.0",
+            "source": "https://github.com/bytedance/IconPark"}
 
 
 def photos(refs, slug):
@@ -127,6 +139,10 @@ def build(name, nodes, words, refs, sents):
             if "ref" in it and it["ref"] not in refs:
                 errors.append(f"word {it['w']}: referent {it['ref']} not in referents.json")
             pics = photos(refs, it.get("ref") or word.get("denotes", ""))
+            if "icon" in it:
+                if not (ICONS / f"{it['icon']}.svg").exists():
+                    errors.append(f"word {it['w']}: icon {it['icon']} not rendered (node scripts/icon-park.mjs)")
+                pics = [icon(it["icon"])] + pics
             items.append({
                 "id": f"w:{it['w']}", "kind": "word",
                 "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#sense", f"w:{it['w']}#see"] if pics else []),

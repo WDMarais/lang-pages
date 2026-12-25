@@ -24,6 +24,8 @@
 .w-picks { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .6rem; }
 .w-pick { position: relative; padding: 0; border: 3px solid var(--border); border-radius: 10px; background: var(--white); cursor: pointer; overflow: hidden; aspect-ratio: 4 / 3; }
 .w-pick img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-photo.icon { box-sizing: border-box; width: 12rem; height: 12rem; padding: 1.5rem; background: var(--white); border: 1px solid var(--border); }
+.w-pick img.icon { object-fit: contain; padding: 18%; box-sizing: border-box; background: var(--white); }
 .w-pick .key { position: absolute; top: .2rem; left: .4rem; font-size: .9rem; color: var(--white); text-shadow: 0 0 3px #000; }
 .w-pick.right { border-color: #2E7D32; }
 .w-pick.wrong { border-color: var(--red); opacity: .7; }
@@ -73,6 +75,6 @@
 <script src="../shared/srs-core.js?v=4"></script>
 <script src="plan.js?v=3"></script>
 <script src="chrome.js"></script>
-<script src="words.js?v=6"></script>
+<script src="words.js?v=7"></script>
 </body>
 </html>

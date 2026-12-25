@@ -85,13 +85,24 @@
       "id": "w:剪切",
       "kind": "word",
       "faces": [
-        "w:剪切#read"
+        "w:剪切#read",
+        "w:剪切#sense",
+        "w:剪切#see"
       ],
       "text": "剪切",
       "reading": "jiǎnqiē",
       "gloss": "to cut (text, files)",
       "audio": "cn/jian3qie1",
-      "photos": []
+      "photos": [
+        {
+          "file": "scissors.svg",
+          "src": "shared/icons/park/scissors.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:切",
@@ -122,13 +133,24 @@
       "id": "w:粘贴",
       "kind": "word",
       "faces": [
-        "w:粘贴#read"
+        "w:粘贴#read",
+        "w:粘贴#sense",
+        "w:粘贴#see"
       ],
       "text": "粘贴",
       "reading": "zhāntiē",
       "gloss": "to paste",
       "audio": "cn/zhan1tie1",
-      "photos": []
+      "photos": [
+        {
+          "file": "clipboard.svg",
+          "src": "shared/icons/park/clipboard.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:粘",
@@ -211,13 +233,24 @@
       "id": "w:文件",
       "kind": "word",
       "faces": [
-        "w:文件#read"
+        "w:文件#read",
+        "w:文件#sense",
+        "w:文件#see"
       ],
       "text": "文件",
       "reading": "wénjiàn",
       "gloss": "document; file",
       "audio": "cn/wen2jian4",
-      "photos": []
+      "photos": [
+        {
+          "file": "file-text.svg",
+          "src": "shared/icons/park/file-text.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:文",
@@ -287,13 +320,24 @@
       "id": "w:复制",
       "kind": "word",
       "faces": [
-        "w:复制#read"
+        "w:复制#read",
+        "w:复制#sense",
+        "w:复制#see"
       ],
       "text": "复制",
       "reading": "fùzhì",
       "gloss": "to copy",
       "audio": "cn/fu4zhi4",
-      "photos": []
+      "photos": [
+        {
+          "file": "copy.svg",
+          "src": "shared/icons/park/copy.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:复",
@@ -324,6 +368,25 @@
         }
       ],
       "audio": "cn/fu4"
+    },
+    {
+      "id": "g:一",
+      "kind": "glyph",
+      "faces": [
+        "g:一#write"
+      ],
+      "text": "一",
+      "reading": "yī",
+      "gloss": "one",
+      "note": "一横 · 最简单的汉字 · 也是笔画「横」",
+      "parts": [
+        {
+          "g": "㇐",
+          "reading": "héng",
+          "gloss": "horizontal stroke"
+        }
+      ],
+      "audio": "cn/yi1"
     },
     {
       "id": "g:制",
@@ -497,13 +560,24 @@
       "id": "w:回收站",
       "kind": "word",
       "faces": [
-        "w:回收站#read"
+        "w:回收站#read",
+        "w:回收站#sense",
+        "w:回收站#see"
       ],
       "text": "回收站",
       "reading": "huíshōuzhàn",
       "gloss": "recycle bin",
       "audio": "cn/hui2shou1zhan4",
-      "photos": []
+      "photos": [
+        {
+          "file": "recycle-bin.svg",
+          "src": "shared/icons/park/recycle-bin.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:口",
@@ -629,13 +703,24 @@
       "id": "w:删除",
       "kind": "word",
       "faces": [
-        "w:删除#read"
+        "w:删除#read",
+        "w:删除#sense",
+        "w:删除#see"
       ],
       "text": "删除",
       "reading": "shānchú",
       "gloss": "to delete",
       "audio": "cn/shan1chu2",
-      "photos": []
+      "photos": [
+        {
+          "file": "delete.svg",
+          "src": "shared/icons/park/delete.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:删",
@@ -1055,13 +1140,24 @@
       "id": "w:存档",
       "kind": "word",
       "faces": [
-        "w:存档#read"
+        "w:存档#read",
+        "w:存档#sense",
+        "w:存档#see"
       ],
       "text": "存档",
       "reading": "cúndàng",
       "gloss": "save file; to save a game",
       "audio": "cn/cun2dang4",
-      "photos": []
+      "photos": [
+        {
+          "file": "save.svg",
+          "src": "shared/icons/park/save.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:档",
@@ -1092,13 +1188,24 @@
       "id": "w:退出",
       "kind": "word",
       "faces": [
-        "w:退出#read"
+        "w:退出#read",
+        "w:退出#sense",
+        "w:退出#see"
       ],
       "text": "退出",
       "reading": "tuìchū",
       "gloss": "to exit; to quit",
       "audio": "cn/tui4chu1",
-      "photos": []
+      "photos": [
+        {
+          "file": "logout.svg",
+          "src": "shared/icons/park/logout.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:退",
@@ -1183,13 +1290,24 @@
       "id": "w:关闭",
       "kind": "word",
       "faces": [
-        "w:关闭#read"
+        "w:关闭#read",
+        "w:关闭#sense",
+        "w:关闭#see"
       ],
       "text": "关闭",
       "reading": "guānbì",
       "gloss": "to close; to shut down",
       "audio": "cn/guan1bi4",
-      "photos": []
+      "photos": [
+        {
+          "file": "close.svg",
+          "src": "shared/icons/park/close.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:关",
@@ -1245,13 +1363,24 @@
       "id": "w:窗口",
       "kind": "word",
       "faces": [
-        "w:窗口#read"
+        "w:窗口#read",
+        "w:窗口#sense",
+        "w:窗口#see"
       ],
       "text": "窗口",
       "reading": "chuāngkǒu",
       "gloss": "window",
       "audio": "cn/chuang1kou3",
-      "photos": []
+      "photos": [
+        {
+          "file": "browser.svg",
+          "src": "shared/icons/park/browser.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:窗",
@@ -1503,13 +1632,24 @@
       "id": "w:点击",
       "kind": "word",
       "faces": [
-        "w:点击#read"
+        "w:点击#read",
+        "w:点击#sense",
+        "w:点击#see"
       ],
       "text": "点击",
       "reading": "diǎnjī",
       "gloss": "to click",
       "audio": "cn/dian3ji1",
-      "photos": []
+      "photos": [
+        {
+          "file": "click.svg",
+          "src": "shared/icons/park/click.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:点",
@@ -1617,13 +1757,24 @@
       "id": "w:继续",
       "kind": "word",
       "faces": [
-        "w:继续#read"
+        "w:继续#read",
+        "w:继续#sense",
+        "w:继续#see"
       ],
       "text": "继续",
       "reading": "jìxù",
       "gloss": "to continue",
       "audio": "cn/ji4xu4",
-      "photos": []
+      "photos": [
+        {
+          "file": "play-one.svg",
+          "src": "shared/icons/park/play-one.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:继",
@@ -1761,13 +1912,24 @@
       "id": "w:暂停",
       "kind": "word",
       "faces": [
-        "w:暂停#read"
+        "w:暂停#read",
+        "w:暂停#sense",
+        "w:暂停#see"
       ],
       "text": "暂停",
       "reading": "zàntíng",
       "gloss": "to pause",
       "audio": "cn/zan4ting2",
-      "photos": []
+      "photos": [
+        {
+          "file": "pause.svg",
+          "src": "shared/icons/park/pause.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:暂",
@@ -1839,13 +2001,24 @@
       "id": "w:加载",
       "kind": "word",
       "faces": [
-        "w:加载#read"
+        "w:加载#read",
+        "w:加载#sense",
+        "w:加载#see"
       ],
       "text": "加载",
       "reading": "jiāzài",
       "gloss": "to load (data)",
       "audio": "cn/jia1zai4",
-      "photos": []
+      "photos": [
+        {
+          "file": "loading.svg",
+          "src": "shared/icons/park/loading.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:加",
@@ -1891,13 +2064,24 @@
       "id": "w:下载",
       "kind": "word",
       "faces": [
-        "w:下载#read"
+        "w:下载#read",
+        "w:下载#sense",
+        "w:下载#see"
       ],
       "text": "下载",
       "reading": "xiàzài",
       "gloss": "to download",
       "audio": "cn/xia4zai4",
-      "photos": []
+      "photos": [
+        {
+          "file": "download.svg",
+          "src": "shared/icons/park/download.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:下",
@@ -1928,13 +2112,24 @@
       "id": "w:安装",
       "kind": "word",
       "faces": [
-        "w:安装#read"
+        "w:安装#read",
+        "w:安装#sense",
+        "w:安装#see"
       ],
       "text": "安装",
       "reading": "ānzhuāng",
       "gloss": "to install",
       "audio": "cn/an1zhuang1",
-      "photos": []
+      "photos": [
+        {
+          "file": "install.svg",
+          "src": "shared/icons/park/install.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:装",
@@ -1980,13 +2175,24 @@
       "id": "w:更新",
       "kind": "word",
       "faces": [
-        "w:更新#read"
+        "w:更新#read",
+        "w:更新#sense",
+        "w:更新#see"
       ],
       "text": "更新",
       "reading": "gèngxīn",
       "gloss": "to update",
       "audio": "cn/geng4xin1",
-      "photos": []
+      "photos": [
+        {
+          "file": "update-rotation.svg",
+          "src": "shared/icons/park/update-rotation.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:更",
@@ -2138,13 +2344,24 @@
       "id": "w:音量",
       "kind": "word",
       "faces": [
-        "w:音量#read"
+        "w:音量#read",
+        "w:音量#sense",
+        "w:音量#see"
       ],
       "text": "音量",
       "reading": "yīnliàng",
       "gloss": "volume (sound)",
       "audio": "cn/yin1liang4",
-      "photos": []
+      "photos": [
+        {
+          "file": "volume-notice.svg",
+          "src": "shared/icons/park/volume-notice.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:音",
@@ -2199,13 +2416,24 @@
       "id": "w:静音",
       "kind": "word",
       "faces": [
-        "w:静音#read"
+        "w:静音#read",
+        "w:静音#sense",
+        "w:静音#see"
       ],
       "text": "静音",
       "reading": "jìngyīn",
       "gloss": "mute",
       "audio": "cn/jing4yin1",
-      "photos": []
+      "photos": [
+        {
+          "file": "volume-mute.svg",
+          "src": "shared/icons/park/volume-mute.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:静",
@@ -2251,13 +2479,24 @@
       "id": "w:密码",
       "kind": "word",
       "faces": [
-        "w:密码#read"
+        "w:密码#read",
+        "w:密码#sense",
+        "w:密码#see"
       ],
       "text": "密码",
       "reading": "mìmǎ",
       "gloss": "password",
       "audio": "cn/mi4ma3",
-      "photos": []
+      "photos": [
+        {
+          "file": "lock.svg",
+          "src": "shared/icons/park/lock.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:密",
@@ -2332,13 +2571,24 @@
       "id": "w:返回",
       "kind": "word",
       "faces": [
-        "w:返回#read"
+        "w:返回#read",
+        "w:返回#sense",
+        "w:返回#see"
       ],
       "text": "返回",
       "reading": "fǎnhuí",
       "gloss": "to go back; to return",
       "audio": "cn/fan3hui2",
-      "photos": []
+      "photos": [
+        {
+          "file": "return.svg",
+          "src": "shared/icons/park/return.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
     },
     {
       "id": "g:返",
@@ -2378,6 +2628,237 @@
       "words": [
         "w:返回"
       ]
+    },
+    {
+      "id": "w:扫一扫",
+      "kind": "word",
+      "faces": [
+        "w:扫一扫#read",
+        "w:扫一扫#sense",
+        "w:扫一扫#see"
+      ],
+      "text": "扫一扫",
+      "reading": "sǎoyìsǎo",
+      "gloss": "scan",
+      "audio": "cn/sao3yi4sao3",
+      "photos": [
+        {
+          "file": "scan-code.svg",
+          "src": "shared/icons/park/scan-code.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
+    },
+    {
+      "id": "w:红包",
+      "kind": "word",
+      "faces": [
+        "w:红包#read",
+        "w:红包#sense",
+        "w:红包#see"
+      ],
+      "text": "红包",
+      "reading": "hóngbāo",
+      "gloss": "red-envelope",
+      "audio": "cn/hong2bao1",
+      "photos": [
+        {
+          "file": "red-envelope.svg",
+          "src": "shared/icons/park/red-envelope.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
+    },
+    {
+      "id": "g:红",
+      "kind": "glyph",
+      "faces": [
+        "g:红#parts",
+        "g:红#write"
+      ],
+      "text": "红",
+      "reading": "hóng",
+      "gloss": "red",
+      "note": "红色、红烧、红酒 · 纟 + 工（工表声）· 繁体作紅",
+      "parts": [
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "工",
+          "reading": "gōng",
+          "gloss": "work; labour"
+        }
+      ],
+      "audio": "cn/hong2"
+    },
+    {
+      "id": "g:包",
+      "kind": "glyph",
+      "faces": [
+        "g:包#parts",
+        "g:包#write"
+      ],
+      "text": "包",
+      "reading": "bāo",
+      "gloss": "wrap; bundle; bag",
+      "note": "包起来、书包、面包 · 勹 + 巳",
+      "parts": [
+        {
+          "g": "勹",
+          "reading": "bāo",
+          "gloss": "wrap (enclosing component)"
+        },
+        {
+          "g": "巳",
+          "reading": "sì",
+          "gloss": "the 6th earthly branch (snake)"
+        }
+      ],
+      "audio": "cn/bao1"
+    },
+    {
+      "id": "w:点赞",
+      "kind": "word",
+      "faces": [
+        "w:点赞#read",
+        "w:点赞#sense",
+        "w:点赞#see"
+      ],
+      "text": "点赞",
+      "reading": "diǎnzàn",
+      "gloss": "like",
+      "audio": "cn/dian3zan4",
+      "photos": [
+        {
+          "file": "thumbs-up.svg",
+          "src": "shared/icons/park/thumbs-up.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
+    },
+    {
+      "id": "w:收藏",
+      "kind": "word",
+      "faces": [
+        "w:收藏#read",
+        "w:收藏#sense",
+        "w:收藏#see"
+      ],
+      "text": "收藏",
+      "reading": "shōucáng",
+      "gloss": "favourite",
+      "audio": "cn/shou1cang2",
+      "photos": [
+        {
+          "file": "star.svg",
+          "src": "shared/icons/park/star.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
+    },
+    {
+      "id": "w:转发",
+      "kind": "word",
+      "faces": [
+        "w:转发#read",
+        "w:转发#sense",
+        "w:转发#see"
+      ],
+      "text": "转发",
+      "reading": "zhuǎnfā",
+      "gloss": "forward",
+      "audio": "cn/zhuan3fa1",
+      "photos": [
+        {
+          "file": "share.svg",
+          "src": "shared/icons/park/share.svg",
+          "kind": "icon",
+          "credit": "IconPark (ByteDance)",
+          "license": "Apache-2.0",
+          "source": "https://github.com/bytedance/IconPark"
+        }
+      ]
+    },
+    {
+      "id": "g:发",
+      "kind": "glyph",
+      "faces": [
+        "g:发#parts",
+        "g:发#write"
+      ],
+      "text": "发",
+      "reading": "fā",
+      "gloss": "send; send out, emit, issue; develop; hair (fà)",
+      "note": "发送、出发、发现、头发(fà) · 形近「友」+ 丶（首笔为撇折）· 繁体作發（送出）/ 髮（头发）",
+      "parts": [
+        {
+          "g": "𠂇",
+          "reading": "",
+          "gloss": "left-hand component"
+        },
+        {
+          "g": "又",
+          "reading": "yòu",
+          "gloss": "again; also; anyway"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        }
+      ],
+      "audio": "cn/fa1"
+    },
+    {
+      "id": "w:小程序",
+      "kind": "word",
+      "faces": [
+        "w:小程序#read"
+      ],
+      "text": "小程序",
+      "reading": "xiǎochéngxù",
+      "gloss": "mini-program",
+      "audio": "cn/xiao3cheng2xu4",
+      "photos": []
+    },
+    {
+      "id": "g:小",
+      "kind": "glyph",
+      "faces": [
+        "g:小#write"
+      ],
+      "text": "小",
+      "reading": "xiǎo",
+      "gloss": "small; little",
+      "note": "康熙部首 42 · 与「大」相对 · 象形",
+      "parts": [
+        {
+          "g": "亅",
+          "reading": "shùgōu",
+          "gloss": "vertical hook"
+        },
+        {
+          "g": "八",
+          "reading": "bā",
+          "gloss": "eight"
+        }
+      ],
+      "audio": "cn/xiao3"
     }
   ]
 }

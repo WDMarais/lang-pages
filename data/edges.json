@@ -28490,6 +28490,101 @@
       "kind": "denotes"
     },
     {
+      "from": "g:扫",
+      "to": "w:扫一扫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:一",
+      "to": "w:扫一扫@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:扫一扫@cn",
+      "to": "r:scan",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:红",
+      "to": "w:红包@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:包",
+      "to": "w:红包@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:红包@cn",
+      "to": "r:red-envelope",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:点",
+      "to": "w:点赞@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:赞",
+      "to": "w:点赞@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:点赞@cn",
+      "to": "r:thumbs-up",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:收",
+      "to": "w:收藏@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:藏",
+      "to": "w:收藏@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:收藏@cn",
+      "to": "r:favourite",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:转",
+      "to": "w:转发@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:发",
+      "to": "w:转发@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:转发@cn",
+      "to": "r:forward-message",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:小",
+      "to": "w:小程序@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:程",
+      "to": "w:小程序@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:序",
+      "to": "w:小程序@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:小程序@cn",
+      "to": "r:mini-program",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"

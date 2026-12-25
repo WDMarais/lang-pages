@@ -13,10 +13,12 @@
       "s": "jm-cut-01-cn"
     },
     {
-      "w": "剪切"
+      "w": "剪切",
+      "icon": "scissors"
     },
     {
-      "w": "粘贴"
+      "w": "粘贴",
+      "icon": "clipboard"
     },
     {
       "s": "jm-cut-02-cn"
@@ -25,13 +27,15 @@
       "s": "jm-paste-01-cn"
     },
     {
-      "w": "文件"
+      "w": "文件",
+      "icon": "file-text"
     },
     {
       "s": "jm-paste-02-cn"
     },
     {
-      "w": "复制"
+      "w": "复制",
+      "icon": "copy"
     },
     {
       "s": "jm-copy-01-cn"
@@ -46,13 +50,15 @@
       "s": "jm-drag-01-cn"
     },
     {
-      "w": "回收站"
+      "w": "回收站",
+      "icon": "recycle-bin"
     },
     {
       "s": "jm-drag-02-cn"
     },
     {
-      "w": "删除"
+      "w": "删除",
+      "icon": "delete"
     },
     {
       "s": "jm-delete-01-cn"
@@ -85,10 +91,12 @@
       "s": "jm-save-01-cn"
     },
     {
-      "w": "存档"
+      "w": "存档",
+      "icon": "save"
     },
     {
-      "w": "退出"
+      "w": "退出",
+      "icon": "logout"
     },
     {
       "s": "jm-save-02-cn"
@@ -97,10 +105,12 @@
       "s": "jm-quit-01-cn"
     },
     {
-      "w": "关闭"
+      "w": "关闭",
+      "icon": "close"
     },
     {
-      "w": "窗口"
+      "w": "窗口",
+      "icon": "browser"
     },
     {
       "s": "jm-shut-01-cn"
@@ -118,7 +128,8 @@
       "w": "鼠标"
     },
     {
-      "w": "点击"
+      "w": "点击",
+      "icon": "click"
     },
     {
       "s": "jm-click-01-cn"
@@ -127,7 +138,8 @@
       "w": "休息"
     },
     {
-      "w": "继续"
+      "w": "继续",
+      "icon": "play-one"
     },
     {
       "s": "jm-rest-01-cn"
@@ -136,28 +148,33 @@
       "w": "键盘"
     },
     {
-      "w": "暂停"
+      "w": "暂停",
+      "icon": "pause"
     },
     {
       "s": "jm-pause-01-cn"
     },
     {
-      "w": "加载"
+      "w": "加载",
+      "icon": "loading"
     },
     {
       "s": "jm-load-01-cn"
     },
     {
-      "w": "下载"
+      "w": "下载",
+      "icon": "download"
     },
     {
-      "w": "安装"
+      "w": "安装",
+      "icon": "install"
     },
     {
       "s": "jm-download-01-cn"
     },
     {
-      "w": "更新"
+      "w": "更新",
+      "icon": "update-rotation"
     },
     {
       "s": "jm-update-01-cn"
@@ -169,25 +186,52 @@
       "s": "jm-bright-02-cn"
     },
     {
-      "w": "音量"
+      "w": "音量",
+      "icon": "volume-notice"
     },
     {
-      "w": "静音"
+      "w": "静音",
+      "icon": "volume-mute"
     },
     {
       "s": "jm-mute-01-cn"
     },
     {
-      "w": "密码"
+      "w": "密码",
+      "icon": "lock"
     },
     {
       "s": "jm-password-01-cn"
     },
     {
-      "w": "返回"
+      "w": "返回",
+      "icon": "return"
     },
     {
       "s": "jm-back-01-cn"
+    },
+    {
+      "w": "扫一扫",
+      "icon": "scan-code"
+    },
+    {
+      "w": "红包",
+      "icon": "red-envelope"
+    },
+    {
+      "w": "点赞",
+      "icon": "thumbs-up"
+    },
+    {
+      "w": "收藏",
+      "icon": "star"
+    },
+    {
+      "w": "转发",
+      "icon": "share"
+    },
+    {
+      "w": "小程序"
     }
   ]
 }

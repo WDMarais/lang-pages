@@ -88,12 +88,17 @@
     return b;
   }
 
+  // A photo entry's file: a referent photo, or (with `src`) an IconPark icon, which is
+  // the picture for a screen word (暂停, 点赞) and sits on a plain tile.
+  const src = (p) => `../${p.src || `shared/referents/${p.file}`}`;
+  const picClass = (p, base) => (p.kind === 'icon' ? `${base} icon` : base);
+
   function photo(p) {
     if (!p) {
       return null;
     }
     return el('figure', null,
-      el('img', { class: 'w-photo', alt: '', src: `../shared/referents/${p.file}` }),
+      el('img', { class: picClass(p, 'w-photo'), alt: '', src: src(p) }),
       el('figcaption', { class: 'w-credit' },
         el('a', { href: p.source || null, target: '_blank', rel: 'noopener' }, `${p.credit} · ${p.license}`)));
   }
@@ -301,7 +306,7 @@
     if (kind === 'sense') {
       const picks = look.choices.map((it, i) => {
         const b = el('button', { type: 'button', class: 'w-pick', 'aria-label': `${i + 1}` },
-          el('img', { alt: '', src: `../shared/referents/${it.photos[0].file}` }),
+          el('img', { class: picClass(it.photos[0], ''), alt: '', src: src(it.photos[0]) }),
           el('span', { class: 'key' }, i + 1));
         b.addEventListener('click', () => choose(i));
         return b;

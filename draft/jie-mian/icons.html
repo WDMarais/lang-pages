@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>界面 · icons</title>
+<link rel="stylesheet" href="/shared/base.css">
+<style>
+  .ic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .8rem; margin-top: 1rem; }
+  .ic { border: 1px solid var(--border); border-radius: 10px; background: var(--white); padding: .6rem; text-align: center; }
+  .ic img { width: 5rem; height: 5rem; }
+  .ic .w { font-size: 1.8rem; color: var(--ink); }
+  .ic .n { font-size: .8rem; color: var(--muted); }
+  .ic.none { opacity: .6; }
+</style>
+</head>
+<!-- review sheet: every 界面 word with the icon its card shows (data/decks/jie-mian.json `icon`;
+     rendered by scripts/icon-park.mjs). Words with no picture at all are listed dimmed. -->
+<body>
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-label">draft · 界面 deck icons (IconPark, Apache-2.0)</div>
+    <h2>图标 · 界面</h2>
+    <div class="ic-grid" id="grid"></div>
+  </div>
+</section>
+<script>
+  fetch('/srs/decks/jie-mian.json').then((r) => r.json()).then((deck) => {
+    const grid = document.getElementById('grid');
+    for (const it of deck.items.filter((i) => i.kind === 'word')) {
+      const p = it.photos[0];
+      const box = document.createElement('div');
+      box.className = p ? 'ic' : 'ic none';
+      const src = p && (p.src || `shared/referents/${p.file}`);
+      box.innerHTML = (p ? `<img alt="" src="/${src}">` : '<div style="height:5rem"></div>')
+        + `<div class="w">${it.text}</div><div class="n">${it.reading} · ${p ? p.file.replace(/\.svg$/, '') : 'no picture'}</div>`;
+      grid.append(box);
+    }
+  });
+</script>
+</body>
+</html>

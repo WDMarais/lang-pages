@@ -32,6 +32,7 @@ never saved in the repo. Requests are serial and spaced (`--delay`, about 2s).
 | One referent, one known Commons file | **C. Single fetch** |
 | The Kangxi 214, item by item with tiers and notes | **D. Draft gallery** |
 | A contributor's bulk pack | **E. QC pack** |
+| A screen word (暂停, 点赞): the icon is the thing | **F. Deck icon** |
 
 ### A. Commons pick page (`shared/pick.js`)
 
@@ -118,6 +119,16 @@ python3 data/referents-from-qc.py qc-decisions.json [--apply]
 ```
 `data/commons-submission.py` turns our own Commons finds into a submission, so they go
 through the same viewer.
+
+### F. Deck icon (`scripts/icon-park.mjs`)
+
+For a word whose referent is something on a screen, the icon is what you see, so it is
+the picture. Not a referent image: it lives with the deck. Give the deck item an `icon`
+(an IconPark name; search `node_modules/@icon-park/svg/icons.json`, which has Chinese titles
+and tags), run `node scripts/icon-park.mjs` (renders into `shared/icons/park/`, committed,
+Apache-2.0, LICENSE alongside), then `python3 data/build-word-deck.py`. The icon leads the
+card's photos. Review sheet: /draft/jie-mian/icons.html. Leave brand marks out (no
+`weixin-*`): 小程序 has no generic icon, so it has none.
 
 ## After any fold
 
