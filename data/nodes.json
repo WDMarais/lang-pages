@@ -71967,6 +71967,666 @@
           "t": "。"
         }
       ]
+    },
+    {
+      "id": "s:ke-beetle-shell-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "甲虫的外壳很硬。",
+      "en": "A beetle's outer shell is hard.",
+      "src": "deck:ke",
+      "audioKey": "cn-c7957018ea",
+      "seg": [
+        {
+          "t": "甲虫",
+          "id": "w:甲虫@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "外壳",
+          "id": "w:外壳@cn"
+        },
+        {
+          "t": "很"
+        },
+        {
+          "t": "硬"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-snail-shell-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜗牛背着自己的壳。",
+      "en": "A snail carries its own shell.",
+      "src": "deck:ke",
+      "audioKey": "cn-f08b2f0a4c",
+      "seg": [
+        {
+          "t": "蜗牛",
+          "id": "w:蜗牛@cn"
+        },
+        {
+          "t": "背着",
+          "cards": [
+            null,
+            "g:着"
+          ]
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "壳",
+          "id": "w:壳@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-insect-bone-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "昆虫没有骨头，外壳保护着它的身体。",
+      "en": "Insects have no bones; the outer shell protects the body.",
+      "src": "deck:ke",
+      "audioKey": "cn-5b137f6e3c",
+      "seg": [
+        {
+          "t": "昆虫",
+          "id": "w:昆虫@cn"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            "g:没",
+            "g:有"
+          ]
+        },
+        {
+          "t": "骨头",
+          "id": "w:骨头@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "外壳",
+          "id": "w:外壳@cn"
+        },
+        {
+          "t": "保护",
+          "cards": [
+            "g:保",
+            null
+          ]
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "身体",
+          "id": "w:身体@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-moult-shell-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "幼虫蜕壳以后，留下一个空壳。",
+      "en": "After a larva moults, it leaves an empty shell behind.",
+      "src": "deck:ke",
+      "audioKey": "cn-ed4817bcc0",
+      "seg": [
+        {
+          "t": "幼虫",
+          "id": "w:幼虫@cn"
+        },
+        {
+          "t": "蜕壳",
+          "id": "w:蜕壳@cn"
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "留下",
+          "cards": [
+            null,
+            "g:下"
+          ]
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "空"
+        },
+        {
+          "t": "壳",
+          "id": "w:壳@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-butterfly-wings-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蝴蝶有两对翅膀。",
+      "en": "A butterfly has two pairs of wings.",
+      "src": "deck:ke",
+      "audioKey": "cn-59bb9d84a5",
+      "seg": [
+        {
+          "t": "蝴蝶",
+          "id": "w:蝴蝶@cn"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "两对"
+        },
+        {
+          "t": "翅膀",
+          "id": "w:翅膀@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-stag-antler-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "有一种甲虫的大颚像鹿角。",
+      "en": "There is a kind of beetle whose mandibles look like antlers.",
+      "src": "deck:ke",
+      "audioKey": "cn-1bf9e317b0",
+      "seg": [
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "一种"
+        },
+        {
+          "t": "甲虫",
+          "id": "w:甲虫@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "大颚",
+          "id": "w:大颚@cn"
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "鹿角",
+          "id": "w:鹿角@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-mantis-spike-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "螳螂的前腿上有尖刺。",
+      "en": "A mantis has spikes on its front legs.",
+      "src": "deck:ke",
+      "audioKey": "cn-4cf368350c",
+      "seg": [
+        {
+          "t": "螳螂",
+          "id": "w:螳螂@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "前腿",
+          "cards": [
+            "g:前",
+            null
+          ]
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "尖刺",
+          "id": "w:尖刺@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-mosquito-needle-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚊子用像针一样的嘴吸血。",
+      "en": "A mosquito sucks blood with a needle-like mouth.",
+      "src": "deck:ke",
+      "audioKey": "cn-758855d16c",
+      "seg": [
+        {
+          "t": "蚊子",
+          "id": "w:蚊子@cn"
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "针",
+          "id": "w:针@cn"
+        },
+        {
+          "t": "一样",
+          "id": "w:一样@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "嘴"
+        },
+        {
+          "t": "吸血",
+          "cards": [
+            "g:吸",
+            "g:血"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-bee-venom-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜜蜂的螫针上有毒液。",
+      "en": "A bee's stinger carries venom.",
+      "src": "deck:ke",
+      "audioKey": "cn-55a9c92145",
+      "seg": [
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "螫针",
+          "id": "w:螫针@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "毒液",
+          "id": "w:毒液@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-bee-sting-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜜蜂刺了人以后，螫针会留在皮肤里。",
+      "en": "After a honeybee stings someone, its stinger stays in the skin.",
+      "src": "deck:ke",
+      "audioKey": "cn-0b74ff7b01",
+      "seg": [
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "刺",
+          "id": "w:刺@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "螫针",
+          "id": "w:螫针@cn"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "留在",
+          "cards": [
+            null,
+            "g:在"
+          ]
+        },
+        {
+          "t": "皮肤",
+          "cards": [
+            "g:皮",
+            null
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-centipede-claw-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜈蚣的爪子里有毒液。",
+      "en": "A centipede's claws hold venom.",
+      "src": "deck:ke",
+      "audioKey": "cn-a166b3d170",
+      "seg": [
+        {
+          "t": "蜈蚣",
+          "id": "w:蜈蚣@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "爪子",
+          "id": "w:爪子@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "毒液",
+          "id": "w:毒液@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-spider-thread-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜘蛛用纺器吐出丝线。",
+      "en": "A spider spins silk thread from its spinnerets.",
+      "src": "deck:ke",
+      "audioKey": "cn-3d4c9c01fd",
+      "seg": [
+        {
+          "t": "蜘蛛",
+          "id": "w:蜘蛛@cn"
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "纺器",
+          "id": "w:纺器@cn"
+        },
+        {
+          "t": "吐出",
+          "cards": [
+            "g:吐",
+            "g:出"
+          ]
+        },
+        {
+          "t": "丝线",
+          "id": "w:丝线@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-cocoon-thread-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一个茧可以抽出很长的丝线。",
+      "en": "One cocoon can be unwound into a very long silk thread.",
+      "src": "deck:ke",
+      "audioKey": "cn-df30697000",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "茧",
+          "id": "w:茧@cn"
+        },
+        {
+          "t": "可以"
+        },
+        {
+          "t": "抽出",
+          "cards": [
+            null,
+            "g:出"
+          ]
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "长",
+          "id": "g:長"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "丝线",
+          "id": "w:丝线@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-web-remains-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蛛网上挂着飞虫的残骸。",
+      "en": "The remains of flying insects hang in the spider web.",
+      "src": "deck:ke",
+      "audioKey": "cn-a9d184a545",
+      "seg": [
+        {
+          "t": "蛛网",
+          "id": "w:蛛网@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "挂"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "飞虫",
+          "id": "w:飞虫@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "残骸",
+          "id": "w:残骸@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-scissors-thread-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我用剪刀剪断了丝线。",
+      "en": "I cut the silk thread with scissors.",
+      "src": "deck:ke",
+      "audioKey": "cn-ada80f3faf",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "剪刀",
+          "id": "w:剪刀@cn"
+        },
+        {
+          "t": "剪断",
+          "cards": [
+            "g:剪",
+            null
+          ]
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "丝线",
+          "id": "w:丝线@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-box-seashell-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "箱子里装满了贝壳。",
+      "en": "The box is full of seashells.",
+      "src": "deck:ke",
+      "audioKey": "cn-28009637ba",
+      "seg": [
+        {
+          "t": "箱子",
+          "id": "w:箱子@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "装满",
+          "cards": [
+            "g:装",
+            null
+          ]
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "贝壳",
+          "id": "w:贝壳@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
     }
   ]
 }

@@ -44,6 +44,23 @@
       "audio": "cn/ke2"
     },
     {
+      "id": "s:ke-box-seashell-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-box-seashell-cn#hear"
+      ],
+      "text": "箱子里装满了贝壳。",
+      "en": "The box is full of seashells.",
+      "audio": "sent/cn-28009637ba",
+      "photos": [],
+      "words": [
+        "w:贝壳"
+      ],
+      "others": [
+        "w:箱子"
+      ]
+    },
+    {
       "id": "w:壳",
       "kind": "word",
       "faces": [
@@ -107,6 +124,133 @@
       ]
     },
     {
+      "id": "s:ke-snail-shell-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-snail-shell-cn#hear"
+      ],
+      "text": "蜗牛背着自己的壳。",
+      "en": "A snail carries its own shell.",
+      "audio": "sent/cn-f08b2f0a4c",
+      "photos": [
+        {
+          "file": "snail-01.webp",
+          "credit": "Zachi Evenor",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Snail-wiki-120-Zachi-Evenor.jpg"
+        },
+        {
+          "file": "snail-02.webp",
+          "credit": "macrophile on Flickr",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Common_snail.jpg"
+        },
+        {
+          "file": "snail-03.webp",
+          "credit": "Llez",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cornu_aspersum_f._maxima_01_(cropped).JPG"
+        },
+        {
+          "file": "snail-04.webp",
+          "credit": "Matthew T Rader",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Baby_Garden_Snail_(Cornu_aspersum).jpg"
+        },
+        {
+          "file": "snail-05.webp",
+          "credit": "Gzen92",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cornu_aspersum_(Helix_aspersa).jpg"
+        },
+        {
+          "file": "snail-06.webp",
+          "credit": "Grendelkhan",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Helix_aspersa_hanging_on_a_leaf.jpg"
+        },
+        {
+          "file": "snail-07.webp",
+          "credit": "Grendelkhan",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Garden_snail_crossing_the_sidewalk.jpg"
+        },
+        {
+          "file": "snail-08.webp",
+          "credit": "Llez",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cornu_aspersum_f._maxima_01.JPG"
+        }
+      ],
+      "words": [
+        "w:壳"
+      ],
+      "others": [
+        "w:蜗牛"
+      ]
+    },
+    {
+      "id": "s:ke-moult-shell-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-moult-shell-cn#hear"
+      ],
+      "text": "幼虫蜕壳以后，留下一个空壳。",
+      "en": "After a larva moults, it leaves an empty shell behind.",
+      "audio": "sent/cn-ed4817bcc0",
+      "photos": [
+        {
+          "file": "shed-skin-01.webp",
+          "credit": "Slimpickin",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Molting_cicada_05.jpg"
+        },
+        {
+          "file": "shed-skin-02.webp",
+          "credit": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cicada_exuviae_on_tree_bark,_Parque_Florestal_de_Monsanto,_Lisbon,_Portugal_julesvernex2-2.jpg"
+        },
+        {
+          "file": "shed-skin-03.webp",
+          "credit": "Slimpickin",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Molting_cicada_08.jpg"
+        },
+        {
+          "file": "shed-skin-04.webp",
+          "credit": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cicada_exuviae_on_tree_bark,_Parque_Florestal_de_Monsanto,_Lisbon,_Portugal_julesvernex2-4.jpg"
+        },
+        {
+          "file": "shed-skin-05.webp",
+          "credit": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cicada_exuviae_on_tree_bark,_Parque_Florestal_de_Monsanto,_Lisbon,_Portugal_julesvernex2-3.jpg"
+        },
+        {
+          "file": "shed-skin-06.webp",
+          "credit": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cicada_exuviae_on_tree_bark,_Parque_Florestal_de_Monsanto,_Lisbon,_Portugal_julesvernex2.jpg"
+        },
+        {
+          "file": "shed-skin-07.webp",
+          "credit": "Slimpickin",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Molting_cicada_03.jpg"
+        }
+      ],
+      "words": [
+        "w:壳"
+      ],
+      "others": [
+        "w:幼虫",
+        "w:蜕壳"
+      ]
+    },
+    {
       "id": "w:外壳",
       "kind": "word",
       "faces": [
@@ -142,6 +286,72 @@
         }
       ],
       "audio": "cn/wai4"
+    },
+    {
+      "id": "s:ke-beetle-shell-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-beetle-shell-cn#hear"
+      ],
+      "text": "甲虫的外壳很硬。",
+      "en": "A beetle's outer shell is hard.",
+      "audio": "sent/cn-c7957018ea",
+      "photos": [
+        {
+          "file": "beetle-01.webp",
+          "credit": "George Chernilevsky",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus_male_2017_G1.jpg"
+        },
+        {
+          "file": "beetle-02.webp",
+          "credit": "Norio Nomura",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Trypoxylus_dichotomus_298634125.jpg"
+        },
+        {
+          "file": "beetle-03.webp",
+          "credit": "Cheng Te Hsu",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Trypoxylus_dichotomus_135465060.jpg"
+        },
+        {
+          "file": "beetle-04.webp",
+          "credit": "Martinvl",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:StagBeetleStumperyAldershot.jpg"
+        },
+        {
+          "file": "beetle-05.webp",
+          "credit": "harum.koh from Kobe city, Japan",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Japanese_rhinoceros_beetle_(Trypoxylus_dichotomus)_(20492490700).jpg"
+        },
+        {
+          "file": "beetle-06.webp",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cerf-volant_MHNT_male_et_femelle.jpg"
+        },
+        {
+          "file": "beetle-07.webp",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus_Femelle_MHNT.jpg"
+        },
+        {
+          "file": "beetle-08.webp",
+          "credit": "Gombe at Japanese Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kabutomushi-JapaneseBeetle-July2004.jpg"
+        }
+      ],
+      "words": [
+        "w:外壳"
+      ],
+      "others": [
+        "w:甲虫"
+      ]
     },
     {
       "id": "w:甲壳",
@@ -399,6 +609,24 @@
         }
       ],
       "audio": "cn/tou2"
+    },
+    {
+      "id": "s:ke-insect-bone-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-insect-bone-cn#hear"
+      ],
+      "text": "昆虫没有骨头，外壳保护着它的身体。",
+      "en": "Insects have no bones; the outer shell protects the body.",
+      "audio": "sent/cn-5b137f6e3c",
+      "photos": [],
+      "words": [
+        "w:外壳",
+        "w:骨头"
+      ],
+      "others": [
+        "w:昆虫"
+      ]
     },
     {
       "id": "w:头骨",
@@ -746,6 +974,72 @@
       "audio": "cn/chi4"
     },
     {
+      "id": "s:ke-butterfly-wings-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-butterfly-wings-cn#hear"
+      ],
+      "text": "蝴蝶有两对翅膀。",
+      "en": "A butterfly has two pairs of wings.",
+      "audio": "sent/cn-59bb9d84a5",
+      "photos": [
+        {
+          "file": "butterfly-01.webp",
+          "credit": "Uoaei1",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Papilio_machaon_Mitterbach_01.jpg"
+        },
+        {
+          "file": "butterfly-02.webp",
+          "credit": "Yoshikazu Takahira",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Papilio_xuthus_070707.jpg"
+        },
+        {
+          "file": "butterfly-03.webp",
+          "credit": "Zeynel Cebeci",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_Swallowtail_1.jpg"
+        },
+        {
+          "file": "butterfly-04.webp",
+          "credit": "Alpsdake",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Papilio_xuthus_(in_flight).JPG"
+        },
+        {
+          "file": "butterfly-05.webp",
+          "credit": "Werner Pichler",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Schwalbenschwanz_(Papilio_machaon).jpg"
+        },
+        {
+          "file": "butterfly-06.webp",
+          "credit": "Thomas Bresson",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_ComputerHotline_(by).jpg"
+        },
+        {
+          "file": "butterfly-07.webp",
+          "credit": "Takashi KOIKE",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Prepupa_of_Papilio_xuthus_2.jpg"
+        },
+        {
+          "file": "butterfly-08.webp",
+          "credit": "Yasunori Yamamoto",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Papilio_xuthus_120133286.jpg"
+        }
+      ],
+      "words": [
+        "w:翅膀"
+      ],
+      "others": [
+        "w:蝴蝶"
+      ]
+    },
+    {
       "id": "w:鹿角",
       "kind": "word",
       "faces": [
@@ -824,6 +1118,24 @@
         }
       ],
       "audio": "cn/jiao3"
+    },
+    {
+      "id": "s:ke-stag-antler-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-stag-antler-cn#hear"
+      ],
+      "text": "有一种甲虫的大颚像鹿角。",
+      "en": "There is a kind of beetle whose mandibles look like antlers.",
+      "audio": "sent/cn-1bf9e317b0",
+      "photos": [],
+      "words": [
+        "w:鹿角"
+      ],
+      "others": [
+        "w:大颚",
+        "w:甲虫"
+      ]
     },
     {
       "id": "w:尾巴",
@@ -937,6 +1249,54 @@
       "audio": "cn/zhen1"
     },
     {
+      "id": "s:ke-mosquito-needle-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-mosquito-needle-cn#hear"
+      ],
+      "text": "蚊子用像针一样的嘴吸血。",
+      "en": "A mosquito sucks blood with a needle-like mouth.",
+      "audio": "sent/cn-758855d16c",
+      "photos": [
+        {
+          "file": "mosquito-01.webp",
+          "credit": "James Gathany",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_CDC-Gathany.jpg"
+        },
+        {
+          "file": "mosquito-02.webp",
+          "credit": "ImagePerson",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Common_House_Mosquito_culex_pipiens.jpg"
+        },
+        {
+          "file": "mosquito-03.webp",
+          "credit": "Wee Hong",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_on_leaf.jpg"
+        },
+        {
+          "file": "mosquito-04.webp",
+          "credit": "Original author: US Department of Agriculture; then denoised rescaled, enhanced with adaptive denoising filters and minimal resharpening, then unscaled to original resolution, for easier refitting at various resolutions.",
+          "license": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_biting_human.jpg"
+        },
+        {
+          "file": "mosquito-05.webp",
+          "credit": "Dr. Chinchu C.",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_(83920).jpg"
+        }
+      ],
+      "words": [
+        "w:针"
+      ],
+      "others": [
+        "w:蚊子"
+      ]
+    },
+    {
       "id": "w:刺",
       "kind": "word",
       "faces": [
@@ -974,6 +1334,73 @@
       "audio": "cn/ci4"
     },
     {
+      "id": "s:ke-bee-sting-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-bee-sting-cn#hear"
+      ],
+      "text": "蜜蜂刺了人以后，螫针会留在皮肤里。",
+      "en": "After a honeybee stings someone, its stinger stays in the skin.",
+      "audio": "sent/cn-0b74ff7b01",
+      "photos": [
+        {
+          "file": "honeybee-01.webp",
+          "credit": "Luc Viatour",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_2_Luc_Viatour.JPG"
+        },
+        {
+          "file": "honeybee-02.webp",
+          "credit": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Melilotus_albus_-_Keila.jpg"
+        },
+        {
+          "file": "honeybee-03.webp",
+          "credit": "Vengolis",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_08354.jpg"
+        },
+        {
+          "file": "honeybee-04.webp",
+          "credit": "Vengolis",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana08409.jpg"
+        },
+        {
+          "file": "honeybee-05.webp",
+          "credit": "Wilfredo Rodríguez (Wilfredor)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_scutellata_on_a_Nymphaea_flower_in_the_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo.jpg"
+        },
+        {
+          "file": "honeybee-06.webp",
+          "credit": "Shyamal L.",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_swarming.jpg"
+        },
+        {
+          "file": "honeybee-07.webp",
+          "credit": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Cirsium_arvense_-_Keila.jpg"
+        },
+        {
+          "file": "honeybee-08.webp",
+          "credit": "星外之神",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_in_Beijing%27s_Haidian_Park.jpg"
+        }
+      ],
+      "words": [
+        "w:刺"
+      ],
+      "others": [
+        "w:蜜蜂",
+        "w:螫针"
+      ]
+    },
+    {
       "id": "w:尖刺",
       "kind": "word",
       "faces": [
@@ -984,6 +1411,66 @@
       "gloss": "spike",
       "audio": "cn/jian1ci4",
       "photos": []
+    },
+    {
+      "id": "s:ke-mantis-spike-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-mantis-spike-cn#hear"
+      ],
+      "text": "螳螂的前腿上有尖刺。",
+      "en": "A mantis has spikes on its front legs.",
+      "audio": "sent/cn-4cf368350c",
+      "photos": [
+        {
+          "file": "mantis-01.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:European_praying_mantis_(Mantis_religiosa)_green_female_Dobruja.jpg"
+        },
+        {
+          "file": "mantis-02.webp",
+          "credit": "Alvesgaspar",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mantid_August_2007-2.jpg"
+        },
+        {
+          "file": "mantis-03.webp",
+          "credit": "Christian Ferrer",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mantis_religiosa,_immature_female,_S%C3%A8te_01.jpg"
+        },
+        {
+          "file": "mantis-04.webp",
+          "credit": "Kaldari",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tenodera_sinensis_on_a_fence.jpg"
+        },
+        {
+          "file": "mantis-05.webp",
+          "credit": "Luc Viatour",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tenodera_sinensis_3_Luc_Viatour.jpg"
+        },
+        {
+          "file": "mantis-06.webp",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mantis_religiosa_MHNT_enti%C3%A8re.jpg"
+        },
+        {
+          "file": "mantis-07.webp",
+          "credit": "Luc Viatour",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tenodera_sinensis_5_Luc_Viatour.jpg"
+        }
+      ],
+      "words": [
+        "w:尖刺"
+      ],
+      "others": [
+        "w:螳螂"
+      ]
     },
     {
       "id": "w:刀刃",
@@ -1032,6 +1519,140 @@
       "gloss": "venom",
       "audio": "cn/du2ye4",
       "photos": []
+    },
+    {
+      "id": "s:ke-bee-venom-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-bee-venom-cn#hear"
+      ],
+      "text": "蜜蜂的螫针上有毒液。",
+      "en": "A bee's stinger carries venom.",
+      "audio": "sent/cn-55a9c92145",
+      "photos": [
+        {
+          "file": "honeybee-01.webp",
+          "credit": "Luc Viatour",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_2_Luc_Viatour.JPG"
+        },
+        {
+          "file": "honeybee-02.webp",
+          "credit": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Melilotus_albus_-_Keila.jpg"
+        },
+        {
+          "file": "honeybee-03.webp",
+          "credit": "Vengolis",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_08354.jpg"
+        },
+        {
+          "file": "honeybee-04.webp",
+          "credit": "Vengolis",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana08409.jpg"
+        },
+        {
+          "file": "honeybee-05.webp",
+          "credit": "Wilfredo Rodríguez (Wilfredor)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_scutellata_on_a_Nymphaea_flower_in_the_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo.jpg"
+        },
+        {
+          "file": "honeybee-06.webp",
+          "credit": "Shyamal L.",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_swarming.jpg"
+        },
+        {
+          "file": "honeybee-07.webp",
+          "credit": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_-_Cirsium_arvense_-_Keila.jpg"
+        },
+        {
+          "file": "honeybee-08.webp",
+          "credit": "星外之神",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Apis_cerana_in_Beijing%27s_Haidian_Park.jpg"
+        }
+      ],
+      "words": [
+        "w:毒液"
+      ],
+      "others": [
+        "w:蜜蜂",
+        "w:螫针"
+      ]
+    },
+    {
+      "id": "s:ke-centipede-claw-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-centipede-claw-cn#hear"
+      ],
+      "text": "蜈蚣的爪子里有毒液。",
+      "en": "A centipede's claws hold venom.",
+      "audio": "sent/cn-a166b3d170",
+      "photos": [
+        {
+          "file": "centipede-01.webp",
+          "credit": "Richard N Horne",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_subspinipes_In_Malaysia.jpg"
+        },
+        {
+          "file": "centipede-02.webp",
+          "credit": "Dmitry Ivanov",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_subspinipes_263875151.jpg"
+        },
+        {
+          "file": "centipede-03.webp",
+          "credit": "Eugene Popov",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_dawydoffi_2.jpg"
+        },
+        {
+          "file": "centipede-04.webp",
+          "credit": "Matt Reinbold",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_subspinipes.jpg"
+        },
+        {
+          "file": "centipede-05.webp",
+          "credit": "Didier Descouens",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_cingulata_%C3%A0_la_Beauch%C3%AAne_MHNT_CUT_2014_14_11.jpg"
+        },
+        {
+          "file": "centipede-06.webp",
+          "credit": "Gaison64",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_japonica_%E3%82%A2%E3%82%AA%E3%82%BA%E3%83%A0%E3%82%AB%E3%83%87_%E5%A4%A7%E9%98%AA%E5%BA%9C_%E7%94%9F%E9%A7%92%E5%B1%B1%E7%94%A3.jpg"
+        },
+        {
+          "file": "centipede-07.webp",
+          "credit": "Yasunori Koide",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_subspinipes_mutilans_DSC_1438.jpg"
+        },
+        {
+          "file": "centipede-08.webp",
+          "credit": "Siriwut W, Edgecombe GD, Sutcharit C, Tongkerd P, Panha S (2016)",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Scolopendra_dawydoffi.jpg"
+        }
+      ],
+      "words": [
+        "w:爪子",
+        "w:毒液"
+      ],
+      "others": [
+        "w:蜈蚣"
+      ]
     },
     {
       "id": "w:丝",
@@ -1145,6 +1766,90 @@
       "photos": []
     },
     {
+      "id": "s:ke-spider-thread-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-spider-thread-cn#hear"
+      ],
+      "text": "蜘蛛用纺器吐出丝线。",
+      "en": "A spider spins silk thread from its spinnerets.",
+      "audio": "sent/cn-3d4c9c01fd",
+      "photos": [
+        {
+          "file": "spider-01.webp",
+          "credit": "André Karwath aka Aka",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(aka).jpg"
+        },
+        {
+          "file": "spider-02.webp",
+          "credit": "Jürgen Howaldt",
+          "license": "CC BY-SA 2.0 de",
+          "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Gartenkreuzspinne_mit_Wespe).jpg"
+        },
+        {
+          "file": "spider-03.webp",
+          "credit": "Timothy A. Gonsalves",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ventral_Golden_Orb_Weaver_Spider_Sasatgre_Oct24_A7CR_03892.jpg"
+        },
+        {
+          "file": "spider-04.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Golden_orb-weavers_(Nephila_pilipes)_female_and_male_Double_Haven.jpg"
+        },
+        {
+          "file": "spider-05.webp",
+          "credit": "Quartl",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_qtl1.jpg"
+        },
+        {
+          "file": "spider-06.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Golden_orb_weaver_(Trichonephila_inaurata_madagascariensis)_female_Maputo.jpg"
+        },
+        {
+          "file": "spider-07.webp",
+          "credit": "Crisco 1492",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nephila_pilipes,_Bangunjiwo,_Bantul_2015-09-19_04.jpg"
+        },
+        {
+          "file": "spider-08.webp",
+          "credit": "Michael Gäbler",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG"
+        }
+      ],
+      "words": [
+        "w:丝线"
+      ],
+      "others": [
+        "w:纺器",
+        "w:蜘蛛"
+      ]
+    },
+    {
+      "id": "s:ke-scissors-thread-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-scissors-thread-cn#hear"
+      ],
+      "text": "我用剪刀剪断了丝线。",
+      "en": "I cut the silk thread with scissors.",
+      "audio": "sent/cn-ada80f3faf",
+      "photos": [],
+      "words": [
+        "w:丝线"
+      ],
+      "others": [
+        "w:剪刀"
+      ]
+    },
+    {
       "id": "w:茧",
       "kind": "word",
       "faces": [
@@ -1209,6 +1914,47 @@
       "audio": "cn/jian3"
     },
     {
+      "id": "s:ke-cocoon-thread-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-cocoon-thread-cn#hear"
+      ],
+      "text": "一个茧可以抽出很长的丝线。",
+      "en": "One cocoon can be unwound into a very long silk thread.",
+      "audio": "sent/cn-df30697000",
+      "photos": [
+        {
+          "file": "cocoon-01.webp",
+          "credit": "Johnnybam",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Silkworm_cocoon_attached_to_a_shrub_branch.jpg"
+        },
+        {
+          "file": "cocoon-02.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dwarf_birch_spinner_(Eriogaster_arbusculae)_cocoon_Dovrefjell.jpg"
+        },
+        {
+          "file": "cocoon-03.webp",
+          "credit": "Ryan Hodnett",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cecropia_Moth_(Hyalophora_cecropia)_Cocoon_-_Kitchener,_Ontario_2019-02-05_(02).jpg"
+        },
+        {
+          "file": "cocoon-04.webp",
+          "credit": "Fumikas Sagisavas",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Silkworm_cocoons.jpg"
+        }
+      ],
+      "words": [
+        "w:丝线",
+        "w:茧"
+      ],
+      "others": []
+    },
+    {
       "id": "w:残骸",
       "kind": "word",
       "faces": [
@@ -1219,6 +1965,73 @@
       "gloss": "remains; wreckage",
       "audio": "cn/can2hai2",
       "photos": []
+    },
+    {
+      "id": "s:ke-web-remains-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:ke-web-remains-cn#hear"
+      ],
+      "text": "蛛网上挂着飞虫的残骸。",
+      "en": "The remains of flying insects hang in the spider web.",
+      "audio": "sent/cn-a9d184a545",
+      "photos": [
+        {
+          "file": "spider-web-01.webp",
+          "credit": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spider_web_with_fog_droplets_2.jpg"
+        },
+        {
+          "file": "spider-web-02.webp",
+          "credit": "Copyright © 2005 David Monniaux",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Nephila_inaurata_dsc07682.jpg"
+        },
+        {
+          "file": "spider-web-03.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Orb_weaver_spider_(Argiope_flavipalpis)_female_on_web_Nyamebe_Bepo.jpg"
+        },
+        {
+          "file": "spider-web-04.webp",
+          "credit": "Luc Viatour",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Dew_on_spider_web_Luc_Viatour.jpg"
+        },
+        {
+          "file": "spider-web-05.webp",
+          "credit": "Luc Viatour",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg"
+        },
+        {
+          "file": "spider-web-06.webp",
+          "credit": "NorbertNagel",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2025_-_Red-legged_Orb-weaver_-_Trichonephila_inaurata_-_02.jpg"
+        },
+        {
+          "file": "spider-web-07.webp",
+          "credit": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spider_web_with_fog_droplets.jpg"
+        },
+        {
+          "file": "spider-web-08.webp",
+          "credit": "WatchduckYou can name the author as \"T. Piesk\", \"Tilman Piesk\" or \"Watchduck\".",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sheet_weaver_spider_web.jpg"
+        }
+      ],
+      "words": [
+        "w:残骸"
+      ],
+      "others": [
+        "w:蛛网",
+        "w:飞虫"
+      ]
     }
   ]
 }

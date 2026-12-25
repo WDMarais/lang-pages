@@ -19,7 +19,8 @@ split-card-faces):
   sentence  #hear   the clip and a photo → understand it (back: the text)
 
 Sentences are context first: words.js shows them on the backs of the cards for their words,
-and drills a sentence's #hear only once every deck word in it (`words`) is known.
+and drills a sentence's #hear only once every deck word in it (`words`) is known and at most
+one of its words from the language's other decks (`others`, a linking sentence's i+1) is not.
 
 With "glyphs": true, every glyph of the deck's words that has a symbol file becomes a glyph
 item, right after the first word that uses it, parts before wholes (虫 before 蜂). #parts
@@ -124,6 +125,8 @@ def glyph_items(text, deck_glyphs, done, nodes, lang, skipped):
 def build(name, nodes, words, refs, sents):
     src = read_json(SRC / f"{name}.json")
     lang = src["lang"]
+    other_words = {it["w"] for p in SRC.glob("*.json") if p.stem != name
+                   for d in [read_json(p)] if d["lang"] == lang for it in d["items"] if "w" in it}
     items, errors = [], []
     deck_glyphs = {g for it in src["items"] if "w" in it for g in it["w"]} if src.get("glyphs") else set()
     done, skipped = set(), set()
@@ -170,13 +173,22 @@ def build(name, nodes, words, refs, sents):
             })
     # Each sentence's deck words, longest first so 大黄蜂 claims its span before 蜂 does.
     by_len = sorted((i["text"] for i in items if i["kind"] == "word"), key=len, reverse=True)
+    mine = set(by_len)
     for s in (i for i in items if i["kind"] == "sentence"):
+        # linking words: those it holds from the language's other decks (蜗牛 in a 壳
+        # sentence), read from the sentence's own word links; at most one may be unknown.
+        # They are masked first, so 螫针 doesn't hand the deck its 针.
+        rec = sents[s["id"][2:]]
+        others = {t["w"] for t in rec.get("seg", []) if t.get("w") in other_words and t["w"] not in mine}
         rest, found = s["text"], []
+        for w in sorted(others, key=len, reverse=True):
+            rest = rest.replace(w, "\0")
         for w in by_len:
             if w in rest:
                 found.append(f"w:{w}")
                 rest = rest.replace(w, "\0")
         s["words"] = found
+        s["others"] = sorted(f"w:{w}" for w in others)
         if not found:
             print(f"  {name}: sentence {s['id']} holds no deck word, so it is never drilled")
     if skipped:

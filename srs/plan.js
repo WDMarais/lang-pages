@@ -47,11 +47,18 @@
   }
 
   // What the drill may show today: the deck minus the items still being context.
-  // - a sentence waits until every deck word in it is known;
+  // - a sentence waits until every deck word in it is known, and all but at most one of its
+  //   words from the language's other decks (`others`: a linking sentence is i+1), judged on
+  //   the shared memory: 蜗牛背着自己的壳 waits in 壳 until 蜗牛 is known or the only gap;
   // - a glyph waits until a word holding it was first reviewed before today.
   function drillDeck(deck, state, known, now) {
     const start = S.dayStart(now);
     const begun = (it) => it.faces.some((face) => state[face]);
+    // another deck's word, known if it has been reviewed and every face it has is known
+    const knownElsewhere = (id) => {
+      const faces = Object.keys(state).filter((face) => face.startsWith(`${id}#`));
+      return faces.length > 0 && S.knownItems(FSRS, { items: [{ id, faces }] }, state).length > 0;
+    };
     const metBefore = new Set(deck.items
       .filter((it) => it.kind === 'word'
         && Math.min(...it.faces.map((face) => (state[face] ? state[face].first : Infinity))) < start)
@@ -65,7 +72,8 @@
       ...deck,
       items: deck.items.filter((it) => {
         if (it.kind === 'sentence') {
-          return it.words.length > 0 && it.words.every((id) => known.has(id));
+          return it.words.length > 0 && it.words.every((id) => known.has(id))
+            && (it.others || []).filter((id) => !knownElsewhere(id)).length <= 1;
         }
         if (it.kind === 'glyph') {
           return begun(it) || metBefore.has(it.text);

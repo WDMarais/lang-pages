@@ -254,4 +254,23 @@ test('mix: each item once with its home deck; reviews only, no new words', () =>
   assert.equal(plan.next, 'w:蜂#read');
 });
 
+test('a linking sentence waits until at most one of its other-deck words is unknown', () => {
+  pstore['lp-events-v1'] = '[]';
+  const sent = { id: 's:x', kind: 'sentence', text: '蜗牛蜘蛛壳', faces: ['s:x#hear'], photos: [],
+    words: ['w:壳'], others: ['w:蜗牛', 'w:蜘蛛'] };
+  const ke = { set: 'cn-ke', lang: 'cn', title: '壳', page: null, items: [word('壳'), sent] };
+  // 壳 known (reviewed over two weeks); neither other-deck word met: two unknown, waits
+  for (const t of [T0, T0 + DAY, T0 + 4 * DAY, T0 + 14 * DAY]) {
+    logReview('cn-ke', 'w:壳#read', t);
+  }
+  const at = T0 + 40 * DAY;
+  const open = () => P.words(ke, at).plan.newItems.includes('s:x');
+  assert.equal(open(), false);
+  // 蜘蛛 learned in the 虫 deck: one gap left, so it opens (i+1)
+  for (const t of [T0, T0 + DAY, T0 + 4 * DAY, T0 + 14 * DAY]) {
+    logReview('cn-chong', 'w:蜘蛛#read', t);
+  }
+  assert.equal(open(), true);
+});
+
 console.log(`srs: ${n} test(s) passed`);

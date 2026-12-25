@@ -6,11 +6,137 @@
   "page": null,
   "glyphs": true,
   "items": [
-    {"w": "贝壳"}, {"w": "壳"}, {"w": "外壳"}, {"w": "甲壳"}, {"w": "躯壳"},
-    {"w": "盔甲"}, {"w": "面具"},
-    {"w": "骨头"}, {"w": "头骨"}, {"w": "牙齿"}, {"w": "爪子"},
-    {"w": "翅膀"}, {"w": "鹿角"}, {"w": "尾巴"},
-    {"w": "钉子"}, {"w": "针"}, {"w": "刺"}, {"w": "尖刺"}, {"w": "刀刃"}, {"w": "毒液"},
-    {"w": "丝"}, {"w": "丝线"}, {"w": "茧"}, {"w": "残骸"}
+    {
+      "w": "贝壳"
+    },
+    {
+      "s": "ke-box-seashell-cn"
+    },
+    {
+      "w": "壳"
+    },
+    {
+      "s": "ke-snail-shell-cn",
+      "ref": "snail"
+    },
+    {
+      "s": "ke-moult-shell-cn",
+      "ref": "shed-skin"
+    },
+    {
+      "w": "外壳"
+    },
+    {
+      "s": "ke-beetle-shell-cn",
+      "ref": "beetle"
+    },
+    {
+      "w": "甲壳"
+    },
+    {
+      "w": "躯壳"
+    },
+    {
+      "w": "盔甲"
+    },
+    {
+      "w": "面具"
+    },
+    {
+      "w": "骨头"
+    },
+    {
+      "s": "ke-insect-bone-cn"
+    },
+    {
+      "w": "头骨"
+    },
+    {
+      "w": "牙齿"
+    },
+    {
+      "w": "爪子"
+    },
+    {
+      "w": "翅膀"
+    },
+    {
+      "s": "ke-butterfly-wings-cn",
+      "ref": "butterfly"
+    },
+    {
+      "w": "鹿角"
+    },
+    {
+      "s": "ke-stag-antler-cn"
+    },
+    {
+      "w": "尾巴"
+    },
+    {
+      "w": "钉子"
+    },
+    {
+      "w": "针"
+    },
+    {
+      "s": "ke-mosquito-needle-cn",
+      "ref": "mosquito"
+    },
+    {
+      "w": "刺"
+    },
+    {
+      "s": "ke-bee-sting-cn",
+      "ref": "honeybee"
+    },
+    {
+      "w": "尖刺"
+    },
+    {
+      "s": "ke-mantis-spike-cn",
+      "ref": "mantis"
+    },
+    {
+      "w": "刀刃"
+    },
+    {
+      "w": "毒液"
+    },
+    {
+      "s": "ke-bee-venom-cn",
+      "ref": "honeybee"
+    },
+    {
+      "s": "ke-centipede-claw-cn",
+      "ref": "centipede"
+    },
+    {
+      "w": "丝"
+    },
+    {
+      "w": "丝线"
+    },
+    {
+      "s": "ke-spider-thread-cn",
+      "ref": "spider"
+    },
+    {
+      "s": "ke-scissors-thread-cn"
+    },
+    {
+      "w": "茧"
+    },
+    {
+      "s": "ke-cocoon-thread-cn",
+      "ref": "cocoon"
+    },
+    {
+      "w": "残骸"
+    },
+    {
+      "s": "ke-web-remains-cn",
+      "ref": "spider-web"
+    }
   ]
 }
