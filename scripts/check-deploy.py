@@ -82,7 +82,8 @@ ADDONS = ROOT / "addons"
 # Served, but only behind the owner-only login (the add-on pages, scripts/nginx.conf):
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
 GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json", "class/", "class/l06-bu-man/cards.json",
-         "draft/kangxi/", "draft/kangxi/gallery.json", "draft/kangxi/85/"]
+         "draft/kangxi/", "draft/kangxi/gallery.json", "draft/kangxi/85/",
+         "api/events", "api/login"]
 # Bare route names that must answer 301 to the slashed route (nginx `location =` for the
 # alias routes; nginx's own directory redirect for the rest). A 404 here is a typed URL
 # that dead-ends.

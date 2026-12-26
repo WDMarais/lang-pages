@@ -22,6 +22,7 @@ one changed, radical by radical, with the session's questions; picks are POSTed 
     python3 scripts/dev-server.py 9000
 """
 import functools
+import importlib.util
 import json
 import re
 import sys
@@ -35,6 +36,13 @@ import paths  # noqa: E402  (data/ isn't a package; the one shared path lives th
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import review  # noqa: E402
+
+# The /api/ event-log routes (scripts/srs-log-server.py, behind the owner login on the box);
+# here every request is user "local", stored beside the inbox.
+_spec = importlib.util.spec_from_file_location("srs_log", ROOT / "scripts" / "srs-log-server.py")
+srs_log = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(srs_log)
+EVENTS = paths.INBOX.parent / "events"
 
 INBOX_FILES = {
     "/draft/kangxi/notes": "kangxi-notes.json",
@@ -81,6 +89,8 @@ class Handler(SimpleHTTPRequestHandler):
         self.wfile.write(out)
 
     def do_GET(self):
+        if srs_log.handle(self, "GET", "local", EVENTS):
+            return
         if self.path.partition("?")[0] == "/review/api":
             return self.send_json(review.snapshot(ROOT))
         self.route()
@@ -91,6 +101,8 @@ class Handler(SimpleHTTPRequestHandler):
         super().do_HEAD()
 
     def do_POST(self):
+        if srs_log.handle(self, "POST", "local", EVENTS):
+            return
         if self.path.partition("?")[0] == "/review/picks":
             return self.post_pick()
         route = self.path.partition("?")[0]

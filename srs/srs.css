@@ -28,6 +28,7 @@ body { min-height: 100vh; }
 #menuExtra { display: flex; flex-direction: column; gap: 0.5rem; }
 #menuExtra:not(:empty) { padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
 .srs-menu-body .btn-ctrl { text-align: start; text-decoration: none; }
+.srs-sync { margin: 0; padding-top: 0.5rem; border-top: 1px solid var(--border); color: var(--muted, #555); }
 @media (max-width: 520px) {
   .srs-stats .srs-min { display: none; }
 }

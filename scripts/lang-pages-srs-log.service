@@ -1,0 +1,19 @@
+# The learner's review log behind /api/ (scripts/srs-log-server.py; nginx does the login).
+# Installed by scripts/apply-repo.sh. Store: /var/lib/lang-pages/events/<login>.jsonl
+[Unit]
+Description=lang-pages review log (/api/events)
+After=network.target
+
+[Service]
+User=ubuntu
+StateDirectory=lang-pages
+Environment=LP_EVENTS_DIR=/var/lib/lang-pages/events
+ExecStart=/usr/bin/python3 /var/www/lang-pages/scripts/srs-log-server.py 8790
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

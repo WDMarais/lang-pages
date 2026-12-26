@@ -27,6 +27,12 @@ sudo certbot --nginx --cert-name "$DOMAIN" "${CERT_ARGS[@]}" --expand \
 echo "==> permissions"
 sudo chmod -R o+rX "$REPO_ROOT"
 
+echo "==> review log service (/api/)"
+sudo cp "$REPO_ROOT/scripts/lang-pages-srs-log.service" /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable lang-pages-srs-log
+sudo systemctl restart lang-pages-srs-log
+
 echo "==> reload nginx"
 sudo nginx -t
 sudo systemctl reload nginx

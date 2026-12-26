@@ -19,9 +19,18 @@
 //
 // Storage can be missing or throw (private window, cleared site data); the log then
 // lives in memory for the page's lifetime and says so via `LPEvents.persistent`.
+//
+// Sync (optional): once the learner signs in (/api/login, the owner login on the box, sets
+// localStorage "lp-sync"), each new event is also POSTed to /api/events, and sync() merges
+// the server's events into this log by id and sends up any the server lacks. A failed
+// send is caught by the next sync (page load, tab back in view, back online). Signed out,
+// or with the server unreachable, the log is localStorage only, as before.
+// scripts/srs-log-server.py is the server side.
 
 (function () {
   const KEY = 'lp-events-v1';
+  const SYNC_KEY = 'lp-sync'; // the signed-in user's name, set by /api/login
+  const API = '/api/events';
   let memory = null; // in-memory fallback when localStorage is unusable
 
   function load() {
@@ -59,6 +68,9 @@
     const list = load();
     list.push(e);
     save(list);
+    if (syncUser()) {
+      send([e]).catch(() => {}); // the next sync() sends it if this fails
+    }
     return e;
   }
 
@@ -79,6 +91,10 @@
     if (!Array.isArray(incoming)) {
       throw new Error('not an event export');
     }
+    return merge(incoming);
+  }
+
+  function merge(incoming) {
     const list = load();
     const have = new Set(list.map((e) => e.id));
     let added = 0;
@@ -111,8 +127,106 @@
     return out;
   }
 
+  // ── Sync with the box ──
+  function syncUser() {
+    try {
+      return localStorage.getItem(SYNC_KEY);
+    } catch {
+      return null;
+    }
+  }
+
+  const status = { state: 'off', user: null, at: null, sent: 0, got: 0 };
+  const listeners = [];
+
+  function setStatus(fields) {
+    Object.assign(status, fields);
+    for (const fn of listeners) {
+      fn({ ...status });
+    }
+  }
+
+  async function send(events) {
+    const r = await fetch(API, {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ events }),
+    });
+    if (!r.ok) {
+      throw new Error('HTTP ' + r.status);
+    }
+    return r.json();
+  }
+
+  let running = null;
+  // Pull the server's log into this one, then push what the server lacks. Resolves to the
+  // number of events pulled in (listeners hear about it with the new status).
+  function sync() {
+    const user = syncUser();
+    if (!user || memory) {
+      setStatus({ state: 'off', user: null });
+      return Promise.resolve(0);
+    }
+    if (running) {
+      return running;
+    }
+    running = (async () => {
+      try {
+        const r = await fetch(API, { credentials: 'same-origin', cache: 'no-store' });
+        if (r.status === 401) {
+          signOut(); // the login lapsed or was cancelled: back to local only, no re-prompting
+          return 0;
+        }
+        if (!r.ok) {
+          throw new Error('HTTP ' + r.status);
+        }
+        const server = (await r.json()).events || [];
+        const got = merge(server);
+        const have = new Set(server.map((e) => e.id));
+        const mine = load().filter((e) => !have.has(e.id));
+        if (mine.length) {
+          await send(mine);
+        }
+        setStatus({ state: 'on', user, at: Date.now(), sent: mine.length, got });
+        return got;
+      } catch (err) {
+        setStatus({ state: 'error', user, error: String(err.message || err) });
+        return 0;
+      } finally {
+        running = null;
+      }
+    })();
+    return running;
+  }
+
+  function signOut() {
+    try {
+      localStorage.removeItem(SYNC_KEY);
+    } catch {
+      // nothing stored, nothing to clear
+    }
+    setStatus({ state: 'off', user: null });
+  }
+
+  function onSync(fn) {
+    listeners.push(fn);
+  }
+
+  if (typeof window !== 'undefined' && typeof document !== 'undefined') {
+    window.addEventListener('online', () => sync());
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') {
+        sync();
+      }
+    });
+  }
+
   window.LPEvents = {
-    append, all, exportJSON, importJSON, marks,
+    append, all, exportJSON, importJSON, marks, sync, signOut, onSync,
+    get syncStatus() {
+      return { ...status };
+    },
     get persistent() {
       load();
       return !memory;
