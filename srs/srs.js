@@ -53,6 +53,7 @@
   let deck = null;
   let lang = null;
   let current = null; // {face, item, kind, look, card, shownAt, revealedAt}
+  let lastRated = null; // {set, face, label} of the card just rated (✎ notes)
   let timer = null;
   let uses = {}; // UI word → times shown so far (from the log)
   let photos = {}; // anchor audio key → file in atoms/<lang>/photos/ (local only; else the emoji)
@@ -459,6 +460,7 @@
       ms_answer: current.revealedAt - current.shownAt, ms_total: now - current.shownAt,
       look: current.look,
     });
+    lastRated = noteTarget(current);
     round.done++;
     current = null;
     render();
@@ -534,7 +536,13 @@
     }
   });
 
-  window.LPChrome.init({ onImport: () => render() });
+  // ✎ notes: the face on screen, or the one just rated.
+  const noteTarget = (c) => ({ set: deck.set, face: c.face, label: `${c.item.glyph} · ${c.kind}` });
+  window.LPChrome.init({
+    card: () => (current ? noteTarget(current) : null),
+    previous: () => lastRated,
+    onImport: () => render(),
+  });
 
   async function start() {
     const want = new URLSearchParams(location.search).get('deck') || DECKS[0];

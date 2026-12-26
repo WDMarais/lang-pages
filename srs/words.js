@@ -53,6 +53,13 @@
   let current = null;
   let known = new Set(); // known item ids, as of the last render
   let playing = null;
+  let lastRated = null; // the card just rated, for a ✎ note that comes a beat late
+
+  // What a ✎ note is about: the face, under its home deck's set, and what it showed.
+  function noteTarget(c) {
+    const text = c.item.text.length > 24 ? `${c.item.text.slice(0, 23)}…` : c.item.text;
+    return { set: home(c.item).set, face: c.face, label: `${text} · ${PROMPT[c.kind]}` };
+  }
 
   function el(tag, attrs, ...kids) {
     const n = document.createElement(tag);
@@ -466,6 +473,7 @@
       ms_answer: current.revealedAt - current.shownAt, ms_total: now - current.shownAt,
       look: logged,
     });
+    lastRated = noteTarget(current);
     round.done++;
     if (current.newItem) {
       round.newItems.add(current.item.id);
@@ -491,6 +499,8 @@
   });
 
   window.LPChrome.init({
+    card: () => (current ? noteTarget(current) : null),
+    previous: () => lastRated,
     onImport: () => {
       f = S.scheduler(FSRS, { retention: retention() });
       render();

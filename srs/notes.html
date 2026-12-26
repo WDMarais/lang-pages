@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>卡片笔记 · Card notes</title>
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="srs.css?v=3">
+<style>
+/* /srs/notes.html: the ✎ notes typed mid-review, circled back to in a batch */
+.nt-tools { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.nt-card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem 1rem; margin-bottom: 0.8rem; }
+.nt-head { display: flex; gap: 0.8rem; align-items: baseline; flex-wrap: wrap; }
+.nt-label { font-size: 1.4rem; color: var(--ink); }
+.nt-face { font-size: var(--fs-small); color: var(--muted); font-family: monospace; }
+.nt-hist { font-size: var(--fs-small); color: var(--muted); margin: 0.3rem 0; }
+.nt-hist .r { letter-spacing: 0.15em; color: var(--ink); }
+.nt-list { list-style: none; padding: 0; margin: 0.4rem 0 0; }
+.nt-list li { display: flex; gap: 0.6rem; align-items: baseline; padding: 0.25rem 0; border-top: 1px dashed var(--border); }
+.nt-list .when { font-size: var(--fs-small); color: var(--muted); white-space: nowrap; }
+.nt-list .text { flex: 1; font-size: 1.1rem; }
+.nt-done { font: inherit; font-size: var(--fs-small); cursor: pointer; background: none; border: 1px solid var(--border); border-radius: 999px; padding: 0 0.6rem; color: #2E7D32; }
+.nt-card.leech { border-style: dashed; }
+.hub h2 { font-size: 1.2rem; color: var(--navy); margin: 1.5rem 0 0.6rem; }
+.nt-old li .text { color: var(--muted); text-decoration: line-through; }
+</style>
+</head>
+<body>
+
+<header class="srs-bar">
+  <a class="srs-home" href="./" title="所有的卡组 · all decks" aria-label="All decks">←</a>
+  <b class="srs-title"><span lang="zh-CN">卡片笔记</span> · Card notes</b>
+  <div class="srs-stats" id="stats"></div>
+  <details class="srs-menu">
+    <summary aria-label="More">⋯</summary>
+    <div class="srs-menu-body">
+      <div id="menuExtra"></div>
+      <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
+      <label class="btn-ctrl" for="importFile">Import log</label>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+  </details>
+</header>
+<p class="srs-warn" id="warn" hidden></p>
+
+<main class="hub">
+  <p class="hub-sub">Notes typed while reviewing (✎ or <kbd>n</kbd>), grouped by card, with how that card has gone. Copy them out for a redesign session, then mark them done.</p>
+  <div class="nt-tools">
+    <button class="btn-ctrl" id="copyBtn" type="button">📋 Copy open notes (Markdown)</button>
+    <button class="btn-ctrl" id="mdBtn" type="button">⬇ Download .md</button>
+  </div>
+  <div id="open"></div>
+  <div id="leeches"></div>
+  <div id="old"></div>
+</main>
+
+<script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
+<script src="../shared/events.js?v=2"></script>
+<script src="../shared/srs-core.js?v=4"></script>
+<script src="plan.js?v=4"></script>
+<script src="chrome.js?v=2"></script>
+<script src="notes.js"></script>
+</body>
+</html>

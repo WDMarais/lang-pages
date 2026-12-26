@@ -15,6 +15,9 @@
 //   met      {set, item, src: "tap" | "link"}  the learner met the item on its topic page
 //            (srs-core fold: resets its stumbles, so a resting leech comes back)
 //   setting  {set, key, value}  a learner setting, e.g. key "retention" (the FSRS target)
+//   card-note {set, face, label, text}  a quick note on a card, typed mid-review (✎ / n):
+//            "redesign as…", "feels like a leech because…"; label is what the card showed
+//   card-note-done {note}  the note with that id was dealt with (/srs/notes.html)
 // New kinds may be added; replay ignores kinds it doesn't know.
 //
 // Storage can be missing or throw (private window, cleared site data); the log then
@@ -127,6 +130,13 @@
     return out;
   }
 
+  // Every card note, oldest first, each with `done` (a card-note-done names it).
+  function notes() {
+    const list = load();
+    const done = new Set(list.filter((e) => e.kind === 'card-note-done').map((e) => e.note));
+    return list.filter((e) => e.kind === 'card-note').map((e) => ({ ...e, done: done.has(e.id) }));
+  }
+
   // ── Sync with the box ──
   function syncUser() {
     try {
@@ -223,7 +233,7 @@
   }
 
   window.LPEvents = {
-    append, all, exportJSON, importJSON, marks, sync, signOut, onSync,
+    append, all, exportJSON, importJSON, marks, notes, sync, signOut, onSync,
     get syncStatus() {
       return { ...status };
     },

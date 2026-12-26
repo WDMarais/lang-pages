@@ -180,3 +180,18 @@ body { min-height: 100vh; }
   .w-pips { gap: 2px; }
   .w-pips i { width: 6px; height: 6px; }
 }
+
+/* ✎ card notes (srs/chrome.js): a one-line box under the header, typed mid-review */
+.srs-note-btn {
+  font-size: 1.2rem; line-height: 1; padding: 0.25rem 0.6rem; cursor: pointer;
+  background: none; border: 1px solid var(--border); border-radius: 6px; color: var(--navy);
+}
+.srs-notebox[hidden] { display: none; }
+.srs-notebox {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; align-items: center;
+  padding: 0.5rem 1rem; background: #FFF8E6; border-bottom: 1px solid var(--border);
+}
+.srs-note-on { font-size: var(--fs-small); color: var(--muted); display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.srs-note-prev { font: inherit; background: none; border: 1px dashed var(--border); border-radius: 999px; padding: 0 0.5rem; cursor: pointer; color: var(--navy); }
+.srs-notebox input { flex: 1 1 16rem; font: inherit; font-size: 1.1rem; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 6px; }
+.srs-note-toast { margin: 0; padding: 0.3rem 1rem; font-size: var(--fs-small); color: #2E7D32; background: #EEF6EE; }

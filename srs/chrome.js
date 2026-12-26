@@ -5,6 +5,11 @@
 // LPChrome.init({onImport}) wires Export/Import; onImport runs after a successful import,
 // and after a sync with the box pulls in events from another device. The menu also
 // says whether this browser syncs (shared/events.js), with a sign-in / sign-out link.
+// Card notes: given opts.card() (the card on screen: {set, face, label} or null) and
+// opts.previous() (the card just rated), the header gets a ✎ button and the `n` key: a
+// one-line note on the card, Enter saves (a card-note event, synced like reviews), Esc
+// cancels, and the review carries on. The menu links to /srs/notes.html, where they're
+// circled back to in a batch.
 
 (function (root) {
   const L = root.LPEvents;
@@ -47,6 +52,10 @@
       }
     });
     syncLine(opts);
+    notesLink();
+    if (opts && opts.card) {
+      noteBox(opts);
+    }
     if (!L.persistent) {
       $('warn').hidden = false;
       $('warn').textContent = 'This browser is not keeping storage for this page: reviews will be lost when it closes. Export the log (⋯) before leaving.';
@@ -90,6 +99,116 @@
     });
     show(L.syncStatus);
     L.sync();
+  }
+
+  function openNotes() {
+    return L.notes ? L.notes().filter((n) => !n.done).length : 0;
+  }
+
+  function notesLink() {
+    const body = document.querySelector('.srs-menu-body');
+    if (!body || !L.notes) {
+      return;
+    }
+    const a = document.createElement('a');
+    a.className = 'btn-ctrl';
+    a.href = 'notes.html';
+    const show = () => {
+      const n = openNotes();
+      a.textContent = `✎ Card notes${n ? ` (${n} open)` : ''}`;
+    };
+    show();
+    document.addEventListener('lp-note', show);
+    L.onSync(show);
+    body.insertBefore(a, $('exportBtn'));
+  }
+
+  // The ✎ box: one line under the header. It notes the card on screen; "↶" switches it to
+  // the card just rated (the thought often comes as the next card appears).
+  function noteBox(opts) {
+    const bar = document.querySelector('.srs-bar');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'srs-note-btn';
+    btn.title = 'Note on this card (n)';
+    btn.setAttribute('aria-label', 'Note on this card');
+    btn.textContent = '✎';
+    bar.insertBefore(btn, document.querySelector('.srs-menu'));
+
+    const form = document.createElement('form');
+    form.className = 'srs-notebox';
+    form.hidden = true;
+    const on = document.createElement('div');
+    on.className = 'srs-note-on';
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.placeholder = 'redesign as… / why it slips…';
+    input.setAttribute('aria-label', 'Note');
+    input.lang = 'en';
+    form.append(on, input);
+    bar.after(form);
+    const toast = document.createElement('p');
+    toast.className = 'srs-note-toast';
+    toast.hidden = true;
+    form.after(toast);
+
+    let target = null;
+    const describe = () => {
+      on.textContent = '';
+      on.append('✎ ', target ? target.label : '(no card)');
+      const prev = opts.previous && opts.previous();
+      if (prev && (!target || prev.face !== target.face)) {
+        const sw = document.createElement('button');
+        sw.type = 'button';
+        sw.className = 'srs-note-prev';
+        sw.textContent = `↶ ${prev.label}`;
+        sw.title = 'Note the card you just rated instead';
+        sw.addEventListener('click', () => {
+          target = prev;
+          describe();
+          input.focus();
+        });
+        on.append(' ', sw);
+      }
+    };
+    const open = () => {
+      target = opts.card() || (opts.previous && opts.previous());
+      describe();
+      form.hidden = false;
+      input.focus();
+    };
+    const close = () => {
+      form.hidden = true;
+      input.value = '';
+      input.blur();
+    };
+    btn.addEventListener('click', () => (form.hidden ? open() : close()));
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        e.stopPropagation();
+        close();
+      }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const text = input.value.trim();
+      if (text && target) {
+        L.append('card-note', { set: target.set, face: target.face, label: target.label, text });
+        document.dispatchEvent(new Event('lp-note'));
+        toast.textContent = `✎ noted on ${target.label}`;
+        toast.hidden = false;
+        clearTimeout(toast.timer);
+        toast.timer = setTimeout(() => (toast.hidden = true), 1800);
+      }
+      close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if ((e.key === 'n' || e.key === 'N') && !e.ctrlKey && !e.metaKey && !e.altKey
+        && !(e.target.closest && e.target.closest('input, textarea, select')) && form.hidden) {
+        e.preventDefault();
+        open();
+      }
+    });
   }
 
   function setTitle(text, lang) {
