@@ -28,3 +28,4 @@
 .pk-todo { flex-basis: 100%; font-size: var(--fs-small); color: var(--muted); }
 .pk-bar .pk-todo a { color: #b45309; font-weight: 600; }
 .pk-row.todo .pk-head::before { content: "● "; color: #b45309; }
+.pk-row.nolead .pk-head::after { content: "taken, no lead"; margin-left: .8rem; font-size: var(--fs-small); color: var(--muted); border: 1px dashed var(--border); border-radius: 999px; padding: .05rem .6rem; }

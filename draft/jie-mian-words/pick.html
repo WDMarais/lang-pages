@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>界面 · word photo picks</title>
 <link rel="stylesheet" href="/shared/base.css">
-<link rel="stylesheet" href="/shared/pick.css">
+<link rel="stylesheet" href="/shared/pick.css?v=2">
 </head>
 <!-- the items are in pick.json; the page itself is /shared/pick.js -->
 <body data-pick="jie-mian-words">
@@ -14,13 +14,13 @@
     <div class="sec-label">draft · 界面 deck word photos</div>
     <h2>选图 · 界面</h2>
     <div class="pk-help">Tap a photo to take it (✓) or drop it. The ★ button marks the lead, the photo the page
-      shows first (tap ★ again to unmark). An item is done once it has a ★, or "none fit". "none fit" marks an item to search again; say what to look for in the note.
+      shows first (tap ★ again to unmark). An item is done once it has a ★, taken photos with no ★ ("taken, no lead": usable, but none should stand alone for the word), or "none fit". "none fit" marks an item to search again; say what to look for in the note.
       Picks save to the inbox as you go (and in this browser).</div>
     <div class="pk-bar"><button class="pk-btn" id="save" style="margin:0">Save picks</button><span class="pk-status" id="status"></span><span id="jump"></span><div class="pk-todo" id="todo"></div></div>
     <div id="rows"></div>
   </div>
 </section>
 <script src="/shared/base.js"></script>
-<script src="/shared/pick.js?v=1"></script>
+<script src="/shared/pick.js?v=2"></script>
 </body>
 </html>

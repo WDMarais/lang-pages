@@ -8,6 +8,8 @@
 //   POST /draft/<name>/picks             the dev server → the inbox, <name>-picks.json
 //   localStorage "<name>-picks"          so a reload resumes
 // Per item: any number of taken (✓) photos and one ★ lead, or "none fit" plus a note.
+// Taken photos with no ★ is a choice too ("taken, no lead": usable, but none stands alone
+// for the word); data/fold-picks.py marks that referent leadWanted.
 // The save ({saved, picks: {key: {lead, keep, none, note}}}) is what data/fold-picks.py
 // reads. Styles: /shared/pick.css.
 (() => {
@@ -46,16 +48,23 @@ Promise.all([
   count();
 });
 
-// An item is done once it has a ★ lead or is marked "none fit"; the rest are listed as
-// jump links under the bar and dotted in their row heads.
+// An item is done once it has a ★ lead, taken photos with no lead ("taken, no lead"), or
+// is marked "none fit"; the rest are listed as jump links under the bar and dotted in
+// their row heads.
+const leadless = k => !!picks[k] && !picks[k].lead && !picks[k].none && (picks[k].keep || []).length > 0;
 function count() {
   const items = GROUPS.flatMap(g => g[2]);
-  const todo = items.filter(([k]) => !(picks[k] && (picks[k].lead || picks[k].none)));
-  status.textContent = `${items.length - todo.length} / ${items.length} picked`;
+  const todo = items.filter(([k]) => !(picks[k] && (picks[k].lead || picks[k].none || leadless(k))));
+  const nolead = items.filter(([k]) => leadless(k)).length;
+  status.textContent = `${items.length - todo.length} / ${items.length} picked` + (nolead ? ` (${nolead} taken, no lead)` : '');
   document.getElementById('todo').innerHTML = todo.length
     ? html`still to pick: ${todo.map(([k, word]) => html`<a href="#k-${k}">${word}</a> `)}`
     : 'all picked';
-  items.forEach(([k]) => document.getElementById(`k-${k}`)?.classList.toggle('todo', todo.some(t => t[0] === k)));
+  items.forEach(([k]) => {
+    const row = document.getElementById(`k-${k}`);
+    row?.classList.toggle('todo', todo.some(t => t[0] === k));
+    row?.classList.toggle('nolead', leadless(k));
+  });
 }
 
 let timer = null;

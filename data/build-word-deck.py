@@ -12,8 +12,8 @@ photos (no `ref`: no photo). Each item gets its faces (one clear question each; 
 split-card-faces):
 
   word      #read   the word → say it (back: sound, pinyin, a photo, its context sentences)
-            #sense  the word → pick its photo out of four (checked); only with photos
-            #see    a photo → the word (back: hanzi, sound, pinyin); only with photos
+            #sense  the word → pick its photo out of four (checked); only with a lead
+            #see    a photo → the word (back: hanzi, sound, pinyin); only with a lead
   glyph     #parts  the glyph → what it's made of (back: its `composes`, with readings)
             #write  write it, stroke by stroke (a HanziWriter quiz, checked)
   sentence  #hear   the clip and a photo → understand it (back: the text)
@@ -28,7 +28,9 @@ only where the parts are components (see parts_worth_asking: not for Kangxi radi
 glyphs that split into strokes); one with no stroke data gets no #write.
 
 Reading, gloss and the word's clip key come from data/nodes.json (build-graph runs
-first); photos from data/referents.json (lead first; the page picks one per showing);
+first); photos from data/referents.json (lead first; the page picks one per showing). A
+referent marked leadWanted (photos taken, none fit to stand alone: fold-picks.py) gives
+its photos to the #read back but no #sense / #see, which ask with the lead; an icon is a lead;
 the sentence clip key is phonetics.sentence_key, the same name gen-audio voices.
 A missing word, sentence or referent is an error, so a typo can't drop a card quietly.
 
@@ -141,14 +143,17 @@ def build(name, nodes, words, refs, sents):
             # (蟋蟀 → ctx-cricket, the page's photo)
             if "ref" in it and it["ref"] not in refs:
                 errors.append(f"word {it['w']}: referent {it['ref']} not in referents.json")
-            pics = photos(refs, it.get("ref") or word.get("denotes", ""))
+            slug = it.get("ref") or word.get("denotes", "")
+            pics = photos(refs, slug)
+            asks = bool(pics) and not refs.get(slug, {}).get("leadWanted")
             if "icon" in it:
                 if not (ICONS / f"{it['icon']}.svg").exists():
                     errors.append(f"word {it['w']}: icon {it['icon']} not rendered (node scripts/icon-park.mjs)")
                 pics = [icon(it["icon"])] + pics
+                asks = True
             items.append({
                 "id": f"w:{it['w']}", "kind": "word",
-                "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#sense", f"w:{it['w']}#see"] if pics else []),
+                "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#sense", f"w:{it['w']}#see"] if asks else []),
                 "text": it["w"], "reading": node.get("reading", ""), "gloss": node.get("gloss", ""),
                 "audio": f"{lang}/{node['cnAudioKey']}" if node.get("cnAudioKey") else None,
                 "photos": pics,
