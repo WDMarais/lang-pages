@@ -440,7 +440,8 @@ def check_kangxi(rep, syms):
     """The 214-radical spine (data/kangxi.json). build-pages projects it into the
     /kangxi/ deck; the /author/ imagery worklist reads it live to shade coverage.
 
-    Two authored fields are gated here.
+    Three authored fields are gated here (the third, `images`, only names pictures
+    the row's referent has).
 
     `representations` — a typed modality declaration (image·sound·motion·scene·
     sentence·diagram) the tool trusts to route non-image referents away from the
@@ -470,6 +471,8 @@ def check_kangxi(rep, syms):
     if not path.exists():
         return
     by_num = {s["kangxi"]: s for s in syms.values() if s.get("kangxi")}
+    refs_path = DATA / "referents.json"
+    refs_store = json.loads(refs_path.read_text(encoding="utf-8")) if refs_path.exists() else {}
     seen = {}
     for r in json.loads(path.read_text(encoding="utf-8")).get("radicals", []):
         where = f"kangxi.json #{r.get('num')} {r.get('glyph', '?')}"
@@ -513,6 +516,17 @@ def check_kangxi(rep, syms):
             if not _str(also) or also not in refs or also in (ref, shape):
                 rep.err(where, f"also {also!r} must be another of {sym['glyph']}'s "
                                f"referents ({', '.join(sorted(refs - {ref, shape}))})")
+        only = r.get("images")
+        if only is not None:
+            # the original sense's pictures this card shows (匚: the right-opening clip,
+            # not the box photos that open at the top); a typo would empty the card
+            have = {im.get("file") for im in (refs_store.get(ref) or {}).get("images", [])}
+            if not isinstance(only, list) or not only or not all(_str(f) for f in only):
+                rep.err(where, "images must be a non-empty list of file names")
+            else:
+                for f in only:
+                    if f not in have:
+                        rep.err(where, f"images: {f!r} is not one of r:{ref}'s pictures (data/referents.json)")
         if ref in seen and primary and seen[ref][1]:
             rep.err(where, f"referent {ref!r} is already #{seen[ref][0]}'s — a shared "
                            f"referent says the two radicals denote the same thing")

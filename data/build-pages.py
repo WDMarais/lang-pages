@@ -86,7 +86,7 @@ def attach_referents(card, refmap):
         card["referents"] = [{"label": gloss, "images": imgs}]
 
 
-def attach_kangxi_senses(card, sym, ref, refmap, shape=None, also=None):
+def attach_kangxi_senses(card, sym, ref, refmap, shape=None, also=None, only=None):
     """A radical's card shows its KANGXI sense: the CN sense the spine's `referent`
     names (data/kangxi.json). Usually that is the primary gloss; for a radical whose
     original sense differs from modern use (又 a right hand, now "again") it is one of
@@ -99,7 +99,12 @@ def attach_kangxi_senses(card, sym, ref, refmap, shape=None, also=None):
     the spine names one, the radical's shape as a component (role "shape": 儿's legs).
     A spine row may also opt in to one other sense with `also` (role "now"), for a
     radical whose later sense is about as old as the writing itself: 八 "divide" is the
-    original, but 八 already means "eight" in the oracle bones."""
+    original, but 八 already means "eight" in the oracle bones.
+
+    A spine row's `images` (file names) narrows the original sense to those of its
+    referent's pictures, where the radical's shape is the point and the referent's other
+    pictures would contradict it: 匚 opens to the right, but the box referent's photos
+    (shared with 箱子) mostly open at the top, which is 凵's shape. No `images`: all."""
     primary = card["cn"].get("gloss", "")
     cn = [(primary, referent_slug(primary))]
     cn += [(s["gloss"], s["denotes"]) for s in (sym.get("senses") or {}).get("cn") or []]
@@ -109,8 +114,13 @@ def attach_kangxi_senses(card, sym, ref, refmap, shape=None, also=None):
     gloss_of = {}
     for gloss, slug in cn:
         gloss_of.setdefault(slug, gloss)
-    blocks = [{"label": gloss_of.get(slug, slug), "role": role, "images": refmap[slug]}
-              for role, slug in (("original", ref), ("shape", shape), ("now", also)) if slug and refmap.get(slug)]
+    def imgs(role, slug):
+        ims = refmap.get(slug) or []
+        if role == "original" and only is not None:
+            ims = [im for im in ims if im["src"].rsplit("/", 1)[-1] in only]
+        return ims
+    blocks = [{"label": gloss_of.get(slug, slug), "role": role, "images": imgs(role, slug)}
+              for role, slug in (("original", ref), ("shape", shape), ("now", also)) if slug and imgs(role, slug)]
     if blocks:
         card["referents"] = blocks
 
@@ -206,7 +216,7 @@ def build_kangxi_page(syms):
             if by_num[e["num"]].get("kangxiNote"):   # one-line note on the radical's modern use
                 c["kxNote"] = by_num[e["num"]]["kangxiNote"]
             stamp_audio(c)                    # CN + JP audio → /audio/{cn,jp}/ banks
-            attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"), e.get("also"))
+            attach_kangxi_senses(c, by_num[e["num"]], e["referent"], refmap, e.get("shape"), e.get("also"), e.get("images"))
             mark_radical(c, containers(syms, {e["glyph"], *e.get("variants", [])}, alias))
             if e["referent"] in cats:         # its original sense has kinds: link /kinds/<slug>/
                 c["kinds"] = {"slug": e["referent"], "title": kinds_title(e["referent"], kwords)}
