@@ -37772,7 +37772,7 @@
     {
       "id": "r:have-to",
       "kind": "referent",
-      "label": "have to"
+      "label": "to have to"
     },
     {
       "id": "w:相处@cn",
@@ -51268,6 +51268,396 @@
       "label": "mini-program"
     },
     {
+      "id": "w:吵@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "吵",
+      "reading": "chǎo",
+      "gloss": "noisy; to quarrel",
+      "cnAudioKey": "chao3"
+    },
+    {
+      "id": "w:设@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "设",
+      "reading": "shè",
+      "gloss": "to set up (a charge, a rule)",
+      "cnAudioKey": "she4"
+    },
+    {
+      "id": "w:得@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "得",
+      "reading": "děi",
+      "gloss": "to have to; must",
+      "cnAudioKey": "dei3"
+    },
+    {
+      "id": "w:预订@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "预订",
+      "reading": "yùdìng",
+      "gloss": "to book; to reserve",
+      "cnAudioKey": "yu4ding4"
+    },
+    {
+      "id": "g:订",
+      "kind": "glyph",
+      "glyph": "订",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "w:客户@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "客户",
+      "reading": "kèhù",
+      "gloss": "client; customer",
+      "cnAudioKey": "ke4hu4"
+    },
+    {
+      "id": "r:client",
+      "kind": "referent",
+      "label": "client"
+    },
+    {
+      "id": "w:谈话@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "谈话",
+      "reading": "tánhuà",
+      "gloss": "conversation; to talk",
+      "cnAudioKey": "tan2hua4"
+    },
+    {
+      "id": "r:conversation",
+      "kind": "referent",
+      "label": "conversation"
+    },
+    {
+      "id": "w:选择@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "选择",
+      "reading": "xuǎnzé",
+      "gloss": "to choose; choice",
+      "cnAudioKey": "xuan3ze2"
+    },
+    {
+      "id": "g:择",
+      "kind": "glyph",
+      "glyph": "择",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "w:服务员@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "服务员",
+      "reading": "fúwùyuán",
+      "gloss": "waiter; attendant",
+      "cnAudioKey": "fu2wu4yuan2"
+    },
+    {
+      "id": "r:waiter",
+      "kind": "referent",
+      "label": "waiter",
+      "images": [
+        {
+          "file": "waiter-01.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Waitress_serving_a_table_at_Kiessling_Restaurant_(20200828180518).jpg"
+        },
+        {
+          "file": "waiter-02.webp",
+          "credit": "玄史生",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Waitress_of_Ho_Meng_Restaurant_20170409.jpg"
+        },
+        {
+          "file": "waiter-03.webp",
+          "credit": "EahJoseph",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_Sai_Ying_Pun_Lin_Heung_Kui_restaurant_interior_waiter_n_visitors_Aug-2012.JPG"
+        },
+        {
+          "file": "waiter-04.webp",
+          "credit": "Simiaxmhwua 00",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E8%A8%98%E5%88%A9%E4%BD%90%E6%B2%BB%E8%A1%97_Great_George_Street_%E7%BF%A1%E7%BF%A0%E6%98%8E%E7%8F%A0%E5%BB%A3%E5%A0%B4_JP_Plaza_mall_shop_%E4%B8%8A%E6%B5%B7%E5%A7%A5%E5%A7%A5_Shanghai_Lao_Lao_Restaurant_waiter_uniform_November_2021_SS2_001.jpg"
+        },
+        {
+          "file": "waiter-05.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Waitress_serving_a_table_at_Kiessling_Restaurant_(20200828180551).jpg"
+        },
+        {
+          "file": "waiter-06.webp",
+          "credit": "Peachyeung316",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:A_waiter_is_cutting_to_Peking_roasted_duck.jpg"
+        },
+        {
+          "file": "waiter-07.webp",
+          "credit": "WU6RAM 392 Midagou",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_SKD_TSO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%94%90%E4%BF%8A%E8%A1%97_Tong_Chun_Street_%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%BB%A3%E5%A0%B4_TKO_Plaza_mall_shop_Oliver%27s_Super_Sandwiches_Restaurant_October_2022_Px3_robo_waiter_machines_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:禁止吸烟@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "禁止吸烟",
+      "reading": "jìnzhǐxīyān",
+      "gloss": "no smoking",
+      "cnAudioKey": "jin4zhi3xi1yan1"
+    },
+    {
+      "id": "g:禁",
+      "kind": "glyph",
+      "glyph": "禁",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:no-smoking",
+      "kind": "referent",
+      "label": "no smoking"
+    },
+    {
+      "id": "w:宫保鸡丁@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "宫保鸡丁",
+      "reading": "gōngbǎojīdīng",
+      "gloss": "kung pao chicken",
+      "cnAudioKey": "gong1bao3ji1ding1"
+    },
+    {
+      "id": "g:宫",
+      "kind": "glyph",
+      "glyph": "宫",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:kung-pao-chicken",
+      "kind": "referent",
+      "label": "kung pao chicken",
+      "images": [
+        {
+          "file": "kung-pao-chicken-01.webp",
+          "credit": "Anagoria",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2016-08-14_Kung_Pao_Chicken_dish_in_Beijing_anagoria.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-02.webp",
+          "credit": "MNXANL",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:202309_Dinner_Box_on_K818.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-03.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Liqiaoshun_Restaurant_(20220310175424).jpg"
+        },
+        {
+          "file": "kung-pao-chicken-04.webp",
+          "credit": "Fumikas Sagisavas",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Uncooked_raw_kung_pao_chicken.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-05.webp",
+          "credit": "Steven G. Johnson",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-06.webp",
+          "credit": "K1234567890y",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-07.webp",
+          "credit": "Anagoria",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2016-09-17_Kung_Bao_chicken_at_Baifuyuan_Restaurant_anagoria.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-08.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Yujiayan_Restaurant_(20230510123120).jpg"
+        },
+        {
+          "file": "kung-pao-chicken-09.webp",
+          "credit": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Assortment-of-Chinese-Dishes-01.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-10.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rice_topped_with_Kung_Pao_Chicken_at_Beixinqiao_(20221101114219).jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:麻婆豆腐@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "麻婆豆腐",
+      "reading": "mápódòufu",
+      "gloss": "mapo tofu",
+      "cnAudioKey": "ma2po2dou4fu5"
+    },
+    {
+      "id": "g:婆",
+      "kind": "glyph",
+      "glyph": "婆",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:腐",
+      "kind": "glyph",
+      "glyph": "腐",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:mapo-tofu",
+      "kind": "referent",
+      "label": "mapo tofu",
+      "images": [
+        {
+          "file": "mapo-tofu-01.webp",
+          "credit": "Archon6812",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Billyfoodmabodofu3.jpg"
+        },
+        {
+          "file": "mapo-tofu-02.webp",
+          "credit": "anagoria",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20260426_Mapo_doufu_Restaurant_Kyoto_Seikaen_anagoria.jpg"
+        },
+        {
+          "file": "mapo-tofu-03.webp",
+          "credit": "MNXANL",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:202309_Dinner_Box_on_K818.jpg"
+        },
+        {
+          "file": "mapo-tofu-04.webp",
+          "credit": "Sichuanfoodlover",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg"
+        },
+        {
+          "file": "mapo-tofu-05.webp",
+          "credit": "Archon6812",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Billyfoodmabodofu.jpg"
+        },
+        {
+          "file": "mapo-tofu-06.webp",
+          "credit": "mysunsun from Taiwan",
+          "license": "CC BY 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mapo_doufu_in_Taiwan_by_mysunsun.png"
+        },
+        {
+          "file": "mapo-tofu-07.webp",
+          "credit": "Edsel Little",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Beijing_Garden_-_Ma-Po_Doufu_(5276044644).jpg"
+        },
+        {
+          "file": "mapo-tofu-08.webp",
+          "credit": "ZhengZhou",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:有名@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "有名",
+      "reading": "yǒumíng",
+      "gloss": "famous; well-known",
+      "cnAudioKey": "you3ming2"
+    },
+    {
+      "id": "r:famous",
+      "kind": "referent",
+      "label": "famous"
+    },
+    {
+      "id": "w:饭店@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "饭店",
+      "reading": "fàndiàn",
+      "gloss": "restaurant; hotel",
+      "cnAudioKey": "fan4dian4"
+    },
+    {
+      "id": "r:restaurant",
+      "kind": "referent",
+      "label": "restaurant"
+    },
+    {
+      "id": "w:抽烟@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "抽烟",
+      "reading": "chōuyān",
+      "gloss": "to smoke (a cigarette)",
+      "cnAudioKey": "chou1yan1"
+    },
+    {
+      "id": "g:抽",
+      "kind": "glyph",
+      "glyph": "抽",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:smoking",
+      "kind": "referent",
+      "label": "to smoke"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -54542,11 +54932,7 @@
       "seg": [
         {
           "t": "服务员",
-          "cards": [
-            "g:服",
-            "g:务",
-            "g:员"
-          ],
+          "id": "w:服务员@cn",
           "py": "Fúwùyuán"
         },
         {
@@ -66050,10 +66436,7 @@
         },
         {
           "t": "客户",
-          "cards": [
-            "g:客",
-            "g:戶"
-          ],
+          "id": "w:客户@cn",
           "py": "Kèhù"
         },
         {
@@ -66222,10 +66605,7 @@
         },
         {
           "t": "客户",
-          "cards": [
-            "g:客",
-            "g:戶"
-          ],
+          "id": "w:客户@cn",
           "py": "kèhù"
         },
         {
@@ -66926,10 +67306,7 @@
         },
         {
           "t": "抽烟",
-          "cards": [
-            null,
-            "g:烟"
-          ],
+          "id": "w:抽烟@cn",
           "py": "chōuyān"
         },
         {
@@ -67207,10 +67584,7 @@
       "seg": [
         {
           "t": "客户",
-          "cards": [
-            "g:客",
-            "g:戶"
-          ],
+          "id": "w:客户@cn",
           "py": "Kèhù"
         },
         {
@@ -74097,6 +74471,1129 @@
         },
         {
           "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-baofang-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "饭店里一个有门的小房间，里面只有你们这一桌人。",
+      "en": "A small room with a door in a restaurant, with only your table in it.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-f383da992e",
+      "seg": [
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "门",
+          "id": "g:門"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "小房间",
+          "cards": [
+            "g:小",
+            "g:房",
+            "g:间"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "里面",
+          "cards": [
+            "g:里",
+            "g:面"
+          ]
+        },
+        {
+          "t": "只有"
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn"
+        },
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "一桌"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-zuidixiaofei-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "在这里吃饭，最少要花这么多钱。吃得少，也得给这么多。",
+      "en": "Eating here, you spend at least this much. Eat less, and you still pay this much.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-897b416b03",
+      "seg": [
+        {
+          "t": "在"
+        },
+        {
+          "t": "这里",
+          "cards": [
+            "g:这",
+            "g:里"
+          ]
+        },
+        {
+          "t": "吃饭",
+          "cards": [
+            "g:吃",
+            "g:饭"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "最少",
+          "cards": [
+            "g:最",
+            "g:少"
+          ]
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "花",
+          "id": "g:花"
+        },
+        {
+          "t": "这么",
+          "id": "w:这么@cn"
+        },
+        {
+          "t": "多"
+        },
+        {
+          "t": "钱",
+          "id": "g:钱"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "得"
+        },
+        {
+          "t": "少",
+          "id": "g:少"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "得给"
+        },
+        {
+          "t": "这么",
+          "id": "w:这么@cn"
+        },
+        {
+          "t": "多。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-yuding-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "去吃饭以前，先打电话告诉饭店：我们几点来，有几个人。",
+      "en": "Before you go, phone the restaurant: what time we'll come, how many of us.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-051816c363",
+      "seg": [
+        {
+          "t": "去",
+          "id": "g:去"
+        },
+        {
+          "t": "吃饭",
+          "cards": [
+            "g:吃",
+            "g:饭"
+          ]
+        },
+        {
+          "t": "以前",
+          "cards": [
+            "g:以",
+            "g:前"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "先",
+          "id": "g:先"
+        },
+        {
+          "t": "打电话",
+          "cards": [
+            "g:打",
+            "g:电",
+            "g:话"
+          ]
+        },
+        {
+          "t": "告诉",
+          "cards": [
+            "g:告",
+            "g:诉"
+          ]
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "几点"
+        },
+        {
+          "t": "来",
+          "id": "g:来"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "几个"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-zaoyin-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "很大、很乱的声音，听了让人不舒服。",
+      "en": "A loud, messy sound that's unpleasant to hear.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-7d2c01aa4e",
+      "seg": [
+        {
+          "t": "很大",
+          "cards": [
+            "g:很",
+            "g:大"
+          ]
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "很乱",
+          "cards": [
+            "g:很",
+            null
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "声音",
+          "cards": [
+            "g:声",
+            "g:音"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "听",
+          "id": "g:听"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "让",
+          "id": "g:让"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "舒服",
+          "cards": [
+            "g:舒",
+            "g:服"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-jinzhi-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "在这里不可以抽烟。",
+      "en": "You may not smoke here.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-232ea40393",
+      "seg": [
+        {
+          "t": "在"
+        },
+        {
+          "t": "这里",
+          "cards": [
+            "g:这",
+            "g:里"
+          ]
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "可以"
+        },
+        {
+          "t": "抽烟",
+          "id": "w:抽烟@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-fuwuyuan-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "在饭店工作的人：给你拿菜单，帮你点菜，给你上菜。",
+      "en": "Someone who works in the restaurant: brings the menu, takes your order, brings the food.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-e970f0f219",
+      "seg": [
+        {
+          "t": "在"
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "工作",
+          "id": "w:工作@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "：给"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "拿"
+        },
+        {
+          "t": "菜单",
+          "id": "w:菜单@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "帮"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "点菜",
+          "cards": [
+            "g:点",
+            "g:菜"
+          ]
+        },
+        {
+          "t": "，给"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "上菜",
+          "cards": [
+            "g:上",
+            "g:菜"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-gongbao-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一个有点儿辣、有点儿甜的菜，里面有小块的鸡肉和花生。",
+      "en": "A dish that's a bit spicy and a bit sweet, with small pieces of chicken and peanuts.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-865213f583",
+      "seg": [
+        {
+          "t": "一个"
+        },
+        {
+          "t": "有点儿",
+          "cards": [
+            "g:有",
+            "g:点",
+            "g:儿"
+          ]
+        },
+        {
+          "t": "辣",
+          "id": "g:辣"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "有点儿",
+          "cards": [
+            "g:有",
+            "g:点",
+            "g:儿"
+          ]
+        },
+        {
+          "t": "甜",
+          "id": "g:甜"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "里面",
+          "cards": [
+            "g:里",
+            "g:面"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "小块",
+          "cards": [
+            "g:小",
+            null
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "鸡肉",
+          "cards": [
+            null,
+            "g:肉"
+          ]
+        },
+        {
+          "t": "和"
+        },
+        {
+          "t": "花生",
+          "cards": [
+            "g:花",
+            "g:生"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-menu-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "服务员，请给我们看一下菜单。",
+      "en": "Waiter, could we see the menu, please?",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-ee1798f62f",
+      "seg": [
+        {
+          "t": "服务员",
+          "id": "w:服务员@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "请",
+          "id": "g:请"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "一下"
+        },
+        {
+          "t": "菜单",
+          "id": "w:菜单@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-library-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "图书馆里很安静，不能大声谈话。",
+      "en": "The library is quiet; you can't talk loudly.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-cb4b5b7154",
+      "seg": [
+        {
+          "t": "图书馆",
+          "cards": [
+            "g:図",
+            null,
+            null
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "安静",
+          "id": "w:安静@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn"
+        },
+        {
+          "t": "大声"
+        },
+        {
+          "t": "谈话",
+          "id": "w:谈话@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-neighbour-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "楼上的邻居每天晚上都很吵，我不想再忍受了。",
+      "en": "The upstairs neighbours are noisy every night; I don't want to put up with it any more.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-082d46f8ac",
+      "seg": [
+        {
+          "t": "楼上",
+          "cards": [
+            "g:楼",
+            "g:上"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "邻居",
+          "id": "w:邻居@cn"
+        },
+        {
+          "t": "每天晚上",
+          "cards": [
+            "g:毎",
+            "g:天",
+            "g:晚",
+            "g:上"
+          ]
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "吵",
+          "id": "w:吵@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "不想",
+          "cards": [
+            "g:不",
+            "g:想"
+          ]
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "忍受",
+          "id": "w:忍受@cn"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-hear-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你听到了吗？外面有人在叫你。",
+      "en": "Did you hear that? Someone outside is calling you.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-9a99ed6329",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "听到",
+          "id": "w:听到@cn"
+        },
+        {
+          "t": "了吗？"
+        },
+        {
+          "t": "外面",
+          "cards": [
+            "g:外",
+            "g:面"
+          ]
+        },
+        {
+          "t": "有人",
+          "id": "w:有人@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "叫",
+          "id": "g:叫"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-client-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "明天我要和一个客户谈话，得找一个安静的地方。",
+      "en": "Tomorrow I'm talking with a client; I have to find a quiet place.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-8f654276dd",
+      "seg": [
+        {
+          "t": "明天",
+          "id": "w:明天@cn"
+        },
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "和一个"
+        },
+        {
+          "t": "客户",
+          "id": "w:客户@cn"
+        },
+        {
+          "t": "谈话",
+          "id": "w:谈话@cn"
+        },
+        {
+          "t": "，得"
+        },
+        {
+          "t": "找"
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "安静",
+          "id": "w:安静@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "地方",
+          "cards": [
+            "g:地",
+            "g:方"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-environment-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家饭店的环境很好，菜也很好吃。",
+      "en": "This restaurant has a nice atmosphere, and the food is good too.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-dc8d79d129",
+      "seg": [
+        {
+          "t": "这家",
+          "cards": [
+            "g:这",
+            "g:家"
+          ]
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "环境",
+          "id": "w:环境@cn"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "好",
+          "id": "g:好"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "好吃",
+          "cards": [
+            "g:好",
+            "g:吃"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-hotel-sizes-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家饭店的房间有两种不同的尺寸。",
+      "en": "This hotel's rooms come in two different sizes.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-cdfaaeddb8",
+      "seg": [
+        {
+          "t": "这家",
+          "cards": [
+            "g:这",
+            "g:家"
+          ]
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "房间",
+          "cards": [
+            "g:房",
+            "g:间"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "两种"
+        },
+        {
+          "t": "不同",
+          "id": "w:不同@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "尺寸",
+          "id": "w:尺寸@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-bus-stop-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "学校门口设了一个新的公交车站。",
+      "en": "A new bus stop has been set up at the school gate.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-7c56926d26",
+      "seg": [
+        {
+          "t": "学校",
+          "cards": [
+            "g:学",
+            null
+          ]
+        },
+        {
+          "t": "门口",
+          "cards": [
+            "g:門",
+            "g:口"
+          ]
+        },
+        {
+          "t": "设",
+          "id": "w:设@cn"
+        },
+        {
+          "t": "了一个"
+        },
+        {
+          "t": "新",
+          "id": "g:新"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "公交车站",
+          "cards": [
+            "g:公",
+            "g:交",
+            "g:車",
+            "g:站"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-provide-tea-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家饭店提供免费的茶。",
+      "en": "This restaurant offers free tea.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-c2c2d26bcb",
+      "seg": [
+        {
+          "t": "这家",
+          "cards": [
+            "g:这",
+            "g:家"
+          ]
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "提供",
+          "id": "w:提供@cn"
+        },
+        {
+          "t": "免费",
+          "cards": [
+            null,
+            "g:费"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "茶"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-choose-mapo-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "除了麻婆豆腐，你还可以选择别的菜。",
+      "en": "Besides mapo tofu, you can choose other dishes too.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-f78e02a8cb",
+      "seg": [
+        {
+          "t": "除了"
+        },
+        {
+          "t": "麻婆豆腐",
+          "id": "w:麻婆豆腐@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "还",
+          "id": "g:还"
+        },
+        {
+          "t": "可以"
+        },
+        {
+          "t": "选择",
+          "id": "w:选择@cn"
+        },
+        {
+          "t": "别的",
+          "cards": [
+            "g:别",
+            "g:的"
+          ]
+        },
+        {
+          "t": "菜",
+          "id": "g:菜"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-famous-gongbao-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家饭店的宫保鸡丁很有名。",
+      "en": "This restaurant's kung pao chicken is famous.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-fd53634a67",
+      "seg": [
+        {
+          "t": "这家",
+          "cards": [
+            "g:这",
+            "g:家"
+          ]
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "的宫保鸡丁很"
+        },
+        {
+          "t": "有名",
+          "id": "w:有名@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-smoke-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他每天都抽烟，可是饭店里禁止吸烟。",
+      "en": "He smokes every day, but smoking is banned in restaurants.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-a06bc123e9",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "每天",
+          "cards": [
+            "g:毎",
+            "g:天"
+          ]
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "抽烟",
+          "id": "w:抽烟@cn"
+        },
+        {
+          "t": "，可是"
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "禁止吸烟。"
         }
       ]
     }
