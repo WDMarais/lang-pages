@@ -18,6 +18,8 @@
 // #see and #sense show the referent's lead photo; elsewhere the photo is picked at random
 // from the set on every showing. The photo shown is logged with the review (look.photo).
 // English stays behind a "?" button; a click logs a `gloss` event.
+// Read it aloud: on a turned card, 🎙 (or r) records your own take of the word or sentence
+// (shared/clips.js); stopping plays yours, then the reference. ▶ 我的 replays your latest.
 //
 // Review load, never debt (board: review-load-not-debt):
 // - rounds of ROUND cards; the header shows the round, never a due count; each round ends
@@ -96,6 +98,84 @@
     const b = el('button', { type: 'button', class: 'speak', 'aria-label': 'play' }, '🔊');
     b.addEventListener('click', () => play(key));
     return b;
+  }
+
+  // 🎙 your own take of audio `key` (the clip the back plays), then yours and the reference
+  // back to back; ▶ 我的 plays your latest take, from any device that synced it.
+  const C = window.LPClips;
+  let recording = null; // {stop, button} while the mic is open
+  function playUrl(u) {
+    if (playing) {
+      playing.pause();
+    }
+    playing = new Audio(u);
+    return new Promise((resolve) => {
+      playing.onended = () => resolve(true);
+      playing.onerror = () => resolve(false);
+      playing.play().catch(() => resolve(false));
+    });
+  }
+  function playMine(e, msg) {
+    return C.url(e).then(playUrl, (err) => {
+      msg.textContent = `(${err.message})`;
+      return false;
+    });
+  }
+  function recorder(key) {
+    if (!C || !C.supported || !key) {
+      return null;
+    }
+    const msg = el('small', { class: 'w-rec-msg' });
+    const mine = el('button', { type: 'button', class: 'speak w-mine', title: 'my latest take' }, '▶ 我的');
+    const showMine = () => {
+      const e = C.latest(key);
+      mine.hidden = !e;
+      mine.onclick = e ? () => playMine(e, msg) : null;
+    };
+    const rec = el('button', { type: 'button', class: 'speak w-rec', title: 'record yourself (r)' }, '🎙');
+    const finish = async () => {
+      const r = recording;
+      recording = null;
+      rec.classList.remove('on');
+      rec.textContent = '🎙';
+      clearInterval(r.tick);
+      const take = await r.stop();
+      if (take.ms < 300 || !take.blob.size) {
+        msg.textContent = '(too short)';
+        return;
+      }
+      const e = await C.save({ set: home(current ? current.item : r.item).set, face: r.face, key }, take);
+      showMine();
+      msg.textContent = '';
+      if (await playMine(e, msg)) {
+        play(key);
+      }
+    };
+    rec.addEventListener('click', async () => {
+      if (recording) {
+        return recording.button === rec ? finish() : undefined;
+      }
+      try {
+        if (playing) {
+          playing.pause();
+        }
+        const t0 = Date.now();
+        const r = await C.record(() => recording && recording.button === rec && finish());
+        recording = { ...r, button: rec, face: current && current.face, item: current && current.item };
+        rec.classList.add('on');
+        rec.textContent = '⏹ 0:00';
+        recording.tick = setInterval(() => {
+          const s = Math.floor((Date.now() - t0) / 1000);
+          rec.textContent = `⏹ 0:${String(s).padStart(2, '0')}`;
+        }, 250);
+        msg.textContent = '';
+      } catch (err) {
+        msg.textContent = `(mic: ${err.message || err.name})`;
+      }
+    });
+    rec.dataset.rec = '1';
+    showMine();
+    return el('div', { class: 'w-row w-recrow' }, rec, mine, msg);
   }
 
   // A photo entry's file: a referent photo, or (with `src`) an IconPark icon, which is
@@ -356,12 +436,14 @@
         el('div', { class: 'w-text' }, word.text),
         el('div', { class: 'w-py' }, word.reading),
         el('div', { class: 'w-row' }, speaker(word.audio), ...glossButton(word, word.gloss)),
+        recorder(word.audio),
         photo(look.photo));
     }
     if (item.kind === 'sentence') {
       return el('div', { class: 'srs-back' },
         el('div', { class: 'w-sent' }, item.text),
-        el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss || item.en)));
+        el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss || item.en)),
+        recorder(item.audio));
     }
     const row = el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss), pageLink(item, '↗'));
     if (item.kind === 'glyph') {
@@ -375,6 +457,7 @@
     return el('div', { class: 'srs-back' },
       kind === 'see' ? el('div', { class: 'w-text' }, item.text) : null,
       el('div', { class: 'w-py' }, item.reading), row,
+      recorder(item.audio),
       kind === 'read' ? photo(look.photo) : null,
       context(item));
   }
@@ -452,6 +535,9 @@
   }
 
   function rate(r) {
+    if (recording) {
+      return; // finish the take first (r or ⏹)
+    }
     if (!current || !current.revealedAt || (current.allowed && !current.allowed.includes(RATINGS.indexOf(r)))) {
       return;
     }
@@ -486,9 +572,18 @@
     if (e.target.closest && e.target.closest('input, textarea')) {
       return;
     }
-    if (e.key === ' ' || e.key === 'Enter') {
+    if ((e.key === 'r' || e.key === 'R') && !e.ctrlKey && !e.metaKey) {
+      const b = document.querySelector('#card .w-rec');
+      if (b) {
+        b.click();
+      }
+    } else if (e.key === ' ' || e.key === 'Enter') {
       e.preventDefault();
-      reveal();
+      if (recording) {
+        recording.button.click(); // Space/Enter also ends a take
+      } else {
+        reveal();
+      }
     } else if (['1', '2', '3', '4'].includes(e.key)) {
       if (current && current.kind === 'sense' && !current.revealedAt) {
         choose(Number(e.key) - 1);

@@ -17,6 +17,8 @@
 //   setting  {set, key, value}  a learner setting, e.g. key "retention" (the FSRS target)
 //   card-note {set, face, label, text}  a quick note on a card, typed mid-review (✎ / n):
 //            "redesign as…", "feels like a leech because…"; label is what the card showed
+//   recording {set, face, key, clip, mime, ms}  an own-voice take shadowing audio `key`;
+//            the audio is in IndexedDB / on the box by clip id (shared/clips.js)
 //   card-note-done {note}  the note with that id was dealt with (/srs/notes.html)
 // New kinds may be added; replay ignores kinds it doesn't know.
 //

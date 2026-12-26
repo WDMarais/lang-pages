@@ -13,6 +13,8 @@ routes locally as user "local".
     GET  /api/events          → {"user", "events": [...]}, in time order
     POST /api/events          {"events": [...]} → {"added", "total"}; ids already held are skipped
     GET  /api/login           sets the page's sync flag, then back to ?next= (default /srs/)
+    POST /api/clips/<id>      an own-voice take (shared/clips.js), the body is the audio
+    GET  /api/clips/<id>      that take back; stored under <store>/clips/<user>/
 
     python3 scripts/srs-log-server.py [port]     # default 8790; LP_EVENTS_DIR sets the store
 """
@@ -29,6 +31,11 @@ STORE = Path(os.environ.get("LP_EVENTS_DIR") or "/var/lib/lang-pages/events")
 MAX_BODY = 4 * 1024 * 1024
 MAX_EVENT = 16 * 1024
 USER = re.compile(r"^[A-Za-z0-9_.-]{1,64}$")
+CLIP = re.compile(r"^/api/clips/([a-z0-9]{1,16}-[a-z0-9]{1,16})$")
+MAX_CLIP = 3 * 1024 * 1024
+CLIP_EXT = {"audio/webm": "webm", "audio/ogg": "ogg", "audio/mp4": "m4a", "audio/mpeg": "mp3",
+            "audio/wav": "wav"}
+EXT_TYPE = {v: k for k, v in CLIP_EXT.items()}
 _lock = threading.Lock()
 
 
@@ -90,15 +97,59 @@ def login_page(user, query):
                              next_attr=json.dumps(nxt)).encode()
 
 
+def clip_dir(store, user):
+    _file(store, user)   # checks the user name
+    return store / "clips" / user
+
+
+def clip(h, method, user, store, cid):
+    """POST stores a take's audio (once: a clip id is never overwritten), GET serves it."""
+    folder = clip_dir(store, user)
+    have = sorted(folder.glob(cid + ".*")) if folder.exists() else []
+    if method == "GET":
+        if not have:
+            h.send_error(404)
+            return True
+        body = have[0].read_bytes()
+        h.send_response(200)
+        h.send_header("Content-Type", EXT_TYPE.get(have[0].suffix[1:], "application/octet-stream"))
+        h.send_header("Cache-Control", "private, max-age=31536000, immutable")
+        h.send_header("Content-Length", str(len(body)))
+        h.end_headers()
+        h.wfile.write(body)
+        return True
+    if method == "POST":
+        size = int(h.headers.get("Content-Length") or 0)
+        ext = CLIP_EXT.get((h.headers.get("Content-Type") or "").split(";")[0].strip().lower())
+        if not ext:
+            h.send_error(415, "audio only")
+            return True
+        if not 0 < size <= MAX_CLIP:
+            h.send_error(413 if size else 400)
+            return True
+        data = h.rfile.read(size)
+        if not have:
+            folder.mkdir(parents=True, exist_ok=True)
+            tmp = folder / f".{cid}.tmp"
+            tmp.write_bytes(data)
+            tmp.rename(folder / f"{cid}.{ext}")
+        return _json(h, {"clip": cid, "stored": not have})
+    h.send_error(405)
+    return True
+
+
 def handle(h, method, user, store):
     """Serve one /api/ request on handler h (shared by this server and the dev server).
     Returns False when the path isn't an /api/ route."""
     path, _, query = h.path.partition("?")
-    if path not in ("/api/events", "/api/login"):
+    m = CLIP.match(path)
+    if path not in ("/api/events", "/api/login") and not m:
         return False
     if not USER.match(user or ""):
         h.send_error(401, "no user")
         return True
+    if m:
+        return clip(h, method, user, store, m.group(1))
     if path == "/api/login" and method == "GET":
         body = login_page(user, query)
         h.send_response(200)
