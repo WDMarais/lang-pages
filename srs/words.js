@@ -9,6 +9,9 @@
 //   #parts  a glyph → what it's made of (back: its parts, the ones you know marked)
 //   #write  a glyph → write it in a HanziWriter quiz; checked, mistakes cap the rating
 //   #hear   a sentence's clip and photo → understand it (back: the text)
+//   #name   a description of a word, read and heard → say the word ("say it without the
+//           word", backwards; back: the word, its clip and pinyin, the photo). No photo on
+//           the front: a photo → word question is #see.
 // Sentences are context first: shown on the backs of their words' cards, and drilled only
 // once every deck word in them is known. A glyph's cards wait until a word holding it was
 // first reviewed on an earlier day, so the word is met before its glyphs.
@@ -37,7 +40,7 @@
   const RATINGS = [FSRS.Rating.Again, FSRS.Rating.Hard, FSRS.Rating.Good, FSRS.Rating.Easy];
   const SYMBOLS = ['✗', '～', '✓', '✓✓'];
   const CLS = ['again', 'hard', 'good', 'easy'];
-  const PROMPT = { read: '读?', sense: '是哪个?', see: '叫什么?', parts: '由什么组成?', write: '写一写', hear: '🔈 懂吗?' };
+  const PROMPT = { read: '读?', sense: '是哪个?', see: '叫什么?', parts: '由什么组成?', write: '写一写', hear: '🔈 懂吗?', name: '说的是什么?' };
   const $ = (id) => document.getElementById(id);
   const pick = (xs) => xs[Math.floor(Math.random() * xs.length)];
   const shuffle = (xs) => xs.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
@@ -319,6 +322,10 @@
     if (kind === 'see') {
       return [head, photo(look.photo)];
     }
+    if (kind === 'name') {
+      play(item.audio);
+      return [head, el('div', { class: 'w-sent' }, item.text, speaker(item.audio))];
+    }
     const big = el('button', { type: 'button', class: 'srs-cue-play', 'aria-label': 'play' }, '🔊');
     big.addEventListener('click', () => play(item.audio));
     play(item.audio);
@@ -336,6 +343,14 @@
   }
 
   function back(item, kind, look) {
+    if (kind === 'name') {
+      const word = named(item);
+      return el('div', { class: 'srs-back' },
+        el('div', { class: 'w-text' }, word.text),
+        el('div', { class: 'w-py' }, word.reading),
+        el('div', { class: 'w-row' }, speaker(word.audio), ...glossButton(word, word.gloss)),
+        photo(look.photo));
+    }
     if (item.kind === 'sentence') {
       return el('div', { class: 'srs-back' },
         el('div', { class: 'w-sent' }, item.text),
@@ -356,6 +371,9 @@
       kind === 'read' ? photo(look.photo) : null,
       context(item));
   }
+
+  // the word a #name sentence describes (in ?deck=mix it may live in another deck)
+  const named = (item) => deck.items.find((it) => it.id === item.names);
 
   function render() {
     const now = Date.now();
@@ -405,7 +423,9 @@
     current.revealedAt = now;
     const { item, kind, look } = current;
     $('card').append(back(item, kind, look));
-    if (kind !== 'hear') {
+    if (kind === 'name') {
+      play(named(item).audio);
+    } else if (kind !== 'hear') {
       play(item.audio);
     }
     L.append('exposure', { set: home(item).set, item: item.id });

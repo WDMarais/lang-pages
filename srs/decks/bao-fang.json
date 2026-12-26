@@ -124,7 +124,7 @@
       "id": "s:bf-taboo-fuwuyuan-cn",
       "kind": "sentence",
       "faces": [
-        "s:bf-taboo-fuwuyuan-cn#hear"
+        "s:bf-taboo-fuwuyuan-cn#name"
       ],
       "text": "在饭店工作的人：给你拿菜单，帮你点菜，给你上菜。",
       "en": "Someone who works in the restaurant: brings the menu, takes your order, brings the food.",
@@ -173,6 +173,7 @@
           "source": "https://commons.wikimedia.org/wiki/File:HK_SKD_TSO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%94%90%E4%BF%8A%E8%A1%97_Tong_Chun_Street_%E5%B0%87%E8%BB%8D%E6%BE%B3%E5%BB%A3%E5%A0%B4_TKO_Plaza_mall_shop_Oliver%27s_Super_Sandwiches_Restaurant_October_2022_Px3_robo_waiter_machines_01.jpg"
         }
       ],
+      "names": "w:服务员",
       "words": [
         "w:饭店",
         "w:菜单"
@@ -265,7 +266,7 @@
       "id": "s:bf-taboo-baofang-cn",
       "kind": "sentence",
       "faces": [
-        "s:bf-taboo-baofang-cn#hear"
+        "s:bf-taboo-baofang-cn#name"
       ],
       "text": "饭店里一个有门的小房间，里面只有你们这一桌人。",
       "en": "A small room with a door in a restaurant, with only your table in it.",
@@ -290,6 +291,7 @@
           "source": "https://commons.wikimedia.org/wiki/File:Private_room_at_Xinjiang_Plaza,_Beijing_(20220101170751).jpg"
         }
       ],
+      "names": "w:包房",
       "words": [
         "w:饭店"
       ],
@@ -330,6 +332,20 @@
       "gloss": "noise",
       "audio": "cn/zao4yin1",
       "photos": []
+    },
+    {
+      "id": "s:bf-taboo-zaoyin-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:bf-taboo-zaoyin-cn#name"
+      ],
+      "text": "很大、很乱的声音，听了让人不舒服。",
+      "en": "A loud, messy sound that's unpleasant to hear.",
+      "audio": "sent/cn-7d2c01aa4e",
+      "photos": [],
+      "names": "w:噪音",
+      "words": [],
+      "others": []
     },
     {
       "id": "w:忍受",
@@ -541,12 +557,13 @@
       "id": "s:bf-taboo-yuding-cn",
       "kind": "sentence",
       "faces": [
-        "s:bf-taboo-yuding-cn#hear"
+        "s:bf-taboo-yuding-cn#name"
       ],
       "text": "去吃饭以前，先打电话告诉饭店：我们几点来，有几个人。",
       "en": "Before you go, phone the restaurant: what time we'll come, how many of us.",
       "audio": "sent/cn-051816c363",
       "photos": [],
+      "names": "w:预订",
       "words": [
         "w:饭店"
       ],
@@ -595,12 +612,13 @@
       "id": "s:bf-taboo-zuidixiaofei-cn",
       "kind": "sentence",
       "faces": [
-        "s:bf-taboo-zuidixiaofei-cn#hear"
+        "s:bf-taboo-zuidixiaofei-cn#name"
       ],
       "text": "在这里吃饭，最少要花这么多钱。吃得少，也得给这么多。",
       "en": "Eating here, you spend at least this much. Eat less, and you still pay this much.",
       "audio": "sent/cn-897b416b03",
       "photos": [],
+      "names": "w:最低消费",
       "words": [
         "w:得"
       ],
@@ -953,6 +971,81 @@
       "others": []
     },
     {
+      "id": "s:bf-taboo-gongbao-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:bf-taboo-gongbao-cn#name"
+      ],
+      "text": "一个有点儿辣、有点儿甜的菜，里面有小块的鸡肉和花生。",
+      "en": "A dish that's a bit spicy and a bit sweet, with small pieces of chicken and peanuts.",
+      "audio": "sent/cn-865213f583",
+      "photos": [
+        {
+          "file": "kung-pao-chicken-01.webp",
+          "credit": "Anagoria",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2016-08-14_Kung_Pao_Chicken_dish_in_Beijing_anagoria.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-02.webp",
+          "credit": "MNXANL",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:202309_Dinner_Box_on_K818.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-03.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Liqiaoshun_Restaurant_(20220310175424).jpg"
+        },
+        {
+          "file": "kung-pao-chicken-04.webp",
+          "credit": "Fumikas Sagisavas",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Uncooked_raw_kung_pao_chicken.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-05.webp",
+          "credit": "Steven G. Johnson",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-06.webp",
+          "credit": "K1234567890y",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Breakfast_sold_in_taiwan.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-07.webp",
+          "credit": "Anagoria",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:2016-09-17_Kung_Bao_chicken_at_Baifuyuan_Restaurant_anagoria.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-08.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Yujiayan_Restaurant_(20230510123120).jpg"
+        },
+        {
+          "file": "kung-pao-chicken-09.webp",
+          "credit": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Assortment-of-Chinese-Dishes-01.jpg"
+        },
+        {
+          "file": "kung-pao-chicken-10.webp",
+          "credit": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Rice_topped_with_Kung_Pao_Chicken_at_Beixinqiao_(20221101114219).jpg"
+        }
+      ],
+      "names": "w:宫保鸡丁",
+      "words": [],
+      "others": []
+    },
+    {
       "id": "w:抽烟",
       "kind": "word",
       "faces": [
@@ -980,12 +1073,13 @@
       "id": "s:bf-taboo-jinzhi-cn",
       "kind": "sentence",
       "faces": [
-        "s:bf-taboo-jinzhi-cn#hear"
+        "s:bf-taboo-jinzhi-cn#name"
       ],
       "text": "在这里不可以抽烟。",
       "en": "You may not smoke here.",
       "audio": "sent/cn-232ea40393",
       "photos": [],
+      "names": "w:禁止吸烟",
       "words": [
         "w:抽烟"
       ],

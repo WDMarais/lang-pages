@@ -17,10 +17,15 @@ split-card-faces):
   glyph     #parts  the glyph → what it's made of (back: its `composes`, with readings)
             #write  write it, stroke by stroke (a HanziWriter quiz, checked)
   sentence  #hear   the clip and a photo → understand it (back: the text)
+            #name   a description of a deck word, read and heard → say the word (back: the
+                    word, its sound and pinyin, a photo); for {"s": id, "names": surface}
 
 Sentences are context first: words.js shows them on the backs of the cards for their words,
 and drills a sentence's #hear only once every deck word in it (`words`) is known and at most
 one of its words from the language's other decks (`others`, a linking sentence's i+1) is not.
+A naming sentence ("say it without the word": 在饭店工作的人… → 服务员; memory:
+taboo-describe-first-principles) asks #name instead of #hear, waits for the word it names
+as well, and must not contain it.
 
 With "glyphs": true, every glyph of the deck's words that has a symbol file becomes a glyph
 item, right after the first word that uses it, parts before wholes (虫 before 蜂). #parts
@@ -170,12 +175,20 @@ def build(name, nodes, words, refs, sents):
                 errors.append(f"sentence {it['s']}: referent {it['ref']} not in referents.json")
             if not sentences_io.voiced(rec):
                 errors.append(f"sentence {it['s']} has no clip (src must be deck:…)")
-            items.append({
+            item = {
                 "id": f"s:{it['s']}", "kind": "sentence", "faces": [f"s:{it['s']}#hear"],
                 "text": rec["text"], "en": rec.get("en", ""),
                 "audio": f"sent/{sentence_key(rec['lang'], rec['text'])}",
                 "photos": photos(refs, it.get("ref", "")),
-            })
+            }
+            if "names" in it:
+                if not any(i.get("text") == it["names"] and i["kind"] == "word" for i in items):
+                    errors.append(f"sentence {it['s']}: names {it['names']}, not a deck word before it")
+                if it["names"] in rec["text"]:
+                    errors.append(f"sentence {it['s']}: says {it['names']}, the word it should describe")
+                item["faces"] = [f"s:{it['s']}#name"]
+                item["names"] = f"w:{it['names']}"
+            items.append(item)
     # Each sentence's deck words, longest first so 大黄蜂 claims its span before 蜂 does.
     by_len = sorted((i["text"] for i in items if i["kind"] == "word"), key=len, reverse=True)
     mine = set(by_len)
@@ -194,7 +207,7 @@ def build(name, nodes, words, refs, sents):
                 rest = rest.replace(w, "\0")
         s["words"] = found
         s["others"] = sorted(f"w:{w}" for w in others)
-        if not found:
+        if not found and "names" not in s:
             print(f"  {name}: sentence {s['id']} holds no deck word, so it is never drilled")
     if skipped:
         print(f"  {name}: no glyph card (no symbol or stroke data): {' '.join(sorted(skipped))}")

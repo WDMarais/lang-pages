@@ -50,6 +50,7 @@
   // - a sentence waits until every deck word in it is known, and all but at most one of its
   //   words from the language's other decks (`others`: a linking sentence is i+1), judged on
   //   the shared memory: 蜗牛背着自己的壳 waits in 壳 until 蜗牛 is known or the only gap;
+  //   a naming sentence (`names`, "say it without the word") waits for its word too;
   // - a glyph waits until a word holding it was first reviewed before today.
   function drillDeck(deck, state, known, now) {
     const start = S.dayStart(now);
@@ -72,7 +73,9 @@
       ...deck,
       items: deck.items.filter((it) => {
         if (it.kind === 'sentence') {
-          return it.words.length > 0 && it.words.every((id) => known.has(id))
+          // a naming sentence (#name) also waits for the word it describes
+          const need = it.names ? [...it.words, it.names] : it.words;
+          return need.length > 0 && need.every((id) => known.has(id))
             && (it.others || []).filter((id) => !knownElsewhere(id)).length <= 1;
         }
         if (it.kind === 'glyph') {
