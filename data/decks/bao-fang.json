@@ -1,5 +1,5 @@
 {
-  "_doc": "The 包房 review deck (restaurants: rooms, noise, booking, minimum spend, dishes), in teaching order, for the class homework (board: bao-fang-homework). Words only from the lesson's word list and the words around it; the book's passage stays on the private class page (/class/bao-fang/), never here. Sentences are ours: the \"say it without the word\" descriptions (bf-taboo-*, each `names` its word: a #name card) and the same words in other settings (library, neighbours, hotel, bus stop). {w} is a words.json CN surface; {s} a data/sentences.json id, shown with the photos of referent `ref`. No glyph items yet (frontier: 订 择 宫 鸡 婆 腐 抽 禁). data/build-word-deck.py builds srs/decks/bao-fang.json.",
+  "_doc": "The 包房 review deck (restaurants: rooms, noise, booking, minimum spend, dishes; then eating out on a diet: portions, protein, kJ/kcal, refills), in teaching order, for the class homework (board: bao-fang-homework). Words only from the lesson's word list and the words around it; the book's passage stays on the private class page (/class/bao-fang/), never here. Sentences are ours: the \"say it without the word\" descriptions (bf-taboo-*, each `names` its word: a #name card) and the same words in other settings (library, neighbours, hotel, bus stop). {w} is a words.json CN surface; {s} a data/sentences.json id, shown with the photos of referent `ref`. No glyph items yet (frontier: 订 择 宫 鸡 婆 腐 抽 禁). data/build-word-deck.py builds srs/decks/bao-fang.json.",
   "set": "cn-bao-fang",
   "lang": "cn",
   "title": "包房",
@@ -162,6 +162,112 @@
     {
       "s": "bf-smoke-cn",
       "ref": "non-smoking-area"
+    },
+    {
+      "w": "减肥"
+    },
+    {
+      "s": "bf-taboo-jianfei-cn",
+      "names": "减肥"
+    },
+    {
+      "w": "小份"
+    },
+    {
+      "s": "bf-diet-small-cn"
+    },
+    {
+      "w": "大份"
+    },
+    {
+      "s": "bf-diet-big-cn"
+    },
+    {
+      "w": "分量"
+    },
+    {
+      "s": "bf-diet-portion-cn"
+    },
+    {
+      "w": "控制"
+    },
+    {
+      "s": "bf-diet-control-cn"
+    },
+    {
+      "w": "蛋白质"
+    },
+    {
+      "s": "bf-diet-protein-cn"
+    },
+    {
+      "w": "蛋白粉"
+    },
+    {
+      "s": "bf-diet-powder-cn"
+    },
+    {
+      "s": "bf-taboo-danbaifen-cn",
+      "names": "蛋白粉"
+    },
+    {
+      "w": "大卡"
+    },
+    {
+      "w": "千焦"
+    },
+    {
+      "s": "bf-diet-units-cn"
+    },
+    {
+      "w": "热量"
+    },
+    {
+      "w": "超过"
+    },
+    {
+      "s": "bf-diet-cake-cn"
+    },
+    {
+      "s": "bf-taboo-reliang-cn",
+      "names": "热量"
+    },
+    {
+      "w": "金枪鱼"
+    },
+    {
+      "s": "bf-tuna-cn"
+    },
+    {
+      "w": "鸡肝"
+    },
+    {
+      "s": "bf-liver-cn"
+    },
+    {
+      "w": "烤肉"
+    },
+    {
+      "s": "bf-bbq-cn"
+    },
+    {
+      "w": "柠檬水"
+    },
+    {
+      "w": "续杯"
+    },
+    {
+      "s": "bf-refill-cn"
+    },
+    {
+      "s": "bf-taboo-xubei-cn",
+      "names": "续杯"
+    },
+    {
+      "w": "左右"
+    },
+    {
+      "s": "bf-about-cn"
     }
   ]
 }

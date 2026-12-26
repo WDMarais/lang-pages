@@ -51658,6 +51658,358 @@
       "label": "to smoke"
     },
     {
+      "id": "w:减肥@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "减肥",
+      "reading": "jiǎnféi",
+      "gloss": "to lose weight; to diet",
+      "cnAudioKey": "jian3fei2"
+    },
+    {
+      "id": "g:减",
+      "kind": "glyph",
+      "glyph": "减",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:肥",
+      "kind": "glyph",
+      "glyph": "肥",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:lose-weight",
+      "kind": "referent",
+      "label": "to lose weight"
+    },
+    {
+      "id": "w:分量@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "分量",
+      "reading": "fènliàng",
+      "gloss": "portion; amount of food",
+      "cnAudioKey": "fen4liang4"
+    },
+    {
+      "id": "r:portion",
+      "kind": "referent",
+      "label": "portion"
+    },
+    {
+      "id": "w:小份@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "小份",
+      "reading": "xiǎofèn",
+      "gloss": "small portion",
+      "cnAudioKey": "xiao3fen4"
+    },
+    {
+      "id": "g:份",
+      "kind": "glyph",
+      "glyph": "份",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:small-portion",
+      "kind": "referent",
+      "label": "small portion"
+    },
+    {
+      "id": "w:大份@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大份",
+      "reading": "dàfèn",
+      "gloss": "large portion",
+      "cnAudioKey": "da4fen4"
+    },
+    {
+      "id": "r:large-portion",
+      "kind": "referent",
+      "label": "large portion"
+    },
+    {
+      "id": "w:控制@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "控制",
+      "reading": "kòngzhì",
+      "gloss": "to control",
+      "cnAudioKey": "kong4zhi4"
+    },
+    {
+      "id": "g:控",
+      "kind": "glyph",
+      "glyph": "控",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:control",
+      "kind": "referent",
+      "label": "to control"
+    },
+    {
+      "id": "w:蛋白质@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蛋白质",
+      "reading": "dànbáizhì",
+      "gloss": "protein",
+      "cnAudioKey": "dan4bai2zhi4"
+    },
+    {
+      "id": "g:蛋",
+      "kind": "glyph",
+      "glyph": "蛋",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:质",
+      "kind": "glyph",
+      "glyph": "质",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:protein",
+      "kind": "referent",
+      "label": "protein"
+    },
+    {
+      "id": "w:蛋白粉@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "蛋白粉",
+      "reading": "dànbáifěn",
+      "gloss": "protein powder",
+      "cnAudioKey": "dan4bai2fen3"
+    },
+    {
+      "id": "r:protein-powder",
+      "kind": "referent",
+      "label": "protein powder"
+    },
+    {
+      "id": "w:热量@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "热量",
+      "reading": "rèliàng",
+      "gloss": "calories; food energy",
+      "cnAudioKey": "re4liang4"
+    },
+    {
+      "id": "g:热",
+      "kind": "glyph",
+      "glyph": "热",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:calories",
+      "kind": "referent",
+      "label": "calories"
+    },
+    {
+      "id": "w:大卡@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大卡",
+      "reading": "dàkǎ",
+      "gloss": "kilocalorie",
+      "cnAudioKey": "da4ka3"
+    },
+    {
+      "id": "g:卡",
+      "kind": "glyph",
+      "glyph": "卡",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:kilocalorie",
+      "kind": "referent",
+      "label": "kilocalorie"
+    },
+    {
+      "id": "w:千焦@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "千焦",
+      "reading": "qiānjiāo",
+      "gloss": "kilojoule",
+      "cnAudioKey": "qian1jiao1"
+    },
+    {
+      "id": "g:焦",
+      "kind": "glyph",
+      "glyph": "焦",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:kilojoule",
+      "kind": "referent",
+      "label": "kilojoule"
+    },
+    {
+      "id": "w:金枪鱼@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "金枪鱼",
+      "reading": "jīnqiāngyú",
+      "gloss": "tuna",
+      "cnAudioKey": "jin1qiang1yu2"
+    },
+    {
+      "id": "g:枪",
+      "kind": "glyph",
+      "glyph": "枪",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:tuna",
+      "kind": "referent",
+      "label": "tuna"
+    },
+    {
+      "id": "w:超过@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "超过",
+      "reading": "chāoguò",
+      "gloss": "to exceed; more than",
+      "cnAudioKey": "chao1guo4"
+    },
+    {
+      "id": "g:超",
+      "kind": "glyph",
+      "glyph": "超",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:exceed",
+      "kind": "referent",
+      "label": "to exceed"
+    },
+    {
+      "id": "w:柠檬水@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "柠檬水",
+      "reading": "níngméngshuǐ",
+      "gloss": "lemonade; lemon water",
+      "cnAudioKey": "ning2meng2shui3"
+    },
+    {
+      "id": "g:柠",
+      "kind": "glyph",
+      "glyph": "柠",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:檬",
+      "kind": "glyph",
+      "glyph": "檬",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:lemonade",
+      "kind": "referent",
+      "label": "lemonade"
+    },
+    {
+      "id": "w:续杯@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "续杯",
+      "reading": "xùbēi",
+      "gloss": "refill (a drink)",
+      "cnAudioKey": "xu4bei1"
+    },
+    {
+      "id": "g:杯",
+      "kind": "glyph",
+      "glyph": "杯",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:refill",
+      "kind": "referent",
+      "label": "refill"
+    },
+    {
+      "id": "w:烤肉@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "烤肉",
+      "reading": "kǎoròu",
+      "gloss": "grilled meat; barbecue",
+      "cnAudioKey": "kao3rou4"
+    },
+    {
+      "id": "g:烤",
+      "kind": "glyph",
+      "glyph": "烤",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:grilled-meat",
+      "kind": "referent",
+      "label": "grilled meat"
+    },
+    {
+      "id": "w:鸡肝@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "鸡肝",
+      "reading": "jīgān",
+      "gloss": "chicken liver",
+      "cnAudioKey": "ji1gan1"
+    },
+    {
+      "id": "g:肝",
+      "kind": "glyph",
+      "glyph": "肝",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "r:chicken-liver",
+      "kind": "referent",
+      "label": "chicken liver"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -75594,6 +75946,778 @@
         },
         {
           "t": "禁止吸烟。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-small-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我在减肥，所以只点小份的菜。",
+      "en": "I'm on a diet, so I only order small portions.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-b12bc7d7a5",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "减肥",
+          "id": "w:减肥@cn"
+        },
+        {
+          "t": "，所以只点小份的"
+        },
+        {
+          "t": "菜",
+          "id": "g:菜"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-big-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "小份吃不饱的话，可以点大份。",
+      "en": "If a small portion won't fill you up, order a large one.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-d4d5f42fb9",
+      "seg": [
+        {
+          "t": "小份"
+        },
+        {
+          "t": "吃不饱",
+          "cards": [
+            "g:吃",
+            "g:不",
+            null
+          ]
+        },
+        {
+          "t": "的话，可以点大份。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-portion-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家饭店的分量很大，一个人吃不完。",
+      "en": "Portions here are big; one person can't finish one.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-668cf5c060",
+      "seg": [
+        {
+          "t": "这家",
+          "cards": [
+            "g:这",
+            "g:家"
+          ]
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "分量",
+          "id": "w:分量@cn"
+        },
+        {
+          "t": "很大",
+          "cards": [
+            "g:很",
+            "g:大"
+          ]
+        },
+        {
+          "t": "，一个"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "吃不完",
+          "cards": [
+            "g:吃",
+            "g:不",
+            null
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-control-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "想减肥的话，得控制每顿饭的分量。",
+      "en": "If you want to lose weight, you have to control each meal's portion.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-7db27f562f",
+      "seg": [
+        {
+          "t": "想",
+          "id": "g:想"
+        },
+        {
+          "t": "减肥",
+          "id": "w:减肥@cn"
+        },
+        {
+          "t": "的话，得"
+        },
+        {
+          "t": "控制",
+          "id": "w:控制@cn"
+        },
+        {
+          "t": "每顿饭",
+          "cards": [
+            "g:毎",
+            null,
+            "g:饭"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "分量",
+          "id": "w:分量@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-protein-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "鸡蛋和鱼里面有很多蛋白质。",
+      "en": "Eggs and fish have a lot of protein.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-0d7ade0d30",
+      "seg": [
+        {
+          "t": "鸡蛋"
+        },
+        {
+          "t": "和"
+        },
+        {
+          "t": "鱼",
+          "id": "w:鱼@cn"
+        },
+        {
+          "t": "里面",
+          "cards": [
+            "g:里",
+            "g:面"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "很多"
+        },
+        {
+          "t": "蛋白质",
+          "id": "w:蛋白质@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-powder-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "运动以后，他喝一杯蛋白粉。",
+      "en": "After exercise he drinks a glass of protein powder.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-c7efea5d7b",
+      "seg": [
+        {
+          "t": "运动",
+          "cards": [
+            null,
+            "g:动"
+          ]
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "喝一杯",
+          "cards": [
+            "g:喝",
+            "g:一",
+            null
+          ]
+        },
+        {
+          "t": "蛋白粉",
+          "id": "w:蛋白粉@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-units-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一大卡大约等于四点二千焦。",
+      "en": "One kilocalorie is about 4.2 kilojoules.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-b9a284a5d1",
+      "seg": [
+        {
+          "t": "一"
+        },
+        {
+          "t": "大卡",
+          "id": "w:大卡@cn"
+        },
+        {
+          "t": "大约",
+          "cards": [
+            "g:大",
+            null
+          ]
+        },
+        {
+          "t": "等于",
+          "cards": [
+            "g:等",
+            "g:于"
+          ]
+        },
+        {
+          "t": "四点二千"
+        },
+        {
+          "t": "焦"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-diet-cake-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个蛋糕的热量超过两千千焦。",
+      "en": "This cake has more than two thousand kilojoules.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-424a393878",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "蛋糕"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "热量",
+          "id": "w:热量@cn"
+        },
+        {
+          "t": "超过",
+          "id": "w:超过@cn"
+        },
+        {
+          "t": "两千千焦。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-tuna-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "金枪鱼是一种很大的海鱼。",
+      "en": "Tuna is a very large sea fish.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-bf24105178",
+      "seg": [
+        {
+          "t": "金枪鱼",
+          "id": "w:金枪鱼@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "一种"
+        },
+        {
+          "t": "很大",
+          "cards": [
+            "g:很",
+            "g:大"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "海鱼",
+          "cards": [
+            "g:海",
+            "g:鱼"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-refill-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这家咖啡馆的柠檬水可以免费续杯。",
+      "en": "This café's lemonade has free refills.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-e6017450a9",
+      "seg": [
+        {
+          "t": "这家",
+          "cards": [
+            "g:这",
+            "g:家"
+          ]
+        },
+        {
+          "t": "咖啡馆"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "柠檬水",
+          "id": "w:柠檬水@cn"
+        },
+        {
+          "t": "可以"
+        },
+        {
+          "t": "免费",
+          "cards": [
+            null,
+            "g:费"
+          ]
+        },
+        {
+          "t": "续杯。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-bbq-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "周末我们在院子里烤肉。",
+      "en": "At the weekend we grill meat in the yard.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-7d1c4a5ec2",
+      "seg": [
+        {
+          "t": "周末",
+          "cards": [
+            "g:周",
+            "g:末"
+          ]
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "院子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "烤肉",
+          "id": "w:烤肉@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-liver-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "鸡肝很便宜，蛋白质也很多。",
+      "en": "Chicken livers are cheap and have plenty of protein.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-26915889c4",
+      "seg": [
+        {
+          "t": "鸡肝",
+          "id": "w:鸡肝@cn"
+        },
+        {
+          "t": "很"
+        },
+        {
+          "t": "便宜"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "蛋白质",
+          "id": "w:蛋白质@cn"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "很多。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-about-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "从我家到饭店，走路十分钟左右。",
+      "en": "From my place to the restaurant is about ten minutes' walk.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-c3140b9eb6",
+      "seg": [
+        {
+          "t": "从"
+        },
+        {
+          "t": "我家",
+          "cards": [
+            "g:我",
+            "g:家"
+          ]
+        },
+        {
+          "t": "到",
+          "id": "g:到"
+        },
+        {
+          "t": "饭店",
+          "id": "w:饭店@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "走路",
+          "cards": [
+            "g:走",
+            null
+          ]
+        },
+        {
+          "t": "十分钟左右。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-jianfei-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "少吃一点，多运动，想让自己轻一点。",
+      "en": "Eat a bit less, exercise more, want to be a bit lighter.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-a907d3c2ae",
+      "seg": [
+        {
+          "t": "少",
+          "id": "g:少"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "一点，多"
+        },
+        {
+          "t": "运动",
+          "cards": [
+            null,
+            "g:动"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "想",
+          "id": "g:想"
+        },
+        {
+          "t": "让",
+          "id": "g:让"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "轻"
+        },
+        {
+          "t": "一点。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-xubei-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "饮料喝完了，服务员再给你倒满一杯。",
+      "en": "Your drink is finished, and the waiter fills your glass again.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-d5275189ed",
+      "seg": [
+        {
+          "t": "饮料",
+          "cards": [
+            null,
+            "g:料"
+          ]
+        },
+        {
+          "t": "喝完",
+          "cards": [
+            "g:喝",
+            null
+          ]
+        },
+        {
+          "t": "了，"
+        },
+        {
+          "t": "服务员",
+          "id": "w:服务员@cn"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "倒满"
+        },
+        {
+          "t": "一杯。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-danbaifen-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "白色的粉，放进水或者牛奶里喝，运动的人常喝。",
+      "en": "A white powder you mix into water or milk; people who work out drink it.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-fa24ae2819",
+      "seg": [
+        {
+          "t": "白色",
+          "cards": [
+            "g:白",
+            "g:色"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "粉"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "放进",
+          "cards": [
+            "g:放",
+            "g:进"
+          ]
+        },
+        {
+          "t": "水",
+          "id": "g:水"
+        },
+        {
+          "t": "或者"
+        },
+        {
+          "t": "牛奶",
+          "cards": [
+            "g:牛",
+            null
+          ]
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "喝",
+          "id": "g:喝"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "运动",
+          "cards": [
+            null,
+            "g:动"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "常喝",
+          "cards": [
+            "g:常",
+            "g:喝"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bf-taboo-reliang-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "吃了东西以后身体得到的能量，用大卡或者千焦来算。",
+      "en": "The energy your body gets from food, counted in kcal or kJ.",
+      "src": "deck:bao-fang",
+      "audioKey": "cn-6bed2dd531",
+      "seg": [
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "东西",
+          "cards": [
+            "g:东",
+            "g:西"
+          ]
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn"
+        },
+        {
+          "t": "身体",
+          "id": "w:身体@cn"
+        },
+        {
+          "t": "得到",
+          "cards": [
+            "g:得",
+            "g:到"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "能量",
+          "cards": [
+            "g:能",
+            "g:量"
+          ]
+        },
+        {
+          "t": "，用"
+        },
+        {
+          "t": "大卡",
+          "id": "w:大卡@cn"
+        },
+        {
+          "t": "或者千焦"
+        },
+        {
+          "t": "来算",
+          "cards": [
+            "g:来",
+            null
+          ]
+        },
+        {
+          "t": "。"
         }
       ]
     }
