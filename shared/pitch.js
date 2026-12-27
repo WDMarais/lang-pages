@@ -32,9 +32,33 @@
 
   // {st: Float32Array (semitones from the median, NaN where unvoiced), t0, t1 (the speech
   //  span in seconds), start, end (its frame range), hz (the median), dur}
+  // 4th-order Butterworth high-pass (two biquads, RBJ cookbook). A breath pop on the mic is
+  // a 5-30 Hz thump that can clip and swamp both the pitch detector and the loudness, while
+  // the lowest voice here is 60 Hz.
+  function highpass(x, sr, fc) {
+    let y = x;
+    for (const q of [0.5412, 1.3066]) {
+      const w = (2 * Math.PI * fc) / sr;
+      const a = Math.sin(w) / (2 * q);
+      const cw = Math.cos(w);
+      const a0 = 1 + a;
+      const b0 = (1 + cw) / 2 / a0, b1 = -(1 + cw) / a0, b2 = b0;
+      const a1 = (-2 * cw) / a0, a2 = (1 - a) / a0;
+      const out = new Float32Array(y.length);
+      let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+      for (let i = 0; i < y.length; i++) {
+        const v = b0 * y[i] + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2;
+        x2 = x1; x1 = y[i]; y2 = y1; y1 = v;
+        out[i] = v;
+      }
+      y = out;
+    }
+    return y;
+  }
+
   function track(ab) {
     const sr = ab.sampleRate;
-    const x = ab.getChannelData(0);
+    const x = highpass(ab.getChannelData(0), sr, 55);
     const win = sr > 24000 ? 2048 : 1024;
     const hop = Math.round(HOP * sr);
     const n = Math.max(0, Math.floor((x.length - win) / hop) + 1);
@@ -55,7 +79,10 @@
     // is one short spike and would otherwise make the whole take look like silence.
     const sorted = Array.from(rms).sort((a, b) => a - b);
     const loud = sorted.length ? sorted[Math.floor(sorted.length * 0.95)] : 0;
-    const thr = loud * QUIET;
+    // ...and silence must also stand clear of the take's own background hiss (its quietest
+    // fifth), which on some mics sits near QUIET of the speech.
+    const floor = sorted.length ? sorted[Math.floor(sorted.length * 0.2)] : 0;
+    const thr = Math.max(loud * QUIET, floor * 3);
     let start = 0;
     let end = n - 1;
     while (start < n && rms[start] < thr) {
