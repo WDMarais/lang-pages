@@ -4,7 +4,7 @@ You are one of several Claude sessions running at once, each on its own branch a
 worktree (`scripts/worktree.sh`). One session in the main checkout is the
 **integrator**: it merges the branches, and the user pushes and deploys once for the
 lot. The plan and the scopes are on the board item
-`/home/sitrosi/.orient/vaults/personal/board/lang-pages-kangxi/parallel-run-1.md`;
+`~/.orient/vaults/personal/board/lang-pages-kangxi/parallel-run-1.md`;
 read it, then the board cards (`kx-NNN.md`) in your scope. (How the whole setup fits
 together: `docs/parallel-sessions.md`.)
 

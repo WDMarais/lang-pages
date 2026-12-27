@@ -55,6 +55,14 @@ if ((src)); then
   fi
 fi
 
+# Machine-specific paths (home dir, Windows user folder, scratch dirs): the shared
+# guard, if this machine has it. This repo's own core.hooksPath bypasses the global
+# hooks, so it is called here (and from commit-msg for the message).
+guard="$HOME/.ai-guidance/bin/no-machine-paths"
+if [[ -x "$guard" ]]; then
+  "$guard" --staged || status=1
+fi
+
 if ((status != 0)); then
   echo "" >&2
   echo "pre-commit: lint failed. Fix, or auto-fix with:" >&2

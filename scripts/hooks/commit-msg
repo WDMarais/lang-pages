@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Commit-message check: no machine-specific paths (the shared guard, if this machine
+# has it; see pre-commit). Activated with the other hooks by scripts/dev-setup.sh.
+guard="$HOME/.ai-guidance/bin/no-machine-paths"
+if [[ -x "$guard" ]]; then
+  exec "$guard" --msg "$1"
+fi
+exit 0
