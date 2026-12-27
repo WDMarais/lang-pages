@@ -49,6 +49,7 @@ Exit: 0 all resolved · 1 something failed or needs a manual download.
 import argparse
 import html
 import json
+import os
 import pathlib
 import re
 import sys
@@ -62,7 +63,7 @@ import paths
 REFDIR = paths.ROOT / "shared" / "referents"
 UA = "lang-pages fetch-referent-images (+https://github.com/WDMarais/lang-pages)"
 CAP = 20 * 1024 * 1024  # per-file byte cap
-PACE = 0.25  # courtesy delay before each request — Wikimedia 429s a rapid bulk sweep
+PACE = float(os.environ.get("FETCH_PACE", 0.25))  # courtesy delay per request (s); Wikimedia 429s a rapid bulk sweep
 IMG_EXT = re.compile(r"\.(jpe?g|png|gif|webp|svg)(?:$|[?#])", re.I)
 PAGE_CAP = 512 * 1024  # only the <head> is wanted off a landing page
 OG_IMAGE = re.compile(
