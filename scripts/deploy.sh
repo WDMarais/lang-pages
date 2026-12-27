@@ -94,3 +94,13 @@ fi
 # folds; data/referents.json (tracked) lists them. After the pull, so the pull that
 # stopped tracking them can't delete what this ships. The directory holds only images.
 sync "referent images" rsync -rtz --delete --mkpath -e "$SSH" "$ROOT/shared/referents/" "$HOST:$DEST/shared/referents/"
+
+# Third copy of the referent images (OneDrive or similar), if this machine has one set
+# up. A failed backup is reported but doesn't fail a deploy that already landed.
+if out=$(bash "$ROOT/scripts/backup-referents.sh" 2>&1); then
+  echo "$out"
+  [[ "$out" == *"not configured"* ]] || SUMMARY+=("backup ${out#*: }")
+else
+  echo "$out" >&2
+  SUMMARY+=("backup: FAILED")
+fi
