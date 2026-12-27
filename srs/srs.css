@@ -204,3 +204,5 @@ body { min-height: 100vh; }
   background: #fde7e4; color: #b3261e; font-size: var(--fs-small); white-space: nowrap;
 }
 .srs-takes-warn[hidden] { display: none; }
+.srs-mic-row { display: flex; align-items: center; gap: 0.4rem; color: var(--muted); }
+.srs-mic { font: inherit; font-size: var(--fs-small); max-width: 14rem; }

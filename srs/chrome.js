@@ -146,6 +146,36 @@
     document.addEventListener('lp-clips', show);
     show();
     C.refresh();
+    micPicker(C, body);
+  }
+
+  // "Mic: [Default ▾]" under the takes line, filled each time the menu opens (device names
+  // only show once the page has had the mic). Bluetooth headphones go tinny while their
+  // own mic is open, so a laptop mic is worth picking.
+  function micPicker(C, body) {
+    const sel = document.createElement('select');
+    sel.className = 'srs-mic';
+    sel.setAttribute('aria-label', 'Microphone for takes');
+    const label = document.createElement('label');
+    label.className = 'srs-mic-row';
+    label.append('🎙 Mic: ', sel);
+    body.append(label);
+    const fill = async () => {
+      const list = await C.mics().catch(() => []);
+      const want = C.micId();
+      sel.textContent = '';
+      sel.append(new Option('System default', ''));
+      for (const m of list) {
+        sel.append(new Option(m.label, m.id));
+      }
+      sel.value = list.some((m) => m.id === want) ? want : '';
+    };
+    sel.addEventListener('change', () => C.setMic(sel.value));
+    const menu = document.querySelector('.srs-menu');
+    if (menu) {
+      menu.addEventListener('toggle', () => menu.open && fill());
+    }
+    fill();
   }
 
   function openNotes() {

@@ -19,6 +19,7 @@
 //            "redesign as…", "feels like a leech because…"; label is what the card showed
 //   recording {set, face, key, clip, mime, ms}  an own-voice take shadowing audio `key`;
 //            the audio is in IndexedDB / on the box by clip id (shared/clips.js)
+//   recording-delete {clip, key}  that take was deleted: hidden everywhere, audio removed
 //   card-note-done {note}  the note with that id was dealt with (/srs/notes.html)
 // New kinds may be added; replay ignores kinds it doesn't know.
 //

@@ -49,6 +49,7 @@
   }
 
   const put = (rec) => tx('readwrite', (s) => s.put(rec));
+  const del = (id) => tx('readwrite', (s) => s.delete(id));
   const get = (id) => tx('readonly', (s) => s.get(id));
   const allLocal = () => tx('readonly', (s) => s.getAll());
 
@@ -64,10 +65,84 @@
     return Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
   }
 
+  // Connecting a mic can spike (a pop, a burst of gain) for a moment, so the mic stays open
+  // between takes, closed after IDLE_MS without one or when the page is hidden, and a
+  // fresh connection waits SETTLE_MS before the take starts so the spike stays out of it
+  // (it would also become the "loudest frame" the pitch chart trims silence against).
+  // Note: a Bluetooth headset sits in its call profile (tinny playback) while the mic is
+  // open; pick another mic in the SRS menu then. The browser's voice processing (echo
+  // cancellation, noise suppression, auto gain) is off: it bends the pitch the overlay
+  // draws. The chosen mic is localStorage lp-mic (a deviceId).
+  const MIC_KEY = 'lp-mic';
+  const IDLE_MS = 90000;
+  const SETTLE_MS = 300;
+  let live = null;
+  let liveId = null;
+  let idle = null;
+  function closeMic() {
+    clearTimeout(idle);
+    if (live) {
+      live.getTracks().forEach((t) => t.stop());
+      live = null;
+    }
+  }
+  function micId() {
+    try {
+      return localStorage.getItem(MIC_KEY) || '';
+    } catch {
+      return '';
+    }
+  }
+  async function mic() {
+    clearTimeout(idle);
+    const open = live && live.getAudioTracks().some((t) => t.readyState === 'live');
+    if (open && liveId === micId()) {
+      return live;
+    }
+    closeMic();
+    const audio = { echoCancellation: false, noiseSuppression: false, autoGainControl: false };
+    const id = micId();
+    try {
+      live = await navigator.mediaDevices.getUserMedia({ audio: id ? { ...audio, deviceId: { exact: id } } : audio });
+    } catch (err) {
+      if (!id || err.name !== 'OverconstrainedError') {
+        throw err;
+      }
+      live = await navigator.mediaDevices.getUserMedia({ audio }); // that mic is gone: the default
+    }
+    liveId = id;
+    await new Promise((r) => setTimeout(r, SETTLE_MS));
+    return live;
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') {
+      closeMic();
+    }
+  });
+
+  // The microphones the browser offers: [{id, label}]. Labels are blank until the page has
+  // been allowed the mic once.
+  async function mics() {
+    const all = await navigator.mediaDevices.enumerateDevices();
+    return all.filter((d) => d.kind === 'audioinput' && d.deviceId !== 'default' && d.deviceId !== 'communications')
+      .map((d, i) => ({ id: d.deviceId, label: d.label || `Microphone ${i + 1}` }));
+  }
+  function setMic(id) {
+    try {
+      if (id) {
+        localStorage.setItem(MIC_KEY, id);
+      } else {
+        localStorage.removeItem(MIC_KEY);
+      }
+    } catch {
+      // not kept: this page load only uses the default
+    }
+  }
+
   // Start recording. Resolves to {stop(): Promise<{blob, mime, ms}>, cancel()} once the mic
   // is open; rejects if it's refused or missing.
   async function record(onAutoStop) {
-    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const stream = await mic();
     const rec = new MediaRecorder(stream);
     const chunks = [];
     rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
@@ -75,7 +150,7 @@
     let done = null;
     const finished = new Promise((resolve) => {
       rec.onstop = () => {
-        stream.getTracks().forEach((t) => t.stop());
+        idle = setTimeout(closeMic, IDLE_MS);
         const mime = rec.mimeType || (chunks[0] && chunks[0].type) || 'audio/webm';
         resolve({ blob: new Blob(chunks, { type: mime }), mime, ms: Date.now() - started });
       };
@@ -107,7 +182,8 @@
   const nearFull = () => status.full || !!(status.server && status.server.bytes >= WARN_AT * status.server.quota);
 
   async function refresh() {
-    status.takes = L.all((e) => e.kind === 'recording').length;
+    const gone = deleted();
+    status.takes = L.all((e) => e.kind === 'recording' && !gone.has(e.clip)).length;
     status.pending = (await allLocal().catch(() => [])).filter((r) => !r.uploaded).length;
     if (signedIn()) {
       const r = await fetch(API.slice(0, -1), { credentials: 'same-origin' }).catch(() => null);
@@ -149,13 +225,27 @@
     return { ...e, uploaded: up };
   }
 
-  // All my takes for an audio key, oldest first.
-  const takes = (key) => L.all((e) => e.kind === 'recording' && e.key === key);
+  // Clip ids of deleted takes (recording-delete events).
+  const deleted = () => new Set(L.all((e) => e.kind === 'recording-delete').map((e) => e.clip));
+
+  // All my takes for an audio key, oldest first, deleted ones left out.
+  function takes(key) {
+    const gone = deleted();
+    return L.all((e) => e.kind === 'recording' && e.key === key && !gone.has(e.clip));
+  }
+
+  // Delete a take: a recording-delete event, so every device hides it and the box drops its
+  // audio when the event syncs (scripts/srs-log-server.py); this device drops its copy now.
+  async function remove(e) {
+    L.append('recording-delete', { clip: e.clip, key: e.key });
+    await del(e.clip).catch(() => {});
+    setTimeout(refresh, 1500); // after the event has gone up
+  }
   const count = (key) => takes(key).length;
 
   // My latest take for an audio key, or null.
   function latest(key) {
-    const list = L.all((e) => e.kind === 'recording' && e.key === key);
+    const list = takes(key);
     return list.length ? list[list.length - 1] : null;
   }
 
@@ -176,6 +266,12 @@
   async function uploadPending() {
     if (!signedIn()) {
       return 0;
+    }
+    const gone = deleted();
+    for (const rec of await allLocal()) {
+      if (gone.has(rec.id)) {
+        await del(rec.id); // deleted on another device
+      }
     }
     const pending = (await allLocal()).filter((r) => !r.uploaded);
     try {
@@ -198,5 +294,5 @@
     });
   }
 
-  window.LPClips = { supported, record, save, latest, takes, count, url, uploadPending, status, refresh, nearFull };
+  window.LPClips = { supported, record, save, latest, takes, count, remove, mics, micId, setMic, url, uploadPending, status, refresh, nearFull };
 })();

@@ -15,7 +15,7 @@
   const MIN_HZ = 60;
   const MAX_HZ = 500;
   const CLARITY = 0.8;
-  const QUIET = 0.08; // a frame under this share of the clip's loudest is silence
+  const QUIET = 0.08; // a frame under this share of the clip's loud level is silence
 
   let actx = null;
   const audioCtx = () => actx || (actx = new (window.AudioContext || window.webkitAudioContext)());
@@ -51,8 +51,10 @@
       const [p, c] = det.findPitch(f, sr);
       hz[i] = c >= CLARITY && p >= MIN_HZ && p <= MAX_HZ ? p : 0;
     }
-    let loud = 0;
-    rms.forEach((r) => (loud = Math.max(loud, r)));
+    // "Loud" is the 95th percentile, not the maximum: a connection pop or a bump on the mic
+    // is one short spike and would otherwise make the whole take look like silence.
+    const sorted = Array.from(rms).sort((a, b) => a - b);
+    const loud = sorted.length ? sorted[Math.floor(sorted.length * 0.95)] : 0;
     const thr = loud * QUIET;
     let start = 0;
     let end = n - 1;

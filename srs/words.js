@@ -124,10 +124,10 @@
   }
   // ⇄ (or c) opens the pitch chart under the row: the reference in blue, the chosen take in
   // red (shared/pitch.js), with ▶ 原 / ▶ 我 / ▶ 原 → 我 and a playhead. With several takes,
-  // numbered chips pick which one ▶ 我的 and the chart use (default: the latest). The chart
-  // stays open on later cards until closed.
+  // a dropdown picks which one ▶ 我的 and the chart use (default: the latest); 🗑 deletes
+  // the chosen take. The chart stays open on later cards until closed.
   const PT = window.LPPitch;
-  const chosen = new Map(); // audio key -> clip id picked from the chips
+  const chosen = new Map(); // audio key -> clip id picked in the dropdown
   let chartOpen = false;
   const contours = new Map(); // 'ref:<key>' or a clip id -> Promise of a contour
   function contour(id, src) {
@@ -166,11 +166,32 @@
 
     // The chart.
     const canvas = el('canvas', { class: 'w-cmp-chart' });
-    const chips = el('span', { class: 'w-takes' });
+    const takeSel = el('select', { class: 'w-take-sel', 'aria-label': 'which take' });
+    takeSel.addEventListener('change', () => {
+      chosen.set(key, takeSel.value);
+      showMine();
+    });
+    const takeDel = el('button', { type: 'button', class: 'speak w-take-del', title: 'delete this take' }, '🗑');
+    takeDel.addEventListener('click', async () => {
+      const e = pick();
+      const all = C.takes(key);
+      const n = all.findIndex((t) => t.clip === (e && e.clip)) + 1;
+      if (!e || !confirm(`Delete take ${n} of ${all.length}?`)) {
+        return;
+      }
+      await C.remove(e);
+      chosen.delete(key);
+      contours.delete(e.clip);
+      if (!C.takes(key).length) {
+        panel.hidden = true;
+        cmp.classList.remove('on');
+      }
+      showMine();
+    });
     const bRef = el('button', { type: 'button', class: 'speak w-cmp-ref', title: 'the reference' }, '▶ 原');
     const bMine = el('button', { type: 'button', class: 'speak w-cmp-mine', title: 'the chosen take' }, '▶ 我');
     const bBoth = el('button', { type: 'button', class: 'speak', title: 'reference, then the chosen take' }, '▶ 原 → 我');
-    panel.append(canvas, el('div', { class: 'w-row w-cmp-btns' }, bRef, bMine, bBoth, chips));
+    panel.append(canvas, el('div', { class: 'w-row w-cmp-btns' }, bRef, bMine, bBoth, el('span', { class: 'w-take-pick' }, takeSel, takeDel)));
     const labs = PT ? PT.labels(text, key) : [];
     const view = { ref: null, mine: null, head: null };
     const redraw = () => {
@@ -182,17 +203,16 @@
     async function chart() {
       const e = pick();
       const all = C.takes(key);
-      chips.textContent = '';
-      if (all.length > 1) {
-        all.forEach((t, i) => {
-          const b = el('button', { type: 'button', class: `w-take${e && t.clip === e.clip ? ' on' : ''}`, title: new Date(t.t).toLocaleString() }, String(i + 1));
-          b.addEventListener('click', () => {
-            chosen.set(key, t.clip);
-            showMine();
-          });
-          chips.append(b);
-        });
-      }
+      takeSel.textContent = '';
+      all.forEach((t, i) => {
+        const when = new Date(t.t);
+        const today = when.toDateString() === new Date().toDateString();
+        const at = today ? when.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+          : when.toLocaleDateString([], { month: 'short', day: 'numeric' });
+        takeSel.append(el('option', { value: t.clip }, `Take ${i + 1} · ${at} · ${(t.ms / 1000).toFixed(1)} s`));
+      });
+      takeSel.value = e ? e.clip : '';
+      takeSel.hidden = all.length < 2;
       try {
         view.ref = await contour(`ref:${key}`, () => `../audio/${key}.mp3`);
         view.mine = e ? await contour(e.clip, () => C.url(e)) : null;

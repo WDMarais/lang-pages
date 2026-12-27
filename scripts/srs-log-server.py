@@ -15,6 +15,8 @@ routes locally as user "local".
     GET  /api/login           sets the page's sync flag, then back to ?next= (default /srs/)
     POST /api/clips/<id>      an own-voice take (shared/clips.js), the body is the audio
     GET  /api/clips/<id>      that take back; stored under <store>/clips/<user>/
+                              a recording-delete event {clip} posted to /api/events
+                              removes that take's audio (deletes ride the log's sync)
     GET  /api/clips           {count, bytes, quota}: the user's stored takes, for the menu
                               (audio types only, 3 MB each, 500 MB per user, never overwritten)
 
@@ -112,6 +114,16 @@ def clip_usage(folder):
     return len(files), sum(f.stat().st_size for f in files)
 
 
+def drop_deleted_clips(store, user, events):
+    """A recording-delete event removes that take's audio (the id is never reused)."""
+    folder = clip_dir(store, user)
+    for e in events:
+        cid = e.get("clip") if isinstance(e, dict) and e.get("kind") == "recording-delete" else None
+        if isinstance(cid, str) and CLIP.match("/api/clips/" + cid) and folder.exists():
+            for f in folder.glob(cid + ".*"):
+                f.unlink(missing_ok=True)
+
+
 def clip(h, method, user, store, cid):
     """POST stores a take's audio (once: a clip id is never overwritten), GET serves it."""
     folder = clip_dir(store, user)
@@ -192,6 +204,7 @@ def handle(h, method, user, store):
             h.send_error(400, str(e))
             return True
         added, total = append(store, user, events)
+        drop_deleted_clips(store, user, events)
         return _json(h, {"added": added, "total": total})
     h.send_error(405)
     return True
