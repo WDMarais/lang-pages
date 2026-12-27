@@ -104,6 +104,7 @@
   // back to back; ▶ 我的 plays your latest take, from any device that synced it.
   const C = window.LPClips;
   let recording = null; // {stop, button} while the mic is open
+  let opening = false; // the mic is being opened: a second press waits for it, not a second recorder
   function playUrl(u) {
     if (playing) {
       playing.pause();
@@ -121,20 +122,123 @@
       return false;
     });
   }
-  function recorder(key) {
+  // ⇄ (or c) opens the pitch chart under the row: the reference in blue, the chosen take in
+  // red (shared/pitch.js), with ▶ 原 / ▶ 我 / ▶ 原 → 我 and a playhead. With several takes,
+  // numbered chips pick which one ▶ 我的 and the chart use (default: the latest). The chart
+  // stays open on later cards until closed.
+  const PT = window.LPPitch;
+  const chosen = new Map(); // audio key -> clip id picked from the chips
+  let chartOpen = false;
+  const contours = new Map(); // 'ref:<key>' or a clip id -> Promise of a contour
+  function contour(id, src) {
+    if (!contours.has(id)) {
+      contours.set(id, Promise.resolve(src()).then(PT.analyse).catch((err) => {
+        contours.delete(id);
+        throw err;
+      }));
+    }
+    return contours.get(id);
+  }
+  function recorder(key, text) {
     if (!C || !C.supported || !key) {
       return null;
     }
     const msg = el('small', { class: 'w-rec-msg' });
-    const mine = el('button', { type: 'button', class: 'speak w-mine', title: 'my latest take' }, '▶ 我的');
-    const showMine = () => {
-      const e = C.latest(key);
-      const n = C.count(key);
-      mine.hidden = !e;
-      mine.textContent = n > 1 ? `▶ 我的 ×${n}` : '▶ 我的';
-      mine.title = n > 1 ? `my latest take (of ${n})` : 'my latest take';
-      mine.onclick = e ? () => playMine(e, msg) : null;
+    const mine = el('button', { type: 'button', class: 'speak w-mine', title: 'my take' }, '▶ 我的');
+    const cmp = el('button', { type: 'button', class: 'speak w-cmp', title: 'compare pitch with the reference (c)' }, '⇄');
+    const panel = el('div', { class: 'w-cmp-panel' });
+    panel.hidden = true;
+    const pick = () => {
+      const all = C.takes(key);
+      return all.find((t) => t.clip === chosen.get(key)) || all[all.length - 1] || null;
     };
+    const showMine = () => {
+      const all = C.takes(key);
+      const e = pick();
+      mine.hidden = !e;
+      cmp.hidden = !e || !PT || !PT.supported;
+      mine.textContent = all.length > 1 ? `▶ 我的 ${all.findIndex((t) => t.clip === e.clip) + 1}/${all.length}` : '▶ 我的';
+      mine.onclick = e ? () => playMine(e, msg) : null;
+      if (!panel.hidden) {
+        chart();
+      }
+    };
+
+    // The chart.
+    const canvas = el('canvas', { class: 'w-cmp-chart' });
+    const chips = el('span', { class: 'w-takes' });
+    const bRef = el('button', { type: 'button', class: 'speak w-cmp-ref', title: 'the reference' }, '▶ 原');
+    const bMine = el('button', { type: 'button', class: 'speak w-cmp-mine', title: 'the chosen take' }, '▶ 我');
+    const bBoth = el('button', { type: 'button', class: 'speak', title: 'reference, then the chosen take' }, '▶ 原 → 我');
+    panel.append(canvas, el('div', { class: 'w-row w-cmp-btns' }, bRef, bMine, bBoth, chips));
+    const labs = PT ? PT.labels(text, key) : [];
+    const view = { ref: null, mine: null, head: null };
+    const redraw = () => {
+      if (!canvas.clientWidth) {
+        return requestAnimationFrame(redraw);
+      }
+      PT.draw(canvas, view.ref, view.mine, { labels: labs, head: view.head });
+    };
+    async function chart() {
+      const e = pick();
+      const all = C.takes(key);
+      chips.textContent = '';
+      if (all.length > 1) {
+        all.forEach((t, i) => {
+          const b = el('button', { type: 'button', class: `w-take${e && t.clip === e.clip ? ' on' : ''}`, title: new Date(t.t).toLocaleString() }, String(i + 1));
+          b.addEventListener('click', () => {
+            chosen.set(key, t.clip);
+            showMine();
+          });
+          chips.append(b);
+        });
+      }
+      try {
+        view.ref = await contour(`ref:${key}`, () => `../audio/${key}.mp3`);
+        view.mine = e ? await contour(e.clip, () => C.url(e)) : null;
+      } catch (err) {
+        msg.textContent = `(pitch: ${err.message})`;
+      }
+      redraw();
+    }
+    async function playWith(which) {
+      let src;
+      try {
+        src = which === 'ref' ? `../audio/${key}.mp3` : await C.url(pick());
+      } catch (err) {
+        msg.textContent = `(${err.message})`;
+        return false;
+      }
+      if (playing) {
+        playing.pause();
+      }
+      const a = new Audio(src);
+      playing = a;
+      const tick = () => {
+        const on = playing === a && !a.paused && !a.ended;
+        view.head = on ? { which, t: a.currentTime } : null;
+        redraw();
+        if (on) {
+          requestAnimationFrame(tick);
+        }
+      };
+      return new Promise((resolve) => {
+        a.onended = () => resolve(true);
+        a.onerror = () => resolve(false);
+        a.play().then(() => requestAnimationFrame(tick), () => resolve(false));
+      });
+    }
+    bRef.addEventListener('click', () => playWith('ref'));
+    bMine.addEventListener('click', () => playWith('mine'));
+    bBoth.addEventListener('click', async () => (await playWith('ref')) && playWith('mine'));
+    cmp.addEventListener('click', () => {
+      chartOpen = panel.hidden;
+      panel.hidden = !chartOpen;
+      cmp.classList.toggle('on', chartOpen);
+      if (chartOpen) {
+        chart();
+      }
+    });
     const rec = el('button', { type: 'button', class: 'speak w-rec', title: 'record yourself (r)' }, '🎙');
     const finish = async () => {
       const r = recording;
@@ -147,6 +251,7 @@
         msg.textContent = '(too short)';
         return;
       }
+      chosen.delete(key); // the new take becomes the chosen one
       const e = await C.save({ set: home(current ? current.item : r.item).set, face: r.face, key }, take);
       showMine();
       msg.textContent = '';
@@ -163,6 +268,11 @@
       if (recording) {
         return recording.button === rec ? finish() : undefined;
       }
+      if (opening) {
+        return undefined;
+      }
+      opening = true;
+      rec.textContent = '…';
       try {
         if (playing) {
           playing.pause();
@@ -179,11 +289,19 @@
         msg.textContent = '';
       } catch (err) {
         msg.textContent = `(mic: ${err.message || err.name})`;
+        rec.textContent = '🎙';
+      } finally {
+        opening = false;
       }
     });
     rec.dataset.rec = '1';
     showMine();
-    return el('div', { class: 'w-row w-recrow' }, rec, mine, msg);
+    if (chartOpen && !cmp.hidden) {
+      panel.hidden = false;
+      cmp.classList.add('on');
+      chart();
+    }
+    return el('div', { class: 'w-recwrap' }, el('div', { class: 'w-row w-recrow' }, rec, mine, cmp, msg), panel);
   }
 
   // A photo entry's file: a referent photo, or (with `src`) an IconPark icon, which is
@@ -444,14 +562,14 @@
         el('div', { class: 'w-text' }, word.text),
         el('div', { class: 'w-py' }, word.reading),
         el('div', { class: 'w-row' }, speaker(word.audio), ...glossButton(word, word.gloss)),
-        recorder(word.audio),
+        recorder(word.audio, word.text),
         photo(look.photo));
     }
     if (item.kind === 'sentence') {
       return el('div', { class: 'srs-back' },
         el('div', { class: 'w-sent' }, item.text),
         el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss || item.en)),
-        recorder(item.audio));
+        recorder(item.audio, item.text));
     }
     const row = el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss), pageLink(item, '↗'));
     if (item.kind === 'glyph') {
@@ -465,7 +583,7 @@
     return el('div', { class: 'srs-back' },
       kind === 'see' ? el('div', { class: 'w-text' }, item.text) : null,
       el('div', { class: 'w-py' }, item.reading), row,
-      recorder(item.audio),
+      recorder(item.audio, item.text),
       kind === 'read' ? photo(look.photo) : null,
       context(item));
   }
@@ -582,6 +700,11 @@
     }
     if ((e.key === 'r' || e.key === 'R') && !e.ctrlKey && !e.metaKey) {
       const b = document.querySelector('#card .w-rec');
+      if (b) {
+        b.click();
+      }
+    } else if ((e.key === 'c' || e.key === 'C') && !e.ctrlKey && !e.metaKey) {
+      const b = document.querySelector('#card .w-cmp:not([hidden])');
       if (b) {
         b.click();
       }

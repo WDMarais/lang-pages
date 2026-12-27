@@ -149,8 +149,9 @@
     return { ...e, uploaded: up };
   }
 
-  // How many takes there are for an audio key.
-  const count = (key) => L.all((e) => e.kind === 'recording' && e.key === key).length;
+  // All my takes for an audio key, oldest first.
+  const takes = (key) => L.all((e) => e.kind === 'recording' && e.key === key);
+  const count = (key) => takes(key).length;
 
   // My latest take for an audio key, or null.
   function latest(key) {
@@ -197,5 +198,5 @@
     });
   }
 
-  window.LPClips = { supported, record, save, latest, count, url, uploadPending, status, refresh, nearFull };
+  window.LPClips = { supported, record, save, latest, takes, count, url, uploadPending, status, refresh, nearFull };
 })();

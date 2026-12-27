@@ -44,6 +44,16 @@
 .w-quiz > div { border: 1px solid var(--border); border-radius: 10px; background: var(--white); touch-action: none; }
 .w-rec.on { background: #FDECEC; border-color: var(--red); color: var(--red); font-variant-numeric: tabular-nums; }
 .w-rec-msg { color: var(--muted); }
+.w-cmp.on { background: #E8EEFD; border-color: #2563eb; }
+.w-cmp-panel { margin: 0.4rem auto 0; max-width: 34rem; }
+.w-cmp-panel[hidden] { display: none; }
+.w-cmp-chart { display: block; width: 100%; height: 10rem; border: 1px solid var(--border); border-radius: 0.5rem; background: #fff; }
+.w-cmp-btns { margin-top: 0.4rem; }
+.w-cmp-ref { color: #2563eb; }
+.w-cmp-mine { color: #dc2626; }
+.w-takes { display: inline-flex; gap: 0.25rem; margin-inline-start: 0.5rem; }
+.w-take { font: inherit; font-size: var(--fs-small); min-width: 2rem; padding: 0.15rem 0.4rem; border: 1px solid var(--border); border-radius: 999px; background: none; cursor: pointer; }
+.w-take.on { background: #FDECEC; border-color: #dc2626; color: #dc2626; }
 .w-quiz-msg { text-align: center; color: var(--muted); margin-top: .3rem; }
 </style>
 </head>
@@ -68,16 +78,18 @@
 <main class="srs-main">
   <article class="srs-card" id="card" aria-live="polite"></article>
   <div class="srs-actions" id="actions"></div>
-  <p class="srs-keys">␣ 翻过来 · 1 2 3 4 · r 🎙 · n ✎</p>
+  <p class="srs-keys">␣ 翻过来 · 1 2 3 4 · r 🎙 · c ⇄ · n ✎</p>
 </main>
 
 <script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
 <script src="../shared/vendor/hanzi-writer.min.js"></script>
 <script src="../shared/events.js?v=3"></script>
-<script src="../shared/clips.js?v=2"></script>
+<script src="../shared/clips.js?v=3"></script>
+<script src="../shared/vendor/pitchy-4.1.0.min.js"></script>
+<script src="../shared/pitch.js?v=1"></script>
 <script src="../shared/srs-core.js?v=4"></script>
 <script src="plan.js?v=4"></script>
 <script src="chrome.js?v=3"></script>
-<script src="words.js?v=10"></script>
+<script src="words.js?v=11"></script>
 </body>
 </html>
