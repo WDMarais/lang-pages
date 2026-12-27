@@ -15,6 +15,7 @@ routes locally as user "local".
     GET  /api/login           sets the page's sync flag, then back to ?next= (default /srs/)
     POST /api/clips/<id>      an own-voice take (shared/clips.js), the body is the audio
     GET  /api/clips/<id>      that take back; stored under <store>/clips/<user>/
+                              (audio types only, 3 MB each, 500 MB per user, never overwritten)
 
     python3 scripts/srs-log-server.py [port]     # default 8790; LP_EVENTS_DIR sets the store
 """
@@ -33,6 +34,8 @@ MAX_EVENT = 16 * 1024
 USER = re.compile(r"^[A-Za-z0-9_.-]{1,64}$")
 CLIP = re.compile(r"^/api/clips/([a-z0-9]{1,16}-[a-z0-9]{1,16})$")
 MAX_CLIP = 3 * 1024 * 1024
+# Total clip storage per user (LP_CLIP_QUOTA_MB to change it): a new take past it gets 507.
+CLIP_QUOTA = int(os.environ.get("LP_CLIP_QUOTA_MB", "500")) * 1024 * 1024
 CLIP_EXT = {"audio/webm": "webm", "audio/ogg": "ogg", "audio/mp4": "m4a", "audio/mpeg": "mp3",
             "audio/wav": "wav"}
 EXT_TYPE = {v: k for k, v in CLIP_EXT.items()}
@@ -114,6 +117,7 @@ def clip(h, method, user, store, cid):
         h.send_response(200)
         h.send_header("Content-Type", EXT_TYPE.get(have[0].suffix[1:], "application/octet-stream"))
         h.send_header("Cache-Control", "private, max-age=31536000, immutable")
+        h.send_header("X-Content-Type-Options", "nosniff")   # served as audio, never sniffed
         h.send_header("Content-Length", str(len(body)))
         h.end_headers()
         h.wfile.write(body)
@@ -128,6 +132,11 @@ def clip(h, method, user, store, cid):
             h.send_error(413 if size else 400)
             return True
         data = h.rfile.read(size)
+        if not have and folder.exists():
+            used = sum(f.stat().st_size for f in folder.iterdir() if f.is_file())
+            if used + size > CLIP_QUOTA:
+                h.send_error(507, "clip storage full")
+                return True
         if not have:
             folder.mkdir(parents=True, exist_ok=True)
             tmp = folder / f".{cid}.tmp"
