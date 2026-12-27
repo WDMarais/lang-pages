@@ -195,3 +195,12 @@ body { min-height: 100vh; }
 .srs-note-prev { font: inherit; background: none; border: 1px dashed var(--border); border-radius: 999px; padding: 0 0.5rem; cursor: pointer; color: var(--navy); }
 .srs-notebox input { flex: 1 1 16rem; font: inherit; font-size: 1.1rem; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 6px; }
 .srs-note-toast { margin: 0; padding: 0.3rem 1rem; font-size: var(--fs-small); color: #2E7D32; background: #EEF6EE; }
+
+/* Own-voice takes: the menu line (chrome.js takesLine) and the header warning near quota. */
+.srs-takes { margin: 0; color: var(--muted); }
+.srs-takes.warn { color: #b3261e; }
+.srs-takes-warn {
+  align-self: center; padding: 0.1rem 0.5rem; border-radius: 999px;
+  background: #fde7e4; color: #b3261e; font-size: var(--fs-small); white-space: nowrap;
+}
+.srs-takes-warn[hidden] { display: none; }

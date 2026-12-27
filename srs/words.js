@@ -129,7 +129,10 @@
     const mine = el('button', { type: 'button', class: 'speak w-mine', title: 'my latest take' }, '▶ 我的');
     const showMine = () => {
       const e = C.latest(key);
+      const n = C.count(key);
       mine.hidden = !e;
+      mine.textContent = n > 1 ? `▶ 我的 ×${n}` : '▶ 我的';
+      mine.title = n > 1 ? `my latest take (of ${n})` : 'my latest take';
       mine.onclick = e ? () => playMine(e, msg) : null;
     };
     const rec = el('button', { type: 'button', class: 'speak w-rec', title: 'record yourself (r)' }, '🎙');
@@ -147,6 +150,11 @@
       const e = await C.save({ set: home(current ? current.item : r.item).set, face: r.face, key }, take);
       showMine();
       msg.textContent = '';
+      e.uploaded.then((err) => {
+        if (err) {
+          msg.textContent = `(kept on this device: ${err})`;
+        }
+      });
       if (await playMine(e, msg)) {
         play(key);
       }
@@ -165,7 +173,7 @@
         rec.classList.add('on');
         rec.textContent = '⏹ 0:00';
         recording.tick = setInterval(() => {
-          const s = Math.floor((Date.now() - t0) / 1000);
+          const s = Math.max(0, Math.floor((Date.now() - t0) / 1000));
           rec.textContent = `⏹ 0:${String(s).padStart(2, '0')}`;
         }, 250);
         msg.textContent = '';

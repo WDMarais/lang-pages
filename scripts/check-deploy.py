@@ -83,7 +83,7 @@ ADDONS = ROOT / "addons"
 # without credentials each must answer 401. Probed as extra routes, not tracked paths.
 GATED = ["wk/", "wk/deck.json", "pd/", "pd/deck.json", "class/", "class/l06-bu-man/cards.json",
          "draft/kangxi/", "draft/kangxi/gallery.json", "draft/kangxi/85/",
-         "api/events", "api/login", "api/clips/x-y"]
+         "api/events", "api/login", "api/clips/x-y", "api/clips"]
 # Bare route names that must answer 301 to the slashed route (nginx `location =` for the
 # alias routes; nginx's own directory redirect for the rest). A 404 here is a typed URL
 # that dead-ends.

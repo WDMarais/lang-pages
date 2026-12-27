@@ -8,6 +8,11 @@
 // fetches the take from there on first play and keeps a copy. A failed upload is retried
 // on the next sync. Signed out, takes stay on this device.
 //
+// Storage: GET /api/clips says how many takes the box holds and how much of the per-user
+// quota they use. A take the box refuses as full (507) stays on this device, marked
+// not uploaded. `status` holds what's known and a `lp-clips` document event fires when it
+// changes; the SRS menu (srs/chrome.js) shows it, and warns at 90% or when full.
+//
 // Needs MediaRecorder and a secure context (https, or localhost) for the microphone.
 // Later (memory diction-shadowing-idea): pitch overlay, ASR scoring.
 
@@ -95,10 +100,35 @@
     return { stop, cancel: () => stop().then(() => null) };
   }
 
+  const WARN_AT = 0.9;
+  // {takes, pending, server: {count, bytes, quota} | null, full}
+  const status = { takes: 0, pending: 0, server: null, full: false };
+  const changed = () => document.dispatchEvent(new CustomEvent('lp-clips', { detail: status }));
+  const nearFull = () => status.full || !!(status.server && status.server.bytes >= WARN_AT * status.server.quota);
+
+  async function refresh() {
+    status.takes = L.all((e) => e.kind === 'recording').length;
+    status.pending = (await allLocal().catch(() => [])).filter((r) => !r.uploaded).length;
+    if (signedIn()) {
+      const r = await fetch(API.slice(0, -1), { credentials: 'same-origin' }).catch(() => null);
+      if (r && r.ok) {
+        status.server = await r.json();
+        status.full = status.full && status.server.bytes >= WARN_AT * status.server.quota;
+      }
+    }
+    changed();
+    return status;
+  }
+
   async function upload(rec) {
     const r = await fetch(API + encodeURIComponent(rec.id), {
       method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': rec.mime }, body: rec.blob,
     });
+    if (r.status === 507) {
+      status.full = true;
+      changed();
+      throw new Error('server storage full');
+    }
     if (!r.ok) {
       throw new Error('HTTP ' + r.status);
     }
@@ -107,17 +137,20 @@
   }
 
   // Keep a finished take: audio in IndexedDB, a `recording` event in the log, and up to the
-  // box when signed in. Returns the event.
+  // box when signed in. Returns the event; e.uploaded is a promise of null when the box has
+  // it (or there's no box), else the error message (uploadPending() retries on the next sync).
   async function save(fields, take) {
     const id = newId();
     const rec = { id, blob: take.blob, mime: take.mime, uploaded: false };
     await put(rec);
     const e = L.append('recording', { ...fields, clip: id, mime: take.mime, ms: take.ms });
-    if (signedIn()) {
-      upload(rec).catch(() => {}); // uploadPending() retries on the next sync
-    }
-    return e;
+    const up = signedIn() ? upload(rec).then(() => null, (err) => err.message) : Promise.resolve(null);
+    up.then(refresh);
+    return { ...e, uploaded: up };
   }
+
+  // How many takes there are for an audio key.
+  const count = (key) => L.all((e) => e.kind === 'recording' && e.key === key).length;
 
   // My latest take for an audio key, or null.
   function latest(key) {
@@ -144,8 +177,12 @@
       return 0;
     }
     const pending = (await allLocal()).filter((r) => !r.uploaded);
-    for (const rec of pending) {
-      await upload(rec);
+    try {
+      for (const rec of pending) {
+        await upload(rec);
+      }
+    } finally {
+      refresh();
     }
     return pending.length;
   }
@@ -154,9 +191,11 @@
     L.onSync((st) => {
       if (st.state === 'on') {
         uploadPending().catch(() => {});
+      } else {
+        refresh();
       }
     });
   }
 
-  window.LPClips = { supported, record, save, latest, url, uploadPending };
+  window.LPClips = { supported, record, save, latest, count, url, uploadPending, status, refresh, nearFull };
 })();

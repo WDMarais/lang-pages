@@ -15,6 +15,7 @@ routes locally as user "local".
     GET  /api/login           sets the page's sync flag, then back to ?next= (default /srs/)
     POST /api/clips/<id>      an own-voice take (shared/clips.js), the body is the audio
     GET  /api/clips/<id>      that take back; stored under <store>/clips/<user>/
+    GET  /api/clips           {count, bytes, quota}: the user's stored takes, for the menu
                               (audio types only, 3 MB each, 500 MB per user, never overwritten)
 
     python3 scripts/srs-log-server.py [port]     # default 8790; LP_EVENTS_DIR sets the store
@@ -105,6 +106,12 @@ def clip_dir(store, user):
     return store / "clips" / user
 
 
+def clip_usage(folder):
+    files = [f for f in folder.iterdir() if f.is_file() and not f.name.startswith(".")] \
+        if folder.exists() else []
+    return len(files), sum(f.stat().st_size for f in files)
+
+
 def clip(h, method, user, store, cid):
     """POST stores a take's audio (once: a clip id is never overwritten), GET serves it."""
     folder = clip_dir(store, user)
@@ -132,12 +139,10 @@ def clip(h, method, user, store, cid):
             h.send_error(413 if size else 400)
             return True
         data = h.rfile.read(size)
-        if not have and folder.exists():
-            used = sum(f.stat().st_size for f in folder.iterdir() if f.is_file())
-            if used + size > CLIP_QUOTA:
+        if not have:
+            if clip_usage(folder)[1] + size > CLIP_QUOTA:
                 h.send_error(507, "clip storage full")
                 return True
-        if not have:
             folder.mkdir(parents=True, exist_ok=True)
             tmp = folder / f".{cid}.tmp"
             tmp.write_bytes(data)
@@ -152,13 +157,16 @@ def handle(h, method, user, store):
     Returns False when the path isn't an /api/ route."""
     path, _, query = h.path.partition("?")
     m = CLIP.match(path)
-    if path not in ("/api/events", "/api/login") and not m:
+    if path not in ("/api/events", "/api/login", "/api/clips") and not m:
         return False
     if not USER.match(user or ""):
         h.send_error(401, "no user")
         return True
     if m:
         return clip(h, method, user, store, m.group(1))
+    if path == "/api/clips" and method == "GET":
+        count, used = clip_usage(clip_dir(store, user))
+        return _json(h, {"count": count, "bytes": used, "quota": CLIP_QUOTA})
     if path == "/api/login" and method == "GET":
         body = login_page(user, query)
         h.send_response(200)

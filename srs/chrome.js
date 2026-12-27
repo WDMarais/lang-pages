@@ -52,6 +52,7 @@
       }
     });
     syncLine(opts);
+    takesLine();
     notesLink();
     if (opts && opts.card) {
       noteBox(opts);
@@ -99,6 +100,52 @@
     });
     show(L.syncStatus);
     L.sync();
+  }
+
+  // "🎙 12 takes · 3.4 of 500 MB on the server" in the menu (pages that load clips.js), and
+  // a warning in the header bar once the box's take storage is 90% used or refused one.
+  function takesLine() {
+    const C = root.LPClips;
+    const body = document.querySelector('.srs-menu-body');
+    if (!C || !C.supported || !body) {
+      return;
+    }
+    const line = document.createElement('p');
+    line.className = 'srs-takes';
+    body.append(line);
+    const warn = document.createElement('span');
+    warn.className = 'srs-takes-warn';
+    warn.hidden = true;
+    const bar = document.querySelector('.srs-bar');
+    if (bar) {
+      bar.insertBefore(warn, document.querySelector('.srs-menu'));
+    }
+    const mb = (b) => (b / 1048576).toFixed(b < 10485760 ? 1 : 0);
+    const show = () => {
+      const st = C.status;
+      const parts = [`🎙 ${st.takes} take${st.takes === 1 ? '' : 's'}`];
+      if (st.server) {
+        parts.push(`${mb(st.server.bytes)} of ${mb(st.server.quota)} MB on the server`);
+      }
+      if (st.pending) {
+        parts.push(`${st.pending} on this device only`);
+      }
+      const near = C.nearFull();
+      line.textContent = parts.join(' · ');
+      line.classList.toggle('warn', near);
+      warn.hidden = !near;
+      if (near) {
+        const msg = st.full
+          ? 'Server storage for takes is full: new takes stay on this device.'
+          : `Server storage for takes is ${Math.round((100 * st.server.bytes) / st.server.quota)}% full.`;
+        warn.textContent = st.full ? '🎙 full' : '🎙 ' + msg.match(/\d+%/)[0];
+        warn.title = msg;
+        line.textContent += ' · ' + msg;
+      }
+    };
+    document.addEventListener('lp-clips', show);
+    show();
+    C.refresh();
   }
 
   function openNotes() {
