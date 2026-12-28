@@ -638,7 +638,8 @@
       face: plan.next, item, kind, look, card: state[plan.next] ? state[plan.next].card : null, shownAt: now,
       newItem: !item.faces.some((face) => state[face]), allowed: null,
     };
-    $('card').replaceChildren(...front(item, kind, look));
+    // replaceChildren prints a null as the text "null" (a #hear card with no photo did)
+    $('card').replaceChildren(...front(item, kind, look).filter((n) => n !== null));
     if (checked(kind)) {
       $('actions').replaceChildren();
       return;
