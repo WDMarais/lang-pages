@@ -21,6 +21,11 @@ if that code was served `Cache-Control: immutable` under a stable filename (the
 served `immutable` is flagged. This is the one class of drift the byte-hash sweep
 is blind to, since it fetches without a prior immutable cache entry of its own.
 
+Also asserts every clip a review deck points at exists: each `audio` key in the ref's
+srs/decks/*.json must be a clip in the local bank (audio/<key>.mp3), which the box is
+then checked against. A deck built without its clips otherwise ships a card whose audio
+404s, with every byte check green (the 2026-12-28 can-ting #hear cards: NOCLIP).
+
 Gentle on the box: keep-alive connections are reused (one per worker thread), so
 a full sweep opens ~JOBS connections rather than a fresh TCP+TLS handshake per
 file — the actual cost of a 1000-file check against a small instance.
@@ -51,6 +56,7 @@ here by fnmatch and core.quotePath=false respectively.
 """
 import fnmatch
 import hashlib
+import json
 import http.client
 import os
 import subprocess
@@ -139,6 +145,32 @@ def expected(ref, patterns):
     items = [it for it in tracked(ref) if not fnmatch.fnmatchcase(it[1], BANK)]
     return [(obj, path) for obj, path in items + bank_clips()
             if any(fnmatch.fnmatchcase(path, p) for p in patterns)]
+
+
+def deck_audio_gaps(ref):
+    """NOCLIP lines: an `audio` key in one of the ref's review decks (srs/decks/*.json,
+    at any depth) with no clip in the local bank. The bank sweep only compares the box
+    with this disk, so a clip that was never generated is invisible to it."""
+    problems = []
+    for _, path in tracked(ref):
+        if not fnmatch.fnmatchcase(path, "srs/decks/*.json"):
+            continue
+        blob = subprocess.run(["git", "show", f"{ref}:{path}"], cwd=ROOT,
+                              capture_output=True, check=True).stdout
+        keys, todo = set(), [json.loads(blob)]
+        while todo:
+            o = todo.pop()
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k == "audio" and isinstance(v, str):
+                        keys.add(v)
+                    else:
+                        todo.append(v)
+            elif isinstance(o, list):
+                todo.extend(o)
+        problems += [f"NOCLIP     audio/{k}.mp3  ({path} points at it; no such clip here)"
+                     for k in sorted(keys) if not (ROOT / "audio" / f"{k}.mp3").exists()]
+    return problems
 
 
 def routed_items(ref):
@@ -384,6 +416,8 @@ def main(argv):
         problems, n = fast(host, ref, os.environ.get("SSH_HOST", f"ubuntu@{domain}"),
                            os.environ.get("KEY", os.path.expanduser("~/.ssh/wdmarais-dev.pem")), jobs)
 
+    problems += deck_audio_gaps(ref)
+
     if not [p for p in problems if not p.startswith("PROTECTED")]:
         print(f"==> ok: {n} files match {ref}, cache policy sane"
               + (f" ({len(problems)} auth-gated, not verified)" if problems else ""))
@@ -414,6 +448,9 @@ def main(argv):
     if exposed:
         print(f"==> {len(exposed)} private path(s) served -- re-apply the nginx config "
               "(scripts/nginx.conf: location ^~ /addons/, /wk/, /pd/)")
+    if noclip := [p for p in problems if p.startswith("NOCLIP")]:
+        print(f"==> {len(noclip)} deck clip(s) never generated -- run, then commit the manifests and deploy:")
+        print("    python3 data/build.py")
     if noslash := [p for p in problems if p.startswith("NOSLASH")]:
         print(f"==> {len(noslash)} bare route(s) don't redirect to their slashed page -- the box needs:")
         print("    cd /var/www/lang-pages && git pull --ff-only && bash scripts/apply-repo.sh")
