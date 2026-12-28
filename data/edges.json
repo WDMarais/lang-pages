@@ -29365,6 +29365,51 @@
       "kind": "denotes"
     },
     {
+      "from": "g:头",
+      "to": "w:头部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:部",
+      "to": "w:头部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:头部@cn",
+      "to": "r:head",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:胸",
+      "to": "w:胸部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:部",
+      "to": "w:胸部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:胸部@cn",
+      "to": "r:chest",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:腹",
+      "to": "w:腹部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:部",
+      "to": "w:腹部@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:腹部@cn",
+      "to": "r:belly",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -45476,6 +45521,406 @@
     {
       "from": "s:ct-shoujihaoma-cn",
       "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-beetle-armour-cn",
+      "to": "w:甲虫@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-beetle-armour-cn",
+      "to": "w:外壳@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-beetle-armour-cn",
+      "to": "g:就",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-beetle-armour-cn",
+      "to": "g:像",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-beetle-armour-cn",
+      "to": "g:它",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-beetle-armour-cn",
+      "to": "w:盔甲@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "w:甲虫@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "w:鞘翅@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "g:像",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "w:甲壳@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "w:一样@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "g:下",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "g:面",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "g:用",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "g:来",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "g:飞",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-elytra-shell-cn",
+      "to": "w:翅@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "w:蚂蚁@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "g:没",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "w:头骨@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "g:它",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "w:头@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "w:外面@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "g:是",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "g:一",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "g:层",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-ant-skull-cn",
+      "to": "w:壳@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-snail-teeth-cn",
+      "to": "w:蜗牛@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-snail-teeth-cn",
+      "to": "g:里",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-snail-teeth-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-snail-teeth-cn",
+      "to": "g:很",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-snail-teeth-cn",
+      "to": "g:小",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-snail-teeth-cn",
+      "to": "w:牙齿@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "w:蜻蜓@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "g:長",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "g:的",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "w:尾巴@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "g:实",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "g:是",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "g:它",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-dragonfly-tail-cn",
+      "to": "w:腹部@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:蜂",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:人",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:要",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:面",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "w:蜜蜂@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:才",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "w:刺@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:不",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-bee-mask-cn",
+      "to": "g:到",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-silkworm-silk-cn",
+      "to": "w:蚕@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-silkworm-silk-cn",
+      "to": "g:吐",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-silkworm-silk-cn",
+      "to": "w:丝@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-silkworm-silk-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-silkworm-silk-cn",
+      "to": "g:成",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-silkworm-silk-cn",
+      "to": "w:茧@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-scissors-blade-cn",
+      "to": "w:剪刀@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-scissors-blade-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-scissors-blade-cn",
+      "to": "w:刀刃@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-nail-box-cn",
+      "to": "g:我",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-nail-box-cn",
+      "to": "g:用",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-nail-box-cn",
+      "to": "w:钉子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-nail-box-cn",
+      "to": "g:把",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-nail-box-cn",
+      "to": "w:箱子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-nail-box-cn",
+      "to": "g:好",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:他",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:坐",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:在",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "w:电脑@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:前",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:得",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:像",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "g:空",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-tired-body-cn",
+      "to": "w:躯壳@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-butterfly-mask-cn",
+      "to": "g:子",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-butterfly-mask-cn",
+      "to": "g:们",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-butterfly-mask-cn",
+      "to": "w:蝴蝶@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-butterfly-mask-cn",
+      "to": "w:面具@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-butterfly-mask-cn",
+      "to": "g:跳",
       "kind": "uses"
     }
   ],

@@ -4736,6 +4736,119 @@
       "audio": "cn/cheng2"
     },
     {
+      "id": "w:头部",
+      "kind": "word",
+      "faces": [
+        "w:头部#read",
+        "w:头部#sense",
+        "w:头部#see"
+      ],
+      "text": "头部",
+      "reading": "tóubù",
+      "gloss": "head (of a body)",
+      "audio": "cn/tou2bu4",
+      "photos": [
+        {
+          "file": "head-08.webp",
+          "credit": "Mary Harrsch",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Head_of_a_Princess_quartzite_Amarna_Dynasty_18_1345_BCE.jpg"
+        },
+        {
+          "file": "head-01.webp",
+          "credit": "daves_archive _inactive at current time",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/foundin_a_attic/27298233907/"
+        },
+        {
+          "file": "head-02.webp",
+          "credit": "Egisto Sani",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/69716881@N02/48693753266/"
+        },
+        {
+          "file": "head-03.webp",
+          "credit": "en:User:Doniv79",
+          "license": "CC BY-SA 2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Nishi_tribal_lightened.jpg"
+        },
+        {
+          "file": "head-04.webp",
+          "credit": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:West_Indian_whistling_duck_%28Dendrocygna_arborea%29_head.JPG"
+        },
+        {
+          "file": "head-05.webp",
+          "credit": "Pierre-Yves Beaudouin",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bull_head_Louvre_AO21113_n04.jpg"
+        },
+        {
+          "file": "head-06.webp",
+          "credit": "SpeakingArch",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Head_of_a_King%2C_Brighton_Museum_and_Art_Gallery.jpg"
+        },
+        {
+          "file": "head-07.webp",
+          "credit": "Alvesgaspar",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Horse_December_2014-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "g:头",
+      "kind": "glyph",
+      "faces": [
+        "g:头#parts",
+        "g:头#write"
+      ],
+      "text": "头",
+      "reading": "tóu",
+      "gloss": "head",
+      "note": "头发、头脑、里头、木头 · 繁体作頭",
+      "parts": [
+        {
+          "g": "⺀",
+          "reading": "",
+          "gloss": "two dots (radical)"
+        },
+        {
+          "g": "大",
+          "reading": "dà",
+          "gloss": "big; huge; large"
+        }
+      ],
+      "audio": "cn/tou2"
+    },
+    {
+      "id": "g:部",
+      "kind": "glyph",
+      "faces": [
+        "g:部#parts",
+        "g:部#write"
+      ],
+      "text": "部",
+      "reading": "bù",
+      "gloss": "part; department",
+      "note": "部分、全部、北部 · 咅（咅表声）+ 阝",
+      "parts": [
+        {
+          "g": "咅",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "阝",
+          "reading": "yì",
+          "gloss": "city; town (radical)"
+        }
+      ],
+      "audio": "cn/bu4"
+    },
+    {
       "id": "w:胸",
       "kind": "word",
       "faces": [
@@ -4771,6 +4884,18 @@
         }
       ],
       "audio": "cn/xiong1"
+    },
+    {
+      "id": "w:胸部",
+      "kind": "word",
+      "faces": [
+        "w:胸部#read"
+      ],
+      "text": "胸部",
+      "reading": "xiōngbù",
+      "gloss": "chest; thorax",
+      "audio": "cn/xiong1bu4",
+      "photos": []
     },
     {
       "id": "w:腹",
@@ -4838,6 +4963,18 @@
         }
       ],
       "audio": "cn/fu4"
+    },
+    {
+      "id": "w:腹部",
+      "kind": "word",
+      "faces": [
+        "w:腹部#read"
+      ],
+      "text": "腹部",
+      "reading": "fùbù",
+      "gloss": "belly; abdomen",
+      "audio": "cn/fu4bu4",
+      "photos": []
     },
     {
       "id": "s:chong-body-cn",

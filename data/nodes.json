@@ -52290,6 +52290,36 @@
       "label": "peanut"
     },
     {
+      "id": "w:头部@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "头部",
+      "reading": "tóubù",
+      "gloss": "head (of a body)",
+      "cnAudioKey": "tou2bu4"
+    },
+    {
+      "id": "w:胸部@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "胸部",
+      "reading": "xiōngbù",
+      "gloss": "chest; thorax",
+      "cnAudioKey": "xiong1bu4"
+    },
+    {
+      "id": "w:腹部@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "腹部",
+      "reading": "fùbù",
+      "gloss": "belly; abdomen",
+      "cnAudioKey": "fu4bu4"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -78386,6 +78416,590 @@
         },
         {
           "t": "十一位。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-beetle-armour-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "甲虫的外壳就像它的盔甲。",
+      "en": "A beetle's outer shell is like its armour.",
+      "src": "deck:ke",
+      "audioKey": "cn-7380999ba9",
+      "seg": [
+        {
+          "t": "甲虫",
+          "id": "w:甲虫@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "外壳",
+          "id": "w:外壳@cn"
+        },
+        {
+          "t": "就",
+          "id": "g:就"
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "盔甲",
+          "id": "w:盔甲@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-elytra-shell-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "甲虫的鞘翅很硬，像甲壳一样，下面藏着用来飞的翅。",
+      "en": "A beetle's wing cases are hard like a carapace; the wings it flies with are folded underneath.",
+      "src": "deck:ke",
+      "audioKey": "cn-4806c4fdc5",
+      "seg": [
+        {
+          "t": "甲虫",
+          "id": "w:甲虫@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "鞘翅",
+          "id": "w:鞘翅@cn"
+        },
+        {
+          "t": "很"
+        },
+        {
+          "t": "硬"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "甲壳",
+          "id": "w:甲壳@cn"
+        },
+        {
+          "t": "一样",
+          "id": "w:一样@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "下面",
+          "cards": [
+            "g:下",
+            "g:面"
+          ]
+        },
+        {
+          "t": "藏"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "用来",
+          "cards": [
+            "g:用",
+            "g:来"
+          ]
+        },
+        {
+          "t": "飞",
+          "id": "g:飞"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "翅",
+          "id": "w:翅@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-ant-skull-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚂蚁没有头骨，它的头外面是一层硬壳。",
+      "en": "An ant has no skull; the outside of its head is a hard shell.",
+      "src": "deck:ke",
+      "audioKey": "cn-4c2ce58abd",
+      "seg": [
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            "g:没",
+            "g:有"
+          ]
+        },
+        {
+          "t": "头骨",
+          "id": "w:头骨@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "头",
+          "id": "w:头@cn"
+        },
+        {
+          "t": "外面",
+          "id": "w:外面@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "层",
+          "id": "g:层"
+        },
+        {
+          "t": "硬"
+        },
+        {
+          "t": "壳",
+          "id": "w:壳@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-snail-teeth-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜗牛的嘴里有上万颗很小的牙齿。",
+      "en": "A snail's mouth has tens of thousands of tiny teeth.",
+      "src": "deck:ke",
+      "audioKey": "cn-04ed5bb4bb",
+      "seg": [
+        {
+          "t": "蜗牛",
+          "id": "w:蜗牛@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "嘴里",
+          "cards": [
+            null,
+            "g:里"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "上万"
+        },
+        {
+          "t": "颗"
+        },
+        {
+          "t": "很小",
+          "cards": [
+            "g:很",
+            "g:小"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "牙齿",
+          "id": "w:牙齿@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-dragonfly-tail-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蜻蜓长长的尾巴其实是它的腹部。",
+      "en": "A dragonfly's long 'tail' is really its abdomen.",
+      "src": "deck:ke",
+      "audioKey": "cn-2fd9a57ef7",
+      "seg": [
+        {
+          "t": "蜻蜓",
+          "id": "w:蜻蜓@cn"
+        },
+        {
+          "t": "长长的",
+          "cards": [
+            "g:長",
+            "g:長",
+            "g:的"
+          ]
+        },
+        {
+          "t": "尾巴",
+          "id": "w:尾巴@cn"
+        },
+        {
+          "t": "其实",
+          "cards": [
+            null,
+            "g:实"
+          ]
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "腹部",
+          "id": "w:腹部@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-bee-mask-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "养蜂的人要戴面罩，蜜蜂才刺不到脸。",
+      "en": "Beekeepers wear a veil so the bees can't sting their face.",
+      "src": "deck:ke",
+      "audioKey": "cn-85530ddb07",
+      "seg": [
+        {
+          "t": "养蜂",
+          "cards": [
+            null,
+            "g:蜂"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "戴"
+        },
+        {
+          "t": "面罩",
+          "cards": [
+            "g:面",
+            null
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "蜜蜂",
+          "id": "w:蜜蜂@cn"
+        },
+        {
+          "t": "才",
+          "id": "g:才"
+        },
+        {
+          "t": "刺",
+          "id": "w:刺@cn"
+        },
+        {
+          "t": "不到",
+          "cards": [
+            "g:不",
+            "g:到"
+          ]
+        },
+        {
+          "t": "脸"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-silkworm-silk-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚕吐丝，做成一个茧。",
+      "en": "A silkworm spins silk and makes it into a cocoon.",
+      "src": "deck:ke",
+      "audioKey": "cn-43ee86055e",
+      "seg": [
+        {
+          "t": "蚕",
+          "id": "w:蚕@cn"
+        },
+        {
+          "t": "吐",
+          "id": "g:吐"
+        },
+        {
+          "t": "丝",
+          "id": "w:丝@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "做成",
+          "cards": [
+            "g:做",
+            "g:成"
+          ]
+        },
+        {
+          "t": "一个"
+        },
+        {
+          "t": "茧",
+          "id": "w:茧@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-scissors-blade-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "剪刀有两片刀刃。",
+      "en": "A pair of scissors has two blades.",
+      "src": "deck:ke",
+      "audioKey": "cn-b1b5dfc2a3",
+      "seg": [
+        {
+          "t": "剪刀",
+          "id": "w:剪刀@cn"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "两片"
+        },
+        {
+          "t": "刀刃",
+          "id": "w:刀刃@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-nail-box-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我用钉子把箱子钉好了。",
+      "en": "I nailed the box shut.",
+      "src": "deck:ke",
+      "audioKey": "cn-cf9c548f85",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "钉子",
+          "id": "w:钉子@cn"
+        },
+        {
+          "t": "把",
+          "id": "g:把"
+        },
+        {
+          "t": "箱子",
+          "id": "w:箱子@cn"
+        },
+        {
+          "t": "钉"
+        },
+        {
+          "t": "好",
+          "id": "g:好"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-tired-body-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他整天坐在电脑前，累得像一具空躯壳。",
+      "en": "He sits at the computer all day, so tired he is like an empty husk of a body.",
+      "src": "deck:ke",
+      "audioKey": "cn-394d1b6367",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "整天"
+        },
+        {
+          "t": "坐在",
+          "cards": [
+            "g:坐",
+            "g:在"
+          ]
+        },
+        {
+          "t": "电脑",
+          "id": "w:电脑@cn"
+        },
+        {
+          "t": "前",
+          "id": "g:前"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "累得",
+          "cards": [
+            null,
+            "g:得"
+          ]
+        },
+        {
+          "t": "像",
+          "id": "g:像"
+        },
+        {
+          "t": "一具"
+        },
+        {
+          "t": "空",
+          "id": "g:空"
+        },
+        {
+          "t": "躯壳",
+          "id": "w:躯壳@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:ke-butterfly-mask-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "孩子们戴着蝴蝶面具跳舞。",
+      "en": "The children dance wearing butterfly masks.",
+      "src": "deck:ke",
+      "audioKey": "cn-0dfb397f31",
+      "seg": [
+        {
+          "t": "孩子",
+          "cards": [
+            null,
+            "g:子"
+          ]
+        },
+        {
+          "t": "们",
+          "id": "g:们"
+        },
+        {
+          "t": "戴"
+        },
+        {
+          "t": "着"
+        },
+        {
+          "t": "蝴蝶",
+          "id": "w:蝴蝶@cn"
+        },
+        {
+          "t": "面具",
+          "id": "w:面具@cn"
+        },
+        {
+          "t": "跳舞",
+          "cards": [
+            "g:跳",
+            null
+          ]
+        },
+        {
+          "t": "。"
         }
       ]
     }

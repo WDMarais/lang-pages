@@ -1,5 +1,5 @@
 {
-  "_doc": "The 壳 review deck (shells, body, sharp things, silk), in teaching order. Its words come from Hollow Knight and Silksong's text (~/.lang-pages/games/, private), but the cards are about the real things, never the games. Word sense from the games stays off the cards: 躯壳 is the body as a shell, 钉子 a nail. No sentences yet: they will be linking sentences (board: deck-tells-and-linking-sentences step 4). Photos: data/ke-photos.json → /draft/ke/pick.html. {w} is a words.json CN surface. data/build-word-deck.py builds srs/decks/ke.json.",
+  "_doc": "The 壳 review deck (shells, body, sharp things, silk), in teaching order. Its words come from Hollow Knight and Silksong's text (~/.lang-pages/games/, private), but the cards are about the real things, never the games. Word sense from the games stays off the cards: 躯壳 is the body as a shell, 钉子 a nail. Photos: data/ke-photos.json → /draft/ke/pick.html. {w} is a words.json CN surface. data/build-word-deck.py builds srs/decks/ke.json.",
   "set": "cn-ke",
   "lang": "cn",
   "title": "壳",
@@ -137,6 +137,47 @@
     {
       "s": "ke-web-remains-cn",
       "ref": "spider-web"
+    },
+    {
+      "s": "ke-beetle-armour-cn",
+      "ref": "beetle"
+    },
+    {
+      "s": "ke-elytra-shell-cn",
+      "ref": "beetle"
+    },
+    {
+      "s": "ke-ant-skull-cn",
+      "ref": "ant"
+    },
+    {
+      "s": "ke-snail-teeth-cn",
+      "ref": "snail"
+    },
+    {
+      "s": "ke-dragonfly-tail-cn",
+      "ref": "dragonfly"
+    },
+    {
+      "s": "ke-bee-mask-cn",
+      "ref": "honeybee"
+    },
+    {
+      "s": "ke-butterfly-mask-cn",
+      "ref": "butterfly"
+    },
+    {
+      "s": "ke-silkworm-silk-cn",
+      "ref": "cocoon"
+    },
+    {
+      "s": "ke-scissors-blade-cn"
+    },
+    {
+      "s": "ke-nail-box-cn"
+    },
+    {
+      "s": "ke-tired-body-cn"
     }
   ]
 }
