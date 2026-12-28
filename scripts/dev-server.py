@@ -16,7 +16,10 @@ that is merged after review, by data/draft-notes.py. The other INBOX_FILES route
 
 /review/ (local only too) is the branch review across the parallel worktrees: what each
 one changed, radical by radical, with the session's questions; picks are POSTed to
-/review/picks. The diff and the files are scripts/review.py's.
+/review/picks. The diff and the files are scripts/review.py's. /review/sentences/ is the
+hand check of data/sentences.json's unchecked sentences: GET /review/sentences/api, marks
+POSTed to /review/sentences/check (scripts/sentence_check.py; data/apply-sentence-checks.py
+applies them).
 
     python3 scripts/dev-server.py            # :8765, the repo root
     python3 scripts/dev-server.py 9000
@@ -36,6 +39,7 @@ import paths  # noqa: E402  (data/ isn't a package; the one shared path lives th
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import review  # noqa: E402
+import sentence_check  # noqa: E402
 
 # The /api/ event-log routes (scripts/srs-log-server.py, behind the owner login on the box);
 # here every request is user "local", stored beside the inbox.
@@ -60,6 +64,7 @@ ROUTES = [
     (re.compile(r"^/kangxi/[^/.]+/?$"), "/kangxi/radical.html"),
     (re.compile(r"^/draft/kangxi/[0-9]+/?$"), "/draft/kangxi/radical.html"),
     (re.compile(r"^/review/?$"), "/tools/review/index.html"),   # dev only, not in nginx
+    (re.compile(r"^/review/sentences/?$"), "/tools/review/sentences.html"),   # dev only
 ]
 
 
@@ -93,6 +98,8 @@ class Handler(SimpleHTTPRequestHandler):
             return
         if self.path.partition("?")[0] == "/review/api":
             return self.send_json(review.snapshot(ROOT))
+        if self.path.partition("?")[0] == "/review/sentences/api":
+            return self.send_json(sentence_check.snapshot(ROOT))
         self.route()
         super().do_GET()
 
@@ -105,6 +112,8 @@ class Handler(SimpleHTTPRequestHandler):
             return
         if self.path.partition("?")[0] == "/review/picks":
             return self.post_pick()
+        if self.path.partition("?")[0] == "/review/sentences/check":
+            return self.post_sentence_check()
         route = self.path.partition("?")[0]
         name, key = INBOX_FILES.get(route), "radicals"
         m = PICKS_ROUTE.match(route)
@@ -142,6 +151,18 @@ class Handler(SimpleHTTPRequestHandler):
             b = json.loads(self.rfile.read(size))
             path = review.save_pick(str(b["worktree"]), int(b["num"]), str(b.get("pick") or ""),
                                     str(b.get("note") or ""), ROOT)
+        except (ValueError, KeyError, TypeError) as e:
+            return self.send_error(400, str(e))
+        self.send_json({"path": str(path)})
+
+    def post_sentence_check(self):
+        size = int(self.headers.get("Content-Length") or 0)
+        if not 0 < size <= 64 * 1024:
+            return self.send_error(413 if size else 400)
+        try:
+            b = json.loads(self.rfile.read(size))
+            path = sentence_check.save_check(str(b["id"]), str(b.get("mark") or ""),
+                                             str(b.get("note") or ""), str(b.get("text") or ""))
         except (ValueError, KeyError, TypeError) as e:
             return self.send_error(400, str(e))
         self.send_json({"path": str(path)})

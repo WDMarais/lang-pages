@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Sentence check</title>
+<style>
+:root {
+  --bg: #f5f2ea; --card: #fffdf8; --ink: #1d1b16; --muted: #5d574b; --line: #d9d2c2;
+  --accent: #9c3d1c; --accent-bg: #f6e3d8;
+  --deck: #9c3d1c; --deck-bg: #f6e3d8; --other: #1f5c99; --other-bg: #dde9f6;
+  --word: #3d3a33; --front: #8a2a2a; --ok: #2f6b2f; --ok-bg: #e2f0dc; --fix: #8a6a00; --fix-bg: #f6edc8;
+  --drop: #8a2a2a; --drop-bg: #f5dede;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17150f; --card: #221f18; --ink: #efe9dc; --muted: #b5ad9c; --line: #3b362b;
+    --accent: #f0a07c; --accent-bg: #4a2a1c;
+    --deck: #f0a07c; --deck-bg: #4a2a1c; --other: #8cbcf0; --other-bg: #1c2f45;
+    --word: #d8d0c0; --front: #f0a0a0; --ok: #9fd69a; --ok-bg: #1f3a1d; --fix: #e8cc6a; --fix-bg: #3d3416;
+    --drop: #f0a0a0; --drop-bg: #4a2222;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 1rem/1.5 system-ui, "Noto Sans CJK SC", "Noto Sans CJK JP", sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: .6rem 1rem; }
+.bar { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; }
+header h1 { font-size: 1.2rem; margin: 0 .8rem 0 0; }
+.tab { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
+  padding: .25rem .8rem; font: inherit; font-size: .95rem; cursor: pointer; }
+.tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--card); }
+.tab .n { opacity: .8; font-size: .85em; margin-left: .3em; }
+.tab.src { border-style: dashed; }
+.sub { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; align-items: center; margin-top: .45rem;
+  color: var(--muted); font-size: .9rem; }
+.legend span.k { margin-right: .8rem; }
+main { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+.empty { color: var(--muted); }
+.row { display: grid; grid-template-columns: 1fr 200px; gap: 1rem; background: var(--card);
+  border: 1px solid var(--line); border-left: 6px solid var(--line); border-radius: 12px;
+  margin: 0 0 .9rem; padding: .9rem 1.1rem; scroll-margin-top: 9rem; }
+.row.cur { outline: 3px solid var(--accent); outline-offset: 2px; }
+.row.m-ok { border-left-color: var(--ok); }
+.row.m-fix { border-left-color: var(--fix); }
+.row.m-drop { border-left-color: var(--drop); opacity: .75; }
+.row.checked { opacity: .6; }
+.text { font-size: 2rem; line-height: 1.9; font-family: "Noto Sans CJK SC", "Noto Sans CJK JP", sans-serif; }
+.tok { display: inline-flex; flex-direction: column; align-items: center; padding: 0 .12em; margin: 0 .06em;
+  border-radius: 6px; border-bottom: 3px solid transparent; vertical-align: bottom; }
+.tok .py { font-size: .8rem; line-height: 1.1; color: var(--muted); font-family: system-ui, sans-serif; }
+.c-deck { background: var(--deck-bg); color: var(--deck); border-bottom-color: var(--deck); font-weight: 700; }
+.c-other { background: var(--other-bg); color: var(--other); border-bottom-color: var(--other); }
+.c-word { border-bottom-color: var(--word); }
+.c-front { border-bottom: 3px dashed var(--front); }
+.c-glyph { border-bottom: 3px dotted var(--muted); }
+.c-plain { color: var(--muted); }
+.en { font-size: 1.1rem; margin: .2rem 0 .5rem; }
+.meta { color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.meta b { color: var(--ink); font-weight: 600; }
+.use { margin: .35rem 0 0; font-size: .95rem; }
+.use .pill { display: inline-block; font-size: .85rem; padding: 0 .45rem; border-radius: 5px; margin: 0 .25rem .2rem 0; }
+.pill.deck { background: var(--deck-bg); color: var(--deck); }
+.pill.other { background: var(--other-bg); color: var(--other); }
+.pill.warn { background: var(--drop-bg); color: var(--drop); }
+.acts { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .7rem; }
+.acts button { font: inherit; font-size: .95rem; padding: .3rem .8rem; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.acts button.play { min-width: 3rem; }
+.acts button[data-mark="ok"][aria-pressed="true"] { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); font-weight: 700; }
+.acts button[data-mark="fix"][aria-pressed="true"] { background: var(--fix-bg); border-color: var(--fix); color: var(--fix); font-weight: 700; }
+.acts button[data-mark="drop"][aria-pressed="true"] { background: var(--drop-bg); border-color: var(--drop); color: var(--drop); font-weight: 700; }
+.acts input { flex: 1 1 260px; font: inherit; font-size: .95rem; padding: .3rem .6rem; border-radius: 8px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.saved { color: var(--muted); font-size: .85rem; }
+.stale { color: var(--drop); font-size: .85rem; }
+.ph img { width: 200px; height: 150px; object-fit: contain; background: #fff; border-radius: 8px;
+  border: 1px solid var(--line); display: block; }
+.ph .none { width: 200px; height: 150px; border: 1px dashed var(--line); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: .9rem; }
+kbd { font: .8rem ui-monospace, monospace; border: 1px solid var(--line); border-bottom-width: 2px;
+  border-radius: 4px; padding: 0 .3rem; background: var(--card); }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar"><h1>Sentence check</h1><span id="tabs" class="bar"></span></div>
+  <div class="sub">
+    <label><input type="checkbox" id="showChecked"> show checked</label>
+    <span class="legend">
+      <span class="k"><span class="tok c-deck">词</span> this deck</span>
+      <span class="k"><span class="tok c-other">词</span> other deck (i+1 gate)</span>
+      <span class="k"><span class="tok c-word">词</span> in graph</span>
+      <span class="k"><span class="tok c-front">词</span> not in graph yet</span>
+      <span class="k"><span class="tok c-glyph">字</span> glyph only</span>
+    </span>
+    <span><kbd>j</kbd>/<kbd>k</kbd> move · <kbd>space</kbd> play · <kbd>o</kbd> ok · <kbd>f</kbd> fix · <kbd>d</kbd> drop · <kbd>n</kbd> note · <kbd>u</kbd> clear</span>
+  </div>
+</header>
+<main id="main"><p class="empty">Loading…</p></main>
+<audio id="player" preload="none"></audio>
+<script>
+'use strict';
+let data, group = null, cur = 0;
+const graph = new Set();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const player = document.getElementById('player');
+
+function groups() {
+  const g = data.decks.map(d => ({ key: 'deck:' + d.name, label: d.title || d.name, deck: d,
+    rows: data.rows.filter(r => r.decks.some(u => u.deck === d.name)) }));
+  for (const s of data.srcs) g.push({ key: 'src:' + s, label: s === '-' ? 'no source' : s, src: true,
+    rows: data.rows.filter(r => !r.decks.length && (r.src || '-') === s) });
+  return g;
+}
+const open = rows => rows.filter(r => !r.checked && !(r.check && r.check.mark && r.check.text === r.text)).length;
+
+function cls(t, g, lang) {
+  if (t.w) {
+    if (g.deck && g.deck.words.includes(t.w)) return ['deck', 'this deck: ' + t.w];
+    const o = data.decks.find(d => d !== g.deck && d.lang === lang && d.words.includes(t.w));
+    if (o) return ['other', `${o.title || o.name} deck: ${t.w}`];
+    return graph.has(t.w) ? ['word', 'word: ' + t.w] : ['front', 'not in words.json yet: ' + t.w];
+  }
+  if (t.g) return ['glyph', 'glyph card: ' + t.g];
+  return ['plain', ''];
+}
+
+function rowHtml(r, g, i) {
+  const seg = r.seg.length ? r.seg : [{ t: r.text }];
+  const toks = seg.map(t => {
+    const [c, title] = cls(t, g, r.lang);
+    return `<span class="tok c-${c}" title="${esc(title)}">${t.py ? `<span class="py">${esc(t.py)}</span>` : ''}${esc(t.t)}</span>`;
+  }).join('');
+  const use = g.deck ? r.decks.find(u => u.deck === g.deck.name) : null;
+  let useHtml = '';
+  if (use) {
+    const drills = use.words.map(w => `<span class="pill deck">${esc(w.slice(2))}</span>`).join('');
+    const gates = use.others.map(w => `<span class="pill other">${esc(w.slice(2))}</span>`).join('');
+    const faces = use.faces.map(f => f.split('#')[1]).join(', ');
+    useHtml = `<div class="use">drills ${drills || (use.names ? '' : '<span class="pill warn">no deck word: never drilled</span>')}`
+      + (use.names ? ` names <span class="pill deck">${esc(use.names.slice(2))}</span>` : '')
+      + (gates ? ` · waits on ${gates}` : '') + ` · faces: ${esc(faces)}</div>`;
+  }
+  const also = r.decks.filter(u => !g.deck || u.deck !== g.deck.name).map(u => u.deck);
+  const photo = use ? use.photo : (r.decks[0] || {}).photo;
+  const m = r.check && r.check.mark || '';
+  const stale = r.check && r.check.text !== r.text;
+  return `<article class="row${m ? ' m-' + m : ''}${r.checked ? ' checked' : ''}" data-i="${i}">
+    <div>
+      <div class="text">${toks}</div>
+      <div class="en">${esc(r.en)}</div>
+      <div class="meta"><span><b>${esc(r.id)}</b></span><span>${esc(r.src)}</span>
+        ${also.length ? `<span>also in ${esc(also.join(', '))}</span>` : ''}
+        ${r.checked ? '<span>checked</span>' : ''}</div>
+      ${useHtml}
+      <div class="acts">
+        <button class="play" ${r.audio ? '' : 'disabled title="no clip"'}>▶</button>
+        ${['ok', 'fix', 'drop'].map(k => `<button data-mark="${k}" aria-pressed="${m === k}">${k}</button>`).join('')}
+        <input class="note" placeholder="note (what to fix)" value="${esc(r.check && r.check.note || '')}">
+        <span class="saved">${r.check ? 'saved ' + esc(r.check.at.slice(5, 16).replace('T', ' ')) : ''}</span>
+        ${stale ? '<span class="stale">text changed since marked</span>' : ''}
+      </div>
+    </div>
+    <div class="ph">${photo ? `<img loading="lazy" src="/shared/referents/${esc(photo)}" alt="">` : '<div class="none">no photo</div>'}</div>
+  </article>`;
+}
+
+let shown = [];
+function render() {
+  const gs = groups();
+  if (!group || !gs.some(g => g.key === group)) group = (gs.find(g => open(g.rows)) || gs[0]).key;
+  document.getElementById('tabs').innerHTML = gs.map(g => {
+    const n = open(g.rows);
+    return `<button class="tab${g.src ? ' src' : ''}" data-g="${esc(g.key)}" aria-pressed="${g.key === group}">${esc(g.label)}<span class="n">${n || '✓'}</span></button>`;
+  }).join('');
+  const g = gs.find(x => x.key === group);
+  const all = document.getElementById('showChecked').checked;
+  shown = g.rows.filter(r => all || !r.checked);
+  const main = document.getElementById('main');
+  main.innerHTML = shown.length ? shown.map((r, i) => rowHtml(r, g, i)).join('')
+    : '<p class="empty">Nothing unchecked here.</p>';
+  cur = Math.max(0, Math.min(cur, shown.length - 1));
+  mark(false);
+}
+
+function mark(scroll = true) {
+  document.querySelectorAll('.row').forEach((a, i) => a.classList.toggle('cur', i === cur));
+  const a = document.querySelectorAll('.row')[cur];
+  if (scroll && a) a.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function play(i) {
+  const r = shown[i];
+  if (!r || !r.audio) return;
+  player.src = r.audio;
+  player.play().catch(() => {});
+}
+
+async function save(i, patch) {
+  const r = shown[i];
+  const art = document.querySelectorAll('.row')[i];
+  const p = { mark: '', note: '', ...(r.check && r.check.text === r.text ? r.check : {}), ...patch };
+  const res = await fetch('/review/sentences/check', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ id: r.id, mark: p.mark, note: p.note, text: r.text }) });
+  const out = art.querySelector('.saved');
+  if (!res.ok) { out.textContent = 'not saved: ' + res.status; return; }
+  r.check = p.mark || p.note ? { mark: p.mark, note: p.note, text: r.text, at: new Date().toISOString() } : null;
+  art.className = art.className.replace(/ m-\w+/g, '') + (p.mark ? ' m-' + p.mark : '');
+  art.querySelectorAll('[data-mark]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mark === p.mark)));
+  const st = art.querySelector('.stale'); if (st) st.remove();
+  out.textContent = 'saved ' + new Date().toTimeString().slice(0, 5);
+  const tab = document.querySelector(`.tab[data-g="${CSS.escape(group)}"] .n`);
+  const g = groups().find(x => x.key === group);
+  if (tab) tab.textContent = open(g.rows) || '✓';
+}
+
+function go(d) { cur = Math.max(0, Math.min(shown.length - 1, cur + d)); mark(); play(cur); }
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('.tab');
+  if (t) { group = t.dataset.g; cur = 0; render(); window.scrollTo(0, 0); return; }
+  const art = e.target.closest('.row');
+  if (!art) return;
+  const i = +art.dataset.i;
+  if (i !== cur) { cur = i; mark(false); }
+  if (e.target.closest('.play')) return play(i);
+  const b = e.target.closest('[data-mark]');
+  if (b) {
+    const m = b.dataset.mark;
+    const now = shown[i].check && shown[i].check.mark;
+    save(i, { mark: now === m ? '' : m });
+    if (m === 'fix' && now !== m) art.querySelector('.note').focus();
+  }
+});
+document.addEventListener('change', e => {
+  if (e.target.id === 'showChecked') return render();
+  if (e.target.classList.contains('note')) {
+    const i = +e.target.closest('.row').dataset.i;
+    const r = shown[i];
+    const m = r.check && r.check.text === r.text ? r.check.mark : '';
+    save(i, { note: e.target.value.trim(), mark: m || (e.target.value.trim() ? 'fix' : '') });
+  }
+});
+document.addEventListener('keydown', e => {
+  if (e.target.classList && e.target.classList.contains('note')) {
+    if (e.key === 'Enter' || e.key === 'Escape') { e.target.blur(); if (e.key === 'Enter') go(1); }
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const art = document.querySelectorAll('.row')[cur];
+  const marks = { o: 'ok', f: 'fix', d: 'drop' };
+  if (e.key === 'j') go(1);
+  else if (e.key === 'k') go(-1);
+  else if (e.key === ' ') { e.preventDefault(); play(cur); }
+  else if (e.key === 'n' && art) { e.preventDefault(); art.querySelector('.note').focus(); }
+  else if (e.key === 'u' && art) { art.querySelector('.note').value = ''; save(cur, { mark: '', note: '' }); }
+  else if (marks[e.key] && art) {
+    save(cur, { mark: marks[e.key] });
+    if (e.key === 'f') { e.preventDefault(); art.querySelector('.note').focus(); }
+    else go(1);
+  }
+});
+
+(async () => {
+  const r = await fetch('/review/sentences/api', { cache: 'no-store' });
+  data = await r.json();
+  data.graph.forEach(w => graph.add(w));
+  const q = new URLSearchParams(location.search).get('g');
+  if (q) group = q.includes(':') ? q : 'deck:' + q;
+  render();
+})();
+</script>
+</body>
+</html>
