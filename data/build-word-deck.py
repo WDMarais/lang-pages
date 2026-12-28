@@ -8,7 +8,7 @@ A deck source lists items in teaching order: {"w": surface} for a words.json wor
 "ref": slug to show that referent's photos instead of the word's own, when it has none;
 "icon": an IconPark name, for a screen word, shown before any photos), or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
-photos (no `ref`: no photo). Each item gets its faces (one clear question each; board:
+photos (no `ref`: no photo; "photo": one of them by file name, to show only that one). Each item gets its faces (one clear question each; board:
 split-card-faces):
 
   word      #read   the word → say it (back: sound, pinyin, a photo, its context sentences)
@@ -181,6 +181,10 @@ def build(name, nodes, words, refs, sents):
                 "audio": f"sent/{sentence_key(rec['lang'], rec['text'])}",
                 "photos": photos(refs, it.get("ref", "")),
             }
+            if "photo" in it:
+                item["photos"] = [p for p in item["photos"] if p["file"] == it["photo"]]
+                if not item["photos"]:
+                    errors.append(f"sentence {it['s']}: photo {it['photo']} not among {it.get('ref')}'s")
             if "names" in it:
                 if not any(i.get("text") == it["names"] and i["kind"] == "word" for i in items):
                     errors.append(f"sentence {it['s']}: names {it['names']}, not a deck word before it")
