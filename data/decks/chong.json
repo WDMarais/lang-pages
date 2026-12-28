@@ -9,6 +9,7 @@
     {"zh": "猜猜我是谁", "href": "/chong/#s-riddles", "from": "chong/sections.json", "section": "riddles"}
   ],
   "items": [
+    {"g": "必"},
     {"w": "蜜蜂"},
     {"s": "chong-bee-flower-cn", "ref": "ctx-bee-flower"},
     {"w": "花蜜"}, {"w": "蜂蜜"},
@@ -29,6 +30,7 @@
     {"w": "蚊子"},
     {"s": "chong-biters-cn", "ref": "mosquito"},
     {"w": "跳蚤"}, {"w": "虱子"}, {"w": "臭虫"}, {"w": "螨"}, {"w": "蚋"}, {"w": "虻"}, {"w": "水蛭"}, {"w": "蚜虫"},
+    {"s": "chong-aphid-honeydew-cn", "ref": "ctx-ants-aphids"},
     {"w": "萤火虫"},
     {"s": "chong-flying-cn", "ref": "firefly"},
     {"s": "chong-cricket-cn", "ref": "ctx-cricket"},

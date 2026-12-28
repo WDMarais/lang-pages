@@ -6,7 +6,10 @@
 
 A deck source lists items in teaching order: {"w": surface} for a words.json word (with
 "ref": slug to show that referent's photos instead of the word's own, when it has none;
-"icon": an IconPark name, for a screen word, shown before any photos), or
+"icon": an IconPark name, for a screen word, shown before any photos; "photo": one of
+its photos by file name, to show only that one), {"g": glyph} for a glyph item where the
+deck words don't bring it in (必 before 蜜: 蜜's part 宓 has no symbol, and 必's stroke
+order needs its own practice first), or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
 photos (no `ref`: no photo; "photo": one of them by file name, to show only that one). Each item gets its faces (one clear question each; board:
 split-card-faces):
@@ -136,9 +139,15 @@ def build(name, nodes, words, refs, sents):
                    for d in [read_json(p)] if d["lang"] == lang for it in d["items"] if "w" in it}
     items, errors = [], []
     deck_glyphs = {g for it in src["items"] if "w" in it for g in it["w"]} if src.get("glyphs") else set()
+    deck_glyphs |= {it["g"] for it in src["items"] if "g" in it}
     done, skipped = set(), set()
     for it in src["items"]:
-        if "w" in it:
+        if "g" in it:
+            got = glyph_items(it["g"], deck_glyphs, done, nodes, lang, skipped)
+            if not any(i["id"] == f"g:{it['g']}" for i in got):
+                errors.append(f"glyph {it['g']}: no card (no symbol or stroke data, or already in the deck)")
+            items += got
+        elif "w" in it:
             node = nodes.get(f"w:{it['w']}@{lang}")
             word = words.get((it["w"], lang))
             if not node or not word:
@@ -156,6 +165,14 @@ def build(name, nodes, words, refs, sents):
                     errors.append(f"word {it['w']}: icon {it['icon']} not rendered (node scripts/icon-park.mjs)")
                 pics = [icon(it["icon"])] + pics
                 asks = True
+            if "photo" in it:
+                pics = [p for p in pics if p["file"] == it["photo"]]
+                if not pics:
+                    errors.append(f"word {it['w']}: photo {it['photo']} not among {slug}'s")
+                # borrowed and pinned (点 → a waiter taking an order): the photo pictures
+                # that other thing as much as this word, so it shows on the back only
+                if "ref" in it:
+                    asks = False
             items.append({
                 "id": f"w:{it['w']}", "kind": "word",
                 "faces": [f"w:{it['w']}#read"] + ([f"w:{it['w']}#sense", f"w:{it['w']}#see"] if asks else []),

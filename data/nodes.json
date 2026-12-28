@@ -48650,46 +48650,10 @@
           "source": "https://commons.wikimedia.org/wiki/File:Ant_Receives_Honeydew_from_Aphid.jpg"
         },
         {
-          "file": "honeydew-02.webp",
-          "credit": "Judy Gallagher",
-          "license": "CC BY 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Ants_tending_aphids,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg"
-        },
-        {
-          "file": "honeydew-03.webp",
-          "credit": "Jim Morefield from Nevada, USA",
-          "license": "CC BY-SA 2.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Woolly_groundsel,_Packera_cana,_with_ants_tending_aphids_(24856850946).jpg"
-        },
-        {
-          "file": "honeydew-04.webp",
-          "credit": "ImagePerson",
-          "license": "CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Black_garden_ants_Lasius_niger_tending_prob_Aphis_neilliae.jpg"
-        },
-        {
-          "file": "honeydew-05.webp",
-          "credit": "Don Horne",
-          "license": "CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Ants_milking_aphids_(Honeydew)_(NZAC06003282).jpg"
-        },
-        {
           "file": "honeydew-06.webp",
           "credit": "Hexafluoride",
           "license": "CC BY-SA 4.0",
           "source": "https://commons.wikimedia.org/wiki/File:Ants_collecting_honeydew_drops_01.jpg"
-        },
-        {
-          "file": "honeydew-07.webp",
-          "credit": "ImagePerson",
-          "license": "CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Black_garden_ants_Lasius_niger_tending_prob_Aphis_neilliae_3579.jpg"
-        },
-        {
-          "file": "honeydew-08.webp",
-          "credit": "Don Horne",
-          "license": "CC BY 4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Ants_milking_aphids_(Honeydew)_(NZAC06003293).jpg"
         }
       ]
     },
@@ -70529,6 +70493,43 @@
         {
           "t": "里",
           "id": "g:里"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:chong-aphid-honeydew-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "蚜虫给蚂蚁甜甜的蜜露。",
+      "en": "Aphids give ants sweet honeydew.",
+      "src": "deck:chong",
+      "audioKey": "cn-0985f4b9cd",
+      "seg": [
+        {
+          "t": "蚜虫",
+          "id": "w:蚜虫@cn"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "蚂蚁",
+          "id": "w:蚂蚁@cn"
+        },
+        {
+          "t": "甜甜的",
+          "cards": [
+            "g:甜",
+            "g:甜",
+            "g:的"
+          ]
+        },
+        {
+          "t": "蜜露",
+          "id": "w:蜜露@cn"
         },
         {
           "t": "。"
