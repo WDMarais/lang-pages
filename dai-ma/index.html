@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>代码 · Developer Words</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="/shared/base.css">
+<link rel="stylesheet" href="/jie-mian/jie-mian.css">
+</head>
+<body class="hide-en">
+
+<div id="controls">
+  <button class="btn-ctrl" id="pyBtn" onclick="togglePy()">显示拼音</button>
+  <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
+</div>
+
+<header class="cover cover-slim">
+  <div class="cover-title">代码</div>
+  <div class="cover-py">dàimǎ</div>
+  <div class="cover-sub">生活里的词，工作上也用：工人和工程师，很软和软件，轮子和轮换。
+    <span class="en">Everyday words, reused at work: worker and engineer, soft and software, wheel and rotate.</span></div>
+  <div class="cover-meta"><a href="/graph/sentences/#deck:dai-ma">句图 · sentence graph</a>
+    · <a href="/jie-mian/">界面 · the user's side of the screen</a></div>
+</header>
+
+<section class="bg-white">
+  <div class="wrap jm-wide">
+    <div class="sec-label">生活里 → 工作上 <span class="en">· everyday first, then at work</span></div>
+    <h2>工作和角色</h2>
+    <div class="sec-rule"></div>
+    <div id="pairs" class="jm-pairs"></div>
+    <div id="solo" class="jm-solo"></div>
+  </div>
+</section>
+
+<div id="tip" class="jm-tip" hidden></div>
+
+<footer>
+  <div>代码 · 2026</div>
+</footer>
+
+<script src="/shared/base.js"></script>
+<script src="/shared/graphdata.js"></script>
+<script>
+// The 代码 deck on the 界面 page script (jie-mian.js reads this): batch 1, work and roles.
+window.PAIRS_PAGE = {
+  deck: 'deck:dai-ma',
+  prefix: 'dm',
+  pairs: [
+    ['engineer-01', 'engineer-02'], ['soft-01', 'soft-02'], ['end-01', 'end-02'],
+    ['order-01', 'order-02'], ['develop-01', 'develop-02'], ['exp-01', 'exp-02'],
+    ['duty-01', 'duty-02'], ['turn-02', 'turn-03'],
+  ],
+  art: [],
+  hand: ['🏠', '生活里'],
+  scr: ['💻', '工作上'],
+  solo: '还有 <span class="en">· more lines</span>',
+};
+</script>
+<script src="/jie-mian/jie-mian.js"></script>
+</body>
+</html>

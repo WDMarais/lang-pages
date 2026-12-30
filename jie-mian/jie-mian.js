@@ -9,32 +9,39 @@
 //             mode (hear a word, tap the control it names)
 
 (() => {
-const DECK = 'deck:jie-mian';
+// Another deck page can reuse this script: set window.PAIRS_PAGE before loading it
+// ({deck, prefix, pairs, art, hand: [icon, title], scr: [icon, title], solo: heading html}).
+// Sections whose element the page lacks (#cx, #screen) are skipped.
+const CFG = window.PAIRS_PAGE || {};
+const DECK = CFG.deck || 'deck:jie-mian';
+const PREFIX = CFG.prefix || 'jm';
 // hands sentence → screen sentence (ids without the s: / -cn ends)
-const PAIRS = [
+const PAIRS = CFG.pairs || [
   ['cut-01', 'cut-02'], ['paste-01', 'paste-02'], ['drag-01', 'drag-02'],
   ['unload-01', 'unload-02'], ['save-01', 'save-02'], ['open-01', 'open-02'],
   ['press-01', 'click-01'], ['rest-01', 'pause-01'], ['bright-01', 'bright-02'],
 ];
-const sid = k => `s:jm-${k}-cn`;
+const sid = k => `s:${PREFIX}-${k}-cn`;
 const wid = w => `w:${w}@cn`;
 // screen sentences with a drawn picture (jie-mian/art/<key>.svg, scripts/jie-mian-art.py)
-const ART = new Set(['cut-02', 'paste-02', 'drag-02', 'unload-02', 'save-02', 'open-02', 'click-01',
+const ART = new Set(CFG.art || ['cut-02', 'paste-02', 'drag-02', 'unload-02', 'save-02', 'open-02', 'click-01',
   'pause-01', 'bright-02', 'copy-01', 'delete-01', 'quit-01', 'shut-01', 'load-01', 'download-01',
   'update-01', 'mute-01', 'password-01', 'back-01']);
-const artKey = s => s.id.replace(/^s:jm-/, '').replace(/-cn$/, '');
+const [HAND_ICO, HAND_T] = CFG.hand || ['✋', '手上'];
+const [SCR_ICO, SCR_T] = CFG.scr || ['🖥', '屏幕上'];
+const artKey = s => s.id.replace(new RegExp(`^s:${PREFIX}-`), '').replace(/-cn$/, '');
 // the picture for a screen sentence (tap = play the sentence), else the plain 🖥 mark
 const scrMark = s => (ART.has(artKey(s))
   ? html`<button class="jm-art" aria-label="play"><img src="art/${artKey(s)}.svg" alt=""></button>`
-  : html`<span class="jm-ico" title="屏幕上">🖥</span>`);
+  : html`<span class="jm-ico" title="${SCR_T}">${SCR_ICO}</span>`);
 
 let G = null;
 
 loadGraph('').then(g => {
   G = g;
   pairs();
-  patterns();
-  screen();
+  if (document.getElementById('cx')) { patterns(); }
+  if (document.getElementById('screen')) { screen(); }
 }).catch(() => { document.getElementById('pairs').textContent = 'graph unavailable'; });
 
 // ── a node's facts: what the tip and the ruby show ──
@@ -81,13 +88,14 @@ function pairs() {
     if (!A || !B) { return ''; }
     used.add(A.id); used.add(B.id);
     return html`<div class="jm-pair">
-      <div class="jm-side jm-hand"><span class="jm-ico" title="手上">✋</span>${sentBlock(A)}</div>
+      <div class="jm-side jm-hand"><span class="jm-ico" title="${HAND_T}">${HAND_ICO}</span>${sentBlock(A)}</div>
       <div class="jm-arrow" aria-hidden="true">→</div>
       <div class="jm-side jm-scr">${scrMark(B)}${sentBlock(B)}</div>
     </div>`;
   })}`;
   const rest = G.nodes.filter(n => n.kind === 'sentence' && n.src === DECK && !used.has(n.id));
-  document.getElementById('solo').innerHTML = html`<h3 class="jm-h3">屏幕上还有 <span class="en">· more screen lines</span></h3>
+  const solo = CFG.solo || '屏幕上还有 <span class="en">· more screen lines</span>';
+  document.getElementById('solo').innerHTML = html`<h3 class="jm-h3">${raw(solo)}</h3>
     <div class="jm-solo-grid">${rest.map(s => html`<div class="jm-side jm-scr">${scrMark(s)}${sentBlock(s)}</div>`)}</div>`;
 }
 

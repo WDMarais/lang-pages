@@ -1092,6 +1092,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:值",
+      "to": "r:value",
+      "kind": "denotes"
+    },
+    {
       "from": "g:做",
       "to": "r:do",
       "kind": "denotes"
@@ -1788,6 +1793,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:团",
+      "to": "r:group",
+      "kind": "denotes"
+    },
+    {
       "from": "g:园",
       "to": "r:garden",
       "kind": "denotes"
@@ -2315,6 +2325,11 @@
     {
       "from": "g:広",
       "to": "r:wide",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:序",
+      "to": "r:order",
       "kind": "denotes"
     },
     {
@@ -3337,6 +3352,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:流",
+      "to": "r:flow",
+      "kind": "denotes"
+    },
+    {
       "from": "g:海",
       "to": "r:sea",
       "kind": "denotes"
@@ -3540,6 +3560,11 @@
     {
       "from": "g:现",
       "to": "r:appear",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:班",
+      "to": "r:shift",
       "kind": "denotes"
     },
     {
@@ -3939,6 +3964,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:程",
+      "to": "r:rule",
+      "kind": "denotes"
+    },
+    {
       "from": "g:穴",
       "to": "r:cave",
       "kind": "denotes"
@@ -3971,6 +4001,11 @@
     {
       "from": "g:站",
       "to": "r:stand",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:端",
+      "to": "r:end",
       "kind": "denotes"
     },
     {
@@ -5224,6 +5259,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:轮",
+      "to": "r:wheel",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:软",
+      "to": "r:soft",
+      "kind": "denotes"
+    },
+    {
       "from": "g:载",
       "to": "r:carry-a-load",
       "kind": "denotes"
@@ -5574,6 +5619,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:队",
+      "to": "r:team",
+      "kind": "denotes"
+    },
+    {
       "from": "g:除",
       "to": "r:remove",
       "kind": "denotes"
@@ -5864,6 +5914,11 @@
       "from": "g:馬",
       "to": "g:験",
       "kind": "composes"
+    },
+    {
+      "from": "g:验",
+      "to": "r:test",
+      "kind": "denotes"
     },
     {
       "from": "g:骨",
@@ -7594,6 +7649,16 @@
     },
     {
       "from": "g:亻",
+      "to": "g:值",
+      "kind": "composes"
+    },
+    {
+      "from": "g:直",
+      "to": "g:值",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亻",
       "to": "g:做",
       "kind": "composes"
     },
@@ -8675,6 +8740,16 @@
     },
     {
       "from": "g:囗",
+      "to": "g:团",
+      "kind": "composes"
+    },
+    {
+      "from": "g:才",
+      "to": "g:团",
+      "kind": "composes"
+    },
+    {
+      "from": "g:囗",
       "to": "g:园",
       "kind": "composes"
     },
@@ -9455,6 +9530,16 @@
     {
       "from": "g:厶",
       "to": "g:広",
+      "kind": "composes"
+    },
+    {
+      "from": "g:广",
+      "to": "g:序",
+      "kind": "composes"
+    },
+    {
+      "from": "g:予",
+      "to": "g:序",
       "kind": "composes"
     },
     {
@@ -10850,6 +10935,17 @@
     },
     {
       "from": "g:水",
+      "to": "g:流",
+      "kind": "composes",
+      "as": "氵"
+    },
+    {
+      "from": "g:㐬",
+      "to": "g:流",
+      "kind": "composes"
+    },
+    {
+      "from": "g:水",
       "to": "g:海",
       "kind": "composes",
       "as": "氵"
@@ -11189,6 +11285,16 @@
     {
       "from": "g:见",
       "to": "g:现",
+      "kind": "composes"
+    },
+    {
+      "from": "g:王",
+      "to": "g:班",
+      "kind": "composes"
+    },
+    {
+      "from": "g:刂",
+      "to": "g:班",
       "kind": "composes"
     },
     {
@@ -11669,6 +11775,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:禾",
+      "to": "g:程",
+      "kind": "composes"
+    },
+    {
+      "from": "g:呈",
+      "to": "g:程",
+      "kind": "composes"
+    },
+    {
       "from": "g:宀",
       "to": "g:穴",
       "kind": "composes"
@@ -11716,6 +11832,16 @@
     {
       "from": "g:占",
       "to": "g:站",
+      "kind": "composes"
+    },
+    {
+      "from": "g:立",
+      "to": "g:端",
+      "kind": "composes"
+    },
+    {
+      "from": "g:耑",
+      "to": "g:端",
       "kind": "composes"
     },
     {
@@ -13457,6 +13583,28 @@
       "kind": "composes"
     },
     {
+      "from": "g:車",
+      "to": "g:轮",
+      "kind": "composes",
+      "as": "车"
+    },
+    {
+      "from": "g:仑",
+      "to": "g:轮",
+      "kind": "composes"
+    },
+    {
+      "from": "g:車",
+      "to": "g:软",
+      "kind": "composes",
+      "as": "车"
+    },
+    {
+      "from": "g:欠",
+      "to": "g:软",
+      "kind": "composes"
+    },
+    {
       "from": "g:十",
       "to": "g:载",
       "kind": "composes"
@@ -13962,6 +14110,16 @@
     },
     {
       "from": "g:阝",
+      "to": "g:队",
+      "kind": "composes"
+    },
+    {
+      "from": "g:人",
+      "to": "g:队",
+      "kind": "composes"
+    },
+    {
+      "from": "g:阝",
       "to": "g:除",
       "kind": "composes",
       "role": "semantic:orig"
@@ -14347,6 +14505,17 @@
     {
       "from": "g:灬",
       "to": "g:馬",
+      "kind": "composes"
+    },
+    {
+      "from": "g:馬",
+      "to": "g:验",
+      "kind": "composes",
+      "as": "马"
+    },
+    {
+      "from": "g:佥",
+      "to": "g:验",
       "kind": "composes"
     },
     {
@@ -29542,6 +29711,226 @@
       "kind": "denotes"
     },
     {
+      "from": "g:工",
+      "to": "w:工程师@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:程",
+      "to": "w:工程师@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:师",
+      "to": "w:工程师@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:工程师@cn",
+      "to": "r:engineer",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:软",
+      "to": "w:软件@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:件",
+      "to": "w:软件@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:软件@cn",
+      "to": "r:software",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:前",
+      "to": "w:前端@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:端",
+      "to": "w:前端@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:前端@cn",
+      "to": "r:front-end",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:后",
+      "to": "w:后端@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:端",
+      "to": "w:后端@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:后端@cn",
+      "to": "r:back-end",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:程",
+      "to": "w:程序@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:序",
+      "to": "w:程序@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:程序@cn",
+      "to": "r:program",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:程",
+      "to": "w:程序员@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:序",
+      "to": "w:程序员@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:员",
+      "to": "w:程序员@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:程序员@cn",
+      "to": "r:programmer",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:开",
+      "to": "w:开发@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:发",
+      "to": "w:开发@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:开发@cn",
+      "to": "r:develop",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:经",
+      "to": "w:经验@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:验",
+      "to": "w:经验@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:经验@cn",
+      "to": "r:experience",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:值",
+      "to": "w:值班@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:班",
+      "to": "w:值班@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:值班@cn",
+      "to": "r:on-duty",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:轮",
+      "to": "w:轮子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:轮子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:轮子@cn",
+      "to": "r:wheel",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:轮",
+      "to": "w:轮流@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:流",
+      "to": "w:轮流@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:轮流@cn",
+      "to": "r:take-turns",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:轮",
+      "to": "w:轮换@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:换",
+      "to": "w:轮换@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:轮换@cn",
+      "to": "r:rotate",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:团",
+      "to": "w:团队@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:队",
+      "to": "w:团队@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:团队@cn",
+      "to": "r:team",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:同",
+      "to": "w:同事@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:事",
+      "to": "w:同事@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:同事@cn",
+      "to": "r:colleague",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -35537,6 +35926,11 @@
     },
     {
       "from": "s:river-01-cn",
+      "to": "g:流",
+      "kind": "uses"
+    },
+    {
+      "from": "s:river-01-cn",
       "to": "g:过",
       "kind": "uses"
     },
@@ -35553,6 +35947,11 @@
     {
       "from": "s:river-01-jp",
       "to": "g:山",
+      "kind": "uses"
+    },
+    {
+      "from": "s:river-01-jp",
+      "to": "g:流",
       "kind": "uses"
     },
     {
@@ -35631,6 +36030,11 @@
       "kind": "uses"
     },
     {
+      "from": "s:tree-01-cn",
+      "to": "g:轮",
+      "kind": "uses"
+    },
+    {
       "from": "s:tree-01-jp",
       "to": "w:冬@jp",
       "kind": "uses"
@@ -35658,6 +36062,11 @@
     {
       "from": "s:tree-01-jp",
       "to": "g:年",
+      "kind": "uses"
+    },
+    {
+      "from": "s:tree-01-jp",
+      "to": "g:轮",
       "kind": "uses"
     },
     {
@@ -36048,6 +36457,11 @@
     {
       "from": "s:stone-01-jp",
       "to": "w:水@jp",
+      "kind": "uses"
+    },
+    {
+      "from": "s:stone-01-jp",
+      "to": "g:流",
       "kind": "uses"
     },
     {
@@ -38237,12 +38651,7 @@
     },
     {
       "from": "s:lx-d3-05-cn",
-      "to": "g:同",
-      "kind": "uses"
-    },
-    {
-      "from": "s:lx-d3-05-cn",
-      "to": "g:事",
+      "to": "w:同事@cn",
       "kind": "uses"
     },
     {
@@ -38727,6 +39136,11 @@
     },
     {
       "from": "s:lx-zuoyou-03-cn",
+      "to": "g:班",
+      "kind": "uses"
+    },
+    {
+      "from": "s:lx-zuoyou-03-cn",
       "to": "w:差不多@cn",
       "kind": "uses"
     },
@@ -38968,6 +39382,11 @@
     {
       "from": "s:lx-gang-02-cn",
       "to": "g:下",
+      "kind": "uses"
+    },
+    {
+      "from": "s:lx-gang-02-cn",
+      "to": "g:班",
       "kind": "uses"
     },
     {
@@ -41078,6 +41497,11 @@
     {
       "from": "s:honey-02-cn",
       "to": "g:里",
+      "kind": "uses"
+    },
+    {
+      "from": "s:honey-02-cn",
+      "to": "g:流",
       "kind": "uses"
     },
     {
@@ -46088,6 +46512,656 @@
     {
       "from": "s:ke-butterfly-mask-cn",
       "to": "g:跳",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-01-cn",
+      "to": "w:工人@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-01-cn",
+      "to": "g:手",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-01-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-01-cn",
+      "to": "g:东",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-01-cn",
+      "to": "g:西",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-02-cn",
+      "to": "w:工程师@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-02-cn",
+      "to": "w:电脑@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-02-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-02-cn",
+      "to": "g:东",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-engineer-02-cn",
+      "to": "g:西",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-01-cn",
+      "to": "w:这个@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-01-cn",
+      "to": "g:面",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-01-cn",
+      "to": "g:包",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-01-cn",
+      "to": "g:很",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-01-cn",
+      "to": "g:软",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "w:软件@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "g:不",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "g:是",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "g:用",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "g:手",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-soft-02-cn",
+      "to": "g:的",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-01-cn",
+      "to": "g:桌",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-01-cn",
+      "to": "g:子",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-01-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-01-cn",
+      "to": "g:两",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-01-cn",
+      "to": "g:端",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "g:你",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "w:手机@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "g:上",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "g:看",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "g:到",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "g:是",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-02-cn",
+      "to": "w:前端@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "w:后端@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:别",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:的",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "w:电脑@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:上",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:你",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:看",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:不",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-end-03-cn",
+      "to": "g:到",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "g:菜",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "w:程序@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "g:先",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "g:切",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-01-cn",
+      "to": "g:再",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-02-cn",
+      "to": "w:程序员@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-02-cn",
+      "to": "w:电脑@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-02-cn",
+      "to": "g:上",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-02-cn",
+      "to": "g:写",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-order-02-cn",
+      "to": "w:程序@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:这",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:里",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:以",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:前",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "w:什么@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:都",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:没",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "w:现在@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "w:开发@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-01-cn",
+      "to": "g:了",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-02-cn",
+      "to": "w:他们@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-02-cn",
+      "to": "w:开发@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-02-cn",
+      "to": "g:新",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-develop-02-cn",
+      "to": "w:游戏@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-01-cn",
+      "to": "g:她",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-01-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-01-cn",
+      "to": "g:饭",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-01-cn",
+      "to": "g:很",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-01-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-01-cn",
+      "to": "w:经验@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-02-cn",
+      "to": "g:他",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-02-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-02-cn",
+      "to": "g:五",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-02-cn",
+      "to": "g:年",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-02-cn",
+      "to": "w:开发@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-exp-02-cn",
+      "to": "w:经验@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-01-cn",
+      "to": "g:今",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-01-cn",
+      "to": "g:天",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-01-cn",
+      "to": "g:晚",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-01-cn",
+      "to": "g:上",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-01-cn",
+      "to": "g:谁",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-01-cn",
+      "to": "w:值班@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "w:这个@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:星",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:期",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:我",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "w:值班@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:网",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:站",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:出",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:问",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:题",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-duty-02-cn",
+      "to": "g:就",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-01-cn",
+      "to": "g:車",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-01-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-01-cn",
+      "to": "w:轮子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-02-cn",
+      "to": "w:我们@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-02-cn",
+      "to": "w:轮流@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-02-cn",
+      "to": "g:做",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-02-cn",
+      "to": "g:饭",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "w:值班@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "g:人",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "g:星",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "g:期",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "w:轮换@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "g:一",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-turn-03-cn",
+      "to": "g:次",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-01-cn",
+      "to": "w:我们@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-01-cn",
+      "to": "g:是",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-01-cn",
+      "to": "w:团队@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-02-cn",
+      "to": "w:我们@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-02-cn",
+      "to": "w:团队@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-02-cn",
+      "to": "g:有",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-team-02-cn",
+      "to": "w:工程师@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-01-cn",
+      "to": "g:我",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-01-cn",
+      "to": "w:同事@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-01-cn",
+      "to": "g:都",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-01-cn",
+      "to": "g:很",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-01-cn",
+      "to": "g:好",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-02-cn",
+      "to": "g:我",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-02-cn",
+      "to": "w:同事@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-02-cn",
+      "to": "w:开发@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-02-cn",
+      "to": "w:这个@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:dm-colleague-02-cn",
+      "to": "w:软件@cn",
       "kind": "uses"
     }
   ],
