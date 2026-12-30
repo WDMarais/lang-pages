@@ -1,5 +1,5 @@
 {
- "_doc": "The 代码 review deck: the words of a developer's working day, each met first in an everyday sentence (工人 -> 工程师, 很软 -> 软件, 桌子有两端 -> 前端/后端, 轮子 -> 轮流 -> 轮换). The maker's side of /jie-mian/ (the user's side of the screen). Batch 1: work and roles; later batches: code and review, AI, maths and data, study (board wdmarais.github.io/cv-chinese-and-visual step 4a). Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
+ "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in four scene dialogues (standup, code review, testing and deploying, talking about the job); the dialogue lines (dm-standup/cr/ship/job-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Later: AI, maths and data, study (board wdmarais.github.io/cv-chinese-and-visual step 4a). Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
  "set": "cn-dai-ma",
  "lang": "cn",
  "title": "代码",
@@ -116,6 +116,204 @@
   },
   {
    "s": "dm-colleague-02-cn"
+  },
+  {
+   "w": "号码"
+  },
+  {
+   "s": "dm-code-01-cn"
+  },
+  {
+   "w": "代码"
+  },
+  {
+   "s": "dm-code-02-cn"
+  },
+  {
+   "w": "检查"
+  },
+  {
+   "s": "dm-check-01-cn"
+  },
+  {
+   "s": "dm-check-02-cn"
+  },
+  {
+   "w": "审查"
+  },
+  {
+   "s": "dm-review-01-cn"
+  },
+  {
+   "w": "复审"
+  },
+  {
+   "s": "dm-review-02-cn"
+  },
+  {
+   "w": "意见"
+  },
+  {
+   "s": "dm-opinion-01-cn"
+  },
+  {
+   "s": "dm-opinion-02-cn"
+  },
+  {
+   "w": "评论"
+  },
+  {
+   "s": "dm-comment-01-cn"
+  },
+  {
+   "s": "dm-comment-02-cn"
+  },
+  {
+   "w": "回应"
+  },
+  {
+   "s": "dm-respond-01-cn"
+  },
+  {
+   "s": "dm-respond-02-cn"
+  },
+  {
+   "w": "核实"
+  },
+  {
+   "s": "dm-verify-01-cn"
+  },
+  {
+   "s": "dm-verify-02-cn"
+  },
+  {
+   "w": "确认"
+  },
+  {
+   "s": "dm-confirm-01-cn"
+  },
+  {
+   "w": "测试"
+  },
+  {
+   "s": "dm-test-01-cn"
+  },
+  {
+   "s": "dm-test-02-cn"
+  },
+  {
+   "w": "单元测试"
+  },
+  {
+   "s": "dm-unit-01-cn"
+  },
+  {
+   "w": "回归测试"
+  },
+  {
+   "s": "dm-regress-01-cn"
+  },
+  {
+   "w": "用例"
+  },
+  {
+   "s": "dm-case-01-cn"
+  },
+  {
+   "w": "规格"
+  },
+  {
+   "s": "dm-spec-01-cn"
+  },
+  {
+   "s": "dm-spec-02-cn"
+  },
+  {
+   "w": "架子"
+  },
+  {
+   "s": "dm-arch-01-cn"
+  },
+  {
+   "w": "架构"
+  },
+  {
+   "s": "dm-arch-02-cn"
+  },
+  {
+   "w": "实现"
+  },
+  {
+   "s": "dm-impl-01-cn"
+  },
+  {
+   "s": "dm-impl-02-cn"
+  },
+  {
+   "s": "dm-plugin-01-cn"
+  },
+  {
+   "w": "插件"
+  },
+  {
+   "s": "dm-plugin-02-cn"
+  },
+  {
+   "w": "工具"
+  },
+  {
+   "s": "dm-tool-01-cn"
+  },
+  {
+   "s": "dm-tool-02-cn"
+  },
+  {
+   "w": "部署"
+  },
+  {
+   "s": "dm-deploy-01-cn"
+  },
+  {
+   "w": "脚本"
+  },
+  {
+   "s": "dm-script-02-cn"
+  },
+  {
+   "w": "配置"
+  },
+  {
+   "s": "dm-config-01-cn"
+  },
+  {
+   "w": "例子"
+  },
+  {
+   "s": "dm-example-01-cn"
+  },
+  {
+   "w": "实例"
+  },
+  {
+   "s": "dm-example-02-cn"
+  },
+  {
+   "w": "隔离"
+  },
+  {
+   "s": "dm-isolate-01-cn"
+  },
+  {
+   "s": "dm-isolate-02-cn"
+  },
+  {
+   "w": "并行"
+  },
+  {
+   "s": "dm-parallel-01-cn"
+  },
+  {
+   "s": "dm-parallel-02-cn"
   }
  ]
 }

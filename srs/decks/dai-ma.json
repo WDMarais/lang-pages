@@ -1229,6 +1229,2003 @@
         "w:同事"
       ],
       "others": []
+    },
+    {
+      "id": "w:号码",
+      "kind": "word",
+      "faces": [
+        "w:号码#read"
+      ],
+      "text": "号码",
+      "reading": "hàomǎ",
+      "gloss": "number (phone, room)",
+      "audio": "cn/hao4ma3",
+      "photos": []
+    },
+    {
+      "id": "g:号",
+      "kind": "glyph",
+      "faces": [
+        "g:号#parts",
+        "g:号#write"
+      ],
+      "text": "号",
+      "reading": "hào",
+      "gloss": "number; date (of the month); size",
+      "note": "号码、几号、大号 · 口 + 丂 · 繁体作號",
+      "parts": [
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        },
+        {
+          "g": "丂",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/hao4"
+    },
+    {
+      "id": "g:码",
+      "kind": "glyph",
+      "faces": [
+        "g:码#parts",
+        "g:码#write"
+      ],
+      "text": "码",
+      "reading": "mǎ",
+      "gloss": "code, number",
+      "note": "密码、号码、二维码 · 石 + 马 mǎ（马表声）· 繁体作碼",
+      "parts": [
+        {
+          "g": "石",
+          "reading": "shí",
+          "gloss": "stone"
+        },
+        {
+          "g": "马",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ma3"
+    },
+    {
+      "id": "s:dm-code-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-code-01-cn#hear"
+      ],
+      "text": "这是我的电话号码。",
+      "en": "This is my phone number.",
+      "audio": "sent/cn-d45c0ae2b2",
+      "photos": [],
+      "words": [],
+      "others": [
+        "w:电话号码"
+      ]
+    },
+    {
+      "id": "w:代码",
+      "kind": "word",
+      "faces": [
+        "w:代码#read"
+      ],
+      "text": "代码",
+      "reading": "dàimǎ",
+      "gloss": "code",
+      "audio": "cn/dai4ma3",
+      "photos": []
+    },
+    {
+      "id": "g:代",
+      "kind": "glyph",
+      "faces": [
+        "g:代#parts",
+        "g:代#write"
+      ],
+      "text": "代",
+      "reading": "dài",
+      "gloss": "to substitute; generation; era",
+      "note": "代替、时代、代表、一代人",
+      "parts": [
+        {
+          "g": "亻",
+          "reading": "",
+          "gloss": "person (side radical)"
+        },
+        {
+          "g": "弋",
+          "reading": "yì",
+          "gloss": "shoot"
+        }
+      ],
+      "audio": "cn/dai4"
+    },
+    {
+      "id": "s:dm-code-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-code-02-cn#hear"
+      ],
+      "text": "这是我写的代码。",
+      "en": "This is the code I wrote.",
+      "audio": "sent/cn-1a44644661",
+      "photos": [],
+      "words": [
+        "w:代码"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:检查",
+      "kind": "word",
+      "faces": [
+        "w:检查#read"
+      ],
+      "text": "检查",
+      "reading": "jiǎnchá",
+      "gloss": "to check; to inspect",
+      "audio": "cn/jian3cha2",
+      "photos": []
+    },
+    {
+      "id": "g:检",
+      "kind": "glyph",
+      "faces": [
+        "g:检#parts",
+        "g:检#write"
+      ],
+      "text": "检",
+      "reading": "jiǎn",
+      "gloss": "to check; to inspect",
+      "note": "检查、检验 · 木 + 佥 · 繁体作檢",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "佥",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/jian3"
+    },
+    {
+      "id": "g:查",
+      "kind": "glyph",
+      "faces": [
+        "g:查#parts",
+        "g:查#write"
+      ],
+      "text": "查",
+      "reading": "chá",
+      "gloss": "to check; to look up",
+      "note": "检查、审查、查字典 · 木 + 旦",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "旦",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/cha2"
+    },
+    {
+      "id": "s:dm-check-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-check-01-cn#hear"
+      ],
+      "text": "出去以前，检查一下手机。",
+      "en": "Before going out, check your phone.",
+      "audio": "sent/cn-203c360210",
+      "photos": [],
+      "words": [
+        "w:检查"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-check-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-check-02-cn#hear"
+      ],
+      "text": "同事在检查我的代码。",
+      "en": "A colleague is checking my code.",
+      "audio": "sent/cn-727edc2fe1",
+      "photos": [],
+      "words": [
+        "w:同事",
+        "w:代码",
+        "w:检查"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:审查",
+      "kind": "word",
+      "faces": [
+        "w:审查#read"
+      ],
+      "text": "审查",
+      "reading": "shěnchá",
+      "gloss": "to review; to examine",
+      "audio": "cn/shen3cha2",
+      "photos": []
+    },
+    {
+      "id": "g:审",
+      "kind": "glyph",
+      "faces": [
+        "g:审#parts",
+        "g:审#write"
+      ],
+      "text": "审",
+      "reading": "shěn",
+      "gloss": "to examine; to review",
+      "note": "审查、复审、审核 · 宀 + 申 · 繁体作審",
+      "parts": [
+        {
+          "g": "宀",
+          "reading": "mián",
+          "gloss": "roof (radical)"
+        },
+        {
+          "g": "申",
+          "reading": "shēn",
+          "gloss": "state; declare; extend; 9th Earthly Branch"
+        }
+      ],
+      "audio": "cn/shen3"
+    },
+    {
+      "id": "s:dm-review-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-review-01-cn#hear"
+      ],
+      "text": "同事审查我的代码。",
+      "en": "A colleague reviews my code.",
+      "audio": "sent/cn-fa298f53f4",
+      "photos": [],
+      "words": [
+        "w:同事",
+        "w:代码",
+        "w:审查"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:复审",
+      "kind": "word",
+      "faces": [
+        "w:复审#read"
+      ],
+      "text": "复审",
+      "reading": "fùshěn",
+      "gloss": "to review again; re-review",
+      "audio": "cn/fu4shen3",
+      "photos": []
+    },
+    {
+      "id": "g:复",
+      "kind": "glyph",
+      "faces": [
+        "g:复#parts",
+        "g:复#write"
+      ],
+      "text": "复",
+      "reading": "fù",
+      "gloss": "double; again",
+      "note": "复制、复习、恢复 · 𠂉 + 日 + 夂 · 繁体作復、複（复制 = 複製）",
+      "parts": [
+        {
+          "g": "𠂉",
+          "reading": "",
+          "gloss": "pie-heng component"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "夂",
+          "reading": "zhǐ",
+          "gloss": "follow behind"
+        }
+      ],
+      "audio": "cn/fu4"
+    },
+    {
+      "id": "s:dm-review-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-review-02-cn#hear"
+      ],
+      "text": "我改了以后，他又复审了一次。",
+      "en": "After I fixed it, he reviewed it again.",
+      "audio": "sent/cn-dc737b402c",
+      "photos": [],
+      "words": [
+        "w:复审"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:意见",
+      "kind": "word",
+      "faces": [
+        "w:意见#read"
+      ],
+      "text": "意见",
+      "reading": "yìjiàn",
+      "gloss": "opinion; comment",
+      "audio": "cn/yi4jian4",
+      "photos": []
+    },
+    {
+      "id": "g:意",
+      "kind": "glyph",
+      "faces": [
+        "g:意#parts",
+        "g:意#write"
+      ],
+      "text": "意",
+      "reading": "yì",
+      "gloss": "meaning; idea; wish",
+      "note": "意思、意见、满意、注意 · 音 + 心：心里的声音",
+      "parts": [
+        {
+          "g": "音",
+          "reading": "yīn",
+          "gloss": "sound"
+        },
+        {
+          "g": "心",
+          "reading": "xīn",
+          "gloss": "heart; centre; mind, intention"
+        }
+      ],
+      "audio": "cn/yi4"
+    },
+    {
+      "id": "g:见",
+      "kind": "glyph",
+      "faces": [
+        "g:见#parts",
+        "g:见#write"
+      ],
+      "text": "见",
+      "reading": "jiàn",
+      "gloss": "to see; to meet",
+      "note": "看见、再见、意见 · 目 + 儿 的简化 · 繁体作見",
+      "parts": [
+        {
+          "g": "冂",
+          "reading": "jiōng",
+          "gloss": "down-box (enclosure radical)"
+        },
+        {
+          "g": "儿",
+          "reading": "ér",
+          "gloss": "legs (walking-person radical)"
+        }
+      ],
+      "audio": "cn/jian4"
+    },
+    {
+      "id": "s:dm-opinion-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-opinion-01-cn#hear"
+      ],
+      "text": "这件事你有什么意见？",
+      "en": "What's your opinion on this?",
+      "audio": "sent/cn-f8db76ccec",
+      "photos": [],
+      "words": [
+        "w:意见"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-opinion-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-opinion-02-cn#hear"
+      ],
+      "text": "他在代码上写了三条意见。",
+      "en": "He left three comments on the code.",
+      "audio": "sent/cn-782df91ef7",
+      "photos": [],
+      "words": [
+        "w:代码",
+        "w:意见"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:评论",
+      "kind": "word",
+      "faces": [
+        "w:评论#read"
+      ],
+      "text": "评论",
+      "reading": "pínglùn",
+      "gloss": "comment; review",
+      "audio": "cn/ping2lun4",
+      "photos": []
+    },
+    {
+      "id": "g:评",
+      "kind": "glyph",
+      "faces": [
+        "g:评#parts",
+        "g:评#write"
+      ],
+      "text": "评",
+      "reading": "píng",
+      "gloss": "to judge; to comment",
+      "note": "评论、评价 · 讠 + 平 · 繁体作評",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "平",
+          "reading": "píng",
+          "gloss": "flat"
+        }
+      ],
+      "audio": "cn/ping2"
+    },
+    {
+      "id": "g:论",
+      "kind": "glyph",
+      "faces": [
+        "g:论#parts",
+        "g:论#write"
+      ],
+      "text": "论",
+      "reading": "lùn",
+      "gloss": "discuss; theory; view, opinion",
+      "note": "讨论、理论、结论 · 无论、不论 · ⿰讠仑 · 繁体 論",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "仑",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/lun4"
+    },
+    {
+      "id": "s:dm-comment-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-comment-01-cn#hear"
+      ],
+      "text": "这家饭店的评论很好。",
+      "en": "This restaurant's reviews are good.",
+      "audio": "sent/cn-1695ec8de0",
+      "photos": [],
+      "words": [
+        "w:评论"
+      ],
+      "others": [
+        "w:饭店"
+      ]
+    },
+    {
+      "id": "s:dm-comment-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-comment-02-cn#hear"
+      ],
+      "text": "我的评论比别人多。",
+      "en": "I write more review comments than other people.",
+      "audio": "sent/cn-ed966e0b0f",
+      "photos": [],
+      "words": [
+        "w:评论"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:回应",
+      "kind": "word",
+      "faces": [
+        "w:回应#read"
+      ],
+      "text": "回应",
+      "reading": "huíyìng",
+      "gloss": "to respond",
+      "audio": "cn/hui2ying4",
+      "photos": []
+    },
+    {
+      "id": "g:回",
+      "kind": "glyph",
+      "faces": [
+        "g:回#parts",
+        "g:回#write"
+      ],
+      "text": "回",
+      "reading": "huí",
+      "gloss": "to return; time(s)",
+      "note": "囗 + 口 · 回来、回家、一回 · 象形（回旋）",
+      "parts": [
+        {
+          "g": "囗",
+          "reading": "wéi",
+          "gloss": "enclosure"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        }
+      ],
+      "audio": "cn/hui2"
+    },
+    {
+      "id": "g:应",
+      "kind": "glyph",
+      "faces": [
+        "g:应#parts",
+        "g:应#write"
+      ],
+      "text": "应",
+      "reading": "yīng",
+      "gloss": "should, ought to",
+      "note": "应该、答应 · 也读 yìng（回应、应用）· 繁体作應",
+      "parts": [
+        {
+          "g": "广",
+          "reading": "guǎng",
+          "gloss": "shelter"
+        },
+        {
+          "g": "⺍",
+          "reading": "",
+          "gloss": "three-dot top component (ツ-shaped)"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/ying1"
+    },
+    {
+      "id": "s:dm-respond-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-respond-01-cn#hear"
+      ],
+      "text": "我叫他，他没有回应。",
+      "en": "I called him, but he didn't respond.",
+      "audio": "sent/cn-7c13979a08",
+      "photos": [],
+      "words": [
+        "w:回应"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-respond-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-respond-02-cn#hear"
+      ],
+      "text": "他回应了我所有的意见。",
+      "en": "He responded to all my comments.",
+      "audio": "sent/cn-70c9d8cc02",
+      "photos": [],
+      "words": [
+        "w:意见",
+        "w:回应"
+      ],
+      "others": [
+        "w:所有"
+      ]
+    },
+    {
+      "id": "w:核实",
+      "kind": "word",
+      "faces": [
+        "w:核实#read"
+      ],
+      "text": "核实",
+      "reading": "héshí",
+      "gloss": "to verify",
+      "audio": "cn/he2shi2",
+      "photos": []
+    },
+    {
+      "id": "g:核",
+      "kind": "glyph",
+      "faces": [
+        "g:核#parts",
+        "g:核#write"
+      ],
+      "text": "核",
+      "reading": "hé",
+      "gloss": "core; pit (of a fruit); to check",
+      "note": "核实、核心、果核 · 木 + 亥",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "亥",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/he2"
+    },
+    {
+      "id": "g:实",
+      "kind": "glyph",
+      "faces": [
+        "g:实#parts",
+        "g:实#write"
+      ],
+      "text": "实",
+      "reading": "shí",
+      "gloss": "real; solid; true",
+      "note": "宀 + 头 · 实在、实际、老实、果实 · 繁体作實",
+      "parts": [
+        {
+          "g": "宀",
+          "reading": "mián",
+          "gloss": "roof (radical)"
+        },
+        {
+          "g": "头",
+          "reading": "tóu",
+          "gloss": "head"
+        }
+      ],
+      "audio": "cn/shi2"
+    },
+    {
+      "id": "s:dm-verify-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-verify-01-cn#hear"
+      ],
+      "text": "我打电话核实了一下。",
+      "en": "I phoned to verify it.",
+      "audio": "sent/cn-4502bc3559",
+      "photos": [],
+      "words": [
+        "w:核实"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-verify-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-verify-02-cn#hear"
+      ],
+      "text": "意见发出去以前，我都先核实。",
+      "en": "Before a comment goes out, I always verify it first.",
+      "audio": "sent/cn-c69d64fc97",
+      "photos": [],
+      "words": [
+        "w:意见",
+        "w:核实"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:确认",
+      "kind": "word",
+      "faces": [
+        "w:确认#read"
+      ],
+      "text": "确认",
+      "reading": "quèrèn",
+      "gloss": "to confirm",
+      "audio": "cn/que4ren4",
+      "photos": []
+    },
+    {
+      "id": "g:确",
+      "kind": "glyph",
+      "faces": [
+        "g:确#parts",
+        "g:确#write"
+      ],
+      "text": "确",
+      "reading": "què",
+      "gloss": "firm, certain",
+      "note": "确认、确定、正确 · 石（石头硬）+ 角 · 繁体作確",
+      "parts": [
+        {
+          "g": "石",
+          "reading": "shí",
+          "gloss": "stone"
+        },
+        {
+          "g": "角",
+          "reading": "jiǎo",
+          "gloss": "horn; angle"
+        }
+      ],
+      "audio": "cn/que4"
+    },
+    {
+      "id": "g:认",
+      "kind": "glyph",
+      "faces": [
+        "g:认#parts",
+        "g:认#write"
+      ],
+      "text": "认",
+      "reading": "rèn",
+      "gloss": "recognize; identify; admit",
+      "note": "认识、认为、承认 · ⿰讠人 · 繁体 認",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "人",
+          "reading": "rén",
+          "gloss": "person"
+        }
+      ],
+      "audio": "cn/ren4"
+    },
+    {
+      "id": "s:dm-confirm-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-confirm-01-cn#hear"
+      ],
+      "text": "请确认你的名字。",
+      "en": "Please confirm your name.",
+      "audio": "sent/cn-219af4b754",
+      "photos": [],
+      "words": [
+        "w:确认"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:测试",
+      "kind": "word",
+      "faces": [
+        "w:测试#read"
+      ],
+      "text": "测试",
+      "reading": "cèshì",
+      "gloss": "to test; test",
+      "audio": "cn/ce4shi4",
+      "photos": []
+    },
+    {
+      "id": "g:测",
+      "kind": "glyph",
+      "faces": [
+        "g:测#parts",
+        "g:测#write"
+      ],
+      "text": "测",
+      "reading": "cè",
+      "gloss": "to measure; to test",
+      "note": "测试、测量 · 氵 + 则 · 繁体作測",
+      "parts": [
+        {
+          "g": "氵",
+          "reading": "",
+          "gloss": "water (radical form)"
+        },
+        {
+          "g": "则",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ce4"
+    },
+    {
+      "id": "g:试",
+      "kind": "glyph",
+      "faces": [
+        "g:试#parts",
+        "g:试#write"
+      ],
+      "text": "试",
+      "reading": "shì",
+      "gloss": "to try; to test",
+      "note": "试试、考试、试一下 · 讠 + 式（式表声）· 繁体作試",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "式",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/shi4"
+    },
+    {
+      "id": "s:dm-test-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-test-01-cn#hear"
+      ],
+      "text": "测一下这个箱子有多大。",
+      "en": "Measure how big this box is.",
+      "audio": "sent/cn-27f6d56eb7",
+      "photos": [],
+      "words": [],
+      "others": [
+        "w:箱子"
+      ]
+    },
+    {
+      "id": "s:dm-test-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-test-02-cn#hear"
+      ],
+      "text": "代码写好了，先测试。",
+      "en": "The code is written; test it first.",
+      "audio": "sent/cn-ab239cad65",
+      "photos": [],
+      "words": [
+        "w:代码",
+        "w:测试"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:单元测试",
+      "kind": "word",
+      "faces": [
+        "w:单元测试#read"
+      ],
+      "text": "单元测试",
+      "reading": "dānyuáncèshì",
+      "gloss": "unit test",
+      "audio": "cn/dan1yuan2ce4shi4",
+      "photos": []
+    },
+    {
+      "id": "g:单",
+      "kind": "glyph",
+      "faces": [
+        "g:单#parts",
+        "g:单#write"
+      ],
+      "text": "单",
+      "reading": "dān",
+      "gloss": "list; single; bill",
+      "note": "菜单、买单、单人 · 繁体作單",
+      "parts": [
+        {
+          "g": "丷",
+          "reading": "",
+          "gloss": "splayed dots (top component)"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "十",
+          "reading": "shí",
+          "gloss": "ten"
+        }
+      ],
+      "audio": "cn/dan1"
+    },
+    {
+      "id": "g:元",
+      "kind": "glyph",
+      "faces": [
+        "g:元#parts",
+        "g:元#write"
+      ],
+      "text": "元",
+      "reading": "yuán",
+      "gloss": "origin; first; yuan (currency unit)",
+      "note": "二 + 儿 · 元旦、元素、一百元",
+      "parts": [
+        {
+          "g": "二",
+          "reading": "èr",
+          "gloss": "two"
+        },
+        {
+          "g": "儿",
+          "reading": "ér",
+          "gloss": "legs (walking-person radical)"
+        }
+      ],
+      "audio": "cn/yuan2"
+    },
+    {
+      "id": "s:dm-unit-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-unit-01-cn#hear"
+      ],
+      "text": "一个单元测试只测一个小地方。",
+      "en": "A unit test tests just one small place.",
+      "audio": "sent/cn-1faa6afbd4",
+      "photos": [],
+      "words": [
+        "w:单元测试"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:回归测试",
+      "kind": "word",
+      "faces": [
+        "w:回归测试#read"
+      ],
+      "text": "回归测试",
+      "reading": "huíguīcèshì",
+      "gloss": "regression test",
+      "audio": "cn/hui2gui1ce4shi4",
+      "photos": []
+    },
+    {
+      "id": "g:归",
+      "kind": "glyph",
+      "faces": [
+        "g:归#write"
+      ],
+      "text": "归",
+      "reading": "guī",
+      "gloss": "to return; to belong to",
+      "note": "回归、归还 · 丨 + 丿 + 彐 · 繁体作歸",
+      "parts": [
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "彐",
+          "reading": "jì",
+          "gloss": "snout"
+        }
+      ],
+      "audio": "cn/gui1"
+    },
+    {
+      "id": "s:dm-regress-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-regress-01-cn#hear"
+      ],
+      "text": "改了代码以后，要做回归测试。",
+      "en": "After changing the code, do regression tests.",
+      "audio": "sent/cn-9f6e09d411",
+      "photos": [],
+      "words": [
+        "w:回归测试",
+        "w:代码"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:用例",
+      "kind": "word",
+      "faces": [
+        "w:用例#read"
+      ],
+      "text": "用例",
+      "reading": "yònglì",
+      "gloss": "test case; use case",
+      "audio": "cn/yong4li4",
+      "photos": []
+    },
+    {
+      "id": "g:用",
+      "kind": "glyph",
+      "faces": [
+        "g:用#write"
+      ],
+      "text": "用",
+      "reading": "yòng",
+      "gloss": "use",
+      "note": "康熙部首 101 · 用途、作用、使用",
+      "parts": [
+        {
+          "g": "冂",
+          "reading": "jiōng",
+          "gloss": "down-box (enclosure radical)"
+        },
+        {
+          "g": "二",
+          "reading": "èr",
+          "gloss": "two"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        }
+      ],
+      "audio": "cn/yong4"
+    },
+    {
+      "id": "g:例",
+      "kind": "glyph",
+      "faces": [
+        "g:例#parts",
+        "g:例#write"
+      ],
+      "text": "例",
+      "reading": "lì",
+      "gloss": "example; case",
+      "note": "例子、例如、用例 · 亻 + 列",
+      "parts": [
+        {
+          "g": "亻",
+          "reading": "",
+          "gloss": "person (side radical)"
+        },
+        {
+          "g": "列",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/li4"
+    },
+    {
+      "id": "s:dm-case-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-case-01-cn#hear"
+      ],
+      "text": "这个测试有十个用例。",
+      "en": "This test has ten cases.",
+      "audio": "sent/cn-7dc82501cd",
+      "photos": [],
+      "words": [
+        "w:测试",
+        "w:用例"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:规格",
+      "kind": "word",
+      "faces": [
+        "w:规格#read"
+      ],
+      "text": "规格",
+      "reading": "guīgé",
+      "gloss": "specification; dimensions",
+      "audio": "cn/gui1ge2",
+      "photos": []
+    },
+    {
+      "id": "g:规",
+      "kind": "glyph",
+      "faces": [
+        "g:规#parts",
+        "g:规#write"
+      ],
+      "text": "规",
+      "reading": "guī",
+      "gloss": "rule; compasses",
+      "note": "规格、规则 · 夫 + 见 · 繁体作規",
+      "parts": [
+        {
+          "g": "夫",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "见",
+          "reading": "jiàn",
+          "gloss": "to see; to meet"
+        }
+      ],
+      "audio": "cn/gui1"
+    },
+    {
+      "id": "g:格",
+      "kind": "glyph",
+      "faces": [
+        "g:格#parts",
+        "g:格#write"
+      ],
+      "text": "格",
+      "reading": "gé",
+      "gloss": "grid; square; standard",
+      "note": "格子、规格、表格 · 木 + 各",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "各",
+          "reading": "gè",
+          "gloss": "each; every; various"
+        }
+      ],
+      "audio": "cn/ge2"
+    },
+    {
+      "id": "s:dm-spec-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-spec-01-cn#hear"
+      ],
+      "text": "这个箱子的规格是多少？",
+      "en": "What are this box's dimensions?",
+      "audio": "sent/cn-d2203f5d85",
+      "photos": [],
+      "words": [
+        "w:规格"
+      ],
+      "others": [
+        "w:箱子"
+      ]
+    },
+    {
+      "id": "s:dm-spec-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-spec-02-cn#hear"
+      ],
+      "text": "先写规格，再写代码。",
+      "en": "Write the spec first, then the code.",
+      "audio": "sent/cn-977a1dbdcf",
+      "photos": [],
+      "words": [
+        "w:代码",
+        "w:规格"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:架子",
+      "kind": "word",
+      "faces": [
+        "w:架子#read"
+      ],
+      "text": "架子",
+      "reading": "jiàzi",
+      "gloss": "shelf; rack",
+      "audio": "cn/jia4zi5",
+      "photos": []
+    },
+    {
+      "id": "g:架",
+      "kind": "glyph",
+      "faces": [
+        "g:架#parts",
+        "g:架#write"
+      ],
+      "text": "架",
+      "reading": "jià",
+      "gloss": "frame; shelf; rack",
+      "note": "书架、架子、架构 · 加 + 木",
+      "parts": [
+        {
+          "g": "加",
+          "reading": "jiā",
+          "gloss": "to add; plus"
+        },
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        }
+      ],
+      "audio": "cn/jia4"
+    },
+    {
+      "id": "s:dm-arch-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-arch-01-cn#hear"
+      ],
+      "text": "架子上有很多杯子。",
+      "en": "There are a lot of cups on the shelf.",
+      "audio": "sent/cn-34bb67549e",
+      "photos": [],
+      "words": [
+        "w:架子"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:架构",
+      "kind": "word",
+      "faces": [
+        "w:架构#read"
+      ],
+      "text": "架构",
+      "reading": "jiàgòu",
+      "gloss": "architecture",
+      "audio": "cn/jia4gou4",
+      "photos": []
+    },
+    {
+      "id": "g:构",
+      "kind": "glyph",
+      "faces": [
+        "g:构#parts",
+        "g:构#write"
+      ],
+      "text": "构",
+      "reading": "gòu",
+      "gloss": "to build; structure",
+      "note": "架构、结构 · 木 + 勾 · 繁体作構",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "勾",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/gou4"
+    },
+    {
+      "id": "s:dm-arch-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-arch-02-cn#hear"
+      ],
+      "text": "工程师先想好架构，再开发。",
+      "en": "Engineers settle the architecture first, then build.",
+      "audio": "sent/cn-aca23dd933",
+      "photos": [],
+      "words": [
+        "w:工程师",
+        "w:开发",
+        "w:架构"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:实现",
+      "kind": "word",
+      "faces": [
+        "w:实现#read"
+      ],
+      "text": "实现",
+      "reading": "shíxiàn",
+      "gloss": "to realize (a goal); to achieve; to come true",
+      "audio": "cn/shi2xian4",
+      "photos": []
+    },
+    {
+      "id": "g:现",
+      "kind": "glyph",
+      "faces": [
+        "g:现#parts",
+        "g:现#write"
+      ],
+      "text": "现",
+      "reading": "xiàn",
+      "gloss": "to appear; present; current",
+      "note": "现在、出现、现代 · ⿰王(玉)见 · 繁体 現",
+      "parts": [
+        {
+          "g": "王",
+          "reading": "wáng",
+          "gloss": "king"
+        },
+        {
+          "g": "见",
+          "reading": "jiàn",
+          "gloss": "to see; to meet"
+        }
+      ],
+      "audio": "cn/xian4"
+    },
+    {
+      "id": "s:dm-impl-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-impl-01-cn#hear"
+      ],
+      "text": "他实现了自己的想法。",
+      "en": "He made his idea real.",
+      "audio": "sent/cn-3936f09eb2",
+      "photos": [],
+      "words": [
+        "w:实现"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-impl-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-impl-02-cn#hear"
+      ],
+      "text": "代码已经实现了这个规格。",
+      "en": "The code already implements this spec.",
+      "audio": "sent/cn-1cc1d38d44",
+      "photos": [],
+      "words": [
+        "w:代码",
+        "w:规格",
+        "w:实现"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-plugin-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-plugin-01-cn#hear"
+      ],
+      "text": "她在瓶子里插了花。",
+      "en": "She put flowers in the bottle.",
+      "audio": "sent/cn-c878719a8d",
+      "photos": [],
+      "words": [],
+      "others": []
+    },
+    {
+      "id": "w:插件",
+      "kind": "word",
+      "faces": [
+        "w:插件#read"
+      ],
+      "text": "插件",
+      "reading": "chājiàn",
+      "gloss": "plugin",
+      "audio": "cn/cha1jian4",
+      "photos": []
+    },
+    {
+      "id": "g:插",
+      "kind": "glyph",
+      "faces": [
+        "g:插#parts",
+        "g:插#write"
+      ],
+      "text": "插",
+      "reading": "chā",
+      "gloss": "to insert; to stick in",
+      "note": "插件、插头、插花 · 扌 + 臿",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "臿",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/cha1"
+    },
+    {
+      "id": "s:dm-plugin-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-plugin-02-cn#hear"
+      ],
+      "text": "这个插件是我写的。",
+      "en": "I wrote this plugin.",
+      "audio": "sent/cn-3ddbe935a1",
+      "photos": [],
+      "words": [
+        "w:插件"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:工具",
+      "kind": "word",
+      "faces": [
+        "w:工具#read"
+      ],
+      "text": "工具",
+      "reading": "gōngjù",
+      "gloss": "tool",
+      "audio": "cn/gong1ju4",
+      "photos": []
+    },
+    {
+      "id": "g:具",
+      "kind": "glyph",
+      "faces": [
+        "g:具#parts",
+        "g:具#write"
+      ],
+      "text": "具",
+      "reading": "jù",
+      "gloss": "tool; utensil",
+      "note": "工具、家具、玩具",
+      "parts": [
+        {
+          "g": "目",
+          "reading": "mù",
+          "gloss": "eye"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "八",
+          "reading": "bā",
+          "gloss": "eight"
+        }
+      ],
+      "audio": "cn/ju4"
+    },
+    {
+      "id": "s:dm-tool-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-tool-01-cn#hear"
+      ],
+      "text": "剪刀是一种工具。",
+      "en": "Scissors are a kind of tool.",
+      "audio": "sent/cn-78526eb2b2",
+      "photos": [],
+      "words": [
+        "w:工具"
+      ],
+      "others": [
+        "w:剪刀"
+      ]
+    },
+    {
+      "id": "s:dm-tool-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-tool-02-cn#hear"
+      ],
+      "text": "我写了一个小工具。",
+      "en": "I wrote a small tool.",
+      "audio": "sent/cn-69b066ed4f",
+      "photos": [],
+      "words": [
+        "w:工具"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:部署",
+      "kind": "word",
+      "faces": [
+        "w:部署#read"
+      ],
+      "text": "部署",
+      "reading": "bùshǔ",
+      "gloss": "to deploy",
+      "audio": "cn/bu4shu3",
+      "photos": []
+    },
+    {
+      "id": "g:部",
+      "kind": "glyph",
+      "faces": [
+        "g:部#parts",
+        "g:部#write"
+      ],
+      "text": "部",
+      "reading": "bù",
+      "gloss": "part; department",
+      "note": "部分、全部、北部 · 咅（咅表声）+ 阝",
+      "parts": [
+        {
+          "g": "咅",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "阝",
+          "reading": "yì",
+          "gloss": "city; town (radical)"
+        }
+      ],
+      "audio": "cn/bu4"
+    },
+    {
+      "id": "g:署",
+      "kind": "glyph",
+      "faces": [
+        "g:署#parts",
+        "g:署#write"
+      ],
+      "text": "署",
+      "reading": "shǔ",
+      "gloss": "to sign; office",
+      "note": "部署、签署 · 罒 + 者",
+      "parts": [
+        {
+          "g": "罒",
+          "reading": "",
+          "gloss": "net (top component, from 网)"
+        },
+        {
+          "g": "者",
+          "reading": "zhě",
+          "gloss": "-er; one who; person"
+        }
+      ],
+      "audio": "cn/shu3"
+    },
+    {
+      "id": "s:dm-deploy-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-deploy-01-cn#hear"
+      ],
+      "text": "测试好了，就可以部署。",
+      "en": "Once it's tested, it can be deployed.",
+      "audio": "sent/cn-4cbae0c87d",
+      "photos": [],
+      "words": [
+        "w:测试",
+        "w:部署"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:脚本",
+      "kind": "word",
+      "faces": [
+        "w:脚本#read"
+      ],
+      "text": "脚本",
+      "reading": "jiǎoběn",
+      "gloss": "script",
+      "audio": "cn/jiao3ben3",
+      "photos": []
+    },
+    {
+      "id": "g:脚",
+      "kind": "glyph",
+      "faces": [
+        "g:脚#parts",
+        "g:脚#write"
+      ],
+      "text": "脚",
+      "reading": "jiǎo",
+      "gloss": "foot",
+      "note": "脚、脚本、脚步 · ⺼ + 却 · 繁体作腳",
+      "parts": [
+        {
+          "g": "⺼",
+          "reading": "",
+          "gloss": "meat (radical form)"
+        },
+        {
+          "g": "却",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/jiao3"
+    },
+    {
+      "id": "g:本",
+      "kind": "glyph",
+      "faces": [
+        "g:本#parts",
+        "g:本#write"
+      ],
+      "text": "本",
+      "reading": "běn",
+      "gloss": "root; origin",
+      "note": "木 + 一 · 指事「树根所在」· 本来、课本",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/ben3"
+    },
+    {
+      "id": "s:dm-script-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-script-02-cn#hear"
+      ],
+      "text": "我写了一个脚本，电脑会自己做这些事。",
+      "en": "I wrote a script, so the computer does these things by itself.",
+      "audio": "sent/cn-8c73c78645",
+      "photos": [],
+      "words": [
+        "w:脚本"
+      ],
+      "others": [
+        "w:电脑"
+      ]
+    },
+    {
+      "id": "w:配置",
+      "kind": "word",
+      "faces": [
+        "w:配置#read"
+      ],
+      "text": "配置",
+      "reading": "pèizhì",
+      "gloss": "configuration; to configure",
+      "audio": "cn/pei4zhi4",
+      "photos": []
+    },
+    {
+      "id": "g:配",
+      "kind": "glyph",
+      "faces": [
+        "g:配#parts",
+        "g:配#write"
+      ],
+      "text": "配",
+      "reading": "pèi",
+      "gloss": "to match; to allot; to fit out",
+      "note": "配置、配合、配菜 · 酉 + 己",
+      "parts": [
+        {
+          "g": "酉",
+          "reading": "yǒu",
+          "gloss": "wine"
+        },
+        {
+          "g": "己",
+          "reading": "jǐ",
+          "gloss": "oneself; self"
+        }
+      ],
+      "audio": "cn/pei4"
+    },
+    {
+      "id": "g:置",
+      "kind": "glyph",
+      "faces": [
+        "g:置#parts",
+        "g:置#write"
+      ],
+      "text": "置",
+      "reading": "zhì",
+      "gloss": "to put in place",
+      "note": "设置、位置、放置 · 罒（网）+ 直 zhí（直表声）",
+      "parts": [
+        {
+          "g": "罒",
+          "reading": "",
+          "gloss": "net (top component, from 网)"
+        },
+        {
+          "g": "直",
+          "reading": "zhí",
+          "gloss": "straight; direct; vertical; all along"
+        }
+      ],
+      "audio": "cn/zhi4"
+    },
+    {
+      "id": "s:dm-config-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-config-01-cn#hear"
+      ],
+      "text": "改一下配置文件。",
+      "en": "Change the config file.",
+      "audio": "sent/cn-5352c304fb",
+      "photos": [],
+      "words": [
+        "w:配置"
+      ],
+      "others": [
+        "w:文件"
+      ]
+    },
+    {
+      "id": "w:例子",
+      "kind": "word",
+      "faces": [
+        "w:例子#read"
+      ],
+      "text": "例子",
+      "reading": "lìzi",
+      "gloss": "example",
+      "audio": "cn/li4zi5",
+      "photos": []
+    },
+    {
+      "id": "s:dm-example-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-example-01-cn#hear"
+      ],
+      "text": "我给你一个例子。",
+      "en": "Let me give you an example.",
+      "audio": "sent/cn-a897a81342",
+      "photos": [],
+      "words": [
+        "w:例子"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:实例",
+      "kind": "word",
+      "faces": [
+        "w:实例#read"
+      ],
+      "text": "实例",
+      "reading": "shílì",
+      "gloss": "instance",
+      "audio": "cn/shi2li4",
+      "photos": []
+    },
+    {
+      "id": "s:dm-example-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-example-02-cn#hear"
+      ],
+      "text": "我同时开了三个实例。",
+      "en": "I have three instances running at once.",
+      "audio": "sent/cn-9ffa964f5c",
+      "photos": [],
+      "words": [
+        "w:实例"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:隔离",
+      "kind": "word",
+      "faces": [
+        "w:隔离#read"
+      ],
+      "text": "隔离",
+      "reading": "gélí",
+      "gloss": "to isolate; to quarantine",
+      "audio": "cn/ge2li2",
+      "photos": []
+    },
+    {
+      "id": "g:隔",
+      "kind": "glyph",
+      "faces": [
+        "g:隔#parts",
+        "g:隔#write"
+      ],
+      "text": "隔",
+      "reading": "gé",
+      "gloss": "to separate; to partition",
+      "note": "隔离、隔壁 · 阝 + 鬲",
+      "parts": [
+        {
+          "g": "阝",
+          "reading": "yì",
+          "gloss": "city; town (radical)"
+        },
+        {
+          "g": "鬲",
+          "reading": "lì",
+          "gloss": "cauldron"
+        }
+      ],
+      "audio": "cn/ge2"
+    },
+    {
+      "id": "g:离",
+      "kind": "glyph",
+      "faces": [
+        "g:离#parts",
+        "g:离#write"
+      ],
+      "text": "离",
+      "reading": "lí",
+      "gloss": "to leave; apart from",
+      "note": "离开、隔离、距离 · 亠 + 凶 + 禸 · 繁体作離",
+      "parts": [
+        {
+          "g": "亠",
+          "reading": "tóu",
+          "gloss": "lid (top component)"
+        },
+        {
+          "g": "凶",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "禸",
+          "reading": "róu",
+          "gloss": "track"
+        }
+      ],
+      "audio": "cn/li2"
+    },
+    {
+      "id": "s:dm-isolate-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-isolate-01-cn#hear"
+      ],
+      "text": "新来的鱼要先隔离几天。",
+      "en": "New fish have to be quarantined for a few days first.",
+      "audio": "sent/cn-b6cc1287fc",
+      "photos": [],
+      "words": [
+        "w:隔离"
+      ],
+      "others": [
+        "w:来",
+        "w:鱼"
+      ]
+    },
+    {
+      "id": "s:dm-isolate-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-isolate-02-cn#hear"
+      ],
+      "text": "这些实例都是隔离的。",
+      "en": "These instances are isolated from each other.",
+      "audio": "sent/cn-55638223b6",
+      "photos": [],
+      "words": [
+        "w:实例",
+        "w:隔离"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:并行",
+      "kind": "word",
+      "faces": [
+        "w:并行#read"
+      ],
+      "text": "并行",
+      "reading": "bìngxíng",
+      "gloss": "side by side; in parallel",
+      "audio": "cn/bing4xing2",
+      "photos": []
+    },
+    {
+      "id": "g:并",
+      "kind": "glyph",
+      "faces": [
+        "g:并#parts",
+        "g:并#write"
+      ],
+      "text": "并",
+      "reading": "bìng",
+      "gloss": "combine; side by side; and",
+      "note": "并且、合并、并不 · 丷 + 开 · 繁体作並/併",
+      "parts": [
+        {
+          "g": "丷",
+          "reading": "",
+          "gloss": "splayed dots (top component)"
+        },
+        {
+          "g": "开",
+          "reading": "kāi",
+          "gloss": "to open"
+        }
+      ],
+      "audio": "cn/bing4"
+    },
+    {
+      "id": "g:行",
+      "kind": "glyph",
+      "faces": [
+        "g:行#write"
+      ],
+      "text": "行",
+      "reading": "xíng",
+      "gloss": "to go; to walk",
+      "note": "康熙部首 144（本义：十字路口）· 行走、不行、行李 · háng：银行、行业、一行 · 彳 + 亍",
+      "parts": [
+        {
+          "g": "彳",
+          "reading": "chì",
+          "gloss": "step"
+        },
+        {
+          "g": "亍",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/xing2"
+    },
+    {
+      "id": "s:dm-parallel-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-parallel-01-cn#hear"
+      ],
+      "text": "两个人并行，一起走。",
+      "en": "The two of them walk side by side.",
+      "audio": "sent/cn-64e598bad1",
+      "photos": [],
+      "words": [
+        "w:并行"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-parallel-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-parallel-02-cn#hear"
+      ],
+      "text": "这些测试可以并行。",
+      "en": "These tests can run in parallel.",
+      "audio": "sent/cn-af9b8268ce",
+      "photos": [],
+      "words": [
+        "w:测试",
+        "w:并行"
+      ],
+      "others": []
     }
   ]
 }

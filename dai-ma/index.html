@@ -7,7 +7,8 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="/shared/base.css">
-<link rel="stylesheet" href="/jie-mian/jie-mian.css">
+<link rel="stylesheet" href="/shared/lesson.css">
+<link rel="stylesheet" href="/shared/class-page.css">
 </head>
 <body class="hide-en">
 
@@ -16,26 +17,114 @@
   <button class="btn-ctrl" id="enBtn" onclick="toggleEn()">显示英文</button>
 </div>
 
-<header class="cover cover-slim">
+<header class="cover">
   <div class="cover-title">代码</div>
   <div class="cover-py">dàimǎ</div>
-  <div class="cover-sub">生活里的词，工作上也用：工人和工程师，很软和软件，轮子和轮换。
-    <span class="en">Everyday words, reused at work: worker and engineer, soft and software, wheel and rotate.</span></div>
-  <div class="cover-meta"><a href="/graph/sentences/#deck:dai-ma">句图 · sentence graph</a>
-    · <a href="/jie-mian/">界面 · the user's side of the screen</a></div>
+  <div class="cover-sub">软件工程师的一天：站会、审查代码、测试和部署、介绍自己的工作</div>
+  <div class="cover-meta">
+    <span class="en">A software engineer's day: standup, code review, testing and deploying, talking about the job</span>
+    <span class="zh-alt">对话 · 生词 · 聊一聊</span>
+    · <a href="/graph/sentences/#deck:dai-ma">句图 <span class="en">sentence graph</span></a>
+    · <a href="/jie-mian/">界面 <span class="en">the user's side of the screen</span></a>
+  </div>
 </header>
 
-<section class="bg-white">
-  <div class="wrap jm-wide">
-    <div class="sec-label">生活里 → 工作上 <span class="en">· everyday first, then at work</span></div>
-    <h2>工作和角色</h2>
+<section class="bg-white" data-toc="站会|Standup">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Scene 1 · the morning standup</span><span class="zh-alt">对话①</span></div>
+    <h2>站会</h2>
     <div class="sec-rule"></div>
-    <div id="pairs" class="jm-pairs"></div>
-    <div id="solo" class="jm-solo"></div>
+    <p class="lead">
+      <span class="en">Every morning the team says what it did yesterday, what it does today, and what is in the way. Listen with the text on, then tap to reveal, then audio only. Tap a word below to hear it and see it in other sentences.</span>
+      <span class="zh-alt">每天早上，大家说昨天做了什么、今天做什么、有什么问题。先看着听，再听了再看，最后只听。</span>
+    </p>
+    <div id="scene-standup"></div>
+    <div id="words-standup"></div>
   </div>
 </section>
 
-<div id="tip" class="jm-tip" hidden></div>
+<section data-toc="代码审查|Code review">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Scene 2 · a code review</span><span class="zh-alt">对话②</span></div>
+    <h2>代码审查</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">A colleague reads your code and leaves comments: you ask for an example, fix what's right, respond to all of them and ask for a re-review.</span>
+      <span class="zh-alt">同事看你的代码，写意见。你问例子，改代码，回应所有的意见，再请他复审。</span>
+    </p>
+    <div id="scene-cr"></div>
+    <div id="words-cr"></div>
+  </div>
+</section>
+
+<section class="bg-white" data-toc="测试和部署|Test and deploy">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Scene 3 · testing and deploying</span><span class="zh-alt">对话③</span></div>
+    <h2>测试和部署</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">The tests pass but one case fails, the spec changed under it, and then the deploy breaks the site.</span>
+      <span class="zh-alt">单元测试过了，一个用例没过，部署以后网站又出了问题。</span>
+    </p>
+    <div id="scene-ship"></div>
+    <div id="words-ship"></div>
+  </div>
+</section>
+
+<section data-toc="介绍我的工作|My job">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Scene 4 · what do you do?</span><span class="zh-alt">对话④</span></div>
+    <h2>介绍我的工作</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">A friend asks about your job. Say it as yourself: change the years, the team and what you build.</span>
+      <span class="zh-alt">朋友问你的工作。说你自己的：几年经验、团队多大、做什么。</span>
+    </p>
+    <div id="scene-job"></div>
+    <div id="words-job"></div>
+  </div>
+</section>
+
+<section class="bg-white" data-toc="字的意思没变|Same idea">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Same character, same idea</span><span class="zh-alt">生活里 → 工作上</span></div>
+    <h2>字的意思没变</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">A few work words keep their everyday sense, so the everyday line is a good way in.</span>
+      <span class="zh-alt">有的工作词还是生活里的意思。</span>
+    </p>
+    <div id="kin" class="kin"></div>
+  </div>
+</section>
+
+<section data-toc="聊一聊|Talk">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Talk · about your own work</span><span class="zh-alt">聊一聊</span></div>
+    <h2>你们呢？</h2>
+    <div class="sec-rule"></div>
+    <ul class="talk">
+      <li>你们团队有站会吗？站会上说什么？<span class="en">Does your team have a standup? What gets said there?</span></li>
+      <li>你的代码谁审查？你审查别人的代码吗？<span class="en">Who reviews your code? Do you review other people's?</span></li>
+      <li>部署以前，你们做什么测试？<span class="en">What tests do you run before deploying?</span></li>
+      <li>你们要值班吗？多久轮换一次？<span class="en">Do you go on call? How often does it rotate?</span></li>
+      <li>你觉得你的工作有意思吗？为什么？<span class="en">Do you find your work interesting? Why?</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bg-white" data-toc="字|Characters">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Characters · how they're built</span><span class="zh-alt">字 · 看部件</span></div>
+    <h2>义符和声符</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">This page's new characters. Characters that share a meaning part are about the same kind of thing; a sound part says roughly how the character is read. Tap a character for its full page.</span>
+      <span class="zh-alt">这一页的新字。义符一样，意思就相关；声符告诉你大概怎么读。点字可以看详细。</span>
+    </p>
+    <div id="glyph-panel"></div>
+  </div>
+</section>
 
 <footer>
   <div>代码 · 2026</div>
@@ -43,22 +132,34 @@
 
 <script src="/shared/base.js"></script>
 <script src="/shared/graphdata.js"></script>
+<script src="/shared/lesson-glyphs.js"></script>
+<script src="/shared/lesson-toc.js"></script>
 <script>
-// The 代码 deck on the 界面 page script (jie-mian.js reads this): batch 1, work and roles.
-window.PAIRS_PAGE = {
-  deck: 'deck:dai-ma',
+// Scene n's turns are sentences s:dm-<scene>-<nn>-cn (data/sentences.json, deck:dai-ma);
+// `who` names each turn's speaker in order.
+window.CLASS_PAGE = {
   prefix: 'dm',
-  pairs: [
-    ['engineer-01', 'engineer-02'], ['soft-01', 'soft-02'], ['end-01', 'end-02'],
-    ['order-01', 'order-02'], ['develop-01', 'develop-02'], ['exp-01', 'exp-02'],
-    ['duty-01', 'duty-02'], ['turn-02', 'turn-03'],
+  deck: 'dai-ma',
+  cast: { me: ['我', 'a'], wang: ['小王', 'b'], lead: ['组长', 'c'], friend: ['朋友', 'd'] },
+  scenes: [
+    { id: 'standup', who: 'lead lead me lead me lead me wang lead wang',
+      words: ['站会', '插件', '代码', '单元测试', '测试', '部署', '审查', '值班'] },
+    { id: 'cr', who: 'wang me wang me wang me wang me wang',
+      words: ['代码', '意见', '例子', '配置', '脚本', '回应', '复审', '核实', '确认', '评论', '检查'] },
+    { id: 'ship', who: 'me lead me lead me lead me me lead',
+      words: ['单元测试', '回归测试', '用例', '规格', '测试', '部署', '并行', '实例', '隔离'] },
+    { id: 'job', who: 'friend me friend me friend me friend me friend me',
+      words: ['软件', '工程师', '前端', '后端', '程序', '程序员', '经验', '团队', '同事', '轮流', '轮换', '开发', '工具', '架构'] },
   ],
-  art: [],
-  hand: ['🏠', '生活里'],
-  scr: ['💻', '工作上'],
-  solo: '还有 <span class="en">· more lines</span>',
+  kin: [
+    ['isolate-01', 'isolate-02', '隔离：新来的鱼先和别的鱼分开，实例也和别的实例分开。'],
+    ['arch-01', 'arch-02', '架：架子撑着杯子，架构撑着软件。'],
+    ['plugin-01', 'plugin-02', '插：花插进瓶子里，插件插进软件里。'],
+    ['turn-02', 'turn-03', '轮：大家轮着来，做饭是这样，值班也是这样。'],
+  ],
 };
+renderLessonGlyphs('glyph-panel', [...'程软端序验值班轮团队流例审归插构架查核格检测离署脚规评配隔改始完找旧脑']);
 </script>
-<script src="/jie-mian/jie-mian.js"></script>
+<script src="/shared/class-page.js"></script>
 </body>
 </html>

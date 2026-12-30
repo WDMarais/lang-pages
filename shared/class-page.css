@@ -1,0 +1,82 @@
+/* Class-page layout for public pages: scenes as model dialogues (three listening modes),
+   word chips that open the graph's sentences for a word, talk prompts. The look of the
+   private class pages (addons lessons l06/l07 and the dated practice pages), lifted from
+   their stylesheet so a core page can use it; those pages still carry their own copy.
+   Speaker colours: a turn's role-a / role-b / role-c class. */
+
+:root { --r-a: var(--navy); --r-b: var(--red); --r-c: var(--green); --r-d: var(--gold); }
+
+/* ── dialogue ── */
+.dlg { margin-top: 1.4rem; }
+.dlg-bar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-bottom: 1rem; }
+.modes { display: flex; flex-wrap: wrap; gap: .4rem; }
+.mode, .play-all { cursor: pointer; font-family: inherit; font-size: var(--fs-label-zh); border-radius: 20px;
+                   border: 1px solid var(--border); background: var(--white); color: var(--navy); padding: .35rem .9rem; }
+.mode .en, .play-all .en { font-size: var(--fs-label); color: var(--muted); }
+.mode-n { display: inline-block; width: 1.4em; height: 1.4em; line-height: 1.4em; text-align: center; border-radius: 50%;
+          background: var(--cream); margin-right: .35rem; font-size: var(--fs-label); }
+.mode.on { background: var(--navy); color: white; border-color: var(--navy); }
+.mode.on .en { color: rgba(255,255,255,.7); }
+.mode.on .mode-n { background: var(--gold); color: white; }
+.play-all { background: var(--navy); color: white; border-color: var(--navy); }
+.play-all .en { color: rgba(255,255,255,.7); }
+.play-all.playing { background: var(--red); border-color: var(--red); }
+
+.turns { display: grid; gap: .55rem; }
+.turn { display: grid; grid-template-columns: auto 4.2rem 1fr; gap: .2rem .7rem; align-items: start;
+        background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--border);
+        border-radius: 10px; padding: .7rem .9rem; }
+section.bg-white .turn { background: var(--cream); }
+.turn.now { box-shadow: 0 0 0 2px var(--gold); }
+.turn .vplay { margin-top: .15rem; }
+.spk { font-size: var(--fs-label-zh); font-weight: 700; padding-top: .3rem; white-space: nowrap; }
+.role-a { border-left-color: var(--r-a); } .role-a .spk { color: var(--r-a); }
+.role-b { border-left-color: var(--r-b); } .role-b .spk { color: var(--r-b); }
+.role-c { border-left-color: var(--r-c); } .role-c .spk { color: var(--r-c); }
+.role-d { border-left-color: var(--r-d); } .role-d .spk { color: var(--r-d); }
+.tbody { min-width: 0; }
+.tz { font-size: 1.35rem; line-height: 1.75; }
+.ten { color: var(--muted); font-size: var(--fs-small); }
+.tz mark { background: rgba(184, 150, 62, .3); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+/* modes: 听了再看 blurs each line until tapped; 只听 hides the words */
+.m-reveal .turns .tbody { cursor: pointer; }
+.m-reveal .turns .turn:not(.shown) .tz,
+.m-reveal .turns .turn:not(.shown) .ten { filter: blur(7px); user-select: none; }
+.m-ear .turns .tbody { visibility: hidden; height: 1.6rem; overflow: hidden; }
+
+/* ── word chips: tap to hear, and see the graph's sentences for the word ── */
+.wchips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; }
+.wchip { cursor: pointer; font-family: inherit; color: var(--ink); text-align: left; background: var(--white);
+         border: 1px solid var(--gold); border-radius: 6px; padding: .1rem .55rem; font-size: var(--fs-label-zh); }
+section.bg-white .wchip { background: var(--cream); }
+.wchip .wz { font-size: 1.25rem; }
+.wchip .wpy { font-size: var(--fs-small); color: var(--red); }
+.wchip .en { font-size: var(--fs-label); color: var(--muted); }
+.wchip.open { background: var(--gold); color: var(--white); }
+.wchip.open .wpy, .wchip.open .en { color: var(--white); }
+.wchip.playing { border-color: var(--red); box-shadow: 0 0 0 2px var(--red); }
+.wpanel { margin-top: .8rem; padding: .8rem 1rem; background: var(--white); border-left: 3px solid var(--gold); border-radius: 6px; }
+section.bg-white .wpanel { background: var(--cream); }
+.wp-head { display: flex; align-items: baseline; gap: .8rem; margin-bottom: .4rem; }
+.wp-zh { font-size: var(--fs-label-zh); font-weight: 600; color: var(--navy); }
+.wp-link { font-size: var(--fs-label); color: var(--gold); text-decoration: none; }
+.wp-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; }
+.wp-list li { display: flex; gap: .6rem; align-items: flex-start; }
+.wp-list .tz { font-size: 1.2rem; }
+.wp-none { margin: 0; color: var(--muted); }
+
+/* ── same character, same idea: an everyday line beside a work line ── */
+.kin { display: grid; gap: .8rem; margin-top: 1.2rem; }
+.kin-row { display: grid; grid-template-columns: 1fr auto 1fr; gap: .8rem; align-items: center; }
+.kin-row .turn { grid-template-columns: auto 1fr; }
+.kin-arrow { color: var(--gold); font-size: 1.4rem; }
+.kin-note { grid-column: 1 / -1; margin: -.3rem 0 0; font-size: var(--fs-small); color: var(--muted); }
+
+/* ── talk prompts ── */
+.talk { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .8rem; font-size: var(--fs-label-zh); }
+.talk li { background: var(--cream); border-left: 4px solid var(--gold); border-radius: 6px; padding: .6rem .9rem; }
+.talk .en { display: block; font-size: var(--fs-small); color: var(--muted); }
+
+/* links in the cover line (the class pages have none) */
+.cover-meta a { color: var(--gold); text-decoration: none; }
