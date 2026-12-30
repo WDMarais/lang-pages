@@ -149,9 +149,11 @@ def cn_bank_jobs():
     # is voiced by the SURFACE, not a representative syllable. setdefault so a single-
     # hanzi word (犬 → quan3) shares the glyph's syllable clip rather than re-cutting it;
     # the JP analog lives in jp_bank_jobs. Mirrors phonetics-architecture's word-audio wire.
+    # A word whose written form would be misread (12315热线 as a number) is voiced from its
+    # `say` (幺二三幺五热线), as claims are.
     for w in read_json(DATA / "words.json").get("words", []):
         if w.get("audience") == "cn" and (k := word_key(w["surface"], w.get("reading"))):
-            text.setdefault(k, w["surface"])
+            text.setdefault(k, w.get("say") or w["surface"])
     return [Job(CN_VOICE, t, AUDIO / "cn" / f"{k}.mp3") for k, t in sorted(text.items())]
 
 

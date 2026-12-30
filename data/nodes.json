@@ -5686,6 +5686,28 @@
       ]
     },
     {
+      "id": "g:例",
+      "kind": "glyph",
+      "glyph": "例",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "li4",
+      "jpAudioKey": "tatoeru",
+      "script": {
+        "same": true
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:example",
+      "kind": "referent",
+      "label": "example"
+    },
+    {
       "id": "g:供",
       "kind": "glyph",
       "glyph": "供",
@@ -35012,6 +35034,13 @@
       "frontier": true
     },
     {
+      "id": "g:列",
+      "kind": "glyph",
+      "glyph": "列",
+      "tier": null,
+      "frontier": true
+    },
+    {
       "id": "g:呆",
       "kind": "glyph",
       "glyph": "呆",
@@ -52897,6 +52926,70 @@
       "label": "colleague"
     },
     {
+      "id": "w:12315热线@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "12315热线",
+      "reading": "yāo'èrsānyāowǔrèxiàn",
+      "gloss": "the 12315 complaint hotline",
+      "cnAudioKey": "yao1er4san1yao1wu3re4xian4"
+    },
+    {
+      "id": "r:hotline-12315",
+      "kind": "referent",
+      "label": "the 12315 complaint hotline",
+      "category": "hotline"
+    },
+    {
+      "id": "w:12345热线@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "12345热线",
+      "reading": "yāo'èrsānsìwǔrèxiàn",
+      "gloss": "the 12345 government service hotline",
+      "cnAudioKey": "yao1er4san1si4wu3re4xian4"
+    },
+    {
+      "id": "r:hotline-12345",
+      "kind": "referent",
+      "label": "the 12345 government service hotline",
+      "category": "hotline"
+    },
+    {
+      "id": "w:3·15晚会@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "3·15晚会",
+      "reading": "sānyāowǔwǎnhuì",
+      "gloss": "the 3·15 consumer rights gala",
+      "cnAudioKey": "san1yao1wu3wan3hui4"
+    },
+    {
+      "id": "r:gala-315",
+      "kind": "referent",
+      "label": "the 3·15 consumer rights gala",
+      "category": "event"
+    },
+    {
+      "id": "w:消费者权益保护法实施条例@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "消费者权益保护法实施条例",
+      "reading": "xiāofèizhěquányìbǎohùfǎshíshītiáolì",
+      "gloss": "Consumer Rights Protection Law implementing regulations",
+      "cnAudioKey": "xiao1fei4zhe3quan2yi4bao3hu4fa3shi2shi1tiao2li4"
+    },
+    {
+      "id": "r:consumer-law-regs",
+      "kind": "referent",
+      "label": "Consumer Rights Protection Law implementing regulations",
+      "category": "law"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -52933,12 +53026,6 @@
       "audioKey": "cn-f139ecd5ec"
     },
     {
-      "id": "r:hotline-12315",
-      "kind": "referent",
-      "label": "the 12315 complaint hotline",
-      "category": "hotline"
-    },
-    {
       "id": "c:12315-inside-12345",
       "kind": "claim",
       "cn": "12315还在，可是现在由12345热线统一管理。",
@@ -52949,12 +53036,6 @@
         "grade": "official"
       },
       "audioKey": "cn-31dd4eca94"
-    },
-    {
-      "id": "r:hotline-12345",
-      "kind": "referent",
-      "label": "the 12345 government service hotline",
-      "category": "hotline"
     },
     {
       "id": "c:12345-one-number",
@@ -53041,12 +53122,6 @@
       "audioKey": "cn-0ce3b4d82c"
     },
     {
-      "id": "r:consumer-law-regs",
-      "kind": "referent",
-      "label": "Consumer Rights Protection Law implementing regulations",
-      "category": "law"
-    },
-    {
       "id": "c:five-routes",
       "kind": "claim",
       "cn": "有问题，可以先和商家协商，也可以找消费者协会，向政府投诉，或者去法院。",
@@ -53117,12 +53192,6 @@
         "grade": "secondary"
       },
       "audioKey": "cn-b9a2caed16"
-    },
-    {
-      "id": "r:gala-315",
-      "kind": "referent",
-      "label": "the 3·15 consumer rights gala",
-      "category": "event"
     },
     {
       "id": "c:wang-hai-earphones",

@@ -1067,6 +1067,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:例",
+      "to": "r:example",
+      "kind": "denotes"
+    },
+    {
       "from": "g:供",
       "to": "r:supply-provide",
       "kind": "denotes"
@@ -7603,6 +7608,16 @@
     {
       "from": "g:吏",
       "to": "g:使",
+      "kind": "composes"
+    },
+    {
+      "from": "g:亻",
+      "to": "g:例",
+      "kind": "composes"
+    },
+    {
+      "from": "g:列",
+      "to": "g:例",
       "kind": "composes"
     },
     {
@@ -29928,6 +29943,116 @@
     {
       "from": "w:同事@cn",
       "to": "r:colleague",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:热",
+      "to": "w:12315热线@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:线",
+      "to": "w:12315热线@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:12315热线@cn",
+      "to": "r:hotline-12315",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:热",
+      "to": "w:12345热线@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:线",
+      "to": "w:12345热线@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:12345热线@cn",
+      "to": "r:hotline-12345",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:晚",
+      "to": "w:3·15晚会@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:会",
+      "to": "w:3·15晚会@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:3·15晚会@cn",
+      "to": "r:gala-315",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:消",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:费",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:者",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:权",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:益",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:保",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:护",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:法",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:实",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:施",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:条",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:例",
+      "to": "w:消费者权益保护法实施条例@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:消费者权益保护法实施条例@cn",
+      "to": "r:consumer-law-regs",
       "kind": "denotes"
     },
     {
