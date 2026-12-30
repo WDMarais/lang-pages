@@ -120,3 +120,19 @@ technology list. The download URL is dead (2026-11-08) and no licence was found.
 
 Each would be a new registry entry plus, for a corpus we count ourselves, a counting
 step that writes a `delimited` file the registry then points at with `local:`.
+
+## Level lists
+
+A level list says which band a character or word belongs to (HSK 3.0 level 1-6, 7-9).
+It is not a frequency, so it has its own registry and script on the same pattern:
+`data/level-sources.json` (authored), `python3 data/fetch-levels.py` (cache under
+`data/.cache/levels/`), output `data/levels/<id>.json` (committed). Each output keeps
+only our graph's keys with their lowest level, plus per-level `have` / `lack` counts:
+how much of each level our graph already covers, not the list itself.
+
+Two HSK 3.0 versions are declared (checked 2026-12-30). The 2025-11 exam syllabus is the
+primary yardstick (characters per level 246 / 125 / 284 / 441 / 431 / 413, 1,148 for
+7-9). The 2021 national standard GF 0025-2021 (300 per level for 1-6, 1,200 for 7-9)
+is the cross-check. Licence notes are on each entry. Use: the hanzi course's level
+bands (board: hanzi-srs-product); within a band, frequency picks each level's
+characters and concreteness orders them.
