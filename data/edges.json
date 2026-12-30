@@ -1828,6 +1828,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:坏",
+      "to": "r:bad",
+      "kind": "denotes"
+    },
+    {
       "from": "g:坐",
       "to": "r:sit",
       "kind": "denotes"
@@ -3036,6 +3041,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:杯",
+      "to": "r:cup",
+      "kind": "denotes"
+    },
+    {
       "from": "g:林",
       "to": "r:grove",
       "kind": "denotes"
@@ -3352,6 +3362,11 @@
       "kind": "denotes"
     },
     {
+      "from": "g:满",
+      "to": "r:full",
+      "kind": "denotes"
+    },
+    {
       "from": "g:灬",
       "to": "r:fire-radical",
       "kind": "denotes"
@@ -3552,6 +3567,11 @@
       "from": "g:瓦",
       "to": "g:瓶",
       "kind": "composes"
+    },
+    {
+      "from": "g:瓶",
+      "to": "r:bottle",
+      "kind": "denotes"
     },
     {
       "from": "g:甘",
@@ -3824,8 +3844,18 @@
       "kind": "denotes"
     },
     {
+      "from": "g:破",
+      "to": "r:broken",
+      "kind": "denotes"
+    },
+    {
       "from": "g:确",
       "to": "r:firm-certain",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:碎",
+      "to": "r:shatter",
       "kind": "denotes"
     },
     {
@@ -8711,6 +8741,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:土",
+      "to": "g:坏",
+      "kind": "composes"
+    },
+    {
+      "from": "g:不",
+      "to": "g:坏",
+      "kind": "composes"
+    },
+    {
       "from": "g:从",
       "to": "g:坐",
       "kind": "composes"
@@ -10400,6 +10440,16 @@
       "kind": "composes"
     },
     {
+      "from": "g:木",
+      "to": "g:杯",
+      "kind": "composes"
+    },
+    {
+      "from": "g:不",
+      "to": "g:杯",
+      "kind": "composes"
+    },
+    {
       "from": "g:田",
       "to": "g:果",
       "kind": "composes"
@@ -10858,6 +10908,23 @@
       "kind": "composes"
     },
     {
+      "from": "g:水",
+      "to": "g:满",
+      "kind": "composes",
+      "as": "氵"
+    },
+    {
+      "from": "g:艸",
+      "to": "g:满",
+      "kind": "composes",
+      "as": "艹"
+    },
+    {
+      "from": "g:两",
+      "to": "g:满",
+      "kind": "composes"
+    },
+    {
       "from": "g:占",
       "to": "g:点",
       "kind": "composes"
@@ -11162,6 +11229,11 @@
     {
       "from": "g:丶",
       "to": "g:瓦",
+      "kind": "composes"
+    },
+    {
+      "from": "g:并",
+      "to": "g:瓶",
       "kind": "composes"
     },
     {
@@ -11502,8 +11574,23 @@
       "as": "马"
     },
     {
+      "from": "g:皮",
+      "to": "g:破",
+      "kind": "composes"
+    },
+    {
       "from": "g:角",
       "to": "g:确",
+      "kind": "composes"
+    },
+    {
+      "from": "g:石",
+      "to": "g:碎",
+      "kind": "composes"
+    },
+    {
+      "from": "g:卒",
+      "to": "g:碎",
       "kind": "composes"
     },
     {
@@ -29410,6 +29497,51 @@
       "kind": "denotes"
     },
     {
+      "from": "g:杯",
+      "to": "w:杯子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:杯子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:杯子@cn",
+      "to": "r:cup",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:瓶",
+      "to": "w:瓶子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:子",
+      "to": "w:瓶子@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:瓶子@cn",
+      "to": "r:bottle",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:怎",
+      "to": "w:怎么@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "g:么",
+      "to": "w:怎么@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:怎么@cn",
+      "to": "r:how",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -31620,12 +31752,7 @@
     },
     {
       "from": "s:l07-d2-07-cn",
-      "to": "g:怎",
-      "kind": "uses"
-    },
-    {
-      "from": "s:l07-d2-07-cn",
-      "to": "g:么",
+      "to": "w:怎么@cn",
       "kind": "uses"
     },
     {
@@ -32870,12 +32997,7 @@
     },
     {
       "from": "s:l07-shide-04-cn",
-      "to": "g:怎",
-      "kind": "uses"
-    },
-    {
-      "from": "s:l07-shide-04-cn",
-      "to": "g:么",
+      "to": "w:怎么@cn",
       "kind": "uses"
     },
     {
@@ -35715,6 +35837,11 @@
     },
     {
       "from": "s:moon-clip-cn",
+      "to": "g:满",
+      "kind": "uses"
+    },
+    {
+      "from": "s:moon-clip-cn",
       "to": "g:月",
       "kind": "uses"
     },
@@ -35761,6 +35888,11 @@
     {
       "from": "s:moon-clip-cn",
       "to": "g:要",
+      "kind": "uses"
+    },
+    {
+      "from": "s:moon-clip-jp",
+      "to": "g:满",
       "kind": "uses"
     },
     {
@@ -36955,12 +37087,7 @@
     },
     {
       "from": "s:lx-d1-06-cn",
-      "to": "g:怎",
-      "kind": "uses"
-    },
-    {
-      "from": "s:lx-d1-06-cn",
-      "to": "g:么",
+      "to": "w:怎么@cn",
       "kind": "uses"
     },
     {
@@ -40970,7 +41097,7 @@
     },
     {
       "from": "s:honey-01-cn",
-      "to": "g:子",
+      "to": "w:瓶子@cn",
       "kind": "uses"
     },
     {
@@ -42735,7 +42862,7 @@
     },
     {
       "from": "s:tale-firefly-study-01-cn",
-      "to": "g:子",
+      "to": "w:瓶子@cn",
       "kind": "uses"
     },
     {
@@ -43281,6 +43408,11 @@
     {
       "from": "s:ke-box-seashell-cn",
       "to": "g:装",
+      "kind": "uses"
+    },
+    {
+      "from": "s:ke-box-seashell-cn",
+      "to": "g:满",
       "kind": "uses"
     },
     {
@@ -44230,6 +44362,11 @@
     },
     {
       "from": "s:bf-diet-powder-cn",
+      "to": "g:杯",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bf-diet-powder-cn",
       "to": "w:蛋白粉@cn",
       "kind": "uses"
     },
@@ -44446,6 +44583,11 @@
     {
       "from": "s:bf-taboo-xubei-cn",
       "to": "g:你",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bf-taboo-xubei-cn",
+      "to": "g:满",
       "kind": "uses"
     },
     {

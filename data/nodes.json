@@ -9439,6 +9439,32 @@
       "label": "place"
     },
     {
+      "id": "g:坏",
+      "kind": "glyph",
+      "glyph": "坏",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "huai4",
+      "jpAudioKey": "kowasu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "壞"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:bad",
+      "kind": "referent",
+      "label": "bad"
+    },
+    {
       "id": "g:坐",
       "kind": "glyph",
       "glyph": "坐",
@@ -15163,6 +15189,28 @@
       "label": "to come"
     },
     {
+      "id": "g:杯",
+      "kind": "glyph",
+      "glyph": "杯",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bei1",
+      "jpAudioKey": "sakazuki",
+      "script": {
+        "same": true
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:cup",
+      "kind": "referent",
+      "label": "cup"
+    },
+    {
       "id": "g:林",
       "kind": "glyph",
       "glyph": "林",
@@ -16585,6 +16633,32 @@
       "label": "to slide"
     },
     {
+      "id": "g:满",
+      "kind": "glyph",
+      "glyph": "满",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "man3",
+      "jpAudioKey": "man",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "滿"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:full",
+      "kind": "referent",
+      "label": "full"
+    },
+    {
       "id": "g:灬",
       "kind": "glyph",
       "glyph": "灬",
@@ -17863,8 +17937,23 @@
       "id": "g:瓶",
       "kind": "glyph",
       "glyph": "瓶",
-      "tier": null,
-      "frontier": true
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ping2",
+      "jpAudioKey": "bin",
+      "script": {
+        "same": true
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:bottle",
+      "kind": "referent",
+      "label": "bottle"
     },
     {
       "id": "g:甘",
@@ -19340,13 +19429,6 @@
       ]
     },
     {
-      "id": "g:破",
-      "kind": "glyph",
-      "glyph": "破",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:码",
       "kind": "glyph",
       "glyph": "码",
@@ -19371,6 +19453,28 @@
       "id": "r:code-number",
       "kind": "referent",
       "label": "code, number"
+    },
+    {
+      "id": "g:破",
+      "kind": "glyph",
+      "glyph": "破",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "po4",
+      "jpAudioKey": "yaburu",
+      "script": {
+        "same": true
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:broken",
+      "kind": "referent",
+      "label": "broken"
     },
     {
       "id": "g:确",
@@ -19400,6 +19504,28 @@
       "id": "r:firm-certain",
       "kind": "referent",
       "label": "firm, certain"
+    },
+    {
+      "id": "g:碎",
+      "kind": "glyph",
+      "glyph": "碎",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "sui4",
+      "jpAudioKey": "kudaku",
+      "script": {
+        "same": true
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:shatter",
+      "kind": "referent",
+      "label": "to shatter"
     },
     {
       "id": "g:碗",
@@ -35010,6 +35136,13 @@
       "id": "g:勺",
       "kind": "glyph",
       "glyph": "勺",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:卒",
+      "kind": "glyph",
+      "glyph": "卒",
       "tier": null,
       "frontier": true
     },
@@ -51918,13 +52051,6 @@
       "cnAudioKey": "xu4bei1"
     },
     {
-      "id": "g:杯",
-      "kind": "glyph",
-      "glyph": "杯",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "r:refill",
       "kind": "referent",
       "label": "refill"
@@ -52049,13 +52175,6 @@
       "reading": "mǎnyì",
       "gloss": "satisfied",
       "cnAudioKey": "man3yi4"
-    },
-    {
-      "id": "g:满",
-      "kind": "glyph",
-      "glyph": "满",
-      "tier": null,
-      "frontier": true
     },
     {
       "id": "r:satisfied",
@@ -52282,6 +52401,36 @@
       "reading": "fùbù",
       "gloss": "belly; abdomen",
       "cnAudioKey": "fu4bu4"
+    },
+    {
+      "id": "w:杯子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "杯子",
+      "reading": "bēizi",
+      "gloss": "cup; glass",
+      "cnAudioKey": "bei1zi5"
+    },
+    {
+      "id": "w:瓶子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "瓶子",
+      "reading": "píngzi",
+      "gloss": "bottle",
+      "cnAudioKey": "ping2zi5"
+    },
+    {
+      "id": "w:怎么@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "怎么",
+      "reading": "zěnme",
+      "gloss": "how; why; what's up (怎么了?)",
+      "cnAudioKey": "zen3me5"
     },
     {
       "id": "c:samr-in-beijing",
@@ -55445,10 +55594,7 @@
       "seg": [
         {
           "t": "怎么",
-          "cards": [
-            "g:怎",
-            "g:么"
-          ],
+          "id": "w:怎么@cn",
           "py": "Zěnme"
         },
         {
@@ -57465,10 +57611,7 @@
         },
         {
           "t": "怎么",
-          "cards": [
-            "g:怎",
-            "g:么"
-          ],
+          "id": "w:怎么@cn",
           "py": "zěnme"
         },
         {
@@ -62738,7 +62881,7 @@
         {
           "t": "满月",
           "cards": [
-            null,
+            "g:满",
             "g:月"
           ]
         },
@@ -62825,7 +62968,7 @@
         {
           "t": "満月",
           "cards": [
-            null,
+            "g:满",
             "g:月"
           ]
         },
@@ -65225,10 +65368,7 @@
         },
         {
           "t": "怎么",
-          "cards": [
-            "g:怎",
-            "g:么"
-          ],
+          "id": "w:怎么@cn",
           "py": "zěnme"
         },
         {
@@ -71557,10 +71697,7 @@
         },
         {
           "t": "瓶子",
-          "cards": [
-            null,
-            "g:子"
-          ]
+          "id": "w:瓶子@cn"
         },
         {
           "t": "里",
@@ -74172,10 +74309,7 @@
         },
         {
           "t": "瓶子",
-          "cards": [
-            null,
-            "g:子"
-          ]
+          "id": "w:瓶子@cn"
         },
         {
           "t": "。"
@@ -75095,7 +75229,7 @@
           "t": "装满",
           "cards": [
             "g:装",
-            null
+            "g:满"
           ]
         },
         {
@@ -76453,7 +76587,7 @@
           "cards": [
             "g:喝",
             "g:一",
-            null
+            "g:杯"
           ]
         },
         {
@@ -76833,7 +76967,11 @@
           "id": "g:你"
         },
         {
-          "t": "倒满"
+          "t": "倒满",
+          "cards": [
+            null,
+            "g:满"
+          ]
         },
         {
           "t": "一杯。"
