@@ -55,3 +55,8 @@
 
 /* English is a crutch: hidden unless the reader turns it on (body.hide-en, shared with base.css). */
 body.hide-en .lp-bar .en, body.hide-en .lp-crumbs .en { display: none; }
+
+/* Sign-in, at the far right of every page's bar. */
+.lp-acct { margin-left: .6rem; border-left: 1px solid rgba(255,255,255,.15); }
+.lp-acct .lp-menu { left: auto; right: 0; }
+.lp-sync { margin: .2rem 1rem .5rem; color: var(--muted, #6B6B72); font-size: .92rem; }

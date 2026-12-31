@@ -10,6 +10,7 @@
 (() => {
   const EN_KEY = 'lp-en';            // 'show' | 'hide' (default hide)
   const PRIV_KEY = 'lp-private';     // '1' once a private page has loaded here
+  const SYNC_KEY = 'lp-sync';        // signed-in user's name, set by /api/login (shared/events.js)
   const PRIVATE_LIST = '/class/pages.json';
   // Served prefix <- dev checkout path (scripts/dev-server.py serves both).
   const DEV_ALIAS = [['/addons/lessons/web/', '/class/'], ['/addons/wanikani/web/', '/wk/'],
@@ -41,7 +42,7 @@
   async function load() {
     const pub = await getJSON('/data/pages.json');
     let priv = [];
-    if (localStorage.getItem(PRIV_KEY) === '1') {
+    if (localStorage.getItem(PRIV_KEY) === '1' || localStorage.getItem(SYNC_KEY)) {
       try { priv = (await getJSON(PRIVATE_LIST)).pages.map(p => ({ ...p, priv: true })); }
       catch { if (!onPrivate) { localStorage.removeItem(PRIV_KEY); } }
     }
@@ -52,6 +53,51 @@
     const full = path + location.search;
     return pages.find(p => p.url === full) || pages.find(p => p.url === path)
       || pages.find(p => p.match && new RegExp(p.match).test(path));
+  }
+
+  // ── Sign-in (the same on every page) ──────────────
+  // Signed out: 登录 goes through the owner login (/api/login sets "lp-sync") and comes
+  // back here. Signed in: the name, a menu with the review sync state (live where the page
+  // loads shared/events.js) and 退出. Basic auth can't be logged out of from a page, so
+  // 退出 only stops this browser syncing and showing private pages.
+  function account() {
+    const L = window.LPEvents;
+    const user = (() => { try { return localStorage.getItem(SYNC_KEY); } catch { return null; } })();
+    const g = document.createElement('div');
+    g.className = 'lp-group lp-acct';
+    const here = location.pathname + location.search;
+    if (!user) {
+      g.innerHTML = `<a class="lp-btn" href="/api/login?next=${encodeURIComponent(here)}" ` +
+        'title="复习记录现在只存在这个浏览器里；登录后在不同设备之间同步">' +
+        '<span class="zh">登录</span><span class="en">Sign in</span></a>';
+      return g;
+    }
+    g.innerHTML = `<a class="lp-btn" href="/srs/"><span class="zh">✓ ${esc(user)}</span>` +
+      '<span class="en">Signed in</span></a><div class="lp-menu">' +
+      '<p class="lp-sync"></p><a href="/srs/"><span class="zh">复习</span><span class="en">Review</span></a>' +
+      '<a href="/class/"><span class="zh">课堂</span><span class="en">Class</span></a>' +
+      '<a href="#" class="lp-out"><span class="zh">退出</span><span class="en">Sign out</span></a></div>';
+    const line = g.querySelector('.lp-sync');
+    const hhmm = t => new Date(t).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit', hour12: false });
+    const show = st => {
+      line.textContent = !st ? '已登录：复习记录会同步。'
+        : st.state === 'error' ? `同步失败（${st.error}），稍后再试。`
+          : st.state === 'on' ? `复习记录已同步（${hhmm(st.at)}）。` : '正在同步……';
+    };
+    if (L) {
+      L.onSync(st => {
+        if (st.state === 'off') { g.replaceWith(account()); } else { show(st); }
+      });
+      show(L.syncStatus.state === 'off' ? { state: 'busy' } : L.syncStatus);
+      L.sync(); // shared with the page's own sync call: one request at a time
+    } else { show(null); }
+    g.querySelector('.lp-out').addEventListener('click', e => {
+      e.preventDefault();
+      try { localStorage.removeItem(SYNC_KEY); localStorage.removeItem(PRIV_KEY); } catch { /* nothing stored */ }
+      if (L) { L.signOut(); }
+      location.reload();
+    });
+    return g;
   }
 
   function build(site) {
@@ -102,6 +148,7 @@
       ctrl.appendChild(b);
     }
     bar.appendChild(ctrl);
+    bar.appendChild(account());
 
     // Breadcrumb: home > group > area > parent > page.
     let crumbs = '';
