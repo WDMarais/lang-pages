@@ -1,5 +1,5 @@
 {
- "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in six scene dialogues (standup, code review, testing and deploying, talking about the job, working with AI, maths and data); the dialogue lines (dm-standup/cr/ship/job/ai/math-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Later: study (board wdmarais.github.io/cv-chinese-and-visual step 4a). Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
+ "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in seven scene dialogues (standup, code review, testing and deploying, talking about the job, working with AI, maths and data, a friend's thesis); the dialogue lines (dm-standup/cr/ship/job/ai/math/study-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
  "set": "cn-dai-ma",
  "lang": "cn",
  "title": "代码",
@@ -566,6 +566,87 @@
   },
   {
    "s": "dm-sim-02-cn"
+  },
+  {
+   "w": "学士"
+  },
+  {
+   "s": "dm-bach-01-cn"
+  },
+  {
+   "w": "毕业"
+  },
+  {
+   "s": "dm-grad-01-cn"
+  },
+  {
+   "w": "论文"
+  },
+  {
+   "s": "dm-thesis-01-cn"
+  },
+  {
+   "w": "毕业论文"
+  },
+  {
+   "s": "dm-gthesis-01-cn"
+  },
+  {
+   "w": "背景"
+  },
+  {
+   "s": "dm-bg-01-cn"
+  },
+  {
+   "s": "dm-bg-02-cn"
+  },
+  {
+   "w": "基础"
+  },
+  {
+   "s": "dm-found-01-cn"
+  },
+  {
+   "s": "dm-found-02-cn"
+  },
+  {
+   "w": "卫星"
+  },
+  {
+   "s": "dm-sat-01-cn"
+  },
+  {
+   "w": "轨道"
+  },
+  {
+   "s": "dm-orbit-01-cn"
+  },
+  {
+   "s": "dm-orbit-02-cn"
+  },
+  {
+   "w": "太阳"
+  },
+  {
+   "s": "dm-sun-01-cn"
+  },
+  {
+   "w": "太阳帆"
+  },
+  {
+   "s": "dm-sail-01-cn"
+  },
+  {
+   "w": "物理"
+  },
+  {
+   "s": "dm-phys-01-cn"
+  },
+  {
+   "w": "控制"
+  },
+  {
+   "s": "dm-control-01-cn"
   }
  ]
 }

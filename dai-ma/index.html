@@ -20,9 +20,9 @@
 <header class="cover">
   <div class="cover-title">代码</div>
   <div class="cover-py">dàimǎ</div>
-  <div class="cover-sub">软件工程师的一天：站会、审查代码、测试和部署、介绍自己的工作、用大模型、数学和数据</div>
+  <div class="cover-sub">软件工程师的一天：站会、审查代码、测试和部署、介绍自己的工作、用大模型、数学和数据、朋友的毕业论文</div>
   <div class="cover-meta">
-    <span class="en">A software engineer's day: standup, code review, testing and deploying, talking about the job, working with AI, maths and data</span>
+    <span class="en">A software engineer's day: standup, code review, testing and deploying, talking about the job, working with AI, maths and data, a friend's thesis</span>
     <span class="zh-alt">对话 · 生词 · 聊一聊</span>
     · <a href="/graph/sentences/#deck:dai-ma">句图 <span class="en">sentence graph</span></a>
     · <a href="/jie-mian/">界面 <span class="en">the user's side of the screen</span></a>
@@ -113,7 +113,21 @@
   </div>
 </section>
 
-<section class="bg-white" data-toc="字的意思没变|Same idea">
+<section class="bg-white" data-toc="毕业论文|A thesis">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Scene 7 · a friend's thesis</span><span class="zh-alt">对话⑦</span></div>
+    <h2>毕业论文</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">A friend is finishing a thesis on satellite orbits: maths and physics, solar sails, and what comes after graduating.</span>
+      <span class="zh-alt">朋友在写毕业论文，写的是卫星的轨道：数学、物理、太阳帆，还有毕业以后做什么。</span>
+    </p>
+    <div id="scene-study"></div>
+    <div id="words-study"></div>
+  </div>
+</section>
+
+<section data-toc="字的意思没变|Same idea">
   <div class="wrap">
     <div class="sec-label"><span class="en">Same character, same idea</span><span class="zh-alt">生活里 → 工作上</span></div>
     <h2>字的意思没变</h2>
@@ -126,7 +140,7 @@
   </div>
 </section>
 
-<section data-toc="聊一聊|Talk">
+<section class="bg-white" data-toc="聊一聊|Talk">
   <div class="wrap">
     <div class="sec-label"><span class="en">Talk · about your own work</span><span class="zh-alt">聊一聊</span></div>
     <h2>你们呢？</h2>
@@ -138,12 +152,13 @@
       <li>你们要值班吗？多久轮换一次？<span class="en">Do you go on call? How often does it rotate?</span></li>
       <li>你工作上用大模型吗？用来做什么？<span class="en">Do you use large models at work? For what?</span></li>
       <li>你上学的时候学过微积分吗？现在还用吗？<span class="en">Did you study calculus at school? Do you still use it?</span></li>
+      <li>你大学学的是什么？毕业论文写的是什么？<span class="en">What did you study at university? What was your thesis about?</span></li>
       <li>你觉得你的工作有意思吗？为什么？<span class="en">Do you find your work interesting? Why?</span></li>
     </ul>
   </div>
 </section>
 
-<section class="bg-white" data-toc="字|Characters">
+<section data-toc="字|Characters">
   <div class="wrap">
     <div class="sec-label"><span class="en">Characters · how they're built</span><span class="zh-alt">字 · 看部件</span></div>
     <h2>义符和声符</h2>
@@ -184,6 +199,8 @@ window.CLASS_PAGE = {
       words: ['大模型', '模型', '输出', '提示词', '提示', '智能体', '编排', '排队', '数据污染', '训练数据', '训练', '数据', '编程', '输入', '失效', '效果', '用户', '智能手机'] },
     { id: 'math', who: 'wang me wang me wang me wang me wang me wang me',
       words: ['评分', '批改', '答案', '步骤', '部分分', '分布', '平均数', '中位数', '排名', '指标', '误导', '种子', '题型', '试卷', '下界', '数值', '微积分', '线性代数', '微分方程', '模拟'] },
+    { id: 'study', who: 'me friend me friend me friend me friend me friend me friend',
+      words: ['毕业论文', '毕业', '论文', '卫星', '轨道', '物理', '基础', '背景', '太阳帆', '太阳', '学士', '控制'] },
   ],
   kin: [
     ['isolate-01', 'isolate-02', '隔离：新来的鱼先和别的鱼分开，实例也和别的实例分开。'],
@@ -196,9 +213,12 @@ window.CLASS_PAGE = {
     ['expire-01', 'expire-02', '失效：以前能用，现在不能用了。'],
     ['seed-01', 'seed-02', '种子：花从种子开始，程序的输出也从种子开始。'],
     ['sim-01', 'sim-02', '模拟：不是真的，但是做得和真的一样。'],
+    ['found-01', 'found-02', '基础：房子从下面开始做，学东西也是这样。'],
+    ['bg-01', 'bg-02', '背景：照片后面的东西，也是一个人以前学过、做过的东西。'],
+    ['orbit-02', 'orbit-01', '轨道：火车走在轨道上，卫星也走在自己的轨道上。'],
   ],
 };
-renderLessonGlyphs('glyph-panel', [...'程软端序验值班轮团队流例审归插构架查核格检测离署脚规评配隔改始完找旧脑模型智编排训练据污染输失效户册亏夫卷均导布微性批拟指案步介界积线误骤']);
+renderLessonGlyphs('glyph-panel', [...'程软端序验值班轮团队流例审归插构架查核格检测离署脚规评配隔改始完找旧脑模型智编排训练据污染输失效户册亏夫卷均导布微性批拟指案步介界积线误骤卫其基帆控毕理础背轨阳']);
 </script>
 <script src="/shared/class-page.js"></script>
 </body>

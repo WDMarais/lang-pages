@@ -5854,6 +5854,947 @@
         "w:模拟"
       ],
       "others": []
+    },
+    {
+      "id": "w:学士",
+      "kind": "word",
+      "faces": [
+        "w:学士#read"
+      ],
+      "text": "学士",
+      "reading": "xuéshì",
+      "gloss": "bachelor's degree",
+      "audio": "cn/xue2shi4",
+      "photos": []
+    },
+    {
+      "id": "g:学",
+      "kind": "glyph",
+      "faces": [
+        "g:学#parts",
+        "g:学#write"
+      ],
+      "text": "学",
+      "reading": "xué",
+      "gloss": "to study; learning",
+      "note": "学习、学生、大学 · 繁: 學",
+      "parts": [
+        {
+          "g": "龸",
+          "reading": "",
+          "gloss": "\"study\" top component (学/覚 top)"
+        },
+        {
+          "g": "子",
+          "reading": "zǐ",
+          "gloss": "child; son"
+        }
+      ],
+      "audio": "cn/xue2"
+    },
+    {
+      "id": "g:士",
+      "kind": "glyph",
+      "faces": [
+        "g:士#write"
+      ],
+      "text": "士",
+      "reading": "shì",
+      "gloss": "scholar",
+      "note": "康熙部首 33",
+      "parts": [
+        {
+          "g": "十",
+          "reading": "shí",
+          "gloss": "ten"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/shi4"
+    },
+    {
+      "id": "s:dm-bach-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-bach-01-cn#hear"
+      ],
+      "text": "她读了四年大学，有了学士学位。",
+      "en": "After four years at university she has a bachelor's degree.",
+      "audio": "sent/cn-0f81916279",
+      "photos": [],
+      "words": [
+        "w:学士"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:毕业",
+      "kind": "word",
+      "faces": [
+        "w:毕业#read"
+      ],
+      "text": "毕业",
+      "reading": "bìyè",
+      "gloss": "to graduate",
+      "audio": "cn/bi4ye4",
+      "photos": []
+    },
+    {
+      "id": "g:毕",
+      "kind": "glyph",
+      "faces": [
+        "g:毕#parts",
+        "g:毕#write"
+      ],
+      "text": "毕",
+      "reading": "bì",
+      "gloss": "to finish",
+      "note": "毕业 · 比 + 十 · 繁体作畢",
+      "parts": [
+        {
+          "g": "比",
+          "reading": "bǐ",
+          "gloss": "compare"
+        },
+        {
+          "g": "十",
+          "reading": "shí",
+          "gloss": "ten"
+        }
+      ],
+      "audio": "cn/bi4"
+    },
+    {
+      "id": "g:业",
+      "kind": "glyph",
+      "faces": [
+        "g:业#write"
+      ],
+      "text": "业",
+      "reading": "yè",
+      "gloss": "industry; occupation; karma",
+      "note": "职业、工业、毕业 · 潘达尼斯记作「绽放 bloom」",
+      "parts": [
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/ye4"
+    },
+    {
+      "id": "s:dm-grad-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-grad-01-cn#hear"
+      ],
+      "text": "他去年大学毕业了。",
+      "en": "He graduated from university last year.",
+      "audio": "sent/cn-372d91e0aa",
+      "photos": [],
+      "words": [
+        "w:毕业"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:论文",
+      "kind": "word",
+      "faces": [
+        "w:论文#read"
+      ],
+      "text": "论文",
+      "reading": "lùnwén",
+      "gloss": "thesis; paper",
+      "audio": "cn/lun4wen2",
+      "photos": []
+    },
+    {
+      "id": "g:文",
+      "kind": "glyph",
+      "faces": [
+        "g:文#write"
+      ],
+      "text": "文",
+      "reading": "wén",
+      "gloss": "writing; script; language",
+      "note": "康熙部首 67 · 象形（交错的花纹）· 文字、文化、语文",
+      "parts": [
+        {
+          "g": "亠",
+          "reading": "tóu",
+          "gloss": "lid (top component)"
+        },
+        {
+          "g": "乂",
+          "reading": "yì",
+          "gloss": "mow; govern (cross-shaped component)"
+        }
+      ],
+      "audio": "cn/wen2"
+    },
+    {
+      "id": "s:dm-thesis-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-thesis-01-cn#hear"
+      ],
+      "text": "我的论文写了半年。",
+      "en": "My thesis took half a year to write.",
+      "audio": "sent/cn-1d8364f9db",
+      "photos": [],
+      "words": [
+        "w:论文"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:毕业论文",
+      "kind": "word",
+      "faces": [
+        "w:毕业论文#read"
+      ],
+      "text": "毕业论文",
+      "reading": "bìyèlùnwén",
+      "gloss": "graduation thesis",
+      "audio": "cn/bi4ye4lun4wen2",
+      "photos": []
+    },
+    {
+      "id": "s:dm-gthesis-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-gthesis-01-cn#hear"
+      ],
+      "text": "毕业以前要写毕业论文。",
+      "en": "Before graduating you have to write a thesis.",
+      "audio": "sent/cn-37208acd0d",
+      "photos": [],
+      "words": [
+        "w:毕业论文",
+        "w:毕业"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:背景",
+      "kind": "word",
+      "faces": [
+        "w:背景#read"
+      ],
+      "text": "背景",
+      "reading": "bèijǐng",
+      "gloss": "background",
+      "audio": "cn/bei4jing3",
+      "photos": []
+    },
+    {
+      "id": "g:背",
+      "kind": "glyph",
+      "faces": [
+        "g:背#parts",
+        "g:背#write"
+      ],
+      "text": "背",
+      "reading": "bèi",
+      "gloss": "the back; to memorise",
+      "note": "后背、背景、背书 · 北 + 月(肉)",
+      "parts": [
+        {
+          "g": "北",
+          "reading": "běi",
+          "gloss": "north"
+        },
+        {
+          "g": "月",
+          "reading": "yuè",
+          "gloss": "moon; month"
+        }
+      ],
+      "audio": "cn/bei4"
+    },
+    {
+      "id": "g:景",
+      "kind": "glyph",
+      "faces": [
+        "g:景#parts",
+        "g:景#write"
+      ],
+      "text": "景",
+      "reading": "jǐng",
+      "gloss": "view, scenery",
+      "note": "风景、景色 · 日 + 京 jīng",
+      "parts": [
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "京",
+          "reading": "jīng",
+          "gloss": "capital (city)"
+        }
+      ],
+      "audio": "cn/jing3"
+    },
+    {
+      "id": "s:dm-bg-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-bg-01-cn#hear"
+      ],
+      "text": "这张照片的背景是大海。",
+      "en": "The background of this photo is the sea.",
+      "audio": "sent/cn-bcccd8aff4",
+      "photos": [],
+      "words": [
+        "w:背景"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-bg-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-bg-02-cn#hear"
+      ],
+      "text": "你是什么背景？我是学物理的。",
+      "en": "What's your background? I studied physics.",
+      "audio": "sent/cn-d3f7013099",
+      "photos": [],
+      "words": [
+        "w:背景",
+        "w:物理"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:基础",
+      "kind": "word",
+      "faces": [
+        "w:基础#read"
+      ],
+      "text": "基础",
+      "reading": "jīchǔ",
+      "gloss": "foundation; basics",
+      "audio": "cn/ji1chu3",
+      "photos": []
+    },
+    {
+      "id": "g:基",
+      "kind": "glyph",
+      "faces": [
+        "g:基#parts",
+        "g:基#write"
+      ],
+      "text": "基",
+      "reading": "jī",
+      "gloss": "base; foundation",
+      "note": "基础、基本 · 其 + 土",
+      "parts": [
+        {
+          "g": "其",
+          "reading": "qí",
+          "gloss": "its; that"
+        },
+        {
+          "g": "土",
+          "reading": "tǔ",
+          "gloss": "earth; soil"
+        }
+      ],
+      "audio": "cn/ji1"
+    },
+    {
+      "id": "g:础",
+      "kind": "glyph",
+      "faces": [
+        "g:础#parts",
+        "g:础#write"
+      ],
+      "text": "础",
+      "reading": "chǔ",
+      "gloss": "plinth; foundation stone",
+      "note": "基础 · 石 + 出 · 繁体作礎",
+      "parts": [
+        {
+          "g": "石",
+          "reading": "shí",
+          "gloss": "stone"
+        },
+        {
+          "g": "出",
+          "reading": "chū",
+          "gloss": "to go out; exit"
+        }
+      ],
+      "audio": "cn/chu3"
+    },
+    {
+      "id": "s:dm-found-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-found-01-cn#hear"
+      ],
+      "text": "房子的基础要做好。",
+      "en": "A house's foundation has to be done well.",
+      "audio": "sent/cn-f44bf290f8",
+      "photos": [],
+      "words": [
+        "w:基础"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-found-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-found-02-cn#hear"
+      ],
+      "text": "数学是物理的基础。",
+      "en": "Maths is the foundation of physics.",
+      "audio": "sent/cn-1435b2c814",
+      "photos": [],
+      "words": [
+        "w:基础",
+        "w:物理"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:卫星",
+      "kind": "word",
+      "faces": [
+        "w:卫星#read"
+      ],
+      "text": "卫星",
+      "reading": "wèixīng",
+      "gloss": "satellite",
+      "audio": "cn/wei4xing1",
+      "photos": []
+    },
+    {
+      "id": "g:卫",
+      "kind": "glyph",
+      "faces": [
+        "g:卫#parts",
+        "g:卫#write"
+      ],
+      "text": "卫",
+      "reading": "wèi",
+      "gloss": "to guard; to defend",
+      "note": "卫星、保卫、卫生 · 卩 + 一 · 繁体作衛",
+      "parts": [
+        {
+          "g": "卩",
+          "reading": "jié",
+          "gloss": "seal"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        }
+      ],
+      "audio": "cn/wei4"
+    },
+    {
+      "id": "g:星",
+      "kind": "glyph",
+      "faces": [
+        "g:星#parts",
+        "g:星#write"
+      ],
+      "text": "星",
+      "reading": "xīng",
+      "gloss": "star",
+      "note": "星星、明星、星期 · 日 + 生（生表声）",
+      "parts": [
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "生",
+          "reading": "shēng",
+          "gloss": "life"
+        }
+      ],
+      "audio": "cn/xing1"
+    },
+    {
+      "id": "s:dm-sat-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-sat-01-cn#hear"
+      ],
+      "text": "月亮也是一个卫星。",
+      "en": "The moon is a satellite too.",
+      "audio": "sent/cn-ddd72d430f",
+      "photos": [],
+      "words": [
+        "w:卫星"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:轨道",
+      "kind": "word",
+      "faces": [
+        "w:轨道#read"
+      ],
+      "text": "轨道",
+      "reading": "guǐdào",
+      "gloss": "orbit; track",
+      "audio": "cn/gui3dao4",
+      "photos": []
+    },
+    {
+      "id": "g:轨",
+      "kind": "glyph",
+      "faces": [
+        "g:轨#parts",
+        "g:轨#write"
+      ],
+      "text": "轨",
+      "reading": "guǐ",
+      "gloss": "rail track; rut",
+      "note": "轨道、铁轨 · 车 + 九 · 繁体作軌",
+      "parts": [
+        {
+          "g": "车",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "九",
+          "reading": "jiǔ",
+          "gloss": "nine"
+        }
+      ],
+      "audio": "cn/gui3"
+    },
+    {
+      "id": "g:道",
+      "kind": "glyph",
+      "faces": [
+        "g:道#parts",
+        "g:道#write"
+      ],
+      "text": "道",
+      "reading": "dào",
+      "gloss": "road; way; to say",
+      "note": "知道、味道、一道菜 · 辶 + 首",
+      "parts": [
+        {
+          "g": "辶",
+          "reading": "",
+          "gloss": "walk (radical form)"
+        },
+        {
+          "g": "首",
+          "reading": "shǒu",
+          "gloss": "head"
+        }
+      ],
+      "audio": "cn/dao4"
+    },
+    {
+      "id": "s:dm-orbit-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-orbit-01-cn#hear"
+      ],
+      "text": "卫星在天上的轨道上飞。",
+      "en": "A satellite flies along its orbit in the sky.",
+      "audio": "sent/cn-45be686776",
+      "photos": [],
+      "words": [
+        "w:卫星",
+        "w:轨道"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-orbit-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-orbit-02-cn#hear"
+      ],
+      "text": "火车在轨道上开。",
+      "en": "The train runs on the track.",
+      "audio": "sent/cn-40d0421e10",
+      "photos": [],
+      "words": [
+        "w:轨道"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:太阳",
+      "kind": "word",
+      "faces": [
+        "w:太阳#read",
+        "w:太阳#sense",
+        "w:太阳#see"
+      ],
+      "text": "太阳",
+      "reading": "tàiyáng",
+      "gloss": "the sun",
+      "audio": "cn/tai4yang2",
+      "photos": [
+        {
+          "file": "sun-01.webp",
+          "credit": "Khanahmedsam",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bright_Shades_Of_Sky_Ans_Sparkling_Sun_,_Aligarh.jpg"
+        },
+        {
+          "file": "sun-02.webp",
+          "credit": "NASA/SDO (AIA)",
+          "license": "Public Domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+        },
+        {
+          "file": "sun-03.webp",
+          "credit": "Evan Lovely",
+          "license": "CC BY 2.0",
+          "source": "https://www.flickr.com/photos/evanlovely/36352379900/"
+        },
+        {
+          "file": "sun-04.webp",
+          "credit": "Path slopu",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sun_at_noon.jpg"
+        },
+        {
+          "file": "sun-05.webp",
+          "credit": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunlight_through_clouds_and_view_of_Ginkaku-ji_Temple_from_above,_Kyoto,_Japan.jpg"
+        },
+        {
+          "file": "sun-08.webp",
+          "credit": "Hefin Owen",
+          "license": "CC BY-SA 2.0",
+          "source": "https://www.flickr.com/photos/47515486@N05/44915210774/"
+        }
+      ]
+    },
+    {
+      "id": "g:太",
+      "kind": "glyph",
+      "faces": [
+        "g:太#parts",
+        "g:太#write"
+      ],
+      "text": "太",
+      "reading": "tài",
+      "gloss": "excessively; too; very",
+      "note": "大 + 丶（点）· 太阳、太太、太子 · 指事（大而有加）",
+      "parts": [
+        {
+          "g": "大",
+          "reading": "dà",
+          "gloss": "big; huge; large"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        }
+      ],
+      "audio": "cn/tai4"
+    },
+    {
+      "id": "g:阳",
+      "kind": "glyph",
+      "faces": [
+        "g:阳#parts",
+        "g:阳#write"
+      ],
+      "text": "阳",
+      "reading": "yáng",
+      "gloss": "sunny side; sun",
+      "note": "太阳、阳光 · 阝(阜, 土山) + 日 · 繁体作陽",
+      "parts": [
+        {
+          "g": "阝",
+          "reading": "yì",
+          "gloss": "city; town (radical)"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        }
+      ],
+      "audio": "cn/yang2"
+    },
+    {
+      "id": "s:dm-sun-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-sun-01-cn#hear"
+      ],
+      "text": "太阳从东边出来。",
+      "en": "The sun comes up in the east.",
+      "audio": "sent/cn-d3eb1dee4e",
+      "photos": [],
+      "words": [
+        "w:太阳"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:太阳帆",
+      "kind": "word",
+      "faces": [
+        "w:太阳帆#read"
+      ],
+      "text": "太阳帆",
+      "reading": "tàiyángfān",
+      "gloss": "solar sail",
+      "audio": "cn/tai4yang2fan1",
+      "photos": []
+    },
+    {
+      "id": "g:帆",
+      "kind": "glyph",
+      "faces": [
+        "g:帆#parts",
+        "g:帆#write"
+      ],
+      "text": "帆",
+      "reading": "fān",
+      "gloss": "sail",
+      "note": "帆、帆船、太阳帆 · 巾 + 凡(几 丶)",
+      "parts": [
+        {
+          "g": "巾",
+          "reading": "jīn",
+          "gloss": "cloth"
+        },
+        {
+          "g": "几",
+          "reading": "jī",
+          "gloss": "table"
+        },
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        }
+      ],
+      "audio": "cn/fan1"
+    },
+    {
+      "id": "s:dm-sail-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-sail-01-cn#hear"
+      ],
+      "text": "太阳帆用太阳光推着走，不用油。",
+      "en": "A solar sail is pushed along by sunlight and needs no fuel.",
+      "audio": "sent/cn-f9904af36e",
+      "photos": [],
+      "words": [
+        "w:太阳帆",
+        "w:太阳"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:物理",
+      "kind": "word",
+      "faces": [
+        "w:物理#read"
+      ],
+      "text": "物理",
+      "reading": "wùlǐ",
+      "gloss": "physics",
+      "audio": "cn/wu4li3",
+      "photos": []
+    },
+    {
+      "id": "g:物",
+      "kind": "glyph",
+      "faces": [
+        "g:物#parts",
+        "g:物#write"
+      ],
+      "text": "物",
+      "reading": "wù",
+      "gloss": "thing; object",
+      "note": "东西 vs 物：动物、礼物、物理",
+      "parts": [
+        {
+          "g": "牛",
+          "reading": "niú",
+          "gloss": "cow; ox"
+        },
+        {
+          "g": "勿",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/wu4"
+    },
+    {
+      "id": "g:理",
+      "kind": "glyph",
+      "faces": [
+        "g:理#parts",
+        "g:理#write"
+      ],
+      "text": "理",
+      "reading": "lǐ",
+      "gloss": "reason; pattern; to put in order",
+      "note": "物理、道理、理解 · 王(玉) + 里",
+      "parts": [
+        {
+          "g": "王",
+          "reading": "wáng",
+          "gloss": "king"
+        },
+        {
+          "g": "里",
+          "reading": "lǐ",
+          "gloss": "village"
+        }
+      ],
+      "audio": "cn/li3"
+    },
+    {
+      "id": "s:dm-phys-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-phys-01-cn#hear"
+      ],
+      "text": "我上学的时候物理最好。",
+      "en": "At school physics was my best subject.",
+      "audio": "sent/cn-6ae9fbab53",
+      "photos": [],
+      "words": [
+        "w:物理"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:控制",
+      "kind": "word",
+      "faces": [
+        "w:控制#read"
+      ],
+      "text": "控制",
+      "reading": "kòngzhì",
+      "gloss": "to control",
+      "audio": "cn/kong4zhi4",
+      "photos": []
+    },
+    {
+      "id": "g:控",
+      "kind": "glyph",
+      "faces": [
+        "g:控#parts",
+        "g:控#write"
+      ],
+      "text": "控",
+      "reading": "kòng",
+      "gloss": "to control; to accuse",
+      "note": "控制、遥控 · 扌 + 空",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "空",
+          "reading": "kōng",
+          "gloss": "sky; air; empty"
+        }
+      ],
+      "audio": "cn/kong4"
+    },
+    {
+      "id": "g:制",
+      "kind": "glyph",
+      "faces": [
+        "g:制#parts",
+        "g:制#write"
+      ],
+      "text": "制",
+      "reading": "zhì",
+      "gloss": "to manufacture; system; to control",
+      "note": "制造、制度、控制 · ⿰(⿻𠂉巾)刂 · 左上部无独立字头，故只列 巾 刂",
+      "parts": [
+        {
+          "g": "𠂉",
+          "reading": "",
+          "gloss": "pie-heng component"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "巾",
+          "reading": "jīn",
+          "gloss": "cloth"
+        },
+        {
+          "g": "刂",
+          "reading": "",
+          "gloss": "knife radical (side form of 刀)"
+        }
+      ],
+      "audio": "cn/zhi4"
+    },
+    {
+      "id": "s:dm-control-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-control-01-cn#hear"
+      ],
+      "text": "这个程序控制机器的开和关。",
+      "en": "This program controls the machine switching on and off.",
+      "audio": "sent/cn-73dfc7d5e3",
+      "photos": [],
+      "words": [
+        "w:程序",
+        "w:控制"
+      ],
+      "others": []
     }
   ]
 }
