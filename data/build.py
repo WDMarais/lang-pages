@@ -4,7 +4,7 @@
 
     python3 data/build.py [--no-audio] [--no-check]
 
-    symbols → graph → pages → phonetics → audio (+prune) → check-source
+    symbols → graph → pages → phonetics → audio (+prune) → page list → check-source
 
 Run this after ANY edit under data/symbols/ or to data/words.json. The steps have a
 strict linear order with no back-edge (each reads the source of truth, not a peer's
@@ -37,6 +37,7 @@ STEPS = [
     ("atoms", "build-atoms.py", []),
     ("decks", "build-word-deck.py", []),
     ("audio", "gen-audio.py", ["--prune"]),
+    ("page-list", "check-pages.py", []),
     ("check", "check-source.py", []),
 ]
 

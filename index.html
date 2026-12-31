@@ -6,8 +6,11 @@
 <title>中文学习</title>
 <link rel="stylesheet" href="shared/base.css">
 <link rel="stylesheet" href="shared/landing.css">
+<link rel="stylesheet" href="/shared/hub.css">
+<script src="/shared/nav.js" defer></script>
+<script src="/shared/hub.js" defer></script>
 </head>
-<body>
+<body class="hide-en">
 
 <header class="cover">
   <div class="cover-masthead">自学指南</div>
@@ -17,185 +20,7 @@
   <div class="cover-meta">2026</div>
 </header>
 
-<section class="bg-white">
-  <div class="wrap">
-    <div class="sec-label">Modules</div>
-    <h2>学习模块</h2>
-    <div class="sec-rule"></div>
-
-    <div class="module-grid">
-
-      <a class="module-card" href="/srs/" style="border-top-color: var(--green)">
-        <div class="mc-hanzi">复习</div>
-        <div class="mc-py">fùxí</div>
-        <div class="mc-en">Review</div>
-        <div class="mc-desc">每个卡组一块：认识了多少，下一轮什么时候。Every deck in one place (虫, the Russian and Arabic letters): what you know, and whether a short round is ready.</div>
-      </a>
-
-      <a class="module-card" href="/strokes/">
-        <div class="mc-hanzi">笔画</div>
-        <div class="mc-py">bǐhuà</div>
-        <div class="mc-en">Basic Strokes</div>
-        <div class="mc-desc">基础单笔，中日对照，附笔顺动画与发音。The 8 basic strokes, Chinese and Japanese side by side, with stroke-order animation and audio.</div>
-      </a>
-
-      <a class="module-card" href="/kangxi/">
-        <div class="mc-hanzi">部首</div>
-        <div class="mc-py">bùshǒu</div>
-        <div class="mc-en">Kangxi Radicals</div>
-        <div class="mc-desc">康熙 214 部首，每个配上所指实物的照片、笔顺动画与中日读音。The 214 Kangxi radicals, each shown with photos of what it stands for, stroke-order animation and Chinese + Japanese readings.</div>
-      </a>
-
-      <a class="module-card" href="/characters/">
-        <div class="mc-hanzi">单字</div>
-        <div class="mc-py">dānzì</div>
-        <div class="mc-en">Characters</div>
-        <div class="mc-desc">能独立成字的单字，由部件搭成；合体字（泉、線）只在此出现。Standalone characters built from the radicals — composite characters (泉, 線) live here.</div>
-      </a>
-
-      <a class="module-card" href="/cn/">
-        <div class="mc-hanzi">中文</div>
-        <div class="mc-py">zhōngwén</div>
-        <div class="mc-en">Chinese, One at a Time</div>
-        <div class="mc-desc">一次一个字，放大来看——拼音（多音字列出每个读音）、繁体、意思和词语，附发音。One character at a time, big: pinyin (every reading of a polyphone), traditional form, meaning and words, with audio.</div>
-      </a>
-
-      <a class="module-card" href="/jp/">
-        <div class="mc-hanzi">日本語</div>
-        <div class="mc-py">nihongo</div>
-        <div class="mc-en">Japanese, One at a Time</div>
-        <div class="mc-desc">一次一个字，日文写法（两 → 両）——音读、训读、意思和词语，附发音。One kanji at a time, written the Japanese way (两 → 両): on and kun readings, meaning and words, with audio.</div>
-      </a>
-
-      <a class="module-card" href="/numerals/">
-        <div class="mc-hanzi">数字</div>
-        <div class="mc-py">shùzì</div>
-        <div class="mc-en">Numbers</div>
-        <div class="mc-desc">一到十的量感（点阵与「正」字计数），万进制的位，以及把数字拆成字的组合规则。The quantity behind 1–10 (dots + 正 tally), the 万-grouped places, and a builder that decomposes any number into its characters.</div>
-      </a>
-
-      <a class="module-card" href="/yan-se/">
-        <div class="mc-hanzi">颜色</div>
-        <div class="mc-py">yánsè</div>
-        <div class="mc-en">Colours</div>
-        <div class="mc-desc">浅 × 深 × 十色 — 深浅修饰词与裁剪字学。Colour swatches with 浅/深 modifier pattern and 裁 character study.</div>
-      </a>
-
-      <a class="module-card" href="/xi-zhuang/">
-        <div class="mc-hanzi">西装定制</div>
-        <div class="mc-py">xī zhuāng dìng zhì</div>
-        <div class="mc-en">Bespoke Tailoring</div>
-        <div class="mc-desc">布料市场 — 选料、量体、改衣。Fabric market vocabulary: choosing fabric, measurements, alterations.</div>
-      </a>
-
-      <a class="module-card" href="/chu-fang/">
-        <div class="mc-hanzi">下厨房</div>
-        <div class="mc-py">xià chúfáng</div>
-        <div class="mc-en">Cooking Series</div>
-        <div class="mc-desc">照着菜谱做两道菜 — 宫保鸡丁（辣）与麻油蛋炒饭（温），共享一套厨房词。Two dishes cooked from recipes — Kung Pao (heat) and sesame-oil egg fried rice (warmth), sharing one kitchen vocabulary.</div>
-      </a>
-
-      <a class="module-card" href="/xue-hanzi/">
-        <div class="mc-hanzi">学汉字</div>
-        <div class="mc-py">xué hànzì</div>
-        <div class="mc-en">Learning Chinese</div>
-        <div class="mc-desc">复习课的十三个词 — 听懂课上的话（听·懂·告诉）、把字写好（书法·写·练），加上「听得懂/听不懂」的可能补语。Thirteen review words: understanding the lesson, writing the characters, and the 听得懂/听不懂 potential complement.</div>
-      </a>
-
-      <a class="module-card" href="/liang-ge-wen-ti/">
-        <div class="mc-hanzi">两个问题</div>
-        <div class="mc-py">liǎng ge wèntí</div>
-        <div class="mc-en">A Complaint Letter</div>
-        <div class="mc-desc">一封客气的投诉信 — 少了四箱货，一箱颜色太深；看他怎么一步一步说「不满意」，再看图说一说换货的故事。A polite business complaint: four boxes missing, one too dark. How the letter says "not satisfied" step by step, then a picture story to retell.</div>
-      </a>
-
-      <a class="module-card" href="/bu-man/">
-        <div class="mc-hanzi">不满</div>
-        <div class="mc-py">bùmǎn</div>
-        <div class="mc-en">Complaining today</div>
-        <div class="mc-desc">先投诉，再吐槽 — 在 App 里找客服、「转人工」，然后跟朋友说。每个情况两张图：正式的说法和口语。A complaint goes through a channel first (the shop's chat, a hotline), then gets told to a friend: two pictures per situation, formal and casual.</div>
-      </a>
-
-      <a class="module-card" href="/chong/">
-        <div class="mc-hanzi">虫</div>
-        <div class="mc-py">chóng</div>
-        <div class="mc-en">Bugs</div>
-        <div class="mc-desc">蜜蜂、蚂蚁、蜘蛛、蝴蝶 — 群居的、爬的、咬人的、飞的；一生和身体；故事和历史。Bees, ants, spiders, butterflies: a photo for every bug word, the life cycle, the body, and the stories.</div>
-      </a>
-
-      <a class="module-card" href="/scene/">
-        <div class="mc-hanzi">场景</div>
-        <div class="mc-py">chǎngjǐng</div>
-        <div class="mc-en">Shapes and places</div>
-        <div class="mc-desc">看图说话 — 一个红色的大三角形；红色的圆在蓝色的正方形上边。Pick shape, size, colour and position; see the word order (数量 → 颜色 → 大小 → 形状) and the 在 / 有 sentence pair.</div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<section class="bg-white">
-  <div class="wrap">
-    <div class="sec-label">Phonetics</div>
-    <h2>语音</h2>
-    <div class="sec-rule"></div>
-
-    <div class="module-grid">
-
-      <a class="module-card" href="/tones/">
-        <div class="mc-hanzi">声调</div>
-        <div class="mc-py">shēngdiào</div>
-        <div class="mc-en">The Four Tones</div>
-        <div class="mc-desc">同一音节，四个声调，四个字——附音高曲线与 mā/má/mǎ/mà 示范。One syllable, four tones, four words, with pitch-contour diagrams and audio.</div>
-      </a>
-
-      <a class="module-card" href="/zhuyin/">
-        <div class="mc-hanzi">注音·拼音</div>
-        <div class="mc-py">zhùyīn · pīnyīn</div>
-        <div class="mc-en">Bopomofo &amp; Syllable Bank</div>
-        <div class="mc-desc">注音符号字母表，加上可枚举的音节库——每个汉字用到的声音，各录一次。The Bopomofo alphabet plus the enumerable syllable bank — every sound our characters use, voiced once.</div>
-      </a>
-
-      <a class="module-card" href="/kana/">
-        <div class="mc-hanzi">かな</div>
-        <div class="mc-py">kana</div>
-        <div class="mc-en">Hiragana &amp; Katakana</div>
-        <div class="mc-desc">日语的音一览——五十音、濁音、拗音，平假名与片假名互换。The mora bank: gojūon, dakuten and yōon, flipping between hiragana and katakana.</div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-label">Reference</div>
-    <h2>开发参考</h2>
-    <div class="sec-rule"></div>
-    <div class="module-grid">
-      <a class="module-card" href="/ui/" style="border-top-color: var(--gold)">
-        <div class="mc-hanzi">组件库</div>
-        <div class="mc-py">zǔjiàn kù</div>
-        <div class="mc-en">UI Component Library</div>
-        <div class="mc-desc">设计变量、词卡、段落、交互组件——所有构建模块一览。Design tokens, vocab cards, passage blocks and interactive components.</div>
-      </a>
-
-      <a class="module-card" href="/glyph/" style="border-top-color: var(--gold)">
-        <div class="mc-hanzi">字</div>
-        <div class="mc-py">zì</div>
-        <div class="mc-en">Glyph Dossier</div>
-        <div class="mc-desc">输入一个字，看图里关于它的一切——形、易混、部件、出现于、义、素材。One glyph in, everything the graph knows about it out — shape, confusables, parts, meaning, assets.</div>
-      </a>
-
-      <a class="module-card" href="/graph/" style="border-top-color: var(--gold)">
-        <div class="mc-hanzi">字形图</div>
-        <div class="mc-py">zìxíng tú</div>
-        <div class="mc-en">Character Graph</div>
-        <div class="mc-desc">内容图的调试视图——覆盖率、结构不变量、前沿清单，以及字的邻域。A debug view over the content graph: coverage, invariants, frontier worklist, and a glyph's neighbourhood.</div>
-      </a>
-    </div>
-  </div>
-</section>
+<main id="hub" data-group="home"><p class="hub-loading">…</p></main>
 
 <footer>
   <div>中文学习 · 2026</div>

@@ -68,10 +68,22 @@ ROUTES = [
 ]
 
 
+# The private checkouts, at the paths nginx aliases them to (no login locally).
+ALIASES = [
+    ("/class/", "/addons/lessons/web/"),
+    ("/wk/", "/addons/wanikani/web/"),
+    ("/pd/", "/addons/pandanese/web/"),
+]
+
+
 class Handler(SimpleHTTPRequestHandler):
     def route(self):
         """Point self.path at a route's template when the request names no real file."""
         path, sep, query = self.path.partition("?")
+        for served, folder in ALIASES:
+            if path.startswith(served):
+                path = folder + path[len(served):]
+                self.path = path + sep + query
         local = urllib.parse.unquote(path)
         for pattern, template in ROUTES:
             if pattern.match(local) and not (ROOT / local.lstrip("/")).is_file():

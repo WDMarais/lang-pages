@@ -1,0 +1,75 @@
+{
+  "_doc": "The site's page list: the source for the top bar (shared/nav.js), the group pages (/topics/ /script/ /sound/ /tools/) and the landing page. One entry per page. Fields: url; group (a groups id); area (topics only); zh, en (title; en is shown only when English is on); blurb (one line, Chinese); img (card picture); deck (an srs/decks name: the card links its review deck); parent (url of the page it belongs under); menu false keeps a page out of the bar and the group pages (sub-pages, templates, dev tools) but still names its group for the breadcrumb. Private pages are NOT listed here: they live in addons/lessons/web/pages.json, served behind the /class/ login. data/check-pages.py fails the build when a page on disk has no entry.",
+  "groups": [
+    { "id": "review", "zh": "复习", "en": "Review", "hub": "/srs/", "blurb": "每个卡组一块：认识了多少，下一轮什么时候。" },
+    { "id": "script", "zh": "文字", "en": "Script", "hub": "/script/", "blurb": "字是怎么搭起来的：笔画、部首、单字，还有数字和颜色这些表示东西的办法。" },
+    { "id": "sound", "zh": "声音", "en": "Sound", "hub": "/sound/", "blurb": "声调、注音和拼音、日语的假名：每个音录一次。" },
+    { "id": "topics", "zh": "话题", "en": "Topics", "hub": "/topics/", "blurb": "按生活里的事分：做饭、买东西、上班、上课、身边的东西。" },
+    { "id": "class", "zh": "课堂", "en": "Class", "hub": "/class/", "private": true, "blurb": "上课的课文，自己用。" },
+    { "id": "tools", "zh": "工具", "en": "Tools", "hub": "/tools/", "blurb": "查一个字、看内容图、看图说话的场景，还有组件库和图片来源。" }
+  ],
+  "areas": [
+    { "id": "food", "zh": "吃", "en": "Food", "blurb": "做饭、点菜、在饭店" },
+    { "id": "shop", "zh": "买东西", "en": "Shopping", "blurb": "买东西、换货、投诉" },
+    { "id": "work", "zh": "工作", "en": "Work", "blurb": "上班说的话" },
+    { "id": "study", "zh": "学习", "en": "Study", "blurb": "上课、学汉字" },
+    { "id": "world", "zh": "身边", "en": "Around you", "blurb": "身边的东西和动物" }
+  ],
+  "pages": [
+    { "url": "/", "group": "home", "zh": "中文学习", "en": "Home", "menu": false },
+    { "url": "/migrate.html", "group": "home", "zh": "搬家", "en": "Move saved work", "menu": false },
+
+    { "url": "/srs/", "group": "review", "zh": "复习", "en": "All decks", "blurb": "每个卡组一块：认识了多少，下一轮什么时候。" },
+    { "url": "/srs/notes.html", "group": "review", "zh": "卡片笔记", "en": "Card notes", "blurb": "复习时给卡片写的笔记。" },
+    { "url": "/srs/words.html", "group": "review", "zh": "复习", "en": "Word round", "parent": "/srs/", "menu": false },
+    { "url": "/srs/letters.html", "group": "review", "zh": "复习", "en": "Letter round", "parent": "/srs/", "menu": false },
+
+    { "url": "/script/", "group": "script", "zh": "文字", "en": "Script", "menu": false },
+    { "url": "/strokes/", "group": "script", "zh": "笔画", "en": "Basic strokes", "blurb": "基础单笔，中日对照，附笔顺动画与发音。" },
+    { "url": "/kangxi/", "group": "script", "zh": "部首", "en": "Kangxi radicals", "blurb": "康熙 214 部首，每个配上所指实物的照片、笔顺动画与中日读音。" },
+    { "url": "/kangxi/radical.html", "group": "script", "zh": "部首", "en": "One radical", "parent": "/kangxi/", "menu": false, "match": "^/kangxi/[^/.]+/?$" },
+    { "url": "/radicals/", "group": "script", "zh": "部首", "en": "Radicals (moved)", "parent": "/kangxi/", "menu": false },
+    { "url": "/characters/", "group": "script", "zh": "单字", "en": "Characters", "blurb": "能独立成字的单字，由部件搭成。" },
+    { "url": "/cn/", "group": "script", "zh": "中文", "en": "One at a time", "blurb": "一次一个字，放大来看：拼音、繁体、意思和词语，附发音。" },
+    { "url": "/jp/", "group": "script", "zh": "日本語", "en": "Kanji one at a time", "blurb": "一次一个字，日文写法：音读、训读、意思和词语，附发音。" },
+    { "url": "/numerals/", "group": "script", "zh": "数字", "en": "Numbers", "blurb": "一到十的量感，万进制的位，以及把数字拆成字的组合规则。" },
+    { "url": "/yan-se/", "group": "script", "zh": "颜色", "en": "Colours", "blurb": "浅、深和十种颜色：深浅修饰词与裁剪字学。" },
+    { "url": "/srs/letters.html?deck=ru", "group": "script", "zh": "Русский", "en": "Russian letters", "blurb": "俄语字母：一个字母一张卡。", "deck": "ru" },
+    { "url": "/srs/letters.html?deck=ar", "group": "script", "zh": "العربية", "en": "Arabic letters", "blurb": "阿拉伯语字母：一个字母一张卡。", "deck": "ar" },
+
+    { "url": "/sound/", "group": "sound", "zh": "声音", "en": "Sound", "menu": false },
+    { "url": "/tones/", "group": "sound", "zh": "声调", "en": "Tones", "blurb": "同一音节，四个声调，四个字，附音高曲线。" },
+    { "url": "/zhuyin/", "group": "sound", "zh": "注音", "en": "Bopomofo, syllables", "blurb": "注音符号字母表，加上每个汉字用到的音节，各录一次。" },
+    { "url": "/kana/", "group": "sound", "zh": "かな", "en": "Kana", "blurb": "日语的音一览：五十音、濁音、拗音，平假名与片假名。" },
+
+    { "url": "/topics/", "group": "topics", "zh": "话题", "en": "Topics", "menu": false },
+    { "url": "/chu-fang/", "group": "topics", "area": "food", "zh": "下厨房", "en": "Cooking", "blurb": "跟着做：三道菜，共享一套厨房词。", "img": "/yu-xiang-rou-si/img/ingredients-and-slicing-pork.jpeg" },
+    { "url": "/cha-cai/", "group": "topics", "area": "food", "zh": "炒菜", "en": "Kung pao", "parent": "/chu-fang/" },
+    { "url": "/chao-fan/", "group": "topics", "area": "food", "zh": "炒饭", "en": "Fried rice", "parent": "/chu-fang/" },
+    { "url": "/yu-xiang-rou-si/", "group": "topics", "area": "food", "zh": "鱼香肉丝", "en": "Shredded pork", "parent": "/chu-fang/" },
+    { "url": "/xi-zhuang/", "group": "topics", "area": "shop", "zh": "西装定制", "en": "Tailoring", "blurb": "布料市场：选料、量体、改衣。" },
+    { "url": "/liang-ge-wen-ti/", "group": "topics", "area": "shop", "zh": "两个问题", "en": "Complaint letter", "blurb": "一封客气的投诉信：少了四箱货，一箱颜色太深。", "img": "/liang-ge-wen-ti/img/panels.jpg" },
+    { "url": "/bu-man/", "group": "topics", "area": "shop", "zh": "不满", "en": "Complaining today", "blurb": "先投诉，再吐槽：在 App 里找客服，然后跟朋友说。" },
+    { "url": "/dai-ma/", "group": "topics", "area": "work", "zh": "代码", "en": "Developer talk", "blurb": "站会、代码审查、测试和部署、用大模型……七个场景。", "deck": "dai-ma" },
+    { "url": "/jie-mian/", "group": "topics", "area": "work", "zh": "界面", "en": "Interface words", "blurb": "手上做的事，屏幕上也做：剪、贴、拖、存、卸。", "img": "/jie-mian/art/click-01.svg", "deck": "jie-mian" },
+    { "url": "/xue-hanzi/", "group": "topics", "area": "study", "zh": "学汉字", "en": "Learning Chinese", "blurb": "复习课的十三个词：听懂课上的话，把字写好。" },
+    { "url": "/chong/", "group": "topics", "area": "world", "zh": "虫", "en": "Bugs", "blurb": "蜜蜂、蚂蚁、蜘蛛、蝴蝶：群居的、爬的、咬人的、飞的。", "img": "/shared/referents/ant-02.webp", "deck": "chong" },
+    { "url": "/kinds/", "group": "topics", "area": "world", "zh": "各种", "en": "Kinds of things", "blurb": "各种箱子、盒子：同一类东西，不同的叫法。" },
+    { "url": "/kinds/box/", "group": "topics", "area": "world", "zh": "各种箱子", "en": "Kinds of box", "parent": "/kinds/", "menu": false },
+
+    { "url": "/tools/", "group": "tools", "zh": "工具", "en": "Tools", "menu": false },
+    { "url": "/glyph/", "group": "tools", "zh": "字", "en": "Glyph dossier", "blurb": "输入一个字，看图里关于它的一切：形、易混、部件、出现于、义、素材。" },
+    { "url": "/graph/", "group": "tools", "zh": "字形图", "en": "Character graph", "blurb": "内容图的调试视图：覆盖率、结构不变量、前沿清单。" },
+    { "url": "/graph/sentences/", "group": "tools", "zh": "句图", "en": "Sentence graph", "parent": "/graph/", "menu": false },
+    { "url": "/scene/", "group": "tools", "zh": "场景", "en": "Shapes and places", "blurb": "看图说话：选形状、大小、颜色和位置，说出一句话。" },
+    { "url": "/ui/", "group": "tools", "zh": "组件库", "en": "Components", "blurb": "设计变量、词卡、段落、交互组件：所有构建模块一览。" },
+    { "url": "/ui/fit-slider.html", "group": "tools", "zh": "合身程度", "en": "Fit slider", "parent": "/ui/", "menu": false },
+    { "url": "/author/", "group": "tools", "zh": "配图", "en": "Image linker", "blurb": "给字配图的表单。" },
+    { "url": "/author/symbol.html", "group": "tools", "zh": "写字条", "en": "Symbol authoring", "parent": "/author/", "menu": false },
+    { "url": "/credits/", "group": "tools", "zh": "图片来源", "en": "Image credits", "blurb": "每张图片的作者和许可。" },
+    { "url": "/tools/assemble/", "group": "tools", "zh": "拼笔画", "en": "Assemble strokes", "menu": false },
+    { "url": "/tools/preview/", "group": "tools", "zh": "预览", "en": "Preview", "menu": false },
+    { "url": "/tools/review/", "group": "tools", "zh": "分支检查", "en": "Branch review", "menu": false },
+    { "url": "/tools/review/sentences.html", "group": "tools", "zh": "句子检查", "en": "Sentence check", "parent": "/tools/review/", "menu": false }
+  ]
+}

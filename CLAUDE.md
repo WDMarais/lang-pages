@@ -36,6 +36,15 @@ is the short list of things that are easy to get wrong.
   tags still go by hand.
   Before minting a `denotes` referent, hunt for an existing one to rejoin (see graph-api below).
 
+## Adding a page
+
+- **Every page gets an entry in `data/pages.json`** (private ones under /class/ /wk/ /pd/
+  go in `addons/lessons/web/pages.json` instead, never the public list) and the tag
+  `<script src="/shared/nav.js" defer></script>` in its head. The top bar, breadcrumb,
+  group pages and landing page are all built from that list; `data/check-pages.py` (a
+  build step) fails on a page with no entry. English is hidden by default site-wide
+  (`body.hide-en`): put English in `.en` elements, with Chinese beside it.
+
 ## Git
 
 - **Stage explicit paths only — never `git add -A`.** Commit generated outputs *together

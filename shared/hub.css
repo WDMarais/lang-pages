@@ -1,0 +1,55 @@
+/* Group pages (/topics/ /script/ /sound/ /tools/), rendered by shared/hub.js. */
+.hub-head { max-width: 76rem; margin: 2.2rem auto 0; padding: 0 1.5rem; }
+.hub-head h1 { font-size: 2.6rem; margin: 0; font-weight: normal; }
+.hub-head h1 .en { font-size: 1.2rem; color: var(--muted); margin-left: .6rem; }
+.hub-head p { color: var(--muted); margin: .4rem 0 1rem; font-size: 1.05rem; }
+.hub-jump { display: flex; gap: .5rem; flex-wrap: wrap; }
+.hub-jump a { padding: .35rem .9rem; border: 1px solid var(--border); border-radius: 999px; background: var(--white);
+  color: var(--ink); text-decoration: none; font-size: 1.05rem; }
+.hub-jump a .n { color: var(--muted); font-size: .85rem; margin-left: .3rem; }
+.hub-jump a:hover { border-color: var(--gold); }
+
+.hub-area { max-width: 76rem; margin: 2rem auto; padding: 0 1.5rem; scroll-margin-top: 1rem; }
+.hub-area-h { display: flex; align-items: baseline; gap: .7rem; border-bottom: 2px solid var(--navy);
+  padding-bottom: .3rem; margin-bottom: 1rem; }
+.hub-area-h .zh { font-size: 1.8rem; }
+.hub-area-h .sub { color: var(--muted); font-size: 1rem; letter-spacing: .05em; }
+.hub-area-h .n { margin-left: auto; color: var(--muted); font-size: .9rem; }
+
+.hub-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(16.5rem, 1fr)); gap: 1rem; }
+.hub-card { cursor: pointer; background: var(--white); border: 1px solid var(--border); display: flex;
+  flex-direction: column; color: var(--ink); transition: box-shadow .15s, transform .15s; }
+.hub-card:hover, .hub-card:focus-visible { box-shadow: 0 6px 18px rgba(0,0,0,.1); transform: translateY(-2px); outline: none; }
+.hub-thumb { height: 9.5rem; background: var(--cream) center / cover no-repeat; display: flex;
+  align-items: center; justify-content: center; border-bottom: 1px solid var(--border); }
+.hub-thumb.glyph { font-size: 4rem; color: var(--navy2); background: linear-gradient(135deg, #EFEAE0, #F8F6F1); }
+.hub-thumb.contain { background-size: contain; background-color: var(--white); }
+.hub-cards.compact .hub-thumb { height: 6rem; }
+.hub-cards.compact { grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); }
+.hub-cards.compact .hub-title .zh { font-size: 1.7rem; }
+.hub-body { padding: .8rem 1rem 1rem; display: flex; flex-direction: column; gap: .35rem; flex: 1; }
+.hub-title { display: flex; align-items: baseline; gap: .5rem; }
+.hub-title .zh { font-size: 1.45rem; }
+.hub-title .en { color: var(--muted); font-size: .9rem; }
+.hub-desc { font-size: .98rem; color: #44444a; line-height: 1.45; }
+.hub-subs { font-size: .95rem; }
+.hub-subs a { color: var(--navy2); text-decoration: none; margin-right: .7rem; }
+.hub-subs a:hover { text-decoration: underline; }
+.hub-chips { display: flex; gap: .35rem; flex-wrap: wrap; margin-top: auto; padding-top: .3rem; }
+.hub-chip { font-size: .78rem; padding: .05rem .45rem; border-radius: 3px; border: 1px solid var(--border);
+  color: var(--muted); text-decoration: none; }
+.hub-chip.deck { border-color: var(--green); color: var(--green); }
+.hub-chip.deck:hover { background: var(--green); color: #fff; }
+.hub-chip.priv { border-color: var(--red); color: var(--red); }
+.hub-loading { max-width: 76rem; margin: 2rem auto; padding: 0 1.5rem; color: var(--muted); }
+
+/* Landing: the six groups as large entry cards. */
+.hub-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: 1.2rem; }
+.hub-group { cursor: pointer; background: var(--white); border: 1px solid var(--border); border-top: 4px solid var(--navy);
+  padding: 1.2rem 1.4rem 1.3rem; display: flex; flex-direction: column; gap: .5rem; transition: box-shadow .15s, transform .15s; }
+.hub-group:hover, .hub-group:focus-visible { box-shadow: 0 6px 18px rgba(0,0,0,.1); transform: translateY(-2px); outline: none; }
+.hub-group-h { display: flex; align-items: baseline; gap: .6rem; }
+.hub-group-h .zh { font-size: 2.2rem; }
+.hub-group-h .en { color: var(--muted); font-size: 1rem; }
+.hub-group .hub-subs { display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin-top: .2rem; font-size: 1.1rem; }
+.hub-group .hub-subs a { margin: 0; }
