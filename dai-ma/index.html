@@ -20,7 +20,7 @@
 <header class="cover">
   <div class="cover-title">代码</div>
   <div class="cover-py">dàimǎ</div>
-  <div class="cover-sub">软件工程师的一天：站会、审查代码、测试和部署、介绍自己的工作</div>
+  <div class="cover-sub">软件工程师的一天：站会、审查代码、测试和部署、介绍自己的工作、用大模型</div>
   <div class="cover-meta">
     <span class="en">A software engineer's day: standup, code review, testing and deploying, talking about the job</span>
     <span class="zh-alt">对话 · 生词 · 聊一聊</span>
@@ -85,7 +85,21 @@
   </div>
 </section>
 
-<section class="bg-white" data-toc="字的意思没变|Same idea">
+<section class="bg-white" data-toc="用大模型|Working with AI">
+  <div class="wrap">
+    <div class="sec-label"><span class="en">Scene 5 · working with AI</span><span class="zh-alt">对话⑤</span></div>
+    <h2>用大模型</h2>
+    <div class="sec-rule"></div>
+    <p class="lead">
+      <span class="en">Xiao Wang asks how you use large models at work: prompts, agents, and why a test score can lie.</span>
+      <span class="zh-alt">小王问你工作上怎么用大模型：提示词、智能体，还有为什么分数高不一定好。</span>
+    </p>
+    <div id="scene-ai"></div>
+    <div id="words-ai"></div>
+  </div>
+</section>
+
+<section data-toc="字的意思没变|Same idea">
   <div class="wrap">
     <div class="sec-label"><span class="en">Same character, same idea</span><span class="zh-alt">生活里 → 工作上</span></div>
     <h2>字的意思没变</h2>
@@ -98,7 +112,7 @@
   </div>
 </section>
 
-<section data-toc="聊一聊|Talk">
+<section class="bg-white" data-toc="聊一聊|Talk">
   <div class="wrap">
     <div class="sec-label"><span class="en">Talk · about your own work</span><span class="zh-alt">聊一聊</span></div>
     <h2>你们呢？</h2>
@@ -108,12 +122,13 @@
       <li>你的代码谁审查？你审查别人的代码吗？<span class="en">Who reviews your code? Do you review other people's?</span></li>
       <li>部署以前，你们做什么测试？<span class="en">What tests do you run before deploying?</span></li>
       <li>你们要值班吗？多久轮换一次？<span class="en">Do you go on call? How often does it rotate?</span></li>
+      <li>你工作上用大模型吗？用来做什么？<span class="en">Do you use large models at work? For what?</span></li>
       <li>你觉得你的工作有意思吗？为什么？<span class="en">Do you find your work interesting? Why?</span></li>
     </ul>
   </div>
 </section>
 
-<section class="bg-white" data-toc="字|Characters">
+<section data-toc="字|Characters">
   <div class="wrap">
     <div class="sec-label"><span class="en">Characters · how they're built</span><span class="zh-alt">字 · 看部件</span></div>
     <h2>义符和声符</h2>
@@ -150,15 +165,21 @@ window.CLASS_PAGE = {
       words: ['单元测试', '回归测试', '用例', '规格', '测试', '部署', '并行', '实例', '隔离'] },
     { id: 'job', who: 'friend me friend me friend me friend me friend me',
       words: ['软件', '工程师', '前端', '后端', '程序', '程序员', '经验', '团队', '同事', '轮流', '轮换', '开发', '工具', '架构'] },
+    { id: 'ai', who: 'wang me wang me wang me wang me wang me wang me',
+      words: ['大模型', '模型', '输出', '提示词', '提示', '智能体', '编排', '排队', '数据污染', '训练数据', '训练', '数据', '编程', '输入', '失效', '效果', '用户', '智能手机'] },
   ],
   kin: [
     ['isolate-01', 'isolate-02', '隔离：新来的鱼先和别的鱼分开，实例也和别的实例分开。'],
     ['arch-01', 'arch-02', '架：架子撑着杯子，架构撑着软件。'],
     ['plugin-01', 'plugin-02', '插：花插进瓶子里，插件插进软件里。'],
     ['turn-02', 'turn-03', '轮：大家轮着来，做饭是这样，值班也是这样。'],
+    ['model-01', 'model-02', '模型：飞机模型照着真的飞机做，大模型照着很多数据做。'],
+    ['train-01', 'train-02', '训练：人天天练，就会做得更好；模型也是这样。'],
+    ['pollute-01', 'contam-01', '污染：水里有了不该有的东西；训练数据里有了测试题。'],
+    ['expire-01', 'expire-02', '失效：以前能用，现在不能用了。'],
   ],
 };
-renderLessonGlyphs('glyph-panel', [...'程软端序验值班轮团队流例审归插构架查核格检测离署脚规评配隔改始完找旧脑']);
+renderLessonGlyphs('glyph-panel', [...'程软端序验值班轮团队流例审归插构架查核格检测离署脚规评配隔改始完找旧脑模型智编排训练据污染输失效户册亏夫']);
 </script>
 <script src="/shared/class-page.js"></script>
 </body>

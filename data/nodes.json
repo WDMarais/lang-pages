@@ -4861,7 +4861,7 @@
     {
       "id": "r:practise",
       "kind": "referent",
-      "label": "practise"
+      "label": "to practise"
     },
     {
       "id": "g:买",
@@ -4985,6 +4985,32 @@
       "glyph": "盂",
       "tier": null,
       "frontier": true
+    },
+    {
+      "id": "g:亏",
+      "kind": "glyph",
+      "glyph": "亏",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "kui1",
+      "jpAudioKey": "ki",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "虧"
+          }
+        ]
+      },
+      "strokes": 3
+    },
+    {
+      "id": "r:loss",
+      "kind": "referent",
+      "label": "loss"
     },
     {
       "id": "g:云",
@@ -6180,6 +6206,32 @@
       "id": "r:enclosing",
       "kind": "referent",
       "label": "冂 enclosing 口"
+    },
+    {
+      "id": "g:册",
+      "kind": "glyph",
+      "glyph": "册",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ce4",
+      "jpAudioKey": "satsu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "冊"
+          }
+        ]
+      },
+      "strokes": 5
+    },
+    {
+      "id": "r:booklet",
+      "kind": "referent",
+      "label": "booklet"
     },
     {
       "id": "g:再",
@@ -9592,6 +9644,28 @@
       "label": "to sit"
     },
     {
+      "id": "g:型",
+      "kind": "glyph",
+      "glyph": "型",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xing2",
+      "jpAudioKey": "kata",
+      "script": {
+        "same": true
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:mould",
+      "kind": "referent",
+      "label": "mould"
+    },
+    {
       "id": "g:堆",
       "kind": "glyph",
       "glyph": "堆",
@@ -10062,6 +10136,28 @@
       "label": "excessively"
     },
     {
+      "id": "g:夫",
+      "kind": "glyph",
+      "glyph": "夫",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "fu1",
+      "jpAudioKey": "otto",
+      "script": {
+        "same": true
+      },
+      "strokes": 4
+    },
+    {
+      "id": "r:man",
+      "kind": "referent",
+      "label": "man"
+    },
+    {
       "id": "g:央",
       "kind": "glyph",
       "glyph": "央",
@@ -10079,6 +10175,28 @@
       "id": "r:centre",
       "kind": "referent",
       "label": "centre"
+    },
+    {
+      "id": "g:失",
+      "kind": "glyph",
+      "glyph": "失",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shi1",
+      "jpAudioKey": "shitsu",
+      "script": {
+        "same": true
+      },
+      "strokes": 5
+    },
+    {
+      "id": "r:lose",
+      "kind": "referent",
+      "label": "to lose"
     },
     {
       "id": "g:头",
@@ -13346,9 +13464,6 @@
           }
         ]
       },
-      "variants": [
-        "户"
-      ],
       "strokes": 4,
       "kangxi": 63
     },
@@ -13370,6 +13485,27 @@
           "source": "https://commons.wikimedia.org/wiki/File:Single_open_door.svg"
         }
       ]
+    },
+    {
+      "id": "g:户",
+      "kind": "glyph",
+      "glyph": "户",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "hu4",
+      "jpAudioKey": "to",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "戶"
+          }
+        ]
+      },
+      "strokes": 4
     },
     {
       "id": "g:房",
@@ -13745,6 +13881,54 @@
       "strokes": 10
     },
     {
+      "id": "g:据",
+      "kind": "glyph",
+      "glyph": "据",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ju4",
+      "jpAudioKey": "kyo",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "據"
+          }
+        ]
+      },
+      "strokes": 11
+    },
+    {
+      "id": "r:according-to",
+      "kind": "referent",
+      "label": "according to"
+    },
+    {
+      "id": "g:排",
+      "kind": "glyph",
+      "glyph": "排",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "pai2",
+      "jpAudioKey": "hai",
+      "script": {
+        "same": true
+      },
+      "strokes": 11
+    },
+    {
+      "id": "r:arrange",
+      "kind": "referent",
+      "label": "to arrange"
+    },
+    {
       "id": "g:接",
       "kind": "glyph",
       "glyph": "接",
@@ -13974,6 +14158,28 @@
       "label": "government"
     },
     {
+      "id": "g:效",
+      "kind": "glyph",
+      "glyph": "效",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xiao4",
+      "jpAudioKey": "kou",
+      "script": {
+        "same": true
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:effect",
+      "kind": "referent",
+      "label": "effect"
+    },
+    {
       "id": "g:敏",
       "kind": "glyph",
       "glyph": "敏",
@@ -14012,7 +14218,7 @@
     {
       "id": "r:teach",
       "kind": "referent",
-      "label": "teach"
+      "label": "to teach"
     },
     {
       "id": "g:数",
@@ -14875,6 +15081,28 @@
       "label": "view, scenery"
     },
     {
+      "id": "g:智",
+      "kind": "glyph",
+      "glyph": "智",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi4",
+      "jpAudioKey": "chi",
+      "script": {
+        "same": true
+      },
+      "strokes": 12
+    },
+    {
+      "id": "r:wisdom",
+      "kind": "referent",
+      "label": "wisdom"
+    },
+    {
       "id": "g:暂",
       "kind": "glyph",
       "glyph": "暂",
@@ -15698,6 +15926,28 @@
       "strokes": 9
     },
     {
+      "id": "g:染",
+      "kind": "glyph",
+      "glyph": "染",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ran3",
+      "jpAudioKey": "sen",
+      "script": {
+        "same": true
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:dye",
+      "kind": "referent",
+      "label": "to dye"
+    },
+    {
       "id": "g:查",
       "kind": "glyph",
       "glyph": "查",
@@ -15961,6 +16211,28 @@
       "id": "r:trough",
       "kind": "referent",
       "label": "trough"
+    },
+    {
+      "id": "g:模",
+      "kind": "glyph",
+      "glyph": "模",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "mo2",
+      "jpAudioKey": "mo",
+      "script": {
+        "same": true
+      },
+      "strokes": 14
+    },
+    {
+      "id": "r:model",
+      "kind": "referent",
+      "label": "model"
     },
     {
       "id": "g:欠",
@@ -16825,6 +17097,28 @@
       "cnAudioKey": "jiang1",
       "jpAudioKey": "e",
       "strokes": 6
+    },
+    {
+      "id": "g:污",
+      "kind": "glyph",
+      "glyph": "污",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wu1",
+      "jpAudioKey": "o",
+      "script": {
+        "same": true
+      },
+      "strokes": 6
+    },
+    {
+      "id": "r:dirty",
+      "kind": "referent",
+      "label": "dirty"
     },
     {
       "id": "g:汤",
@@ -18903,11 +19197,6 @@
       "cnAudioKey": "nan2",
       "jpAudioKey": "otoko",
       "strokes": 7
-    },
-    {
-      "id": "r:man",
-      "kind": "referent",
-      "label": "man"
     },
     {
       "id": "g:町",
@@ -21305,6 +21594,27 @@
       "label": "to spin"
     },
     {
+      "id": "g:练",
+      "kind": "glyph",
+      "glyph": "练",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "lian4",
+      "jpAudioKey": "ren",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "練"
+          }
+        ]
+      },
+      "strokes": 8
+    },
+    {
       "id": "g:组",
       "kind": "glyph",
       "glyph": "组",
@@ -21475,6 +21785,32 @@
       "id": "r:join-on",
       "kind": "referent",
       "label": "to join on"
+    },
+    {
+      "id": "g:编",
+      "kind": "glyph",
+      "glyph": "编",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bian1",
+      "jpAudioKey": "hen",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "編"
+          }
+        ]
+      },
+      "strokes": 12
+    },
+    {
+      "id": "r:weave",
+      "kind": "referent",
+      "label": "to weave"
     },
     {
       "id": "g:缶",
@@ -26639,6 +26975,27 @@
       "label": "yield"
     },
     {
+      "id": "g:训",
+      "kind": "glyph",
+      "glyph": "训",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xun4",
+      "jpAudioKey": "kun",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "訓"
+          }
+        ]
+      },
+      "strokes": 5
+    },
+    {
       "id": "g:议",
       "kind": "glyph",
       "glyph": "议",
@@ -28215,6 +28572,32 @@
         ]
       },
       "strokes": 10
+    },
+    {
+      "id": "g:输",
+      "kind": "glyph",
+      "glyph": "输",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "shu1",
+      "jpAudioKey": "yu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "輸"
+          }
+        ]
+      },
+      "strokes": 13
+    },
+    {
+      "id": "r:transport",
+      "kind": "referent",
+      "label": "to transport"
     },
     {
       "id": "g:辛",
@@ -35585,13 +35968,6 @@
       "frontier": true
     },
     {
-      "id": "g:册",
-      "kind": "glyph",
-      "glyph": "册",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:朿",
       "kind": "glyph",
       "glyph": "朿",
@@ -35665,13 +36041,6 @@
       "id": "g:冗",
       "kind": "glyph",
       "glyph": "冗",
-      "tier": null,
-      "frontier": true
-    },
-    {
-      "id": "g:夫",
-      "kind": "glyph",
-      "glyph": "夫",
       "tier": null,
       "frontier": true
     },
@@ -53877,6 +54246,296 @@
       "label": "standup meeting"
     },
     {
+      "id": "w:模型@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "模型",
+      "reading": "móxíng",
+      "gloss": "model (scale model; AI model)",
+      "cnAudioKey": "mo2xing2"
+    },
+    {
+      "id": "r:scale-model",
+      "kind": "referent",
+      "label": "model"
+    },
+    {
+      "id": "w:大模型@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "大模型",
+      "reading": "dàmóxíng",
+      "gloss": "large language model",
+      "cnAudioKey": "da4mo2xing2"
+    },
+    {
+      "id": "r:large-language-model",
+      "kind": "referent",
+      "label": "large language model"
+    },
+    {
+      "id": "w:智能@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "智能",
+      "reading": "zhìnéng",
+      "gloss": "smart; intelligent",
+      "cnAudioKey": "zhi4neng2"
+    },
+    {
+      "id": "r:smart",
+      "kind": "referent",
+      "label": "smart"
+    },
+    {
+      "id": "w:智能手机@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "智能手机",
+      "reading": "zhìnéngshǒujī",
+      "gloss": "smartphone",
+      "cnAudioKey": "zhi4neng2shou3ji1"
+    },
+    {
+      "id": "r:smartphone",
+      "kind": "referent",
+      "label": "smartphone"
+    },
+    {
+      "id": "w:智能体@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "智能体",
+      "reading": "zhìnéngtǐ",
+      "gloss": "AI agent",
+      "cnAudioKey": "zhi4neng2ti3"
+    },
+    {
+      "id": "r:ai-agent",
+      "kind": "referent",
+      "label": "AI agent"
+    },
+    {
+      "id": "w:提示@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "提示",
+      "reading": "tíshì",
+      "gloss": "hint; prompt",
+      "cnAudioKey": "ti2shi4"
+    },
+    {
+      "id": "r:hint",
+      "kind": "referent",
+      "label": "hint"
+    },
+    {
+      "id": "w:提示词@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "提示词",
+      "reading": "tíshìcí",
+      "gloss": "prompt (for an AI)",
+      "cnAudioKey": "ti2shi4ci2"
+    },
+    {
+      "id": "r:ai-prompt",
+      "kind": "referent",
+      "label": "prompt"
+    },
+    {
+      "id": "w:编排@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "编排",
+      "reading": "biānpái",
+      "gloss": "to arrange; to orchestrate",
+      "cnAudioKey": "bian1pai2"
+    },
+    {
+      "id": "r:orchestrate",
+      "kind": "referent",
+      "label": "to arrange"
+    },
+    {
+      "id": "w:编程@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "编程",
+      "reading": "biānchéng",
+      "gloss": "programming; to code",
+      "cnAudioKey": "bian1cheng2"
+    },
+    {
+      "id": "r:programming",
+      "kind": "referent",
+      "label": "programming"
+    },
+    {
+      "id": "w:训练@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "训练",
+      "reading": "xùnliàn",
+      "gloss": "to train; training",
+      "cnAudioKey": "xun4lian4"
+    },
+    {
+      "id": "r:training",
+      "kind": "referent",
+      "label": "to train"
+    },
+    {
+      "id": "w:数据@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "数据",
+      "reading": "shùjù",
+      "gloss": "data",
+      "cnAudioKey": "shu4ju4"
+    },
+    {
+      "id": "r:data",
+      "kind": "referent",
+      "label": "data"
+    },
+    {
+      "id": "w:训练数据@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "训练数据",
+      "reading": "xùnliànshùjù",
+      "gloss": "training data",
+      "cnAudioKey": "xun4lian4shu4ju4"
+    },
+    {
+      "id": "r:training-data",
+      "kind": "referent",
+      "label": "training data"
+    },
+    {
+      "id": "w:污染@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "污染",
+      "reading": "wūrǎn",
+      "gloss": "pollution; to pollute",
+      "cnAudioKey": "wu1ran3"
+    },
+    {
+      "id": "r:pollution",
+      "kind": "referent",
+      "label": "pollution"
+    },
+    {
+      "id": "w:数据污染@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "数据污染",
+      "reading": "shùjùwūrǎn",
+      "gloss": "data contamination",
+      "cnAudioKey": "shu4ju4wu1ran3"
+    },
+    {
+      "id": "r:data-contamination",
+      "kind": "referent",
+      "label": "data contamination"
+    },
+    {
+      "id": "w:输出@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "输出",
+      "reading": "shūchū",
+      "gloss": "output",
+      "cnAudioKey": "shu1chu1"
+    },
+    {
+      "id": "r:output",
+      "kind": "referent",
+      "label": "output"
+    },
+    {
+      "id": "w:输入@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "输入",
+      "reading": "shūrù",
+      "gloss": "input; to type in",
+      "cnAudioKey": "shu1ru4"
+    },
+    {
+      "id": "w:失效@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "失效",
+      "reading": "shīxiào",
+      "gloss": "to stop working; to expire",
+      "cnAudioKey": "shi1xiao4"
+    },
+    {
+      "id": "r:stop-working",
+      "kind": "referent",
+      "label": "to stop working"
+    },
+    {
+      "id": "w:效果@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "效果",
+      "reading": "xiàoguǒ",
+      "gloss": "effect; result",
+      "cnAudioKey": "xiao4guo3"
+    },
+    {
+      "id": "w:用户@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "用户",
+      "reading": "yònghù",
+      "gloss": "user",
+      "cnAudioKey": "yong4hu4"
+    },
+    {
+      "id": "r:user",
+      "kind": "referent",
+      "label": "user"
+    },
+    {
+      "id": "w:排队@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "排队",
+      "reading": "páiduì",
+      "gloss": "to queue; to line up",
+      "cnAudioKey": "pai2dui4"
+    },
+    {
+      "id": "r:queue-up",
+      "kind": "referent",
+      "label": "to queue"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -66392,7 +67051,7 @@
         },
         {
           "t": "户",
-          "id": "g:戶"
+          "id": "g:户"
         },
         {
           "t": "”"
@@ -85067,6 +85726,1523 @@
         {
           "t": "工具",
           "id": "w:工具@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-model-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我小时候做过飞机模型。",
+      "en": "As a kid I made model planes.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-2fdd91d616",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "小时候",
+          "cards": [
+            "g:小",
+            "g:时",
+            "g:候"
+          ]
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "过"
+        },
+        {
+          "t": "飞机",
+          "cards": [
+            "g:飞",
+            "g:机"
+          ]
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-model-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个模型的效果很好。",
+      "en": "This model works well.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-119190c166",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "效果",
+          "id": "w:效果@cn"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "好",
+          "id": "g:好"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-llm-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我用大模型写代码。",
+      "en": "I write code with a large model.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-29de2a9ac5",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "大模型",
+          "id": "w:大模型@cn"
+        },
+        {
+          "t": "写",
+          "id": "g:写"
+        },
+        {
+          "t": "代码",
+          "id": "w:代码@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-smart-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "现在人人都有智能手机。",
+      "en": "Now everyone has a smartphone.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-07d149561d",
+      "seg": [
+        {
+          "t": "现在",
+          "id": "w:现在@cn"
+        },
+        {
+          "t": "人人",
+          "id": "w:人人@cn"
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "智能手机",
+          "id": "w:智能手机@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-agent-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "智能体可以自己用工具。",
+      "en": "An agent can use tools on its own.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-6a85bc7d3f",
+      "seg": [
+        {
+          "t": "智能体",
+          "id": "w:智能体@cn"
+        },
+        {
+          "t": "可以",
+          "id": "w:可以@cn"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "工具",
+          "id": "w:工具@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-hint-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这道题我不会，你给我一点提示吧。",
+      "en": "I can't do this question, give me a hint.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-78b22f4e26",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "道",
+          "id": "g:道"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "不会",
+          "id": "w:不会@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "一点",
+          "id": "w:一点@cn"
+        },
+        {
+          "t": "提示",
+          "id": "w:提示@cn"
+        },
+        {
+          "t": "吧"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-prompt-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我改了提示词，输出就好多了。",
+      "en": "I changed the prompt and the output got much better.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-4405b16ac1",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "改",
+          "id": "g:改"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "提示词",
+          "id": "w:提示词@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "输出",
+          "id": "w:输出@cn"
+        },
+        {
+          "t": "就",
+          "id": "g:就"
+        },
+        {
+          "t": "好多",
+          "id": "w:好多@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-arrange-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "大家在外面排队。",
+      "en": "Everyone is queueing outside.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-8f25b1669f",
+      "seg": [
+        {
+          "t": "大家",
+          "id": "w:大家@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "外面",
+          "id": "w:外面@cn"
+        },
+        {
+          "t": "排队",
+          "id": "w:排队@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-orch-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个工具编排几个智能体一起工作。",
+      "en": "This tool orchestrates several agents working together.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-62e709f8ae",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "工具",
+          "id": "w:工具@cn"
+        },
+        {
+          "t": "编排",
+          "id": "w:编排@cn"
+        },
+        {
+          "t": "几",
+          "id": "g:几"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "智能体",
+          "id": "w:智能体@cn"
+        },
+        {
+          "t": "一起",
+          "cards": [
+            "g:一",
+            "g:起"
+          ]
+        },
+        {
+          "t": "工作",
+          "id": "w:工作@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-prog-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我很小的时候开始学编程。",
+      "en": "I started learning to code when I was very small.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-370250ec9a",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "小",
+          "id": "g:小"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "时候",
+          "cards": [
+            "g:时",
+            "g:候"
+          ]
+        },
+        {
+          "t": "开始",
+          "cards": [
+            "g:开",
+            "g:始"
+          ]
+        },
+        {
+          "t": "学",
+          "id": "g:学"
+        },
+        {
+          "t": "编程",
+          "id": "w:编程@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-train-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他天天早上去训练。",
+      "en": "He goes to training every morning.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-86e9cde2eb",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "天天",
+          "cards": [
+            "g:天",
+            "g:天"
+          ]
+        },
+        {
+          "t": "早上",
+          "cards": [
+            "g:早",
+            "g:上"
+          ]
+        },
+        {
+          "t": "去",
+          "id": "g:去"
+        },
+        {
+          "t": "训练",
+          "id": "w:训练@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-train-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们用很多数据训练模型。",
+      "en": "We train the model on a lot of data.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-65e9a959d6",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "多",
+          "id": "g:多"
+        },
+        {
+          "t": "数据",
+          "id": "w:数据@cn"
+        },
+        {
+          "t": "训练",
+          "id": "w:训练@cn"
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-data-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这些数据是从哪里来的？",
+      "en": "Where did this data come from?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-cd6dfaa81c",
+      "seg": [
+        {
+          "t": "这些",
+          "id": "w:这些@cn"
+        },
+        {
+          "t": "数据",
+          "id": "w:数据@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "从",
+          "id": "g:从"
+        },
+        {
+          "t": "哪里",
+          "cards": [
+            "g:哪",
+            "g:里"
+          ]
+        },
+        {
+          "t": "来",
+          "id": "w:来@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-tdata-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "训练数据里不能有测试题。",
+      "en": "The training data can't contain the test questions.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-7306ecca6d",
+      "seg": [
+        {
+          "t": "训练数据",
+          "id": "w:训练数据@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn"
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "测试",
+          "id": "w:测试@cn"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-pollute-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这里的水污染了，不能喝。",
+      "en": "The water here is polluted, you can't drink it.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-0fe44137b4",
+      "seg": [
+        {
+          "t": "这里",
+          "cards": [
+            "g:这",
+            "g:里"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "水",
+          "id": "g:水"
+        },
+        {
+          "t": "污染",
+          "id": "w:污染@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn"
+        },
+        {
+          "t": "喝",
+          "id": "g:喝"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-contam-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "测试题在训练数据里，这就是数据污染。",
+      "en": "Test questions in the training data: that is data contamination.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-de8e4bc6e7",
+      "seg": [
+        {
+          "t": "测试",
+          "id": "w:测试@cn"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "训练数据",
+          "id": "w:训练数据@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "就是",
+          "id": "w:就是@cn"
+        },
+        {
+          "t": "数据污染",
+          "id": "w:数据污染@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-output-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "看看程序的输出对不对。",
+      "en": "Check whether the program's output is right.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-780c61d0ae",
+      "seg": [
+        {
+          "t": "看看",
+          "id": "w:看看@cn"
+        },
+        {
+          "t": "程序",
+          "id": "w:程序@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "输出",
+          "id": "w:输出@cn"
+        },
+        {
+          "t": "对"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-input-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "在手机上输入你的名字。",
+      "en": "Type your name on the phone.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-118f4db141",
+      "seg": [
+        {
+          "t": "在"
+        },
+        {
+          "t": "手机",
+          "id": "w:手机@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "输入",
+          "id": "w:输入@cn"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "名字",
+          "cards": [
+            "g:名",
+            "g:字"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-expire-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个电话号码已经失效了。",
+      "en": "This phone number no longer works.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-e7dfc6213e",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "电话号码",
+          "id": "w:电话号码@cn"
+        },
+        {
+          "t": "已经",
+          "cards": [
+            "g:已",
+            "g:经"
+          ]
+        },
+        {
+          "t": "失效",
+          "id": "w:失效@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-expire-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "改了配置以后，旧的插件失效了。",
+      "en": "After the config change, the old plugin stopped working.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-1882fa9e0a",
+      "seg": [
+        {
+          "t": "改",
+          "id": "g:改"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "配置",
+          "id": "w:配置@cn"
+        },
+        {
+          "t": "以后",
+          "id": "w:以后@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "旧",
+          "id": "g:旧"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "插件",
+          "id": "w:插件@cn"
+        },
+        {
+          "t": "失效",
+          "id": "w:失效@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-effect-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个方法的效果很好。",
+      "en": "This method works well.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-fb1adda157",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "方法",
+          "cards": [
+            "g:方",
+            "g:法"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "效果",
+          "id": "w:效果@cn"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "好",
+          "id": "g:好"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-user-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "用户说找不到这个按钮。",
+      "en": "Users say they can't find this button.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-523f0bf438",
+      "seg": [
+        {
+          "t": "用户",
+          "id": "w:用户@cn"
+        },
+        {
+          "t": "说",
+          "id": "g:说"
+        },
+        {
+          "t": "找",
+          "id": "g:找"
+        },
+        {
+          "t": "不到",
+          "cards": [
+            "g:不",
+            "g:到"
+          ]
+        },
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "按钮",
+          "id": "w:按钮@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你用大模型写代码吗？",
+      "en": "Do you use a large model to write code?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-36457ec57f",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "大模型",
+          "id": "w:大模型@cn"
+        },
+        {
+          "t": "写",
+          "id": "g:写"
+        },
+        {
+          "t": "代码",
+          "id": "w:代码@cn"
+        },
+        {
+          "t": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "用，但是我会自己检查它的输出。",
+      "en": "Yes, but I check its output myself.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-3595bf48c1",
+      "seg": [
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "但是",
+          "id": "w:但是@cn"
+        },
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "自己",
+          "cards": [
+            "g:自",
+            "g:己"
+          ]
+        },
+        {
+          "t": "检查",
+          "id": "w:检查@cn"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "输出",
+          "id": "w:输出@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "为什么？",
+      "en": "Why?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-8ea4b72a9b",
+      "seg": [
+        {
+          "t": "为什么",
+          "id": "w:为什么@cn"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "因为它写的代码有时候看起来对，但是不对。",
+      "en": "Because its code sometimes looks right but isn't.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-953bee3914",
+      "seg": [
+        {
+          "t": "因为",
+          "id": "w:因为@cn"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "写",
+          "id": "g:写"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "代码",
+          "id": "w:代码@cn"
+        },
+        {
+          "t": "有时候",
+          "cards": [
+            "g:有",
+            "g:时",
+            "g:候"
+          ]
+        },
+        {
+          "t": "看起来",
+          "cards": [
+            "g:看",
+            "g:起",
+            "g:来"
+          ]
+        },
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "但是",
+          "id": "w:但是@cn"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-05-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那你怎么让它写得更好？",
+      "en": "So how do you get it to write better?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-0d38059fc2",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那"
+        },
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "怎么",
+          "id": "w:怎么@cn"
+        },
+        {
+          "t": "让",
+          "id": "g:让"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "写",
+          "id": "g:写"
+        },
+        {
+          "t": "得"
+        },
+        {
+          "t": "更好",
+          "cards": [
+            "g:更",
+            "g:好"
+          ]
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我会改提示词，再给它一个例子。",
+      "en": "I change the prompt and give it an example.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-b23f56cccb",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "改",
+          "id": "g:改"
+        },
+        {
+          "t": "提示词",
+          "id": "w:提示词@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "例子",
+          "id": "w:例子@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-07-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "听说你们也做智能体？",
+      "en": "I hear you build agents too?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-032eb565db",
+      "seg": [
+        {
+          "t": "听说",
+          "cards": [
+            "g:听",
+            "g:说"
+          ]
+        },
+        {
+          "t": "你们",
+          "id": "w:你们@cn"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "智能体",
+          "id": "w:智能体@cn"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-08-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "对，我们编排几个智能体一起工作，一个只做一件事。",
+      "en": "Yes, we orchestrate a few agents working together, one thing each.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-440c1c26ff",
+      "seg": [
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "编排",
+          "id": "w:编排@cn"
+        },
+        {
+          "t": "几",
+          "id": "g:几"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "智能体",
+          "id": "w:智能体@cn"
+        },
+        {
+          "t": "一起",
+          "cards": [
+            "g:一",
+            "g:起"
+          ]
+        },
+        {
+          "t": "工作",
+          "id": "w:工作@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "件",
+          "id": "g:件"
+        },
+        {
+          "t": "事",
+          "id": "g:事"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-09-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "测试模型的时候要小心什么？",
+      "en": "What do you watch out for when testing a model?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-e3eaf4e786",
+      "seg": [
+        {
+          "t": "测试",
+          "id": "w:测试@cn"
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "时候",
+          "cards": [
+            "g:时",
+            "g:候"
+          ]
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "小心",
+          "id": "w:小心@cn"
+        },
+        {
+          "t": "什么",
+          "id": "w:什么@cn"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-10-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "数据污染：测试题不能在训练数据里。",
+      "en": "Data contamination: the test questions can't be in the training data.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-b77eb0c421",
+      "seg": [
+        {
+          "t": "数据污染",
+          "id": "w:数据污染@cn"
+        },
+        {
+          "t": "："
+        },
+        {
+          "t": "测试",
+          "id": "w:测试@cn"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "训练数据",
+          "id": "w:训练数据@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-11-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "不然呢？",
+      "en": "Otherwise?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-cc9613684e",
+      "seg": [
+        {
+          "t": "不然",
+          "id": "w:不然@cn"
+        },
+        {
+          "t": "呢"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-ai-12-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "不然模型只是见过这些题，分数再高也没有用。",
+      "en": "Otherwise the model has just seen these questions before, and a high score means nothing.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-7da8c75a1a",
+      "seg": [
+        {
+          "t": "不然",
+          "id": "w:不然@cn"
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "见",
+          "id": "g:见"
+        },
+        {
+          "t": "过"
+        },
+        {
+          "t": "这些",
+          "id": "w:这些@cn"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "分数",
+          "cards": [
+            "g:分",
+            "g:数"
+          ]
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "高",
+          "id": "g:高"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            "g:没",
+            "g:有"
+          ]
+        },
+        {
+          "t": "用",
+          "id": "g:用"
         },
         {
           "t": "。"

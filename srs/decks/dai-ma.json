@@ -2361,8 +2361,8 @@
       "parts": [
         {
           "g": "夫",
-          "reading": "",
-          "gloss": ""
+          "reading": "fū",
+          "gloss": "man; husband"
         },
         {
           "g": "见",
@@ -3226,6 +3226,1309 @@
         "w:并行"
       ],
       "others": []
+    },
+    {
+      "id": "w:模型",
+      "kind": "word",
+      "faces": [
+        "w:模型#read"
+      ],
+      "text": "模型",
+      "reading": "móxíng",
+      "gloss": "model (scale model; AI model)",
+      "audio": "cn/mo2xing2",
+      "photos": []
+    },
+    {
+      "id": "g:大",
+      "kind": "glyph",
+      "faces": [
+        "g:大#write"
+      ],
+      "text": "大",
+      "reading": "dà",
+      "gloss": "big; huge; large",
+      "note": "一 + 人 形 · 也是汉字「大」",
+      "parts": [
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "人",
+          "reading": "rén",
+          "gloss": "person"
+        }
+      ],
+      "audio": "cn/da4"
+    },
+    {
+      "id": "g:模",
+      "kind": "glyph",
+      "faces": [
+        "g:模#parts",
+        "g:模#write"
+      ],
+      "text": "模",
+      "reading": "mó",
+      "gloss": "model; pattern",
+      "note": "模型、模特 · 木 + 莫(艹 日 大)",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "艹",
+          "reading": "",
+          "gloss": "grass (radical form)"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        },
+        {
+          "g": "大",
+          "reading": "dà",
+          "gloss": "big; huge; large"
+        }
+      ],
+      "audio": "cn/mo2"
+    },
+    {
+      "id": "g:型",
+      "kind": "glyph",
+      "faces": [
+        "g:型#parts",
+        "g:型#write"
+      ],
+      "text": "型",
+      "reading": "xíng",
+      "gloss": "mould; type",
+      "note": "模型、类型 · 刑(开 刂) + 土",
+      "parts": [
+        {
+          "g": "开",
+          "reading": "kāi",
+          "gloss": "to open"
+        },
+        {
+          "g": "刂",
+          "reading": "",
+          "gloss": "knife radical (side form of 刀)"
+        },
+        {
+          "g": "土",
+          "reading": "tǔ",
+          "gloss": "earth; soil"
+        }
+      ],
+      "audio": "cn/xing2"
+    },
+    {
+      "id": "s:dm-model-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-model-01-cn#hear"
+      ],
+      "text": "我小时候做过飞机模型。",
+      "en": "As a kid I made model planes.",
+      "audio": "sent/cn-2fdd91d616",
+      "photos": [],
+      "words": [
+        "w:模型"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-model-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-model-02-cn#hear"
+      ],
+      "text": "这个模型的效果很好。",
+      "en": "This model works well.",
+      "audio": "sent/cn-119190c166",
+      "photos": [],
+      "words": [
+        "w:模型",
+        "w:效果"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:大模型",
+      "kind": "word",
+      "faces": [
+        "w:大模型#read"
+      ],
+      "text": "大模型",
+      "reading": "dàmóxíng",
+      "gloss": "large language model",
+      "audio": "cn/da4mo2xing2",
+      "photos": []
+    },
+    {
+      "id": "s:dm-llm-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-llm-01-cn#hear"
+      ],
+      "text": "我用大模型写代码。",
+      "en": "I write code with a large model.",
+      "audio": "sent/cn-29de2a9ac5",
+      "photos": [],
+      "words": [
+        "w:大模型",
+        "w:代码"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:智能",
+      "kind": "word",
+      "faces": [
+        "w:智能#read"
+      ],
+      "text": "智能",
+      "reading": "zhìnéng",
+      "gloss": "smart; intelligent",
+      "audio": "cn/zhi4neng2",
+      "photos": []
+    },
+    {
+      "id": "g:智",
+      "kind": "glyph",
+      "faces": [
+        "g:智#parts",
+        "g:智#write"
+      ],
+      "text": "智",
+      "reading": "zhì",
+      "gloss": "wisdom",
+      "note": "智能、智慧 · 知 + 日",
+      "parts": [
+        {
+          "g": "知",
+          "reading": "zhī",
+          "gloss": "to know"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        }
+      ],
+      "audio": "cn/zhi4"
+    },
+    {
+      "id": "g:能",
+      "kind": "glyph",
+      "faces": [
+        "g:能#parts",
+        "g:能#write"
+      ],
+      "text": "能",
+      "reading": "néng",
+      "gloss": "skill; ability; can, be able to; capable",
+      "note": "能力、可能、能够 · 厶 + ⺼ + 匕匕 · 本义是熊（后来加灬另造「熊」）",
+      "parts": [
+        {
+          "g": "厶",
+          "reading": "sī",
+          "gloss": "private"
+        },
+        {
+          "g": "⺼",
+          "reading": "",
+          "gloss": "meat (radical form)"
+        },
+        {
+          "g": "匕",
+          "reading": "bǐ",
+          "gloss": "spoon; dagger"
+        },
+        {
+          "g": "匕",
+          "reading": "bǐ",
+          "gloss": "spoon; dagger"
+        }
+      ],
+      "audio": "cn/neng2"
+    },
+    {
+      "id": "w:智能手机",
+      "kind": "word",
+      "faces": [
+        "w:智能手机#read"
+      ],
+      "text": "智能手机",
+      "reading": "zhìnéngshǒujī",
+      "gloss": "smartphone",
+      "audio": "cn/zhi4neng2shou3ji1",
+      "photos": []
+    },
+    {
+      "id": "g:手",
+      "kind": "glyph",
+      "faces": [
+        "g:手#write"
+      ],
+      "text": "手",
+      "reading": "shǒu",
+      "gloss": "hand",
+      "note": "象形「手」· 康熙部首 64 · 作偏旁作 扌",
+      "parts": [
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "亅",
+          "reading": "shùgōu",
+          "gloss": "vertical hook"
+        }
+      ],
+      "audio": "cn/shou3"
+    },
+    {
+      "id": "g:机",
+      "kind": "glyph",
+      "faces": [
+        "g:机#parts",
+        "g:机#write"
+      ],
+      "text": "机",
+      "reading": "jī",
+      "gloss": "machine; opportunity",
+      "note": "机器、飞机、手机、机会 · 木 + 几 · 繁体作機",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "几",
+          "reading": "jī",
+          "gloss": "table"
+        }
+      ],
+      "audio": "cn/ji1"
+    },
+    {
+      "id": "s:dm-smart-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-smart-01-cn#hear"
+      ],
+      "text": "现在人人都有智能手机。",
+      "en": "Now everyone has a smartphone.",
+      "audio": "sent/cn-07d149561d",
+      "photos": [],
+      "words": [
+        "w:智能手机"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:智能体",
+      "kind": "word",
+      "faces": [
+        "w:智能体#read"
+      ],
+      "text": "智能体",
+      "reading": "zhìnéngtǐ",
+      "gloss": "AI agent",
+      "audio": "cn/zhi4neng2ti3",
+      "photos": []
+    },
+    {
+      "id": "g:体",
+      "kind": "glyph",
+      "faces": [
+        "g:体#parts",
+        "g:体#write"
+      ],
+      "text": "体",
+      "reading": "tǐ",
+      "gloss": "body; form; style",
+      "note": "亻 + 本 · 身体、体育、体重",
+      "parts": [
+        {
+          "g": "亻",
+          "reading": "",
+          "gloss": "person (side radical)"
+        },
+        {
+          "g": "本",
+          "reading": "běn",
+          "gloss": "root; origin"
+        }
+      ],
+      "audio": "cn/ti3"
+    },
+    {
+      "id": "s:dm-agent-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-agent-01-cn#hear"
+      ],
+      "text": "智能体可以自己用工具。",
+      "en": "An agent can use tools on its own.",
+      "audio": "sent/cn-6a85bc7d3f",
+      "photos": [],
+      "words": [
+        "w:智能体",
+        "w:工具"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:提示",
+      "kind": "word",
+      "faces": [
+        "w:提示#read"
+      ],
+      "text": "提示",
+      "reading": "tíshì",
+      "gloss": "hint; prompt",
+      "audio": "cn/ti2shi4",
+      "photos": []
+    },
+    {
+      "id": "g:提",
+      "kind": "glyph",
+      "faces": [
+        "g:提#parts",
+        "g:提#write"
+      ],
+      "text": "提",
+      "reading": "tí",
+      "gloss": "to lift; to mention",
+      "note": "提出、提要求、提醒 · 扌 + 是（是表声）",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "是",
+          "reading": "shì",
+          "gloss": "to be; yes; right"
+        }
+      ],
+      "audio": "cn/ti2"
+    },
+    {
+      "id": "g:示",
+      "kind": "glyph",
+      "faces": [
+        "g:示#write"
+      ],
+      "text": "示",
+      "reading": "shì",
+      "gloss": "altar",
+      "note": "康熙部首 113",
+      "parts": [
+        {
+          "g": "二",
+          "reading": "èr",
+          "gloss": "two"
+        },
+        {
+          "g": "小",
+          "reading": "xiǎo",
+          "gloss": "small; little"
+        }
+      ],
+      "audio": "cn/shi4"
+    },
+    {
+      "id": "s:dm-hint-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-hint-01-cn#hear"
+      ],
+      "text": "这道题我不会，你给我一点提示吧。",
+      "en": "I can't do this question, give me a hint.",
+      "audio": "sent/cn-78b22f4e26",
+      "photos": [],
+      "words": [
+        "w:提示"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:提示词",
+      "kind": "word",
+      "faces": [
+        "w:提示词#read"
+      ],
+      "text": "提示词",
+      "reading": "tíshìcí",
+      "gloss": "prompt (for an AI)",
+      "audio": "cn/ti2shi4ci2",
+      "photos": []
+    },
+    {
+      "id": "g:词",
+      "kind": "glyph",
+      "faces": [
+        "g:词#parts",
+        "g:词#write"
+      ],
+      "text": "词",
+      "reading": "cí",
+      "gloss": "word; term",
+      "note": "生词、词典 · 讠 + 司（司表声）· 繁体作詞",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "司",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ci2"
+    },
+    {
+      "id": "s:dm-prompt-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-prompt-01-cn#hear"
+      ],
+      "text": "我改了提示词，输出就好多了。",
+      "en": "I changed the prompt and the output got much better.",
+      "audio": "sent/cn-4405b16ac1",
+      "photos": [],
+      "words": [
+        "w:提示词",
+        "w:输出"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:编排",
+      "kind": "word",
+      "faces": [
+        "w:编排#read"
+      ],
+      "text": "编排",
+      "reading": "biānpái",
+      "gloss": "to arrange; to orchestrate",
+      "audio": "cn/bian1pai2",
+      "photos": []
+    },
+    {
+      "id": "g:户",
+      "kind": "glyph",
+      "faces": [
+        "g:户#parts",
+        "g:户#write"
+      ],
+      "text": "户",
+      "reading": "hù",
+      "gloss": "door; household",
+      "note": "用户、窗户、户口 · 丶 + 尸 · 繁体作戶",
+      "parts": [
+        {
+          "g": "丶",
+          "reading": "diǎn",
+          "gloss": "dot stroke"
+        },
+        {
+          "g": "尸",
+          "reading": "shī",
+          "gloss": "corpse (尸 radical)"
+        }
+      ],
+      "audio": "cn/hu4"
+    },
+    {
+      "id": "g:编",
+      "kind": "glyph",
+      "faces": [
+        "g:编#parts",
+        "g:编#write"
+      ],
+      "text": "编",
+      "reading": "biān",
+      "gloss": "to weave; to compile",
+      "note": "编程、编排 · 纟 + 扁(户 册)",
+      "parts": [
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "户",
+          "reading": "hù",
+          "gloss": "door; household"
+        },
+        {
+          "g": "册",
+          "reading": "cè",
+          "gloss": "booklet; volume"
+        }
+      ],
+      "audio": "cn/bian1"
+    },
+    {
+      "id": "g:排",
+      "kind": "glyph",
+      "faces": [
+        "g:排#parts",
+        "g:排#write"
+      ],
+      "text": "排",
+      "reading": "pái",
+      "gloss": "to arrange; a row",
+      "note": "排队、编排 · 扌 + 非",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "非",
+          "reading": "fēi",
+          "gloss": "wrong"
+        }
+      ],
+      "audio": "cn/pai2"
+    },
+    {
+      "id": "w:排队",
+      "kind": "word",
+      "faces": [
+        "w:排队#read"
+      ],
+      "text": "排队",
+      "reading": "páiduì",
+      "gloss": "to queue; to line up",
+      "audio": "cn/pai2dui4",
+      "photos": []
+    },
+    {
+      "id": "s:dm-arrange-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-arrange-01-cn#hear"
+      ],
+      "text": "大家在外面排队。",
+      "en": "Everyone is queueing outside.",
+      "audio": "sent/cn-8f25b1669f",
+      "photos": [],
+      "words": [
+        "w:排队"
+      ],
+      "others": [
+        "w:外面"
+      ]
+    },
+    {
+      "id": "s:dm-orch-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-orch-01-cn#hear"
+      ],
+      "text": "这个工具编排几个智能体一起工作。",
+      "en": "This tool orchestrates several agents working together.",
+      "audio": "sent/cn-62e709f8ae",
+      "photos": [],
+      "words": [
+        "w:智能体",
+        "w:工具",
+        "w:编排"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:编程",
+      "kind": "word",
+      "faces": [
+        "w:编程#read"
+      ],
+      "text": "编程",
+      "reading": "biānchéng",
+      "gloss": "programming; to code",
+      "audio": "cn/bian1cheng2",
+      "photos": []
+    },
+    {
+      "id": "s:dm-prog-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-prog-01-cn#hear"
+      ],
+      "text": "我很小的时候开始学编程。",
+      "en": "I started learning to code when I was very small.",
+      "audio": "sent/cn-370250ec9a",
+      "photos": [],
+      "words": [
+        "w:编程"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:训练",
+      "kind": "word",
+      "faces": [
+        "w:训练#read"
+      ],
+      "text": "训练",
+      "reading": "xùnliàn",
+      "gloss": "to train; training",
+      "audio": "cn/xun4lian4",
+      "photos": []
+    },
+    {
+      "id": "g:训",
+      "kind": "glyph",
+      "faces": [
+        "g:训#parts",
+        "g:训#write"
+      ],
+      "text": "训",
+      "reading": "xùn",
+      "gloss": "to teach; to train",
+      "note": "训练、培训 · 讠 + 川",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "川",
+          "reading": "chuān",
+          "gloss": "river"
+        }
+      ],
+      "audio": "cn/xun4"
+    },
+    {
+      "id": "g:练",
+      "kind": "glyph",
+      "faces": [
+        "g:练#parts",
+        "g:练#write"
+      ],
+      "text": "练",
+      "reading": "liàn",
+      "gloss": "to practise",
+      "note": "练习、训练 · 纟 + 右边像东(繁体作練)",
+      "parts": [
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "东",
+          "reading": "dōng",
+          "gloss": "east"
+        }
+      ],
+      "audio": "cn/lian4"
+    },
+    {
+      "id": "s:dm-train-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-train-01-cn#hear"
+      ],
+      "text": "他天天早上去训练。",
+      "en": "He goes to training every morning.",
+      "audio": "sent/cn-86e9cde2eb",
+      "photos": [],
+      "words": [
+        "w:训练"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-train-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-train-02-cn#hear"
+      ],
+      "text": "我们用很多数据训练模型。",
+      "en": "We train the model on a lot of data.",
+      "audio": "sent/cn-65e9a959d6",
+      "photos": [],
+      "words": [
+        "w:模型",
+        "w:训练",
+        "w:数据"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:数据",
+      "kind": "word",
+      "faces": [
+        "w:数据#read"
+      ],
+      "text": "数据",
+      "reading": "shùjù",
+      "gloss": "data",
+      "audio": "cn/shu4ju4",
+      "photos": []
+    },
+    {
+      "id": "g:数",
+      "kind": "glyph",
+      "faces": [
+        "g:数#parts",
+        "g:数#write"
+      ],
+      "text": "数",
+      "reading": "shǔ",
+      "gloss": "to count",
+      "note": "数一数、数不清 · shù：数字、数学、人数 · 米 + 女 + 攵（左上「娄」）· 繁体作數",
+      "parts": [
+        {
+          "g": "米",
+          "reading": "mǐ",
+          "gloss": "rice"
+        },
+        {
+          "g": "女",
+          "reading": "nǚ",
+          "gloss": "woman"
+        },
+        {
+          "g": "攵",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/shu3"
+    },
+    {
+      "id": "g:据",
+      "kind": "glyph",
+      "faces": [
+        "g:据#parts",
+        "g:据#write"
+      ],
+      "text": "据",
+      "reading": "jù",
+      "gloss": "according to; evidence",
+      "note": "数据、根据 · 扌 + 居 · 繁体作據",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "居",
+          "reading": "jū",
+          "gloss": "to live, reside"
+        }
+      ],
+      "audio": "cn/ju4"
+    },
+    {
+      "id": "s:dm-data-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-data-01-cn#hear"
+      ],
+      "text": "这些数据是从哪里来的？",
+      "en": "Where did this data come from?",
+      "audio": "sent/cn-cd6dfaa81c",
+      "photos": [],
+      "words": [
+        "w:数据"
+      ],
+      "others": [
+        "w:来"
+      ]
+    },
+    {
+      "id": "w:训练数据",
+      "kind": "word",
+      "faces": [
+        "w:训练数据#read"
+      ],
+      "text": "训练数据",
+      "reading": "xùnliànshùjù",
+      "gloss": "training data",
+      "audio": "cn/xun4lian4shu4ju4",
+      "photos": []
+    },
+    {
+      "id": "s:dm-tdata-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-tdata-01-cn#hear"
+      ],
+      "text": "训练数据里不能有测试题。",
+      "en": "The training data can't contain the test questions.",
+      "audio": "sent/cn-7306ecca6d",
+      "photos": [],
+      "words": [
+        "w:训练数据",
+        "w:测试"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:污染",
+      "kind": "word",
+      "faces": [
+        "w:污染#read"
+      ],
+      "text": "污染",
+      "reading": "wūrǎn",
+      "gloss": "pollution; to pollute",
+      "audio": "cn/wu1ran3",
+      "photos": []
+    },
+    {
+      "id": "g:污",
+      "kind": "glyph",
+      "faces": [
+        "g:污#parts",
+        "g:污#write"
+      ],
+      "text": "污",
+      "reading": "wū",
+      "gloss": "dirty; to pollute",
+      "note": "污染、污水 · 氵 + 亏",
+      "parts": [
+        {
+          "g": "氵",
+          "reading": "",
+          "gloss": "water (radical form)"
+        },
+        {
+          "g": "亏",
+          "reading": "kuī",
+          "gloss": "loss; to lose out"
+        }
+      ],
+      "audio": "cn/wu1"
+    },
+    {
+      "id": "g:染",
+      "kind": "glyph",
+      "faces": [
+        "g:染#parts",
+        "g:染#write"
+      ],
+      "text": "染",
+      "reading": "rǎn",
+      "gloss": "to dye; to infect",
+      "note": "污染、染色 · 氵 + 九 + 木",
+      "parts": [
+        {
+          "g": "氵",
+          "reading": "",
+          "gloss": "water (radical form)"
+        },
+        {
+          "g": "九",
+          "reading": "jiǔ",
+          "gloss": "nine"
+        },
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        }
+      ],
+      "audio": "cn/ran3"
+    },
+    {
+      "id": "s:dm-pollute-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-pollute-01-cn#hear"
+      ],
+      "text": "这里的水污染了，不能喝。",
+      "en": "The water here is polluted, you can't drink it.",
+      "audio": "sent/cn-0fe44137b4",
+      "photos": [],
+      "words": [
+        "w:污染"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:数据污染",
+      "kind": "word",
+      "faces": [
+        "w:数据污染#read"
+      ],
+      "text": "数据污染",
+      "reading": "shùjùwūrǎn",
+      "gloss": "data contamination",
+      "audio": "cn/shu4ju4wu1ran3",
+      "photos": []
+    },
+    {
+      "id": "s:dm-contam-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-contam-01-cn#hear"
+      ],
+      "text": "测试题在训练数据里，这就是数据污染。",
+      "en": "Test questions in the training data: that is data contamination.",
+      "audio": "sent/cn-de8e4bc6e7",
+      "photos": [],
+      "words": [
+        "w:训练数据",
+        "w:数据污染",
+        "w:测试"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:输出",
+      "kind": "word",
+      "faces": [
+        "w:输出#read"
+      ],
+      "text": "输出",
+      "reading": "shūchū",
+      "gloss": "output",
+      "audio": "cn/shu1chu1",
+      "photos": []
+    },
+    {
+      "id": "g:输",
+      "kind": "glyph",
+      "faces": [
+        "g:输#parts",
+        "g:输#write"
+      ],
+      "text": "输",
+      "reading": "shū",
+      "gloss": "to transport; to lose (a game)",
+      "note": "输出、输入、输赢 · 车 + 俞(𠆢 一 月 刂) · 繁体作輸",
+      "parts": [
+        {
+          "g": "车",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "𠆢",
+          "reading": "",
+          "gloss": "hat-shape component (person-roof)"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "月",
+          "reading": "yuè",
+          "gloss": "moon; month"
+        },
+        {
+          "g": "刂",
+          "reading": "",
+          "gloss": "knife radical (side form of 刀)"
+        }
+      ],
+      "audio": "cn/shu1"
+    },
+    {
+      "id": "g:出",
+      "kind": "glyph",
+      "faces": [
+        "g:出#parts",
+        "g:出#write"
+      ],
+      "text": "出",
+      "reading": "chū",
+      "gloss": "to go out; exit",
+      "note": "屮 + 凵 · 本象足(止)出于坎穴«离开» · 出口、出去",
+      "parts": [
+        {
+          "g": "屮",
+          "reading": "chè",
+          "gloss": "sprout"
+        },
+        {
+          "g": "凵",
+          "reading": "kǎn",
+          "gloss": "open box"
+        }
+      ],
+      "audio": "cn/chu1"
+    },
+    {
+      "id": "s:dm-output-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-output-01-cn#hear"
+      ],
+      "text": "看看程序的输出对不对。",
+      "en": "Check whether the program's output is right.",
+      "audio": "sent/cn-780c61d0ae",
+      "photos": [],
+      "words": [
+        "w:程序",
+        "w:输出"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:输入",
+      "kind": "word",
+      "faces": [
+        "w:输入#read"
+      ],
+      "text": "输入",
+      "reading": "shūrù",
+      "gloss": "input; to type in",
+      "audio": "cn/shu1ru4",
+      "photos": []
+    },
+    {
+      "id": "g:入",
+      "kind": "glyph",
+      "faces": [
+        "g:入#write"
+      ],
+      "text": "入",
+      "reading": "rù",
+      "gloss": "to enter",
+      "note": "左撇短，捺在上方起笔 · 易与「人」混 ·「全」归入部，但其上实作「𠆢」形",
+      "parts": [
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "㇏",
+          "reading": "nà",
+          "gloss": "right-falling stroke"
+        }
+      ],
+      "audio": "cn/ru4"
+    },
+    {
+      "id": "s:dm-input-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-input-01-cn#hear"
+      ],
+      "text": "在手机上输入你的名字。",
+      "en": "Type your name on the phone.",
+      "audio": "sent/cn-118f4db141",
+      "photos": [],
+      "words": [
+        "w:输入"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:失效",
+      "kind": "word",
+      "faces": [
+        "w:失效#read"
+      ],
+      "text": "失效",
+      "reading": "shīxiào",
+      "gloss": "to stop working; to expire",
+      "audio": "cn/shi1xiao4",
+      "photos": []
+    },
+    {
+      "id": "g:失",
+      "kind": "glyph",
+      "faces": [
+        "g:失#parts",
+        "g:失#write"
+      ],
+      "text": "失",
+      "reading": "shī",
+      "gloss": "to lose",
+      "note": "失去、失效、失败 · 丿 + 夫",
+      "parts": [
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        },
+        {
+          "g": "夫",
+          "reading": "fū",
+          "gloss": "man; husband"
+        }
+      ],
+      "audio": "cn/shi1"
+    },
+    {
+      "id": "g:效",
+      "kind": "glyph",
+      "faces": [
+        "g:效#parts",
+        "g:效#write"
+      ],
+      "text": "效",
+      "reading": "xiào",
+      "gloss": "effect; to take effect",
+      "note": "效果、失效 · 交 + 攵",
+      "parts": [
+        {
+          "g": "交",
+          "reading": "jiāo",
+          "gloss": "to cross; to exchange; to hand over"
+        },
+        {
+          "g": "攵",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/xiao4"
+    },
+    {
+      "id": "s:dm-expire-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-expire-01-cn#hear"
+      ],
+      "text": "这个电话号码已经失效了。",
+      "en": "This phone number no longer works.",
+      "audio": "sent/cn-e7dfc6213e",
+      "photos": [],
+      "words": [
+        "w:失效"
+      ],
+      "others": [
+        "w:电话号码"
+      ]
+    },
+    {
+      "id": "s:dm-expire-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-expire-02-cn#hear"
+      ],
+      "text": "改了配置以后，旧的插件失效了。",
+      "en": "After the config change, the old plugin stopped working.",
+      "audio": "sent/cn-1882fa9e0a",
+      "photos": [],
+      "words": [
+        "w:插件",
+        "w:配置",
+        "w:失效"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:效果",
+      "kind": "word",
+      "faces": [
+        "w:效果#read"
+      ],
+      "text": "效果",
+      "reading": "xiàoguǒ",
+      "gloss": "effect; result",
+      "audio": "cn/xiao4guo3",
+      "photos": []
+    },
+    {
+      "id": "g:果",
+      "kind": "glyph",
+      "faces": [
+        "g:果#parts",
+        "g:果#write"
+      ],
+      "text": "果",
+      "reading": "guǒ",
+      "gloss": "fruit; result; consequence",
+      "note": "田 + 木 · 水果、果实、结果 · 象形（树上结果）",
+      "parts": [
+        {
+          "g": "田",
+          "reading": "tián",
+          "gloss": "field"
+        },
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        }
+      ],
+      "audio": "cn/guo3"
+    },
+    {
+      "id": "s:dm-effect-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-effect-01-cn#hear"
+      ],
+      "text": "这个方法的效果很好。",
+      "en": "This method works well.",
+      "audio": "sent/cn-fb1adda157",
+      "photos": [],
+      "words": [
+        "w:效果"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:用户",
+      "kind": "word",
+      "faces": [
+        "w:用户#read"
+      ],
+      "text": "用户",
+      "reading": "yònghù",
+      "gloss": "user",
+      "audio": "cn/yong4hu4",
+      "photos": []
+    },
+    {
+      "id": "s:dm-user-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-user-01-cn#hear"
+      ],
+      "text": "用户说找不到这个按钮。",
+      "en": "Users say they can't find this button.",
+      "audio": "sent/cn-523f0bf438",
+      "photos": [],
+      "words": [
+        "w:用户"
+      ],
+      "others": [
+        "w:按钮"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in four scene dialogues (standup, code review, testing and deploying, talking about the job); the dialogue lines (dm-standup/cr/ship/job-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Later: AI, maths and data, study (board wdmarais.github.io/cv-chinese-and-visual step 4a). Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
+ "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in five scene dialogues (standup, code review, testing and deploying, talking about the job, working with AI); the dialogue lines (dm-standup/cr/ship/job/ai-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Later: maths and data, study (board wdmarais.github.io/cv-chinese-and-visual step 4a). Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
  "set": "cn-dai-ma",
  "lang": "cn",
  "title": "代码",
@@ -314,6 +314,132 @@
   },
   {
    "s": "dm-parallel-02-cn"
+  },
+  {
+   "w": "模型"
+  },
+  {
+   "s": "dm-model-01-cn"
+  },
+  {
+   "s": "dm-model-02-cn"
+  },
+  {
+   "w": "大模型"
+  },
+  {
+   "s": "dm-llm-01-cn"
+  },
+  {
+   "w": "智能"
+  },
+  {
+   "w": "智能手机"
+  },
+  {
+   "s": "dm-smart-01-cn"
+  },
+  {
+   "w": "智能体"
+  },
+  {
+   "s": "dm-agent-01-cn"
+  },
+  {
+   "w": "提示"
+  },
+  {
+   "s": "dm-hint-01-cn"
+  },
+  {
+   "w": "提示词"
+  },
+  {
+   "s": "dm-prompt-01-cn"
+  },
+  {
+   "w": "编排"
+  },
+  {
+   "w": "排队"
+  },
+  {
+   "s": "dm-arrange-01-cn"
+  },
+  {
+   "s": "dm-orch-01-cn"
+  },
+  {
+   "w": "编程"
+  },
+  {
+   "s": "dm-prog-01-cn"
+  },
+  {
+   "w": "训练"
+  },
+  {
+   "s": "dm-train-01-cn"
+  },
+  {
+   "s": "dm-train-02-cn"
+  },
+  {
+   "w": "数据"
+  },
+  {
+   "s": "dm-data-01-cn"
+  },
+  {
+   "w": "训练数据"
+  },
+  {
+   "s": "dm-tdata-01-cn"
+  },
+  {
+   "w": "污染"
+  },
+  {
+   "s": "dm-pollute-01-cn"
+  },
+  {
+   "w": "数据污染"
+  },
+  {
+   "s": "dm-contam-01-cn"
+  },
+  {
+   "w": "输出"
+  },
+  {
+   "s": "dm-output-01-cn"
+  },
+  {
+   "w": "输入"
+  },
+  {
+   "s": "dm-input-01-cn"
+  },
+  {
+   "w": "失效"
+  },
+  {
+   "s": "dm-expire-01-cn"
+  },
+  {
+   "s": "dm-expire-02-cn"
+  },
+  {
+   "w": "效果"
+  },
+  {
+   "s": "dm-effect-01-cn"
+  },
+  {
+   "w": "用户"
+  },
+  {
+   "s": "dm-user-01-cn"
   }
  ]
 }
