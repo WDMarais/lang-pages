@@ -5209,6 +5209,28 @@
       "label": "now"
     },
     {
+      "id": "g:介",
+      "kind": "glyph",
+      "glyph": "介",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jie4",
+      "jpAudioKey": "kai",
+      "script": {
+        "same": true
+      },
+      "strokes": 4
+    },
+    {
+      "id": "r:be-between",
+      "kind": "referent",
+      "label": "to be between"
+    },
+    {
       "id": "g:从",
       "kind": "glyph",
       "glyph": "从",
@@ -7852,6 +7874,28 @@
       "label": "egg"
     },
     {
+      "id": "g:卷",
+      "kind": "glyph",
+      "glyph": "卷",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "juan4",
+      "jpAudioKey": "maki",
+      "script": {
+        "same": true
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:roll",
+      "kind": "referent",
+      "label": "roll"
+    },
+    {
       "id": "g:卸",
       "kind": "glyph",
       "glyph": "卸",
@@ -9599,6 +9643,28 @@
       "label": "place"
     },
     {
+      "id": "g:均",
+      "kind": "glyph",
+      "glyph": "均",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jun1",
+      "jpAudioKey": "kin",
+      "script": {
+        "same": true
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:evenly-shared",
+      "kind": "referent",
+      "label": "evenly shared"
+    },
+    {
       "id": "g:坏",
       "kind": "glyph",
       "glyph": "坏",
@@ -10849,6 +10915,32 @@
       "label": "temple"
     },
     {
+      "id": "g:导",
+      "kind": "glyph",
+      "glyph": "导",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "dao3",
+      "jpAudioKey": "dou",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "導"
+          }
+        ]
+      },
+      "strokes": 6
+    },
+    {
+      "id": "r:guide",
+      "kind": "referent",
+      "label": "to guide"
+    },
+    {
       "id": "g:将",
       "kind": "glyph",
       "glyph": "将",
@@ -11570,13 +11662,6 @@
       ]
     },
     {
-      "id": "g:布",
-      "kind": "glyph",
-      "glyph": "布",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:市",
       "kind": "glyph",
       "glyph": "市",
@@ -11656,6 +11741,23 @@
           "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg"
         }
       ]
+    },
+    {
+      "id": "g:布",
+      "kind": "glyph",
+      "glyph": "布",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bu4",
+      "jpAudioKey": "nuno",
+      "script": {
+        "same": true
+      },
+      "strokes": 5
     },
     {
       "id": "g:师",
@@ -12820,6 +12922,23 @@
       "label": "to obtain"
     },
     {
+      "id": "g:微",
+      "kind": "glyph",
+      "glyph": "微",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wei1",
+      "jpAudioKey": "bi",
+      "script": {
+        "same": true
+      },
+      "strokes": 13
+    },
+    {
       "id": "g:德",
       "kind": "glyph",
       "glyph": "德",
@@ -13025,6 +13144,28 @@
       "id": "r:urgent",
       "kind": "referent",
       "label": "urgent"
+    },
+    {
+      "id": "g:性",
+      "kind": "glyph",
+      "glyph": "性",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xing4",
+      "jpAudioKey": "sei",
+      "script": {
+        "same": true
+      },
+      "strokes": 8
+    },
+    {
+      "id": "r:nature",
+      "kind": "referent",
+      "label": "nature"
     },
     {
       "id": "g:总",
@@ -13577,6 +13718,28 @@
       "label": "to hit"
     },
     {
+      "id": "g:批",
+      "kind": "glyph",
+      "glyph": "批",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "pi1",
+      "jpAudioKey": "hi",
+      "script": {
+        "same": true
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:criticise",
+      "kind": "referent",
+      "label": "to criticise"
+    },
+    {
       "id": "g:找",
       "kind": "glyph",
       "glyph": "找",
@@ -13789,6 +13952,54 @@
       "id": "r:beckon",
       "kind": "referent",
       "label": "to beckon"
+    },
+    {
+      "id": "g:拟",
+      "kind": "glyph",
+      "glyph": "拟",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ni3",
+      "jpAudioKey": "gi",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "擬"
+          }
+        ]
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:draft",
+      "kind": "referent",
+      "label": "to draft"
+    },
+    {
+      "id": "g:指",
+      "kind": "glyph",
+      "glyph": "指",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhi3",
+      "jpAudioKey": "yubi",
+      "script": {
+        "same": true
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:finger",
+      "kind": "referent",
+      "label": "finger"
     },
     {
       "id": "g:按",
@@ -16088,6 +16299,23 @@
       "label": "grid"
     },
     {
+      "id": "g:案",
+      "kind": "glyph",
+      "glyph": "案",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "an4",
+      "jpAudioKey": "an",
+      "script": {
+        "same": true
+      },
+      "strokes": 10
+    },
+    {
       "id": "g:桌",
       "kind": "glyph",
       "glyph": "桌",
@@ -16394,6 +16622,28 @@
       "id": "r:this",
       "kind": "referent",
       "label": "this"
+    },
+    {
+      "id": "g:步",
+      "kind": "glyph",
+      "glyph": "步",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "bu4",
+      "jpAudioKey": "ho",
+      "script": {
+        "same": true
+      },
+      "strokes": 7
+    },
+    {
+      "id": "r:a-step",
+      "kind": "referent",
+      "label": "a step"
     },
     {
       "id": "g:歹",
@@ -19249,6 +19499,28 @@
       "label": "town"
     },
     {
+      "id": "g:界",
+      "kind": "glyph",
+      "glyph": "界",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "jie4",
+      "jpAudioKey": "kai",
+      "script": {
+        "same": true
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:boundary",
+      "kind": "referent",
+      "label": "boundary"
+    },
+    {
       "id": "g:疋",
       "kind": "glyph",
       "glyph": "疋",
@@ -20792,6 +21064,32 @@
       "label": "seed"
     },
     {
+      "id": "g:积",
+      "kind": "glyph",
+      "glyph": "积",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "ji1",
+      "jpAudioKey": "seki",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "積"
+          }
+        ]
+      },
+      "strokes": 10
+    },
+    {
+      "id": "r:pile-up",
+      "kind": "referent",
+      "label": "to pile up"
+    },
+    {
       "id": "g:程",
       "kind": "glyph",
       "glyph": "程",
@@ -21592,6 +21890,27 @@
       "id": "r:spin",
       "kind": "referent",
       "label": "to spin"
+    },
+    {
+      "id": "g:线",
+      "kind": "glyph",
+      "glyph": "线",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "xian4",
+      "jpAudioKey": "sen",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "線"
+          }
+        ]
+      },
+      "strokes": 8
     },
     {
       "id": "g:练",
@@ -27244,6 +27563,32 @@
       "label": "language"
     },
     {
+      "id": "g:误",
+      "kind": "glyph",
+      "glyph": "误",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "wu4",
+      "jpAudioKey": "go",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "誤"
+          }
+        ]
+      },
+      "strokes": 9
+    },
+    {
+      "id": "r:mistake",
+      "kind": "referent",
+      "label": "mistake"
+    },
+    {
       "id": "g:说",
       "kind": "glyph",
       "glyph": "说",
@@ -29907,11 +30252,6 @@
       "strokes": 13
     },
     {
-      "id": "r:mistake",
-      "kind": "referent",
-      "label": "mistake"
-    },
-    {
       "id": "g:键",
       "kind": "glyph",
       "glyph": "键",
@@ -32431,6 +32771,32 @@
       "id": "r:test",
       "kind": "referent",
       "label": "to test"
+    },
+    {
+      "id": "g:骤",
+      "kind": "glyph",
+      "glyph": "骤",
+      "tier": "char",
+      "source": "radicals",
+      "media": {
+        "animated": true,
+        "image": ""
+      },
+      "cnAudioKey": "zhou4",
+      "jpAudioKey": "shuu",
+      "script": {
+        "traditional": [
+          {
+            "glyph": "驟"
+          }
+        ]
+      },
+      "strokes": 17
+    },
+    {
+      "id": "r:sudden",
+      "kind": "referent",
+      "label": "sudden"
     },
     {
       "id": "g:骨",
@@ -35884,13 +36250,6 @@
       "label": "horizontal-fold-fold-fold hook"
     },
     {
-      "id": "g:介",
-      "kind": "glyph",
-      "glyph": "介",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "g:专",
       "kind": "glyph",
       "glyph": "专",
@@ -35978,6 +36337,13 @@
       "id": "g:录",
       "kind": "glyph",
       "glyph": "录",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:㔾",
+      "kind": "glyph",
+      "glyph": "㔾",
       "tier": null,
       "frontier": true
     },
@@ -36713,6 +37079,13 @@
       "id": "g:歺",
       "kind": "glyph",
       "glyph": "歺",
+      "tier": null,
+      "frontier": true
+    },
+    {
+      "id": "g:乑",
+      "kind": "glyph",
+      "glyph": "乑",
       "tier": null,
       "frontier": true
     },
@@ -40785,11 +41158,6 @@
       "reading": "zìrán",
       "gloss": "nature; natural; naturally",
       "cnAudioKey": "zi4ran2"
-    },
-    {
-      "id": "r:nature",
-      "kind": "referent",
-      "label": "nature"
     },
     {
       "id": "w:一会儿@cn",
@@ -52290,13 +52658,6 @@
       "cnAudioKey": "si1xian4"
     },
     {
-      "id": "g:线",
-      "kind": "glyph",
-      "glyph": "线",
-      "tier": null,
-      "frontier": true
-    },
-    {
       "id": "r:silk-thread",
       "kind": "referent",
       "label": "silk thread",
@@ -54536,6 +54897,296 @@
       "label": "to queue"
     },
     {
+      "id": "w:评分@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "评分",
+      "reading": "píngfēn",
+      "gloss": "to score; a rating",
+      "cnAudioKey": "ping2fen1"
+    },
+    {
+      "id": "r:score-rating",
+      "kind": "referent",
+      "label": "to score"
+    },
+    {
+      "id": "w:批改@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "批改",
+      "reading": "pīgǎi",
+      "gloss": "to mark and correct (work)",
+      "cnAudioKey": "pi1gai3"
+    },
+    {
+      "id": "r:mark-work",
+      "kind": "referent",
+      "label": "to mark and correct"
+    },
+    {
+      "id": "w:题型@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "题型",
+      "reading": "tíxíng",
+      "gloss": "question type",
+      "cnAudioKey": "ti2xing2"
+    },
+    {
+      "id": "r:question-type",
+      "kind": "referent",
+      "label": "question type"
+    },
+    {
+      "id": "w:试卷@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "试卷",
+      "reading": "shìjuàn",
+      "gloss": "exam paper",
+      "cnAudioKey": "shi4juan4"
+    },
+    {
+      "id": "r:exam-paper",
+      "kind": "referent",
+      "label": "exam paper"
+    },
+    {
+      "id": "w:种子@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "种子",
+      "reading": "zhǒngzi",
+      "gloss": "seed (also random seed)",
+      "cnAudioKey": "zhong3zi5"
+    },
+    {
+      "id": "w:答案@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "答案",
+      "reading": "dá'àn",
+      "gloss": "answer (to a question)",
+      "cnAudioKey": "da2an4"
+    },
+    {
+      "id": "w:步骤@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "步骤",
+      "reading": "bùzhòu",
+      "gloss": "step (in a procedure)",
+      "cnAudioKey": "bu4zhou4"
+    },
+    {
+      "id": "r:procedure-step",
+      "kind": "referent",
+      "label": "step"
+    },
+    {
+      "id": "w:部分分@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "部分分",
+      "reading": "bùfenfēn",
+      "gloss": "partial credit",
+      "cnAudioKey": "bu4fen5fen1"
+    },
+    {
+      "id": "r:partial-credit",
+      "kind": "referent",
+      "label": "partial credit"
+    },
+    {
+      "id": "w:分布@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "分布",
+      "reading": "fēnbù",
+      "gloss": "distribution",
+      "cnAudioKey": "fen1bu4"
+    },
+    {
+      "id": "r:distribution",
+      "kind": "referent",
+      "label": "distribution"
+    },
+    {
+      "id": "w:平均数@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "平均数",
+      "reading": "píngjūnshù",
+      "gloss": "mean; average",
+      "cnAudioKey": "ping2jun1shu4"
+    },
+    {
+      "id": "r:mean-average",
+      "kind": "referent",
+      "label": "mean"
+    },
+    {
+      "id": "w:中位数@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "中位数",
+      "reading": "zhōngwèishù",
+      "gloss": "median",
+      "cnAudioKey": "zhong1wei4shu4"
+    },
+    {
+      "id": "r:median",
+      "kind": "referent",
+      "label": "median"
+    },
+    {
+      "id": "w:下界@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "下界",
+      "reading": "xiàjiè",
+      "gloss": "lower bound",
+      "cnAudioKey": "xia4jie4"
+    },
+    {
+      "id": "r:lower-bound",
+      "kind": "referent",
+      "label": "lower bound"
+    },
+    {
+      "id": "w:排名@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "排名",
+      "reading": "páimíng",
+      "gloss": "ranking",
+      "cnAudioKey": "pai2ming2"
+    },
+    {
+      "id": "r:ranking",
+      "kind": "referent",
+      "label": "ranking"
+    },
+    {
+      "id": "w:指标@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "指标",
+      "reading": "zhǐbiāo",
+      "gloss": "indicator; metric",
+      "cnAudioKey": "zhi3biao1"
+    },
+    {
+      "id": "r:metric",
+      "kind": "referent",
+      "label": "indicator"
+    },
+    {
+      "id": "w:误导@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "误导",
+      "reading": "wùdǎo",
+      "gloss": "to mislead",
+      "cnAudioKey": "wu4dao3"
+    },
+    {
+      "id": "r:mislead",
+      "kind": "referent",
+      "label": "to mislead"
+    },
+    {
+      "id": "w:数值@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "数值",
+      "reading": "shùzhí",
+      "gloss": "numerical value",
+      "cnAudioKey": "shu4zhi2"
+    },
+    {
+      "id": "r:numerical-value",
+      "kind": "referent",
+      "label": "numerical value"
+    },
+    {
+      "id": "w:微积分@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "微积分",
+      "reading": "wēijīfēn",
+      "gloss": "calculus",
+      "cnAudioKey": "wei1ji1fen1"
+    },
+    {
+      "id": "r:calculus",
+      "kind": "referent",
+      "label": "calculus"
+    },
+    {
+      "id": "w:线性代数@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "线性代数",
+      "reading": "xiànxìngdàishù",
+      "gloss": "linear algebra",
+      "cnAudioKey": "xian4xing4dai4shu4"
+    },
+    {
+      "id": "r:linear-algebra",
+      "kind": "referent",
+      "label": "linear algebra"
+    },
+    {
+      "id": "w:微分方程@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "微分方程",
+      "reading": "wēifēnfāngchéng",
+      "gloss": "differential equation",
+      "cnAudioKey": "wei1fen1fang1cheng2"
+    },
+    {
+      "id": "r:differential-equation",
+      "kind": "referent",
+      "label": "differential equation"
+    },
+    {
+      "id": "w:模拟@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "模拟",
+      "reading": "mónǐ",
+      "gloss": "to simulate; simulation",
+      "cnAudioKey": "mo2ni3"
+    },
+    {
+      "id": "r:simulation",
+      "kind": "referent",
+      "label": "to simulate"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -55547,7 +56198,11 @@
           "t": "を"
         },
         {
-          "t": "歩く"
+          "t": "歩く",
+          "cards": [
+            "g:步",
+            null
+          ]
         },
         {
           "t": "五",
@@ -55605,7 +56260,7 @@
           "t": "毛布",
           "cards": [
             "g:毛",
-            null
+            "g:布"
           ]
         },
         {
@@ -56955,7 +57610,7 @@
           "t": "毛线",
           "cards": [
             "g:毛",
-            null
+            "g:线"
           ]
         },
         {
@@ -64132,7 +64787,7 @@
           "t": "世界",
           "cards": [
             "g:世",
-            null
+            "g:界"
           ]
         },
         {
@@ -66906,10 +67561,7 @@
         },
         {
           "t": "种子",
-          "cards": [
-            "g:种",
-            "g:子"
-          ]
+          "id": "w:种子@cn"
         },
         {
           "t": "。"
@@ -87243,6 +87895,1713 @@
         {
           "t": "用",
           "id": "g:用"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-score-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "老师给学生的答案评分。",
+      "en": "The teacher scores the students' answers.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-6bfb676520",
+      "seg": [
+        {
+          "t": "老师",
+          "cards": [
+            "g:老",
+            "g:师"
+          ]
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "学生",
+          "cards": [
+            "g:学",
+            "g:生"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "答案",
+          "id": "w:答案@cn"
+        },
+        {
+          "t": "评分",
+          "id": "w:评分@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-mark-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "老师晚上在家批改试卷。",
+      "en": "The teacher marks exam papers at home in the evening.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-4684c345f0",
+      "seg": [
+        {
+          "t": "老师",
+          "cards": [
+            "g:老",
+            "g:师"
+          ]
+        },
+        {
+          "t": "晚上",
+          "cards": [
+            "g:晚",
+            "g:上"
+          ]
+        },
+        {
+          "t": "在家",
+          "cards": [
+            "g:在",
+            "g:家"
+          ]
+        },
+        {
+          "t": "批改",
+          "id": "w:批改@cn"
+        },
+        {
+          "t": "试卷",
+          "id": "w:试卷@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-qtype-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这次考试有三种题型。",
+      "en": "This exam has three question types.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-061d9c140a",
+      "seg": [
+        {
+          "t": "这次",
+          "cards": [
+            "g:这",
+            "g:次"
+          ]
+        },
+        {
+          "t": "考试",
+          "cards": [
+            "g:考",
+            "g:试"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "三",
+          "id": "g:三"
+        },
+        {
+          "t": "种",
+          "id": "g:种"
+        },
+        {
+          "t": "题型",
+          "id": "w:题型@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-paper-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "考试完了，请把试卷交上来。",
+      "en": "The exam is over, please hand in your papers.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-74589d9652",
+      "seg": [
+        {
+          "t": "考试",
+          "cards": [
+            "g:考",
+            "g:试"
+          ]
+        },
+        {
+          "t": "完",
+          "id": "g:完"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "请",
+          "id": "g:请"
+        },
+        {
+          "t": "把"
+        },
+        {
+          "t": "试卷",
+          "id": "w:试卷@cn"
+        },
+        {
+          "t": "交上来",
+          "cards": [
+            "g:交",
+            "g:上",
+            "g:来"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-seed-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我们在花园里种下种子。",
+      "en": "We plant seeds in the garden.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-1d7e691463",
+      "seg": [
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "花园里",
+          "cards": [
+            "g:花",
+            "g:园",
+            "g:里"
+          ]
+        },
+        {
+          "t": "种"
+        },
+        {
+          "t": "下",
+          "id": "g:下"
+        },
+        {
+          "t": "种子",
+          "id": "w:种子@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-seed-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "程序换一个种子，输出就不一样了。",
+      "en": "Give the program another seed and the output changes.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-b1bb3adf94",
+      "seg": [
+        {
+          "t": "程序",
+          "id": "w:程序@cn"
+        },
+        {
+          "t": "换",
+          "id": "g:换"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "种子",
+          "id": "w:种子@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "输出",
+          "id": "w:输出@cn"
+        },
+        {
+          "t": "就",
+          "id": "g:就"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "一样",
+          "id": "w:一样@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-answer-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这道题的答案是十二。",
+      "en": "The answer to this question is twelve.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-3cdb64c9b9",
+      "seg": [
+        {
+          "t": "这",
+          "id": "g:这"
+        },
+        {
+          "t": "道",
+          "id": "g:道"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "答案",
+          "id": "w:答案@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "十二",
+          "id": "w:十二@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-step-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "所有步骤都要写出来。",
+      "en": "All the steps have to be written out.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-d733ff4dd0",
+      "seg": [
+        {
+          "t": "所有",
+          "id": "w:所有@cn"
+        },
+        {
+          "t": "步骤",
+          "id": "w:步骤@cn"
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "要",
+          "id": "g:要"
+        },
+        {
+          "t": "写",
+          "id": "g:写"
+        },
+        {
+          "t": "出来",
+          "id": "w:出来@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-partial-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "答案错了，但是步骤对，可以给部分分。",
+      "en": "The answer is wrong but the steps are right, so it can get partial credit.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-aadade101b",
+      "seg": [
+        {
+          "t": "答案",
+          "id": "w:答案@cn"
+        },
+        {
+          "t": "错",
+          "id": "g:错"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "但是",
+          "id": "w:但是@cn"
+        },
+        {
+          "t": "步骤",
+          "id": "w:步骤@cn"
+        },
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "可以",
+          "id": "w:可以@cn"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "部分分",
+          "id": "w:部分分@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-dist-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我想看看分数的分布。",
+      "en": "I want to look at the distribution of scores.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-8dac646d88",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "想",
+          "id": "g:想"
+        },
+        {
+          "t": "看看",
+          "id": "w:看看@cn"
+        },
+        {
+          "t": "分数",
+          "cards": [
+            "g:分",
+            "g:数"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "分布",
+          "id": "w:分布@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-mean-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "二、五、八的平均数是五。",
+      "en": "The mean of two, five and eight is five.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-c8d4417623",
+      "seg": [
+        {
+          "t": "二",
+          "id": "g:二"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "五",
+          "id": "g:五"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "八",
+          "id": "g:八"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "平均数",
+          "id": "w:平均数@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "五",
+          "id": "g:五"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-median-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "一、二、九的中位数是二，平均数是四。",
+      "en": "The median of one, two and nine is two; the mean is four.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-7e720c5d86",
+      "seg": [
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "二",
+          "id": "g:二"
+        },
+        {
+          "t": "、"
+        },
+        {
+          "t": "九",
+          "id": "g:九"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "中位数",
+          "id": "w:中位数@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "二",
+          "id": "g:二"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "平均数",
+          "id": "w:平均数@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "四",
+          "id": "g:四"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-lower-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个数的下界是零，它不可能小于零。",
+      "en": "This number's lower bound is zero; it can't be less than zero.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-a693efe8de",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "数",
+          "id": "g:数"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "下界",
+          "id": "w:下界@cn"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "零",
+          "id": "g:零"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "可能",
+          "id": "w:可能@cn"
+        },
+        {
+          "t": "小于",
+          "cards": [
+            "g:小",
+            "g:于"
+          ]
+        },
+        {
+          "t": "零",
+          "id": "g:零"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-rank-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他在班上排名第一。",
+      "en": "He ranks first in his class.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-c88813ff88",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "班上",
+          "cards": [
+            "g:班",
+            "g:上"
+          ]
+        },
+        {
+          "t": "排名",
+          "id": "w:排名@cn"
+        },
+        {
+          "t": "第",
+          "id": "g:第"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-metric-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "分数只是一个指标，不能说明一切。",
+      "en": "A score is only one metric; it can't tell you everything.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-a1205bec09",
+      "seg": [
+        {
+          "t": "分数",
+          "cards": [
+            "g:分",
+            "g:数"
+          ]
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "是",
+          "id": "g:是"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "指标",
+          "id": "w:指标@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn"
+        },
+        {
+          "t": "说明",
+          "id": "w:说明@cn"
+        },
+        {
+          "t": "一切",
+          "cards": [
+            "g:一",
+            "g:切"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-mislead-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "只看平均数会误导人。",
+      "en": "Looking only at the mean misleads people.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-a965603dac",
+      "seg": [
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "平均数",
+          "id": "w:平均数@cn"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "误导",
+          "id": "w:误导@cn"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-value-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "这个数值太大了，肯定有问题。",
+      "en": "This value is too big; something is definitely wrong.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-9fb58cdcf3",
+      "seg": [
+        {
+          "t": "这个",
+          "id": "w:这个@cn"
+        },
+        {
+          "t": "数值",
+          "id": "w:数值@cn"
+        },
+        {
+          "t": "太",
+          "id": "w:太@cn"
+        },
+        {
+          "t": "大",
+          "id": "g:大"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "肯定",
+          "cards": [
+            "g:肯",
+            "g:定"
+          ]
+        },
+        {
+          "t": "有",
+          "id": "g:有"
+        },
+        {
+          "t": "问题",
+          "cards": [
+            "g:问",
+            "g:题"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-calc-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我上大学的第一年学了微积分。",
+      "en": "I studied calculus in my first year at university.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-502f9026ca",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "大学",
+          "cards": [
+            "g:大",
+            "g:学"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "第",
+          "id": "g:第"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "年",
+          "id": "g:年"
+        },
+        {
+          "t": "学",
+          "id": "g:学"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "微积分",
+          "id": "w:微积分@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-linalg-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "线性代数对机器学习很有用。",
+      "en": "Linear algebra is very useful for machine learning.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-5d8efd8474",
+      "seg": [
+        {
+          "t": "线性代数",
+          "id": "w:线性代数@cn"
+        },
+        {
+          "t": "对"
+        },
+        {
+          "t": "机器",
+          "cards": [
+            "g:机",
+            "g:器"
+          ]
+        },
+        {
+          "t": "学习",
+          "cards": [
+            "g:学",
+            "g:习"
+          ]
+        },
+        {
+          "t": "很"
+        },
+        {
+          "t": "有用",
+          "cards": [
+            "g:有",
+            "g:用"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-diffeq-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "很多问题可以写成微分方程。",
+      "en": "Many problems can be written as differential equations.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-5231948f4f",
+      "seg": [
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "多",
+          "id": "g:多"
+        },
+        {
+          "t": "问题",
+          "cards": [
+            "g:问",
+            "g:题"
+          ]
+        },
+        {
+          "t": "可以",
+          "id": "w:可以@cn"
+        },
+        {
+          "t": "写成",
+          "cards": [
+            "g:写",
+            "g:成"
+          ]
+        },
+        {
+          "t": "微分方程",
+          "id": "w:微分方程@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-sim-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "考试前我们先做了一次模拟考试。",
+      "en": "Before the exam we did a mock exam.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-e684ef9b40",
+      "seg": [
+        {
+          "t": "考试",
+          "cards": [
+            "g:考",
+            "g:试"
+          ]
+        },
+        {
+          "t": "前",
+          "id": "g:前"
+        },
+        {
+          "t": "我们",
+          "id": "w:我们@cn"
+        },
+        {
+          "t": "先",
+          "id": "g:先"
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "次",
+          "id": "g:次"
+        },
+        {
+          "t": "模拟",
+          "id": "w:模拟@cn"
+        },
+        {
+          "t": "考试",
+          "cards": [
+            "g:考",
+            "g:试"
+          ]
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-sim-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "我用程序模拟了一万次。",
+      "en": "I simulated it ten thousand times with a program.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-15e7df8ebf",
+      "seg": [
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "用"
+        },
+        {
+          "t": "程序",
+          "id": "w:程序@cn"
+        },
+        {
+          "t": "模拟",
+          "id": "w:模拟@cn"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "万",
+          "id": "g:万"
+        },
+        {
+          "t": "次",
+          "id": "g:次"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-01-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你工作上也看数学题吗？",
+      "en": "Do you look at maths questions at work too?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-b9b3163ef7",
+      "seg": [
+        {
+          "t": "你",
+          "id": "g:你"
+        },
+        {
+          "t": "工作",
+          "id": "w:工作@cn"
+        },
+        {
+          "t": "上",
+          "id": "g:上"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "数学",
+          "cards": [
+            "g:数",
+            "g:学"
+          ]
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-02-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "对，我给模型的答案评分，也批改它的步骤。",
+      "en": "Yes, I score the model's answers and mark its steps too.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-6c042d1848",
+      "seg": [
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "我",
+          "id": "g:我"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "答案",
+          "id": "w:答案@cn"
+        },
+        {
+          "t": "评分",
+          "id": "w:评分@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "批改",
+          "id": "w:批改@cn"
+        },
+        {
+          "t": "它",
+          "id": "g:它"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "步骤",
+          "id": "w:步骤@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-03-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "只看最后的答案吗？",
+      "en": "Do you only look at the final answer?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-714e3dd366",
+      "seg": [
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "最后",
+          "id": "w:最后@cn"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "答案",
+          "id": "w:答案@cn"
+        },
+        {
+          "t": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-04-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "不只。答案错了，但是步骤对，也可以给部分分。",
+      "en": "Not only. If the answer is wrong but the steps are right, it can still get partial credit.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-7ca9fc1c0e",
+      "seg": [
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "。"
+        },
+        {
+          "t": "答案",
+          "id": "w:答案@cn"
+        },
+        {
+          "t": "错",
+          "id": "g:错"
+        },
+        {
+          "t": "了"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "但是",
+          "id": "w:但是@cn"
+        },
+        {
+          "t": "步骤",
+          "id": "w:步骤@cn"
+        },
+        {
+          "t": "对",
+          "id": "g:对"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "也",
+          "id": "g:也"
+        },
+        {
+          "t": "可以",
+          "id": "w:可以@cn"
+        },
+        {
+          "t": "给"
+        },
+        {
+          "t": "部分分",
+          "id": "w:部分分@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-05-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "那怎么知道模型有没有进步？",
+      "en": "Then how do you know whether the model has improved?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-dc76946603",
+      "seg": [
+        {
+          "t": "那",
+          "id": "g:那"
+        },
+        {
+          "t": "怎么",
+          "id": "w:怎么@cn"
+        },
+        {
+          "t": "知道",
+          "cards": [
+            "g:知",
+            "g:道"
+          ]
+        },
+        {
+          "t": "模型",
+          "id": "w:模型@cn"
+        },
+        {
+          "t": "有没有",
+          "cards": [
+            "g:有",
+            "g:没",
+            "g:有"
+          ]
+        },
+        {
+          "t": "进步",
+          "cards": [
+            "g:进",
+            "g:步"
+          ]
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-06-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "看分数的分布，不只看平均数。",
+      "en": "Look at the distribution of scores, not only the mean.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-794ceefe10",
+      "seg": [
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "分数",
+          "cards": [
+            "g:分",
+            "g:数"
+          ]
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "分布",
+          "id": "w:分布@cn"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "不",
+          "id": "g:不"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "平均数",
+          "id": "w:平均数@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-07-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "为什么只看平均数不行？",
+      "en": "Why isn't looking at the mean alone enough?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-656425186b",
+      "seg": [
+        {
+          "t": "为什么",
+          "id": "w:为什么@cn"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "平均数",
+          "id": "w:平均数@cn"
+        },
+        {
+          "t": "不行",
+          "id": "w:不行@cn"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-08-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "几个很低的分数会让平均数变低很多，中位数不会。",
+      "en": "A few very low scores drag the mean down a lot; the median doesn't move.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-f9f589f2e3",
+      "seg": [
+        {
+          "t": "几",
+          "id": "g:几"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "低",
+          "id": "g:低"
+        },
+        {
+          "t": "的"
+        },
+        {
+          "t": "分数",
+          "cards": [
+            "g:分",
+            "g:数"
+          ]
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "让",
+          "id": "g:让"
+        },
+        {
+          "t": "平均数",
+          "id": "w:平均数@cn"
+        },
+        {
+          "t": "变",
+          "id": "g:变"
+        },
+        {
+          "t": "低",
+          "id": "g:低"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "多",
+          "id": "g:多"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "中位数",
+          "id": "w:中位数@cn"
+        },
+        {
+          "t": "不会",
+          "id": "w:不会@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-09-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "排名呢？",
+      "en": "What about rankings?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-d6cfaf20e4",
+      "seg": [
+        {
+          "t": "排名",
+          "id": "w:排名@cn"
+        },
+        {
+          "t": "呢"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-10-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "排名有用，但是只看一个指标会误导人。",
+      "en": "Rankings help, but looking at only one metric misleads people.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-8963d809b3",
+      "seg": [
+        {
+          "t": "排名",
+          "id": "w:排名@cn"
+        },
+        {
+          "t": "有用",
+          "cards": [
+            "g:有",
+            "g:用"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "但是",
+          "id": "w:但是@cn"
+        },
+        {
+          "t": "只",
+          "id": "g:只"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "一",
+          "id": "g:一"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "指标",
+          "id": "w:指标@cn"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "误导",
+          "id": "w:误导@cn"
+        },
+        {
+          "t": "人",
+          "id": "g:人"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-11-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "你们会换种子再试吗？",
+      "en": "Do you try again with different seeds?",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-88fa397bbd",
+      "seg": [
+        {
+          "t": "你们",
+          "id": "w:你们@cn"
+        },
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "换",
+          "id": "g:换"
+        },
+        {
+          "t": "种子",
+          "id": "w:种子@cn"
+        },
+        {
+          "t": "再",
+          "id": "g:再"
+        },
+        {
+          "t": "试",
+          "id": "g:试"
+        },
+        {
+          "t": "吗"
+        },
+        {
+          "t": "？"
+        }
+      ]
+    },
+    {
+      "id": "s:dm-math-12-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "会，同一道题用几个种子多做几次，看看分数是不是一样。",
+      "en": "Yes, we run the same question a few times with different seeds and see whether the scores stay the same.",
+      "src": "deck:dai-ma",
+      "audioKey": "cn-b95d68f3c0",
+      "seg": [
+        {
+          "t": "会",
+          "id": "g:会"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "同一",
+          "cards": [
+            "g:同",
+            "g:一"
+          ]
+        },
+        {
+          "t": "道",
+          "id": "g:道"
+        },
+        {
+          "t": "题",
+          "id": "g:题"
+        },
+        {
+          "t": "用",
+          "id": "g:用"
+        },
+        {
+          "t": "几",
+          "id": "g:几"
+        },
+        {
+          "t": "个",
+          "id": "g:个"
+        },
+        {
+          "t": "种子",
+          "id": "w:种子@cn"
+        },
+        {
+          "t": "多"
+        },
+        {
+          "t": "做",
+          "id": "g:做"
+        },
+        {
+          "t": "几",
+          "id": "g:几"
+        },
+        {
+          "t": "次",
+          "id": "g:次"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "看看",
+          "id": "w:看看@cn"
+        },
+        {
+          "t": "分数",
+          "cards": [
+            "g:分",
+            "g:数"
+          ]
+        },
+        {
+          "t": "是不是",
+          "cards": [
+            "g:是",
+            "g:不",
+            "g:是"
+          ]
+        },
+        {
+          "t": "一样",
+          "id": "w:一样@cn"
         },
         {
           "t": "。"

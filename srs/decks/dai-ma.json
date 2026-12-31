@@ -1670,6 +1670,31 @@
       "photos": []
     },
     {
+      "id": "g:平",
+      "kind": "glyph",
+      "faces": [
+        "g:平#parts",
+        "g:平#write"
+      ],
+      "text": "平",
+      "reading": "píng",
+      "gloss": "flat",
+      "note": "平地、平安、和平、平时 · 干 + 丷",
+      "parts": [
+        {
+          "g": "干",
+          "reading": "gān",
+          "gloss": "dry"
+        },
+        {
+          "g": "丷",
+          "reading": "",
+          "gloss": "splayed dots (top component)"
+        }
+      ],
+      "audio": "cn/ping2"
+    },
+    {
       "id": "g:评",
       "kind": "glyph",
       "faces": [
@@ -4529,6 +4554,1306 @@
       "others": [
         "w:按钮"
       ]
+    },
+    {
+      "id": "w:评分",
+      "kind": "word",
+      "faces": [
+        "w:评分#read"
+      ],
+      "text": "评分",
+      "reading": "píngfēn",
+      "gloss": "to score; a rating",
+      "audio": "cn/ping2fen1",
+      "photos": []
+    },
+    {
+      "id": "g:分",
+      "kind": "glyph",
+      "faces": [
+        "g:分#parts",
+        "g:分#write"
+      ],
+      "text": "分",
+      "reading": "fēn",
+      "gloss": "to divide; minute; point",
+      "note": "八 + 刀 · 分开、十分、分钟 · 又读 fèn（身分、成分）",
+      "parts": [
+        {
+          "g": "八",
+          "reading": "bā",
+          "gloss": "eight"
+        },
+        {
+          "g": "刀",
+          "reading": "dāo",
+          "gloss": "knife; blade"
+        }
+      ],
+      "audio": "cn/fen1"
+    },
+    {
+      "id": "s:dm-score-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-score-01-cn#hear"
+      ],
+      "text": "老师给学生的答案评分。",
+      "en": "The teacher scores the students' answers.",
+      "audio": "sent/cn-6bfb676520",
+      "photos": [],
+      "words": [
+        "w:评分",
+        "w:答案"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:批改",
+      "kind": "word",
+      "faces": [
+        "w:批改#read"
+      ],
+      "text": "批改",
+      "reading": "pīgǎi",
+      "gloss": "to mark and correct (work)",
+      "audio": "cn/pi1gai3",
+      "photos": []
+    },
+    {
+      "id": "g:批",
+      "kind": "glyph",
+      "faces": [
+        "g:批#parts",
+        "g:批#write"
+      ],
+      "text": "批",
+      "reading": "pī",
+      "gloss": "to criticise; to mark (work); a batch",
+      "note": "批改、批评、一批 · 扌 + 比",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "比",
+          "reading": "bǐ",
+          "gloss": "compare"
+        }
+      ],
+      "audio": "cn/pi1"
+    },
+    {
+      "id": "g:改",
+      "kind": "glyph",
+      "faces": [
+        "g:改#parts",
+        "g:改#write"
+      ],
+      "text": "改",
+      "reading": "gǎi",
+      "gloss": "to change; to correct",
+      "note": "改一下、改正、修改 · 己 + 攵",
+      "parts": [
+        {
+          "g": "己",
+          "reading": "jǐ",
+          "gloss": "oneself; self"
+        },
+        {
+          "g": "攵",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/gai3"
+    },
+    {
+      "id": "s:dm-mark-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-mark-01-cn#hear"
+      ],
+      "text": "老师晚上在家批改试卷。",
+      "en": "The teacher marks exam papers at home in the evening.",
+      "audio": "sent/cn-4684c345f0",
+      "photos": [],
+      "words": [
+        "w:批改",
+        "w:试卷"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:题型",
+      "kind": "word",
+      "faces": [
+        "w:题型#read"
+      ],
+      "text": "题型",
+      "reading": "tíxíng",
+      "gloss": "question type",
+      "audio": "cn/ti2xing2",
+      "photos": []
+    },
+    {
+      "id": "g:题",
+      "kind": "glyph",
+      "faces": [
+        "g:题#parts",
+        "g:题#write"
+      ],
+      "text": "题",
+      "reading": "tí",
+      "gloss": "topic; question; title",
+      "note": "问题、题目、没问题 · 是（是表声）+ 页 · 繁体作題",
+      "parts": [
+        {
+          "g": "是",
+          "reading": "shì",
+          "gloss": "to be; yes; right"
+        },
+        {
+          "g": "页",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/ti2"
+    },
+    {
+      "id": "s:dm-qtype-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-qtype-01-cn#hear"
+      ],
+      "text": "这次考试有三种题型。",
+      "en": "This exam has three question types.",
+      "audio": "sent/cn-061d9c140a",
+      "photos": [],
+      "words": [
+        "w:题型"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:试卷",
+      "kind": "word",
+      "faces": [
+        "w:试卷#read"
+      ],
+      "text": "试卷",
+      "reading": "shìjuàn",
+      "gloss": "exam paper",
+      "audio": "cn/shi4juan4",
+      "photos": []
+    },
+    {
+      "id": "g:卷",
+      "kind": "glyph",
+      "faces": [
+        "g:卷#parts",
+        "g:卷#write"
+      ],
+      "text": "卷",
+      "reading": "juàn",
+      "gloss": "roll; test paper; volume",
+      "note": "试卷、考卷 · 上面像丷夫, 下面是㔾",
+      "parts": [
+        {
+          "g": "丷",
+          "reading": "",
+          "gloss": "splayed dots (top component)"
+        },
+        {
+          "g": "夫",
+          "reading": "fū",
+          "gloss": "man; husband"
+        },
+        {
+          "g": "㔾",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/juan4"
+    },
+    {
+      "id": "s:dm-paper-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-paper-01-cn#hear"
+      ],
+      "text": "考试完了，请把试卷交上来。",
+      "en": "The exam is over, please hand in your papers.",
+      "audio": "sent/cn-74589d9652",
+      "photos": [],
+      "words": [
+        "w:试卷"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:种子",
+      "kind": "word",
+      "faces": [
+        "w:种子#read"
+      ],
+      "text": "种子",
+      "reading": "zhǒngzi",
+      "gloss": "seed (also random seed)",
+      "audio": "cn/zhong3zi5",
+      "photos": []
+    },
+    {
+      "id": "g:中",
+      "kind": "glyph",
+      "faces": [
+        "g:中#parts",
+        "g:中#write"
+      ],
+      "text": "中",
+      "reading": "zhōng",
+      "gloss": "middle; inside",
+      "note": "口 + 丨 · 指事「贯穿其中」· 中国、中间",
+      "parts": [
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        },
+        {
+          "g": "丨",
+          "reading": "shù",
+          "gloss": "vertical stroke"
+        }
+      ],
+      "audio": "cn/zhong1"
+    },
+    {
+      "id": "g:种",
+      "kind": "glyph",
+      "faces": [
+        "g:种#parts",
+        "g:种#write"
+      ],
+      "text": "种",
+      "reading": "zhǒng",
+      "gloss": "seed; kind; type",
+      "note": "种子、一种、种类 · ⿰禾中（禾表义，中表声）· 繁体 種",
+      "parts": [
+        {
+          "g": "禾",
+          "reading": "hé",
+          "gloss": "grain"
+        },
+        {
+          "g": "中",
+          "reading": "zhōng",
+          "gloss": "middle; inside"
+        }
+      ],
+      "audio": "cn/zhong3"
+    },
+    {
+      "id": "s:dm-seed-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-seed-01-cn#hear"
+      ],
+      "text": "我们在花园里种下种子。",
+      "en": "We plant seeds in the garden.",
+      "audio": "sent/cn-1d7e691463",
+      "photos": [],
+      "words": [
+        "w:种子"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-seed-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-seed-02-cn#hear"
+      ],
+      "text": "程序换一个种子，输出就不一样了。",
+      "en": "Give the program another seed and the output changes.",
+      "audio": "sent/cn-b1bb3adf94",
+      "photos": [],
+      "words": [
+        "w:程序",
+        "w:输出",
+        "w:种子"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:答案",
+      "kind": "word",
+      "faces": [
+        "w:答案#read"
+      ],
+      "text": "答案",
+      "reading": "dá'àn",
+      "gloss": "answer (to a question)",
+      "audio": "cn/da2an4",
+      "photos": []
+    },
+    {
+      "id": "g:答",
+      "kind": "glyph",
+      "faces": [
+        "g:答#parts",
+        "g:答#write"
+      ],
+      "text": "答",
+      "reading": "dá",
+      "gloss": "to answer",
+      "note": "回答、答应（dāying）· ⺮ + 合",
+      "parts": [
+        {
+          "g": "⺮",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "合",
+          "reading": "hé",
+          "gloss": "to close; to combine; to fit"
+        }
+      ],
+      "audio": "cn/da2"
+    },
+    {
+      "id": "g:案",
+      "kind": "glyph",
+      "faces": [
+        "g:案#parts",
+        "g:案#write"
+      ],
+      "text": "案",
+      "reading": "àn",
+      "gloss": "table; case; plan",
+      "note": "答案、方案 · 安 + 木",
+      "parts": [
+        {
+          "g": "安",
+          "reading": "ān",
+          "gloss": "peace; content; safe"
+        },
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        }
+      ],
+      "audio": "cn/an4"
+    },
+    {
+      "id": "s:dm-answer-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-answer-01-cn#hear"
+      ],
+      "text": "这道题的答案是十二。",
+      "en": "The answer to this question is twelve.",
+      "audio": "sent/cn-3cdb64c9b9",
+      "photos": [],
+      "words": [
+        "w:答案"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:步骤",
+      "kind": "word",
+      "faces": [
+        "w:步骤#read"
+      ],
+      "text": "步骤",
+      "reading": "bùzhòu",
+      "gloss": "step (in a procedure)",
+      "audio": "cn/bu4zhou4",
+      "photos": []
+    },
+    {
+      "id": "g:步",
+      "kind": "glyph",
+      "faces": [
+        "g:步#parts",
+        "g:步#write"
+      ],
+      "text": "步",
+      "reading": "bù",
+      "gloss": "a step",
+      "note": "散步、步骤、一步 · 上面止, 下面像少(没有右点)",
+      "parts": [
+        {
+          "g": "止",
+          "reading": "zhǐ",
+          "gloss": "stop"
+        },
+        {
+          "g": "少",
+          "reading": "shǎo",
+          "gloss": "few; little"
+        }
+      ],
+      "audio": "cn/bu4"
+    },
+    {
+      "id": "g:骤",
+      "kind": "glyph",
+      "faces": [
+        "g:骤#parts",
+        "g:骤#write"
+      ],
+      "text": "骤",
+      "reading": "zhòu",
+      "gloss": "sudden; rapid",
+      "note": "步骤、骤然 · 马 + 聚(取 乑) · 繁体作驟",
+      "parts": [
+        {
+          "g": "马",
+          "reading": "",
+          "gloss": ""
+        },
+        {
+          "g": "取",
+          "reading": "qǔ",
+          "gloss": "take; get, obtain; fetch; choose, select"
+        },
+        {
+          "g": "乑",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/zhou4"
+    },
+    {
+      "id": "s:dm-step-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-step-01-cn#hear"
+      ],
+      "text": "所有步骤都要写出来。",
+      "en": "All the steps have to be written out.",
+      "audio": "sent/cn-d733ff4dd0",
+      "photos": [],
+      "words": [
+        "w:步骤"
+      ],
+      "others": [
+        "w:所有"
+      ]
+    },
+    {
+      "id": "w:部分分",
+      "kind": "word",
+      "faces": [
+        "w:部分分#read"
+      ],
+      "text": "部分分",
+      "reading": "bùfenfēn",
+      "gloss": "partial credit",
+      "audio": "cn/bu4fen5fen1",
+      "photos": []
+    },
+    {
+      "id": "s:dm-partial-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-partial-01-cn#hear"
+      ],
+      "text": "答案错了，但是步骤对，可以给部分分。",
+      "en": "The answer is wrong but the steps are right, so it can get partial credit.",
+      "audio": "sent/cn-aadade101b",
+      "photos": [],
+      "words": [
+        "w:部分分",
+        "w:答案",
+        "w:步骤"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:分布",
+      "kind": "word",
+      "faces": [
+        "w:分布#read"
+      ],
+      "text": "分布",
+      "reading": "fēnbù",
+      "gloss": "distribution",
+      "audio": "cn/fen1bu4",
+      "photos": []
+    },
+    {
+      "id": "g:布",
+      "kind": "glyph",
+      "faces": [
+        "g:布#parts",
+        "g:布#write"
+      ],
+      "text": "布",
+      "reading": "bù",
+      "gloss": "cloth; to spread out",
+      "note": "布、分布、发布 · 𠂇 + 巾",
+      "parts": [
+        {
+          "g": "𠂇",
+          "reading": "",
+          "gloss": "left-hand component"
+        },
+        {
+          "g": "巾",
+          "reading": "jīn",
+          "gloss": "cloth"
+        }
+      ],
+      "audio": "cn/bu4"
+    },
+    {
+      "id": "s:dm-dist-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-dist-01-cn#hear"
+      ],
+      "text": "我想看看分数的分布。",
+      "en": "I want to look at the distribution of scores.",
+      "audio": "sent/cn-8dac646d88",
+      "photos": [],
+      "words": [
+        "w:分布"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:平均数",
+      "kind": "word",
+      "faces": [
+        "w:平均数#read"
+      ],
+      "text": "平均数",
+      "reading": "píngjūnshù",
+      "gloss": "mean; average",
+      "audio": "cn/ping2jun1shu4",
+      "photos": []
+    },
+    {
+      "id": "g:均",
+      "kind": "glyph",
+      "faces": [
+        "g:均#parts",
+        "g:均#write"
+      ],
+      "text": "均",
+      "reading": "jūn",
+      "gloss": "evenly shared; average",
+      "note": "平均、均匀 · 土 + 匀(勹 冫)",
+      "parts": [
+        {
+          "g": "土",
+          "reading": "tǔ",
+          "gloss": "earth; soil"
+        },
+        {
+          "g": "勹",
+          "reading": "bāo",
+          "gloss": "wrap (enclosing component)"
+        },
+        {
+          "g": "冫",
+          "reading": "bīng",
+          "gloss": "ice"
+        }
+      ],
+      "audio": "cn/jun1"
+    },
+    {
+      "id": "s:dm-mean-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-mean-01-cn#hear"
+      ],
+      "text": "二、五、八的平均数是五。",
+      "en": "The mean of two, five and eight is five.",
+      "audio": "sent/cn-c8d4417623",
+      "photos": [],
+      "words": [
+        "w:平均数"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:中位数",
+      "kind": "word",
+      "faces": [
+        "w:中位数#read"
+      ],
+      "text": "中位数",
+      "reading": "zhōngwèishù",
+      "gloss": "median",
+      "audio": "cn/zhong1wei4shu4",
+      "photos": []
+    },
+    {
+      "id": "g:位",
+      "kind": "glyph",
+      "faces": [
+        "g:位#parts",
+        "g:位#write"
+      ],
+      "text": "位",
+      "reading": "wèi",
+      "gloss": "seat; position; polite measure word for people",
+      "note": "几位？、六位、座位、各位 · 亻 + 立：人站的地方",
+      "parts": [
+        {
+          "g": "亻",
+          "reading": "",
+          "gloss": "person (side radical)"
+        },
+        {
+          "g": "立",
+          "reading": "lì",
+          "gloss": "stand"
+        }
+      ],
+      "audio": "cn/wei4"
+    },
+    {
+      "id": "s:dm-median-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-median-01-cn#hear"
+      ],
+      "text": "一、二、九的中位数是二，平均数是四。",
+      "en": "The median of one, two and nine is two; the mean is four.",
+      "audio": "sent/cn-7e720c5d86",
+      "photos": [],
+      "words": [
+        "w:平均数",
+        "w:中位数"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:下界",
+      "kind": "word",
+      "faces": [
+        "w:下界#read"
+      ],
+      "text": "下界",
+      "reading": "xiàjiè",
+      "gloss": "lower bound",
+      "audio": "cn/xia4jie4",
+      "photos": []
+    },
+    {
+      "id": "g:下",
+      "kind": "glyph",
+      "faces": [
+        "g:下#parts",
+        "g:下#write"
+      ],
+      "text": "下",
+      "reading": "xià",
+      "gloss": "below; down; under",
+      "note": "指事字 · 基准线下方加标记 · 与「上」相对",
+      "parts": [
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "卜",
+          "reading": "bǔ",
+          "gloss": "divination"
+        }
+      ],
+      "audio": "cn/xia4"
+    },
+    {
+      "id": "g:界",
+      "kind": "glyph",
+      "faces": [
+        "g:界#parts",
+        "g:界#write"
+      ],
+      "text": "界",
+      "reading": "jiè",
+      "gloss": "boundary; world",
+      "note": "世界、边界、下界 · 田 + 介",
+      "parts": [
+        {
+          "g": "田",
+          "reading": "tián",
+          "gloss": "field"
+        },
+        {
+          "g": "介",
+          "reading": "jiè",
+          "gloss": "to be between"
+        }
+      ],
+      "audio": "cn/jie4"
+    },
+    {
+      "id": "s:dm-lower-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-lower-01-cn#hear"
+      ],
+      "text": "这个数的下界是零，它不可能小于零。",
+      "en": "This number's lower bound is zero; it can't be less than zero.",
+      "audio": "sent/cn-a693efe8de",
+      "photos": [],
+      "words": [
+        "w:下界"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:排名",
+      "kind": "word",
+      "faces": [
+        "w:排名#read"
+      ],
+      "text": "排名",
+      "reading": "páimíng",
+      "gloss": "ranking",
+      "audio": "cn/pai2ming2",
+      "photos": []
+    },
+    {
+      "id": "g:名",
+      "kind": "glyph",
+      "faces": [
+        "g:名#parts",
+        "g:名#write"
+      ],
+      "text": "名",
+      "reading": "míng",
+      "gloss": "name; fame",
+      "note": "名字、有名、名单 · ⿱夕口 · 夜里看不清，以口自报其名",
+      "parts": [
+        {
+          "g": "夕",
+          "reading": "xī",
+          "gloss": "evening; dusk"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        }
+      ],
+      "audio": "cn/ming2"
+    },
+    {
+      "id": "s:dm-rank-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-rank-01-cn#hear"
+      ],
+      "text": "他在班上排名第一。",
+      "en": "He ranks first in his class.",
+      "audio": "sent/cn-c88813ff88",
+      "photos": [],
+      "words": [
+        "w:排名"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:指标",
+      "kind": "word",
+      "faces": [
+        "w:指标#read"
+      ],
+      "text": "指标",
+      "reading": "zhǐbiāo",
+      "gloss": "indicator; metric",
+      "audio": "cn/zhi3biao1",
+      "photos": []
+    },
+    {
+      "id": "g:指",
+      "kind": "glyph",
+      "faces": [
+        "g:指#parts",
+        "g:指#write"
+      ],
+      "text": "指",
+      "reading": "zhǐ",
+      "gloss": "finger; to point",
+      "note": "手指、指标、指出 · 扌 + 旨(匕 日)",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "匕",
+          "reading": "bǐ",
+          "gloss": "spoon; dagger"
+        },
+        {
+          "g": "日",
+          "reading": "rì",
+          "gloss": "sun; day"
+        }
+      ],
+      "audio": "cn/zhi3"
+    },
+    {
+      "id": "g:标",
+      "kind": "glyph",
+      "faces": [
+        "g:标#parts",
+        "g:标#write"
+      ],
+      "text": "标",
+      "reading": "biāo",
+      "gloss": "mark, sign",
+      "note": "鼠标、目标、标题 · 木 + 示 · 繁体作標",
+      "parts": [
+        {
+          "g": "木",
+          "reading": "mù",
+          "gloss": "tree; wood"
+        },
+        {
+          "g": "示",
+          "reading": "shì",
+          "gloss": "altar"
+        }
+      ],
+      "audio": "cn/biao1"
+    },
+    {
+      "id": "s:dm-metric-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-metric-01-cn#hear"
+      ],
+      "text": "分数只是一个指标，不能说明一切。",
+      "en": "A score is only one metric; it can't tell you everything.",
+      "audio": "sent/cn-a1205bec09",
+      "photos": [],
+      "words": [
+        "w:指标"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:误导",
+      "kind": "word",
+      "faces": [
+        "w:误导#read"
+      ],
+      "text": "误导",
+      "reading": "wùdǎo",
+      "gloss": "to mislead",
+      "audio": "cn/wu4dao3",
+      "photos": []
+    },
+    {
+      "id": "g:误",
+      "kind": "glyph",
+      "faces": [
+        "g:误#parts",
+        "g:误#write"
+      ],
+      "text": "误",
+      "reading": "wù",
+      "gloss": "mistake; to mislead",
+      "note": "错误、误会、误导 · 讠 + 吴(口 天) · 繁体作誤",
+      "parts": [
+        {
+          "g": "讠",
+          "reading": "",
+          "gloss": "speech (radical form)"
+        },
+        {
+          "g": "口",
+          "reading": "kǒu",
+          "gloss": "mouth"
+        },
+        {
+          "g": "天",
+          "reading": "tiān",
+          "gloss": "sky; heaven; day"
+        }
+      ],
+      "audio": "cn/wu4"
+    },
+    {
+      "id": "g:导",
+      "kind": "glyph",
+      "faces": [
+        "g:导#parts",
+        "g:导#write"
+      ],
+      "text": "导",
+      "reading": "dǎo",
+      "gloss": "to guide; to lead",
+      "note": "导游、误导、导数 · 巳 + 寸 · 繁体作導",
+      "parts": [
+        {
+          "g": "巳",
+          "reading": "sì",
+          "gloss": "the 6th earthly branch (snake)"
+        },
+        {
+          "g": "寸",
+          "reading": "cùn",
+          "gloss": "inch"
+        }
+      ],
+      "audio": "cn/dao3"
+    },
+    {
+      "id": "s:dm-mislead-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-mislead-01-cn#hear"
+      ],
+      "text": "只看平均数会误导人。",
+      "en": "Looking only at the mean misleads people.",
+      "audio": "sent/cn-a965603dac",
+      "photos": [],
+      "words": [
+        "w:平均数",
+        "w:误导"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:数值",
+      "kind": "word",
+      "faces": [
+        "w:数值#read"
+      ],
+      "text": "数值",
+      "reading": "shùzhí",
+      "gloss": "numerical value",
+      "audio": "cn/shu4zhi2",
+      "photos": []
+    },
+    {
+      "id": "s:dm-value-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-value-01-cn#hear"
+      ],
+      "text": "这个数值太大了，肯定有问题。",
+      "en": "This value is too big; something is definitely wrong.",
+      "audio": "sent/cn-9fb58cdcf3",
+      "photos": [],
+      "words": [
+        "w:数值"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:微积分",
+      "kind": "word",
+      "faces": [
+        "w:微积分#read"
+      ],
+      "text": "微积分",
+      "reading": "wēijīfēn",
+      "gloss": "calculus",
+      "audio": "cn/wei1ji1fen1",
+      "photos": []
+    },
+    {
+      "id": "g:微",
+      "kind": "glyph",
+      "faces": [
+        "g:微#parts",
+        "g:微#write"
+      ],
+      "text": "微",
+      "reading": "wēi",
+      "gloss": "tiny; slight",
+      "note": "微小、微信、微积分 · 彳 + 山 兀 + 攵",
+      "parts": [
+        {
+          "g": "彳",
+          "reading": "chì",
+          "gloss": "step"
+        },
+        {
+          "g": "山",
+          "reading": "shān",
+          "gloss": "mountain"
+        },
+        {
+          "g": "兀",
+          "reading": "wù",
+          "gloss": "flat-topped; towering; bald"
+        },
+        {
+          "g": "攵",
+          "reading": "",
+          "gloss": ""
+        }
+      ],
+      "audio": "cn/wei1"
+    },
+    {
+      "id": "g:积",
+      "kind": "glyph",
+      "faces": [
+        "g:积#parts",
+        "g:积#write"
+      ],
+      "text": "积",
+      "reading": "jī",
+      "gloss": "to pile up; product (maths)",
+      "note": "积累、面积、微积分 · 禾 + 只 · 繁体作積",
+      "parts": [
+        {
+          "g": "禾",
+          "reading": "hé",
+          "gloss": "grain"
+        },
+        {
+          "g": "只",
+          "reading": "zhǐ",
+          "gloss": "only; just; merely"
+        }
+      ],
+      "audio": "cn/ji1"
+    },
+    {
+      "id": "s:dm-calc-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-calc-01-cn#hear"
+      ],
+      "text": "我上大学的第一年学了微积分。",
+      "en": "I studied calculus in my first year at university.",
+      "audio": "sent/cn-502f9026ca",
+      "photos": [],
+      "words": [
+        "w:微积分"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:线性代数",
+      "kind": "word",
+      "faces": [
+        "w:线性代数#read"
+      ],
+      "text": "线性代数",
+      "reading": "xiànxìngdàishù",
+      "gloss": "linear algebra",
+      "audio": "cn/xian4xing4dai4shu4",
+      "photos": []
+    },
+    {
+      "id": "g:线",
+      "kind": "glyph",
+      "faces": [
+        "g:线#parts",
+        "g:线#write"
+      ],
+      "text": "线",
+      "reading": "xiàn",
+      "gloss": "thread; line",
+      "note": "线、直线、线性 · 纟 + 戋(一 戈) · 繁体作線",
+      "parts": [
+        {
+          "g": "纟",
+          "reading": "",
+          "gloss": "silk (radical form)"
+        },
+        {
+          "g": "一",
+          "reading": "yī",
+          "gloss": "one"
+        },
+        {
+          "g": "戈",
+          "reading": "gē",
+          "gloss": "halberd"
+        }
+      ],
+      "audio": "cn/xian4"
+    },
+    {
+      "id": "g:性",
+      "kind": "glyph",
+      "faces": [
+        "g:性#parts",
+        "g:性#write"
+      ],
+      "text": "性",
+      "reading": "xìng",
+      "gloss": "nature; quality; -ness",
+      "note": "性格、线性、可能性 · 忄 + 生",
+      "parts": [
+        {
+          "g": "忄",
+          "reading": "",
+          "gloss": "heart (radical form)"
+        },
+        {
+          "g": "生",
+          "reading": "shēng",
+          "gloss": "life"
+        }
+      ],
+      "audio": "cn/xing4"
+    },
+    {
+      "id": "s:dm-linalg-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-linalg-01-cn#hear"
+      ],
+      "text": "线性代数对机器学习很有用。",
+      "en": "Linear algebra is very useful for machine learning.",
+      "audio": "sent/cn-5d8efd8474",
+      "photos": [],
+      "words": [
+        "w:线性代数"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:微分方程",
+      "kind": "word",
+      "faces": [
+        "w:微分方程#read"
+      ],
+      "text": "微分方程",
+      "reading": "wēifēnfāngchéng",
+      "gloss": "differential equation",
+      "audio": "cn/wei1fen1fang1cheng2",
+      "photos": []
+    },
+    {
+      "id": "g:方",
+      "kind": "glyph",
+      "faces": [
+        "g:方#write"
+      ],
+      "text": "方",
+      "reading": "fāng",
+      "gloss": "square",
+      "note": "康熙部首 70",
+      "parts": [
+        {
+          "g": "亠",
+          "reading": "tóu",
+          "gloss": "lid (top component)"
+        },
+        {
+          "g": "㇆",
+          "reading": "héngzhégōu",
+          "gloss": "horizontal-fold hook"
+        },
+        {
+          "g": "丿",
+          "reading": "piě",
+          "gloss": "left-falling stroke"
+        }
+      ],
+      "audio": "cn/fang1"
+    },
+    {
+      "id": "s:dm-diffeq-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-diffeq-01-cn#hear"
+      ],
+      "text": "很多问题可以写成微分方程。",
+      "en": "Many problems can be written as differential equations.",
+      "audio": "sent/cn-5231948f4f",
+      "photos": [],
+      "words": [
+        "w:微分方程"
+      ],
+      "others": []
+    },
+    {
+      "id": "w:模拟",
+      "kind": "word",
+      "faces": [
+        "w:模拟#read"
+      ],
+      "text": "模拟",
+      "reading": "mónǐ",
+      "gloss": "to simulate; simulation",
+      "audio": "cn/mo2ni3",
+      "photos": []
+    },
+    {
+      "id": "g:拟",
+      "kind": "glyph",
+      "faces": [
+        "g:拟#parts",
+        "g:拟#write"
+      ],
+      "text": "拟",
+      "reading": "nǐ",
+      "gloss": "to draft; to imitate",
+      "note": "模拟、拟定 · 扌 + 以 · 繁体作擬",
+      "parts": [
+        {
+          "g": "扌",
+          "reading": "",
+          "gloss": "hand (left radical form)"
+        },
+        {
+          "g": "以",
+          "reading": "yǐ",
+          "gloss": "by means of; with; according to; in order to; because of"
+        }
+      ],
+      "audio": "cn/ni3"
+    },
+    {
+      "id": "s:dm-sim-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-sim-01-cn#hear"
+      ],
+      "text": "考试前我们先做了一次模拟考试。",
+      "en": "Before the exam we did a mock exam.",
+      "audio": "sent/cn-e684ef9b40",
+      "photos": [],
+      "words": [
+        "w:模拟"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-sim-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-sim-02-cn#hear"
+      ],
+      "text": "我用程序模拟了一万次。",
+      "en": "I simulated it ten thousand times with a program.",
+      "audio": "sent/cn-15e7df8ebf",
+      "photos": [],
+      "words": [
+        "w:程序",
+        "w:模拟"
+      ],
+      "others": []
     }
   ]
 }
