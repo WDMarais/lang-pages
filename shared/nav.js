@@ -161,8 +161,13 @@
       const chain = [];
       for (let p = byUrl[here.parent]; p && chain.length < 5 && p.url !== g?.hub; p = byUrl[p.parent]) { chain.unshift(p); }
       parts.push(...chain.map(p => `<a href="${esc(p.url)}">${t(p.zh)}</a>`));
-      parts.push(`<b>${t(here.zh)}</b>`);
-      crumbs = `<div class="lp-crumbs">${parts.join(' › ')}</div>`;
+      // A page that shows one of many things (a radical, a deck) names it in the last
+      // crumb: window.LP_CRUMB set before the bar is built, or an "lp-crumb" event after.
+      // Until then a title that repeats the crumb before it (复习 › 复习) stays hidden.
+      const prev = chain.length ? chain[chain.length - 1].zh : a ? a.zh : (g && g.hub !== here.url ? g.zh : '');
+      const label = window.LP_CRUMB || here.zh;
+      const last = `<span class="lp-last"${label === prev ? ' hidden' : ''}> › <b class="zh">${esc(label)}</b></span>`;
+      crumbs = `<div class="lp-crumbs">${parts.join(' › ')}${last}</div>`;
     }
     body.insertAdjacentHTML('afterbegin', crumbs);
     body.prepend(bar);
@@ -195,6 +200,10 @@
     const privUrls = new Set(pages.filter(p => p.priv).map(p => p.url));
     document.querySelectorAll('a[data-private]').forEach(el => {
       if (privUrls.has(new URL(el.href, location.href).pathname)) { el.hidden = false; }
+    });
+    document.addEventListener('lp-crumb', e => {
+      const l = body.querySelector('.lp-crumbs .lp-last');
+      if (l) { l.querySelector('b').textContent = e.detail; l.hidden = false; }
     });
     window.lpSite = site;
     document.dispatchEvent(new CustomEvent('lp-site', { detail: site }));

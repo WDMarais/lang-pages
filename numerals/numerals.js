@@ -38,8 +38,8 @@ function unitCard(n) {
   return `<div class="ncard">
     <div class="nc-top"><span class="glyph">${n.glyph}</span><span class="val">${n.value}</span></div>
     <div class="reading"><b>${n.cn}</b><span class="jp">${n.jp}</span><span class="en">${n.en}</span></div>
-    <div class="ref-label">dots</div>${dots(n.value)}
-    <div class="ref-label">正 tally</div>${tally(n.value)}
+    <div class="ref-label">点</div>${dots(n.value)}
+    <div class="ref-label">正字</div>${tally(n.value)}
   </div>`;
 }
 
@@ -48,7 +48,7 @@ function unitCard(n) {
 // CN page leads with it and shows the glyph itself as the traditional / Japanese form.
 function powerCard(p) {
   const alt = p.simp ? `<span class="alt-form" title="traditional / Japanese form">繁·日 ${p.glyph}</span>` : '';
-  const compose = p.compose === '—' ? '<span class="pc-atom">atomic place</span>'
+  const compose = p.compose === '—' ? '<span class="pc-atom">基本的位</span>'
                                     : `<span class="pc-compose">${p.compose}</span>`;
   return `<div class="pcard">
     <div class="nc-top"><span class="glyph">${p.simp || p.glyph}</span>${alt}<span class="val">10<sup>${p.pow}</sup></span></div>
@@ -121,10 +121,10 @@ function renderBuild(n) {
   // the assembled 汉字
   let chips = '';
   for (const t of d.terms) {
-    if (t.zero)      { chips += `<div class="term zero"><span class="t-glyph">零</span><span class="t-pv">skip</span></div>`; }
+    if (t.zero)      { chips += `<div class="term zero"><span class="t-glyph">零</span><span class="t-pv">空位</span></div>`; }
     else if (t.marker) { chips += `<div class="term marker"><span class="t-glyph">${t.place}</span><span class="t-pv">×${t.pv.toLocaleString()}</span></div>`; }
     else {
-      const pv = t.pv === 1 ? 'units' : `×${t.pv.toLocaleString()}`;
+      const pv = t.pv === 1 ? '个位' : `×${t.pv.toLocaleString()}`;
       chips += `<div class="term"><span class="t-glyph">${t.coef}${t.place}</span><span class="t-pv">${pv}</span></div>`;
     }
   }

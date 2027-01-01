@@ -110,7 +110,7 @@ function fcVocab(L, words) {
         <div class="fc-word">
           <span class="fc-word-surface">${fcWordSurface(w)}</span>
           <span class="fc-word-reading">${w.reading}</span>${w[L.audioKey] ? play(`${bank}${w[L.audioKey]}.mp3`) : ''}
-          <span class="fc-word-gloss">${w.gloss}</span>
+          <span class="fc-word-gloss en">${w.gloss}</span>
         </div>`)}
       </div>`;
 }
@@ -131,7 +131,7 @@ function fcReferent(L, ref, gloss) {
         <div class="fc-referent">
           <div class="fc-ref-label">${L.refLabel}</div>
           ${dots}
-          <div class="fc-ref-gloss">${gloss || ref.label}</div>
+          <div class="fc-ref-gloss en">${gloss || ref.label}</div>
         </div>`;
 }
 

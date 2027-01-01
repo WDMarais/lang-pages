@@ -3,7 +3,8 @@
 
 Fails when a page on disk has no entry, so a new page can't go missing from the top
 bar and the group pages (before the list existed, 10 pages had no link from anywhere).
-Also checks each entry: known group/area, parent exists, picture file exists, deck
+Fails too when a page lacks the nav.js tag (a template that drops it strips the bar
+from every page it builds). Also checks each entry: known group/area, parent exists, picture file exists, deck
 file exists, no private page in the public list.
 
     python3 data/check-pages.py      exit 1 on any error
@@ -21,6 +22,9 @@ PRIVATE = ROOT / "addons" / "lessons" / "web" / "pages.json"
 SKIP = re.compile(r"^(data|draft|shared|node_modules|graph-api|docs|notes|scripts|addons|\.)")
 # Served-path prefix -> checkout folder, as scripts/nginx.conf aliases them.
 PRIVATE_DIRS = {"/class/": "addons/lessons/web/"}
+NAV_TAG = '<script src="/shared/nav.js" defer></script>'
+# A page that only forwards elsewhere needs no bar.
+REDIRECT = re.compile(r'http-equiv="refresh"', re.I)
 
 
 def served(rel):
@@ -66,7 +70,8 @@ def main():
             errors.append(f"{u}: picture {img} not found")
         deck = e.get("deck")
         if deck and not (ROOT / "srs" / "decks" / f"{deck}.json").exists() \
-                and not (ROOT / "atoms" / deck / "deck.json").exists():
+                and not (ROOT / "atoms" / deck / "deck.json").exists() \
+                and not (side == "private" and (PRIVATE.parent / "decks" / f"{deck}.json").exists()):
             errors.append(f"{u}: deck {deck!r} not found")
     # Every public entry names a real file (private ones are checked from the folder side).
     for e, side in entries:
@@ -80,17 +85,24 @@ def main():
         if p and p not in urls:
             errors.append(f"{e['url']}: parent {p} not listed")
 
-    # Every page on disk has an entry.
+    # Every page on disk has an entry and loads the bar.
+    def has_nav(f):
+        text = f.read_text(errors="replace")
+        return NAV_TAG in text or REDIRECT.search(text)
     for rel in tracked_html(ROOT):
         if SKIP.match(rel):
             continue
         if served(rel) not in urls:
             errors.append(f"{rel}: page has no entry in data/pages.json")
+        if not has_nav(ROOT / rel):
+            errors.append(f"{rel}: no {NAV_TAG}")
     if have_private:
         for prefix, folder in PRIVATE_DIRS.items():
             for rel in tracked_html(ROOT / folder):
                 if served(rel).replace("/", prefix, 1) not in urls:
                     errors.append(f"{folder}{rel}: page has no entry in {PRIVATE.relative_to(ROOT)}")
+                if not has_nav(ROOT / folder / rel):
+                    errors.append(f"{folder}{rel}: no {NAV_TAG}")
 
     listed = sum(1 for e, _ in entries if e.get("menu", True))
     for line in errors:

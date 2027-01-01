@@ -17,7 +17,7 @@
 </div>
 
 <header class="cover">
-  <div class="cover-masthead">数 · Numbers</div>
+  <div class="cover-masthead">数 <span class="en">· Numbers</span></div>
   <div class="cover-title">数字</div>
   <div class="cover-py">shùzì</div>
   <div class="cover-sub">字背后的数量</div>
@@ -30,9 +30,9 @@
   <div class="wrap">
     <div class="sec-label"><span class="en">Counting zero to ten</span><span class="zh-alt">数零到十</span></div>
     <h2>零 到 十</h2>
-    <p class="lede">A number's referent <em>is</em> a quantity. Shown two ways — pips clustered in fives,
+    <p class="lede"><span class="zh-alt">数字指的就是<em>数量</em>。这里用两种方法画出来：五个一堆的圆点，和「正」字（东亚记数的办法，一个「正」五画 = 5）。零是空盘子：没有圆点，「正」一笔也没写。</span><span class="en">A number's referent <em>is</em> a quantity. Shown two ways — pips clustered in fives,
       and the 正 tally, the East-Asian 5-stroke counting mark (each 正 = 5). Zero is the empty
-      tray: no pips, a 正 with nothing inked.</p>
+      tray: no pips, a 正 with nothing inked.</span></p>
   </div>
   <div class="grid-host"><div class="num-grid" id="units-grid"></div></div>
 </section>
@@ -42,9 +42,9 @@
   <div class="wrap">
     <div class="sec-label"><span class="en">Powers of ten — the myriad system</span><span class="zh-alt">位 · 万进制</span></div>
     <h2>位</h2>
-    <p class="lede">Place-values <b>十百千</b> cycle inside each block; blocks are named every <b>four</b>
+    <p class="lede"><span class="zh-alt">每一段里面是 <b>十百千</b>；每<b>四</b>位数换一个名字：<b>万</b>（10⁴）、<b>亿</b>（10⁸），不是每三位。所以大数这样分：<span class="mono">1,0000</span>、<span class="mono">1,0000,0000</span>，不是 10,000 / 100,000,000。</span><span class="en">Place-values <b>十百千</b> cycle inside each block; blocks are named every <b>four</b>
       digits — <b>万</b> (10⁴), <b>亿</b> (10⁸) — not every three. So big numbers group as
-      <span class="mono">1,0000</span> and <span class="mono">1,0000,0000</span>, not 10,000 / 100,000,000.</p>
+      <span class="mono">1,0000</span> and <span class="mono">1,0000,0000</span>, not 10,000 / 100,000,000.</span></p>
   </div>
   <div class="grid-host"><div class="pow-grid" id="powers-grid"></div></div>
 </section>
@@ -54,9 +54,9 @@
   <div class="wrap">
     <div class="sec-label"><span class="en">How numbers combine</span><span class="zh-alt">组合</span></div>
     <h2>组合规则</h2>
-    <p class="lede">Every number is a sum of <em>digit × place-value</em>, read high to low. Type one and
+    <p class="lede"><span class="zh-alt">每个数都是 <em>数字 × 位</em> 加起来的，从高到低读。输入一个数，看它拆开：几个基本字加一条规则，就能生成整条数轴。</span><span class="en">Every number is a sum of <em>digit × place-value</em>, read high to low. Type one and
       watch it decompose — the same generative rule that regenerates the entire number line from a
-      handful of atoms.</p>
+      handful of atoms.</span></p>
 
     <div class="builder">
       <div class="build-input-row">
@@ -73,18 +73,18 @@
     </div>
 
     <table class="rules">
-      <thead><tr><th>band</th><th>rule</th><th class="en">what to watch</th></tr></thead>
+      <thead><tr><th>范围</th><th>规则</th><th>注意</th></tr></thead>
       <tbody>
         <tr><td class="mono">11–99</td><td><span class="mono">[T]十[U]</span> = T×10 + U</td>
-            <td>drop the leading 一 — <b>十一</b> not 一十一 <span class="en">(but 110 = 一百一十)</span></td></tr>
+            <td><span class="zh-alt">前面的「一」不说：<b>十一</b>，不说一十一（可是 110 = 一百一十）</span><span class="en">drop the leading 一 — <b>十一</b> not 一十一 (but 110 = 一百一十)</span></td></tr>
         <tr><td class="mono">100–999</td><td><span class="mono">[H]百…</span></td>
-            <td>一百 keeps its 一; an internal skip inserts <b>零</b> — 105 = <b>一百零五</b></td></tr>
+            <td><span class="zh-alt">一百的「一」要说；中间空了一位就说<b>零</b>：105 = <b>一百零五</b></span><span class="en">一百 keeps its 一; an internal skip inserts <b>零</b> — 105 = <b>一百零五</b></span></td></tr>
         <tr><td class="mono">1000–9999</td><td><span class="mono">[Th]千…</span></td>
-            <td>1001 = <b>一千零一</b> — one 零 spans the gap</td></tr>
-        <tr><td class="mono">10⁴–10⁸</td><td>group by <b>万</b></td>
+            <td><span class="zh-alt">1001 = <b>一千零一</b>：空几位都只说一个零</span><span class="en">1001 = <b>一千零一</b> — one 零 spans the gap</span></td></tr>
+        <tr><td class="mono">10⁴–10⁸</td><td><span class="zh-alt">按<b>万</b>分</span><span class="en">group by <b>万</b></span></td>
             <td>10008 = <b>一万零八</b>; 10⁸ = <b>一亿</b></td></tr>
-        <tr><td class="mono">“2”</td><td>二 vs <b>两</b></td>
-            <td>两 before 百/千/万 &amp; counters — <b>两百</b>, <b>两个</b> — but 二 in 二十 &amp; ordinals</td></tr>
+        <tr><td class="mono">“2”</td><td>二 · <b>两</b></td>
+            <td><span class="zh-alt">百、千、万和量词前面用两：<b>两百</b>、<b>两个</b>；二十和第二用二</span><span class="en">两 before 百/千/万 &amp; counters — <b>两百</b>, <b>两个</b> — but 二 in 二十 &amp; ordinals</span></td></tr>
       </tbody>
     </table>
   </div>

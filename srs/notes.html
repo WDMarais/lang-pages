@@ -30,14 +30,14 @@
 
 <header class="srs-bar">
   <a class="srs-home" href="./" title="所有的卡组 · all decks" aria-label="All decks">←</a>
-  <b class="srs-title"><span lang="zh-CN">卡片笔记</span> · Card notes</b>
+  <b class="srs-title"><span lang="zh-CN">卡片笔记</span> <span class="en">· Card notes</span></b>
   <div class="srs-stats" id="stats"></div>
   <details class="srs-menu">
     <summary aria-label="More">⋯</summary>
     <div class="srs-menu-body">
       <div id="menuExtra"></div>
-      <button class="btn-ctrl" id="exportBtn" type="button">Export log</button>
-      <label class="btn-ctrl" for="importFile">Import log</label>
+      <button class="btn-ctrl" id="exportBtn" type="button">导出记录 <span class="en">Export log</span></button>
+      <label class="btn-ctrl" for="importFile">导入记录 <span class="en">Import log</span></label>
       <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>
   </details>
@@ -45,10 +45,10 @@
 <p class="srs-warn" id="warn" hidden></p>
 
 <main class="hub">
-  <p class="hub-sub">Notes typed while reviewing (✎ or <kbd>n</kbd>), grouped by card, with how that card has gone. Copy them out for a redesign session, then mark them done.</p>
+  <p class="hub-sub"><span class="zh-alt">复习时写的笔记（✎ 或 <kbd>n</kbd>），按卡片分组，旁边是那张卡的复习记录。复制出去改卡片，改完标记为完成。</span><span class="en">Notes typed while reviewing (✎ or <kbd>n</kbd>), grouped by card, with how that card has gone. Copy them out for a redesign session, then mark them done.</span></p>
   <div class="nt-tools">
-    <button class="btn-ctrl" id="copyBtn" type="button">📋 Copy open notes (Markdown)</button>
-    <button class="btn-ctrl" id="mdBtn" type="button">⬇ Download .md</button>
+    <button class="btn-ctrl" id="copyBtn" type="button">📋 复制笔记 <span class="en">Copy open notes (Markdown)</span></button>
+    <button class="btn-ctrl" id="mdBtn" type="button">⬇ 下载 .md</button>
   </div>
   <div id="open"></div>
   <div id="leeches"></div>
@@ -58,8 +58,8 @@
 <script src="../shared/vendor/ts-fsrs-6.0.0.umd.js"></script>
 <script src="../shared/events.js?v=2"></script>
 <script src="../shared/srs-core.js?v=4"></script>
-<script src="plan.js?v=5"></script>
-<script src="chrome.js?v=5"></script>
-<script src="notes.js"></script>
+<script src="plan.js?v=6"></script>
+<script src="chrome.js?v=6"></script>
+<script src="notes.js?v=2"></script>
 </body>
 </html>

@@ -230,15 +230,14 @@ def build_kangxi_page(syms):
     for st in sorted(by_strokes):
         # reals (full cards) first, then stub tiles — both in canonical number order
         cards = sorted(by_strokes[st], key=lambda c: (c.get("stub", False), c["kx"]))
-        groups.append({"title": f"{st} 画", "sub": f"{st} stroke" + ("s" if st > 1 else ""),
-                       "cards": cards})
+        groups.append({"title": f"{st} 画", "cards": cards})
 
     annex = [to_card(s) for s in syms.values() if on_components(s)]
     for c in annex:
         stamp_audio(c)
         attach_referents(c, refmap)
     if annex:
-        groups.append({"title": "非部首部件", "sub": "non-Kangxi components", "cards": annex})
+        groups.append({"title": "非部首部件", "sub": "不在 214 部首里", "cards": annex})
 
     path = ROOT / "kangxi/kangxi.json"
     path.parent.mkdir(exist_ok=True)

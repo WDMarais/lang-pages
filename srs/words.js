@@ -85,6 +85,9 @@
     }
     return n;
   }
+  // Chinese, with the English beside it hidden unless English is on.
+  const zen = (zh, en) => [zh, el('span', { class: 'en' }, ` ${en}`)];
+
 
   function play(key) {
     if (!key) {
@@ -212,7 +215,7 @@
         const today = when.toDateString() === new Date().toDateString();
         const at = today ? when.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
           : when.toLocaleDateString([], { month: 'short', day: 'numeric' });
-        takeSel.append(el('option', { value: t.clip }, `Take ${i + 1} · ${at} · ${(t.ms / 1000).toFixed(1)} s`));
+        takeSel.append(el('option', { value: t.clip }, `第 ${i + 1} 遍 · ${at} · ${(t.ms / 1000).toFixed(1)} 秒`));
       });
       takeSel.value = e ? e.clip : '';
       takeSel.hidden = all.length < 2;
@@ -271,7 +274,7 @@
       clearInterval(r.tick);
       const take = await r.stop();
       if (take.ms < 300 || !take.blob.size) {
-        msg.textContent = '(too short)';
+        msg.textContent = '（太短了）';
         return;
       }
       chosen.delete(key); // the new take becomes the chosen one
@@ -280,7 +283,7 @@
       msg.textContent = '';
       e.uploaded.then((err) => {
         if (err) {
-          msg.textContent = `(kept on this device: ${err})`;
+          msg.textContent = `（只存在这台设备上：${err}）`;
         }
       });
       if (await playMine(e, msg)) {
@@ -393,7 +396,7 @@
       render();
     });
     return el('label', { class: 'w-ret', title: 'how much you aim to remember: lower means fewer reviews' }, '记住 ', sel,
-      el('small', null, ' (lower = fewer reviews)'));
+      el('small', null, ' （低一点，复习就少一点）'));
   }
 
   // End of a round (or of everything for now): what was gained, then a choice.
@@ -431,7 +434,7 @@
     const leechItems = deck.items.filter((it) => it.faces.some((face) => plan.leeches.includes(face)));
     if (leechItems.length) {
       body.push(el('p', { class: 'w-sub' }, '这几个回页面再看看 ',
-        el('small', null, '(they rest until you meet them on the page)')),
+        el('small', null, '（在页面上见到以前，先不复习）')),
       el('div', { class: 'w-chips' }, leechItems.map((it) => pageLink(it, it.kind === 'sentence' ? '🔈 句子' : it.text) || chip(it))));
     }
     if (plan.throttled && !plan.newLeft) {
@@ -504,7 +507,7 @@
     const giveUp = el('button', { type: 'button', class: 'btn-ctrl' }, '不会 · 看一遍');
     const wrap = [el('div', { class: 'w-quiz' }, box), msg, el('div', { class: 'w-row' }, giveUp)];
     if (typeof HanziWriter === 'undefined') {
-      msg.textContent = '(stroke data unavailable: rate yourself)';
+      msg.textContent = '（没有笔顺数据：自己打分）';
       giveUp.hidden = true;
       return wrap;
     }
@@ -769,6 +772,8 @@
     deck = want === 'mix' ? P.mix(await Promise.all(names.map(load)))
       : await load(names.includes(want) ? want : names[0]);
     document.title = `复习 · ${deck.title}`;
+    window.LP_CRUMB = deck.title;
+    document.dispatchEvent(new CustomEvent('lp-crumb', { detail: deck.title }));
     window.LPChrome.setTitle(deck.title);
     if (deck.page) {
       $('menuExtra').append(el('a', { class: 'btn-ctrl', href: deck.page }, `${deck.title} 页 ↗`));

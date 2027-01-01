@@ -117,6 +117,9 @@
     }
     return n;
   }
+  // Chinese, with the English beside it hidden unless English is on.
+  const zen = (zh, en) => [zh, el('span', { class: 'en' }, ` ${en}`)];
+
 
   function fmtInterval(ms) {
     const m = ms / 60000;
@@ -269,8 +272,8 @@
       L.append('setting', { set: deck.set, key: 'retention', value: Number(sel.value) });
       render();
     });
-    return el('label', { class: 'w-ret', title: 'how much you aim to remember: lower means fewer reviews' }, 'Remember ', sel,
-      el('small', null, ' (lower = fewer reviews)'));
+    return el('label', { class: 'w-ret', title: 'how much you aim to remember: lower means fewer reviews' }, '记住 ', sel,
+      el('small', null, ' （低一点，复习就少一点）'));
   }
 
   // End of a round (or of everything for now): what was gained, then a choice.
@@ -278,16 +281,16 @@
     const gained = deck.items.filter((it) => known.has(it.id) && !round.knownAtStart.has(it.id));
     const learning = deck.items.filter((it) => !known.has(it.id) && it.faces.some((face) => state[face])).length;
     const body = [
-      el('p', { class: 'w-done-head' }, plan.next ? '✓ round done' : '✓ all done for now'),
-      el('p', null, 'letters known ', el('b', null, known.size), ` / ${deck.items.length}`,
+      el('p', { class: 'w-done-head' }, plan.next ? '✓ 这一轮完成了' : '✓ 现在都做完了'),
+      el('p', null, '认识的字母 ', el('b', null, known.size), ` / ${deck.items.length}`,
         gained.length ? el('span', { class: 'w-up' }, ` +${gained.length}`) : null,
-        learning ? ` · learning ${learning}` : null),
+        learning ? ` · 在学 ${learning}` : null),
     ];
     if (gained.length) {
       body.push(el('div', { class: 'w-chips' }, gained.map((it) => el('span', { class: 'w-chip', lang, dir: deck.profile.dir }, it.glyph))));
     }
     if (plan.throttled && !plan.newLeft) {
-      body.push(el('p', { class: 'w-sub' }, 'New letters tomorrow: today holds enough reviews.'));
+      body.push(el('p', { class: 'w-sub' }, '新字母明天再来 —— 复习已经够了'));
     }
     if (!plan.next) {
       const due = P.nextDue(plan, state, now, deck);
@@ -300,14 +303,14 @@
     $('card').replaceChildren(el('div', { class: 'srs-done' }, ...body));
     const acts = [];
     if (plan.next) {
-      const again = el('button', { class: 'show', type: 'button' }, '▶ another round');
+      const again = el('button', { class: 'show', type: 'button' }, zen('▶ 再来一轮', 'another round'));
       again.addEventListener('click', () => {
         newRound(state);
         render();
       });
       acts.push(again);
     }
-    acts.push(el('a', { class: 'btn-ctrl w-back', href: './' }, '← all decks'));
+    acts.push(el('a', { class: 'btn-ctrl w-back', href: './' }, zen('← 所有卡组', 'all decks')));
     $('actions').replaceChildren(...acts);
   }
 
@@ -577,12 +580,14 @@
     } catch {
       photos = {};
     }
-    document.title = `Review · ${deck.profile.endonym}`;
+    document.title = `复习 · ${deck.profile.endonym}`;
+    window.LP_CRUMB = deck.profile.endonym;
+    document.dispatchEvent(new CustomEvent('lp-crumb', { detail: deck.profile.endonym }));
     window.LPChrome.setTitle(deck.profile.endonym, lang);
     $('menuExtra').append(retentionPicker());
     // The other mode, from the ⋯ menu.
     $('modeLink').href = `?deck=${lang}${PLAIN ? '&mode=full' : ''}`;
-    $('modeLink').textContent = PLAIN ? 'Full cards (name, words, writing)' : 'Plain cards (sound only)';
+    $('modeLink').textContent = PLAIN ? '完整的卡（名字、词、写法）' : '简单的卡（只有读音）';
     // LRM between digits: Arabic-Indic digits joined by bare spaces read right to left.
     setSpeak(speakUi);
     $('keys').textContent = PLAIN ? '␣ 🔊 · 1 2 3 4' : `␣ ↻ · ${[...deck.profile.digits].join(' ‎')} · G 📖`;

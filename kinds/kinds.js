@@ -90,7 +90,7 @@ function render(cats, slug) {
       <div class="kx-tools"><div class="kx-toggle" role="group" aria-label="language">${toggle}</div></div>
       ${note}</section>
       <div class="kx-senses">${grid(cat, lang, order)}</div>
-      <p class="kx-more">${cat.radical ? `<a href="/kangxi/${cat.radical.kx}/">${esc(cat.radical.glyph)} → 康熙部首 ${cat.radical.kx}</a> · ` : ''}<a href="/credits/">图片来源 credits</a></p>`;
+      <p class="kx-more">${cat.radical ? `<a href="/kangxi/${cat.radical.kx}/">${esc(cat.radical.glyph)} → 康熙部首 ${cat.radical.kx}</a> · ` : ''}<a href="/credits/">图片来源 <span class="en">credits</span></a></p>`;
   };
   const root = document.getElementById('kx');
   const paint = () => {
@@ -138,7 +138,7 @@ function index(cats) {
       <figcaption>${esc(c.title[lang])} · ${c.kinds.length}</figcaption></figure>`;
   }).join('');
   document.getElementById('kx').innerHTML = `<nav class="kx-nav"><a href="/kangxi/">部首</a><span class="kx-home">各种</span><span></span></nav>
-    <section class="kx-hero"><h1 class="kd-title">各种 · いろいろ · kinds</h1></section>
+    <section class="kx-hero"><h1 class="kd-title">各种 · いろいろ <span class="en">· kinds</span></h1></section>
     <div class="kx-senses"><div class="kx-gal">${tiles}</div></div>`;
 }
 

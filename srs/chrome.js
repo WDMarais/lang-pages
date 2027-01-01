@@ -59,7 +59,7 @@
     }
     if (!L.persistent) {
       $('warn').hidden = false;
-      $('warn').textContent = 'This browser is not keeping storage for this page: reviews will be lost when it closes. Export the log (⋯) before leaving.';
+      $('warn').textContent = '这个浏览器不给这个页面长期存储：关掉以后复习记录就没了。离开前先导出记录（⋯）。';
     }
   }
 
@@ -98,12 +98,12 @@
     const mb = (b) => (b / 1048576).toFixed(b < 10485760 ? 1 : 0);
     const show = () => {
       const st = C.status;
-      const parts = [`🎙 ${st.takes} take${st.takes === 1 ? '' : 's'}`];
+      const parts = [`🎙 录了 ${st.takes} 遍`];
       if (st.server) {
-        parts.push(`${mb(st.server.bytes)} of ${mb(st.server.quota)} MB on the server`);
+        parts.push(`服务器上 ${mb(st.server.bytes)} / ${mb(st.server.quota)} MB`);
       }
       if (st.pending) {
-        parts.push(`${st.pending} on this device only`);
+        parts.push(`${st.pending} 遍只在这台设备上`);
       }
       const near = C.nearFull();
       line.textContent = parts.join(' · ');
@@ -111,9 +111,9 @@
       warn.hidden = !near;
       if (near) {
         const msg = st.full
-          ? 'Server storage for takes is full: new takes stay on this device.'
-          : `Server storage for takes is ${Math.round((100 * st.server.bytes) / st.server.quota)}% full.`;
-        warn.textContent = st.full ? '🎙 full' : '🎙 ' + msg.match(/\d+%/)[0];
+          ? '服务器上录音的空间满了：新的录音只存在这台设备上。'
+          : `服务器上录音的空间用了 ${Math.round((100 * st.server.bytes) / st.server.quota)}%。`;
+        warn.textContent = st.full ? '🎙 满了' : '🎙 ' + msg.match(/\d+%/)[0];
         warn.title = msg;
         line.textContent += ' · ' + msg;
       }
@@ -167,7 +167,7 @@
     a.href = 'notes.html';
     const show = () => {
       const n = openNotes();
-      a.textContent = `✎ Card notes${n ? ` (${n} open)` : ''}`;
+      a.textContent = `✎ 卡片笔记${n ? `（${n} 条）` : ''}`;
     };
     show();
     document.addEventListener('lp-note', show);
@@ -194,7 +194,7 @@
     on.className = 'srs-note-on';
     const input = document.createElement('input');
     input.type = 'text';
-    input.placeholder = 'redesign as… / why it slips…';
+    input.placeholder = '怎么改 / 为什么老忘……';
     input.setAttribute('aria-label', 'Note');
     input.lang = 'en';
     form.append(on, input);
@@ -247,7 +247,7 @@
       if (text && target) {
         L.append('card-note', { set: target.set, face: target.face, label: target.label, text });
         document.dispatchEvent(new Event('lp-note'));
-        toast.textContent = `✎ noted on ${target.label}`;
+        toast.textContent = `✎ 记在 ${target.label} 上了`;
         toast.hidden = false;
         clearTimeout(toast.timer);
         toast.timer = setTimeout(() => (toast.hidden = true), 1800);

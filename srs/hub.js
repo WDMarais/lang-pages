@@ -28,6 +28,9 @@
     }
     return n;
   }
+  // Chinese, with the English beside it hidden unless English is on.
+  const zen = (zh, en) => [zh, el('span', { class: 'en' }, ` ${en}`)];
+
 
   const getJSON = (url) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
@@ -44,12 +47,12 @@
   function action(href, r, now, deck) {
     const begun = Object.keys(r.state).length > 0;
     if (r.plan.next) {
-      return [el('a', { class: 'hub-go', href }, begun ? '▶ 一轮 · round ready' : '▶ 开始 · start')];
+      return [el('a', { class: 'hub-go', href }, begun ? zen('▶ 一轮', 'round ready') : zen('▶ 开始', 'start'))];
     }
     const due = P.nextDue(r.plan, r.state, now, deck);
     return [
       el('a', { class: 'hub-go rest', href }, '✓'),
-      el('span', { class: 'hub-when' }, due ? `next round in ${P.fmtInterval(due - now)}` : 'all done for now'),
+      el('span', { class: 'hub-when' }, due ? zen(`${P.fmtInterval(due - now)}后再来`, 'until the next round') : zen('现在都做完了', 'all done for now')),
     ];
   }
 
@@ -75,7 +78,7 @@
       const r = P.words(deck, now);
       const of = (k) => deck.items.filter((it) => it.kind === k);
       tiles.push(tile({
-        deck, name: deck.title, lang: 'zh-CN', kind: `中文 · words and characters`, now, r,
+        deck, name: deck.title, lang: 'zh-CN', kind: zen('中文 · 词和字', 'words and characters'), now, r,
         gains: [...gain('认识的词', of('word'), r.known), ...gain('认识的字', of('glyph'), r.known)],
         href: `words.html?deck=${name}`,
         page: deck.page ? { href: deck.page, label: `${deck.title} 页 ↗` } : null,
@@ -91,7 +94,7 @@
       const deck = P.mix(same);
       const r = P.words(deck, now);
       tiles.unshift(tile({
-        deck, name: deck.title, lang: 'zh-CN', kind: `中文 · every deck, reviews only, mixed`, now, r,
+        deck, name: deck.title, lang: 'zh-CN', kind: zen('中文 · 所有卡组一起复习', 'every deck, reviews only, mixed'), now, r,
         gains: gain('认识的词', deck.items.filter((it) => it.kind === 'word'), r.known),
         href: 'words.html?deck=mix',
       }));
@@ -105,12 +108,12 @@
       const deck = P.plainLetters(full);
       const r = P.letters(deck, now);
       tiles.push(tile({
-        deck, name: full.profile.endonym, lang, kind: 'letters → their sound', now, r,
-        gains: gain('letters', deck.items, r.known),
+        deck, name: full.profile.endonym, lang, kind: zen('字母 → 读音', 'letters -> their sound'), now, r,
+        gains: gain('认识的字母', deck.items, r.known),
         href: `letters.html?deck=${lang}`,
       }));
     }
-    $('tiles').replaceChildren(...(tiles.length ? tiles : [el('p', null, 'No decks built yet.')]));
+    $('tiles').replaceChildren(...(tiles.length ? tiles : [el('p', null, '还没有卡组。')]));
     const t = L.all((e) => e.kind === 'review' && e.t >= window.LPSrs.dayStart(now));
     const min = Math.round(t.reduce((a, e) => a + (e.ms_total || 0), 0) / 60000);
     $('stats').textContent = t.length ? `today: ⏱ ${min} min` : '';

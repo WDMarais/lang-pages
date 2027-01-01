@@ -145,7 +145,11 @@ def glyph_items(text, deck_glyphs, done, nodes, lang, skipped):
 def build(name, nodes, words, refs, sents, src_dir=SRC, out_dir=OUT):
     src = read_json(src_dir / f"{name}.json")
     lang = src["lang"]
-    other_words = {it["w"] for p in SRC.glob("*.json") if p.stem != name
+    # Words of the language's other decks: a private deck sees the public ones too, a
+    # public deck only public ones (it must not name private words, and signed out
+    # there are none to know).
+    others_from = [SRC.glob("*.json")] + ([PRIVATE_SRC.glob("*.json")] if src_dir == PRIVATE_SRC else [])
+    other_words = {it["w"] for g in others_from for p in g if p.stem != name
                    for d in [read_json(p)] if d["lang"] == lang for it in d["items"] if "w" in it}
     items, errors = [], []
     deck_glyphs = {g for it in src["items"] if "w" in it for g in it["w"]} if src.get("glyphs") else set()

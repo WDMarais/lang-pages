@@ -32,6 +32,9 @@
     }
     return n;
   }
+  // Chinese, with the English beside it hidden unless English is on.
+  const zen = (zh, en) => [zh, el('span', { class: 'en' }, ` ${en}`)];
+
 
   const getJSON = (url) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const fmt = (t) => new Date(t).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
@@ -84,12 +87,12 @@
 
   function histLine(s) {
     if (!s) {
-      return el('p', { class: 'nt-hist' }, 'not reviewed yet');
+      return el('p', { class: 'nt-hist' }, '还没复习过');
     }
     return el('p', { class: 'nt-hist' },
-      `${plural(s.reviews, 'review')} · ${plural(s.lapses, 'lapse')} · `,
-      s.stumbles ? `${s.stumbles} stumbles since last met · ` : null,
-      'last: ', el('span', { class: 'r' }, s.ratings.map((r) => SYM[r]).join(' ')),
+      `复习 ${s.reviews} 次 · 忘了 ${s.lapses} 次 · `,
+      s.stumbles ? `上次以来卡住 ${s.stumbles} 次 · ` : null,
+      '最近：', el('span', { class: 'r' }, s.ratings.map((r) => SYM[r]).join(' ')),
       ` (${fmt(s.last)})`);
   }
 
@@ -125,7 +128,7 @@
       box.append(el('ul', { class: 'nt-list' }, notes.map((n) => {
         const li = el('li', null, el('span', { class: 'when' }, fmt(n.t)), el('span', { class: 'text' }, n.text));
         if (!n.done) {
-          const b = el('button', { type: 'button', class: 'nt-done', title: 'Dealt with' }, '✓ done');
+          const b = el('button', { type: 'button', class: 'nt-done', title: 'Dealt with' }, '✓ 完成');
           b.addEventListener('click', () => done([n.id]));
           li.append(b);
         }
@@ -166,34 +169,34 @@
     const open = groups(all.filter((n) => !n.done));
     const shut = groups(all.filter((n) => n.done));
     const noted = new Set(open.map(([face]) => face));
-    $('stats').textContent = `${all.filter((n) => !n.done).length} open · ${open.length} cards`;
+    $('stats').textContent = `${all.filter((n) => !n.done).length} 条笔记 · ${open.length} 张卡`;
     lastMd = markdown(open, hist);
 
     $('open').replaceChildren(...(open.length
       ? open.map(([face, notes]) => cardBox(face, notes, hist))
-      : [el('p', { class: 'hub-sub' }, 'No open notes. While reviewing, press n (or ✎) to note a card.')]));
+      : [el('p', { class: 'hub-sub' }, '没有笔记。复习的时候按 n（或 ✎）给卡片写一条。')]));
 
     const leeches = Object.entries(hist)
       .filter(([face, s]) => !noted.has(face) && (s.stumbles >= P.WORDS.leech || s.lapses >= 2))
       .sort((a, b) => b[1].lapses + b[1].stumbles - (a[1].lapses + a[1].stumbles));
     $('leeches').replaceChildren(...(leeches.length ? [
-      el('h2', null, 'Slipping, no note yet ', el('small', { class: 'nt-face' }, `(≥${P.WORDS.leech} stumbles or ≥2 lapses)`)),
+      el('h2', null, '老是忘，还没有笔记 ', el('small', { class: 'nt-face' }, `（卡住 ≥${P.WORDS.leech} 次或忘了 ≥2 次）`)),
       ...leeches.map(([face]) => cardBox(face, [], hist, 'leech')),
     ] : []));
 
     $('old').replaceChildren(...(shut.length ? [el('details', { class: 'nt-old' },
-      el('summary', null, `Done (${shut.reduce((k, [, ns]) => k + ns.length, 0)})`),
+      el('summary', null, `完成的 (${shut.reduce((k, [, ns]) => k + ns.length, 0)})`),
       ...shut.map(([face, notes]) => cardBox(face, notes, hist)))] : []));
   }
 
   $('copyBtn').addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(lastMd);
-      $('copyBtn').textContent = '✓ Copied';
+      $('copyBtn').textContent = '✓ 复制好了';
     } catch {
-      $('copyBtn').textContent = 'Copy failed: use Download';
+      $('copyBtn').textContent = '复制不了：请下载';
     }
-    setTimeout(() => ($('copyBtn').textContent = '📋 Copy open notes (Markdown)'), 2000);
+    setTimeout(() => ($('copyBtn').replaceChildren(...zen('📋 复制笔记', 'Copy open notes (Markdown)'))), 2000);
   });
   $('mdBtn').addEventListener('click', () => {
     const a = el('a', { download: `card-notes-${day(Date.now())}.md`,

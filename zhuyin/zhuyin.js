@@ -27,7 +27,7 @@ function render(data) {
   // Bopomofo chart
   document.getElementById('chart').innerHTML = html`${Object.entries(data.chart).map(([group, rows]) => html`
     <div class="chart-group">
-      <div class="chart-label">${group}</div>
+      <div class="chart-label">${group.split(' · ')[0]}<span class="en"> · ${group.split(' · ')[1] || ''}</span></div>
       <div class="chart-row">${rows.map(r => html`
         <div class="bpmf"><span class="bpmf-zh">${r.zhuyin}</span><span class="bpmf-py">${r.pinyin}</span></div>`)}</div>
     </div>`)}`;

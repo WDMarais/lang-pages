@@ -137,6 +137,8 @@ const kindsLink = (c, lang) => c.kinds
 function render(cards, n) {
   const c = cards[n];
   document.title = `${c.glyph} · ${n} · 康熙部首`;
+  window.LP_CRUMB = `${n} ${c.glyph}`;
+  document.dispatchEvent(new CustomEvent('lp-crumb', { detail: `${n} ${c.glyph}` }));
   const prev = n > 1 ? n - 1 : 214, next = n < 214 ? n + 1 : 1;
   const nav = `<nav class="kx-nav"><a href="${KX}${prev}/" rel="prev">← ${prev}</a>
     <a href="${KX}" class="kx-home">部首</a><a href="${KX}${next}/" rel="next">${next} →</a></nav>`;
@@ -153,8 +155,8 @@ function render(cards, n) {
     <div class="kx-about">${about(c, lang)}</div></section>
     <div class="kx-senses${hl ? ' kx-hl' : ''}">${senses(c, order, lang)}</div>
     ${kindsLink(c, lang)}
-    <p class="kx-more"><a href="/graph/#${encodeURIComponent(c.glyph)}">${esc(c.glyph)} → 字图 graph</a>
-      · <a href="/credits/">图片来源 credits</a></p>` + nav;
+    <p class="kx-more"><a href="/graph/#${encodeURIComponent(c.glyph)}">${esc(c.glyph)} → 字图 <span class="en">graph</span></a>
+      · <a href="/credits/">图片来源 <span class="en">credits</span></a></p>` + nav;
 
   document.querySelector('.kx-toggle').onclick = e => {
     const b = e.target.closest('.kx-tog');
@@ -251,7 +253,7 @@ fetch(KX + 'kangxi.json').then(r => { if (!r.ok) { throw new Error(`kangxi.json:
     deck.groups.forEach(g => g.cards.forEach(c => { if (c.kx) { cards[c.kx] = c; byGlyph[c.glyph] = c.kx; } }));
     if (/^\d+$/.test(seg) && cards[+seg]) { render(cards, +seg); return; }
     if (byGlyph[seg]) { location.replace(`${KX}${byGlyph[seg]}/`); return; }
-    fail(`No Kangxi radical "${seg}"`);
+    fail(`没有这个部首：“${seg}”`);
   })
   .catch(err => fail(`Could not load: ${err.message}`));
 })();

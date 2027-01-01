@@ -57,7 +57,7 @@
     <div class="sec-label"><span class="en">At a Glance</span><span class="zh-alt">速查表</span></div>
     <h2>一眼看完：十三个词</h2>
     <div class="sec-rule"></div>
-    <p class="crib-intro"><span class="en">The whole set on one screen — pinyin and English stay on here, for glancing during class. The sections below turn them off so you can practise listening.</span><span class="zh-alt">全部词汇一屏看完——这里拼音和英文一直开着，方便课上速查。下面各节会关掉，好让你练听力。</span></p>
+    <p class="crib-intro"><span class="en">The whole set on one screen, pinyin on, for glancing during class. The sections below turn pinyin off so you can practise listening.</span><span class="zh-alt">全部词汇一屏看完，这里拼音一直开着，方便课上速查。下面各节会关掉拼音，好让你练听力。</span></p>
 
     <div class="crib-wrap">
       <table class="crib-table">
@@ -65,8 +65,8 @@
           <tr>
             <th>字 / 词</th>
             <th>Pīnyīn</th>
-            <th><span class="en">Meaning</span><span class="zh-alt">意思</span></th>
-            <th class="crib-zh-head">中文</th>
+            <th class="en">Meaning</th>
+            <th class="crib-zh-head">意思</th>
           </tr>
         </thead>
         <tbody id="crib-body"></tbody>
@@ -76,27 +76,27 @@
     <div class="crib-patterns">
       <div class="crib-card">
         <h3>V 得/不 R<span class="py">de / bu</span></h3>
-        <p><b class="pos">听得懂</b> = able to <span class="vs">·</span> <b class="neg">听不懂</b> = unable. Slot 得/不 between verb and result.<span class="eg">看得懂 · 做得完 · 买不到</span></p>
+        <p><span class="zh-alt"><b class="pos">听得懂</b>：能听懂 <span class="vs">·</span> <b class="neg">听不懂</b>：不能听懂。得/不 放在动词和结果中间。</span><span class="en"><b class="pos">听得懂</b> = able to <span class="vs">·</span> <b class="neg">听不懂</b> = unable. Slot 得/不 between verb and result.</span><span class="eg">看得懂 · 做得完 · 买不到</span></p>
       </div>
       <div class="crib-card">
         <h3>听不懂 <span class="vs">≠</span> 没听懂</h3>
-        <p><b class="neg">听不懂</b> = can't understand (no ability). <b>没听懂</b> = didn't catch it <i>this time</i>.</p>
+        <p><span class="zh-alt"><b class="neg">听不懂</b>：听了也不懂（能力不够）。<b>没听懂</b>：<i>这一次</i>没听清楚。</span><span class="en"><b class="neg">听不懂</b> = can't understand (no ability). <b>没听懂</b> = didn't catch it <i>this time</i>.</span></p>
       </div>
       <div class="crib-card">
         <h3>第 + 数<span class="py">dì</span></h3>
-        <p>Makes an ordinal: 三 = three <span class="vs">→</span> <b>第三</b> = the third. Count vs. rank.<span class="eg">第一 · 第五节课</span></p>
+        <p><span class="zh-alt">数变成顺序：三 <span class="vs">→</span> <b>第三</b>。“几个”和“第几个”不一样。</span><span class="en">Makes an ordinal: 三 = three <span class="vs">→</span> <b>第三</b> = the third. Count vs. rank.</span><span class="eg">第一 · 第五节课</span></p>
       </div>
       <div class="crib-card">
         <h3>告诉 + 人<span class="py">gàosu</span></h3>
-        <p>Always takes a listener: <b>告诉我</b>／你／老师. Unlike 说, which needs no object.<span class="eg">告诉 + 某人 + 某事</span></p>
+        <p><span class="zh-alt">后面一定有听的人：<b>告诉我</b>／你／老师。“说”后面不一定有人。</span><span class="en">Always takes a listener: <b>告诉我</b>／你／老师. Unlike 说, which needs no object.</span><span class="eg">告诉 + 某人 + 某事</span></p>
       </div>
       <div class="crib-card">
         <h3>哪里<span class="py">nǎlǐ</span></h3>
-        <p>= where? <span class="vs">·</span> Doubled as a modest reply: 「<b>哪里哪里</b>」= "you flatter me."<span class="eg">在哪里？ · —你写得真好！—哪里哪里。</span></p>
+        <p><span class="zh-alt">= 什么地方？ <span class="vs">·</span> 说两遍是客气的回答：别人夸你，你说「<b>哪里哪里</b>」。</span><span class="en">= where? <span class="vs">·</span> Doubled as a modest reply: 「<b>哪里哪里</b>」= "you flatter me."</span><span class="eg">在哪里？ · —你写得真好！—哪里哪里。</span></p>
       </div>
       <div class="crib-card">
         <h3>就是<span class="py">jiùshì</span></h3>
-        <p>= exactly, that's it. Alone: 「就是！」= "right?!" <b>就是说</b> = in other words.</p>
+        <p><span class="zh-alt">= 对，就是这样。单说「就是！」：我也这么想。<b>就是说</b>：换句话说。</span><span class="en">= exactly, that's it. Alone: 「就是！」= "right?!" <b>就是说</b> = in other words.</span></p>
       </div>
     </div>
   </div>
@@ -478,12 +478,12 @@
       Object.entries(data).forEach(([group, cards]) => {
         if (!Array.isArray(cards)) { return; }
         const cat = CATS[group] || { en: group, zh: group };
-        html += `<tr class="crib-cat"><td colspan="4"><b>${cat.zh}</b> · <span>${cat.en}</span></td></tr>`;
+        html += `<tr class="crib-cat"><td colspan="4"><b>${cat.zh}</b><span class="en"> · ${cat.en}</span></td></tr>`;
         cards.forEach(c => {
           html += `<tr>`
             + `<td class="crib-zi">${esc(c.hanzi)}</td>`
             + `<td class="crib-py">${esc(c.pinyin)}</td>`
-            + `<td class="crib-en">${esc(c.meaning)}</td>`
+            + `<td class="crib-en en">${esc(c.meaning)}</td>`
             + `<td class="crib-zh">${esc(c.meaning_zh)}</td>`
             + `</tr>`;
         });

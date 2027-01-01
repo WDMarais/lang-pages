@@ -70,7 +70,10 @@ def snapshot(root=ROOT):
     graph = sorted({w["surface"] for w in words if isinstance(w.get("surface"), str)})
 
     decks, in_deck = [], {}
-    for p in sorted((root / "srs" / "decks").glob("*.json")):
+    # Public decks, then the private ones behind the /class/ login (the addons checkout).
+    deck_files = sorted((root / "srs" / "decks").glob("*.json")) \
+        + sorted((root / "addons" / "lessons" / "web" / "decks").glob("*.json"))
+    for p in deck_files:
         if p.name == "index.json":
             continue
         d = paths.read_json(p)

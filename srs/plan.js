@@ -147,13 +147,13 @@
   function fmtInterval(ms) {
     const m = ms / 60000;
     if (m < 60) {
-      return Math.max(1, Math.round(m)) + ' min';
+      return Math.max(1, Math.round(m)) + ' 分钟';
     }
     if (m < 60 * 24) {
-      return Math.round(m / 60) + ' h';
+      return Math.round(m / 60) + ' 小时';
     }
     const d = m / (60 * 24);
-    return d < 30 ? Math.round(d) + ' d' : (d / 30).toFixed(1) + ' mo';
+    return d < 30 ? Math.round(d) + ' 天' : (d / 30).toFixed(1) + ' 个月';
   }
 
   // The word decks this browser may load, [{name, url}]: the public list (srs/decks/), then,
