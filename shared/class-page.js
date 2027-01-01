@@ -12,6 +12,9 @@
 //                who: 'lead lead me …',               // turn n is s:<prefix>-<id>-<nn>-cn
 //                words: ['站会', '单元测试', …] }],
 //     kin: [['isolate-01', 'isolate-02', 'note'], …], // into #kin: everyday line → work line
+//     taboo: [['站会', 'taboo-01'], …],              // into #taboo: a word, and a line that says it without the word
+//     ask: [{ q: 'ask-01', a: 'ans-01' },             // into #ask: a question, its answer folded away;
+//           { q: 'ask-07', a: 'ans-07', own: true }], // own = about you: the answer is one model, not the answer
 //   };
 
 (() => {
@@ -165,10 +168,38 @@ function mountKin() {
   })}`;
 }
 
+// ── say it without the word: the word up front, one way of saying it behind a tap ──
+function mountTaboo() {
+  const el = document.getElementById('taboo');
+  if (!el || !CFG.taboo) { return; }
+  el.innerHTML = html`${CFG.taboo.map(([w, k]) => {
+    const s = G.byId[sid(k)], n = G.byId[`w:${w}@cn`];
+    if (!s) { return ''; }
+    return html`<details class="taboo-card"><summary><span class="taboo-word">${w}</span>${n ? html`<span class="wpy taboo-py">${n.reading}</span>` : ''}
+        <span class="taboo-hint">先自己说 · 再打开<span class="en"> say it first, then open</span></span></summary>
+      <div class="turn">${lineHtml(s, new Set())}</div></details>`;
+  })}`;
+}
+
+// ── answer questions about the dialogues, without looking back at them ──
+function mountAsk() {
+  const el = document.getElementById('ask');
+  if (!el || !CFG.ask) { return; }
+  el.innerHTML = html`${CFG.ask.map(({ q, a, own }) => {
+    const Q = G.byId[sid(q)], A = G.byId[sid(a)];
+    if (!Q || !A) { return ''; }
+    return html`<li class="ask-item"><div class="turn">${lineHtml(Q)}</div>
+      <details><summary>${own ? '参考说法' : '看参考答案'}<span class="en">${own ? ' one way to say it' : ' reference answer'}</span></summary>
+        <div class="turn">${lineHtml(A)}</div></details></li>`;
+  })}`;
+}
+
 loadGraph('').then(g => {
   G = g;
   CFG.scenes.forEach(sc => { mountScene(sc); mountWords(sc); });
   mountKin();
+  mountTaboo();
+  mountAsk();
   if (window.lessonToc) { lessonToc(); }
 }).catch(err => { console.error(err); });
 })();

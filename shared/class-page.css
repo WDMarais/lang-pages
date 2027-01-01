@@ -87,3 +87,26 @@ section.bg-white .wpanel { background: var(--cream); }
   box-shadow: 0 4px 18px rgba(0,0,0,.10); }
 .ui-mock figcaption { margin-top: .5rem; text-align: center; font-size: var(--fs-small); color: var(--muted); }
 .see-also { margin-top: 1.4rem; font-size: var(--fs-label-zh); }
+
+/* ── say it without the word: tap a card once you've tried it aloud ── */
+.taboo { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; margin-top: 1.2rem; align-items: start; }
+.taboo-card { background: var(--white); border: 1px solid var(--border); border-left: 3px solid var(--red); border-radius: 8px; padding: .8rem 1rem; }
+.taboo-card summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .8rem; }
+.taboo-card summary::-webkit-details-marker { display: none; }
+.taboo-word { font-size: 1.6rem; font-weight: 700; color: var(--navy); }
+.taboo-py { display: none; font-size: var(--fs-small); color: var(--red); }
+body.show-py .taboo-py { display: inline; }
+.taboo-hint { margin-left: auto; color: var(--muted); font-size: var(--fs-small); }
+.taboo-card[open] .taboo-hint { visibility: hidden; }
+.taboo-card .turn, .ask-item .turn { grid-template-columns: auto 1fr; margin-top: .7rem; }
+
+/* ── answer questions: numbered, the answer folded away ── */
+.asks { list-style: none; counter-reset: ask; margin: 1.2rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.ask-item { counter-increment: ask; position: relative; padding-left: 2.6rem; }
+.ask-item::before { content: counter(ask); position: absolute; left: 0; top: 1.05rem; width: 1.8rem; height: 1.8rem; border-radius: 50%;
+  background: var(--red); color: white; font-weight: 800; font-size: var(--fs-label); display: flex; align-items: center; justify-content: center; }
+.ask-item > .turn { margin-top: 0; }
+.ask-item details { margin-top: .4rem; }
+.ask-item summary { cursor: pointer; color: var(--navy); font-size: var(--fs-label-zh); }
+.ask-item summary .en { color: var(--muted); font-size: var(--fs-label); }
+.ask-item details .turn { border-left-color: var(--gold); }

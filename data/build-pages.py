@@ -261,6 +261,7 @@ RADICAL_SHELL = """<!DOCTYPE html>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont/lxgwwenkai-regular.css">
 <link rel="stylesheet" href="/shared/base.css">
 <link rel="stylesheet" href="/shared/radical-page.css">
+<script src="/shared/nav.js" defer></script>
 </head>
 <body class="bg-cream">
 <main class="kx-wrap"><div id="kx"></div></main>
@@ -334,6 +335,7 @@ KINDS_SHELL = """<!DOCTYPE html>
 <link rel="stylesheet" href="/shared/base.css">
 <link rel="stylesheet" href="/shared/radical-page.css">
 <link rel="stylesheet" href="/kinds/kinds.css">
+<script src="/shared/nav.js" defer></script>
 </head>
 <body class="bg-cream">
 <main class="kx-wrap"><div id="kx"></div></main>
