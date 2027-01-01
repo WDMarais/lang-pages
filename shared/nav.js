@@ -190,6 +190,12 @@
     }
     document.addEventListener('click', e => { if (!bar.contains(e.target)) { close(); } });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); } });
+    // A link to a private page (<a data-private hidden href="/class/...">) shows only once
+    // the private list has loaded and names that page: signed out, it stays hidden.
+    const privUrls = new Set(pages.filter(p => p.priv).map(p => p.url));
+    document.querySelectorAll('a[data-private]').forEach(el => {
+      if (privUrls.has(new URL(el.href, location.href).pathname)) { el.hidden = false; }
+    });
     window.lpSite = site;
     document.dispatchEvent(new CustomEvent('lp-site', { detail: site }));
   }
