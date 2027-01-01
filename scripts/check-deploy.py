@@ -173,7 +173,10 @@ def deck_audio_gaps(ref):
     # The private decks (addons checkout, behind the /class/ login) use the same bank.
     # A key starting with "/" is a clip of the class page's own, not a bank clip.
     for p in sorted((ROOT / "addons" / "lessons" / "web" / "decks").glob("*.json")):
-        keys = {it["audio"] for it in json.loads(p.read_text()).get("items", [])
+        deck = json.loads(p.read_text())
+        if not isinstance(deck, dict):  # index.json is a list of deck names
+            continue
+        keys = {it["audio"] for it in deck.get("items", [])
                 if isinstance(it.get("audio"), str) and not it["audio"].startswith("/")}
         problems += [f"NOCLIP     audio/{k}.mp3  (addons/{p.relative_to(ROOT / 'addons')} points at it; no such clip here)"
                      for k in sorted(keys) if not (ROOT / "audio" / f"{k}.mp3").exists()]
