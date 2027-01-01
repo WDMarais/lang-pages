@@ -65,10 +65,9 @@
   async function render() {
     const now = Date.now();
     const tiles = [];
-    const names = (await getJSON('decks/index.json')) || [];
     const decks = [];
-    for (const name of names) {
-      const deck = await getJSON(`decks/${name}.json`);
+    for (const { name, url } of await P.deckList()) {
+      const deck = await getJSON(url);
       if (!deck) {
         continue;
       }

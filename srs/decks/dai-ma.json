@@ -447,6 +447,24 @@
       ]
     },
     {
+      "id": "s:dm-taboo-06-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-06-cn#name"
+      ],
+      "text": "在别的电脑上的那部分程序。你在手机上看不到它，可是没有它，手机上什么都没有。",
+      "en": "The part of the program on other computers. You can't see it on your phone, but without it there'd be nothing on your phone.",
+      "audio": "sent/cn-86dc93544a",
+      "photos": [],
+      "names": "w:后端",
+      "words": [
+        "w:程序"
+      ],
+      "others": [
+        "w:电脑"
+      ]
+    },
+    {
       "id": "w:程序",
       "kind": "word",
       "faces": [
@@ -751,6 +769,84 @@
       "others": []
     },
     {
+      "id": "w:站会",
+      "kind": "word",
+      "faces": [
+        "w:站会#read"
+      ],
+      "text": "站会",
+      "reading": "zhànhuì",
+      "gloss": "standup meeting",
+      "audio": "cn/zhan4hui4",
+      "photos": []
+    },
+    {
+      "id": "g:站",
+      "kind": "glyph",
+      "faces": [
+        "g:站#parts",
+        "g:站#write"
+      ],
+      "text": "站",
+      "reading": "zhàn",
+      "gloss": "to stand; station",
+      "note": "回收站、车站、网站、站起来 · 立 + 占 zhàn（占表声）",
+      "parts": [
+        {
+          "g": "立",
+          "reading": "lì",
+          "gloss": "stand"
+        },
+        {
+          "g": "占",
+          "reading": "zhàn",
+          "gloss": "occupy; take up"
+        }
+      ],
+      "audio": "cn/zhan4"
+    },
+    {
+      "id": "g:会",
+      "kind": "glyph",
+      "faces": [
+        "g:会#parts",
+        "g:会#write"
+      ],
+      "text": "会",
+      "reading": "huì",
+      "gloss": "can; know how to (a learned skill); meet; meeting, association; will, be likely to",
+      "note": "会说、开会、会议、一会儿 · 𠆢 + 云 · 又读 kuài（会计）· 繁体作會",
+      "parts": [
+        {
+          "g": "𠆢",
+          "reading": "",
+          "gloss": "hat-shape component (person-roof)"
+        },
+        {
+          "g": "云",
+          "reading": "yún",
+          "gloss": "cloud; say (literary)"
+        }
+      ],
+      "audio": "cn/hui4"
+    },
+    {
+      "id": "s:dm-taboo-01-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-01-cn#name"
+      ],
+      "text": "每天早上，团队站着开一个很短的会，每个人说昨天做了什么、今天做什么、有什么问题。",
+      "en": "Every morning the team holds a very short meeting standing up: what each person did yesterday, what they'll do today, any problems.",
+      "audio": "sent/cn-a846a31781",
+      "photos": [],
+      "names": "w:站会",
+      "words": [
+        "w:团队"
+      ],
+      "others": []
+    },
+    {
       "id": "w:值班",
       "kind": "word",
       "faces": [
@@ -846,6 +942,22 @@
         "w:值班"
       ],
       "others": []
+    },
+    {
+      "id": "s:dm-taboo-05-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-05-cn#name"
+      ],
+      "text": "这个星期网站出了问题，大家都来找你，晚上也得起来看。",
+      "en": "This week, when the site has a problem, everyone comes to you, and you have to get up at night too.",
+      "audio": "sent/cn-7d82a38153",
+      "photos": [],
+      "names": "w:值班",
+      "words": [],
+      "others": [
+        "w:来"
+      ]
     },
     {
       "id": "w:轮子",
@@ -1504,6 +1616,23 @@
         "w:同事",
         "w:代码",
         "w:审查"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-taboo-02-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-02-cn#name"
+      ],
+      "text": "你写完代码以后，同事先看一遍，告诉你哪里有问题，哪里可以写得更好。",
+      "en": "After you finish writing code, a colleague reads it through first and tells you where there are problems and what could be better.",
+      "audio": "sent/cn-8a9304300d",
+      "photos": [],
+      "names": "w:审查",
+      "words": [
+        "w:同事",
+        "w:代码"
       ],
       "others": []
     },
@@ -2361,6 +2490,23 @@
       "others": []
     },
     {
+      "id": "s:dm-taboo-03-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-03-cn#name"
+      ],
+      "text": "测试里的一道题：让程序做一件事，看看它做得对不对。",
+      "en": "One question in a test: have the program do one thing and see whether it does it right.",
+      "audio": "sent/cn-805ca645be",
+      "photos": [],
+      "names": "w:用例",
+      "words": [
+        "w:程序",
+        "w:测试"
+      ],
+      "others": []
+    },
+    {
       "id": "w:规格",
       "kind": "word",
       "faces": [
@@ -2844,6 +2990,22 @@
       "words": [
         "w:测试",
         "w:部署"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-taboo-04-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-04-cn#name"
+      ],
+      "text": "把改好的代码放到网站上，让大家都能用。",
+      "en": "Putting the finished code on the site so everyone can use it.",
+      "audio": "sent/cn-2b81cb6bd9",
+      "photos": [],
+      "names": "w:部署",
+      "words": [
+        "w:代码"
       ],
       "others": []
     },
@@ -3624,6 +3786,22 @@
       "others": []
     },
     {
+      "id": "s:dm-taboo-09-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-09-cn#name"
+      ],
+      "text": "一个会自己做事的程序：你给它一件事，它自己想怎么做，一步一步做完。",
+      "en": "A program that gets things done by itself: you give it a job and it works out how, and finishes it step by step.",
+      "audio": "sent/cn-2cdac1bc7f",
+      "photos": [],
+      "names": "w:智能体",
+      "words": [
+        "w:程序"
+      ],
+      "others": []
+    },
+    {
       "id": "w:提示",
       "kind": "word",
       "faces": [
@@ -3749,6 +3927,22 @@
       "words": [
         "w:提示词",
         "w:输出"
+      ],
+      "others": []
+    },
+    {
+      "id": "s:dm-taboo-07-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-07-cn#name"
+      ],
+      "text": "你写给大模型的话，告诉它你想要什么。写得越清楚，它做得越好。",
+      "en": "What you write to the model to tell it what you want. The clearer you write it, the better it does.",
+      "audio": "sent/cn-21cf9aa803",
+      "photos": [],
+      "names": "w:提示词",
+      "words": [
+        "w:大模型"
       ],
       "others": []
     },
@@ -4232,6 +4426,20 @@
         "w:数据污染",
         "w:测试"
       ],
+      "others": []
+    },
+    {
+      "id": "s:dm-taboo-08-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-08-cn#name"
+      ],
+      "text": "考试以前，学生已经见过考试的题，所以分数很高，可是不知道他是不是真的会。",
+      "en": "Before the exam the student has already seen the questions, so the score is high, but you can't tell whether they really know it.",
+      "audio": "sent/cn-f674478ac4",
+      "photos": [],
+      "names": "w:数据污染",
+      "words": [],
       "others": []
     },
     {
@@ -5189,6 +5397,22 @@
       "others": []
     },
     {
+      "id": "s:dm-taboo-10-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-10-cn#name"
+      ],
+      "text": "把所有的分数加起来，再看有几个分数，分给每一个，一样多。",
+      "en": "Add up all the scores, count how many there are, and share the total out equally among them.",
+      "audio": "sent/cn-470842d56a",
+      "photos": [],
+      "names": "w:平均数",
+      "words": [],
+      "others": [
+        "w:所有"
+      ]
+    },
+    {
       "id": "w:中位数",
       "kind": "word",
       "faces": [
@@ -5240,6 +5464,22 @@
         "w:中位数"
       ],
       "others": []
+    },
+    {
+      "id": "s:dm-taboo-11-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-11-cn#name"
+      ],
+      "text": "把分数从低到高排好，在最中间的那个分数。",
+      "en": "Line the scores up from low to high: the one right in the middle.",
+      "audio": "sent/cn-f0d47c6909",
+      "photos": [],
+      "names": "w:中位数",
+      "words": [],
+      "others": [
+        "w:中间"
+      ]
     },
     {
       "id": "w:下界",
@@ -6362,6 +6602,20 @@
       "words": [
         "w:卫星"
       ],
+      "others": []
+    },
+    {
+      "id": "s:dm-taboo-12-cn",
+      "kind": "sentence",
+      "faces": [
+        "s:dm-taboo-12-cn#name"
+      ],
+      "text": "在天上一直围着地球转的东西。有的帮我们看天气，有的帮手机找路。",
+      "en": "A thing in the sky that keeps going round the earth. Some help us watch the weather, some help phones find the way.",
+      "audio": "sent/cn-41bdc05219",
+      "photos": [],
+      "names": "w:卫星",
+      "words": [],
       "others": []
     },
     {

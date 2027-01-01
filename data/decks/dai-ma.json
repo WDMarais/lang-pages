@@ -1,5 +1,5 @@
 {
- "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in seven scene dialogues (standup, code review, testing and deploying, talking about the job, working with AI, maths and data, a friend's thesis); the dialogue lines (dm-standup/cr/ship/job/ai/math/study-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json.",
+ "_doc": "The 代码 review deck: the words of a developer's working day and one everyday sentence for each (工程师用电脑做东西, 这个插件是我写的). /dai-ma/ sets them in seven scene dialogues (standup, code review, testing and deploying, talking about the job, working with AI, maths and data, a friend's thesis); the dialogue lines (dm-standup/cr/ship/job/ai/math/study-*) are deck:dai-ma sentences too but not cards here: integration, not atoms. Sentences have no `ref`, so they are listening cards with no picture. data/build-word-deck.py builds srs/decks/dai-ma.json. Each word described on a page's 不说这个词 card also has a naming card (dm-taboo-*, names).",
  "set": "cn-dai-ma",
  "lang": "cn",
  "title": "代码",
@@ -43,6 +43,10 @@
    "s": "dm-end-03-cn"
   },
   {
+   "s": "dm-taboo-06-cn",
+   "names": "后端"
+  },
+  {
    "w": "程序"
   },
   {
@@ -73,6 +77,13 @@
    "s": "dm-exp-02-cn"
   },
   {
+   "w": "站会"
+  },
+  {
+   "s": "dm-taboo-01-cn",
+   "names": "站会"
+  },
+  {
    "w": "值班"
   },
   {
@@ -80,6 +91,10 @@
   },
   {
    "s": "dm-duty-02-cn"
+  },
+  {
+   "s": "dm-taboo-05-cn",
+   "names": "值班"
   },
   {
    "w": "轮子"
@@ -143,6 +158,10 @@
   },
   {
    "s": "dm-review-01-cn"
+  },
+  {
+   "s": "dm-taboo-02-cn",
+   "names": "审查"
   },
   {
    "w": "复审"
@@ -220,6 +239,10 @@
    "s": "dm-case-01-cn"
   },
   {
+   "s": "dm-taboo-03-cn",
+   "names": "用例"
+  },
+  {
    "w": "规格"
   },
   {
@@ -272,6 +295,10 @@
   },
   {
    "s": "dm-deploy-01-cn"
+  },
+  {
+   "s": "dm-taboo-04-cn",
+   "names": "部署"
   },
   {
    "w": "脚本"
@@ -346,6 +373,10 @@
    "s": "dm-agent-01-cn"
   },
   {
+   "s": "dm-taboo-09-cn",
+   "names": "智能体"
+  },
+  {
    "w": "提示"
   },
   {
@@ -356,6 +387,10 @@
   },
   {
    "s": "dm-prompt-01-cn"
+  },
+  {
+   "s": "dm-taboo-07-cn",
+   "names": "提示词"
   },
   {
    "w": "编排"
@@ -407,6 +442,10 @@
   },
   {
    "s": "dm-contam-01-cn"
+  },
+  {
+   "s": "dm-taboo-08-cn",
+   "names": "数据污染"
   },
   {
    "w": "输出"
@@ -505,10 +544,18 @@
    "s": "dm-mean-01-cn"
   },
   {
+   "s": "dm-taboo-10-cn",
+   "names": "平均数"
+  },
+  {
    "w": "中位数"
   },
   {
    "s": "dm-median-01-cn"
+  },
+  {
+   "s": "dm-taboo-11-cn",
+   "names": "中位数"
   },
   {
    "w": "下界"
@@ -614,6 +661,10 @@
   },
   {
    "s": "dm-sat-01-cn"
+  },
+  {
+   "s": "dm-taboo-12-cn",
+   "names": "卫星"
   },
   {
    "w": "轨道"

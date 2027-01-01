@@ -42,8 +42,8 @@
   let faces = {};
   async function loadDecks() {
     const out = {};
-    const names = (await getJSON('decks/index.json')) || [];
-    const words = await Promise.all(names.map((n) => getJSON(`decks/${n}.json`).then((d) => [n, d])));
+    const list = await window.LPPlan.deckList();
+    const words = await Promise.all(list.map(({ name, url }) => getJSON(url).then((d) => [name, d])));
     for (const [name, d] of words) {
       for (const it of (d && d.items) || []) {
         for (const face of it.faces) {

@@ -55,6 +55,9 @@
   let current = null;
   let known = new Set(); // known item ids, as of the last render
   let playing = null;
+  // an audio key: a bank clip (cn/…, sent/…) under /audio/, or a served path (a private
+  // deck's line: /class/cv/audio/…), played as is
+  const audioSrc = (key) => (key.startsWith('/') ? `${key}.mp3` : `../audio/${key}.mp3`);
   let lastRated = null; // the card just rated, for a ✎ note that comes a beat late
 
   // What a ✎ note is about: the face, under its home deck's set, and what it showed.
@@ -90,7 +93,7 @@
     if (playing) {
       playing.pause();
     }
-    playing = new Audio(`../audio/${key}.mp3`);
+    playing = new Audio(audioSrc(key));
     return playing.play().then(() => true, () => false);
   }
 
@@ -214,7 +217,7 @@
       takeSel.value = e ? e.clip : '';
       takeSel.hidden = all.length < 2;
       try {
-        view.ref = await contour(`ref:${key}`, () => `../audio/${key}.mp3`);
+        view.ref = await contour(`ref:${key}`, () => audioSrc(key));
         view.mine = e ? await contour(e.clip, () => C.url(e)) : null;
       } catch (err) {
         msg.textContent = `(pitch: ${err.message})`;
@@ -224,7 +227,7 @@
     async function playWith(which) {
       let src;
       try {
-        src = which === 'ref' ? `../audio/${key}.mp3` : await C.url(pick());
+        src = which === 'ref' ? audioSrc(key) : await C.url(pick());
       } catch (err) {
         msg.textContent = `(${err.message})`;
         return false;
@@ -755,13 +758,14 @@
   });
 
   async function start() {
-    const names = await fetch('decks/index.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    const list = await P.deckList();
+    const names = list.map((d) => d.name);
     if (!names.length) {
       $('card').textContent = 'No word decks built yet (python3 data/build-word-deck.py).';
       return;
     }
     const want = new URLSearchParams(location.search).get('deck');
-    const load = (n) => fetch(`decks/${n}.json`).then((r) => r.json());
+    const load = (n) => fetch(list.find((d) => d.name === n).url, { credentials: 'same-origin' }).then((r) => r.json());
     deck = want === 'mix' ? P.mix(await Promise.all(names.map(load)))
       : await load(names.includes(want) ? want : names[0]);
     document.title = `复习 · ${deck.title}`;

@@ -51,6 +51,7 @@
   //   words from the language's other decks (`others`: a linking sentence is i+1), judged on
   //   the shared memory: 蜗牛背着自己的壳 waits in 壳 until 蜗牛 is known or the only gap;
   //   a naming sentence (`names`, "say it without the word") waits for its word too;
+  //   a `free` line (data/build-word-deck.py: private, no deck word) waits for nothing;
   // - a glyph waits until a word holding it was first reviewed before today.
   function drillDeck(deck, state, known, now) {
     const start = S.dayStart(now);
@@ -73,6 +74,10 @@
       ...deck,
       items: deck.items.filter((it) => {
         if (it.kind === 'sentence') {
+          // a free line (a private deck's line with no deck word in it) waits for nothing
+          if (it.free) {
+            return true;
+          }
           // a naming sentence (#name) also waits for the word it describes
           const need = it.names ? [...it.words, it.names] : it.words;
           return need.length > 0 && need.every((id) => known.has(id))
@@ -151,5 +156,24 @@
     return d < 30 ? Math.round(d) + ' d' : (d / 30).toFixed(1) + ' mo';
   }
 
-  root.LPPlan = { WORDS, LETTERS, wordScope, retention, mix, metOrder, drillDeck, words, plainLetters, letters, nextDue, fmtInterval };
+  // The word decks this browser may load, [{name, url}]: the public list (srs/decks/), then,
+  // once signed in (shared/nav.js: lp-sync, or lp-private after a class page), the private
+  // list behind the /class/ login (addons/lessons/web/decks/, built by build-word-deck.py).
+  async function deckList() {
+    const get = (url) => fetch(url, { credentials: 'same-origin' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    const out = (await get('decks/index.json')).map((name) => ({ name, url: `decks/${name}.json` }));
+    let signed = false;
+    try { signed = !!localStorage.getItem('lp-sync') || localStorage.getItem('lp-private') === '1'; } catch { /* no storage */ }
+    if (signed) {
+      const taken = new Set(out.map((d) => d.name));
+      for (const name of await get('/class/decks/index.json')) {
+        if (!taken.has(name)) {
+          out.push({ name, url: `/class/decks/${name}.json` });
+        }
+      }
+    }
+    return out;
+  }
+
+  root.LPPlan = { deckList, WORDS, LETTERS, wordScope, retention, mix, metOrder, drillDeck, words, plainLetters, letters, nextDue, fmtInterval };
 })(typeof self !== 'undefined' ? self : this);
