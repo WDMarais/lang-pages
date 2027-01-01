@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC','Source Han Sans SC',sans-serif">
+  <title>前端和后端：你在手机上看到的是前端，后端在别的电脑上</title>
+  <rect width="900" height="480" rx="14" fill="#f8f6f1"/>
+  <!-- phone -->
+  <rect x="70" y="50" width="210" height="380" rx="28" fill="#1e2a4a"/>
+  <rect x="84" y="80" width="182" height="320" rx="10" fill="#fff"/>
+  <rect x="98" y="96" width="154" height="30" rx="6" fill="#e9e4d8"/>
+  <text x="175" y="117" font-size="15" fill="#4a4a55" text-anchor="middle">找饭店</text>
+  <g fill="#f3efe6" stroke="#ddd5c4">
+    <rect x="98" y="140" width="154" height="58" rx="6"/><rect x="98" y="208" width="154" height="58" rx="6"/><rect x="98" y="276" width="154" height="58" rx="6"/>
+  </g>
+  <g font-size="15" fill="#1a1a1e"><text x="110" y="166">川菜馆</text><text x="110" y="234">面馆</text><text x="110" y="302">火锅</text></g>
+  <g font-size="13" fill="#b8963e"><text x="110" y="187">★★★★</text><text x="110" y="255">★★★</text><text x="110" y="323">★★★★★</text></g>
+  <rect x="98" y="350" width="154" height="34" rx="17" fill="#c41e3a"/><text x="175" y="372" font-size="15" fill="#fff" text-anchor="middle">订座</text>
+  <text x="175" y="462" font-size="22" fill="#1a1a1e" text-anchor="middle" font-weight="700">前端 · 看得到</text>
+  <!-- the link -->
+  <g stroke="#9aa0a6" stroke-width="3" fill="none">
+    <path d="M300 200 C 400 160, 480 160, 570 200" stroke-dasharray="8 7"/><path d="M558 190 l14 10 l-16 6"/>
+    <path d="M570 280 C 480 320, 400 320, 300 280" stroke-dasharray="8 7"/><path d="M312 290 l-14 -10 l16 -6"/>
+  </g>
+  <text x="435" y="152" font-size="16" fill="#6b6b72" text-anchor="middle">要什么</text>
+  <text x="435" y="342" font-size="16" fill="#6b6b72" text-anchor="middle">给你</text>
+  <!-- servers, behind a wall -->
+  <rect x="590" y="40" width="270" height="400" rx="16" fill="#e6e1d6" stroke="#c9c1b0" stroke-dasharray="10 8"/>
+  <g>
+    <rect x="630" y="80" width="190" height="64" rx="8" fill="#2c3e6b"/>
+    <rect x="630" y="160" width="190" height="64" rx="8" fill="#2c3e6b"/>
+    <rect x="630" y="240" width="190" height="64" rx="8" fill="#2c3e6b"/>
+  </g>
+  <g fill="#7fd99a"><circle cx="650" cy="112" r="6"/><circle cx="650" cy="192" r="6"/><circle cx="650" cy="272" r="6"/></g>
+  <g fill="#5a6c96"><rect x="672" y="106" width="128" height="12" rx="4"/><rect x="672" y="186" width="128" height="12" rx="4"/><rect x="672" y="266" width="128" height="12" rx="4"/></g>
+  <text x="725" y="350" font-size="17" fill="#4a4a55" text-anchor="middle">别的电脑上</text>
+  <text x="725" y="378" font-size="17" fill="#4a4a55" text-anchor="middle">饭店、座位、订单</text>
+  <text x="725" y="462" font-size="22" fill="#1a1a1e" text-anchor="middle" font-weight="700">后端 · 看不到</text>
+</svg>

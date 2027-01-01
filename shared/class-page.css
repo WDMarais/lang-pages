@@ -80,3 +80,10 @@ section.bg-white .wpanel { background: var(--cream); }
 
 /* links in the cover line (the class pages have none) */
 .cover-meta a { color: var(--gold); text-decoration: none; }
+
+/* ── a scene's picture: a drawn screen or diagram (Chinese only), above the dialogue ── */
+.ui-mock { margin: 1.2rem auto 0; max-width: 760px; }
+.ui-mock img { display: block; width: 100%; height: auto; border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.10); }
+.ui-mock figcaption { margin-top: .5rem; text-align: center; font-size: var(--fs-small); color: var(--muted); }
+.see-also { margin-top: 1.4rem; font-size: var(--fs-label-zh); }

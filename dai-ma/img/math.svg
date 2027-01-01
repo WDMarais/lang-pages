@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC','Source Han Sans SC',sans-serif">
+  <title>分数的分布：几个很低的分数让平均数变低，中位数不变</title>
+  <rect width="900" height="520" rx="14" fill="#fff" stroke="#d9d4c9"/>
+  <text x="28" y="44" font-size="22" font-weight="700" fill="#1a1a1e">模型的分数 · 28 道题</text>
+  <rect x="172" y="340" width="64" height="60" rx="4" fill="#c41e3a" fill-opacity=".85"/>
+  <rect x="248" y="370" width="64" height="30" rx="4" fill="#c41e3a" fill-opacity=".85"/>
+  <rect x="552" y="310" width="64" height="90" rx="4" fill="#2c3e6b" fill-opacity=".85"/>
+  <rect x="628" y="190" width="64" height="210" rx="4" fill="#2c3e6b" fill-opacity=".85"/>
+  <rect x="704" y="70" width="64" height="330" rx="4" fill="#2c3e6b" fill-opacity=".85"/>
+  <rect x="780" y="280" width="64" height="120" rx="4" fill="#2c3e6b" fill-opacity=".85"/>
+  <line x1="90" y1="400" x2="850" y2="400" stroke="#4a4a55" stroke-width="2"/>
+  <text x="90" y="426" font-size="16" fill="#6b6b72" text-anchor="middle">0</text>
+  <text x="242" y="426" font-size="16" fill="#6b6b72" text-anchor="middle">20</text>
+  <text x="394" y="426" font-size="16" fill="#6b6b72" text-anchor="middle">40</text>
+  <text x="546" y="426" font-size="16" fill="#6b6b72" text-anchor="middle">60</text>
+  <text x="698" y="426" font-size="16" fill="#6b6b72" text-anchor="middle">80</text>
+  <text x="850" y="426" font-size="16" fill="#6b6b72" text-anchor="middle">100</text>
+  <text x="470" y="454" font-size="16" fill="#6b6b72" text-anchor="middle">分数</text>
+  <line x1="653" y1="44" x2="653" y2="400" stroke="#c41e3a" stroke-width="3" stroke-dasharray="8 6"/>
+  <line x1="702" y1="44" x2="702" y2="400" stroke="#2e7d4f" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="645" y="58" font-size="18" fill="#c41e3a" text-anchor="end" font-weight="700">平均数 74</text>
+  <text x="710" y="58" font-size="18" fill="#2e7d4f" font-weight="700">中位数 80.5</text>
+  <text x="242" y="330" font-size="16" fill="#9b1730" text-anchor="middle">几个很低的分数</text>
+</svg>

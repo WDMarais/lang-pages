@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC','Source Han Sans SC',sans-serif">
+  <title>代码审查：三条意见，请求复审</title>
+  <rect width="900" height="540" rx="14" fill="#fff" stroke="#d9d4c9"/>
+  <text x="28" y="44" font-size="24" font-weight="700" fill="#1a1a1e">新插件：读配置文件</text>
+  <rect x="28" y="60" width="86" height="26" rx="13" fill="#2e7d4f"/><text x="71" y="79" font-size="15" fill="#fff" text-anchor="middle">等审查</text>
+  <text x="128" y="79" font-size="16" fill="#6b6b72">审查人：小王 · 3 条意见</text>
+  <rect x="704" y="24" width="168" height="44" rx="8" fill="#1e2a4a"/><text x="788" y="53" font-size="19" fill="#fff" text-anchor="middle">请再复审一次</text>
+  <!-- the diff: code shown as bars, no words -->
+  <rect x="28" y="104" width="844" height="246" rx="8" fill="#f6f8fa" stroke="#e1e4e8"/>
+  <g font-size="14" fill="#8a8f98" text-anchor="end">
+    <text x="58" y="134">12</text><text x="58" y="164">13</text><text x="58" y="194">14</text><text x="58" y="224">15</text><text x="58" y="254">16</text><text x="58" y="284">17</text><text x="58" y="314">18</text>
+  </g>
+  <rect x="68" y="146" width="804" height="30" fill="#ffeef0"/><rect x="68" y="206" width="804" height="60" fill="#e6ffed"/>
+  <g fill="#b9c0ca">
+    <rect x="80" y="122" width="210" height="14" rx="4"/>
+    <rect x="80" y="154" width="320" height="14" rx="4" fill="#e3a3ad"/>
+    <rect x="100" y="184" width="260" height="14" rx="4"/>
+    <rect x="100" y="214" width="380" height="14" rx="4" fill="#8fd3a3"/>
+    <rect x="120" y="244" width="300" height="14" rx="4" fill="#8fd3a3"/>
+    <rect x="100" y="274" width="180" height="14" rx="4"/>
+    <rect x="80" y="304" width="120" height="14" rx="4"/>
+  </g>
+  <text x="74" y="166" font-size="16" fill="#c41e3a">−</text><text x="74" y="226" font-size="16" fill="#2e7d4f">+</text><text x="74" y="256" font-size="16" fill="#2e7d4f">+</text>
+  <!-- comments -->
+  <g font-size="17">
+    <rect x="28" y="366" width="844" height="48" rx="8" fill="#fff8e6" stroke="#e8d39a"/>
+    <text x="44" y="396" fill="#1a1a1e"><tspan font-weight="700">小王 ①</tspan>  这个脚本有时候会出错。</text>
+    <text x="856" y="396" fill="#2e7d4f" text-anchor="end">✓ 改好了</text>
+    <rect x="28" y="422" width="844" height="48" rx="8" fill="#fff8e6" stroke="#e8d39a"/>
+    <text x="44" y="452" fill="#1a1a1e"><tspan font-weight="700">小王 ②</tspan>  这只是我的想法，你可以不改。</text>
+    <text x="856" y="452" fill="#6b6b72" text-anchor="end">已回应</text>
+    <rect x="28" y="478" width="844" height="48" rx="8" fill="#fff8e6" stroke="#e8d39a"/>
+    <text x="44" y="508" fill="#1a1a1e"><tspan font-weight="700">小王 ③</tspan>  这个名字不太清楚，换一个？</text>
+    <text x="856" y="508" fill="#6b6b72" text-anchor="end">已回应</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC','Source Han Sans SC',sans-serif">
+  <title>用大模型写代码：提示词、例子、输出，再自己检查</title>
+  <rect width="900" height="560" rx="14" fill="#fff" stroke="#d9d4c9"/>
+  <!-- chat column -->
+  <rect width="560" height="560" rx="14" fill="#f8f6f1"/>
+  <text x="28" y="42" font-size="22" font-weight="700" fill="#1a1a1e">和大模型对话</text>
+  <rect x="150" y="66" width="386" height="96" rx="14" fill="#1e2a4a"/>
+  <text x="170" y="98" font-size="17" fill="#fff">写一个读配置文件的脚本。</text>
+  <text x="170" y="124" font-size="17" fill="#fff">没有文件的时候，不要出错。</text>
+  <text x="170" y="150" font-size="15" fill="#d8c48a">例子：见下面的配置文件 ↓</text>
+  <text x="530" y="182" font-size="13" fill="#9a9aa2" text-anchor="end">我 · 提示词 + 例子</text>
+  <rect x="24" y="196" width="420" height="200" rx="14" fill="#fff" stroke="#d9d4c9"/>
+  <text x="44" y="226" font-size="17" fill="#1a1a1e">好的，这是脚本：</text>
+  <rect x="44" y="240" width="380" height="120" rx="8" fill="#f6f8fa" stroke="#e1e4e8"/>
+  <g fill="#b9c0ca"><rect x="58" y="254" width="180" height="12" rx="4"/><rect x="78" y="276" width="240" height="12" rx="4"/>
+    <rect x="78" y="298" width="200" height="12" rx="4" fill="#e3a3ad"/><rect x="78" y="320" width="150" height="12" rx="4"/><rect x="58" y="342" width="90" height="12" rx="4"/></g>
+  <text x="44" y="388" font-size="13" fill="#9a9aa2">大模型 · 输出</text>
+  <rect x="150" y="412" width="386" height="70" rx="14" fill="#1e2a4a"/>
+  <text x="170" y="444" font-size="17" fill="#fff">第三行看起来对，但是不对：</text>
+  <text x="170" y="468" font-size="17" fill="#fff">文件不在的时候还是会出错。</text>
+  <rect x="24" y="500" width="512" height="44" rx="22" fill="#fff" stroke="#c9c1b0"/>
+  <text x="46" y="528" font-size="16" fill="#9a9aa2">输入提示词……</text>
+  <!-- agents column -->
+  <text x="590" y="42" font-size="22" font-weight="700" fill="#1a1a1e">几个智能体</text>
+  <text x="590" y="68" font-size="15" fill="#6b6b72">一个只做一件事</text>
+  <g font-size="17" text-anchor="middle">
+    <rect x="640" y="90" width="200" height="54" rx="10" fill="#fff8e6" stroke="#b8963e" stroke-width="2"/><text x="740" y="123" fill="#1a1a1e">编排</text>
+    <path d="M740 144 v26 M640 170 h200 M640 170 v22 M740 170 v22 M840 170 v22" stroke="#b8963e" stroke-width="2" fill="none"/>
+    <rect x="596" y="192" width="88" height="80" rx="10" fill="#fff" stroke="#2c3e6b" stroke-width="2"/><text x="640" y="226" fill="#1a1a1e">写</text><text x="640" y="252" font-size="14" fill="#6b6b72">代码</text>
+    <rect x="696" y="192" width="88" height="80" rx="10" fill="#fff" stroke="#2c3e6b" stroke-width="2"/><text x="740" y="226" fill="#1a1a1e">测试</text><text x="740" y="252" font-size="14" fill="#6b6b72">跑用例</text>
+    <rect x="796" y="192" width="88" height="80" rx="10" fill="#fff" stroke="#2c3e6b" stroke-width="2"/><text x="840" y="226" fill="#1a1a1e">检查</text><text x="840" y="252" font-size="14" fill="#6b6b72">输出</text>
+  </g>
+  <!-- contamination -->
+  <text x="590" y="330" font-size="22" font-weight="700" fill="#1a1a1e">数据污染</text>
+  <rect x="590" y="350" width="290" height="110" rx="12" fill="#eef2f8" stroke="#9fb0cf"/>
+  <text x="606" y="378" font-size="15" fill="#2c3e6b">训练数据</text>
+  <g fill="#c3cde0"><rect x="606" y="392" width="60" height="18" rx="4"/><rect x="674" y="392" width="60" height="18" rx="4"/><rect x="742" y="392" width="60" height="18" rx="4"/>
+    <rect x="606" y="418" width="60" height="18" rx="4"/><rect x="742" y="418" width="60" height="18" rx="4"/><rect x="810" y="418" width="56" height="18" rx="4"/></g>
+  <rect x="674" y="418" width="60" height="18" rx="4" fill="#c41e3a"/>
+  <rect x="590" y="476" width="290" height="62" rx="12" fill="#fdecee" stroke="#c41e3a"/>
+  <text x="606" y="502" font-size="15" fill="#9b1730">测试题 · 不能在训练数据里</text>
+  <rect x="606" y="512" width="60" height="16" rx="4" fill="#c41e3a"/>
+  <path d="M704 436 C 700 470, 650 480, 640 510" stroke="#c41e3a" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+</svg>
