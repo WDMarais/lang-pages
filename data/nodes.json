@@ -55715,6 +55715,86 @@
       "label": "physics"
     },
     {
+      "id": "w:满@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "满",
+      "reading": "mǎn",
+      "gloss": "full",
+      "cnAudioKey": "man3"
+    },
+    {
+      "id": "w:空@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "空",
+      "reading": "kōng",
+      "gloss": "empty",
+      "cnAudioKey": "kong1"
+    },
+    {
+      "id": "r:empty",
+      "kind": "referent",
+      "label": "empty",
+      "images": [
+        {
+          "file": "empty-clip-pair.svg",
+          "credit": "lang-pages",
+          "license": "CC0",
+          "source": ""
+        },
+        {
+          "file": "empty-01.webp",
+          "credit": "Santeri Viinamäki",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Clear_empty_glass_bottle.jpg"
+        },
+        {
+          "file": "empty-02.webp",
+          "credit": "W.carter",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Through_empty_drinking_glass_2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "w:破@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "破",
+      "reading": "pò",
+      "gloss": "broken; split",
+      "cnAudioKey": "po4"
+    },
+    {
+      "id": "w:碎@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "碎",
+      "reading": "suì",
+      "gloss": "shattered; in pieces",
+      "cnAudioKey": "sui4"
+    },
+    {
+      "id": "w:坏@cn",
+      "kind": "word",
+      "tier": "word",
+      "audience": "cn",
+      "glyph": "坏",
+      "reading": "huài",
+      "gloss": "broken (does not work)",
+      "cnAudioKey": "huai4"
+    },
+    {
+      "id": "r:broken-down",
+      "kind": "referent",
+      "label": "broken"
+    },
+    {
       "id": "c:samr-in-beijing",
       "kind": "claim",
       "cn": "国家市场监督管理总局在北京。",
@@ -94343,6 +94423,223 @@
         {
           "t": "代码",
           "id": "w:代码@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-cup-full-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "杯子满了。",
+      "en": "The cup is full.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-4bde53472c",
+      "seg": [
+        {
+          "t": "杯子",
+          "id": "w:杯子@cn"
+        },
+        {
+          "t": "满",
+          "id": "w:满@cn"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-cup-empty-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "杯子空了。",
+      "en": "The cup is empty.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-3e4919dd70",
+      "seg": [
+        {
+          "t": "杯子",
+          "id": "w:杯子@cn"
+        },
+        {
+          "t": "空",
+          "id": "w:空@cn"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-bottle-broken-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "瓶子破了。",
+      "en": "The bottle is broken.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-e1eefeafc5",
+      "seg": [
+        {
+          "t": "瓶子",
+          "id": "w:瓶子@cn"
+        },
+        {
+          "t": "破",
+          "id": "w:破@cn"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-glass-shatter-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "玻璃杯掉在地上，碎了。",
+      "en": "The glass fell on the floor and shattered.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-0ea6c15108",
+      "seg": [
+        {
+          "t": "玻璃杯",
+          "cards": [
+            null,
+            null,
+            "g:杯"
+          ]
+        },
+        {
+          "t": "掉"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "地上",
+          "cards": [
+            "g:地",
+            "g:上"
+          ]
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "碎",
+          "id": "w:碎@cn"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-tv-broken-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "电视坏了，不能看了。",
+      "en": "The TV is broken; we can't watch it.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-d0d220c88a",
+      "seg": [
+        {
+          "t": "电视",
+          "cards": [
+            "g:电",
+            null
+          ]
+        },
+        {
+          "t": "坏",
+          "id": "w:坏@cn"
+        },
+        {
+          "t": "了，"
+        },
+        {
+          "t": "不能",
+          "id": "w:不能@cn"
+        },
+        {
+          "t": "看",
+          "id": "g:看"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-satisfied-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "他吃得很满意。",
+      "en": "He's happy with the meal.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-cc2bace302",
+      "seg": [
+        {
+          "t": "他",
+          "id": "g:他"
+        },
+        {
+          "t": "吃",
+          "id": "g:吃"
+        },
+        {
+          "t": "得"
+        },
+        {
+          "t": "很",
+          "id": "g:很"
+        },
+        {
+          "t": "满意",
+          "id": "w:满意@cn"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "s:bz-no-water-name-cn",
+      "kind": "sentence",
+      "lang": "cn",
+      "text": "杯子里一点水都没有。",
+      "en": "There isn't a drop of water in the cup.",
+      "src": "deck:bei-zi",
+      "audioKey": "cn-dd8a467514",
+      "seg": [
+        {
+          "t": "杯子",
+          "id": "w:杯子@cn"
+        },
+        {
+          "t": "里",
+          "id": "g:里"
+        },
+        {
+          "t": "一点"
+        },
+        {
+          "t": "水",
+          "id": "g:水"
+        },
+        {
+          "t": "都",
+          "id": "g:都"
+        },
+        {
+          "t": "没有",
+          "cards": [
+            "g:没",
+            "g:有"
+          ]
         },
         {
           "t": "。"

@@ -32459,6 +32459,56 @@
       "kind": "denotes"
     },
     {
+      "from": "g:满",
+      "to": "w:满@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:满@cn",
+      "to": "r:full",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:空",
+      "to": "w:空@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:空@cn",
+      "to": "r:empty",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:破",
+      "to": "w:破@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:破@cn",
+      "to": "r:broken",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:碎",
+      "to": "w:碎@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:碎@cn",
+      "to": "r:shatter",
+      "kind": "denotes"
+    },
+    {
+      "from": "g:坏",
+      "to": "w:坏@cn",
+      "kind": "composes"
+    },
+    {
+      "from": "w:坏@cn",
+      "to": "r:broken-down",
+      "kind": "denotes"
+    },
+    {
       "from": "g:氵",
       "to": "g:水",
       "kind": "variant"
@@ -58180,6 +58230,126 @@
     {
       "from": "s:dm-ans-14-cn",
       "to": "w:代码@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-cup-full-cn",
+      "to": "w:杯子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-cup-full-cn",
+      "to": "w:满@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-cup-empty-cn",
+      "to": "w:杯子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-cup-empty-cn",
+      "to": "w:空@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-bottle-broken-cn",
+      "to": "w:瓶子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-bottle-broken-cn",
+      "to": "w:破@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-glass-shatter-cn",
+      "to": "g:杯",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-glass-shatter-cn",
+      "to": "g:地",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-glass-shatter-cn",
+      "to": "g:上",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-glass-shatter-cn",
+      "to": "w:碎@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-tv-broken-cn",
+      "to": "g:电",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-tv-broken-cn",
+      "to": "w:坏@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-tv-broken-cn",
+      "to": "w:不能@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-tv-broken-cn",
+      "to": "g:看",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-satisfied-cn",
+      "to": "g:他",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-satisfied-cn",
+      "to": "g:吃",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-satisfied-cn",
+      "to": "g:很",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-satisfied-cn",
+      "to": "w:满意@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-no-water-name-cn",
+      "to": "w:杯子@cn",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-no-water-name-cn",
+      "to": "g:里",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-no-water-name-cn",
+      "to": "g:水",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-no-water-name-cn",
+      "to": "g:都",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-no-water-name-cn",
+      "to": "g:没",
+      "kind": "uses"
+    },
+    {
+      "from": "s:bz-no-water-name-cn",
+      "to": "g:有",
       "kind": "uses"
     }
   ],

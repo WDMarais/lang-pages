@@ -12,6 +12,10 @@
 //   #name   a description of a word, read and heard → say the word ("say it without the
 //           word", backwards; back: the word, its clip and pinyin, the photo). No photo on
 //           the front: a photo → word question is #see.
+//   #ask    a photo and its question (杯子怎么了?, not 叫什么?) → say the sentence (back:
+//           the text, its clip). The photo is the question, so it is the lead.
+// A #hear card marked photoBack keeps its photo for the back: on the front it would give
+// the answer away (杯子 and a full cup make 满 guessable without hearing it).
 // Sentences are context first: shown on the backs of their words' cards, and drilled only
 // once every deck word in them is known. A glyph's cards wait until a word holding it was
 // first reviewed on an earlier day, so the word is met before its glyphs.
@@ -541,7 +545,7 @@
   }
 
   function front(item, kind, look) {
-    const head = el('div', { class: 'srs-kind' }, PROMPT[kind], look.isNew ? el('span', { class: 'new' }, '✨') : null);
+    const head = el('div', { class: 'srs-kind' }, kind === 'ask' ? item.ask : PROMPT[kind], look.isNew ? el('span', { class: 'new' }, '✨') : null);
     if (kind === 'read' || kind === 'parts') {
       return [head, el('div', { class: 'w-text' }, item.text)];
     }
@@ -558,7 +562,7 @@
     if (kind === 'write') {
       return [head, ...quiz(item)];
     }
-    if (kind === 'see') {
+    if (kind === 'see' || kind === 'ask') {
       return [head, photo(look.photo)];
     }
     if (kind === 'name') {
@@ -568,7 +572,7 @@
     const big = el('button', { type: 'button', class: 'srs-cue-play', 'aria-label': 'play' }, '🔊');
     big.addEventListener('click', () => play(item.audio));
     play(item.audio);
-    return [head, photo(look.photo), big];
+    return [head, item.photoBack ? null : photo(look.photo), big];
   }
 
   // A word's context: the deck sentences holding it, read and heard, never rated here.
@@ -595,7 +599,8 @@
       return el('div', { class: 'srs-back' },
         el('div', { class: 'w-sent' }, item.text),
         el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss || item.en)),
-        recorder(item.audio, item.text));
+        recorder(item.audio, item.text),
+        item.photoBack ? photo(look.photo) : null);
     }
     const row = el('div', { class: 'w-row' }, speaker(item.audio), ...glossButton(item, item.gloss), pageLink(item, '↗'));
     if (item.kind === 'glyph') {
@@ -635,7 +640,7 @@
     // (a random keep can show a neighbour: a swarm for 蜜蜂 reads as 蜂群). Elsewhere the
     // photo is a reminder, not the question, so any of the set will do.
     const photos = item.photos || [];
-    const p = !photos.length ? null : kind === 'see' || kind === 'sense' ? photos[0] : pick(photos);
+    const p = !photos.length ? null : kind === 'see' || kind === 'sense' || kind === 'ask' ? photos[0] : pick(photos);
     const look = { mode: 'words', photo: p, isNew: !state[plan.next] };
     if (kind === 'sense') {
       look.choices = choices(item);

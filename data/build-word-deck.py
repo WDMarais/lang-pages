@@ -11,7 +11,8 @@ its photos by file name, to show only that one), {"g": glyph} for a glyph item w
 deck words don't bring it in (必 before 蜜: 蜜's part 宓 has no symbol, and 必's stroke
 order needs its own practice first), or
 {"s": id, "ref": slug} for a data/sentences.json record shown with referent `ref`'s
-photos (no `ref`: no photo; "photo": one of them by file name, to show only that one). Each item gets its faces (one clear question each; board:
+photos (no `ref`: no photo; "photo": one of them by file name, to show only that one;
+"ask": a question, for an #ask card; "photoBack": true, the photo on the back only). Each item gets its faces (one clear question each; board:
 split-card-faces):
 
   word      #read   the word → say it (back: sound, pinyin, a photo, its context sentences)
@@ -22,6 +23,8 @@ split-card-faces):
   sentence  #hear   the clip and a photo → understand it (back: the text)
             #name   a description of a deck word, read and heard → say the word (back: the
                     word, its sound and pinyin, a photo); for {"s": id, "names": surface}
+            #ask    a photo and a question (杯子怎么了?) → say the sentence (back: the
+                    text, its sound); for {"s": id, "ref": slug, "ask": question}
 
 Sentences are context first: words.js shows them on the backs of the cards for their words,
 and drills a sentence's #hear only once every deck word in it (`words`) is known and at most
@@ -50,7 +53,8 @@ lists each clip's text), so a private source may hold inline lines instead of {"
 (audio: a served path without .mp3, the reviewer plays it as is). A line is a #hear card;
 one that holds no deck word gets "free": true, and is drilled from the start.
 
-Optional deck fields: `page` (the topic page; leeches link back to their card there) and
+Optional deck fields: `clips` (true: drawn clips count as photos, so a clip can lead),
+`page` (the topic page; leeches link back to their card there) and
 `goals` ({zh, href, from: a page's sections.json, section}: the words of that section,
 e.g. the riddle answers, shown as "k of n you can now answer" after a round).
 """
@@ -78,10 +82,13 @@ def icon(name):
             "source": "https://github.com/bytedance/IconPark"}
 
 
-def photos(refs, slug):
+def photos(refs, slug, clips=False):
+    """A referent's photos, lead first. Drawn clips (svg) only in a deck that asks for them
+    ("clips": true): elsewhere the decks are photo decks."""
     return [{k: im.get(k, "") for k in ("file", "credit", "license", "source")}
             for im in refs.get(slug, {}).get("images", [])
-            if not im["file"].endswith(".svg")]
+            if clips or not im["file"].endswith(".svg")]
+
 
 
 def symbol(g):
@@ -155,6 +162,7 @@ def build(name, nodes, words, refs, sents, src_dir=SRC, out_dir=OUT):
     deck_glyphs = {g for it in src["items"] if "w" in it for g in it["w"]} if src.get("glyphs") else set()
     deck_glyphs |= {it["g"] for it in src["items"] if "g" in it}
     done, skipped = set(), set()
+    clips = bool(src.get("clips"))
     for it in src["items"]:
         if "g" in it:
             got = glyph_items(it["g"], deck_glyphs, done, nodes, lang, skipped)
@@ -172,7 +180,7 @@ def build(name, nodes, words, refs, sents, src_dir=SRC, out_dir=OUT):
             if "ref" in it and it["ref"] not in refs:
                 errors.append(f"word {it['w']}: referent {it['ref']} not in referents.json")
             slug = it.get("ref") or word.get("denotes", "")
-            pics = photos(refs, slug)
+            pics = photos(refs, slug, clips)
             asks = bool(pics) and not refs.get(slug, {}).get("leadWanted")
             if "icon" in it:
                 if not (ICONS / f"{it['icon']}.svg").exists():
@@ -218,12 +226,26 @@ def build(name, nodes, words, refs, sents, src_dir=SRC, out_dir=OUT):
                 "id": f"s:{it['s']}", "kind": "sentence", "faces": [f"s:{it['s']}#hear"],
                 "text": rec["text"], "en": rec.get("en", ""),
                 "audio": f"sent/{sentence_key(rec['lang'], rec['text'])}",
-                "photos": photos(refs, it.get("ref", "")),
+                "photos": photos(refs, it.get("ref", ""), clips),
             }
             if "photo" in it:
                 item["photos"] = [p for p in item["photos"] if p["file"] == it["photo"]]
                 if not item["photos"]:
                     errors.append(f"sentence {it['s']}: photo {it['photo']} not among {it.get('ref')}'s")
+            # "ask": the photo and this question (杯子怎么了?) → say the sentence. The photo
+            # is the question, so it shows the lead (or the pinned "photo").
+            if "ask" in it:
+                if not item["photos"]:
+                    errors.append(f"sentence {it['s']}: ask needs a photo (ref)")
+                elif not ("photo" in it or it.get("ref") and not refs[it["ref"]].get("leadWanted")):
+                    errors.append(f"sentence {it['s']}: ask with {it.get('ref')}, which has no lead: pin a photo")
+                item["faces"] = [f"s:{it['s']}#ask"]
+                item["ask"] = it["ask"]
+            # "photoBack": the photo would give the answer away (the nonsense check at
+            # authoring: 杯子 + a full-cup photo makes 满 guessable), so #hear is the clip
+            # alone and the photo shows on the back
+            if it.get("photoBack"):
+                item["photoBack"] = True
             if "names" in it:
                 if not any(i.get("text") == it["names"] and i["kind"] == "word" for i in items):
                     errors.append(f"sentence {it['s']}: names {it['names']}, not a deck word before it")

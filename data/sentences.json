@@ -34575,6 +34575,204 @@
           "t": "。"
         }
       ]
+    },
+    {
+      "id": "bz-cup-full-cn",
+      "lang": "cn",
+      "text": "杯子满了。",
+      "en": "The cup is full.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "杯子",
+          "w": "杯子"
+        },
+        {
+          "t": "满",
+          "w": "满"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "bz-cup-empty-cn",
+      "lang": "cn",
+      "text": "杯子空了。",
+      "en": "The cup is empty.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "杯子",
+          "w": "杯子"
+        },
+        {
+          "t": "空",
+          "w": "空"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "bz-bottle-broken-cn",
+      "lang": "cn",
+      "text": "瓶子破了。",
+      "en": "The bottle is broken.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "瓶子",
+          "w": "瓶子"
+        },
+        {
+          "t": "破",
+          "w": "破"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "bz-glass-shatter-cn",
+      "lang": "cn",
+      "text": "玻璃杯掉在地上，碎了。",
+      "en": "The glass fell on the floor and shattered.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "玻璃杯",
+          "w": "玻璃杯"
+        },
+        {
+          "t": "掉",
+          "w": "掉"
+        },
+        {
+          "t": "在"
+        },
+        {
+          "t": "地上",
+          "w": "地上"
+        },
+        {
+          "t": "，"
+        },
+        {
+          "t": "碎",
+          "w": "碎"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "bz-tv-broken-cn",
+      "lang": "cn",
+      "text": "电视坏了，不能看了。",
+      "en": "The TV is broken; we can't watch it.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "电视",
+          "w": "电视"
+        },
+        {
+          "t": "坏",
+          "w": "坏"
+        },
+        {
+          "t": "了，"
+        },
+        {
+          "t": "不能",
+          "w": "不能"
+        },
+        {
+          "t": "看",
+          "g": "看"
+        },
+        {
+          "t": "了。"
+        }
+      ]
+    },
+    {
+      "id": "bz-satisfied-cn",
+      "lang": "cn",
+      "text": "他吃得很满意。",
+      "en": "He's happy with the meal.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "他",
+          "g": "他"
+        },
+        {
+          "t": "吃",
+          "g": "吃"
+        },
+        {
+          "t": "得"
+        },
+        {
+          "t": "很",
+          "g": "很"
+        },
+        {
+          "t": "满意",
+          "w": "满意"
+        },
+        {
+          "t": "。"
+        }
+      ]
+    },
+    {
+      "id": "bz-no-water-name-cn",
+      "lang": "cn",
+      "text": "杯子里一点水都没有。",
+      "en": "There isn't a drop of water in the cup.",
+      "src": "deck:bei-zi",
+      "checked": false,
+      "seg": [
+        {
+          "t": "杯子",
+          "w": "杯子"
+        },
+        {
+          "t": "里",
+          "g": "里"
+        },
+        {
+          "t": "一点"
+        },
+        {
+          "t": "水",
+          "g": "水"
+        },
+        {
+          "t": "都",
+          "g": "都"
+        },
+        {
+          "t": "没有",
+          "w": "没有"
+        },
+        {
+          "t": "。"
+        }
+      ]
     }
   ]
 }
